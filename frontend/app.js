@@ -1,9 +1,9 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.06";
+const APP_VERSION = "Ver2.07";
 // Ver1.81：統一實心 SVG 圖示（深棕 #5d3c1a；容器米白 #fdf6e3），與 index.html 同一套路徑
 const UICO = {
-  // Ver2.06：設定圖示齒輪改法輪（八輻線條，與頂欄其他圖示同尺寸同線寬）
+  // Ver2.07：設定圖示齒輪改法輪（八輻線條，與頂欄其他圖示同尺寸同線寬）
   wheel: '<svg class="uico uico-stroke" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>',
   speaker: '<svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4.5v-15L8 9H4zm12.5-.8a4.6 4.6 0 0 1 0 7.6l-1.3-1.5a2.8 2.8 0 0 0 0-4.6l1.3-1.5zm2.5-2.7a8.4 8.4 0 0 1 0 13l-1.3-1.5a6.6 6.6 0 0 0 0-10L19 5.5z"/></svg>',
   play: '<svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
@@ -354,6 +354,7 @@ const GLYPH_DISPLAY_MAP = {
   "㴔": ["潝",1],
   "㵎": ["澗",1],
   "㵒": ["沸",1],
+  "㵱": ["漂",1],
   "㶉": ["鸂",1],
   "㶿": ["勃",2],
   "㷉": ["熨",1],
@@ -5348,7 +5349,7 @@ async function init() {
   }
   // Ver1.86：一次性清除舊版受持收藏記錄（受持不再記錄；清除後不再寫入，gate 日期標記保留運作）
   try { localStorage.removeItem("buddhasutra_prayer_kept"); } catch (e) { /* 忽略 */ }
-  // Ver2.06：每次進入網站一律先顯示祈請頁（不分新手老手、今天第幾次；站內回首頁不重觸發——僅 init 載入時）；使用者選「以後略過此畫面」者依偏好直入
+  // Ver2.07：每次進入網站一律先顯示祈請頁（不分新手老手、今天第幾次；站內回首頁不重觸發——僅 init 載入時）；使用者選「以後略過此畫面」者依偏好直入
   prayerState.resumeLanding = resumed;
   if (!prayerSkipEntry()) {
     openPrayer(true);
@@ -5542,7 +5543,7 @@ function hideNvidiaStatus() {
   if (els.nvidiaStatusMsg) els.nvidiaStatusMsg.style.display = "none";
 }
 
-// Ver2.06：經名下小字顯示版號與卷次（讀經畫面「Ver2.06 · 卷第 N/M」，首頁僅版號；隨卷切換更新）
+// Ver2.07：經名下小字顯示版號與卷次（讀經畫面「Ver2.07 · 卷第 N/M」，首頁僅版號；隨卷切換更新）
 function updateTopbarVersionSub() {
   const sub = document.getElementById("topbarVersionSub");
   if (!sub) return;
@@ -5557,7 +5558,7 @@ function updateTopbarVersionSub() {
 function initByokModal() {
   const verBadge = document.getElementById("appVersionBadge");
   if (verBadge) verBadge.textContent = APP_VERSION;
-  // Ver2.06：頂欄版號小字與設定徽章同一來源（APP_VERSION），首頁頂欄也看得到版本
+  // Ver2.07：頂欄版號小字與設定徽章同一來源（APP_VERSION），首頁頂欄也看得到版本
   updateTopbarVersionSub();
   syncTranslateGroupModeSelectors();
   els.translateGroupModeSelect?.addEventListener("change", () => {
@@ -6441,6 +6442,7 @@ function updateLlmBadge() {
 // ---------- 📿 常用經典（目錄捷徑：不預載經文，點選時才從 CBETA 下載入庫） ----------
 // 章節捷徑：以「卷次＋章節開頭文字」定位（句 ID 可能因重新解析而變動，文字比對較穩定）
 const CHAPTER_SHORTCUTS = {
+  T24n1484: [{ label: "卷下・菩薩戒本", fascicle: 2, anchor: "梵網經菩薩戒序", source: "梵網經第 2 卷" }],
   T09n0262: [{ label: "觀世音菩薩普門品", fascicle: 7, anchor: "觀世音菩薩普門品第二十五", source: "法華經第 7 卷" }],
   T19n0945: [
     { label: "大勢至菩薩念佛圓通章", fascicle: 5, anchor: "大勢至法王子與其同倫", source: "楞嚴經第 5 卷" },
@@ -7239,6 +7241,7 @@ async function findDynamicCommentariesForSutra(sutraId, sutraTitle) {
 }
 
 const PRELOADED_CANON_TRANSLATION_DIRS = {
+  T24n1484: "T_11_律部/T24n1484_梵網經（菩薩戒本）",
   T12n0360: "T_06_寶積部/T12n0360_佛說無量壽經",
   T14n0450: "T_09_經集部/T14n0450_藥師琉璃光如來本願功德經",
   T12n0353: "T_06_寶積部/T12n0353_勝鬘師子吼一乘大方便方廣經",
@@ -11463,7 +11466,7 @@ function fortuneSticks() {
 // Ver1.86 舊受持收藏於首次載入一次性清除（見 init），勿回寫清單式記錄
 const PRAYER_GATE_KEY = "buddhasutra_prayer_gate_date";
 const PRAYER_TODAY_KEPT_KEY = "buddhasutra_today_kept";
-// Ver2.06：祈請頁為每次入站第一頁（不分新手老手/今日次數）；gate 日期標記僅保留相容，不再攔截
+// Ver2.07：祈請頁為每次入站第一頁（不分新手老手/今日次數）；gate 日期標記僅保留相容，不再攔截
 function prayerTodayKey() {
   const d = new Date();
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -11474,7 +11477,7 @@ function prayerGateDoneToday() {
 function markPrayerGateDone() {
   safeLocalSet(PRAYER_GATE_KEY, prayerTodayKey());
 }
-// Ver2.06：入站祈請略過偏好（「以後略過此畫面」記住後進站直入；設定「關於」可重新開啟）
+// Ver2.07：入站祈請略過偏好（「以後略過此畫面」記住後進站直入；設定「關於」可重新開啟）
 const PRAYER_SKIP_ENTRY_KEY = "buddhasutra_prayer_skip_entry";
 function prayerSkipEntry() {
   return safeLocalGet(PRAYER_SKIP_ENTRY_KEY) === "1";
@@ -11666,7 +11669,7 @@ function openPrayer(gateMode = false) {
   // Ver1.88：以今日受持句播種「上一支」，重進祈請頁第一抽不重複剛受持的那一句
   const keptToday = readTodayKeptStick();
   if (keptToday && keptToday.stick_no != null) prayerState.lastStickNo = keptToday.stick_no;
-  // Ver2.06：開站祈請模式以一鍵「直接讀經」取代返回鈕；有續讀落點（上次經/卷/句已載入）→「直接續讀」直達該經，不丟失落點；無落點→首頁
+  // Ver2.07：開站祈請模式以一鍵「直接讀經」取代返回鈕；有續讀落點（上次經/卷/句已載入）→「直接續讀」直達該經，不丟失落點；無落點→首頁
   const closeBtn = homeEl("prayerCloseBtn");
   if (closeBtn) closeBtn.style.display = gateMode ? "none" : "";
   const skipBtn = homeEl("prayerSkipBtn");
@@ -11685,7 +11688,7 @@ function finishPrayerGate() {
   markPrayerGateDone();
   prayerState.gateMode = false;
   closePrayer();
-  // Ver2.06：一鍵直達——有續讀落點（讀經畫面已載入於祈請頁下）直接露出該經；無落點回首頁
+  // Ver2.07：一鍵直達——有續讀落點（讀經畫面已載入於祈請頁下）直接露出該經；無落點回首頁
   if (!prayerState.resumeLanding) showHome();
 }
 
@@ -11927,7 +11930,7 @@ function renderHome() {
  `<div class="home-sutra-meta">${buildDisplayGlyphHtml(card.translator)}・${fascCount} 卷・${Number(sentCount).toLocaleString("zh-Hant")} 句</div>` +
  `<div class="home-sutra-intro">${buildDisplayGlyphHtml(card.intro)}</div>` +
         `<span class="home-tag ${escapeHtml(card.tag_class || "mid")}">${escapeHtml(card.tag || "")}</span>`;
-      btn.addEventListener("click", () => openSutraFromHome(card.sutra_id, 1));
+      btn.addEventListener("click", () => openSutraFromHome(card.sutra_id, card.default_fascicle || 1));
       grid.appendChild(btn);
     }
     if (!(data?.sutras || []).length) {
