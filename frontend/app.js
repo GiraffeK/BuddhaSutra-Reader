@@ -1,6 +1,6 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.10";
+const APP_VERSION = "Ver2.11";
 // Ver1.81：統一實心 SVG 圖示（深棕 #5d3c1a；容器米白 #fdf6e3），與 index.html 同一套路徑
 const UICO = {
   // Ver2.07：設定圖示齒輪改法輪（八輻線條，與頂欄其他圖示同尺寸同線寬）
@@ -72,6 +72,9 @@ const state = {
   selectedMasterId: null,
   masterSelectionManual: false, // 使用者手動切換註疏後為 true，品級預設覆寫不再自動改選（切經重置）
   commFull: null, // { master, juan, total_juans, paragraphs, local_juans, fetched_from_cbeta }
+  alignMap: null, // Ver2.11：譯文 citations 靜態對齊地圖 { sutra_id, map }（確定性對齊優先）
+  alignMapSutraId: null,
+  alignMapAttempted: false,
   commCursorIdx: 0,
   commAlignedIdx: null,
   commMatchedPhrase: null,
@@ -8800,6 +8803,38 @@ function alignStaticChapterCommentary(sentenceId) {
   els.commAlignBadge.className = "align-badge match";
 }
 
+// Ver2.11：確定性對齊地圖——由譯文 citations 的註疏段號參照離線建成
+// （sentence_id → master_id → [卷, 段]），前端對齊優先查地圖定錨，
+// 地圖未涵蓋句才走啟發式引文比對（科判式註疏不逐字引經，啟發式先天不足，
+// 智顗《菩薩戒義疏》殺戒句誤配流通段即其例）。
+function lookupAlignMapEntry(alignMap, sentenceId, masterId) {
+  const entry = alignMap?.map?.[sentenceId]?.[masterId];
+  if (!Array.isArray(entry) || entry.length !== 2) return null;
+  const juan = Number(entry[0]);
+  const para = Number(entry[1]);
+  if (!Number.isInteger(juan) || !Number.isInteger(para) || juan < 1 || para < 1) return null;
+  return [juan, para];
+}
+
+async function ensureAlignMap(sutraId) {
+  if (!sutraId) return null;
+  if (state.alignMapSutraId === sutraId) return state.alignMap;
+  if (state.alignMapAttempted && state.alignMapSutraId === sutraId) return null;
+  state.alignMapSutraId = sutraId;
+  state.alignMapAttempted = true;
+  state.alignMap = null;
+  try {
+    const res = await fetch(`./data/align_maps/${encodeURIComponent(sutraId)}.json?v=${encodeURIComponent(APP_VERSION)}`, { cache: "no-cache" });
+    if (res.ok) {
+      const data = await res.json();
+      if (data && data.map && typeof data.map === "object") state.alignMap = data;
+    }
+  } catch (_) {
+    state.alignMap = null; // 無地圖的經走啟發式 fallback
+  }
+  return state.alignMap;
+}
+
 async function alignCommentaryToSentence(sentenceId, opts = {}) {
   // Ver2.10：快照有效期間對齊只認快照句——選取若已漂移（版面位移 mouseenter），
   // 回復快照句為選取並以之對齊，杜絕「點殺戒句→切智顗→誤對齊結罪句流通段」的時序競態。
@@ -8823,6 +8858,43 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
 
   const targetSent = findSentenceText(sentenceId);
   if (!targetSent) return;
+
+  // Ver2.11：地圖優先——命中即定錨該段（卷次不同先切卷，載入後由其對齊再命中地圖）；
+  // 手動切卷保留期間尊重手動卷次（地圖卷≠現卷時不強制切回，落回啟發式）。
+  const _mapMasterMeta = state.commFull.master;
+  if (_mapMasterMeta?.master_id) {
+    const _alignMap = await ensureAlignMap(state.currentSutraId);
+    if (state.activeSentenceId !== sentenceId && !commAlignSnapshotActive()) return;
+    const _mapEntry = lookupAlignMapEntry(_alignMap, sentenceId, _mapMasterMeta.master_id);
+    if (_mapEntry) {
+      const [_mapJuan, _mapPara] = _mapEntry;
+      const _curJuan = Number(state.commFull.juan) || 1;
+      const _hold = isCommJuanManualHoldActive(state.commJuanManualHold, _mapMasterMeta.master_id, sentenceId, Number(state.currentFascicle) || 1);
+      if (_mapJuan !== _curJuan && !_hold && opts.allowCrossJuan !== false) {
+        // 防遞迴：同一句＋註疏＋目標卷只切一次；切卷未達（卷次缺號取近卷）則落回啟發式
+        const _attemptKey = `${sentenceId}|${_mapMasterMeta.master_id}|${_mapJuan}`;
+        if (state._mapJuanAttempted !== _attemptKey) {
+          state._mapJuanAttempted = _attemptKey;
+          await loadCommentaryFulltext(_mapMasterMeta.master_id, _mapJuan);
+          return;
+        }
+      }
+      if (_mapJuan === _curJuan) {
+        const _idx = _mapPara - 1;
+        if (_idx >= 0 && _idx < state.commFull.paragraphs.length) {
+          const _hitIn = findBestCommentaryMatch(targetSent, 0, [state.commFull.paragraphs[_idx]]);
+          state.commCursorIdx = _idx;
+          state.commAlignedIdx = _idx;
+          state.commMatchedPhrase = _hitIn ? _hitIn.phrase : null;
+          highlightAndScrollCommentary(_idx, state.commMatchedPhrase);
+          els.commAlignBadge.textContent = `對齊第 ${_mapPara} 段（依譯文註疏參照）`;
+          els.commAlignBadge.className = "align-badge match";
+          lockCommSelection(900);
+          return;
+        }
+      }
+    }
+  }
 
   const hit = findBestCommentaryMatch(targetSent, state.commCursorIdx);
 
