@@ -1,6 +1,6 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.11";
+const APP_VERSION = "Ver2.12";
 // Ver1.81：統一實心 SVG 圖示（深棕 #5d3c1a；容器米白 #fdf6e3），與 index.html 同一套路徑
 const UICO = {
   // Ver2.07：設定圖示齒輪改法輪（八輻線條，與頂欄其他圖示同尺寸同線寬）
@@ -8670,7 +8670,7 @@ function findBestCommentaryMatch(textOrTexts, startCursorIdx = 0, parasOverride 
     }
   }
 
-  return { idx: bestIdx, phrase: paraHits[bestIdx].longest, len: best.cov, len3: best.cov3, hasStart: best.hasStart, paragraph: paras[bestIdx] };
+  return { idx: bestIdx, phrase: paraHits[bestIdx].longest, len: best.cov, len3: best.cov3, hasStart: best.hasStart, hasStartStrong: best.hasStartStrong, paragraph: paras[bestIdx] };
 }
 
 function buildSilentCommentaryRefForSentences(sentenceTexts, cursorHint = null) {
@@ -8809,11 +8809,34 @@ function alignStaticChapterCommentary(sentenceId) {
 // 智顗《菩薩戒義疏》殺戒句誤配流通段即其例）。
 function lookupAlignMapEntry(alignMap, sentenceId, masterId) {
   const entry = alignMap?.map?.[sentenceId]?.[masterId];
-  if (!Array.isArray(entry) || entry.length !== 2) return null;
+  // Ver2.12：條目可為 [卷, 段]（Ver2.11 citations 版）或 [卷, 段, tier]（離線對齊版）
+  if (!Array.isArray(entry) || (entry.length !== 2 && entry.length !== 3)) return null;
   const juan = Number(entry[0]);
   const para = Number(entry[1]);
   if (!Number.isInteger(juan) || !Number.isInteger(para) || juan < 1 || para < 1) return null;
   return [juan, para];
+}
+
+// Ver2.12：離線對齊地圖條目的信心層級（A 錨點/B 窗選段/C 插值）；
+// Ver2.11 citations 地圖無 tier，回 null（全條目視同定錨，不啟用混合落點）。
+function lookupAlignMapTier(alignMap, sentenceId, masterId) {
+  const entry = alignMap?.map?.[sentenceId]?.[masterId];
+  if (!Array.isArray(entry) || entry.length !== 3) return null;
+  return entry[2] === "A" || entry[2] === "B" || entry[2] === "C" ? entry[2] : null;
+}
+
+// Ver2.12 混合落點的經牒命中判定：落點段含經句 ≥12 字連續逐字引文
+//（經牒段必逐字牒經；通用開頭短引如「爾時佛告」不足 12 字，不誤觸——
+// 法華 275 句判讀實測：≥12 字門檻下混合落點誤配率不劣於純地圖）。
+function hasVerbatimQuote12(sentenceText, paraText) {
+  const s = normalizeCommMatchText(sentenceText || "");
+  const p = normalizeCommMatchText(paraText || "");
+  if (!s || !p) return false;
+  if (s.length < 12) return p.includes(s);
+  for (let i = 0; i + 12 <= s.length; i++) {
+    if (p.includes(s.slice(i, i + 12))) return true;
+  }
+  return false;
 }
 
 async function ensureAlignMap(sutraId) {
@@ -8882,15 +8905,28 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
       if (_mapJuan === _curJuan) {
         const _idx = _mapPara - 1;
         if (_idx >= 0 && _idx < state.commFull.paragraphs.length) {
-          const _hitIn = findBestCommentaryMatch(targetSent, 0, [state.commFull.paragraphs[_idx]]);
-          state.commCursorIdx = _idx;
-          state.commAlignedIdx = _idx;
-          state.commMatchedPhrase = _hitIn ? _hitIn.phrase : null;
-          highlightAndScrollCommentary(_idx, state.commMatchedPhrase);
-          els.commAlignBadge.textContent = `對齊第 ${_mapPara} 段（依譯文註疏參照）`;
-          els.commAlignBadge.className = "align-badge match";
-          lockCommSelection(900);
-          return;
+          // Ver2.12 混合落點：地圖條目為 C 層（插值推估）且啟發式命中強錨定
+          // 或落點段含 ≥12 字逐字引文（經牒命中）時，改採啟發式落點（落回下方流程）；
+          // A/B 層與無 tier 的 Ver2.11 地圖恆採地圖定錨（法華 275 句判讀門檻判定）。
+          let _hybridToHeuristic = false;
+          if (lookupAlignMapTier(_alignMap, sentenceId, _mapMasterMeta.master_id) === "C") {
+            const _hHit = findBestCommentaryMatch(targetSent, state.commCursorIdx);
+            if (_hHit && (_hHit.hasStartStrong || hasVerbatimQuote12(targetSent, _hHit.paragraph?.text))) {
+              _hybridToHeuristic = true;
+            }
+          }
+          if (!_hybridToHeuristic) {
+            const _hitIn = findBestCommentaryMatch(targetSent, 0, [state.commFull.paragraphs[_idx]]);
+            state.commCursorIdx = _idx;
+            state.commAlignedIdx = _idx;
+            state.commMatchedPhrase = _hitIn ? _hitIn.phrase : null;
+            highlightAndScrollCommentary(_idx, state.commMatchedPhrase);
+            const _mapSourceLabel = typeof _alignMap?.source_label === "string" && _alignMap.source_label ? _alignMap.source_label : null;
+            els.commAlignBadge.textContent = _mapSourceLabel ? `對齊第 ${_mapPara} 段（依${_mapSourceLabel}）` : `對齊第 ${_mapPara} 段（依譯文註疏參照）`;
+            els.commAlignBadge.className = "align-badge match";
+            lockCommSelection(900);
+            return;
+          }
         }
       }
     }
