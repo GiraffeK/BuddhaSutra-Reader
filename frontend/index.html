@@ -9,13 +9,13 @@
   <meta name="apple-mobile-web-app-title" content="大藏經閱讀" />
   <link rel="manifest" href="./manifest.json" />
   <title>大正新脩大藏經｜AI 白話翻譯與古大德註疏系統</title>
-  <link rel="stylesheet" href="./styles.css?v=Ver2.04" />
+  <link rel="stylesheet" href="./styles.css?v=Ver2.05" />
   <script>
     // Ver2.02 修復（2026-12-17）：版本自檢防混合版本供檔。推送後 Pages 傳播期間，
     // 瀏覽器快取可能拿到舊 index/app.js 而資料檔已更新（徽章舊版、首頁卡缺漏、譯文未載入）。
     // 以 no-cache 讀 builtin_stats 的 site_version 與本頁版本比對，不一致則帶破快取參數重載一次。
     (function () {
-      var PAGE_VERSION = "Ver2.04";
+      var PAGE_VERSION = "Ver2.05";
       try {
         fetch("./data/builtin_stats.json", { cache: "no-cache" })
           .then(function (r) { return r.ok ? r.json() : null; })
@@ -37,15 +37,15 @@
   <!-- 頂部導覽列 -->
   <header class="topbar">
     <div class="topbar-left">
-      <button id="mobileMenuBtn" type="button" class="mobile-only-btn mobile-menu-btn" aria-label="開啟大藏經目錄"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="2.6" rx="1.3"/><rect x="3" y="10.7" width="18" height="2.6" rx="1.3"/><rect x="3" y="16.4" width="18" height="2.6" rx="1.3"/></svg></button>
+      <!-- Ver2.05：Home 移至頂欄最左（原 ☰ 目錄鈕移除——手機目錄由底部「目錄」分頁承接、桌面由常駐側欄與首頁「開啟完整目錄」承接） -->
+      <button id="homeNavBtn" type="button" class="home-nav-btn header-icon-btn" aria-label="回首頁" title="回首頁">
+        <svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10.5 12 4l10 6.5H2zm2 2h16v6.5H4zm-2 8h20v2H2zm5-6v4h2v-4zm8 0v4h2v-4z"/></svg>
+      </button>
       <span class="brand-icon">🪷</span>
       <span class="brand-title">大正新脩大藏經・AI 翻譯與古大德註疏</span>
       <span id="mobileBrandSutraTitle" class="mobile-brand-sutra">大正新脩大藏經</span>
       <button id="mobileSearchTriggerBtn" type="button" class="mobile-only-btn mobile-search-trigger-btn" aria-label="搜尋本卷內文" title="搜尋本卷經文"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.2 15.2 21 21l-1.4 1.4-5.8-5.8zM10 6h1v3h-1zm0 6h1v3h-1zm-4-2h3v1H6zm6 0h3v1h-3z"/></svg></button>
       <nav class="topbar-nav-actions" aria-label="主要導覽">
-        <button id="homeNavBtn" type="button" class="home-nav-btn header-icon-btn" aria-label="回首頁" title="回首頁">
-          <svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10.5 12 4l10 6.5H2zm2 2h16v6.5H4zm-2 8h20v2H2zm5-6v4h2v-4zm8 0v4h2v-4z"/></svg>
-        </button>
         <button id="shareSiteBtn" type="button" class="home-nav-btn header-icon-btn share-nav-btn" aria-label="分享這個讀經網站" title="分享這個讀經網站">
           <svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.7 6.8-4.1 1 1.7-6.8 4.1zm1 1 6.8 4.1-1 1.7-6.8-4.1z"/></svg>
         </button>
@@ -93,7 +93,7 @@
       <!-- Ver1.80：設定鈕移至頂欄右群；Ver1.82 徽章再移至最右，⚙ 退一位 -->
       <button id="mobileSettingsBtn" type="button" class="mobile-only-btn mobile-settings-btn" aria-label="AI 引擎與本機設定" title="切換 AI 引擎、管理 API 金鑰與知識庫"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.7 2.6h2.6l.5 3.1c.6.2 1.1.5 1.6.8l2.9-1.2 1.8 1.8-1.2 2.9c.3.5.6 1 .8 1.6l3.1.5v2.6l-3.1.5c-.2.6-.5 1.1-.8 1.6l1.2 2.9-1.8 1.8-2.9-1.2c-.5.3-1 .6-1.6.8l-.5 3.1h-2.6l-.5-3.1c-.6-.2-1.1-.5-1.6-.8l-2.9 1.2-1.8-1.8 1.2-2.9c-.3-.5-.6-1-.8-1.6l-3.1-.5v-2.6l3.1-.5c.2-.6.5-1.1.8-1.6L3.9 7.1l1.8-1.8 2.9 1.2c.5-.3 1-.6 1.6-.8l.5-3.1zM12 8.5A3.5 3.5 0 1 0 12 15.5 3.5 3.5 0 0 0 12 8.5z"/></svg></button>
       <!-- Ver1.82：版本徽章移至頂欄最右（⚙ 退一位；使用者 2026-12-16 指定） -->
-      <span id="topbarVersionBadge" class="topbar-version-badge" title="目前版本">Ver2.04</span>
+      <span id="topbarVersionBadge" class="topbar-version-badge" title="目前版本">Ver2.05</span>
     </div>
   </header>
 
@@ -353,7 +353,7 @@
   <div id="byokModal" class="modal-backdrop" style="display:none;">
     <div class="modal-card">
       <div class="modal-header">
-        <h3><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.7 2.6h2.6l.5 3.1c.6.2 1.1.5 1.6.8l2.9-1.2 1.8 1.8-1.2 2.9c.3.5.6 1 .8 1.6l3.1.5v2.6l-3.1.5c-.2.6-.5 1.1-.8 1.6l1.2 2.9-1.8 1.8-2.9-1.2c-.5.3-1 .6-1.6.8l-.5 3.1h-2.6l-.5-3.1c-.6-.2-1.1-.5-1.6-.8l-2.9 1.2-1.8-1.8 1.2-2.9c-.3-.5-.6-1-.8-1.6l-3.1-.5v-2.6l3.1-.5c.2-.6.5-1.1.8-1.6L3.9 7.1l1.8-1.8 2.9 1.2c.5-.3 1-.6 1.6-.8l.5-3.1zM12 8.5A3.5 3.5 0 1 0 12 15.5 3.5 3.5 0 0 0 12 8.5z"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.04</span></h3>
+        <h3><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.7 2.6h2.6l.5 3.1c.6.2 1.1.5 1.6.8l2.9-1.2 1.8 1.8-1.2 2.9c.3.5.6 1 .8 1.6l3.1.5v2.6l-3.1.5c-.2.6-.5 1.1-.8 1.6l1.2 2.9-1.8 1.8-2.9-1.2c-.5.3-1 .6-1.6.8l-.5 3.1h-2.6l-.5-3.1c-.6-.2-1.1-.5-1.6-.8l-2.9 1.2-1.8-1.8 1.2-2.9c-.3-.5-.6-1-.8-1.6l-3.1-.5v-2.6l3.1-.5c.2-.6.5-1.1.8-1.6L3.9 7.1l1.8-1.8 2.9 1.2c.5-.3 1-.6 1.6-.8l.5-3.1zM12 8.5A3.5 3.5 0 1 0 12 15.5 3.5 3.5 0 0 0 12 8.5z"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.05</span></h3>
         <button id="closeByokModalBtn" class="modal-close-btn" aria-label="關閉"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
       </div>
       <div class="settings-main-tabs" role="tablist" aria-label="設定分類">
@@ -555,7 +555,7 @@
         <div id="settingsPaneHelp" data-settings-pane="help" style="display:none;">
           <div id="settingsHelpMount">
           <div id="helpContentShared">
-          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.04）</h4>
+          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.05）</h4>
           <p class="modal-desc" style="font-size:12.5px; margin-bottom:10px;">
             點選下列各節標題即可展開／收合詳細步驟；本說明書亦已備妥 Word 完整版（<code>docs/大正新脩大藏經AI閱讀系統_使用說明書.docx</code>）。
           </p>
@@ -899,6 +899,6 @@
        首頁時 appShell display:none 連提示一併消失，首頁分享複製成功卻看不見提示） -->
   <div id="cbetaToast" class="cbeta-toast" style="display:none;" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=Ver2.04"></script>
+  <script src="./app.js?v=Ver2.05"></script>
 </body>
 </html>
