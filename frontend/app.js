@@ -1,6 +1,6 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.03";
+const APP_VERSION = "Ver2.04";
 // Ver1.81：統一實心 SVG 圖示（深棕 #5d3c1a；容器米白 #fdf6e3），與 index.html 同一套路徑
 const UICO = {
   gear: '<svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.7 2.6h2.6l.5 3.1c.6.2 1.1.5 1.6.8l2.9-1.2 1.8 1.8-1.2 2.9c.3.5.6 1 .8 1.6l3.1.5v2.6l-3.1.5c-.2.6-.5 1.1-.8 1.6l1.2 2.9-1.8 1.8-2.9-1.2c-.5.3-1 .6-1.6.8l-.5 3.1h-2.6l-.5-3.1c-.6-.2-1.1-.5-1.6-.8l-2.9 1.2-1.8-1.8 1.2-2.9c-.3-.5-.6-1-.8-1.6l-3.1-.5v-2.6l3.1-.5c.2-.6.5-1.1.8-1.6L3.9 7.1l1.8-1.8 2.9 1.2c.5-.3 1-.6 1.6-.8l.5-3.1zM12 8.5A3.5 3.5 0 1 0 12 15.5 3.5 3.5 0 0 0 12 8.5z"/></svg>',
@@ -11979,33 +11979,105 @@ function openFullCatalogFromHome() {
 }
 
 // ---------- 讀經畫面首次引導 ----------
+// Ver2.04：手機版引導指向修復——文案依版面分流（手機譯文在下方「AI 翻譯」分頁、
+// 註疏在「註疏」分頁，非桌面右側面板）；第 2 步手機先切到譯文分頁再高亮譯文區
+// （原目標在經文分頁下被 display:none，高亮不可見）；第 4 步先確保示範句已選中
+// 使「從此句朗讀」按鈕出現，並把引導卡抬高避開底部快捷列（原卡片蓋住按鈕）。
+function guideTargetVisible(el) {
+  if (!el || !el.getBoundingClientRect) return false;
+  const r = el.getBoundingClientRect();
+  if (!(r.width > 0 && r.height > 0)) return false;
+  const cs = window.getComputedStyle ? window.getComputedStyle(el) : null;
+  return !cs || (cs.display !== "none" && cs.visibility !== "hidden");
+}
+
+function guideFixedBarKind(el) {
+  let n = el;
+  while (n && n.nodeType === 1) {
+    if (n.id === "mobileSentenceBar") return "bar";
+    if (n.classList && n.classList.contains("mobile-bottom-nav")) return "nav";
+    n = n.parentElement;
+  }
+  return "";
+}
+
+// 引導進行中確保有一句已選中，讓譯文區有內容、「從此句朗讀」按鈕出現。
+// 直接設定選取狀態（不走 handleSentenceClick，避免觸發譯經/金鑰導引打斷引導）。
+function guideEnsureDemoSentence() {
+  if (state.lockedSentenceId || state.activeSentenceId) return;
+  const el = document.querySelector(".sentence[data-sentence-id]");
+  const sid = el && el.dataset ? el.dataset.sentenceId : null;
+  if (!sid) return;
+  state.lockedSentenceId = sid;
+  state.activeSentenceId = sid;
+  mobileUiState.sentenceBarDismissedId = null;
+  syncSentenceHighlight();
+  renderAnalysisPanel();
+  alignCommentaryToSentence(sid);
+  updateMobileSentenceBar();
+}
+
 const READER_GUIDE_STEPS = [
   {
     title: "第 1 步：點一句經文",
     body: "經文每一句都可以點。試著點亮起來的這一句，右側就會出現譯文。",
-    target: () =>
-      (state.activeSentenceId &&
-        document.querySelector(`.sentence[data-sentence-id="${CSS.escape(state.activeSentenceId)}"]`)) ||
-      document.querySelector(".sentence"),
+    bodyMobile: "經文每一句都可以點。試著點亮起來的這一句，下方「AI 翻譯」就會出現譯文。",
+    target: () => {
+      const active =
+        state.activeSentenceId &&
+        document.querySelector(`.sentence[data-sentence-id="${CSS.escape(state.activeSentenceId)}"]`);
+      if (active && guideTargetVisible(active)) return active;
+      const sentences = document.querySelectorAll(".sentence");
+      for (let i = 0; i < sentences.length; i += 1) {
+        if (guideTargetVisible(sentences[i])) return sentences[i];
+      }
+      return active || document.querySelector(".sentence");
+    },
   },
   {
     title: "第 2 步：看譯文",
     body: "譯文區在這裡：白話直譯、白話口語化新譯、法義解析、名相註解，往下滑慢慢看。點一下譯文區或按「下一步」繼續。",
-    target: () => els.analysisPanel?.querySelector(".section-block") || els.analysisPanel,
+    bodyMobile:
+      "譯文在下方「AI 翻譯」分頁：白話直譯、白話口語化新譯、法義解析、名相註解。已幫你切到譯文分頁，往下滑慢慢看。點一下譯文區或按「下一步」繼續。",
+    onEnter: () => {
+      guideEnsureDemoSentence();
+      if (isMobileViewport()) setMobileTab("ai");
+    },
+    target: () => {
+      const panelTarget =
+        (els.analysisPanel && els.analysisPanel.querySelector(".section-block")) || els.analysisPanel;
+      if (guideTargetVisible(panelTarget)) return panelTarget;
+      if (isMobileViewport()) return document.querySelector('[data-mobile-tab="ai"]');
+      return panelTarget;
+    },
   },
   {
     title: "第 3 步：看古大德註疏",
     body: "下方註疏已自動對齊你選的這一句。點註疏的大師名，可以換其他古大德的註疏來看。",
+    bodyMobile:
+      "點下方「註疏」分頁，古大德註疏已自動對齊你選的這一句；點註疏的大師名，可以換其他古大德的註疏來看。",
+    onEnter: () => {
+      guideEnsureDemoSentence();
+    },
     target: () =>
       isMobileViewport() ? document.querySelector('[data-mobile-tab="comm"]') : els.masterPickerBtn,
   },
   {
     title: "第 4 步：聽朗讀",
     body: "點「從此句朗讀」或「朗讀」，從你選的句子開始唸，不用從頭聽。引導到此完成，之後點右上角法輪說明選單可重看。",
+    bodyMobile:
+      "點下方快捷列的「從此句朗讀」，從你選的句子開始唸，不用從頭聽。引導到此完成，之後點右上角法輪說明選單可重看。",
+    onEnter: () => {
+      guideEnsureDemoSentence();
+      if (isMobileViewport()) {
+        setMobileTab("sutra");
+        updateMobileSentenceBar();
+      }
+    },
     target: () => {
       if (isMobileViewport()) {
-        const bar = homeEl("mobileSentenceBar");
-        if (bar && bar.style.display !== "none" && homeEl("mobileReadFromBtn")) return homeEl("mobileReadFromBtn");
+        const bar = els.mobileSentenceBar;
+        if (bar && bar.style.display !== "none" && els.mobileReadFromBtn) return els.mobileReadFromBtn;
         return els.ttsPlayBtn;
       }
       if (els.readFromSentenceBtn && els.readFromSentenceBtn.style.display !== "none") return els.readFromSentenceBtn;
@@ -12026,7 +12098,10 @@ function hideReaderGuide() {
   guideState.active = false;
   clearGuideSpots();
   const card = homeEl("readerGuide");
-  if (card) card.style.display = "none";
+  if (card) {
+    card.style.display = "none";
+    card.style.bottom = "";
+  }
 }
 
 function finishReaderGuide(markDone) {
@@ -12044,7 +12119,8 @@ function renderReaderGuideStep() {
   if (!step || !card) return;
   card.style.display = "block";
   homeEl("readerGuideTitle").textContent = step.title;
-  homeEl("readerGuideBody").textContent = step.body;
+  homeEl("readerGuideBody").textContent =
+    isMobileViewport() && step.bodyMobile ? step.bodyMobile : step.body;
   const dots = homeEl("readerGuideDots");
   dots.innerHTML = "";
   READER_GUIDE_STEPS.forEach((_, i) => {
@@ -12052,10 +12128,20 @@ function renderReaderGuideStep() {
     if (i === guideState.step) s.className = "on";
     dots.appendChild(s);
   });
+  if (typeof step.onEnter === "function") step.onEnter();
   const target = step.target();
+  card.style.bottom = "";
   if (target) {
     target.classList.add("guide-spot");
-    target.scrollIntoView({ behavior: "smooth", block: "center" });
+    const fixedKind = guideFixedBarKind(target);
+    if (fixedKind === "bar") {
+      // 目標在底部快捷列內：把引導卡抬到快捷列上方，避免卡片蓋住被指向的按鈕
+      const barRect = els.mobileSentenceBar.getBoundingClientRect();
+      card.style.bottom = Math.max(72, Math.round(window.innerHeight - barRect.top + 10)) + "px";
+    }
+    if (!fixedKind) {
+      target.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
   }
 }
 

@@ -4016,13 +4016,22 @@ mark.comm-hit {
   margin-left: 6px;
 }
 .guide-spot {
-  outline: 2px solid var(--accent);
+  outline: 3px solid var(--accent);
   outline-offset: 2px;
+  box-shadow: 0 0 0 5px rgba(140, 90, 43, 0.35);
   animation: guidePulse 1.2s infinite;
 }
+/* Ver2.04：手機底部導覽/快捷列按鈕被引導指向時加底色，確保高亮一眼可見 */
+.mobile-nav-btn.guide-spot {
+  background: #f3e8cf;
+  color: var(--accent-dark);
+}
+.mobile-quick-btn.guide-spot {
+  outline-color: var(--accent-dark);
+}
 @keyframes guidePulse {
-  0%, 100% { outline-color: var(--accent); }
-  50% { outline-color: #d9a05b; }
+  0%, 100% { outline-color: var(--accent); box-shadow: 0 0 0 5px rgba(140, 90, 43, 0.35); }
+  50% { outline-color: #d9a05b; box-shadow: 0 0 0 7px rgba(217, 160, 91, 0.3); }
 }
 @media (max-width: 768px) {
   .reader-guide { bottom: 72px; }
