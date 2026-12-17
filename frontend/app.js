@@ -1,6 +1,6 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.09";
+const APP_VERSION = "Ver2.10";
 // Ver1.81：統一實心 SVG 圖示（深棕 #5d3c1a；容器米白 #fdf6e3），與 index.html 同一套路徑
 const UICO = {
   // Ver2.07：設定圖示齒輪改法輪（八輻線條，與頂欄其他圖示同尺寸同線寬）
@@ -6272,6 +6272,10 @@ function toggleMasterPopup() {
   if (isOpen) {
     closeMasterPopup();
   } else {
+    // Ver2.10：快照提前至選單開啟動作開始瞬間（display 變更前）——選單開啟造成的版面位移
+    // 會在同一幀觸發 mouseenter 捲動同步，若先改 display 再鎖定，選取可能已被換成鄰句
+    // （Ver2.09 實測：殺戒句開啟選單當下跳變為結罪句、對齊誤配流通段，具時序不確定性）。
+    snapshotCommAlignTarget();
     els.masterPopupMenu.style.display = "flex";
     els.masterPickerBtn.classList.add("open");
     lockCommSelection(900); // Ver2.09：選單開啟期間鎖定選取（isCommSelectionLocked 亦查選單開啟狀態）
@@ -8266,7 +8270,9 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
   // 載入/對齊捲動期間 hover 捲動同步不得改選取；完成後續鎖 900ms 等捲動穩定。
   state.commSwitching = true;
   lockCommSelection(900);
-  const alignTargetId = state.lockedSentenceId || state.activeSentenceId;
+  // Ver2.10：切換開始即快照（選單開啟時已快照者沿用，不被期間漂移覆寫）
+  if (!commAlignSnapshotActive()) snapshotCommAlignTarget();
+  const alignTargetId = state.commAlignSnapshotId || state.lockedSentenceId || state.activeSentenceId;
   try {
   // Ver2.08：手動切卷登記保留（同註疏＋同經句＋同經文卷期間不自動跟隨切卷）；切換註疏（無 explicitJuan）清除保留
   if (opts.manualJuan) {
@@ -8412,10 +8418,11 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
   renderCommJuanControls();
   renderCommFullBody();
 
-  // Ver2.09：對齊目標以載入開始快照為準；若期間選取被捲動同步改動且鎖定句仍為快照句，回復選取再對齊
-  if (alignTargetId && state.lockedSentenceId === alignTargetId && state.activeSentenceId !== alignTargetId) {
+  // Ver2.10：對齊目標只認快照句；期間選取若被捲動同步改動，一律回復快照句再對齊
+  if (alignTargetId && state.activeSentenceId !== alignTargetId) {
     state.activeSentenceId = alignTargetId;
     syncSentenceHighlight();
+    renderAnalysisPanel();
   }
   const alignId = alignTargetId || state.activeSentenceId;
   if (alignId) {
@@ -8566,17 +8573,26 @@ function findBestCommentaryMatch(textOrTexts, startCursorIdx = 0, parasOverride 
 
   // 每段預算命中詞組與其覆蓋的經文位置集合（cov4 為主分數，cov3 供同分時決勝）
   // Ver2.09 短引誤配防護：句首 4 字多為通用開頭（如「是菩薩應」），僅命中句首不足以錨定——
-  // 須有上下文佐證（同段覆蓋 ≥6 字，或句首後續 3–4 字亦命中）才算強句首錨定並享視窗優先權，
-  // 避免通用開頭誤配遠處流通段（如「是菩薩應學三千威儀」搶走殺戒結罪句落點）。
+  // 須有上下文佐證才算強句首錨定並享視窗優先權，避免通用開頭誤配遠處流通段。
+  // Ver2.10 再加強（Ver2.09 實測結罪句仍誤配第 71 段）：強錨定須「同段連續命中」驗證——
+  // 句首後續字元須在同段與句首連續出現（clean 前 6/8 字子字串命中）或同段有 ≥8 字長引文命中；
+  // 分散覆蓋湊數（覆蓋 ≥6 但非連續）不再算強。通用開頭（是菩薩應/若佛子等）門檻更高：
+  // 須前 8 字連續命中，或覆蓋 ≥10 且有 ≥6 字長引文，否則不得單獨錨定。
   const startNext3 = clean.slice(4, 7);
   const startNext4 = clean.slice(4, 8);
+  const contig6 = clean.slice(0, 6);
+  const contig8 = clean.slice(0, 8);
+  const GENERIC_OPENINGS = ["是菩薩應", "若佛子", "諸佛子", "善男子", "善女人", "是菩薩", "爾時世尊", "爾時佛", "如是我聞", "佛告", "世尊"];
+  const genericOpening = GENERIC_OPENINGS.some((g) => clean.startsWith(g));
   const paraHits = normParas.map((text) => {
     const covered = new Set();
     const covered3 = new Set();
     let longest = null;
+    let longestLen = 0;
     for (const ph of phrases) {
       if (!text.includes(ph)) continue;
       if (ph.length >= 4 && !longest) longest = ph;
+      if (ph.length > longestLen) longestLen = ph.length;
       let at = clean.indexOf(ph);
       while (at !== -1) {
         for (let k = at; k < at + ph.length; k++) {
@@ -8587,10 +8603,18 @@ function findBestCommentaryMatch(textOrTexts, startCursorIdx = 0, parasOverride 
       }
     }
     const hasStart = startPhrase.length === 4 && text.includes(startPhrase);
-    const startStrong = hasStart && (covered.size >= 6 ||
-      (startNext3.length === 3 && text.includes(startNext3)) ||
-      (startNext4.length === 4 && text.includes(startNext4)));
-    return { covered, covered3, longest, hasStart, startStrong };
+    const contigHit8 = contig8.length === 8 && text.includes(contig8);
+    const contigHit6 = contig6.length === 6 && text.includes(contig6);
+    let startStrong = false;
+    if (hasStart) {
+      if (genericOpening) {
+        startStrong = contigHit8 || (covered.size >= 10 && longestLen >= 6);
+      } else {
+        startStrong = contigHit8 || (contigHit6 && covered.size >= 8) || longestLen >= 8 ||
+          (covered.size >= 8 && ((startNext3.length === 3 && text.includes(startNext3)) || (startNext4.length === 4 && text.includes(startNext4))));
+      }
+    }
+    return { covered, covered3, longest, longestLen, hasStart, startStrong };
   });
 
   const WIN = 5;
@@ -8613,6 +8637,9 @@ function findBestCommentaryMatch(textOrTexts, startCursorIdx = 0, parasOverride 
     const dist = i >= cursor ? i - cursor : cursor - i + paras.length;
     const cand = { winIdx: i, cov, cov3: union3.size, hasStart, hasStartStrong, dist };
     if (!best) { best = cand; continue; }
+    // Ver2.10：強錨定視窗絕對優先於弱句首視窗（弱句首視窗覆蓋再高也不得搶走強錨定落點，
+    // 如流通段以分散覆蓋湊滿 ≥8 搶走殺戒結罪句——Ver2.09 實測誤配第 71 段根因）
+    if (cand.hasStartStrong !== best.hasStartStrong) { if (cand.hasStartStrong) best = cand; continue; }
     if (cand.hasStart !== best.hasStart) { if (cand.hasStart) best = cand; continue; }
     if (cand.cov > best.cov || (cand.cov === best.cov && (cand.cov3 > best.cov3 || (cand.cov3 === best.cov3 && cand.dist < best.dist)))) best = cand;
   }
@@ -8774,6 +8801,16 @@ function alignStaticChapterCommentary(sentenceId) {
 }
 
 async function alignCommentaryToSentence(sentenceId, opts = {}) {
+  // Ver2.10：快照有效期間對齊只認快照句——選取若已漂移（版面位移 mouseenter），
+  // 回復快照句為選取並以之對齊，杜絕「點殺戒句→切智顗→誤對齊結罪句流通段」的時序競態。
+  if (commAlignSnapshotActive() && state.commAlignSnapshotId && sentenceId !== state.commAlignSnapshotId) {
+    sentenceId = state.commAlignSnapshotId;
+  }
+  if (commAlignSnapshotActive() && state.commAlignSnapshotId && state.activeSentenceId !== state.commAlignSnapshotId) {
+    state.activeSentenceId = state.commAlignSnapshotId;
+    syncSentenceHighlight();
+    renderAnalysisPanel();
+  }
   // Ver1.92 品級預設：句落入覆寫段（如普門品段）且未手動選過註疏時，先改選該段預設註疏
   // （普門品段→《會義》），新註疏載入完成會自行對齊本句，不再以舊註疏落點。
   if (await applyChapterCommentaryDefault(sentenceId)) return;
@@ -9014,11 +9051,13 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
     highlightAndScrollCommentary(hit.idx, hit.phrase);
     els.commAlignBadge.textContent = `對齊第 ${hit.idx + 1} 段（引「${hit.phrase}」）`;
     els.commAlignBadge.className = "align-badge match";
+    lockCommSelection(900); // Ver2.10：對齊捲動穩定前快照續效，捲動同步不得改選取
     return;
   }
 
   els.commAlignBadge.textContent = `保持第 ${state.commCursorIdx + 1} 段（未明引經文）`;
   els.commAlignBadge.className = "align-badge hold";
+  lockCommSelection(900); // Ver2.10：同上
 }
 
 function highlightAndScrollCommentary(paraIdx, matchedPhrase = null) {
@@ -9127,9 +9166,26 @@ function syncSentenceHighlight() {
 function lockCommSelection(ms = 900) {
   state.commSelectLockUntil = Date.now() + ms;
 }
+// Ver2.10：對齊目標快照——開啟選單/切換註疏動作開始瞬間快照當前句（鎖定句優先），
+// 選單開啟與切換全程禁用 hover/捲動同步改選取，對齊只認快照句；
+// 使用者親手點句（handleSentenceClick）才解除快照。快照於選單關閉、切換完成且鎖定期滿後自動失效。
+function snapshotCommAlignTarget() {
+  const id = state.lockedSentenceId || state.activeSentenceId;
+  if (id) state.commAlignSnapshotId = id;
+  lockCommSelection(900);
+}
+function commAlignSnapshotActive() {
+  if (!state.commAlignSnapshotId) return false;
+  if (state.commSwitching) return true;
+  if (els.masterPopupMenu && els.masterPopupMenu.style.display !== "none") return true;
+  if (state.commSelectLockUntil && Date.now() < state.commSelectLockUntil) return true;
+  state.commAlignSnapshotId = null; // 選單已關、切換完成、鎖定期滿 → 快照失效
+  return false;
+}
 function isCommSelectionLocked() {
   if (state.commSwitching) return true;
   if (els.masterPopupMenu && els.masterPopupMenu.style.display !== "none") return true;
+  if (commAlignSnapshotActive()) return true;
   return Boolean(state.commSelectLockUntil && Date.now() < state.commSelectLockUntil);
 }
 
@@ -9150,6 +9206,9 @@ function handleSentenceHover(sentenceId) {
 }
 
 function handleSentenceClick(sentenceId) {
+  // Ver2.10：使用者親手點句即解除對齊快照（新選取為準），快照只擋捲動同步漂移、不擋真人點選
+  state.commAlignSnapshotId = null;
+  state.commSelectLockUntil = 0;
   // Ver1.95：使用者已親手點句，取消跳轉待校正，不再把畫面搶回原目標句
   if (pendingSentencePositionId && pendingSentencePositionId !== sentenceId) cancelSentencePositioning();
   const isUntranslated = !state.bundle?.translations?.[sentenceId];
@@ -11746,6 +11805,8 @@ async function loadPrayerBg() {
             for (let i = 0; i < bin.length; i += 1) bytes[i] = bin.charCodeAt(i);
             src = URL.createObjectURL(new Blob([bytes], { type: "image/jpeg" }));
           } catch (e) { /* Blob 不可用時用 data URI */ }
+          // Ver2.10：載入成功寫入 localStorage 佛像快取，下次進站首幀直接呈現（head script 同步讀取）
+          try { localStorage.setItem("buddhasutra_prayer_bg_v1", `data:image/jpeg;base64,${b64.replace(/\s+/g, "")}`); } catch (e) {}
           if (await waitImg(src)) { markReady(); return; }
         }
       }
@@ -11814,7 +11875,10 @@ function openPrayer(gateMode = false) {
   const skipBtn = homeEl("prayerSkipBtn");
   if (skipBtn) {
     skipBtn.style.display = gateMode ? "" : "none";
-    skipBtn.textContent = prayerState.resumeLanding ? "直接續讀 →" : "直接讀經 →";
+    // Ver2.10：文案由 html.prayer-has-resume 雙標籤定版（head script 首幀已定），init 後以實際續讀落點校正類別，不重寫 textContent（避免首幀變字）
+    try {
+      document.documentElement.classList.toggle("prayer-has-resume", Boolean(prayerState.resumeLanding));
+    } catch (e) { /* 忽略 */ }
   }
   const skipForeverBtn = homeEl("prayerSkipForeverBtn");
   if (skipForeverBtn) skipForeverBtn.style.display = gateMode ? "" : "none";

@@ -4198,8 +4198,8 @@ mark.comm-hit {
   object-fit: contain;
   object-position: center top;
   opacity: 0;
-  -webkit-transition: opacity 2.4s ease;
-  transition: opacity 2.4s ease;
+  -webkit-transition: opacity 0.15s ease;
+  transition: opacity 0.15s ease; /* Ver2.10：佛像首幀呈現，淡入僅短過渡 */
 }
 .prayer-mask {
   position: absolute;
