@@ -144,8 +144,10 @@ body {
   text-overflow: ellipsis;
 }
 
-/* Ver2.06：頂欄圖示統一線條風格（同尺寸同線寬） */
-.uico-stroke {
+/* Ver2.08：頂欄圖示線條風格修復——原 .uico-stroke（特異度 0,1,0）排在 .uico{fill:currentColor} 之前，
+   同特異度後者勝出，fill:none 被覆寫，？/法輪圓形路徑被填成實心圓點（iPhone 實測）。
+   改雙類別特異度（0,2,0）確保線條設定勝出；SVG 本體另加 fill/stroke 屬性雙保險。 */
+.uico.uico-stroke {
   fill: none;
   stroke: currentColor;
   stroke-width: 2;

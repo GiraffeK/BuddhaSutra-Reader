@@ -1,10 +1,10 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.07";
+const APP_VERSION = "Ver2.08";
 // Ver1.81：統一實心 SVG 圖示（深棕 #5d3c1a；容器米白 #fdf6e3），與 index.html 同一套路徑
 const UICO = {
   // Ver2.07：設定圖示齒輪改法輪（八輻線條，與頂欄其他圖示同尺寸同線寬）
-  wheel: '<svg class="uico uico-stroke" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>',
+  wheel: '<svg class="uico uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>',
   speaker: '<svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4.5v-15L8 9H4zm12.5-.8a4.6 4.6 0 0 1 0 7.6l-1.3-1.5a2.8 2.8 0 0 0 0-4.6l1.3-1.5zm2.5-2.7a8.4 8.4 0 0 1 0 13l-1.3-1.5a6.6 6.6 0 0 0 0-10L19 5.5z"/></svg>',
   play: '<svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
   pause: '<svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>',
@@ -5353,6 +5353,8 @@ async function init() {
   prayerState.resumeLanding = resumed;
   if (!prayerSkipEntry()) {
     openPrayer(true);
+  } else {
+    dismissPrayerPrerender();
   }
 }
 
@@ -8079,7 +8081,10 @@ function resolveClientCommentaryJuan(masterMeta, sutraFascicle, sutraTotal, comm
   if (masterMeta && masterMeta.static) return 1; // 純靜態大師（如弘一《十輪經大旨》）只有卷一
   const mid = masterMeta?.master_id || "";
   const mapped = commIndex?.default_juan_map?.[mid]?.[String(sutraFascicle)];
-  if (mapped) return mapped;
+  // Ver2.08：註疏卷次跟隨經文卷次——default_juan_map 的「1」多為起始卷標記（如梵網智顗/法藏 {'2':1}），
+  // 經文已在卷下（fascicle>1）時若照表停在註疏卷 1，戒本釋在後卷將永遠對不到（智顗實測）。
+  // 故 mapped>1 或經文卷 1 時照表；其餘改依卷次比例跟隨（卷數相同則同卷、不同則比例定位）。
+  if (mapped && (mapped > 1 || Number(sutraFascicle) <= 1)) return mapped;
 
   const totalComm = Number(masterMeta?.total_juans) || 1;
   // 單卷經（如圓覺經）：註疏先從第 1 卷載入，後段句子由跨卷對齊自動切卷
@@ -8095,6 +8100,16 @@ function resolveClientCommentaryJuan(masterMeta, sutraFascicle, sutraTotal, comm
   }
   const ratio = (sutraFascicle - 0.5) / Math.max(1, sutraTotal);
   return Math.max(1, Math.min(totalComm, Math.round(ratio * totalComm + 0.5)));
+}
+
+// Ver2.08：手動切註疏卷的保留判定——手動切卷後以手動為準，至下次換經句/換經文卷/換註疏為止
+function isCommJuanManualHoldActive(hold, masterId, sentenceId, fascicle) {
+  return Boolean(
+    hold &&
+    hold.masterId === masterId &&
+    hold.sentenceId === sentenceId &&
+    Number(hold.fascicle) === Number(fascicle)
+  );
 }
 
 const _githubXmlDocCache = new Map();
@@ -8242,6 +8257,12 @@ async function fetchCommentaryFromGitHubClient(masterMeta, targetJuan) {
 }
 
 async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) {
+  // Ver2.08：手動切卷登記保留（同註疏＋同經句＋同經文卷期間不自動跟隨切卷）；切換註疏（無 explicitJuan）清除保留
+  if (opts.manualJuan) {
+    state.commJuanManualHold = { masterId, sentenceId: state.activeSentenceId, fascicle: state.currentFascicle };
+  } else if (explicitJuan === null) {
+    state.commJuanManualHold = null;
+  }
   const masterMeta = (state.bundle?.masters || []).find((m) => m.master_id === masterId);
   els.commMasterTitle.textContent = masterMeta
     ? `${masterMeta.dynasty}・${masterMeta.name.split("（")[0]} ${masterMeta.work_title}`
@@ -8743,12 +8764,21 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
   const approxTotal = state.commFull.paragraphs.length * totalJuans;
   const curGlobalApprox = hit ? (curJuan - 1) * state.commFull.paragraphs.length + hit.idx : 0;
   const curDevApprox = hit ? Math.abs(curGlobalApprox - ratio * approxTotal) : Infinity;
+  // Ver2.08：註疏卷次跟隨當前經文卷次——跟隨卷與現卷不同時降低跨卷觸發門檻，
+  // 避免本卷弱命中（通用詞組 len 8–11、位置偏差未過舊門檻）擋住切卷（智顗義疏停卷 1 實測根因）；
+  // 手動切卷保留期間（同註疏＋同經句＋同經文卷）不自動跟隨，換句/換卷/換註疏即解除。
+  const followJuan = resolveClientCommentaryJuan(masterMeta, fascicle, sutraTotal, _commIndexCache);
+  const followMismatch = totalJuans > 1 && followJuan !== curJuan;
+  const holdActive = isCommJuanManualHoldActive(state.commJuanManualHold, masterMeta?.master_id, sentenceId, fascicle);
+  if (state.commJuanManualHold && !holdActive) state.commJuanManualHold = null;
   const wantCross =
     opts.allowCrossJuan !== false &&
+    !holdActive &&
     masterMeta &&
     (masterMeta.primary_work || masterMeta.cbeta_id) &&
     totalJuans > 1 &&
-    (!hit || hit.len < 8 || curDevApprox > approxTotal * 0.2 || (hit.len < 12 && curDevApprox > approxTotal * 0.1));
+    (!hit || hit.len < 8 || curDevApprox > approxTotal * 0.2 || (hit.len < 12 && curDevApprox > approxTotal * 0.1) ||
+      (followMismatch && (!hit || hit.len < 12 || curDevApprox > approxTotal * 0.05)));
 
   // 跨卷搜尋進行中點了新句：登記待對齊並等搜尋結束補跑，先不以本卷弱命中落點
   // （Ver1.61 實測：百門句首次點選短暫落疏卷23、再點才切卷30，即此競態）
@@ -8917,7 +8947,9 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
           bestOther.hit.len >= hit.len + (hit.len < 8 ? 2 : 3) ||
           (bestOther.hit.len === hit.len && bestOther.hit.len3 >= hit.len3 + 2) ||
           (bestOther.hit.len > hit.len && bestOther.dev < curDev - totalParas * 0.1) ||
-          (bestOther.hit.len === hit.len && bestOther.dev < curDev - totalParas * 0.1))
+          (bestOther.hit.len === hit.len && bestOther.dev < curDev - totalParas * 0.1) ||
+          // Ver2.08：跟隨卷命中不弱於本卷（len 差 ≤2）且位置偏差更小 → 切到跟隨卷（卷次跟隨經文卷次）
+          (bestOther.juan === followJuan && hit && bestOther.hit.len >= hit.len - 2 && bestOther.dev < curDev))
       ) {
         await loadCommentaryFulltext(masterMeta.master_id, bestOther.juan);
         return;
@@ -11622,9 +11654,15 @@ async function loadPrayerBg() {
   for (let attempt = 1; attempt <= 3; attempt += 1) {
     try {
       const bust = attempt > 1 ? `&r=${attempt}` : "";
-      const res = await fetch(`./assets/buddha-prayer.b64.txt?v=${encodeURIComponent(APP_VERSION)}${bust}`, { cache: "no-cache" });
-      if (res.ok) {
-        const b64 = (await res.text()).trim();
+      // Ver2.08：首輪先接續 index.html 預渲染期已啟動的佛像抓取（__prayerBgTextPromise），佛像更快就緒、接手無空窗
+      let preText = "";
+      if (attempt === 1 && typeof window !== "undefined" && window.__prayerBgTextPromise) {
+        try { preText = await window.__prayerBgTextPromise; } catch (e) { preText = ""; }
+        window.__prayerBgTextPromise = null;
+      }
+      const res = preText ? null : await fetch(`./assets/buddha-prayer.b64.txt?v=${encodeURIComponent(APP_VERSION)}${bust}`, { cache: "no-cache" });
+      if (preText || (res && res.ok)) {
+        const b64 = (preText || (await res.text())).trim();
         if (b64) {
           let src = `data:image/jpeg;base64,${b64}`;
           try {
@@ -11660,10 +11698,23 @@ function renderPrayerIdle() {
   prayerState.busy = false;
 }
 
+// Ver2.08：移除 index.html 祈請預渲染層（正式祈請畫面接手或略過偏好直入時）；同時解除 watchdog 兜底
+function dismissPrayerPrerender() {
+  try {
+    if (typeof window !== "undefined" && window.__prayerPrerenderWatchdog) {
+      clearTimeout(window.__prayerPrerenderWatchdog);
+      window.__prayerPrerenderWatchdog = null;
+    }
+    const el = document.getElementById("prayerPrerender");
+    if (el && el.parentNode) el.parentNode.removeChild(el);
+  } catch (e) { /* 忽略 */ }
+}
+
 function openPrayer(gateMode = false) {
   const view = homeEl("prayerView");
   if (!view) return;
   view.style.display = "block";
+  dismissPrayerPrerender();
   prayerState.open = true;
   prayerState.gateMode = gateMode;
   // Ver1.88：以今日受持句播種「上一支」，重進祈請頁第一抽不重複剛受持的那一句
