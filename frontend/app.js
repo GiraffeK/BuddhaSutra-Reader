@@ -1,9 +1,10 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.05";
+const APP_VERSION = "Ver2.06";
 // Ver1.81：統一實心 SVG 圖示（深棕 #5d3c1a；容器米白 #fdf6e3），與 index.html 同一套路徑
 const UICO = {
-  gear: '<svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.7 2.6h2.6l.5 3.1c.6.2 1.1.5 1.6.8l2.9-1.2 1.8 1.8-1.2 2.9c.3.5.6 1 .8 1.6l3.1.5v2.6l-3.1.5c-.2.6-.5 1.1-.8 1.6l1.2 2.9-1.8 1.8-2.9-1.2c-.5.3-1 .6-1.6.8l-.5 3.1h-2.6l-.5-3.1c-.6-.2-1.1-.5-1.6-.8l-2.9 1.2-1.8-1.8 1.2-2.9c-.3-.5-.6-1-.8-1.6l-3.1-.5v-2.6l3.1-.5c.2-.6.5-1.1.8-1.6L3.9 7.1l1.8-1.8 2.9 1.2c.5-.3 1-.6 1.6-.8l.5-3.1zM12 8.5A3.5 3.5 0 1 0 12 15.5 3.5 3.5 0 0 0 12 8.5z"/></svg>',
+  // Ver2.06：設定圖示齒輪改法輪（八輻線條，與頂欄其他圖示同尺寸同線寬）
+  wheel: '<svg class="uico uico-stroke" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>',
   speaker: '<svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4.5v-15L8 9H4zm12.5-.8a4.6 4.6 0 0 1 0 7.6l-1.3-1.5a2.8 2.8 0 0 0 0-4.6l1.3-1.5zm2.5-2.7a8.4 8.4 0 0 1 0 13l-1.3-1.5a6.6 6.6 0 0 0 0-10L19 5.5z"/></svg>',
   play: '<svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
   pause: '<svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>',
@@ -5347,8 +5348,9 @@ async function init() {
   }
   // Ver1.86：一次性清除舊版受持收藏記錄（受持不再記錄；清除後不再寫入，gate 日期標記保留運作）
   try { localStorage.removeItem("buddhasutra_prayer_kept"); } catch (e) { /* 忽略 */ }
-  // Ver1.83：每天第一次開站先顯示祈請頁（今日已受持/直接進入者不再攔截，續讀邏輯不變）
-  if (!prayerGateDoneToday()) {
+  // Ver2.06：每次進入網站一律先顯示祈請頁（不分新手老手、今天第幾次；站內回首頁不重觸發——僅 init 載入時）；使用者選「以後略過此畫面」者依偏好直入
+  prayerState.resumeLanding = resumed;
+  if (!prayerSkipEntry()) {
     openPrayer(true);
   }
 }
@@ -5540,12 +5542,23 @@ function hideNvidiaStatus() {
   if (els.nvidiaStatusMsg) els.nvidiaStatusMsg.style.display = "none";
 }
 
+// Ver2.06：經名下小字顯示版號與卷次（讀經畫面「Ver2.06 · 卷第 N/M」，首頁僅版號；隨卷切換更新）
+function updateTopbarVersionSub() {
+  const sub = document.getElementById("topbarVersionSub");
+  if (!sub) return;
+  if (homeState.currentView === "reader" && state.bundle) {
+    const total = state.bundle.fascicle_count || 1;
+    sub.textContent = `${APP_VERSION} · 卷第 ${state.currentFascicle || 1}/${total}`;
+  } else {
+    sub.textContent = APP_VERSION;
+  }
+}
+
 function initByokModal() {
   const verBadge = document.getElementById("appVersionBadge");
   if (verBadge) verBadge.textContent = APP_VERSION;
-  // Ver1.76：頂欄版本徽章與設定徽章同一來源（APP_VERSION），首頁頂欄也看得到版本
-  const topVerBadge = document.getElementById("topbarVersionBadge");
-  if (topVerBadge) topVerBadge.textContent = APP_VERSION;
+  // Ver2.06：頂欄版號小字與設定徽章同一來源（APP_VERSION），首頁頂欄也看得到版本
+  updateTopbarVersionSub();
   syncTranslateGroupModeSelectors();
   els.translateGroupModeSelect?.addEventListener("change", () => {
     setTranslateGroupMode(els.translateGroupModeSelect.value);
@@ -6358,12 +6371,12 @@ function updateLlmBadge() {
       .pop();
     const configured = Boolean(state.nvidiaApiKey) || (state.isBackendAvailable && state.llmStatus?.nvidia?.configured);
     if (configured) {
-      els.llmStatusBadge.innerHTML = UICO.gear + "設定";
+      els.llmStatusBadge.innerHTML = UICO.wheel + "設定";
       els.llmStatusBadge.className = "status-pill status-ok status-btn";
       els.llmStatusBadge.title = `NVIDIA NIM 就緒（${shortNvModel}），點擊管理 API 金鑰、切換模型與知識庫`;
       syncMobileSettings(true, els.llmStatusBadge.title);
     } else {
-      els.llmStatusBadge.innerHTML = UICO.gear + "設定";
+      els.llmStatusBadge.innerHTML = UICO.wheel + "設定";
       els.llmStatusBadge.className = "status-pill status-warn status-btn";
       els.llmStatusBadge.title = "尚未設定 NVIDIA API Key，點擊開啟設定";
       syncMobileSettings(false, els.llmStatusBadge.title);
@@ -6373,19 +6386,19 @@ function updateLlmBadge() {
 
   if (!state.isBackendAvailable) {
     if (p === "ollama") {
-      els.llmStatusBadge.innerHTML = UICO.gear + "設定";
+      els.llmStatusBadge.innerHTML = UICO.wheel + "設定";
       els.llmStatusBadge.className = "status-pill status-warn status-btn";
       els.llmStatusBadge.title = "雲端純前端模式無法連線本機 Ollama，點擊可設定 Gemini 或 NVIDIA 金鑰";
       syncMobileSettings(false, els.llmStatusBadge.title);
       return;
     }
     if (state.userApiKey) {
-      els.llmStatusBadge.innerHTML = UICO.gear + "設定";
+      els.llmStatusBadge.innerHTML = UICO.wheel + "設定";
       els.llmStatusBadge.className = "status-pill status-ok status-btn";
       els.llmStatusBadge.title = `Gemini 就緒（${state.userModel}・BYOK），點擊管理金鑰、切換模型或備份知識庫`;
       syncMobileSettings(true, els.llmStatusBadge.title);
     } else {
-      els.llmStatusBadge.innerHTML = UICO.gear + "設定";
+      els.llmStatusBadge.innerHTML = UICO.wheel + "設定";
       els.llmStatusBadge.className = "status-pill status-warn status-btn";
       els.llmStatusBadge.title = "尚未設定 Gemini API Key，點擊開啟設定";
       syncMobileSettings(false, els.llmStatusBadge.title);
@@ -6398,12 +6411,12 @@ function updateLlmBadge() {
     const configured = state.llmStatus.gemini.configured || Boolean(state.userApiKey);
     if (configured) {
       const m = state.userModel || state.llmStatus.gemini.model;
-      els.llmStatusBadge.innerHTML = UICO.gear + "設定";
+      els.llmStatusBadge.innerHTML = UICO.wheel + "設定";
       els.llmStatusBadge.className = "status-pill status-ok status-btn";
       els.llmStatusBadge.title = `Gemini 就緒（${m}），點擊管理 API Key、切換模型與備份知識庫`;
       syncMobileSettings(true, els.llmStatusBadge.title);
     } else {
-      els.llmStatusBadge.innerHTML = UICO.gear + "設定";
+      els.llmStatusBadge.innerHTML = UICO.wheel + "設定";
       els.llmStatusBadge.className = "status-pill status-warn status-btn";
       els.llmStatusBadge.title = "尚未設定 Gemini API Key，點擊開啟設定";
       syncMobileSettings(false, els.llmStatusBadge.title);
@@ -6411,12 +6424,12 @@ function updateLlmBadge() {
   } else {
     if (state.llmStatus.ollama.reachable) {
       const m = state.llmStatus.ollama.available_models[0] || state.llmStatus.ollama.default_model;
-      els.llmStatusBadge.innerHTML = UICO.gear + "設定";
+      els.llmStatusBadge.innerHTML = UICO.wheel + "設定";
       els.llmStatusBadge.className = "status-pill status-ok status-btn";
       els.llmStatusBadge.title = `Ollama 就緒（${m}），點擊管理 API 設定與本機知識庫`;
       syncMobileSettings(true, els.llmStatusBadge.title);
     } else {
-      els.llmStatusBadge.innerHTML = UICO.gear + "設定";
+      els.llmStatusBadge.innerHTML = UICO.wheel + "設定";
       els.llmStatusBadge.className = "status-pill status-warn status-btn";
       els.llmStatusBadge.title = "本機 Ollama 未啟動，點擊可改設定 Gemini / NVIDIA API Key";
       syncMobileSettings(false, els.llmStatusBadge.title);
@@ -7895,6 +7908,7 @@ function renderFascicleSwitcher() {
   }
   els.prevFascicleBtn.disabled = state.currentFascicle <= 1;
   els.nextFascicleBtn.disabled = state.currentFascicle >= total;
+  updateTopbarVersionSub();
 }
 
 function updateKbStats() {
@@ -11372,6 +11386,7 @@ function showHome() {
   if (shell) shell.style.display = "none";
   renderHome();
   if (home) home.scrollTop = 0;
+  updateTopbarVersionSub();
 }
 
 function showReader() {
@@ -11382,6 +11397,7 @@ function showReader() {
   if (home) home.style.display = "none";
   if (adv) adv.style.display = "none";
   if (shell) shell.style.display = "";
+  updateTopbarVersionSub();
 }
 
 function ensureReaderVisible() {
@@ -11447,7 +11463,7 @@ function fortuneSticks() {
 // Ver1.86 舊受持收藏於首次載入一次性清除（見 init），勿回寫清單式記錄
 const PRAYER_GATE_KEY = "buddhasutra_prayer_gate_date";
 const PRAYER_TODAY_KEPT_KEY = "buddhasutra_today_kept";
-// Ver1.83：祈請頁為開站第一頁——每天第一次開站先祈請，受持或「直接進入讀經」後標記今日完成
+// Ver2.06：祈請頁為每次入站第一頁（不分新手老手/今日次數）；gate 日期標記僅保留相容，不再攔截
 function prayerTodayKey() {
   const d = new Date();
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -11457,6 +11473,20 @@ function prayerGateDoneToday() {
 }
 function markPrayerGateDone() {
   safeLocalSet(PRAYER_GATE_KEY, prayerTodayKey());
+}
+// Ver2.06：入站祈請略過偏好（「以後略過此畫面」記住後進站直入；設定「關於」可重新開啟）
+const PRAYER_SKIP_ENTRY_KEY = "buddhasutra_prayer_skip_entry";
+function prayerSkipEntry() {
+  return safeLocalGet(PRAYER_SKIP_ENTRY_KEY) === "1";
+}
+function setPrayerSkipEntry(skip) {
+  if (skip) {
+    safeLocalSet(PRAYER_SKIP_ENTRY_KEY, "1");
+  } else {
+    try { localStorage.removeItem(PRAYER_SKIP_ENTRY_KEY); } catch (e) { /* 忽略 */ }
+  }
+  const t = homeEl("prayerEntryToggle");
+  if (t) t.checked = !skip;
 }
 function prayerTodayStick() {
   const sticks = fortuneSticks();
@@ -11509,6 +11539,7 @@ const prayerState = {
   particles: [],
   intensity: 1,
   gateMode: false,
+  resumeLanding: false,
 };
 // Ver1.83：三稱佛號節奏——首句 800ms、句距 1200ms、第三句停留 2000ms 再進開示（總長 5200ms）
 const PRAYER_CHANT_FIRST_MS = 800;
@@ -11635,11 +11666,16 @@ function openPrayer(gateMode = false) {
   // Ver1.88：以今日受持句播種「上一支」，重進祈請頁第一抽不重複剛受持的那一句
   const keptToday = readTodayKeptStick();
   if (keptToday && keptToday.stick_no != null) prayerState.lastStickNo = keptToday.stick_no;
-  // 開站第一頁模式：以「直接進入讀經 →」取代返回鈕（點擊標記今日完成，避免反覆攔截）
+  // Ver2.06：開站祈請模式以一鍵「直接讀經」取代返回鈕；有續讀落點（上次經/卷/句已載入）→「直接續讀」直達該經，不丟失落點；無落點→首頁
   const closeBtn = homeEl("prayerCloseBtn");
   if (closeBtn) closeBtn.style.display = gateMode ? "none" : "";
   const skipBtn = homeEl("prayerSkipBtn");
-  if (skipBtn) skipBtn.style.display = gateMode ? "" : "none";
+  if (skipBtn) {
+    skipBtn.style.display = gateMode ? "" : "none";
+    skipBtn.textContent = prayerState.resumeLanding ? "直接續讀 →" : "直接讀經 →";
+  }
+  const skipForeverBtn = homeEl("prayerSkipForeverBtn");
+  if (skipForeverBtn) skipForeverBtn.style.display = gateMode ? "" : "none";
   loadPrayerBg();
   renderPrayerIdle();
   startPrayerSmoke();
@@ -11649,7 +11685,8 @@ function finishPrayerGate() {
   markPrayerGateDone();
   prayerState.gateMode = false;
   closePrayer();
-  showHome();
+  // Ver2.06：一鍵直達——有續讀落點（讀經畫面已載入於祈請頁下）直接露出該經；無落點回首頁
+  if (!prayerState.resumeLanding) showHome();
 }
 
 function closePrayer() {
@@ -12077,9 +12114,9 @@ const READER_GUIDE_STEPS = [
   },
   {
     title: "第 4 步：聽朗讀",
-    body: "點「從此句朗讀」或「朗讀」，從你選的句子開始唸，不用從頭聽。引導到此完成，之後點右上角法輪說明選單可重看。",
+    body: "點「從此句朗讀」或「朗讀」，從你選的句子開始唸，不用從頭聽。引導到此完成，之後點右上角說明選單可重看。",
     bodyMobile:
-      "點下方快捷列的「從此句朗讀」，從你選的句子開始唸，不用從頭聽。引導到此完成，之後點右上角法輪說明選單可重看。",
+      "點下方快捷列的「從此句朗讀」，從你選的句子開始唸，不用從頭聽。引導到此完成，之後點右上角說明選單可重看。",
     onEnter: () => {
       guideEnsureDemoSentence();
       if (isMobileViewport()) {
@@ -12162,7 +12199,7 @@ function advanceReaderGuide() {
   guideState.step += 1;
   if (guideState.step >= READER_GUIDE_STEPS.length) {
     finishReaderGuide(true);
-    showCbetaToast("✅ 引導完成！之後點任何一句都能看譯文與註疏；想重看引導點右上角法輪說明選單。", 5);
+    showCbetaToast("✅ 引導完成！之後點任何一句都能看譯文與註疏；想重看引導點右上角說明選單。", 5);
     return;
   }
   renderReaderGuideStep();
@@ -12686,6 +12723,15 @@ function initHomeUi() {
     showHome();
   });
   homeEl("prayerSkipBtn")?.addEventListener("click", () => finishPrayerGate());
+  homeEl("prayerSkipForeverBtn")?.addEventListener("click", () => {
+    setPrayerSkipEntry(true);
+    finishPrayerGate();
+  });
+  const prayerEntryToggle = homeEl("prayerEntryToggle");
+  if (prayerEntryToggle) {
+    prayerEntryToggle.checked = !prayerSkipEntry();
+    prayerEntryToggle.addEventListener("change", () => setPrayerSkipEntry(!prayerEntryToggle.checked));
+  }
   homeEl("homeResumeBtn")?.addEventListener("click", () => {
     const rec = readLastRead();
     if (rec) openSutraFromHome(rec.sutra_id, rec.fascicle, rec.sentence_id);
