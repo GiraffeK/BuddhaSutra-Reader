@@ -4188,24 +4188,7 @@ mark.comm-hit {
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
 }
-/* Ver1.83：佛像載入/解碼完成前微光佔位（圓光漸暈），就緒後淡出，避免純黑畫面 */
-.prayer-view::before {
-  content: "";
-  position: absolute;
-  top: 6%;
-  left: 50%;
-  width: 240px;
-  height: 240px;
-  margin-left: -120px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(232,201,138,0.5), rgba(232,201,138,0.12) 55%, rgba(232,201,138,0) 72%);
-  -webkit-animation: prayerHalo 2.6s ease forwards;
-  animation: prayerHalo 2.6s ease forwards;
-  pointer-events: none;
-}
-.prayer-view.prayer-bg-ready::before {
-  display: none;
-}
+/* Ver2.09：佛像載入前僅深色底（.prayer-view background），就緒後佛像淡入；移除圓光骨架佔位（使用者 2026-12-17「不必有這一頁」） */
 .prayer-bg {
   position: absolute;
   top: 0;
@@ -4214,7 +4197,7 @@ mark.comm-hit {
   height: 100%;
   object-fit: contain;
   object-position: center top;
-  opacity: 0.92;
+  opacity: 0;
   -webkit-transition: opacity 2.4s ease;
   transition: opacity 2.4s ease;
 }

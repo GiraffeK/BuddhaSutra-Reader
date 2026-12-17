@@ -1,6 +1,6 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.08";
+const APP_VERSION = "Ver2.09";
 // Ver1.81：統一實心 SVG 圖示（深棕 #5d3c1a；容器米白 #fdf6e3），與 index.html 同一套路徑
 const UICO = {
   // Ver2.07：設定圖示齒輪改法輪（八輻線條，與頂欄其他圖示同尺寸同線寬）
@@ -5351,10 +5351,13 @@ async function init() {
   try { localStorage.removeItem("buddhasutra_prayer_kept"); } catch (e) { /* 忽略 */ }
   // Ver2.07：每次進入網站一律先顯示祈請頁（不分新手老手、今天第幾次；站內回首頁不重觸發——僅 init 載入時）；使用者選「以後略過此畫面」者依偏好直入
   prayerState.resumeLanding = resumed;
-  if (!prayerSkipEntry()) {
+  // Ver2.09：正式祈請畫面即首屏（index.html body 首元素）；init 接管——未略過且未在 init 前點出口者正式開啟（接線/儀軌），其餘隱藏首屏祈請畫面直入
+  if (!prayerSkipEntry() && !(typeof window !== "undefined" && window.__prayerEntryDismissed)) {
     openPrayer(true);
   } else {
-    dismissPrayerPrerender();
+    dismissPrayerEntryScreen();
+    // Ver2.09：init 前已點「直接續讀／直接讀經」出口者，進首頁（續讀卡接續落點）；略過偏好直入者維持續讀落點畫面
+    if (typeof window !== "undefined" && window.__prayerEntryDismissed) showHome();
   }
 }
 
@@ -6271,12 +6274,14 @@ function toggleMasterPopup() {
   } else {
     els.masterPopupMenu.style.display = "flex";
     els.masterPickerBtn.classList.add("open");
+    lockCommSelection(900); // Ver2.09：選單開啟期間鎖定選取（isCommSelectionLocked 亦查選單開啟狀態）
   }
 }
 
 function closeMasterPopup() {
   els.masterPopupMenu.style.display = "none";
   els.masterPickerBtn.classList.remove("open");
+  lockCommSelection(600); // Ver2.09：關閉後短暫續鎖，等版面/捲動穩定再開放 hover 選句
 }
 
 async function loadLlmStatus() {
@@ -8257,6 +8262,12 @@ async function fetchCommentaryFromGitHubClient(masterMeta, targetJuan) {
 }
 
 async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) {
+  // Ver2.09：切換註疏期間鎖定選取句——以載入開始時的鎖定句（或當前句）為對齊目標快照，
+  // 載入/對齊捲動期間 hover 捲動同步不得改選取；完成後續鎖 900ms 等捲動穩定。
+  state.commSwitching = true;
+  lockCommSelection(900);
+  const alignTargetId = state.lockedSentenceId || state.activeSentenceId;
+  try {
   // Ver2.08：手動切卷登記保留（同註疏＋同經句＋同經文卷期間不自動跟隨切卷）；切換註疏（無 explicitJuan）清除保留
   if (opts.manualJuan) {
     state.commJuanManualHold = { masterId, sentenceId: state.activeSentenceId, fascicle: state.currentFascicle };
@@ -8401,12 +8412,22 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
   renderCommJuanControls();
   renderCommFullBody();
 
-  if (state.activeSentenceId) {
+  // Ver2.09：對齊目標以載入開始快照為準；若期間選取被捲動同步改動且鎖定句仍為快照句，回復選取再對齊
+  if (alignTargetId && state.lockedSentenceId === alignTargetId && state.activeSentenceId !== alignTargetId) {
+    state.activeSentenceId = alignTargetId;
+    syncSentenceHighlight();
+  }
+  const alignId = alignTargetId || state.activeSentenceId;
+  if (alignId) {
     // 使用者手動切卷時不自動跨卷跳回，尊重其瀏覽位置
-    alignCommentaryToSentence(state.activeSentenceId, { allowCrossJuan: !opts.manualJuan });
+    alignCommentaryToSentence(alignId, { allowCrossJuan: !opts.manualJuan });
   } else {
     els.commAlignBadge.textContent = `已載入第 ${data.juan} 卷（共 ${data.paragraphs?.length || 0} 段）`;
     els.commAlignBadge.className = "align-badge";
+  }
+  } finally {
+    state.commSwitching = false;
+    lockCommSelection(900); // Ver2.09：對齊捲動穩定前續鎖，捲動同步不得改選取
   }
 }
 
@@ -8544,6 +8565,11 @@ function findBestCommentaryMatch(textOrTexts, startCursorIdx = 0, parasOverride 
   const phrases4 = phrases.filter((p) => p.length >= 4);
 
   // 每段預算命中詞組與其覆蓋的經文位置集合（cov4 為主分數，cov3 供同分時決勝）
+  // Ver2.09 短引誤配防護：句首 4 字多為通用開頭（如「是菩薩應」），僅命中句首不足以錨定——
+  // 須有上下文佐證（同段覆蓋 ≥6 字，或句首後續 3–4 字亦命中）才算強句首錨定並享視窗優先權，
+  // 避免通用開頭誤配遠處流通段（如「是菩薩應學三千威儀」搶走殺戒結罪句落點）。
+  const startNext3 = clean.slice(4, 7);
+  const startNext4 = clean.slice(4, 8);
   const paraHits = normParas.map((text) => {
     const covered = new Set();
     const covered3 = new Set();
@@ -8560,7 +8586,11 @@ function findBestCommentaryMatch(textOrTexts, startCursorIdx = 0, parasOverride 
         at = clean.indexOf(ph, at + 1);
       }
     }
-    return { covered, covered3, longest, hasStart: startPhrase.length === 4 && text.includes(startPhrase) };
+    const hasStart = startPhrase.length === 4 && text.includes(startPhrase);
+    const startStrong = hasStart && (covered.size >= 6 ||
+      (startNext3.length === 3 && text.includes(startNext3)) ||
+      (startNext4.length === 4 && text.includes(startNext4)));
+    return { covered, covered3, longest, hasStart, startStrong };
   });
 
   const WIN = 5;
@@ -8569,15 +8599,19 @@ function findBestCommentaryMatch(textOrTexts, startCursorIdx = 0, parasOverride 
     const union = new Set();
     const union3 = new Set();
     let hasStart = false;
+    let hasStartStrong = false;
     for (let j = i; j < Math.min(i + WIN, paras.length); j++) {
       paraHits[j].covered.forEach((k) => union.add(k));
       paraHits[j].covered3.forEach((k) => union3.add(k));
       if (paraHits[j].hasStart) hasStart = true;
+      if (paraHits[j].startStrong) hasStartStrong = true;
     }
     const cov = union.size;
     if (cov < 4) continue;
+    // Ver2.09：弱句首（僅通用開頭命中、無上下文佐證）且視窗覆蓋 <8 時不享優先權，改以覆蓋決勝
+    if (hasStart && !hasStartStrong && cov < 8) hasStart = false;
     const dist = i >= cursor ? i - cursor : cursor - i + paras.length;
-    const cand = { winIdx: i, cov, cov3: union3.size, hasStart, dist };
+    const cand = { winIdx: i, cov, cov3: union3.size, hasStart, hasStartStrong, dist };
     if (!best) { best = cand; continue; }
     if (cand.hasStart !== best.hasStart) { if (cand.hasStart) best = cand; continue; }
     if (cand.cov > best.cov || (cand.cov === best.cov && (cand.cov3 > best.cov3 || (cand.cov3 === best.cov3 && cand.dist < best.dist)))) best = cand;
@@ -8586,9 +8620,15 @@ function findBestCommentaryMatch(textOrTexts, startCursorIdx = 0, parasOverride 
 
   // 落點段：視窗內首個含句首詞組的段落；無句首命中時取單段覆蓋最高者
   let bestIdx = best.winIdx;
-  if (best.hasStart) {
-    // 含句首段落中取單段覆蓋最高者（Ver1.61）：同句首的前句引文段（如維摩
+  if (best.hasStartStrong) {
+    // 含強句首錨定段落中取單段覆蓋最高者（Ver1.61）：同句首的前句引文段（如維摩
     // 「隨其心淨則一切功德淨」#447）不得搶先於引本句全文的段落（#449）；同分取最早。
+    // Ver2.09：落點只認強錨定段，弱句首段（通用開頭）不得作落點。
+    let bc = -1;
+    for (let j = best.winIdx; j < Math.min(best.winIdx + WIN, paras.length); j++) {
+      if (paraHits[j].startStrong && paraHits[j].covered.size > bc) { bc = paraHits[j].covered.size; bestIdx = j; }
+    }
+  } else if (best.hasStart) {
     let bc = -1;
     for (let j = best.winIdx; j < Math.min(best.winIdx + WIN, paras.length); j++) {
       if (paraHits[j].hasStart && paraHits[j].covered.size > bc) { bc = paraHits[j].covered.size; bestIdx = j; }
@@ -9082,8 +9122,22 @@ function syncSentenceHighlight() {
 }
 
 // ---------- 游標連動與 Cache-First 翻譯 ----------
+// Ver2.09：註疏切換選取鎖定——開啟註疏選單/切換註疏載入與對齊捲動期間，
+ // 捲動同步（版面位移觸發的 mouseenter）不得改選取句，避免對齊目標被換成鄰句（如梵網殺戒句被換成結罪句）。
+function lockCommSelection(ms = 900) {
+  state.commSelectLockUntil = Date.now() + ms;
+}
+function isCommSelectionLocked() {
+  if (state.commSwitching) return true;
+  if (els.masterPopupMenu && els.masterPopupMenu.style.display !== "none") return true;
+  return Boolean(state.commSelectLockUntil && Date.now() < state.commSelectLockUntil);
+}
+
 function handleSentenceHover(sentenceId) {
   if (window.matchMedia && window.matchMedia("(pointer: coarse)").matches) {
+    return;
+  }
+  if (isCommSelectionLocked()) {
     return;
   }
   if (state.lockedSentenceId && state.lockedSentenceId !== sentenceId) {
@@ -11520,6 +11574,8 @@ function setPrayerSkipEntry(skip) {
   } else {
     try { localStorage.removeItem(PRAYER_SKIP_ENTRY_KEY); } catch (e) { /* 忽略 */ }
   }
+  // Ver2.09：同步 html 類別，首屏祈請畫面顯隱與偏好一致（openPrayer 以 inline display 顯示，不受類別阻擋）
+  try { document.documentElement.classList.toggle("prayer-entry-skip", !!skip); } catch (e) { /* 忽略 */ }
   const t = homeEl("prayerEntryToggle");
   if (t) t.checked = !skip;
 }
@@ -11637,6 +11693,7 @@ async function loadPrayerBg() {
     prayerState.bgLoaded = true;
     prayerState.bgLoading = false;
     if (view) view.classList.add("prayer-bg-ready");
+    img.style.opacity = "0.92"; // Ver2.09：佛像就緒淡入（首屏深色底，無骨架佔位）
   };
   const waitImg = (src) => new Promise((resolve) => {
     const done = (ok) => { img.onload = null; img.onerror = null; resolve(ok); };
@@ -11651,10 +11708,28 @@ async function loadPrayerBg() {
     img.onerror = () => done(false);
     img.src = src;
   });
+  // Ver2.09：首屏 inline script 已設佛像 src 時接續等待其載入，不重抓、不重設 src（避免閃爍）；載入失敗才進重試迴圈
+  if (typeof window !== "undefined" && window.__prayerBgInlineSet) {
+    if (img.complete && img.naturalWidth > 0) { markReady(); return; }
+    const inlineOk = await new Promise((resolve) => {
+      const done = (ok) => { img.onload = null; img.onerror = null; resolve(ok); };
+      img.onload = () => {
+        if (typeof img.decode === "function") {
+          img.decode().then(() => done(img.naturalWidth > 0), () => done(img.naturalWidth > 0));
+        } else {
+          done(img.naturalWidth > 0);
+        }
+      };
+      img.onerror = () => done(false);
+      if (img.complete) done(img.naturalWidth > 0);
+    });
+    if (inlineOk) { markReady(); return; }
+    window.__prayerBgInlineSet = false;
+  }
   for (let attempt = 1; attempt <= 3; attempt += 1) {
     try {
       const bust = attempt > 1 ? `&r=${attempt}` : "";
-      // Ver2.08：首輪先接續 index.html 預渲染期已啟動的佛像抓取（__prayerBgTextPromise），佛像更快就緒、接手無空窗
+      // Ver2.09：首輪先接續 index.html 首屏已啟動的佛像抓取（__prayerBgTextPromise），佛像更快就緒、接手無空窗
       let preText = "";
       if (attempt === 1 && typeof window !== "undefined" && window.__prayerBgTextPromise) {
         try { preText = await window.__prayerBgTextPromise; } catch (e) { preText = ""; }
@@ -11689,7 +11764,8 @@ function renderPrayerIdle() {
   const c = homeEl("prayerContent");
   if (c) c.innerHTML = prayerIdleHtml();
   const bg = homeEl("prayerBg");
-  if (bg) bg.style.opacity = "0.92";
+  // Ver2.09：佛像未就緒前維持透明（深色底），就緒後由 markReady/首屏 onload 淡入至 0.92
+  if (bg) bg.style.opacity = (prayerState.bgLoaded || (typeof window !== "undefined" && window.__prayerBgInlineReady)) ? "0.92" : "0";
   prayerState.intensity = 1;
   const go = homeEl("prayerGoBtn");
   if (go) { go.textContent = "合掌祈請"; go.disabled = false; }
@@ -11698,15 +11774,18 @@ function renderPrayerIdle() {
   prayerState.busy = false;
 }
 
-// Ver2.08：移除 index.html 祈請預渲染層（正式祈請畫面接手或略過偏好直入時）；同時解除 watchdog 兜底
-function dismissPrayerPrerender() {
+// Ver2.09：init 接管首屏正式祈請畫面——標記已接手並解除 watchdog；略過偏好/init 前已點出口者隱藏畫面直入（正式畫面本身不移除，站內再進祈請照常開啟）
+function dismissPrayerEntryScreen() {
   try {
-    if (typeof window !== "undefined" && window.__prayerPrerenderWatchdog) {
-      clearTimeout(window.__prayerPrerenderWatchdog);
-      window.__prayerPrerenderWatchdog = null;
+    if (typeof window !== "undefined") {
+      window.__prayerEntryTakenOver = true;
+      if (window.__prayerEntryWatchdog) {
+        clearTimeout(window.__prayerEntryWatchdog);
+        window.__prayerEntryWatchdog = null;
+      }
     }
-    const el = document.getElementById("prayerPrerender");
-    if (el && el.parentNode) el.parentNode.removeChild(el);
+    const view = homeEl("prayerView");
+    if (view && !prayerState.open) view.style.display = "none";
   } catch (e) { /* 忽略 */ }
 }
 
@@ -11714,7 +11793,16 @@ function openPrayer(gateMode = false) {
   const view = homeEl("prayerView");
   if (!view) return;
   view.style.display = "block";
-  dismissPrayerPrerender();
+  // Ver2.09：正式接管首屏祈請畫面（標記已接手、解除 watchdog）；畫面即首屏所見，無層間切換
+  try {
+    if (typeof window !== "undefined") {
+      window.__prayerEntryTakenOver = true;
+      if (window.__prayerEntryWatchdog) {
+        clearTimeout(window.__prayerEntryWatchdog);
+        window.__prayerEntryWatchdog = null;
+      }
+    }
+  } catch (e) { /* 忽略 */ }
   prayerState.open = true;
   prayerState.gateMode = gateMode;
   // Ver1.88：以今日受持句播種「上一支」，重進祈請頁第一抽不重複剛受持的那一句
@@ -11739,8 +11827,9 @@ function finishPrayerGate() {
   markPrayerGateDone();
   prayerState.gateMode = false;
   closePrayer();
-  // Ver2.07：一鍵直達——有續讀落點（讀經畫面已載入於祈請頁下）直接露出該經；無落點回首頁
-  if (!prayerState.resumeLanding) showHome();
+  // Ver2.09（使用者 2026-12-17 20:02 澄清）：「直接續讀／直接讀經」一律進首頁，
+  // 有續讀紀錄者由首頁續讀卡接續上次落點（不直達讀經畫面）。
+  showHome();
 }
 
 function closePrayer() {
