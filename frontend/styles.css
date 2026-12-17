@@ -186,15 +186,16 @@ body {
   display: none;
 }
 
+/* Ver2.05：？圓圈與其他頂欄圖示同規格（圖示 20px；≤480 圖示 18px，見窄版段） */
 .help-menu-trigger::before {
   content: "?";
   display: grid;
-  width: 19px;
-  height: 19px;
+  width: 20px;
+  height: 20px;
   place-items: center;
   border: 2px solid currentColor;
   border-radius: 50%;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
   line-height: 1;
 }
@@ -2517,8 +2518,7 @@ mark.comm-hit {
     gap: 6px;
   }
 
-  /* Ver1.81：手機頂欄圖示鈕統一 40×40 米白容器＋深棕實心 SVG */
-  .mobile-menu-btn,
+  /* Ver1.81：手機頂欄圖示鈕統一 40×40 米白容器＋深棕實心 SVG（Ver2.05 ☰ 目錄鈕移除） */
   .mobile-search-trigger-btn,
   .mobile-settings-btn {
     width: 40px;
@@ -2533,7 +2533,6 @@ mark.comm-hit {
     padding: 0;
   }
 
-  .mobile-menu-btn .uico,
   .mobile-search-trigger-btn .uico,
   .mobile-settings-btn .uico {
     width: 20px;
@@ -3726,14 +3725,15 @@ mark.comm-hit {
   .topbar-version-badge { font-size: 9.5px; padding: 1px 4px; }
   .ico-btn,
   .home-nav-btn,
-  .mobile-menu-btn,
+  .help-menu-trigger,
   .mobile-search-trigger-btn,
   .mobile-settings-btn { width: 34px; height: 34px; border-radius: 10px; }
   .ico-btn .uico,
   .home-nav-btn .uico,
-  .mobile-menu-btn .uico,
   .mobile-search-trigger-btn .uico,
   .mobile-settings-btn .uico { width: 18px; height: 18px; }
+  /* Ver2.05：？圓圈隨圖示縮至 18px，與其他圖示同尺寸（原漏縮、視覺偏大） */
+  .help-menu-trigger::before { width: 18px; height: 18px; font-size: 11px; }
   .topbar-right { gap: 3px; }
 }
 .share-nav-btn svg { display: block; margin: 0 auto; }

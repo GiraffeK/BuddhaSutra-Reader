@@ -1,6 +1,6 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.04";
+const APP_VERSION = "Ver2.05";
 // Ver1.81：統一實心 SVG 圖示（深棕 #5d3c1a；容器米白 #fdf6e3），與 index.html 同一套路徑
 const UICO = {
   gear: '<svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.7 2.6h2.6l.5 3.1c.6.2 1.1.5 1.6.8l2.9-1.2 1.8 1.8-1.2 2.9c.3.5.6 1 .8 1.6l3.1.5v2.6l-3.1.5c-.2.6-.5 1.1-.8 1.6l1.2 2.9-1.8 1.8-2.9-1.2c-.5.3-1 .6-1.6.8l-.5 3.1h-2.6l-.5-3.1c-.6-.2-1.1-.5-1.6-.8l-2.9 1.2-1.8-1.8 1.2-2.9c-.3-.5-.6-1-.8-1.6l-3.1-.5v-2.6l3.1-.5c.2-.6.5-1.1.8-1.6L3.9 7.1l1.8-1.8 2.9 1.2c.5-.3 1-.6 1.6-.8l.5-3.1zM12 8.5A3.5 3.5 0 1 0 12 15.5 3.5 3.5 0 0 0 12 8.5z"/></svg>',
@@ -171,8 +171,7 @@ const els = {
   translateGroupModeSelect: document.getElementById("translateGroupModeSelect"),
   translateGroupModeHint: document.getElementById("translateGroupModeHint"),
   batchModalGroupModeSelect: document.getElementById("batchModalGroupModeSelect"),
-  // 手機版 UI 元件
-  mobileMenuBtn: document.getElementById("mobileMenuBtn"),
+  // 手機版 UI 元件（Ver2.05：頂欄 ☰ 目錄鈕移除，目錄由底部「目錄」分頁開啟抽屜）
   mobileSidebarCloseBtn: document.getElementById("mobileSidebarCloseBtn"),
   mobileDrawerBackdrop: document.getElementById("mobileDrawerBackdrop"),
   mobileBottomNav: document.getElementById("mobileBottomNav"),
@@ -4747,7 +4746,7 @@ function isMobileViewport() {
 function toggleMobileDrawer(open) {
   const next = typeof open === "boolean" ? open : !document.body.classList.contains("mobile-drawer-open");
   // Ver1.75：抽屜（遮罩＋側欄）住在 #appShell 內，首頁/進階頁時 appShell 被 display:none，
-  // 連 position:fixed 的抽屜也一併消失（首頁點 ☰ 無反應的根因）。
+  // 連 position:fixed 的抽屜也一併消失（首頁開目錄抽屜無反應的根因）。
   // 開抽屜時若 appShell 被隱藏，先把抽屜節點搬到 body 讓它浮在首頁之上；
   // 關閉後（等滑出動畫結束）再搬回 appShell 原位，桌面版面不受影響。
   if (next) {
@@ -4846,7 +4845,6 @@ function updateMobileSentenceBar() {
 }
 
 function initMobileUi() {
-  els.mobileMenuBtn?.addEventListener("click", () => toggleMobileDrawer(true));
   els.mobileNavMenuBtn?.addEventListener("click", () => toggleMobileDrawer(true));
   els.mobileSidebarCloseBtn?.addEventListener("click", () => toggleMobileDrawer(false));
   els.mobileDrawerBackdrop?.addEventListener("click", () => toggleMobileDrawer(false));
@@ -11983,6 +11981,8 @@ function openFullCatalogFromHome() {
 // 註疏在「註疏」分頁，非桌面右側面板）；第 2 步手機先切到譯文分頁再高亮譯文區
 // （原目標在經文分頁下被 display:none，高亮不可見）；第 4 步先確保示範句已選中
 // 使「從此句朗讀」按鈕出現，並把引導卡抬高避開底部快捷列（原卡片蓋住按鈕）。
+// Ver2.05：第 3 步比照第 2 步——手機先切到註疏分頁再高亮註疏區對齊段落
+// （原只高亮「註疏」分頁鈕、未跳出註疏畫面，使用者實測回報）。
 function guideTargetVisible(el) {
   if (!el || !el.getBoundingClientRect) return false;
   const r = el.getBoundingClientRect();
@@ -12053,14 +12053,27 @@ const READER_GUIDE_STEPS = [
   },
   {
     title: "第 3 步：看古大德註疏",
-    body: "下方註疏已自動對齊你選的這一句。點註疏的大師名，可以換其他古大德的註疏來看。",
+    body: "下方註疏區已自動對齊你選的這一句。點註疏區上方的大師名，可以換其他古大德的註疏來看。點一下註疏區或按「下一步」繼續。",
     bodyMobile:
-      "點下方「註疏」分頁，古大德註疏已自動對齊你選的這一句；點註疏的大師名，可以換其他古大德的註疏來看。",
+      "註疏在下方「註疏」分頁：已幫你切到註疏分頁，古大德註疏已自動對齊你選的這一句。點上方大師名，可以換其他古大德的註疏來看。點一下註疏區或按「下一步」繼續。",
     onEnter: () => {
       guideEnsureDemoSentence();
+      if (isMobileViewport()) setMobileTab("comm");
     },
-    target: () =>
-      isMobileViewport() ? document.querySelector('[data-mobile-tab="comm"]') : els.masterPickerBtn,
+    target: () => {
+      // Ver2.05：比照第 2 步——先切到註疏分頁再高亮註疏區（對齊段落優先，次選大師切換列）
+      const aligned =
+        state.commAlignedIdx !== null && els.commFullBody
+          ? els.commFullBody.querySelector(`[data-comm-index="${state.commAlignedIdx}"]`)
+          : null;
+      if (aligned && guideTargetVisible(aligned)) return aligned;
+      const panel = document.getElementById("commFullPanel");
+      const header = panel ? panel.querySelector(".comm-full-header") : null;
+      if (header && guideTargetVisible(header)) return header;
+      if (guideTargetVisible(els.masterPickerBtn)) return els.masterPickerBtn;
+      if (isMobileViewport()) return document.querySelector('[data-mobile-tab="comm"]');
+      return header || els.masterPickerBtn;
+    },
   },
   {
     title: "第 4 步：聽朗讀",
@@ -12684,6 +12697,7 @@ function initHomeUi() {
   initApiKeyGuide();
   // 引導推進掛鉤（與既有 handler 並存，互不干擾）
   els.analysisPanel?.addEventListener("click", () => guideNotify("panel"));
+  document.getElementById("commFullPanel")?.addEventListener("click", () => guideNotify("comm"));
   els.masterPickerBtn?.addEventListener("click", () => guideNotify("comm"));
   document.querySelector('[data-mobile-tab="comm"]')?.addEventListener("click", () => guideNotify("comm"));
   els.readFromSentenceBtn?.addEventListener("click", () => guideNotify("read"));
