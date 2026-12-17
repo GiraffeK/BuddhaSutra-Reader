@@ -9,13 +9,13 @@
   <meta name="apple-mobile-web-app-title" content="大藏經閱讀" />
   <link rel="manifest" href="./manifest.json" />
   <title>大正新脩大藏經｜AI 白話翻譯與古大德註疏系統</title>
-  <link rel="stylesheet" href="./styles.css?v=Ver2.08" />
+  <link rel="stylesheet" href="./styles.css?v=Ver2.09" />
   <script>
     // Ver2.02 修復（2026-12-17）：版本自檢防混合版本供檔。推送後 Pages 傳播期間，
     // 瀏覽器快取可能拿到舊 index/app.js 而資料檔已更新（徽章舊版、首頁卡缺漏、譯文未載入）。
     // 以 no-cache 讀 builtin_stats 的 site_version 與本頁版本比對，不一致則帶破快取參數重載一次。
     (function () {
-      var PAGE_VERSION = "Ver2.08";
+      var PAGE_VERSION = "Ver2.09";
       try {
         fetch("./data/builtin_stats.json", { cache: "no-cache" })
           .then(function (r) { return r.ok ? r.json() : null; })
@@ -32,22 +32,26 @@
       } catch (e) {}
     })();
   </script>
-  <!-- Ver2.08：祈請預渲染層——載入第一瞬間即顯示祈請畫面，修首頁骨架閃現（app.js init 後 openPrayer 才覆蓋的 1–3 秒空窗） -->
+  <!-- Ver2.09：正式祈請畫面即首屏——prayerView 為 body 首元素、載入第一瞬間直接顯示（佛像＋三稱佛號文案＋祈請/直達/略過按鈕），無骨架頁、無「載入中」字樣；佛像載入慢時深色底＋佛像淡入 -->
   <style>
-    #prayerPrerender{position:fixed;top:0;left:0;right:0;bottom:0;z-index:1199;background:#0d0b14;color:#f3e9d2;overflow:hidden}
-    html.prayer-entry-skip #prayerPrerender{display:none}
-    #prayerPrerender .pp-halo{position:absolute;top:6%;left:50%;width:240px;height:240px;margin-left:-120px;border-radius:50%;background:radial-gradient(circle,rgba(232,201,138,0.5),rgba(232,201,138,0.12) 55%,rgba(232,201,138,0) 72%)}
-    #prayerPrerender .pp-mask{position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(10,8,18,0.05),rgba(10,8,18,0.12) 60%,rgba(10,8,18,0.88))}
-    #prayerPrerender .pp-main{position:relative;z-index:2;max-width:560px;margin:0 auto;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;padding:64px 16px 20px;box-sizing:border-box}
-    #prayerPrerender .pp-title{font-family:"Noto Serif TC","Songti TC",serif;font-size:20px;letter-spacing:0.35em;color:#e8c98a;margin-bottom:auto;padding-top:8vh}
-    #prayerPrerender .pp-idle{font-family:"Noto Serif TC","Songti TC",serif;font-size:17px;line-height:2;letter-spacing:0.06em;text-shadow:0 1px 6px rgba(0,0,0,0.7)}
-    #prayerPrerender .pp-sub{margin-top:10px;font-size:12px;color:#e8c98a;letter-spacing:0.3em}
-    #prayerPrerender .pp-loading{margin-top:26px;min-height:44px;font-size:13px;color:rgba(243,233,210,0.75);letter-spacing:0.2em}
+    #prayerView{position:fixed;top:0;left:0;right:0;bottom:0;z-index:1200;background:#0d0b14;color:#f3e9d2;overflow-y:auto;-webkit-overflow-scrolling:touch}
+    html.prayer-entry-skip #prayerView{display:none}
+    #prayerView .prayer-bg{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;object-position:center top;opacity:0;-webkit-transition:opacity 2.4s ease;transition:opacity 2.4s ease}
+    #prayerView .prayer-mask{position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(10,8,18,0.05),rgba(10,8,18,0.12) 60%,rgba(10,8,18,0.88))}
+    #prayerView .prayer-main{position:relative;z-index:2;max-width:560px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;padding:64px 16px 20px;box-sizing:border-box}
+    #prayerView .prayer-content{width:100%;min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+    #prayerView .prayer-idle-text{font-family:"Noto Serif TC","Songti TC",serif;font-size:17px;line-height:2;letter-spacing:0.06em;text-shadow:0 1px 6px rgba(0,0,0,0.7)}
+    #prayerView .prayer-idle-sub{margin-top:10px;font-size:12px;color:#e8c98a;letter-spacing:0.3em}
+    #prayerView .prayer-actions{display:flex;gap:8px;margin-top:12px;width:100%;max-width:460px;flex-wrap:wrap}
+    #prayerView .prayer-go{flex:1 1 170px;min-height:48px;border:none;border-radius:10px;background:#8c5a2b;color:#fff;font-size:17px;font-weight:700;cursor:pointer}
+    #prayerView .prayer-skip{min-height:44px;padding:0 18px;border:1px solid rgba(205,189,151,0.65);border-radius:999px;background:rgba(20,14,6,0.35);color:#e8dcc0;font-size:14px;letter-spacing:0.06em;cursor:pointer}
+    #prayerView .prayer-skip-forever{min-height:36px;padding:0 8px;border:none;background:transparent;color:#b8a67f;font-size:12.5px;letter-spacing:0.06em;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
   </style>
-  <noscript><style>#prayerPrerender{display:none!important}</style></noscript>
+  <noscript><style>#prayerView{display:none!important}</style></noscript>
   <script>
-    // Ver2.08（ES5）：繪製前讀略過偏好——已選「以後略過此畫面」者隱藏預渲染層直入首頁（不閃現祈請）；
-    // 同時預先抓取佛像 b64 供 app.js loadPrayerBg 接續；watchdog 兜底：app.js 未接手時 15 秒移除預渲染層不阻擋內容。
+    // Ver2.09（ES5）：繪製前讀略過偏好——已選「以後略過此畫面」者隱藏正式祈請畫面直入首頁（不閃現）；
+    // 同時預先抓取佛像 b64，body 首屏 inline script 接續設圖淡入、app.js loadPrayerBg 亦可接續；
+    // watchdog 兜底：app.js 15 秒內未接手（__prayerEntryTakenOver 未設）則隱藏祈請畫面不阻擋內容。
     (function () {
       try {
         if (window.localStorage && localStorage.getItem("buddhasutra_prayer_skip_entry") === "1") {
@@ -56,29 +60,66 @@
       } catch (e) {}
       try {
         if (window.fetch) {
-          window.__prayerBgTextPromise = fetch("./assets/buddha-prayer.b64.txt?v=" + "Ver2.08", { cache: "no-cache" })
+          window.__prayerBgTextPromise = fetch("./assets/buddha-prayer.b64.txt?v=" + "Ver2.09", { cache: "no-cache" })
             .then(function (r) { return r.ok ? r.text() : ""; })
             .catch(function () { return ""; });
         }
       } catch (e) {}
-      window.__prayerPrerenderWatchdog = setTimeout(function () {
-        var el = document.getElementById("prayerPrerender");
-        if (el && el.parentNode) el.parentNode.removeChild(el);
+      window.__prayerEntryWatchdog = setTimeout(function () {
+        if (window.__prayerEntryTakenOver) return;
+        var el = document.getElementById("prayerView");
+        if (el) el.style.display = "none";
       }, 15000);
     })();
   </script>
 </head>
 <body class="mobile-tab-sutra">
-  <!-- Ver2.08：祈請預渲染層（app.js init 完成後由正式祈請畫面無縫接手並移除本層；略過偏好者由 head script 繪製前隱藏） -->
-  <div id="prayerPrerender" aria-hidden="true">
-    <div class="pp-halo"></div>
-    <div class="pp-mask"></div>
-    <div class="pp-main">
-      <div class="pp-title">祈 請 開 示</div>
-      <div class="pp-idle">放下萬緣，靜心片刻。<br>心中默念你的困惑，祈請佛陀開示一句。</div>
-      <div class="pp-sub">誠 心 所 感 · 句 句 是 藥</div>
-      <div class="pp-loading">載 入 中 …</div>
+  <!-- Ver2.09：正式祈請畫面（body 首元素、首屏即顯示；app.js init 後接管按鈕接線與祈請儀軌；略過偏好者由 head script 繪製前隱藏） -->
+  <div id="prayerView" class="prayer-view" role="dialog" aria-label="祈請開示">
+    <img id="prayerBg" class="prayer-bg" alt="" style="opacity:0;" />
+    <div class="prayer-mask"></div>
+    <canvas id="prayerSmoke" class="prayer-smoke"></canvas>
+    <button type="button" id="prayerCloseBtn" class="prayer-close" style="display:none;" aria-label="離開祈請"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>返回</button>
+    <div class="prayer-main">
+      <div id="prayerContent" class="prayer-content"><div class="prayer-idle-text">放下萬緣，靜心片刻。<br>心中默念你的困惑，祈請佛陀開示一句。</div><div class="prayer-idle-sub">誠 心 所 感 · 句 句 是 藥</div></div>
+      <div class="prayer-actions">
+        <button type="button" id="prayerGoBtn" class="prayer-go">合掌祈請</button>
+        <button type="button" id="prayerKeepBtn" class="prayer-keep" style="display:none;">受持此句</button>
+        <button type="button" id="prayerSkipBtn" class="prayer-skip">直接讀經 →</button>
+        <button type="button" id="prayerSkipForeverBtn" class="prayer-skip-forever">以後略過此畫面</button>
+      </div>
     </div>
+  </div>
+  <script>
+    // Ver2.09（ES5）：首屏佛像淡入＋出口按鈕 init 前兜底（app.js 載入後由正式接線接管；兜底與正式接線冪等相容）
+    (function () {
+      var view = document.getElementById("prayerView");
+      var img = document.getElementById("prayerBg");
+      function hideEntry() {
+        window.__prayerEntryDismissed = true;
+        if (view) view.style.display = "none";
+      }
+      var skipBtn = document.getElementById("prayerSkipBtn");
+      if (skipBtn) skipBtn.addEventListener("click", hideEntry);
+      var skipForeverBtn = document.getElementById("prayerSkipForeverBtn");
+      if (skipForeverBtn) skipForeverBtn.addEventListener("click", function () {
+        try { localStorage.setItem("buddhasutra_prayer_skip_entry", "1"); } catch (e) {}
+        hideEntry();
+      });
+      if (img && window.__prayerBgTextPromise) {
+        window.__prayerBgTextPromise.then(function (t) {
+          if (!t) return;
+          img.onload = function () {
+            window.__prayerBgInlineReady = true;
+            if (view) view.className += " prayer-bg-ready";
+            img.style.opacity = "0.92";
+          };
+          img.src = "data:image/jpeg;base64," + t.replace(/\s+/g, "");
+          window.__prayerBgInlineSet = true;
+        });
+      }
+    })();
+  </script>
   </div>
   <!-- 頂部導覽列 -->
   <header class="topbar">
@@ -91,7 +132,7 @@
       <div class="brand-block">
         <span class="brand-title">大正新脩大藏經・AI 翻譯與古大德註疏</span>
         <span id="mobileBrandSutraTitle" class="mobile-brand-sutra">大正新脩大藏經</span>
-        <span id="topbarVersionSub" class="brand-sub" title="目前版本">Ver2.08</span>
+        <span id="topbarVersionSub" class="brand-sub" title="目前版本">Ver2.09</span>
       </div>
     </div>
 
@@ -398,7 +439,7 @@
   <div id="byokModal" class="modal-backdrop" style="display:none;">
     <div class="modal-card">
       <div class="modal-header">
-        <h3><svg class="uico uico-head uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.08</span></h3>
+        <h3><svg class="uico uico-head uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.09</span></h3>
         <button id="closeByokModalBtn" class="modal-close-btn" aria-label="關閉"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
       </div>
       <div class="settings-main-tabs" role="tablist" aria-label="設定分類">
@@ -600,7 +641,7 @@
         <div id="settingsPaneHelp" data-settings-pane="help" style="display:none;">
           <div id="settingsHelpMount">
           <div id="helpContentShared">
-          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.08）</h4>
+          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.09）</h4>
           <p class="modal-desc" style="font-size:12.5px; margin-bottom:10px;">
             點選下列各節標題即可展開／收合詳細步驟；本說明書亦已備妥 Word 完整版（<code>docs/大正新脩大藏經AI閱讀系統_使用說明書.docx</code>）。
           </p>
@@ -933,27 +974,10 @@
     </div>
   </div>
 
-  <!-- 祈請開示（Ver1.86：佛像完整入畫、淡煙氛圍、三稱佛號、逐字開示、受持後直達該句） -->
-  <div id="prayerView" class="prayer-view" style="display:none;" role="dialog" aria-label="祈請開示">
-    <img id="prayerBg" class="prayer-bg" alt="" />
-    <div class="prayer-mask"></div>
-    <canvas id="prayerSmoke" class="prayer-smoke"></canvas>
-    <button type="button" id="prayerCloseBtn" class="prayer-close" aria-label="離開祈請"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>返回</button>
-    <div class="prayer-main">
-      <div id="prayerContent" class="prayer-content"></div>
-      <div class="prayer-actions">
-        <button type="button" id="prayerGoBtn" class="prayer-go">合掌祈請</button>
-        <button type="button" id="prayerKeepBtn" class="prayer-keep" style="display:none;">受持此句</button>
-        <button type="button" id="prayerSkipBtn" class="prayer-skip" style="display:none;">直接讀經 →</button>
-        <button type="button" id="prayerSkipForeverBtn" class="prayer-skip-forever" style="display:none;">以後略過此畫面</button>
-      </div>
-    </div>
-  </div>
-
   <!-- 全站提示 toast（Ver1.76：住 body 層 fixed 顯示；原在 #appShell 內，
        首頁時 appShell display:none 連提示一併消失，首頁分享複製成功卻看不見提示） -->
   <div id="cbetaToast" class="cbeta-toast" style="display:none;" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=Ver2.08"></script>
+  <script src="./app.js?v=Ver2.09"></script>
 </body>
 </html>
