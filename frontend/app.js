@@ -1,6 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.24";
+const APP_VERSION = "Ver2.25";
+// Ver2.25：前端 v4 版本接線修復（builtinVersionRank v4→4、V4 標籤×3、isBuiltinVersion 認 v4_muse_/v4_gemini_），回訪使用者可見 v4；Neon 匯入機械門 T90/T91＋scripts/neon_import 隨附（不進站）
 // Ver2.24：「見」字讀音全量盤點修訂（顯見/八還顯見改 jiàn、見在移除 xiàn 鎖定、捉襟見肘等 xiàn 成語鎖定）＋TTS 分段標點回溯切分；Ver2.23 法義 MP3 管線與 Ver2.22 手勢解鎖不變
 // Ver2.19：註疏標題列兩列分工（第一列大師選單＋卷次導覽；第二列對齊徽章縮短格式＋ⓘ 圖示鈕；徽章文字完整不截斷）
 // ＋鎖屏預設改 10 行封面、鎖屏設定移入偏好分頁（設定分頁六減為五）、鎖屏媒體資訊進度單位改「段」。
@@ -7273,7 +7274,7 @@ function localDataVersionLabel(g) {
   if (g.kind === "legacy_entry") return `舊格式譯文（單版）${modelTag}`;
   const pv = String(g.prompt_version || "").toLowerCase();
   const vid = String(g.version_id || "").toLowerCase();
-  const vTag = pv.startsWith("v3") || vid.startsWith("v3") ? "V3" : pv.startsWith("v2") || vid.startsWith("v2") ? "V2" : "V1";
+  const vTag = pv.startsWith("v4") || vid.startsWith("v4") ? "V4" : pv.startsWith("v3") || vid.startsWith("v3") ? "V3" : pv.startsWith("v2") || vid.startsWith("v2") ? "V2" : "V1";
   if (g.kind === "legacy_version") return `舊格式·${vTag}${modelTag}`;
   if (g.is_builtin) return `${vTag}${modelTag}`;
   return `自譯${modelTag || (g.provider ? `(${g.provider})` : "")}`;
@@ -12299,7 +12300,8 @@ function isBuiltinVersion(ver) {
   if (prov.endsWith("-byok") || prov === "import") return false;
   if (prov === "muse" || prov === "seed_kb") return true;
   const vid = String(ver.version_id || "").toLowerCase();
-  return vid.startsWith("v_muse_") || vid.startsWith("v2_muse_") || vid.startsWith("v3_muse_");
+  return vid.startsWith("v_muse_") || vid.startsWith("v2_muse_") || vid.startsWith("v3_muse_") ||
+    vid.startsWith("v4_muse_") || vid.startsWith("v4_gemini_");
 }
 
 // AI V1 判定（2026-12-15 政策：捨棄 AI V1、保留 V2/V3，使用者自譯不受影響）。
@@ -12322,6 +12324,7 @@ function builtinVersionRank(ver) {
   if (!ver || typeof ver !== "object") return 0;
   const pv = String(ver.prompt_version || "").toLowerCase();
   const vid = String(ver.version_id || "").toLowerCase();
+  if (pv.startsWith("v4") || vid.startsWith("v4")) return 4;
   if (pv.startsWith("v3") || vid.startsWith("v3")) return 3;
   if (pv.startsWith("v2") || vid.startsWith("v2")) return 2;
   if (pv.startsWith("v1") || vid.startsWith("v_muse_") || vid.startsWith("v1")) return 1;
@@ -12386,6 +12389,7 @@ function getVersionShortTag(ver, idx, allVersions) {
   if (isBuiltinVersion(ver)) {
     const pv = String(ver.prompt_version || "").toLowerCase();
     const vid = String(ver.version_id || "").toLowerCase();
+    if (pv.startsWith("v4") || vid.startsWith("v4")) return "V4";
     if (pv.startsWith("v3") || vid.startsWith("v3")) return "V3";
     if (pv.startsWith("v2") || vid.startsWith("v2")) return "V2";
     if (pv.startsWith("v1") || vid.startsWith("v_muse_") || vid.startsWith("v1")) return "V1";
@@ -12446,7 +12450,7 @@ function buildTranslationSourceBarHtml(entry, activeVer) {
   } else if (isBuiltin) {
     const pv = String(activeVer?.prompt_version || "").toLowerCase();
     const vid = String(activeVer?.version_id || "").toLowerCase();
-    const vTag = pv.startsWith("v3") || vid.startsWith("v3") ? "V3" : pv.startsWith("v2") || vid.startsWith("v2") ? "V2" : "V1";
+    const vTag = pv.startsWith("v4") || vid.startsWith("v4") ? "V4" : pv.startsWith("v3") || vid.startsWith("v3") ? "V3" : pv.startsWith("v2") || vid.startsWith("v2") ? "V2" : "V1";
     metaText = `📘 內建預譯 · ${vTag}${modelTag}${refPart}`;
   } else {
     const ymd = formatVerDateYmd(activeVer?.created_at);
