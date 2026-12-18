@@ -4412,7 +4412,7 @@
       "sentence_id": "T08n0235_001_p0001_s001",
       "source_text": "如是我聞：",
       "source_hash": "sha256:37e23269047f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4454,6 +4454,36 @@
             "literal_translation": "我親耳聽到的是這樣的：",
             "colloquial_translation": "以下是我（阿難）親耳聽佛說的，千真萬確。",
             "dharma_analysis": "經文第一句只有四個字，卻先立下讀經的態度：所聽是佛親口所說，自己是親耳聽聞者。江味農《金剛般若波羅蜜經講義》說結集者鄭重言「如是」，是明其「言言如佛所說，辭義無謬」；「我聞」是阿難自稱負責，明其親耳所聞而非傳述。憨山《金剛經決疑》就此開頭一段只點一句：這是佛住世說法的儀式，諸家已備釋，不再繁衍。這照破讀經兩種毛病：一是把經當傳聞，聽過便算；二是拿舊見解去量，量不合便生疑。落點在開卷第一念：先信此言可依，再收耳聽自心，聽得真，才讀得進去。",
+            "terms": [
+              {
+                "term": "如是",
+                "explanation": "不異為如、無非曰是，鄭重表明所記與佛所說不異。與口頭說的「這樣」不同，經首「如是」是取信於人的鄭重語：言言如佛所說，不增不減。"
+              },
+              {
+                "term": "我聞",
+                "explanation": "阿難自稱親耳聽聞。與凡夫執著的「我」不同，此「我」是負責之詞：我親自聽到，我來作證，不是聽人轉述，也不是私下獨聞。"
+              },
+              {
+                "term": "結集",
+                "explanation": "佛滅後弟子會集誦出、編定經文。與後人編輯改寫不同，結集是憑親聞誦出、眾人核對，為的是證明此經確是佛說，令後人起信。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "我親耳聽到的是這樣的：",
+            "colloquial_translation": "以下是我（阿難）親耳聽佛說的，千真萬確。",
+            "dharma_analysis": "首句四字，先立讀經態度：所聽是佛所說，自己親耳聽聞。江味農《金剛般若波羅蜜經講義》說結集者鄭重言「如是」，明其「言言如佛所說，辭義無謬」；「我聞」是阿難自稱負責，明其親耳所聞而非傳述。憨山《金剛經決疑》只點：「此是佛住世說法儀式，諸說備釋，此不繁衍」。落點在開卷第一念：先信言言如佛說，再收耳諦聽，聽得真，才讀得進去。",
             "terms": [
               {
                 "term": "如是",
@@ -5322,7 +5352,7 @@
       "sentence_id": "T08n0235_001_p0004_s005",
       "source_text": "善男子、善女人，發阿耨多羅三藐三菩提心，應如是住，如是降伏其心。」",
       "source_hash": "sha256:47a5df0fdcbb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5385,6 +5415,48 @@
               {
                 "term": "兩邊不著",
                 "explanation": "不住有邊、不住空邊。與騎牆含糊不同，兩邊不著是不取法相亦不取非法相：事照做，心不黏著任何一邊。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "善男子、善女人發起無上正等正覺之心，應當這樣安住，這樣降伏其心。」",
+            "colloquial_translation": "發了無上菩提心的人，就要這樣安住，這樣降伏妄心。",
+            "dharma_analysis": "佛先給出總答案：發阿耨多羅三藐三菩提心的人，應如是住，如是降伏其心。「如是」不是另指別處，就是上文佛護念付囑時所示現的行止。江味農《金剛般若波羅蜜經講義》說「如是」二字「有現前指點，當下即是之義」，善男子、善女人也「應如我之不住相而住」，在穿衣吃飯中理會兩邊不著；憨山《金剛經決疑》說就此安住，其心自安，「亦不必別樣降伏」。依此義，總想另找安心法門的心正被照破：法門換了又換，心還是散的。落點在日常：穿衣吃飯、工作行住中不住相而住，心不綁縛而自降，便是如是住、如是降。",
+            "terms": [
+              {
+                "term": "應如是住",
+                "explanation": "應當像這樣安住。與住在某個境界不同，如是住是如佛不住相而住：心不住六塵，不住有亦不住空。"
+              },
+              {
+                "term": "如是降伏",
+                "explanation": "像這樣降伏妄心。與用力壓制不同，如是降伏是理會兩邊不著，妄心不待壓制而自降，如佛宴坐一念不生。"
+              },
+              {
+                "term": "現前指點",
+                "explanation": "指著眼前現成的榜樣說。與另立新法不同，如是二字剋指上文護念付囑：佛的行止就在眼前，當下即是。"
+              },
+              {
+                "term": "兩邊不著",
+                "explanation": "不住有邊、不住空邊。與騎牆含糊不同，兩邊不著是不取法相亦不取非法相：事照做，心不黏著任何一邊。"
+              },
+              {
+                "term": "阿耨多羅三藐三菩提心",
+                "explanation": "無上正等正覺之心，發心成佛之心。與世間願望不同，此心以不住相而住為行持：發心即學佛不住相而住。"
+              },
+              {
+                "term": "護念付囑",
+                "explanation": "佛護念、付囑善男子善女人。與一般囑咐不同，護念付囑是上文佛的行止：如是二字正指此現前榜樣。"
               }
             ]
           }
@@ -5787,7 +5859,7 @@
       "sentence_id": "T08n0235_001_p0006_s004",
       "source_text": "須菩提！",
       "source_hash": "sha256:a27105ce3321",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5829,6 +5901,40 @@
               {
                 "term": "須菩提",
                 "explanation": "佛弟子，解空第一，此處為佛呼名提醒。與開經起座自稱不同，此喚是佛鄭重招呼當機者：判語將出，須攝心領受。"
+              },
+              {
+                "term": "警誡",
+                "explanation": "警策告誡。與責備不同，警誡是至深切的提醒：發大心者若有四相即非菩薩，令行者當下檢點自心。"
+              },
+              {
+                "term": "觀無我",
+                "explanation": "觀察我與我所皆緣生無實。與口頭說無我不同，觀無我是就眾生分上作觀：觀眾生緣合即空，我執不知不覺自化。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "須菩提啊！",
+            "colloquial_translation": "須菩提啊！",
+            "dharma_analysis": "判語將出，佛先喚須菩提，把聽者的心提起來。江味農《金剛般若波羅蜜經講義》說下文四相判語「所以警誡發大心者至深切矣」；憨山《金剛經決疑》說「菩薩度生，當觀無我」。依此義，發願時須回頭檢點：此刻發願的，是無我的心，還是想立功的我？",
+            "terms": [
+              {
+                "term": "須菩提",
+                "explanation": "佛弟子，解空第一，此處為佛呼名提醒。與開經起座自稱不同，此喚是佛鄭重招呼當機者：判語將出，須攝心領受。"
+              },
+              {
+                "term": "四相",
+                "explanation": "我相、人相、眾生相、壽者相四種執著相。與單一我執不同，四相是下文判語所破：有此四相即非菩薩。"
               },
               {
                 "term": "警誡",
@@ -5980,7 +6086,7 @@
       "sentence_id": "T08n0235_001_p0007_s002",
       "source_text": "菩薩於法應無所住行於布施，所謂不住色布施，不住聲、香、味、觸、法布施。",
       "source_hash": "sha256:a1d127d9d27a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6046,6 +6152,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "菩薩對於一切法應當無所住而行布施，也就是不住色布施，不住聲、香、味、觸、法布施。",
+            "colloquial_translation": "菩薩對一切法都要不執著地去布施：不住於色、聲、香、味、觸、法來布施。",
+            "dharma_analysis": "佛教菩薩於一切法應無所住而行布施：不住色布施，不住聲、香、味、觸、法布施。江味農《金剛般若波羅蜜經講義》把布施的心念拆成三種：一是為自身爭面子，二是想人報恩，三是想得果報，像存了款便等著領利息；這三念都要撇開。憨山《金剛經決疑》也提醒，布施不可著塵相。依此義，行善時心裡那本帳正被照破：給的同時盯著對方反應、旁人稱讚、未來福報，手是張開的，心卻攥得更緊；真布施是給出東西也放下帳本，施者、受者、所施物都不放在心上。落點就在付出時：覺察那一念「我要」，輕輕鬆手。",
+            "terms": [
+              {
+                "term": "布施",
+                "explanation": "把財物、道理、安穩給予眾生，分財施、法施、無畏施。與求回報的施捨不同，般若的布施重在捨去我執：給的是東西，放下的是「我」與「我的」。"
+              },
+              {
+                "term": "無所住",
+                "explanation": "心不執著、不停留在任何境界上。與什麼都不做不同：無所住是做而不著——事照樣做，心不被色聲香味觸法黏住，做完不留痕跡。"
+              },
+              {
+                "term": "六塵",
+                "explanation": "色、聲、香、味、觸、法六種境界，塵有染污義，心一沾惹便不清淨。與六根不同：六根是眼耳鼻舌身意，能緣之門；六塵是所緣之境。不住六塵，連起分別的識也要不住。"
+              },
+              {
+                "term": "三輪體空",
+                "explanation": "布施時施者、受者、所施物三者皆緣生無實、不放在心上。與三輪清淨是同義的說法：三輪體空就性體說其本空，三輪清淨就心行說其不著，皆指布施而不著相。"
+              },
+              {
+                "term": "果報",
+                "explanation": "行為所感得的結果。與即時回報不同，果報是想得福報之念：存得果報之心布施，仍是著相。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6053,7 +6197,7 @@
       "sentence_id": "T08n0235_001_p0007_s003",
       "source_text": "須菩提！",
       "source_hash": "sha256:a27105ce3321",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6103,6 +6247,48 @@
               {
                 "term": "不住於相",
                 "explanation": "不執著於任何相狀，兼不住法相與非法相。與什麼都不做不同，不住即行：事照做，心不黏著，做完不留痕。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "須菩提啊！",
+            "colloquial_translation": "須菩提啊！",
+            "dharma_analysis": "無住布施說完後，佛再喚須菩提，收束為應如是布施、不住於相。江味農《金剛般若波羅蜜經講義》說「不住即行。住即不能行，行即不能住」；憨山《金剛經決疑》說眾生本空，「菩薩布施無有受者」。依此義，下一次給予時當下檢點：手張開了，心鬆開了沒有？",
+            "terms": [
+              {
+                "term": "須菩提",
+                "explanation": "佛呼名提醒，此處在收束語之前。與轉折處呼名不同，此喚是令行者攝心領受：道理說完，要落到實行。"
+              },
+              {
+                "term": "如是布施",
+                "explanation": "像這樣布施，指不住六塵而布施。與隨意施捨不同，如是布施是二邊不著的行持：不住有亦不住空，行而不住。"
+              },
+              {
+                "term": "不住於相",
+                "explanation": "不執著於任何相狀，兼不住法相與非法相。與什麼都不做不同，不住即行：事照做，心不黏著，做完不留痕。"
+              },
+              {
+                "term": "六塵",
+                "explanation": "色、聲、香、味、觸、法六種境界。與六根不同，六塵是所緣之境：不住六塵而布施，方是不住於相。"
+              },
+              {
+                "term": "眾生",
+                "explanation": "五蘊假合的有情，緣生本空。與實有眾生不同，眾生本空：六塵非有，眾生本空，故菩薩布施無有受者。"
+              },
+              {
+                "term": "受者",
+                "explanation": "接受布施的人。與施者相對：眾生本空，布施無有受者，不住受者之相，方是不住於相。"
               }
             ]
           }
@@ -6178,7 +6364,7 @@
       "sentence_id": "T08n0235_001_p0007_s005",
       "source_text": "何以故？",
       "source_hash": "sha256:78567a572ad3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6228,6 +6414,44 @@
               {
                 "term": "著相之疑",
                 "explanation": "疑心不住相便無福可得。與不信佛法不同，此疑是行者心裡的算計：不著相，福從何來？佛正為破此疑而釋故。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "為什麼呢？",
+            "colloquial_translation": "為什麼要這樣呢？",
+            "dharma_analysis": "佛自問「何以故」，要說明不住相何以福德大。江味農《金剛般若波羅蜜經講義》說：「將前義再舉之而自問自答也」。憨山《金剛經決疑》說「此破著相之疑，示以離相妙行也」，離相之福更大。落點在自問：付出時問的是福德多少，還是已離相不著？",
+            "terms": [
+              {
+                "term": "何以故",
+                "explanation": "為什麼的緣故，此處徵釋不住相布施之故。與徵釋實無之故不同，此問是防人疑不住相則無福，先問後答。"
+              },
+              {
+                "term": "不住相",
+                "explanation": "布施而不住於相，施者、受者、所施之物皆不執著。不住相反而福德不可思量。"
+              },
+              {
+                "term": "離相妙行",
+                "explanation": "離相而行的妙行。與著相行善不同，離相妙行是不住相布施，福德反而更大。"
+              },
+              {
+                "term": "著相之疑",
+                "explanation": "疑心不住相便無福可得。與不信佛法不同，此疑是行者心裡的算計：不著相，福從何來？"
+              },
+              {
+                "term": "福德",
+                "explanation": "修善所得的功德果報。江味農指出福德即福慧雙修；不住相布施，福德不可思量。"
               }
             ]
           }
@@ -8399,7 +8623,7 @@
       "sentence_id": "T08n0235_001_p0019_s003",
       "source_text": "若取非法相，即著我、人、眾生、壽者。",
       "source_hash": "sha256:4b5ac5a5a2c7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8454,6 +8678,48 @@
               {
                 "term": "心中若無其事",
                 "explanation": "廣修六度而心不著跡。與不做事不同，心中若無其事是行而不著：事照做，心湛然凝寂，不為所動。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "如果取非法相，就執著我、人、眾生、壽者。",
+            "colloquial_translation": "若取非法相，也著了我、人、眾生、壽者。",
+            "dharma_analysis": "佛答：若取非法相，即著我相、人相、眾生相、壽者相；取空、取無，照樣著相。江味農《金剛般若波羅蜜經講義》說「倘取非法，依然著相」，與取法者沒有分別；不取者乃令不取著相，會歸於性，廣修六度而心中若無其事。憨山《金剛經決疑》說佛教菩薩「不應取法非法相」，一入此法，則人法皆空。依此義，以為空比有高明的心正被照破：有相看破了，便抱著空不放，空成了新的財產。落點在兩邊同捨：法不取，非法也不取，修行照修，心中若無其事。",
+            "terms": [
+              {
+                "term": "取非法相",
+                "explanation": "抓取非法相、執空為實有。與取法相相對：取法著有，取非法著空；取空之心背後仍有能取之我，即著四相。"
+              },
+              {
+                "term": "著相",
+                "explanation": "執著於相。與見相不同，著相是取之便有能所：取法著相，取非法亦著相，著的根在取，不在相本身。"
+              },
+              {
+                "term": "心中若無其事",
+                "explanation": "廣修六度而心不著跡。與不做事不同，心中若無其事是行而不著：事照做，心湛然凝寂，不為所動。"
+              },
+              {
+                "term": "四相",
+                "explanation": "我相、人相、眾生相、壽者相。與單一我執不同，取非法相即著此四相：能取之我仍在。"
+              },
+              {
+                "term": "六度",
+                "explanation": "布施、持戒、忍辱、精進、禪定、般若六種行持。與單修一法不同，六度是菩薩廣修之行：廣修六度而心中若無其事。"
+              },
+              {
+                "term": "人法皆空",
+                "explanation": "人空、法空。與人法實有不同，人法皆空是入此法後能所雙空：不應取法非法相。"
               }
             ]
           }
@@ -8974,7 +9240,7 @@
       "sentence_id": "T08n0235_001_p0021_s003",
       "source_text": "如來所說法，皆不可取、不可說、非法、非非法。",
       "source_hash": "sha256:7004833c9a1c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9032,6 +9298,56 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "如來所說的法，都是不可執取、不可言說，既非有法，亦非無法。",
+            "colloquial_translation": "如來講的法，抓不住、也說不盡；它不是真有一個法，也不是什麼都沒有。",
+            "dharma_analysis": "須菩提釋故說：如來所說法，皆不可取、不可說、非法、非非法，兩邊皆非，圓滿到極點。江味農《金剛般若波羅蜜經講義》說究竟覺即是無念，「無念如何可取」；般若心性離言說相，了無能說、所說，所以不可說；執有菩提可證是錯，執無菩提可證亦錯。憨山《金剛經決疑》說一切賢聖皆以無為法而有差別，「故非可取」。依此義，抓一邊的心正被照破：抓有是錯，抓無也是錯，兩邊都抓不住，才是實相。落點在聞法時：法不可取、不可說，聽了便放下抓取的心。",
+            "terms": [
+              {
+                "term": "不可取",
+                "explanation": "不可抓取執著。與不可修行不同，不可取是無念如何可取：能取所取皆要不得，法照修而不取著。"
+              },
+              {
+                "term": "不可說",
+                "explanation": "不可言說、離言說相。與不許說法不同，不可說是心性離言說相：勉強而說是方便，實相言語道斷。"
+              },
+              {
+                "term": "非法非非法",
+                "explanation": "非有法、非無法，兩邊皆非。與取法取非法不同，非法非非法是雙離兩邊：執有錯、執無亦錯，兩邊皆非。"
+              },
+              {
+                "term": "無為法",
+                "explanation": "無造作、無生滅之法。與有為法不同，無為法是賢聖取證之法：一切賢聖皆以無為法而有差別。"
+              },
+              {
+                "term": "無念",
+                "explanation": "無妄念、無能所之念。與壓念不同，無念是究竟覺之心：無念如何可取。"
+              },
+              {
+                "term": "般若心性",
+                "explanation": "般若所證的心性本體。與言說概念不同，般若心性離言說相：了無能說、所說，所以不可說。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "覺悟、成佛之智。與執有菩提可證不同，菩提不可執取：執有菩提可證是錯，執無菩提可證亦錯。"
+              },
+              {
+                "term": "實相",
+                "explanation": "諸法真實的本體，無相無不相。與相狀不同，實相不是抓有或抓無所得：兩邊都抓不住，才是實相。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9039,7 +9355,7 @@
       "sentence_id": "T08n0235_001_p0021_s004",
       "source_text": "所以者何？",
       "source_hash": "sha256:44e1f92edcc6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9089,6 +9405,44 @@
               {
                 "term": "一斑",
                 "explanation": "全豹之一斑，喻義理已露端倪。與全義盡顯不同，已露一斑是雙非之義已現：賢聖無為差別之理，於此可見。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "什麼緣故呢？",
+            "colloquial_translation": "道理在哪裡呢？",
+            "dharma_analysis": "雙非後，須菩提自問所以者何，問兩邊皆非理由；下句自答：賢聖皆以無為法有差別。江味農《金剛般若波羅蜜經講義》說所以者何即指出「兩邊皆要非」之所以然；憨山《金剛經決疑》說此義「已露一斑矣」，故非可取。依此義，兩邊皆非是賢聖共由之路，非文字遊戲。",
+            "terms": [
+              {
+                "term": "所以者何",
+                "explanation": "之所以如此的原因是什麼。此處是須菩提自問自答釋故：上句他答雙非，本句自問所以然，下句自答一切賢聖皆以無為法而有差別。"
+              },
+              {
+                "term": "雙非",
+                "explanation": "非法、非非法兩邊皆非。與取一邊不同，雙非是雙離兩邊：不取法、不取非法，賢聖皆用此法取證。"
+              },
+              {
+                "term": "一斑",
+                "explanation": "全豹之一斑，喻義理已露端倪。與全義盡顯不同，已露一斑是雙非之義已現：賢聖無為差別之理，於此可見。"
+              },
+              {
+                "term": "無為法",
+                "explanation": "無造作、無生滅之法。與有為法不同，賢聖皆以無為法有差別：兩邊皆非之所以然在此。"
+              },
+              {
+                "term": "賢聖",
+                "explanation": "賢與聖的合稱，十住、十行、十回向、四加行為賢，初地至等覺為聖。與凡夫不同，賢聖皆用雙非之法取證，故兩邊皆非是共由之路。"
               }
             ]
           }
@@ -9910,7 +10264,7 @@
       "sentence_id": "T08n0235_001_p0025_s001",
       "source_text": "「須菩提！",
       "source_hash": "sha256:883e9a6b61bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9960,6 +10314,40 @@
               {
                 "term": "爽然自失",
                 "explanation": "豁然自失、執著頓鬆。與失落沮喪不同，爽然自失是著果相者當下自失其執：果相一破，心自爽然。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "「須菩提啊！",
+            "colloquial_translation": "「須菩提啊！",
+            "dharma_analysis": "佛法皆非說完，佛喚須菩提，要舉聲聞四果來證無得。江味農《金剛般若波羅蜜經講義》說須菩提就四果名相辨釋，「令著果相者，當下可以爽然自失」；憨山《金剛經決疑》說佛「舉昔果逆徵之」，代破有住之疑。依此義，先放下果位之見，再聽四果如何無得。",
+            "terms": [
+              {
+                "term": "須菩提",
+                "explanation": "佛呼名舉果，此處為舉四果逆破之提醒。與校勝呼名不同，此喚是令聽者放下果位之見，聽四果無得。"
+              },
+              {
+                "term": "四果",
+                "explanation": "聲聞四果：須陀洹、斯陀含、阿那含、阿羅漢。與菩薩果位不同，四果是聲聞修證階位，佛舉之逆破有住之疑。"
+              },
+              {
+                "term": "爽然自失",
+                "explanation": "豁然自失、執著頓鬆。與失落沮喪不同，爽然自失是著果相者當下自失其執：果相一破，心自爽然。"
+              },
+              {
+                "term": "逆徵",
+                "explanation": "舉昔果反過來徵問。與正面說法不同，逆徵是舉四果逆破有住之疑：小果尚且無得。"
               }
             ]
           }
@@ -10286,7 +10674,7 @@
       "sentence_id": "T08n0235_001_p0027_s001",
       "source_text": "「須菩提！",
       "source_hash": "sha256:883e9a6b61bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -10336,6 +10724,44 @@
               {
                 "term": "往來相",
                 "explanation": "來去往來的相狀。與實有往來不同，往來相是心中著往來之念：無往來相方能一往來，著相即分別。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "「須菩提啊！",
+            "colloquial_translation": "「須菩提啊！",
+            "dharma_analysis": "初果說完，佛再喚須菩提，轉入二果斯陀含。江味農《金剛般若波羅蜜經講義》說二果心中實無往來之相，「因其無往來相，方能一往來」；憨山《金剛經決疑》說一往來「非有來往實住處也」。依此義，往來是假名：初果破入流之執，二果破往來之執，執一層破一層。",
+            "terms": [
+              {
+                "term": "須菩提",
+                "explanation": "佛呼名轉二果，此處為進斷思惑之提醒。與舉果呼名不同，此喚是令聽者由入流進看往來：執層層破。"
+              },
+              {
+                "term": "斯陀含",
+                "explanation": "聲聞二果，意為一往來。與初果入流不同，斯陀含進斷欲界思惑六品，尚餘下三品，須一往一來斷之。"
+              },
+              {
+                "term": "往來相",
+                "explanation": "來去往來的相狀。與實有往來不同，往來相是心中著往來之念：無往來相方能一往來，著相即分別。"
+              },
+              {
+                "term": "入流",
+                "explanation": "初果須陀洹入聖流。與二果往來不同，入流是初果之執所破：初果破入流之執，二果破往來之執。"
+              },
+              {
+                "term": "假名",
+                "explanation": "緣生無實、僅名相安立之名。與實有往來不同，一往來只是假名：實無往來，往來是假名，執破一層，假名鬆一層。"
               }
             ]
           }
@@ -10657,7 +11083,7 @@
       "sentence_id": "T08n0235_001_p0029_s001",
       "source_text": "「須菩提！",
       "source_hash": "sha256:883e9a6b61bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -10707,6 +11133,40 @@
               {
                 "term": "來意",
                 "explanation": "想來的心意。與實際的來去不同，來意是念頭層面：來意已無故能不來，來意還在，換住處仍是往來。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "「須菩提啊！",
+            "colloquial_translation": "「須菩提啊！",
+            "dharma_analysis": "二果說完，佛喚須菩提，把話題推進到三果阿那含。江味農《金剛般若波羅蜜經講義》說三果「來意已無，故能不來」；憨山《金剛經決疑》說不來「非有不來之處可住」。依此義，修行不是像搬家換住處：來意還在，換了住處仍在往來；念頭生不起來，才是不來。",
+            "terms": [
+              {
+                "term": "須菩提",
+                "explanation": "佛呼名推進話題到三果。與轉二果的呼名不同，這裡破的是來意：往來相破完，再看想來的念頭還在不在。"
+              },
+              {
+                "term": "阿那含",
+                "explanation": "聲聞三果，譯作不來。與二果一往來不同，阿那含斷欲界思惑盡：寄居色界，不再來人間受生。"
+              },
+              {
+                "term": "來意",
+                "explanation": "想來的心意。與實際的來去不同，來意是念頭層面：來意已無故能不來，來意還在，換住處仍是往來。"
+              },
+              {
+                "term": "思惑",
+                "explanation": "思慮分別所起的惑，欲界思惑斷盡方證三果。與見惑不同，思惑是修道位所斷：斷盡欲界思惑，不再來人間。"
               }
             ]
           }
@@ -11088,7 +11548,7 @@
       "sentence_id": "T08n0235_001_p0031_s002",
       "source_text": "於意云何？",
       "source_hash": "sha256:3e03a3f6d286",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -11139,6 +11599,56 @@
               {
                 "term": "實無諸法",
                 "explanation": "一切法都無實體可抓。與有法相對：實無諸法是一心不生，連我是阿羅漢的念頭也不起。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "你的意思如何？",
+            "colloquial_translation": "你覺得呢？",
+            "dharma_analysis": "佛問「於意云何」，問阿羅漢心還存無生法、想證到手。江味農說，作無生之念，便是「明明有法矣」；有法相便著我相、人相、眾生相、壽者相。憨山說，阿羅漢「實無諸法」，一心不生，「我是離欲阿羅漢」之念也不起。由此可見，此問照破把無生像東西收存之心。",
+            "terms": [
+              {
+                "term": "於意云何",
+                "explanation": "在你的意思裡怎麼看。此處佛問阿羅漢心裡是否還存著一個無生法、打算證到手。"
+              },
+              {
+                "term": "四果",
+                "explanation": "聲聞四果：初果須陀洹、二果斯陀含、三果阿那含、四果阿羅漢。阿羅漢是第四果，斷盡煩惱、不受後有。"
+              },
+              {
+                "term": "無生法",
+                "explanation": "無生之法，指不生不滅的法性。此處問的是心中是否還存著一個無生法打算證到手，存著法便還未到無生。"
+              },
+              {
+                "term": "明明有法矣",
+                "explanation": "江味農判語：倘作無生之念，是明明有法矣。心中明明有一個法可證，法相一立，便著我相、人相、眾生相、壽者相。"
+              },
+              {
+                "term": "法相",
+                "explanation": "心中所立之法的相狀。既有法相，便著我相、人相、眾生相、壽者相。"
+              },
+              {
+                "term": "四相",
+                "explanation": "我相、人相、眾生相、壽者相四種執相。法相一立，四相便跟著生起，仍是生心動念的凡夫境界。"
+              },
+              {
+                "term": "實無諸法",
+                "explanation": "憨山判語：一切法都無實體可抓。阿羅漢實無諸法，一心不生，連我是離欲阿羅漢的念頭也不起。"
+              },
+              {
+                "term": "阿羅漢",
+                "explanation": "四果聖者，斷盡煩惱者，梵語意為無生。此處佛問阿羅漢心是否還存無生法要證得。"
               }
             ]
           }
@@ -11715,7 +12225,7 @@
       "sentence_id": "T08n0235_001_p0032_s009",
       "source_text": "世尊！",
       "source_hash": "sha256:fd4b778ef6bf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -11765,6 +12275,40 @@
               {
                 "term": "得念",
                 "explanation": "我得道之念。與無念不同，得念是存有所得之念：作一得念便不能得，念起便住相，行便失。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "世尊啊！",
+            "colloquial_translation": "世尊啊！",
+            "dharma_analysis": "陳明離相後，須菩提再喚世尊，反顯作念之失。江味農《金剛般若波羅蜜經講義》說「作一得念，便不能得」，可知存著得念行布施，便不能成就布施；憨山《金剛經決疑》說「若我有此念」，世尊則不說我是樂寂靜行者。依此義，念起即是行失，念不敢起，方是真離相。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "對佛的尊稱，反顯時呼名。與自證呼名不同，此喚是假設反顯之始：我若作念，佛便不說樂阿蘭那行。"
+              },
+              {
+                "term": "反顯",
+                "explanation": "從反面顯明。與正面陳述不同，反顯是假設作念之失：作念則佛不說樂行，反顯不作念方是真得。"
+              },
+              {
+                "term": "得念",
+                "explanation": "我得道之念。與無念不同，得念是存有所得之念：作一得念便不能得，念起便住相，行便失。"
+              },
+              {
+                "term": "樂阿蘭那行",
+                "explanation": "樂於寂靜行。與熱鬧修行不同，樂阿蘭那行是須菩提離欲寂靜之行：作得念，佛便不說其樂此行。"
               }
             ]
           }
@@ -11840,7 +12384,7 @@
       "sentence_id": "T08n0235_001_p0032_s011",
       "source_text": "以須菩提實無所行，而名須菩提是樂阿蘭那行。」",
       "source_hash": "sha256:8e253964f0fb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -11895,6 +12439,56 @@
               {
                 "term": "無住處",
                 "explanation": "涅槃本無住處。與有住處相對：涅槃元無住處，菩提必無可住，實無所行方是樂行，無住方是正住。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "因為須菩提實無所行，所以名須菩提是樂阿蘭那行。」",
+            "colloquial_translation": "正因為須菩提實際上沒有什麼可執著的行，所以才叫他是樂於寂靜行的人。」",
+            "dharma_analysis": "須菩提說，自己若作「我得阿羅漢道」之念，佛便不會說他是樂阿蘭那行者；正面的道理是：須菩提實在沒有一個所行可抓，所以才被稱為樂阿蘭那行者。江味農說，實無所行應解作實無其所行，也就是「行而無其所行也」；因為無其所行，才能證得阿羅漢道，而且連實無所行也不能存於心中，一存便是住相。憨山說，昔日所說「涅槃元無住處」，正可知菩提必無可住之理。由此可見，行做完了若心裡存著「我行了」，功便成了相；連無所行也不存，才是真行。",
+            "terms": [
+              {
+                "term": "實無所行",
+                "explanation": "實無其所行，行而無其所行。與一無所行不同，實無所行是修行時無其所行，行而無行方名樂行。"
+              },
+              {
+                "term": "樂阿蘭那行",
+                "explanation": "樂於阿蘭那寂靜之行。須菩提因實無所行，而被稱為樂阿蘭那行者。"
+              },
+              {
+                "term": "而名",
+                "explanation": "所以叫做，假名之語。與實有此行不同，而名是旁觀者見得之名，本人並忘實無所行，名相著不得。"
+              },
+              {
+                "term": "住相",
+                "explanation": "心中存著所行之相。連實無所行也存於心中便是住相，一存便不是真行。"
+              },
+              {
+                "term": "無住處",
+                "explanation": "涅槃本無住處。與有住處相對，涅槃元無住處，菩提必無可住，實無所行方是樂行。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "覺悟之道、佛果智慧。憨山以涅槃元無住處，說明菩提必無可住之理。"
+              },
+              {
+                "term": "阿羅漢道",
+                "explanation": "阿羅漢所證之道。須菩提說自己若作我得阿羅漢道之念，佛便不會說他是樂阿蘭那行者。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱寂滅、無住之境。涅槃元無住處，菩提必無可住。"
               }
             ]
           }
@@ -12277,7 +12871,7 @@
       "sentence_id": "T08n0235_001_p0035_s003",
       "source_text": "菩薩莊嚴佛土不？」",
       "source_hash": "sha256:cbb54c668524",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -12332,6 +12926,56 @@
               {
                 "term": "淨彼諸染",
                 "explanation": "清淨種種染污。與外在清掃不同，淨彼諸染是以清淨覺心淨染業：染業既空，土自淨。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "菩薩莊嚴佛土嗎？」",
+            "colloquial_translation": "菩薩有在莊嚴佛土嗎？」",
+            "dharma_analysis": "佛問菩薩莊嚴佛土嗎，問的不是菩薩做不做莊嚴佛土的事，而是莊嚴之道。江味農說「菩薩豈有不莊嚴佛土者」，菩薩以六度萬行回向淨土，本無不莊嚴的道理；舉此一問，是要修行者明了佛土何以能淨，是由心淨而來。憨山說，菩薩莊嚴淨土，是以清淨覺心「淨彼諸染」，染業既空，佛土自然清淨。由此可見，若以為事情做得越多，便以為越莊嚴，心仍取相，事再多也不清淨；心淨之處，莊嚴自然成就。",
+            "terms": [
+              {
+                "term": "莊嚴佛土",
+                "explanation": "以功德莊嚴清淨佛土。此問問的不是做不做事，而是莊嚴之道，菩薩豈有不莊嚴佛土者。"
+              },
+              {
+                "term": "六度",
+                "explanation": "布施、持戒、忍辱、精進、禪定、般若六種到彼岸的修行。菩薩以六度萬行回向淨土。"
+              },
+              {
+                "term": "萬行",
+                "explanation": "種種菩薩行。六度萬行是六度及一切菩薩修行，菩薩以之回向淨土，莊嚴佛土。"
+              },
+              {
+                "term": "回向淨土",
+                "explanation": "以功德回向清淨佛土。與自私求福不同，回向淨土是願以此功德莊嚴佛淨土，六度萬行一一回向。"
+              },
+              {
+                "term": "清淨覺心",
+                "explanation": "清淨的覺悟之心。憨山說菩薩以清淨覺心淨彼諸染，染業既空，佛土自然清淨。"
+              },
+              {
+                "term": "淨彼諸染",
+                "explanation": "清淨種種染污。與外在清掃不同，淨彼諸染是以清淨覺心淨染業，染業既空土自淨。"
+              },
+              {
+                "term": "染業",
+                "explanation": "染污之業，心取相所造。染業既空，佛土自然清淨，心淨則土淨。"
+              },
+              {
+                "term": "取相",
+                "explanation": "心中執取相狀。心仍取相，事再多也不清淨，心淨之處莊嚴自然成就。"
               }
             ]
           }
@@ -12402,7 +13046,7 @@
       "sentence_id": "T08n0235_001_p0036_s002",
       "source_text": "何以故？",
       "source_hash": "sha256:78567a572ad3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -12452,6 +13096,48 @@
               {
                 "term": "染業",
                 "explanation": "染污之業。與清淨覺心相對：染業既空土自淨，染業是心取相所造：心淨則染業空，土自淨。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "為什麼呢？",
+            "colloquial_translation": "為什麼這樣說呢？",
+            "dharma_analysis": "須菩提答「不也」後自問何以故，要說明：莊嚴佛土者，為何說則非、又說是名。江味農說，莊嚴佛土者是「標舉之詞」，則非明其不著有，是名明其不著空，兩邊不取。憨山說，莊嚴淨土是「染業既空」後佛土自淨，心淨則土淨。此問次第上分明莊嚴的本體與相狀。",
+            "terms": [
+              {
+                "term": "何以故",
+                "explanation": "為什麼的緣故。此處釋則非是名之故，則非不著有，是名不著空。"
+              },
+              {
+                "term": "標舉之詞",
+                "explanation": "標舉提出之詞。與結論之詞不同，標舉是先舉莊嚴佛土者，再以則非是名釋義。"
+              },
+              {
+                "term": "則非是名",
+                "explanation": "則非明其不著有，是名明其不著空。兩邊都不取，本體與相狀不離。"
+              },
+              {
+                "term": "染業",
+                "explanation": "染污之業。與清淨覺心相對，染業既空土自淨，心淨則染業空。"
+              },
+              {
+                "term": "本體與相狀",
+                "explanation": "本體指莊嚴的實質，相狀指莊嚴的顯現。則非就本體說，是名就相狀說，兩者不離。"
+              },
+              {
+                "term": "淨土",
+                "explanation": "清淨佛土。莊嚴淨土是染業既空後佛土自淨，心淨則土淨。"
               }
             ]
           }
@@ -12600,7 +13286,7 @@
       "sentence_id": "T08n0235_001_p0038_s001",
       "source_text": "「須菩提！",
       "source_hash": "sha256:883e9a6b61bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -12650,6 +13336,60 @@
               {
                 "term": "法身非身",
                 "explanation": "法身不是身相。與報身大身不同，法身非身是清淨法身之體：無形相無數量，非身是名大身。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "須菩提啊！",
+            "colloquial_translation": "須菩提啊！",
+            "dharma_analysis": "無住生心後，佛喚須菩提，由心及身，須彌山王喻證報身不住。江味農《金剛般若波羅蜜經講義》指出，法說無遺，今以喻作證，無非欲聞者更得明了；「有人」暗指大道心之人。憨山《金剛經決疑》指出，佛以「法身非身」破居實土之疑，非土之土是常寂光，真土無形。",
+            "terms": [
+              {
+                "term": "須菩提",
+                "explanation": "佛呼名舉喻，此處為報身不住之提醒。與轉因行呼名不同，此喚是令聽者由心法進看身相。"
+              },
+              {
+                "term": "無住生心",
+                "explanation": "應無所住而生其心，不住色聲香味觸法生心。此句之前法說已明，故再以喻說作證。"
+              },
+              {
+                "term": "報身",
+                "explanation": "福慧圓滿所證之身。與法身不同，報身是勝妙之相，身如須彌山王即就報身說。"
+              },
+              {
+                "term": "須彌山王",
+                "explanation": "喻勝妙報身。江味農指出須彌山王喻勝妙報身，此身微妙，雖有形相，然非地上菩薩不能見。"
+              },
+              {
+                "term": "大道心",
+                "explanation": "發無上菩提之大心。經中「有人」暗指大道心之人，大心為因，大身為果。"
+              },
+              {
+                "term": "法說與喻說",
+                "explanation": "法說直明其理，喻說以比喻作證。法說已闡發無遺，今再以喻說作證，無非欲聞者更得明了。"
+              },
+              {
+                "term": "法身非身",
+                "explanation": "法身不是身相。憨山指出佛以法身非身破報身必居實土之疑：非身之身乃法身，法身非相、真土無形。"
+              },
+              {
+                "term": "真土",
+                "explanation": "法身所居之土，即非土之土。與實土不同，真土無形，不可以莊嚴相見。"
+              },
+              {
+                "term": "常寂光",
+                "explanation": "非土之土所指的寂光淨土。與七寶莊嚴之土不同，常寂光是法身真土，無形無相。"
               }
             ]
           }
@@ -12721,7 +13461,7 @@
       "sentence_id": "T08n0235_001_p0038_s003",
       "source_text": "是身為大不？」",
       "source_hash": "sha256:75cede064417",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -12774,6 +13514,68 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "這身體算大嗎？",
+            "colloquial_translation": "這身軀算大嗎？",
+            "dharma_analysis": "佛以身如須彌山王為喻，問是身為大嗎，是勘問聽者意下對大身的取捨。江味農說，若有人疑勝妙果報身相不同於凡相，不取又何必修六度，此疑正是「此佛舉問之微意也」所在；佛舉問是要人明了，相與非相皆不可取。憨山說，身與土皆空，心與境雙絕，此問「以顯法身無住之理」，法身非相，真土無形。由此可見，大身雖好，若起取大身之念便住於身相；念破之處，大身自現而不取。",
+            "terms": [
+              {
+                "term": "須彌山王",
+                "explanation": "佛經中最高的山，此處比喻身體高大如須彌山王。佛以此喻勘問聽者對大身的取捨。"
+              },
+              {
+                "term": "果報身相",
+                "explanation": "修行果報所得的莊嚴身相。有人疑勝妙果報身相不同於凡相，不取又何必修六度。"
+              },
+              {
+                "term": "六度",
+                "explanation": "布施、持戒、忍辱、精進、禪定、般若六種到彼岸的修行。此處指修六度求果報身相之疑。"
+              },
+              {
+                "term": "舉問微意",
+                "explanation": "舉問的微妙用意。與隨口問不同，舉問微意是防疑，佛舉問令明相與非相皆不可取。"
+              },
+              {
+                "term": "非相",
+                "explanation": "非相狀、離相之義。相與非相皆不可取，取大身即住身相。"
+              },
+              {
+                "term": "法身無住",
+                "explanation": "法身無所住著。與住身相不同，法身無住是身土皆空、心境雙絕，法身非相，真土無形。"
+              },
+              {
+                "term": "心境雙絕",
+                "explanation": "心與外境兩邊都離。身與土皆空，心與境雙絕，始是般若極則，法身無住之理由此顯明。"
+              },
+              {
+                "term": "身土皆空",
+                "explanation": "身與土皆空無自性。法身非相，真土無形，身土皆空、心境雙絕。"
+              },
+              {
+                "term": "凡相",
+                "explanation": "凡夫之相。勝妙果報身相不同於凡相之疑，正是佛舉問的微意所在。"
+              },
+              {
+                "term": "真土",
+                "explanation": "真實佛土。法身非相，真土無形，身土皆空。"
+              },
+              {
+                "term": "身相",
+                "explanation": "身體之相。起取大身之念便住於身相，念破則大身自現而不取。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -12781,7 +13583,7 @@
       "sentence_id": "T08n0235_001_p0039_s001",
       "source_text": "須菩提言：「甚大，世尊！",
       "source_hash": "sha256:e3d3e00e3a22",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -12832,6 +13634,40 @@
               {
                 "term": "真土無形",
                 "explanation": "真實佛土無形相。與報土有形不同，真土無形是常寂光土：法身非相，真土無形，大小無可說。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "須菩提說：「非常大，世尊！",
+            "colloquial_translation": "須菩提說：「非常大，世尊！",
+            "dharma_analysis": "佛問是身為大不，須菩提答「甚大，世尊」，下文再釋所以然。江味農《金剛般若波羅蜜經講義》說「若疑勝妙果報身相，不同凡相」，便會疑修行何為；憨山《金剛經決疑》說「法身非相」，真土無形。依此義，法身既非身相，亦非有形之土，大小在取不取，不在形相。",
+            "terms": [
+              {
+                "term": "是身為大不",
+                "explanation": "這身大不大的問語。與問形相大小不同，此問問取捨：勝妙報身大不大？答在非身是名大身。"
+              },
+              {
+                "term": "果報身相",
+                "explanation": "果報之身相。與法身之體不同，果報身相是勝妙高大之相：雖不無此相，而實不存有所得。"
+              },
+              {
+                "term": "真土無形",
+                "explanation": "真實佛土無形相。與報土有形不同，真土無形是常寂光土：法身非相，真土無形，大小無可說。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛的真實本體，無形相、無數量。與報身不同，法身就體而言非身：既非身相，亦非有形之土。"
               }
             ]
           }
@@ -12902,7 +13738,7 @@
       "sentence_id": "T08n0235_001_p0039_s003",
       "source_text": "佛說非身，是名大身。」",
       "source_hash": "sha256:6dff4ef3578f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -12960,6 +13796,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "佛說這不是身，所以名為大身。」",
+            "colloquial_translation": "佛說這其實不是實有的身，只是稱為大身。」",
+            "dharma_analysis": "答「甚大」之後，須菩提自問何以故，釋明：佛說非身，是名大身。江味農《金剛般若波羅蜜經講義》說非身是就法身之體而言，「意顯約體言，故說非身」：法身無形相、無數量；是名大身是就報身的相狀而言，「意顯約相言，故說甚大」：報身勝妙高大，所以假名為大身。憨山《金剛經決疑》說「非土之土，常寂光也」「法身非相，真土無形」：法身既非身相，亦非有形之土。依此義，執著大身相的心正被照破：住在身相上，法身未證，大身也無從安立。落點在非身處：就體說非身、就相狀說大身，大身不取，法身自證。",
+            "terms": [
+              {
+                "term": "非身",
+                "explanation": "不是身相，約法身之體言。與報身大身不同，非身是清淨法身之體：無形相無數量，豈有大小可說。"
+              },
+              {
+                "term": "是名大身",
+                "explanation": "所以叫做大身，約報身之相言。與實有大身相不同，是名是名相之語：就報身名相言甚大，不存所得。"
+              },
+              {
+                "term": "就體就相",
+                "explanation": "就本體言、就相狀言。與混為一談不同，就體說非身、就相狀說大身：體相分明，不取身相，法身自證。"
+              },
+              {
+                "term": "常寂光",
+                "explanation": "法身所居真土，常住寂靜光明，非土之土。與有形報土不同，常寂光無形：法身非相，真土無形。"
+              },
+              {
+                "term": "報身",
+                "explanation": "佛果報所感勝妙高大之身。與法身之體不同，報身就相狀而言：勝妙高大，所以假名為大身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -12967,7 +13841,7 @@
       "sentence_id": "T08n0235_001_p0040_s001",
       "source_text": "「須菩提！",
       "source_hash": "sha256:883e9a6b61bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -13017,6 +13891,48 @@
               {
                 "term": "喻顯法殊勝",
                 "explanation": "以比喻顯明法之殊勝。與喻說證法說不同，喻顯法殊勝是河沙喻顯持經之勝：四句偈即法身全體。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "須菩提啊！",
+            "colloquial_translation": "須菩提啊！",
+            "dharma_analysis": "報身不住後，佛喚須菩提，轉入校量：恒河沙喻。江味農《金剛般若波羅蜜經講義》說須菩提深領佛旨，知所說無非「借有為法之極大福德，作一比例」，顯持說無為法福德更大。憨山《金剛經決疑》說「此以喻顯法殊勝也」。此句由身相進到校量：先聽沙喻，再看校量。",
+            "terms": [
+              {
+                "term": "須菩提",
+                "explanation": "佛呼名轉經功校量，此處為恒河沙喻之提醒。與舉喻呼名不同，此喚是令聽者由身相進看福德。"
+              },
+              {
+                "term": "校量",
+                "explanation": "比較衡量福德勝劣。與單看數量不同，校量是借有為極大福德作比例，顯無為持經福德更大。"
+              },
+              {
+                "term": "有為法與無為法",
+                "explanation": "有為法是生滅造作之法，如寶施之福；無為法是不生滅之法，如持說此經。校量勝負在漏無漏。"
+              },
+              {
+                "term": "喻顯法殊勝",
+                "explanation": "以比喻顯明法之殊勝。恒河沙喻顯持經之勝，四句偈即法身全體。"
+              },
+              {
+                "term": "福德",
+                "explanation": "修善所得的功德果報。此處借有為法之極大福德作比例，顯持說無為法福德更大，勝負在漏無漏。"
+              },
+              {
+                "term": "恒河沙",
+                "explanation": "恒河中沙數之喻，極言數量之多。校量以恒河沙數七寶之福作比例，顯持經四句偈之福更大。"
               }
             ]
           }
@@ -14095,7 +15011,7 @@
       "sentence_id": "T08n0235_001_p0047_s003",
       "source_text": "所以者何？",
       "source_hash": "sha256:44e1f92edcc6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14144,6 +15060,47 @@
               {
                 "term": "我見",
                 "explanation": "執有實我、實法的見解，是妄想的別名。與一般意見不同，我見是見惑的根本，處處執著皆由此生。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "為什麼呢？",
+            "colloquial_translation": "為什麼這樣說？",
+            "dharma_analysis": "「所以者何」是佛自問自答，問為何奉持此名。江味農說，此句含三義：如何而斷、從何斷起、因何須斷；斷我見在明了一切法本無有定，久久觀照自化。由此可見，不問所以然，功夫便無著力處；下手前先想清這三問，再以觀照下手，久久自化。",
+            "terms": [
+              {
+                "term": "所以者何",
+                "explanation": "為什麼這樣說呢，是佛自設問答的標示語。與弟子發問不同，此是佛自己提出問題再逐一解答。"
+              },
+              {
+                "term": "我見",
+                "explanation": "執有實我、實法的見解，是見惑的根本。處處執著皆由此生，斷我見只在明了一切法本無有定。"
+              },
+              {
+                "term": "一切法本無有定",
+                "explanation": "一切法皆緣生無自性、沒有固定不變的實體。明了此義，久久觀照，我見自化。"
+              },
+              {
+                "term": "觀照",
+                "explanation": "以智慧照察諸法實相。久久觀照一切法本無有定，我見便自化。"
+              },
+              {
+                "term": "三義",
+                "explanation": "如何而斷、從何斷起、因何須斷三問。江味農說所以者何一句含此三義，下手前須想清。"
+              },
+              {
+                "term": "奉持",
+                "explanation": "領受持守。佛自問為何奉持此名，要先想清斷我見的三問，再依之修行。"
               }
             ]
           }
@@ -15072,7 +16029,7 @@
       "sentence_id": "T08n0235_001_p0052_s002",
       "source_text": "於意云何？",
       "source_hash": "sha256:3e03a3f6d286",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15121,6 +16078,51 @@
               {
                 "term": "本性",
                 "explanation": "眾生本具的佛性，與諸佛同體。與習氣不同，本性本自清淨，迷相而不自知，故須迴光返照。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "你覺得如何？",
+            "colloquial_translation": "你怎麼看？",
+            "dharma_analysis": "佛問「於意云何」，探的是見佛之道。江味農《金剛般若波羅蜜經講義》指出，此問是為遮疑：世界既非世界，佛現三十二相應身何為；如來現應身是為令眾生迴光返照、自見本性，著相則所見乃應身之相、非法身之體。落點：見相時迴光自心，問一句「能見的，是誰」。",
+            "terms": [
+              {
+                "term": "三十二相",
+                "explanation": "佛應身具足的三十二種莊嚴相貌。佛現三十二相是為令眾生迴光返照，不是令眾生著相。"
+              },
+              {
+                "term": "應身",
+                "explanation": "佛隨眾生機緣示現之身。著於應身之相，所見只是應身，非法身之體。"
+              },
+              {
+                "term": "迴光返照",
+                "explanation": "把向外攀緣的光明回轉照自心。與向外尋求不同，迴光返照是借相回照本性，相是引子不是歸宿。"
+              },
+              {
+                "term": "法身之體",
+                "explanation": "佛的真實本體，無相而遍在。與應身之相不同，法身之體不可相見。"
+              },
+              {
+                "term": "本性",
+                "explanation": "眾生本具的佛性，與諸佛同體。本性本自清淨，迷相而不自知，故須迴光返照。"
+              },
+              {
+                "term": "於意云何",
+                "explanation": "你覺得如何。此處佛以此問探見佛之道，引出三十二相見如來之問。"
+              },
+              {
+                "term": "世界",
+                "explanation": "世間世界。江味農指出世界非世界、只是假名，故佛現三十二相應身何為之疑須遮。"
               }
             ]
           }
@@ -15807,7 +16809,7 @@
       "sentence_id": "T08n0235_001_p0055_s004",
       "source_text": "若復有人得聞是經，信心清淨，則生實相，當知是人，成就第一希有功德。",
       "source_hash": "sha256:e3152d26a499",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15870,6 +16872,56 @@
               {
                 "term": "信為道源",
                 "explanation": "信是入道的源頭、功德之母。與信只是入門不同，信貫徹解行證，信心圓滿便心清淨。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "倘若有人聽到了這部經，信得真切、心地清淨，實相便會在心中顯現；須知這樣的人，已成就最難得的第一希有功德。",
+            "colloquial_translation": "若有人聽聞此經，信心清淨，實相便生起，要知道這人成就第一希有功德。",
+            "dharma_analysis": "須菩提說：若有人得聞是經，信心清淨，則生實相，成就第一希有功德。江味農《金剛般若波羅蜜經講義》說信心清淨雖只說一個「信」字，解、行、證都攝在其中，「信為道源功德母」：由信文字般若而起觀照般若，「遣之又遣，至於絕對之無」，信心方能清淨；實相之生是無生而生，性光顯現。憨山《金剛經決疑》說聞而能信、自心清淨，則實相現前、諸妄消滅。依此義，把信看成起點小事的輕忽正被照破：信到清淨，實相自現。落點在信上：信不是信一句話，而是信到心裡的執著一分分遣盡。",
+            "terms": [
+              {
+                "term": "信心清淨",
+                "explanation": "信此法而心清淨不染。與盲信不同，信心清淨含解行證：信中起觀照，遣盡執情，心自清淨。"
+              },
+              {
+                "term": "實相",
+                "explanation": "諸法真實的本體，即性體，無相無不相。與相狀不同，實相生起是性光顯現、無生而生：信心清淨，便是實相現前，諸妄（虛妄執著）消滅。"
+              },
+              {
+                "term": "第一希有功德",
+                "explanation": "最殊勝難得的功德。與福德不同，功德賅福慧言：不著相而修，福德即是功德，成就的是自覺覺他之德。"
+              },
+              {
+                "term": "信為道源",
+                "explanation": "信是入道的源頭、功德之母。與信只是入門不同，信貫徹解行證：信心具足，而後乃能解足、行足、證足，信心圓滿便心清淨。"
+              },
+              {
+                "term": "文字般若",
+                "explanation": "經文文字所詮的般若。與觀照般若不同，文字般若是所信之教：由信文字般若而起觀照般若。"
+              },
+              {
+                "term": "觀照般若",
+                "explanation": "依教起觀照、遣除執著的般若。與文字般若不同，觀照般若是能觀之智：遣之又遣，遣到絕對之無，信心方能清淨。"
+              },
+              {
+                "term": "解行證",
+                "explanation": "理解、行持、證悟三者。與單一理解不同，解行證都攝在信心清淨一信字中：信而解、解而行、行而證。"
+              },
+              {
+                "term": "絕對之無",
+                "explanation": "不是對有說無的無，而是遣盡能遣與所遣、有無四句皆無的究竟空寂。與偏空之無不同，絕對之無是執情遣盡之處：遣之又遣至於此，信心方能清淨；徹底言之，連此無亦無，方是究竟清淨。"
               }
             ]
           }
@@ -16064,7 +17116,7 @@
       "sentence_id": "T08n0235_001_p0055_s008",
       "source_text": "我今得聞如是經典，信解、受持不足為難，若當來世後五百歲，其有眾生得聞是經，信解、受持，是人則為第一希有。",
       "source_hash": "sha256:65bfb690f778",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16105,7 +17157,7 @@
           "content": {
             "literal_translation": "我現在聽到這樣的經典，相信理解、領受奉持不算難；假如將來後五百歲的時候，有眾生聽到這部經，相信理解、領受奉持，這個人就是第一希有。",
             "colloquial_translation": "我今天聽聞此經能信解受持不算難，若後五百歲有人能信解受持，那才是第一希有。",
-            "dharma_analysis": "須菩提說：我今得聞信解受持不足為難，若當來世後五百歲有眾生能信解受持，是人則為第一希有。江味農《金剛般若波羅蜜經講義》說末世眾生我法等執較薄者，方能於濁惡世中得聞此法、超出常流信解受持。憨山《金剛經決疑》說後五百歲五濁惡重、魔強法弱之時，能信此法者甚為難也。這照破我們自認生在末世便放棄的心：難，正是希有之所在；能信一分，便勝常流一分。落點：不拿時代當藉口，今日能信解一分，今日便走在希有之路上。",
+            "dharma_analysis": "須菩提說：我今得聞信解受持不足為難，若當來世後五百歲有眾生能信解受持，是人則為第一希有。江味農《金剛般若波羅蜜經講義》說末世眾生我法二執較薄者，方能於濁惡世中得聞此法、超出常流信解受持。憨山《金剛經決疑》說後五百歲五濁惡重、魔強法弱之時，能信此法者甚為難也。這照破我們自認生在末世便放棄的心：難，正是希有之所在；能信一分，便勝常流一分。落點：不拿時代當藉口，今日能信解一分，今日便走在希有之路上。",
             "terms": [
               {
                 "term": "信解受持",
@@ -16118,6 +17170,56 @@
               {
                 "term": "第一希有",
                 "explanation": "最為稀少難得。與一般難得不同，第一希有是末世中能離四相信受此法之人，世間第一難逢。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "我現在聽到這樣的經典，相信理解、領受奉持不算難；假如將來後五百歲的時候，有眾生聽到這部經，相信理解、領受奉持，這個人就是第一希有。",
+            "colloquial_translation": "我今天聽聞此經能信解受持不算難，若後五百歲有人能信解受持，那才是第一希有。",
+            "dharma_analysis": "須菩提說，我今得聞如是經典，信解、受持不足為難；若當來世後五百歲有眾生得聞是經而能信解、受持，是人則為第一希有。江味農說，末世眾生中，我執、法執較薄者，方能於濁惡世中得聞此法，並超出常流而信解受持。憨山說，後五百歲是五濁惡重、魔強法弱之時，能信此法者甚為難得。由此可見，難正是希有之所在；不拿時代當藉口，今日能信解一分，今日便走在希有之路上。",
+            "terms": [
+              {
+                "term": "信解受持",
+                "explanation": "相信、理解並領納持守。與只信不解不同，信解受持是信中有解、解中能持，三者一貫。"
+              },
+              {
+                "term": "後五百歲",
+                "explanation": "佛滅後五百年起的末法時期。與正法時期不同，後五百歲濁惡深重，能信此法者更為難得。"
+              },
+              {
+                "term": "第一希有",
+                "explanation": "最為稀少難得。與一般難得不同，第一希有是末世中能離四相信受此法之人，世間第一難逢。"
+              },
+              {
+                "term": "我執",
+                "explanation": "執著有實我之執。我執較薄者，方能於濁惡世中得聞此法。"
+              },
+              {
+                "term": "法執",
+                "explanation": "執著有實法之執。法執較薄者，方能超出常流而信解受持。"
+              },
+              {
+                "term": "五濁",
+                "explanation": "劫濁、見濁、煩惱濁、眾生濁、命濁五種濁惡。後五百歲五濁惡重、魔強法弱，能信此法者甚為難得。"
+              },
+              {
+                "term": "魔強法弱",
+                "explanation": "末世魔力強盛、佛法勢弱之時。魔強法弱之時能信此法者甚為難得。"
+              },
+              {
+                "term": "常流",
+                "explanation": "一般眾生的常態之流。超出常流是超出一般眾生隨波逐流的狀態，於濁惡世中信解受持此法。"
               }
             ]
           }
@@ -16553,7 +17655,7 @@
       "sentence_id": "T08n0235_001_p0056_s002",
       "source_text": "若復有人得聞是經，不驚、不怖、不畏，當知是人甚為希有。",
       "source_hash": "sha256:7e162f7456e8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16611,6 +17713,68 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "若再有人得聞這部經，不驚、不怖、不畏，應當知道這個人非常稀有。",
+            "colloquial_translation": "如果有人聽到這部經，心裡不驚訝、不害怕、不退縮，要知道這個人實在難得。",
+            "dharma_analysis": "佛說，若復有人得聞是經，不驚、不怖、不畏，當知是人甚為希有。江味農引天親論、智者疏之說：不驚即是信，不怖即是解，不畏即是受持；著有的凡夫聽到相皆虛妄會驚，執法的二乘聽到法不應取會怖，兩者都怕談般若。憨山說，此法機大而聞者機小，聞者多生驚疑怖畏，若聞而不驚、不怖、不畏，便甚為希有。由此可見，怕是把空聽成斷滅而起；聞法先安頓怕心，先信此法、解其並非斷滅，怕退了，信解才進得來。",
+            "terms": [
+              {
+                "term": "不驚不怖不畏",
+                "explanation": "聞法不驚愕、不惶惑、不怯退。與無感覺不同，不驚是信、不怖是解、不畏是受持，三者對應信解行。"
+              },
+              {
+                "term": "信解受持",
+                "explanation": "相信、理解並領納持守。不驚即是信，不怖即是解，不畏即是受持。"
+              },
+              {
+                "term": "著有",
+                "explanation": "執著於有、執相為實。著有的凡夫聽到相皆虛妄會驚，怕自己的立足點被抽掉。"
+              },
+              {
+                "term": "二乘",
+                "explanation": "聲聞、緣覺二乘。此處指執法的二乘，聽到法不應取會怖。"
+              },
+              {
+                "term": "般若",
+                "explanation": "照見諸法空性的智慧。著有與執法者都怕談般若，因怕空理抽掉立足點。"
+              },
+              {
+                "term": "斷滅",
+                "explanation": "斷滅空見，以為空是什麼都沒有。怕是把空聽成斷滅而起，解其並非斷滅，怕才退。"
+              },
+              {
+                "term": "甚為希有",
+                "explanation": "非常稀少難得。與第一希有同義，甚為希有是聞法不驚怖者，末世中更為難逢。"
+              },
+              {
+                "term": "凡夫",
+                "explanation": "未斷煩惱的眾生。著有的凡夫聽到相皆虛妄會驚。"
+              },
+              {
+                "term": "空",
+                "explanation": "諸法無自性之空性，非斷滅。怕是把空聽成斷滅而起，解其並非斷滅怕才退。"
+              },
+              {
+                "term": "機",
+                "explanation": "根機，眾生領受佛法的根器深淺。法大機小是此法甚深、聞者的根機卻淺，所以多生驚疑怖畏。"
+              },
+              {
+                "term": "執法",
+                "explanation": "執著於法、執法為實。執法的二乘聽到法不應取會怖，與著有執相相對。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16618,7 +17782,7 @@
       "sentence_id": "T08n0235_001_p0056_s003",
       "source_text": "何以故？",
       "source_hash": "sha256:78567a572ad3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16667,6 +17831,47 @@
               {
                 "term": "從此經出",
                 "explanation": "一切諸佛與無上菩提法皆由此經生出。與由此經記載不同，從此經出是般若為諸佛母，成佛必經此門。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "為什麼呢？",
+            "colloquial_translation": "為什麼這樣說呢？",
+            "dharma_analysis": "佛自問何以故，要說明不驚不怖不畏之故。江味農說，「第一波羅蜜」三句正說明不驚不怖不畏乃至第一希有之故；諸佛及無上法皆從此經出，不從此入便是自絕其路，哪裡怕得起。由此可見，怕般若像怕一道門；此問次第上轉怕為敬，諸佛皆從此出，更當入門信解。",
+            "terms": [
+              {
+                "term": "何以故",
+                "explanation": "為什麼呢。此處佛自問，要說明不驚不怖不畏之所以然。"
+              },
+              {
+                "term": "第一波羅蜜",
+                "explanation": "般若波羅蜜，六度之首、諸度之母。與其他五度不同，第一是般若領袖諸度，諸度離般若不成波羅蜜。"
+              },
+              {
+                "term": "無上法",
+                "explanation": "無上菩提之法。一切諸佛及無上法皆從此經出，成佛必經此門。"
+              },
+              {
+                "term": "從此經出",
+                "explanation": "一切諸佛與無上菩提法皆由此經生出。與由此經記載不同，從此經出是般若為諸佛母。"
+              },
+              {
+                "term": "自絕其路",
+                "explanation": "自己斷絕成佛之路。與被拒於門外不同，自絕是怕談般若而不入門，自己把路堵死。"
+              },
+              {
+                "term": "般若",
+                "explanation": "照見諸法空性的智慧，第一波羅蜜。怕般若像怕一道門，怕門者進不了門。"
               }
             ]
           }
@@ -16860,7 +18065,7 @@
       "sentence_id": "T08n0235_001_p0056_s007",
       "source_text": "忍辱波羅蜜，如來說非忍辱波羅蜜。",
       "source_hash": "sha256:70f59a4160b5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16915,6 +18120,52 @@
               {
                 "term": "五蘊本性空",
                 "explanation": "五蘊本來性空無自性。與五蘊不存在不同，本性空是蘊雖現前而無實體，達此則割截不生瞋。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "忍辱波羅蜜，如來說不是忍辱波羅蜜。",
+            "colloquial_translation": "忍辱波羅蜜，如來說它也不是一個可以執著的「忍辱」相。",
+            "dharma_analysis": "佛說忍辱波羅蜜，如來說非忍辱波羅蜜，是說忍辱若執相便不成波羅蜜。江味農說，行忍辱法者若不學般若，便不知離忍辱法相；不離法相則瞋恨生，瞋恨一生，忍辱的功行便破；能離法相，非法相亦隨之而離。憨山說，我相、人相、眾生相、壽者相未忘便生瞋恨，能不瞋，是因達五蘊本性空之故。由此可見，忍時若記著「我在忍、他欠我」，瞋恨的種子已埋下；看清無我可辱、無人可恨，忍才成為波羅蜜。",
+            "terms": [
+              {
+                "term": "忍辱波羅蜜",
+                "explanation": "能忍辱而到彼岸的修行。與硬忍不同，忍辱波羅蜜須般若統攝，離相而忍方能到彼岸。"
+              },
+              {
+                "term": "般若",
+                "explanation": "照見諸法空性的智慧。行忍辱法者若不學般若，便不知離忍辱法相。"
+              },
+              {
+                "term": "法相",
+                "explanation": "心中所執之法的相狀。不離法相則瞋恨生，瞋恨一生忍辱功行便破。"
+              },
+              {
+                "term": "非法相",
+                "explanation": "與法相相對的瞋恨執著。法相是執法，非法相是執非法，能離法相，非法相亦隨之而離。"
+              },
+              {
+                "term": "四相",
+                "explanation": "我相、人相、眾生相、壽者相四種執相。四相未忘便生嗔恨，達五蘊本性空則不嗔。"
+              },
+              {
+                "term": "五蘊本性空",
+                "explanation": "五蘊是色、受、想、行、識五種積聚；五蘊本來性空無自性。與五蘊不存在不同，本性空是蘊雖現前而無實體，達此則不生瞋恨。"
+              },
+              {
+                "term": "執相",
+                "explanation": "執著於相、執相為實。忍辱若執相便不成波羅蜜，離相而忍方能到彼岸。"
               }
             ]
           }
@@ -17874,7 +19125,7 @@
       "sentence_id": "T08n0235_001_p0058_s001",
       "source_text": "「須菩提！",
       "source_hash": "sha256:883e9a6b61bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17923,6 +19174,63 @@
               {
                 "term": "契證",
                 "explanation": "契合證入實相。與理解義理不同，契證是依語修觀而親證，如佛之所證者證得之。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "「須菩提啊！",
+            "colloquial_translation": "「須菩提啊！",
+            "dharma_analysis": "佛呼「須菩提」，轉入證佛語真實。江味農說，下文真語者、實語者、如語者、不誑語者、不異語者五語，意在令人依如是語修觀行，契證實相；眾生不必驚、不必怖、不必畏，但如是信解受持，皆能如佛親證。此呼先安疑心，再證佛語真實；疑心起時，先依此五語自驗。",
+            "terms": [
+              {
+                "term": "真語者",
+                "explanation": "說真實不虛之語者。真語是如其親證而說，語語從性海流出。"
+              },
+              {
+                "term": "實語者",
+                "explanation": "說真實不虛之語者。實語與真語同指佛說法如其所證，真實不虛。"
+              },
+              {
+                "term": "如語者",
+                "explanation": "如其所證而說者。如語是依實相而說，不增不減。"
+              },
+              {
+                "term": "不誑語者",
+                "explanation": "不欺誑之語者。佛語不誑，眾生可信受依語修觀行。"
+              },
+              {
+                "term": "不異語者",
+                "explanation": "無異語、語無前後矛盾者。佛語看似忽言非忽言是，背後是親證的實相。"
+              },
+              {
+                "term": "觀行",
+                "explanation": "依語修觀之行。依如是語修觀行，則合乎圓中而得契證實相。"
+              },
+              {
+                "term": "契證實相",
+                "explanation": "契合證入實相。與理解義理不同，契證是依語修觀而親證，如佛之所證者證得之。"
+              },
+              {
+                "term": "親證",
+                "explanation": "親自證得實相。與聽聞推測不同，親證是佛自證境界，說法如其所證，故可信受。"
+              },
+              {
+                "term": "信解受持",
+                "explanation": "相信、理解並領納持守。眾生如是信解受持，皆能如佛親證而證得。"
+              },
+              {
+                "term": "如是語",
+                "explanation": "下文真語者、實語者、如語者、不誑語者、不異語者五語所說之語。依如是語修觀行，則合乎圓中而得契證實相。"
               }
             ]
           }
@@ -18697,7 +20005,7 @@
       "sentence_id": "T08n0235_001_p0062_s002",
       "source_text": "以要言之，是經有不可思議、不可稱量、無邊功德。",
       "source_hash": "sha256:f457137a3c71",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18759,6 +20067,72 @@
               {
                 "term": "四句",
                 "explanation": "有、無、亦有亦無、非有非無四種邊見。與四句偈不同，四句是邊見的四種落處，離四句方顯無邊。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "用要點來說，這部經有不可思議、不可稱量、無邊的功德。",
+            "colloquial_translation": "總括地說，這部經有不可思議、不可稱量、無邊的功德。",
+            "dharma_analysis": "佛總括說，以要言之，是經有不可思議、不可稱量、無邊功德。江味農說，不可思議是法身之體，不可稱量是報化之用，無邊是離四句而邊見盡無，中道自然圓滿；全經以無住二字為唯一主旨。憨山說，此般若之德不可思議，所以果報亦不可思議。由此可見，功德的邊際用心思量也量不到，量不到正因離四句；修功德而不量功德，離四句而行，功德自然無邊。",
+            "terms": [
+              {
+                "term": "不可思議",
+                "explanation": "不可用心思議度。與難懂不同，不可思議是法身性體離名言心緣，思議所不能及。"
+              },
+              {
+                "term": "不可稱量",
+                "explanation": "不可稱說計量。與數量龐大不同，不可稱量是報化妙用無量無邊，稱量所不能及。"
+              },
+              {
+                "term": "無邊",
+                "explanation": "離四句、邊見盡無。與邊際遙遠不同，無邊是有無二邊俱離，中道自圓。"
+              },
+              {
+                "term": "四句",
+                "explanation": "有、無、亦有亦無、非有非無四種邊見。與四句偈不同，四句是邊見的四種落處，離四句方顯無邊。"
+              },
+              {
+                "term": "法身",
+                "explanation": "清淨自性之身、實相之體。不可思議是法身之體，離名言心緣。"
+              },
+              {
+                "term": "報化",
+                "explanation": "報身與化身之用。不可稱量是報化之用，妙用無量無邊。"
+              },
+              {
+                "term": "中道",
+                "explanation": "不落有無二邊之道。離四句而邊見盡無，中道自然圓滿。"
+              },
+              {
+                "term": "無住",
+                "explanation": "無所住著。全經以無住二字為唯一主旨，離四句而行功德自然無邊。"
+              },
+              {
+                "term": "般若",
+                "explanation": "照見諸法空性的智慧。此般若之德不可思議，所以果報亦不可思議。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所積之德。是經有不可思議、不可稱量、無邊功德，修功德而不量功德。"
+              },
+              {
+                "term": "果報",
+                "explanation": "修行之果。般若之德不可思議，所以果報亦不可思議。"
+              },
+              {
+                "term": "邊見",
+                "explanation": "落於有無二邊之見。離四句而邊見盡無，中道自然圓滿。"
               }
             ]
           }
@@ -19042,7 +20416,7 @@
                 "explanation": "好樂契合小乘不了義法。與修小法不同，樂是契入、好樂，表機教相扣於小法而與大法不相應。"
               },
               {
-                "term": "我見等四見",
+                "term": "四見",
                 "explanation": "能取之妄見，四相之病根。與四相不同，四見是能執，四相是所執，遣見方能淨除幻相。"
               }
             ]
@@ -19788,7 +21162,7 @@
       "sentence_id": "T08n0235_001_p0066_s004",
       "source_text": "當知是經義不可思議，果報亦不可思議。」",
       "source_hash": "sha256:73312f6e3edc",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19847,6 +21221,60 @@
               {
                 "term": "心行處滅",
                 "explanation": "心念行處滅盡、不起攀緣。與壓念不同，心行處滅是念念不起、性光自現，不可思議。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "應當知道這部經的意義不可思議，果報也是不可思議的。」",
+            "colloquial_translation": "應當知道這部經的義理不可思議，果報也不可思議。」",
+            "dharma_analysis": "佛說當知是經義不可思議，果報亦不可思議。江味農《金剛般若波羅蜜經講義》指出，是經義趣專遣情執以證空寂之性，果報即是證得不可緣念之性，直須言語道斷、心行處滅方許少分相應；不知向不可思議中觀照契入，便與經義乖違。憨山《金剛經決疑》指出，以此般若之德不可思議，故果報亦不可思議。這照破我們用思議心修不可思議法的矛盾：思議愈多，離性愈遠。落點：修行向言語道斷處用功——念頭放下處，少分相應，思議之疑自歇。",
+            "terms": [
+              {
+                "term": "義不可思議",
+                "explanation": "經義不可心思議度。與義理難懂不同，義不可思議是專遣情執證空寂性，思議所不能及。"
+              },
+              {
+                "term": "果報不可思議",
+                "explanation": "所證果報亦不可思議。與果報難料不同，果報是證得不可緣念之性，惟證方知。"
+              },
+              {
+                "term": "情執",
+                "explanation": "情感與執著。經義專遣情執以證空寂之性，情執不遣，思議愈多離性愈遠。"
+              },
+              {
+                "term": "言語道斷",
+                "explanation": "言語之路斷絕、說不出。與沉默不同，言語道斷是性體非言說所及，說盡處正是斷處。"
+              },
+              {
+                "term": "心行處滅",
+                "explanation": "心念行處滅盡、不起攀緣。與壓念不同，心行處滅是念念不起、性光自現。"
+              },
+              {
+                "term": "少分相應",
+                "explanation": "少分契合相應。直須言語道斷、心行處滅，方許少分相應，非思議所能全及。"
+              },
+              {
+                "term": "空寂之性",
+                "explanation": "空寂的本性。經義專遣情執以證空寂之性，情執遣盡，性光自現，思議所不能及。"
+              },
+              {
+                "term": "緣念",
+                "explanation": "攀緣憶念之心。果報是證得不可緣念之性，心不攀緣，惟證方知。"
+              },
+              {
+                "term": "般若",
+                "explanation": "照見諸法空性的智慧。憨山指出以此般若之德不可思議，故果報亦不可思議。"
               }
             ]
           }
@@ -20241,7 +21669,7 @@
       "sentence_id": "T08n0235_001_p0068_s004",
       "source_text": "須菩提！",
       "source_hash": "sha256:a27105ce3321",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20290,6 +21718,51 @@
               {
                 "term": "反言",
                 "explanation": "從反面立說。與正面肯定不同，反言先指出不合之處，讓人看清界線在哪裡。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "須菩提啊！",
+            "colloquial_translation": "須菩提啊！",
+            "dharma_analysis": "佛喚「須菩提」，把下文重判鄭重交到他手上。江味農說，下文是反言釋義：若不生如是心，便有對待分別，未脫我相、人相、眾生相、壽者相，依然凡夫。此喚次第上提醒聽者提起精神，因下文判語要拆掉「我度眾生」這個念頭的根。讀經先停一停，問此句照我哪一念。",
+            "terms": [
+              {
+                "term": "須菩提",
+                "explanation": "佛的弟子，解空第一的長老。與泛稱聽眾不同，須菩提是當機請法者，佛喚他是把要義鄭重交代給代表大眾的人。"
+              },
+              {
+                "term": "呼名",
+                "explanation": "直呼其名以引起注意。與敘述不同，呼名是當面提醒，使聽者提起精神承接下文的重判。"
+              },
+              {
+                "term": "反言",
+                "explanation": "從反面立說。與正面肯定不同，反言先指出不合之處，讓人看清界線在哪裡。"
+              },
+              {
+                "term": "對待分別",
+                "explanation": "能所對待的分別心。若不生如是心，便有對待分別，依然是凡夫。"
+              },
+              {
+                "term": "四相",
+                "explanation": "我相、人相、眾生相、壽者相四種執相。未脫四相，依然是凡夫。"
+              },
+              {
+                "term": "凡夫",
+                "explanation": "未脫四相的眾生。未脫我相、人相、眾生相、壽者相，依然凡夫。"
+              },
+              {
+                "term": "如是心",
+                "explanation": "如經所說之心、無住之心。若不生如是心，便有對待分別。"
               }
             ]
           }
@@ -21729,7 +23202,7 @@
       "sentence_id": "T08n0235_001_p0073_s001",
       "source_text": "「須菩提！",
       "source_hash": "sha256:883e9a6b61bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21778,6 +23251,59 @@
               {
                 "term": "喻說",
                 "explanation": "以比喻來說明。與法說不同：法說直明其理，喻說以事實證明，使理更可信而有徵。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "須菩提啊！",
+            "colloquial_translation": "須菩提啊！",
+            "dharma_analysis": "佛喚須菩提，轉用比喻：譬如人身長大。江味農《金剛般若波羅蜜經講義》指出，上來就名號、果德、諸法說明如如之理，皆是法說；此就報身說明如如之理，是喻說，恐聞法說不了然者因喻說而得了然。落點：佛就近取人身作喻，近事一明，遠理自近。",
+            "terms": [
+              {
+                "term": "須菩提",
+                "explanation": "當機長老。此處呼名轉入比喻說明，提醒聽者下文以人身為喻。"
+              },
+              {
+                "term": "譬如",
+                "explanation": "拿眼前近事來比方說明遠理。與直說不同，譬如是借近事明遠理，使不了然者得了然。"
+              },
+              {
+                "term": "名號",
+                "explanation": "佛的名號。上來就名號說明如如之理，屬法說，名號即非名號而假立。"
+              },
+              {
+                "term": "果德",
+                "explanation": "佛果的功德。上來就果德說明如如之理，屬法說，果德不著相。"
+              },
+              {
+                "term": "諸法",
+                "explanation": "一切法。上來就諸法說明如如之理，屬法說，諸法即非諸法而假名。"
+              },
+              {
+                "term": "明如",
+                "explanation": "說明如如之理。如如是諸法平等一如之理；上來就名號、果德、諸法明如是法說，此就報身明如是喻說。"
+              },
+              {
+                "term": "法說",
+                "explanation": "直明其理的說法。上來就名號、果德、諸法說明如如之理皆是法說，法說未了然者再以喻說助明。"
+              },
+              {
+                "term": "喻說",
+                "explanation": "以比喻來說明。與法說不同，喻說以事實證明，使理更可信而有徵。"
+              },
+              {
+                "term": "報身",
+                "explanation": "福慧圓滿所證之勝妙身相。此處就報身說明如如之理，以人身長大為喻。"
               }
             ]
           }
@@ -22722,7 +24248,7 @@
       "sentence_id": "T08n0235_001_p0076_s001",
       "source_text": "「須菩提！",
       "source_hash": "sha256:883e9a6b61bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22772,6 +24298,44 @@
               {
                 "term": "圓見",
                 "explanation": "圓滿無礙的見地。與偏執一見不同，圓見是不執一、不執異，見見皆圓。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "須菩提啊！",
+            "colloquial_translation": "須菩提啊！",
+            "dharma_analysis": "佛喚須菩提，轉入開佛知見，先明圓見，再說五眼。江味農《金剛般若波羅蜜經講義》說知見從理智出：表現於外為見，了了於內為知，不破舊見不能啟新知；憨山《金剛經決疑》說五眼並非實有，約見眾生心而說。依此義，見地像方向盤：方向不正，用功越勤偏得越遠。",
+            "terms": [
+              {
+                "term": "須菩提",
+                "explanation": "當機長老。與前文呼名不同，此處呼名開啟開佛知見一段，提醒聽者先正見地。"
+              },
+              {
+                "term": "知見",
+                "explanation": "知與見，了了於內曰知、表現於外曰見。與知識不同，知見是理智的表現，見地不正則知亦偏。"
+              },
+              {
+                "term": "圓見",
+                "explanation": "圓滿無礙的見地。與偏執一見不同，圓見是不執一、不執異，見見皆圓。"
+              },
+              {
+                "term": "五眼",
+                "explanation": "肉眼、天眼、慧眼、法眼、佛眼。與實有五眼不同，五眼是約見眾生心而說：並非實有五眼。"
+              },
+              {
+                "term": "開佛知見",
+                "explanation": "開啟佛的知見。與增長知識不同，開佛知見是先正見地：不破舊見不能啟新知。"
               }
             ]
           }
@@ -22841,7 +24405,7 @@
       "sentence_id": "T08n0235_001_p0076_s003",
       "source_text": "如來有肉眼不？」",
       "source_hash": "sha256:d4b1f487f914",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22896,6 +24460,48 @@
               {
                 "term": "五眼",
                 "explanation": "肉眼、天眼、慧眼、法眼、佛眼五種見。與五副器官不同，五眼是就照見的深淺而立名。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "如來有肉眼嗎？」",
+            "colloquial_translation": "如來有肉眼嗎？」",
+            "dharma_analysis": "佛先問肉眼，不問高深境界，是要拆掉人把見分成高低貴賤的習慣。江味農《金剛般若波羅蜜經講義》指出，凡夫肉眼只見障內，佛雖名肉眼，卻見無數世界，肉眼、天眼、慧眼、法眼在佛總名佛眼。憨山《金剛經決疑》指出，五眼非實有五眼，但約見眾生心為眼。落點不在羨慕神通，而在日常眼見耳聞處不執一見：看見什麼，不急著把它定成全部真相，心才有轉圜。",
+            "terms": [
+              {
+                "term": "肉眼",
+                "explanation": "血肉之軀所具、能見眼前色相的眼。凡夫肉眼只見障內，所見有限；佛雖名肉眼，卻見無數世界。"
+              },
+              {
+                "term": "天眼",
+                "explanation": "能見遠方與眾生死此生彼之眼。佛之天眼能見恆河沙數佛土，殊勝無礙。"
+              },
+              {
+                "term": "慧眼",
+                "explanation": "以根本智照見真空之理的眼。慧眼了真空；佛之慧眼圓照三空，洞徹真性。"
+              },
+              {
+                "term": "法眼",
+                "explanation": "以後得智照見差別之事的眼。法眼能觀俗，通一切佛法與眾生因果差別；佛之法眼所知障盡，無法不知。"
+              },
+              {
+                "term": "五眼",
+                "explanation": "肉眼、天眼、慧眼、法眼、佛眼五種見。與五副器官不同，五眼是就照見的深淺而立名。"
+              },
+              {
+                "term": "佛眼",
+                "explanation": "智無不極、照無不圓之眼，惟佛有之。肉眼、天眼、慧眼、法眼在佛總名佛眼。"
               }
             ]
           }
@@ -23269,7 +24875,7 @@
       "sentence_id": "T08n0235_001_p0079_s002",
       "source_text": "如來有天眼。」",
       "source_hash": "sha256:dda73c4e65e8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23319,6 +24925,52 @@
               {
                 "term": "佛眼",
                 "explanation": "智無不極、照無不圓之眼，惟佛有之。與前四眼不同，佛眼攝前四眼，前四在佛總名佛眼。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "如來是有天眼的。」",
+            "colloquial_translation": "如來確實有天眼。」",
+            "dharma_analysis": "須菩提答：如來有天眼。江味農《金剛般若波羅蜜經講義》指出，約佛邊言，肉眼、天眼、慧眼、法眼一一殊勝，合此四眼即是佛眼，非四眼外別有佛眼。憨山《金剛經決疑》指出，五眼非實有五眼，但約見眾生心為眼。天眼之答照破把五眼當五副器官的想像：眼就照見立名，佛眼不離四眼，四眼不離佛眼。落點：四眼合看即是佛眼，不執一見為全見，照見自圓。",
+            "terms": [
+              {
+                "term": "天眼",
+                "explanation": "能見遠方與眾生死此生彼之眼。佛之天眼一一殊勝，能見恆河沙數佛土。"
+              },
+              {
+                "term": "肉眼",
+                "explanation": "血肉之軀所具、能見眼前色相的眼。佛雖名肉眼，卻見無數世界，不同凡夫只見障內。"
+              },
+              {
+                "term": "慧眼",
+                "explanation": "以根本智照見真空之理的眼。慧眼了真空；佛之慧眼圓照三空，洞徹真性。"
+              },
+              {
+                "term": "法眼",
+                "explanation": "以後得智照見差別之事的眼。法眼能觀俗；佛之法眼所知障盡，無法不知。"
+              },
+              {
+                "term": "五眼",
+                "explanation": "肉眼、天眼、慧眼、法眼、佛眼五種見。五眼非實有五眼，但約見眾生心為眼。"
+              },
+              {
+                "term": "佛眼",
+                "explanation": "智無不極、照無不圓之眼，惟佛有之。合肉眼、天眼、慧眼、法眼即是佛眼，非四眼外別有佛眼。"
+              },
+              {
+                "term": "不一而一",
+                "explanation": "不是一個卻是一個。五眼名雖五、體則一，名相假立，故佛眼不離四眼。"
               }
             ]
           }
@@ -23695,7 +25347,7 @@
       "sentence_id": "T08n0235_001_p0082_s002",
       "source_text": "於意云何？",
       "source_hash": "sha256:3e03a3f6d286",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23744,6 +25396,55 @@
               {
                 "term": "差別事相",
                 "explanation": "種種不同的事相。與空性不同，差別事相是俗諦所照，法眼照之而不執。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "你認為如何呢？",
+            "colloquial_translation": "你覺得如何？",
+            "dharma_analysis": "佛問「於意云何」，探須菩提法眼見地。江味農說，法眼以後得智遍照一切佛法與世俗法、眾生因果與起心動念的差別事相，菩薩法眼所見，正與此相齊。由此可見，懂空而棄世事非菩薩行；法眼照俗，世事差別分明，看分明、做周全不執著，是菩薩行。",
+            "terms": [
+              {
+                "term": "於意云何",
+                "explanation": "你的意思如何。與前文探問不同，此處探對法眼的見地，要辨明照空與照俗之別。"
+              },
+              {
+                "term": "法眼",
+                "explanation": "菩薩照見差別事之眼。法眼以後得智照見差別之事，照俗而不執。"
+              },
+              {
+                "term": "後得智",
+                "explanation": "得根本智後所得之智，照見差別事。與根本智不同，根本智照真，後得智照俗，兩者相資。"
+              },
+              {
+                "term": "差別事相",
+                "explanation": "種種不同的事相。與空性不同，差別事相是俗諦所照，法眼照之而不執。"
+              },
+              {
+                "term": "照俗",
+                "explanation": "照見世俗差別之義。法眼照俗，世事差別一一分明，分明而不執才是菩薩行。"
+              },
+              {
+                "term": "菩薩行",
+                "explanation": "菩薩之修行。法眼照俗，看分明、做周全不執著，是菩薩行。"
+              },
+              {
+                "term": "因果",
+                "explanation": "因緣果報之理。法眼照見眾生因果與起心動念的差別事相。"
+              },
+              {
+                "term": "世俗法",
+                "explanation": "世間種種事相之法，與佛法相對。法眼遍照佛法與世俗法的差別事相，分明而不執。"
               }
             ]
           }
@@ -24057,7 +25758,7 @@
       "sentence_id": "T08n0235_001_p0084_s003",
       "source_text": "如來有佛眼不？」",
       "source_hash": "sha256:e242d7e3f09e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24112,6 +25813,60 @@
               {
                 "term": "菴摩勒果",
                 "explanation": "印度果實，比喻掌中可見之物。與遙不可見不同，此喻顯佛見性如觀掌中物，了了分明。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "如來是有佛眼的嗎？」",
+            "colloquial_translation": "如來有佛眼嗎？」",
+            "dharma_analysis": "佛問如來有佛眼嗎，是探須菩提對佛眼的見地。江味農說，佛眼像千日齊照：肉眼、天眼、慧眼、法眼四眼各照不同，卻同歸一佛眼，並非在四眼之外另有一眼；以真諦言，唯佛定慧均等、了了見性，像觀看掌中的菴摩勒果一樣分明。憨山說，五眼並非實有五種眼，只是約見眾生心而名為眼。由此可見，佛眼不是神通之眼，而是定慧均等、見性圓明，照的是眾生心。求見性而不求神通，定慧均等之處，佛眼自然現前；求神通者反而離佛眼越遠。",
+            "terms": [
+              {
+                "term": "佛眼",
+                "explanation": "惟佛有之圓滿照見。與神通之眼不同，佛眼是定慧均等、了了見性，照眾生心。"
+              },
+              {
+                "term": "五眼",
+                "explanation": "肉眼、天眼、慧眼、法眼、佛眼五種眼。憨山說五眼並非實有五種眼，只是約見眾生心而名為眼。"
+              },
+              {
+                "term": "異體還同",
+                "explanation": "古德頌「佛眼如千日，照異體還同」之義：四眼各照不同，卻同歸一佛眼。江味農說其體非於前四之外別有，只是約照見之殊勝名為佛眼。"
+              },
+              {
+                "term": "定慧均等",
+                "explanation": "定與慧平等具足。與偏定偏慧不同，定慧均等方能了了見性，如觀掌中果。"
+              },
+              {
+                "term": "菴摩勒果",
+                "explanation": "印度果實，比喻掌中可見之物。與遙不可見不同，此喻顯佛見性如觀掌中物，了了分明。"
+              },
+              {
+                "term": "真諦",
+                "explanation": "真實之諦、空性真理。以真諦言，佛定慧均等、了了見性。"
+              },
+              {
+                "term": "見性",
+                "explanation": "見自性、見實相。佛眼是見性圓明，求見性而不求神通。"
+              },
+              {
+                "term": "神通",
+                "explanation": "神變通達之力。佛眼不是神通之眼，求神通者反而離佛眼越遠。"
+              },
+              {
+                "term": "眾生心",
+                "explanation": "眾生之心。五眼約見眾生心而名為眼，佛眼照的是眾生心。"
               }
             ]
           }
@@ -24484,7 +26239,7 @@
       "sentence_id": "T08n0235_001_p0087_s002",
       "source_text": "如來說是沙。」",
       "source_hash": "sha256:03f34ce9fb15",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24539,6 +26294,56 @@
               {
                 "term": "即非是、非是而是",
                 "explanation": "「是」與「非是」同時成立、不落一邊的說法。與矛盾不同，此語顯如來說是沙是即非而是，不落兩邊。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "如來說那是沙。」",
+            "colloquial_translation": "如來確實說那是沙。」",
+            "dharma_analysis": "須菩提答如來說是沙，是承認如來確曾隨俗說沙。江味農說，如來說是沙，表明說「是沙」這句話是如來說的，是依如義而說，哪裡同於凡夫的說法；凡夫說是沙便執以為實，如來說是沙，則非執實之是，而是依如義之是。憨山說，心、佛、眾生三無差別，此段同屬此義。由此可見，同樣說「是沙」，凡夫執實，如來依如義而說，心不同則言不同；說話做事看心不看表面，心合如義，俗話也是佛法。",
+            "terms": [
+              {
+                "term": "如來說是沙",
+                "explanation": "如來說那是沙。與凡夫說沙不同，如來依如義而說，不執以為實。"
+              },
+              {
+                "term": "如義",
+                "explanation": "諸法一如之義。依如義而說是心合真如，言不執著。"
+              },
+              {
+                "term": "執實之是",
+                "explanation": "執以為實之是。凡夫說是沙便執以為實，如來說是沙則非執實之是。"
+              },
+              {
+                "term": "依如義之是",
+                "explanation": "依如義而說之是。如來說是沙是依如義之是，不落兩邊。"
+              },
+              {
+                "term": "心佛眾生三無差別",
+                "explanation": "心、佛、眾生三者本無差別。憨山說此段同屬此義，心合如義則俗話也是佛法。"
+              },
+              {
+                "term": "凡夫",
+                "explanation": "執相為實的眾生。凡夫說是沙便執以為實，與如來依如義而說不同。"
+              },
+              {
+                "term": "佛法",
+                "explanation": "佛所說之法。心合如義，俗話也是佛法，說話做事看心不看表面。"
+              },
+              {
+                "term": "隨俗",
+                "explanation": "順著世俗的說法。須菩提答如來說是沙，是承認如來確曾隨俗說沙，依如義而說，不執以為實。"
               }
             ]
           }
@@ -25047,7 +26852,7 @@
       "sentence_id": "T08n0235_001_p0090_s005",
       "source_text": "須菩提！",
       "source_hash": "sha256:a27105ce3321",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -25099,6 +26904,47 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "須菩提啊！",
+            "colloquial_translation": "須菩提啊！",
+            "dharma_analysis": "佛喚須菩提，要鄭重說出三際心不可得。江味農《金剛般若波羅蜜經講義》指出，三言不可得真乃錐心之語，直令我見無安立處；能取之一念三際遷流、當下即空。念尚不可得，尚何能取之有。落點：我見無安立處時不要慌，那正是能取之念當下即空之時。",
+            "terms": [
+              {
+                "term": "須菩提",
+                "explanation": "當機長老。此處呼名引出錐心之語，提醒聽者我見將無安立處。"
+              },
+              {
+                "term": "三際",
+                "explanation": "過去、現在、未來三際。能取之一念三際遷流、當下即空，故三際心不可得。"
+              },
+              {
+                "term": "我見",
+                "explanation": "執著有我之見。三言不可得直令我見無安立處，執著無所依。"
+              },
+              {
+                "term": "錐心之語",
+                "explanation": "如錐刺心般直指的話。與溫和勸說不同，錐心之語直令我見無安立處，痛切而慈悲。"
+              },
+              {
+                "term": "安立處",
+                "explanation": "安放立足之處。與住所不同，安立處是執著立足之點，我見無安立處即執著無所依。"
+              },
+              {
+                "term": "能取",
+                "explanation": "能執取之心念，與所取相對。能取之一念三際遷流、當下即空，念尚不可得，尚何能取之有。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -25106,7 +26952,7 @@
       "sentence_id": "T08n0235_001_p0090_s006",
       "source_text": "過去心不可得，現在心不可得，未來心不可得。",
       "source_hash": "sha256:b913ed11c03b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -25165,6 +27011,48 @@
               {
                 "term": "未來心不可得",
                 "explanation": "未來的心抓不住。與不計劃不同，未來尚未來，焦慮之心當下即空，不可得。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "過去的心不可得，現在的心不可得，未來的心不可得。",
+            "colloquial_translation": "過去的心抓不住，現在的心抓不住，未來的心也抓不住。",
+            "dharma_analysis": "佛說：過去心不可得，現在心不可得，未來心不可得。江味農《金剛般若波羅蜜經講義》說過去已去、現在不住、未來未至，所以三際皆不可得；真心常住不動，絕非遷流，知其不可得而當下空寂，則湛湛寂寂，當下便是常住真心。憨山《金剛經決疑》說心、佛、眾生三無差別，所以就三際求心，了不可得。依此義，抓心安心的老習慣正被照破：過去的懊悔、現在的抓取、未來的焦慮，三際皆空。落點在覓心處：覓心了不可得處，當下歇下，三際皆空處湛湛寂寂，便是常住真心。",
+            "terms": [
+              {
+                "term": "過去心不可得",
+                "explanation": "過去的心抓不住。與忘記不同，不可得是過去已去、當下即空，覓之了不可得。"
+              },
+              {
+                "term": "現在心不可得",
+                "explanation": "現在的心抓不住。與心不在焉不同，現在剎那即過去，剋實言之並無現在可得。"
+              },
+              {
+                "term": "未來心不可得",
+                "explanation": "未來的心抓不住。與不計劃不同，未來尚未來，焦慮之心當下即空，不可得。"
+              },
+              {
+                "term": "三際",
+                "explanation": "過去、現在、未來三時。與單一時刻不同，三際是就三時求心：三際皆空，覓心了不可得。"
+              },
+              {
+                "term": "常住真心",
+                "explanation": "常住不動的真心。與遷流妄心不同，真心常住不動、絕非遷流：當下空寂，湛湛寂寂便是常住真心。"
+              },
+              {
+                "term": "心佛眾生三無差別",
+                "explanation": "心、佛、眾生三者本無差別。與三者各別不同，三無差別是就性體言：性體本空，所以三際求心了不可得。"
               }
             ]
           }
@@ -25734,7 +27622,7 @@
       "sentence_id": "T08n0235_001_p0094_s002",
       "source_text": "於意云何？",
       "source_hash": "sha256:3e03a3f6d286",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -25783,6 +27671,51 @@
               {
                 "term": "探驗",
                 "explanation": "探問驗證。與考試不同，探驗是驗其見地深淺，能見法身否。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "你認為如何呢？",
+            "colloquial_translation": "你覺得如何？",
+            "dharma_analysis": "佛問「於意云何」，是探須菩提對色身見佛的見地。江味農說，此問是探驗見地如何，是問能知見法身佛，還是僅知見色身佛。由此可見，見佛只見身相並不算見佛，見佛要見佛性。拜佛禮佛時回光自心，見自性才是真見佛，不停留在相上。",
+            "terms": [
+              {
+                "term": "於意云何",
+                "explanation": "你的意思如何。與前文探問不同，此處探對色身見佛的見地，要辨明見身與見性。"
+              },
+              {
+                "term": "法身佛",
+                "explanation": "清淨自性之佛。與色身佛不同，色身佛是相，法身佛是性，見佛當見法身。"
+              },
+              {
+                "term": "色身佛",
+                "explanation": "色身相好之佛。僅知見色身佛不算見佛，見佛要見佛性。"
+              },
+              {
+                "term": "佛性",
+                "explanation": "眾生本具的佛之自性。見佛要見佛性，見自性才是真見佛。"
+              },
+              {
+                "term": "探驗",
+                "explanation": "探問驗證。與考試不同，探驗是驗其見地深淺，能見法身否。"
+              },
+              {
+                "term": "身相",
+                "explanation": "色身之相。見佛只見身相並不算見佛，見自性才是真見佛，不停留在相上。"
+              },
+              {
+                "term": "回光自心",
+                "explanation": "把心收回來照看自己。拜佛禮佛時回光自心，見自性才是真見佛，不停留在相上。"
               }
             ]
           }
@@ -26169,7 +28102,7 @@
       "sentence_id": "T08n0235_001_p0096_s002",
       "source_text": "於意云何？",
       "source_hash": "sha256:3e03a3f6d286",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -26221,6 +28154,47 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "你認為如何呢？",
+            "colloquial_translation": "你覺得如何？",
+            "dharma_analysis": "佛問「於意云何」，探諸相見佛見地。江味農說，「如來可以具足諸相見嗎」這一問也是探驗見地，看他能否大開圓見、明白性相雖不一而實不異，不執一、不執異。由此可見，相好具足也是相，執相見性不可得；見相好知性相不一不異，不執相、不廢相，雙照才圓。",
+            "terms": [
+              {
+                "term": "於意云何",
+                "explanation": "你的意思如何。與前文探問不同，此處探對諸相見佛的見地，要辨性相不一不異。"
+              },
+              {
+                "term": "具足諸相",
+                "explanation": "圓滿具足的種種相好。與色身不同，諸相是能莊嚴，具足諸相方名具足色身。"
+              },
+              {
+                "term": "圓見",
+                "explanation": "圓滿無礙的見地。與偏見不同，圓見是不執一不執異，性相雙照。"
+              },
+              {
+                "term": "不一不異",
+                "explanation": "性與相雖不一而實不異、雖不異而實不一。執一邊便偏，兩邊雙照才圓。"
+              },
+              {
+                "term": "相好",
+                "explanation": "莊嚴的相貌功德。相好再具足也是相，執相便見性不可得。"
+              },
+              {
+                "term": "見性",
+                "explanation": "見自性、見實相。執相見性不可得，知性相不一不異、雙照才圓。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -26228,7 +28202,7 @@
       "sentence_id": "T08n0235_001_p0096_s003",
       "source_text": "如來可以具足諸相見不？」",
       "source_hash": "sha256:e18293f02ee1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -26283,6 +28257,52 @@
               {
                 "term": "執影求人",
                 "explanation": "執著影子求人。與見影知人不同，執影求人是執相見性，影非人、相非性。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "可以憑具足的諸相見到如來嗎？」",
+            "colloquial_translation": "能靠圓滿具足的諸相去見如來嗎？」",
+            "dharma_analysis": "佛問：如來可以憑具足諸相見到嗎？江味農《金剛般若波羅蜜經講義》說具足諸相是性德圓明顯現之相，「故說具足諸相，應說如來名」，以顯此相正是證真如性者顯成之相；然而言相則非性：「若執相以見性，則但有相之觀念，性又何可得見」？憨山《金剛經決疑》說「以報身即法身，故無相可見」。依此義，執相見性的用功正被照破：相是性的顯現，執著顯現去求本體，像執著影子去找人。落點在見相時：見相知其是性之顯現，不執影求人，回光自性。",
+            "terms": [
+              {
+                "term": "可以見不",
+                "explanation": "可以憑此見到嗎。與能不能看見不同，此問探驗見地：執諸相能見如來否。"
+              },
+              {
+                "term": "性德圓明",
+                "explanation": "性德圓滿光明，自性即真如性。與修得不同，性德圓明是自性顯現，諸相是其顯現之相。"
+              },
+              {
+                "term": "執影求人",
+                "explanation": "執著影子求人。與見影知人不同，執影求人是執相見性，影非人、相非性。"
+              },
+              {
+                "term": "具足諸相",
+                "explanation": "圓滿具足的諸相。與凡相不同，具足諸相是性德圓明顯現之相：言相則非性，執相不能見性。"
+              },
+              {
+                "term": "真如性",
+                "explanation": "真實如如的本性。與相狀不同，真如性是證真如性者所證之性：諸相是其顯成之相，相非性。"
+              },
+              {
+                "term": "報身即法身",
+                "explanation": "報身即是法身。與報身法身別體不同，報身即法身是就性體言：所以無相可見。"
+              },
+              {
+                "term": "自性",
+                "explanation": "自性即真如性，眾生本具的真實本體。與相狀不同，回光自性是不執相、回歸本體：見相知其是性之顯現。"
               }
             ]
           }
@@ -26413,7 +28433,7 @@
       "sentence_id": "T08n0235_001_p0097_s003",
       "source_text": "何以故？",
       "source_hash": "sha256:78567a572ad3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -26449,7 +28469,7 @@
           "content": {
             "literal_translation": "這是為什麼呢？",
             "colloquial_translation": "為什麼呢？",
-            "dharma_analysis": "須菩提自問何以故，要說出不應以諸相見的理由。江味農《金剛般若波羅蜜經講義》說餘義同前，凡上科所說即非是名等義皆與此通；諸相具足即是具足諸相，佛之色身相好所以稱為殊勝第一即在具足二字。這一問把諸相之問與色身之問貫通：道理同一，緣生即空即假。落點：學問貴貫通，一處通處處通，不必每處重新起疑。一處通處處通，學問貴貫通，不必每處重新起疑。",
+            "dharma_analysis": "須菩提自問何以故，要說出不應以諸相見的理由。江味農《金剛般若波羅蜜經講義》說餘義同前，凡上科所說即非、是名等義皆與此通；諸相具足即是具足諸相，佛之色身相好所以稱為殊勝第一即在具足二字。這一問把諸相之問與色身之問貫通：道理同一，緣生即空即假。落點：學問貴貫通，一處通處處通，不必每處重新起疑。一處通處處通，學問貴貫通，不必每處重新起疑。",
             "terms": [
               {
                 "term": "何以故",
@@ -26462,6 +28482,59 @@
               {
                 "term": "殊勝第一",
                 "explanation": "最殊勝第一。與尋常好不同，殊勝第一是就具足言，相好圓滿無有倫比。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "這是為什麼呢？",
+            "colloquial_translation": "為什麼呢？",
+            "dharma_analysis": "須菩提自問何以故，要說不應以諸相見之故。江味農說，此處餘義同前，上科即非、是名之義皆與此相通；「諸相具足」就是「具足諸相」的意思，色身相好稱殊勝第一，正在於具足。由此可見，兩問道理同一，皆緣生即空即假。一處通則處處通，不必每處起疑。",
+            "terms": [
+              {
+                "term": "何以故",
+                "explanation": "為什麼。與前文何以故不同，此處問不應以諸相見之故，與色身之問貫通。"
+              },
+              {
+                "term": "即非是名",
+                "explanation": "即非、是名之義。即非明其不著有，是名明其不著空，上科所說皆與此相通。"
+              },
+              {
+                "term": "殊勝第一",
+                "explanation": "最殊勝第一。與尋常好不同，殊勝第一是就具足言，相好圓滿無有倫比。"
+              },
+              {
+                "term": "緣生",
+                "explanation": "諸法因緣而生。緣生即空即假，諸相之問與色身之問道理同一。"
+              },
+              {
+                "term": "貫通",
+                "explanation": "貫穿通達。與孤立理解不同，貫通是一處通處處通，義理互相成立。"
+              },
+              {
+                "term": "空假",
+                "explanation": "空與假有之義。緣生即空即假，諸相問與色身問道理同一。"
+              },
+              {
+                "term": "色身",
+                "explanation": "色身相好之身。色身相好稱殊勝第一，正在具足，色身問與諸相問貫通。"
+              },
+              {
+                "term": "上科",
+                "explanation": "科判中前一段經文。此處指前面色身一段，上科即非、是名之義皆與此相通。"
+              },
+              {
+                "term": "餘義",
+                "explanation": "其餘的義理。此處餘義同前，是說諸相問與色身問道理同一，其餘義理不必重說。"
               }
             ]
           }
@@ -26665,7 +28738,7 @@
       "sentence_id": "T08n0235_001_p0098_s003",
       "source_text": "莫作是念，何以故？",
       "source_hash": "sha256:b1f7255c580d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -26714,6 +28787,51 @@
               {
                 "term": "言為心聲",
                 "explanation": "言語是心聲的表現。與言行分離不同，作是言由於作是念，止言先止念。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "不要作這樣的念頭，這是為什麼呢？",
+            "colloquial_translation": "不要起這樣的念頭，為什麼呢？",
+            "dharma_analysis": "佛說莫作是念，何以故，先誡止、再追問不應作念之故。江味農說，「莫作是念」的念，是就長老而言，即你不應作這樣的念；作是言由於作是念，故以莫作是念誡止之。由此可見，止念非壓念，是問清念從何起。妄念起時先止住，再問何以故，念根便露，念無處藏身。",
+            "terms": [
+              {
+                "term": "莫作是念",
+                "explanation": "不要起這樣的念頭。與壓念不同，莫作是念是誡止作念，問清念根。"
+              },
+              {
+                "term": "何以故",
+                "explanation": "為什麼。與前文何以故不同，此處緊接誡止，問不應作念之故。"
+              },
+              {
+                "term": "作是言由於作是念",
+                "explanation": "言語是心聲的表現。作是言由於作是念，止言先止念，問清念根。"
+              },
+              {
+                "term": "長老",
+                "explanation": "須菩提長老。莫作是念之念是就長老邊說，謂汝不應作是念。"
+              },
+              {
+                "term": "妄念",
+                "explanation": "虛妄之念，如作我當有所說法之念。妄念起時先止住，再問何以故，念根便露出來。"
+              },
+              {
+                "term": "誡止",
+                "explanation": "誡令停止。莫作是念是先誡止作念、再追問不應作念之故，誡止在前，追問在後。"
+              },
+              {
+                "term": "念根",
+                "explanation": "念頭的根源、念從何起之處。妄念起時先止住，再問何以故，念根便露出來，念便無處藏身。"
               }
             ]
           }
@@ -27175,7 +29293,7 @@
       "sentence_id": "T08n0235_001_p0100_s003",
       "source_text": "何以故？",
       "source_hash": "sha256:78567a572ad3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -27224,6 +29342,43 @@
               {
                 "term": "所以然",
                 "explanation": "根本原因。與表面理由不同，所以然一明，信心自然生起。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "為什麼呢？",
+            "colloquial_translation": "這是為什麼呢？",
+            "dharma_analysis": "佛自問「何以故」，要說明「彼非眾生，非不眾生」之故。江味農《金剛般若波羅蜜經講義》指出，釋明非眾生、非不眾生之故，重言「眾生」承上而說：約性本具佛性，故非眾生；約相仍是眾生，故非不眾生。由此可見，追問所以然，兩邊俱明，信心自生，不必外求。",
+            "terms": [
+              {
+                "term": "何以故",
+                "explanation": "為什麼。此處問非眾生、非不眾生之故，追到約性、約相兩邊，與前文徵釋實無之故不同。"
+              },
+              {
+                "term": "重言",
+                "explanation": "重複說「眾生」。與贅言不同，重言是承上非眾生、非不眾生而釋明之。"
+              },
+              {
+                "term": "所以然",
+                "explanation": "根本原因。與表面理由不同，所以然一明，信心自然生起。"
+              },
+              {
+                "term": "佛性",
+                "explanation": "眾生本具的覺性。約性而說，本具佛性，故非眾生；信心不必外求保證。"
+              },
+              {
+                "term": "約性、約相",
+                "explanation": "約性是就本性說，約相是就名相說。約性本具佛性故非眾生，約相仍是眾生故非不眾生，兩邊俱明。"
               }
             ]
           }
@@ -27482,7 +29637,7 @@
       "sentence_id": "T08n0235_001_p0102_s001",
       "source_text": "「如是，如是！",
       "source_hash": "sha256:d2670ae79f03",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -27531,6 +29686,43 @@
               {
                 "term": "不謬",
                 "explanation": "沒有錯誤。與完美不同，不謬是就義理方向說不偏，行持仍須深入。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "「正是，正是！",
+            "colloquial_translation": "「對，正是這樣！",
+            "dharma_analysis": "佛連說「如是，如是」，印可須菩提所陳述的領悟。江味農《金剛般若波羅蜜經講義》指出，兩言「如是」，印可上文非畢竟無得、非畢竟有得，所悟沒有錯誤。得此印可，行者便知方向不偏；依此義，印可像路標一樣指明方向，仍須繼續深入，不可停在原處自滿。",
+            "terms": [
+              {
+                "term": "如是，如是",
+                "explanation": "正是，正是。此處是佛印可陳悟，兩言鄭重，與前文須菩提自述之如是不同。"
+              },
+              {
+                "term": "須菩提",
+                "explanation": "當機長老。此處是陳述領悟、蒙佛印可者，所悟非畢竟無得、非畢竟有得。"
+              },
+              {
+                "term": "印可",
+                "explanation": "印證許可。與獎賞不同，印可是確認所悟不謬，像路標一樣指明方向。"
+              },
+              {
+                "term": "不謬",
+                "explanation": "沒有錯誤。與完美不同，不謬是就義理方向說不偏，行持仍須深入。"
+              },
+              {
+                "term": "非畢竟無得、非畢竟有得",
+                "explanation": "不是究竟無所得，也不是究竟有所得。兩邊都不落，正是須菩提所悟、佛所印可之處。"
               }
             ]
           }
@@ -27728,7 +29920,7 @@
       "sentence_id": "T08n0235_001_p0103_s002",
       "source_text": "是法平等，無有高下，是名阿耨多羅三藐三菩提；",
       "source_hash": "sha256:af1f555093df",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -27783,6 +29975,56 @@
               {
                 "term": "蕩然平等",
                 "explanation": "蕩然一空而平等。與刻意平等不同，蕩然是貴賤好醜觀念一空，平等自現。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "這法是平等的，沒有高下，這才叫做無上正等正覺；",
+            "colloquial_translation": "一切法本來平等、沒有高低之分——這就叫做無上菩提；",
+            "dharma_analysis": "佛說這法是平等的，沒有高下，這就叫做阿耨多羅三藐三菩提。江味農《金剛般若波羅蜜經講義》引肇公、智者注「人無貴賤，法無好醜，蕩然平等，菩提義也」，並指出一切法性平等平等，那有高下，高下由分別執著的妄見而見。憨山《金剛經決疑》指出，實無所得，是因為生佛平等、無二無別，這就是菩提。由此可見，見法有高下、見人有貴賤，都是分別妄見；心平而等，任他高高下下而平等自若，菩提即此。",
+            "terms": [
+              {
+                "term": "是法平等",
+                "explanation": "這法是平等的。與拉平高下不同，平等是去分別執著，任高高下下而平等自若。"
+              },
+              {
+                "term": "無有高下",
+                "explanation": "沒有高下。與高下不存在不同，無有高下是就法性說，高下由妄見而見。"
+              },
+              {
+                "term": "阿耨多羅三藐三菩提",
+                "explanation": "無上正等正覺，即無上菩提。此處指法平等、無有高下之覺，非別有一高位可得。"
+              },
+              {
+                "term": "法性",
+                "explanation": "諸法本來之性。一切法性平等平等，那有高下；高下由分別執著的妄見而見，非法性本有。"
+              },
+              {
+                "term": "蕩然平等",
+                "explanation": "蕩然一空而平等。與刻意平等不同，蕩然是貴賤好醜觀念一空，平等自現。"
+              },
+              {
+                "term": "妄見",
+                "explanation": "分別執著而生的錯誤見解。見法有高下、見人有貴賤，皆從妄見生起，非法性本有。"
+              },
+              {
+                "term": "生佛平等",
+                "explanation": "眾生與佛平等無二。憨山以此釋實無所得：生佛無二無別，即是菩提。"
+              },
+              {
+                "term": "肇公、智者",
+                "explanation": "僧肇與智者大師。「人無貴賤，法無好醜，蕩然平等，菩提義也」出其注，江味農轉引並肯定。"
               }
             ]
           }
@@ -27862,7 +30104,7 @@
       "sentence_id": "T08n0235_001_p0103_s004",
       "source_text": "須菩提！",
       "source_hash": "sha256:a27105ce3321",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -27914,6 +30156,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "須菩提啊！",
+            "colloquial_translation": "須菩提啊！",
+            "dharma_analysis": "佛喚須菩提，是要說明善法也要遣除執著。江味農《金剛般若波羅蜜經講義》指出，無上菩提不可執為實有，善法也不可執為實有，執善法為實與執菩提為實無異，故更須遣除。善事做完連善法之名也放下，不抓善名，善才真淨，抓善名者善成執著。",
+            "terms": [
+              {
+                "term": "須菩提",
+                "explanation": "當機長老。此處呼名引出遣善法之說，提醒修善不可成執，與前次呼名作用不同。"
+              },
+              {
+                "term": "善法",
+                "explanation": "一切善行之法。此處指修一切善法得菩提之後，善法本身也不可執為實有。"
+              },
+              {
+                "term": "執實",
+                "explanation": "執著為實有。與珍重不同，執實是把善法抓成實物，便成法執。"
+              },
+              {
+                "term": "遣",
+                "explanation": "遣除執著。與廢棄不同，遣是修善而不住善，善法照樣修，只遣除抓取之心。"
+              },
+              {
+                "term": "無上菩提",
+                "explanation": "無上正等正覺，即阿耨多羅三藐三菩提。此處指修一切善法所得之菩提，菩提本身也不可執為實有。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -27921,7 +30200,7 @@
       "sentence_id": "T08n0235_001_p0103_s005",
       "source_text": "所言善法者，如來說非善法，是名善法。",
       "source_hash": "sha256:4cf827e2a419",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -27979,6 +30258,60 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "所說的善法，如來說不是善法，這才叫做善法。",
+            "colloquial_translation": "人們所說的「善法」，如來從本性上說它不是實有的善法，只是假名叫它善法。",
+            "dharma_analysis": "佛說：所說的善法，如來說不是善法，這才叫做善法。江味農《金剛般若波羅蜜經講義》說一切善法莫非緣生假有，即有即空；依如義說，當下即非，但有假名；上文以無我修，是就能修邊遣除執著，此處說非善名善，是就所修邊遣除執著。憨山《金剛經決疑》說以無所得的緣故，所以是名真善法。依此義，修善時存著「此是善法」一念的心正被照破：江味農說「心中見有善法，則正是我見」。落點在修善時：修善同時觀非善名善，能修與所修兩邊都遣，修而無修。",
+            "terms": [
+              {
+                "term": "所言善法者",
+                "explanation": "人們所說的善法。與實有善法不同，所言是就名言說，名下只是假名。"
+              },
+              {
+                "term": "非善法",
+                "explanation": "不是善法。與善法不存在不同，非善法是約性說緣生即空，遣所修邊之執。"
+              },
+              {
+                "term": "是名善法",
+                "explanation": "假名叫做善法。與實有善法不同，是名是假名安立，無所得故是真善法。"
+              },
+              {
+                "term": "緣生假有",
+                "explanation": "因緣生起、假名安立而有。與實有不同，緣生假有是即有即空：當下即非，但有假名。"
+              },
+              {
+                "term": "能修所修",
+                "explanation": "能修之人與所修之法。與單遣一邊不同，能修所修兩邊都遣：以無我修遣能修邊，非善名善遣所修邊。"
+              },
+              {
+                "term": "無所得",
+                "explanation": "無有所得、無所執取。與一無所有不同，無所得是修而無修：無所得故是名真善法。"
+              },
+              {
+                "term": "我見",
+                "explanation": "執有能修之我與所修之法為實有的見解。與正見不同，我見是微細執著未遣之處：心中見有善法，則正是我見，有執著在，我見仍在。"
+              },
+              {
+                "term": "如義",
+                "explanation": "如即諸法真如性體，如義即諸法如義。與就事相說不同，依如義說是就性體說：善法緣生即空，當下即非。"
+              },
+              {
+                "term": "假名",
+                "explanation": "緣生無實、僅名相安立之名。與實有之名不同，假名是但有其名、無有實體：善法當下即非，但有假名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -27986,7 +30319,7 @@
       "sentence_id": "T08n0235_001_p0104_s001",
       "source_text": "「須菩提！",
       "source_hash": "sha256:883e9a6b61bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -28038,6 +30371,55 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "「須菩提啊！",
+            "colloquial_translation": "「須菩提啊！",
+            "dharma_analysis": "佛喚須菩提，轉入顯勝勸持，要以須彌山王七寶布施作喻。江味農《金剛般若波羅蜜經講義》指出，此科引喻，是要顯明受持廣說此經的福德更大；持經說經能令自他同證法身，看報身像看身外之財。聽法之後受持讀誦、為人演說，法才真正入心，不停在聽過。",
+            "terms": [
+              {
+                "term": "須菩提",
+                "explanation": "當機長老。此處呼名引出顯勝勸持一段，與前次遣善法之呼名不同。"
+              },
+              {
+                "term": "顯勝",
+                "explanation": "顯示殊勝。與比較高下不同，顯勝是顯持經福勝，以勸人受持。"
+              },
+              {
+                "term": "受持",
+                "explanation": "領受持守。與聽過不同，受持是把經持住不失、照著行，並讀誦為人演說。"
+              },
+              {
+                "term": "須彌山王七寶",
+                "explanation": "以須彌山王之量喻七寶之聚，極言寶施之大。下文以此喻顯持經福德更大。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛的真實本體，無相而遍在。持經說經能令自他同證法身，故勝於寶施。"
+              },
+              {
+                "term": "報身",
+                "explanation": "福慧圓滿所證之勝妙身相。與法身不同，此處看報身像看身外之財，不取為實。"
+              },
+              {
+                "term": "福德",
+                "explanation": "修善所得的功德果報。此處比較寶施之福與受持廣說此經之福，顯持經福德更大。"
+              },
+              {
+                "term": "布施",
+                "explanation": "以財物或法施予他人。此處以須彌山王七寶布施為喻，極言寶施之大，仍不及持經之福。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -28045,7 +30427,7 @@
       "sentence_id": "T08n0235_001_p0104_s002",
       "source_text": "若三千大千世界中所有諸須彌山王，如是等七寶聚，有人持用布施；",
       "source_hash": "sha256:5189c4dae5a9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -28104,6 +30486,48 @@
               {
                 "term": "持用布施",
                 "explanation": "拿來布施。與持有不同，持用是拿出施與，捨財行施。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "若三千大千世界中所有的諸須彌山王，像這樣多的七寶聚，有人拿來布施；",
+            "colloquial_translation": "假如有人把三千大千世界裡所有的須彌山王那麼多的七寶拿去布施；",
+            "dharma_analysis": "佛說：若三千大千世界中所有諸須彌山王，有與之數量相等的七寶聚，有人持用布施。江味農《金剛般若波羅蜜經講義》說一大千世界之內有十萬萬須彌山王，聚集七寶，其多與此相等；持如此多的七寶用作布施，這樣的布施可說極盛了。憨山《金剛經決疑》說三千世界中有百億須彌山，以七寶與之相等，「此可謂多矣」。依此義，以財富論福德的心正被照破：七寶再多也是身外之財，執相布施，福有限。落點在布施時：不論財多財少，心離相，福便無量。",
+            "terms": [
+              {
+                "term": "須彌山王",
+                "explanation": "佛經中最高的山。與尋常山不同，須彌山王是極大之喻，十萬萬須彌極言七寶之多。"
+              },
+              {
+                "term": "七寶聚",
+                "explanation": "聚集的七寶。與散寶不同，七寶聚是聚集如須彌之多，極言布施之盛。"
+              },
+              {
+                "term": "持用布施",
+                "explanation": "拿來布施。與持有不同，持用是拿出施與，捨財行施。"
+              },
+              {
+                "term": "三千大千世界",
+                "explanation": "佛經所說大千世界。與單一世界不同，三千大千世界極言範圍之廣：其中諸須彌山王數量極多。"
+              },
+              {
+                "term": "福德",
+                "explanation": "布施修善所感得的福報。與功德不同，福德偏福報一邊：執相布施、貪求利益，福有限；離相布施，福德不可思量、超勝無量。"
+              },
+              {
+                "term": "離相",
+                "explanation": "離一切相、不執著相狀。與執相相對：執相布施福有限，心離相布施，福便無量。"
               }
             ]
           }
@@ -28453,7 +30877,7 @@
       "sentence_id": "T08n0235_001_p0105_s005",
       "source_text": "莫作是念。",
       "source_hash": "sha256:4bddb02b5814",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -28504,6 +30928,44 @@
               {
                 "term": "斷妄念",
                 "explanation": "斷除妄想之念。與壓制不同，斷妄念是照見念虛假，念自歇。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "不要作這樣的念頭。",
+            "colloquial_translation": "千萬不要這樣想。",
+            "dharma_analysis": "佛說：莫作是念。江味農《金剛般若波羅蜜經講義》說「莫作是念」一語，不僅是令學人不以輪迴見測度圓覺海，更是令學佛人必當斷妄念；開經之初，佛即令菩薩降伏此念。憨山《金剛經決疑》說世尊以言遣除此念，所以說勿謂如來我有度生之念。依此義，「想想無妨」的僥倖正被照破：作是念便是妄想未斷，降伏其心正是降伏此念。落點在一念上：念起即照見，不隨念轉，斷妄念從一念下手。",
+            "terms": [
+              {
+                "term": "莫作是念",
+                "explanation": "不要起這樣的念頭。與壓念不同，莫作是念是斷妄念，念起即照見不隨轉。"
+              },
+              {
+                "term": "輪迴見",
+                "explanation": "輪迴的見解。與圓覺海相對，輪迴見是以生滅心測度，不可測圓覺。"
+              },
+              {
+                "term": "斷妄念",
+                "explanation": "斷除妄想之念。與壓制不同，斷妄念是照見念虛假，念自歇。"
+              },
+              {
+                "term": "圓覺海",
+                "explanation": "圓滿覺悟如海。與輪迴見不同，圓覺海是佛智境界：不可以輪迴見測度圓覺海。"
+              },
+              {
+                "term": "度生之念",
+                "explanation": "我有度生之念。與無念度生不同，度生之念是存我度生之想：世尊以言遣除此念。"
               }
             ]
           }
@@ -29510,7 +31972,7 @@
       "sentence_id": "T08n0235_001_p0110_s002",
       "source_text": "「若以色見我，以音聲求我，是人行邪道，不能見如來。」",
       "source_hash": "sha256:111640dd08a9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -29569,6 +32031,60 @@
               {
                 "term": "如來",
                 "explanation": "佛的法身真性。與應化色身不同，如來不是相貌聲音，而是離相的覺性。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "若以色相來見我、以音聲來求我，這樣的人走的是邪道，不能見到如來。",
+            "colloquial_translation": "若想憑外貌認出我、憑聲音找到我，那是走錯了路，見不到真正的如來。",
+            "dharma_analysis": "這首偈直接指出修行常見的錯路：眼睛盯著莊嚴相貌，耳朵追著動聽言說，以為抓到外相就抓到如來。江味農《金剛般若波羅蜜經講義》指出，「色」統指一切色相，三十二相亦攝在內；「音聲」賅說法音聲在內，向文字音聲中求法身，正是向外馳求。憨山《金剛經決疑》指出，此示應化非真，以顯法身離相。觀相、聽法本身不是錯，錯在把方便當成實體、把感動當成證得。落點很實際：見相時知相是方便非實體，聞聲時不向音聲求法身，不被相牽著跑，如來才不在相外另求。",
+            "terms": [
+              {
+                "term": "色",
+                "explanation": "一切色相，包括三十二相在內。與單指顏色不同，色在此是眼所見的種種形相。"
+              },
+              {
+                "term": "三十二相",
+                "explanation": "佛應身具足的三十二種莊嚴相貌。江味農指出色統指一切色相，三十二相亦攝在內，不可以相見如來。"
+              },
+              {
+                "term": "音聲",
+                "explanation": "耳所聞的聲音，包括說法的聲音。連法音若執取來求佛，也是向外馳求。"
+              },
+              {
+                "term": "向外馳求",
+                "explanation": "心向外攀緣色聲求佛，背覺合塵。向文字音聲中求法身正是向外馳求，越求離如來越遠。"
+              },
+              {
+                "term": "邪道",
+                "explanation": "方向錯誤的修行路。與行惡不同，邪道是方向偏了，向外抓相，越走離如來越遠。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的法身真性。與應化色身不同，如來不是相貌聲音，而是離相的覺性。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛的真實本體，離相而遍在。向文字音聲中求法身，正是向外馳求。"
+              },
+              {
+                "term": "應化非真",
+                "explanation": "應化身不是真實法身。憨山以此釋偈：應化是方便示現，不可執相為真。"
+              },
+              {
+                "term": "方便",
+                "explanation": "引人入道的權巧施設，如莊嚴相貌、說法音聲。方便本身不是錯，錯在把方便當成實體。"
               }
             ]
           }
@@ -31649,7 +34165,7 @@
       "sentence_id": "T08n0235_001_p0118_s009",
       "source_text": "若世界實有者，則是一合相。",
       "source_hash": "sha256:72c9822dc025",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31704,6 +34220,40 @@
               {
                 "term": "總名",
                 "explanation": "總括的名稱，如世界。與別名不同，總名是集合的假名，立總名便成一合之相，更須看清其假。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "如果世界是實有的，那就是一個合而為一的相。",
+            "colloquial_translation": "假如世界真是實有的，那它就是一個完整的、合而為一的東西。",
+            "dharma_analysis": "這一句立下判準：若世界實有，則是一合相。江味農《金剛般若波羅蜜經講義》說「一合者，合而為一之謂。猶今語之整個也」；「必須實有，方是一合相」，今一合相既無一定，便證明其非實有。憨山《金剛經決疑》說「以合一即不能異，合異即不能一」。依此義，把「整個」當作實體的習慣正被照破：整個家庭、整個事業、整個人生，說久了便以為真有一個整體在那裡。落點在日常說「整個」時：當下照見，說的只是總名，找不出一個實有整體，心便不黏著。",
+            "terms": [
+              {
+                "term": "一合",
+                "explanation": "合而為一、整個。與集合不同，一合強調合定為一；集合可聚可散，一合若實有便不可散。"
+              },
+              {
+                "term": "整個",
+                "explanation": "今語說的整體、全部。與總名不同，整個是日常語，佛借此明一合之義：整個若實有，便不可碎。"
+              },
+              {
+                "term": "總名",
+                "explanation": "總括的名稱，如世界。與別名不同，總名是集合的假名，立總名便成一合之相，更須看清其假。"
+              },
+              {
+                "term": "一合相",
+                "explanation": "合而為一之相。與無一定不同，一合相必須實有才成立：既無一定，便證明其非實有。"
               }
             ]
           }
@@ -31919,7 +34469,7 @@
           "content": {
             "literal_translation": "須菩提啊！",
             "colloquial_translation": "須菩提啊！",
-            "dharma_analysis": "此呼告開啟「約我見明離亦離」一科，是泯相入體的第三節。江味農謂全經千言萬語無非為破我人四相，而相起於見；至此說明我見等為緣起假名、本來性空，正所以總結全經。前兩科遣去來、一多之執，此科連「離我見」之見亦遣——能遣所遣俱空，方是究竟無我。此科經義極深，是後周遣心執的最後一關。",
+            "dharma_analysis": "此呼告開啟「約我見明離亦離」一科，是泯相入體的第三節。江味農謂全經千言萬語無非為破我人四相，而相起於見；至此說明四見為緣起假名、本來性空，正所以總結全經。前兩科遣去來、一多之執，此科連「離我見」之見亦遣——能遣所遣俱空，方是究竟無我。此科經義極深，是後周遣心執的最後一關。",
             "terms": [
               {
                 "term": "須菩提",
@@ -31980,7 +34530,7 @@
           "content": {
             "literal_translation": "如果有人說「佛說我見、人見、眾生見、壽者見」，須菩提啊！",
             "colloquial_translation": "要是有人說「佛講過我見、人見、眾生見、壽者見」，須菩提！",
-            "dharma_analysis": "江味農釋此科之難：全經皆破我，何以人言佛說我見反為不解義？蓋佛屢言四相不可有，恐凡夫反執謂我見等真實是有，此見橫梗於心正是我見，反加其縛。佛說我見等意在令人領會我人等見皆緣起幻相、本非空寂覺性；今執「佛說我見」而耿耿在心，即是執實，本欲破執反添一執。憨山謂此破執有離相之見：佛說四相之見非實有相見可指說，乃遣眾生心中所執相見之辭。此是遣心執的極致：離亦須離。",
+            "dharma_analysis": "江味農釋此科之難：全經皆破我，何以人言佛說我見反為不解義？蓋佛屢言四相不可有，恐凡夫反執謂四見真實是有，此見橫梗於心正是我見，反加其縛。佛說四見意在令人領會四見皆緣起幻相、本非空寂覺性；今執「佛說我見」而耿耿在心，即是執實，本欲破執反添一執。憨山謂此破執有離相之見：佛說四相之見非實有相見可指說，乃遣眾生心中所執相見之辭。此是遣心執的極致：離亦須離。",
             "terms": [
               {
                 "term": "我見、人見、眾生見、壽者見",
@@ -32006,10 +34556,10 @@
           "content": {
             "literal_translation": "如果有人說「佛說我見、人見、眾生見、壽者見」，須菩提啊！",
             "colloquial_translation": "要是有人說「佛講過我見、人見、眾生見、壽者見」，須菩提！",
-            "dharma_analysis": "這一句設一個陷阱式的說法：若人言佛說我見、人見、眾生見、壽者見。江味農《金剛般若波羅蜜經講義》說恐凡夫執謂我見等真實是有，此見橫梗於心正是我見，反加其縛。憨山《金剛經決疑》說佛說四相之見是為遣有相見者之執情，非實有相見可指說。我們聽法最易犯的病，是把拆解執著的話記成新的執著：佛說無我，我便抓著無我二字不放。話是藥，抓藥不放，藥也成了病。",
+            "dharma_analysis": "這一句設一個陷阱式的說法：若人言佛說我見、人見、眾生見、壽者見。江味農《金剛般若波羅蜜經講義》說恐凡夫執謂四見真實是有，此見橫梗於心正是我見，反加其縛。憨山《金剛經決疑》說佛說四相之見是為遣有相見者之執情，非實有相見可指說。我們聽法最易犯的病，是把拆解執著的話記成新的執著：佛說無我，我便抓著無我二字不放。話是藥，抓藥不放，藥也成了病。",
             "terms": [
               {
-                "term": "我見人見等",
+                "term": "我見、人見、眾生見、壽者見",
                 "explanation": "我見、人見、眾生見、壽者見四種見解。與四相不同，四相就相狀說，四見就見解說，見是相的根。"
               },
               {
@@ -32029,7 +34579,7 @@
       "sentence_id": "T08n0235_001_p0120_s003",
       "source_text": "於意云何？",
       "source_hash": "sha256:3e03a3f6d286",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32044,7 +34594,7 @@
           "content": {
             "literal_translation": "你認為如何？",
             "colloquial_translation": "你覺得呢？",
-            "dharma_analysis": "「於意云何」是佛反徵須菩提的見地。江味農謂此科正是佛與長老興無緣慈、起同體悲，為令眾生直下洞徹本來無我無見之心源、究竟解粘去縛。古德有請師解縛者，師曰「誰縛汝」——性體空寂本無有縛，今橫一我人等見於心且曰佛亦如是說，豈非作繭自縛。佛以徵問令須菩提自答，正是令其自見本無縛。此徵問是後周遣心執的勘驗：答得轉，方見離亦離。",
+            "dharma_analysis": "「於意云何」是佛反徵須菩提的見地。江味農謂此科正是佛與長老興無緣慈、起同體悲，為令眾生直下洞徹本來無我無見之心源、究竟解粘去縛。古德有請師解縛者，師曰「誰縛汝」——性體空寂本無有縛，今橫一四見於心且曰佛亦如是說，豈非作繭自縛。佛以徵問令須菩提自答，正是令其自見本無縛。此徵問是後周遣心執的勘驗：答得轉，方見離亦離。",
             "terms": [
               {
                 "term": "於意云何",
@@ -32066,7 +34616,7 @@
           "content": {
             "literal_translation": "你認為如何？",
             "colloquial_translation": "你覺得呢？",
-            "dharma_analysis": "佛問於意云何，把陷阱交給須菩提來判。江味農《金剛般若波羅蜜經講義》說今橫一我人等見於心，且曰佛亦如是說，豈非作繭自縛。憨山《金剛經決疑》說佛恐空生伏懷此疑，故詰之曰此人解我所說之意不。作繭自縛，是學法最常見的自傷：本來性體空寂、本無有縛，自己把一句話橫在心裡，縛便成了。佛這一問，是教人回頭看：縛我的，究竟是境界，還是我抓著不放的見解？",
+            "dharma_analysis": "佛問於意云何，把陷阱交給須菩提來判。江味農《金剛般若波羅蜜經講義》說今橫一四見於心，且曰佛亦如是說，豈非作繭自縛。憨山《金剛經決疑》說佛恐空生伏懷此疑，故詰之曰此人解我所說之意不。作繭自縛，是學法最常見的自傷：本來性體空寂、本無有縛，自己把一句話橫在心裡，縛便成了。佛這一問，是教人回頭看：縛我的，究竟是境界，還是我抓著不放的見解？",
             "terms": [
               {
                 "term": "作繭自縛",
@@ -32082,6 +34632,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "你認為如何？",
+            "colloquial_translation": "你覺得呢？",
+            "dharma_analysis": "佛問「於意云何」，把判準交須菩提自判。江味農說，性體本來空寂無縛，心裡卻橫著我見、人見、眾生見、壽者見，還說佛亦然，不是作繭自縛嗎？憨山說，佛怕空生暗藏此疑，故詰之。由此可見，佛不替人解縛，只把問題交回本人：縛我的是境界，還是我抓著的見解？",
+            "terms": [
+              {
+                "term": "於意云何",
+                "explanation": "你的意思如何。此處佛把判準交給須菩提自己來判，令答者自見心中之執、自解其縛。"
+              },
+              {
+                "term": "四見",
+                "explanation": "我見、人見、眾生見、壽者見四種執見。自己心裡橫著四見，還說佛也是這樣說的，便是作繭自縛。"
+              },
+              {
+                "term": "作繭自縛",
+                "explanation": "自己吐絲作繭、把自己縛住。與被外境所縛不同，作繭自縛是執著自己的見解，自加束縛。"
+              },
+              {
+                "term": "空生",
+                "explanation": "須菩提的別名，意為解空而生。憨山說佛怕空生心裡暗藏此疑，所以詰問他。"
+              },
+              {
+                "term": "性體空寂",
+                "explanation": "自性的本體空而寂靜。與空無一物不同，空寂是本無有縛，縛皆由妄見自加。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32089,7 +34677,7 @@
       "sentence_id": "T08n0235_001_p0120_s004",
       "source_text": "是人解我所說義不？」",
       "source_hash": "sha256:6ccb305ce377",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32108,7 +34696,7 @@
             "terms": [
               {
                 "term": "解我所說義",
-                "explanation": "領會佛說之義。與記誦佛語不同，解是契入性空之義：知我見等相有性空，方是真解；執相有即是不解。"
+                "explanation": "領會佛說之義。與記誦佛語不同，解是契入性空之義：知四見相有性空，方是真解；執相有即是不解。"
               }
             ]
           }
@@ -32126,7 +34714,7 @@
           "content": {
             "literal_translation": "這個人了解我所說的義理嗎？」",
             "colloquial_translation": "這個人懂我講的意思嗎？」",
-            "dharma_analysis": "「是人解我所說義不」一問，把判準交還給聽者：說佛說我見的人，究竟懂不懂佛義？江味農《金剛般若波羅蜜經講義》說此人於我見等但知相有之義，未解性空之義，則我人等見永不能除。憨山《金剛經決疑》也以解我所說之意為問。懂與不懂，分野不在記得多少話，而在心是否還抓著見解。我們自問一句：我口中的道理，是讓我更自由，還是讓我更固執？答得誠實，見地便分明。",
+            "dharma_analysis": "「是人解我所說義不」一問，把判準交還給聽者：說佛說我見的人，究竟懂不懂佛義？江味農《金剛般若波羅蜜經講義》說此人於四見但知相有之義，未解性空之義，則四見永不能除。憨山《金剛經決疑》也以解我所說之意為問。懂與不懂，分野不在記得多少話，而在心是否還抓著見解。我們自問一句：我口中的道理，是讓我更自由，還是讓我更固執？答得誠實，見地便分明。",
             "terms": [
               {
                 "term": "解我所說義",
@@ -32139,6 +34727,44 @@
               {
                 "term": "判準",
                 "explanation": "判斷的標準。與感覺不同，判準在此是心是否還執著見解：執著便是未解，放下才是真解。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "這個人了解我所說的義理嗎？」",
+            "colloquial_translation": "這個人懂我講的意思嗎？」",
+            "dharma_analysis": "佛問：說「佛說我見」的人，解我所說的義嗎？江味農說，此人對四見只知相有之義，未解性空之義，四見便永遠除不掉。憨山說，佛這樣詰問，是要須菩提自己判明：說佛說我見的人，解不解佛義。由此可見，解與不解的分野，不在記得多少話，而在心是否還抓著見解。",
+            "terms": [
+              {
+                "term": "四見",
+                "explanation": "我見、人見、眾生見、壽者見四種執見。對四見只知相有、未解性空，四見便永遠除不掉。"
+              },
+              {
+                "term": "我見",
+                "explanation": "執有實我之見，四見之首。說佛說我見的人，解不解佛義，要看他是否還抓著我見。"
+              },
+              {
+                "term": "相有之義",
+                "explanation": "就相狀說其宛然有。與性空之義相對：相有是緣生幻有，只知相有便抓著見解不放。"
+              },
+              {
+                "term": "性空",
+                "explanation": "諸法自性本空、無實體。未解性空之義，只知相有，四見永遠除不掉。"
+              },
+              {
+                "term": "解我所說義",
+                "explanation": "領會佛所說的真義。與記住佛話不同，解義是知相有性空，看心是否還抓著見解。"
               }
             ]
           }
@@ -32209,7 +34835,7 @@
       "sentence_id": "T08n0235_001_p0121_s002",
       "source_text": "是人不解如來所說義。",
       "source_hash": "sha256:cc3f3c3ea269",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32225,7 +34851,7 @@
           "content": {
             "literal_translation": "這個人不了解如來所說的義理。",
             "colloquial_translation": "這個人不懂如來講的意思。",
-            "dharma_analysis": "江味農釋：上曰「佛說我見」，繼曰「不解如來所說義」，正顯此人於我見等但知相有之義、未解性空之義。佛約相言、如來約性言，說法之主稱謂之轉即含深義。若只執「佛說我見」而不通達我人等見亦為本空，則我人等見永不能除。憨山謂空生遂悟佛意：世尊說有四相之見者，非實有相見可指說，將為遣有相見者之執情耳。此答顯示須菩提已契入離亦離，後周遣心執至此見功。",
+            "dharma_analysis": "江味農釋：上曰「佛說我見」，繼曰「不解如來所說義」，正顯此人於四見但知相有之義、未解性空之義。佛約相言、如來約性言，說法之主稱謂之轉即含深義。若只執「佛說我見」而不通達四見亦為本空，則四見永不能除。憨山謂空生遂悟佛意：世尊說有四相之見者，非實有相見可指說，將為遣有相見者之執情耳。此答顯示須菩提已契入離亦離，後周遣心執至此見功。",
             "terms": [
               {
                 "term": "不解如來所說義",
@@ -32247,7 +34873,7 @@
           "content": {
             "literal_translation": "這個人不了解如來所說的義理。",
             "colloquial_translation": "這個人不懂如來講的意思。",
-            "dharma_analysis": "「是人不解如來所說義」一句，把判語落定：說佛說我見而耿耿在心的人，未解佛義。江味農《金剛般若波羅蜜經講義》說此人未解性空之義，如是則我人等見永不能除；言不解者，正令學人向本來清淨無我無見的心源領解。憨山《金剛經決疑》也說此人不解如來所說義。落點在轉向：不解不是羞恥，停在不解處自滿才是。把心轉向本來清淨處看，見解的根便鬆了。",
+            "dharma_analysis": "「是人不解如來所說義」一句，把判語落定：說佛說我見而耿耿在心的人，未解佛義。江味農《金剛般若波羅蜜經講義》說此人未解性空之義，如是則四見永不能除；言不解者，正令學人向本來清淨無我無見的心源領解。憨山《金剛經決疑》也說此人不解如來所說義。落點在轉向：不解不是羞恥，停在不解處自滿才是。把心轉向本來清淨處看，見解的根便鬆了。",
             "terms": [
               {
                 "term": "心源",
@@ -32263,6 +34889,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "這個人不了解如來所說的義理。",
+            "colloquial_translation": "這個人不懂如來講的意思。",
+            "dharma_analysis": "須菩提答：此人不解如來所說義。江味農說，此人只知相有、未解性空之義，四見便永遠除不掉；說他不解，是要學人轉向本來清淨無我無見的心源領解。憨山說，佛說四見，並非實有相見可指說。由此可見，不解不是羞恥，把見解耿耿抓著不放才是；轉向心源，根便鬆。",
+            "terms": [
+              {
+                "term": "性空",
+                "explanation": "諸法自性本空、無實體。只知相有、未解性空，四見便永遠除不掉。"
+              },
+              {
+                "term": "四見",
+                "explanation": "我見、人見、眾生見、壽者見四種執見。佛說四見，並非實有相見可指說。"
+              },
+              {
+                "term": "我見",
+                "explanation": "執有實我之見，四見之首。把我見耿耿抓著不放，便是不解如來所說義。"
+              },
+              {
+                "term": "心源",
+                "explanation": "心的本源、本來清淨處。與妄心不同，心源是未起念的清淨自性，向此領解，我見無處立足。"
+              },
+              {
+                "term": "無我無見",
+                "explanation": "本來無我、無見的清淨境界。與滅掉我見不同，無我無見是自性本來如此，不是造作得來。"
+              },
+              {
+                "term": "耿耿在心",
+                "explanation": "耿耿於懷、念念不放。與用心體會不同，耿耿在心是把見解抓緊不放，越抓越縛。"
+              },
+              {
+                "term": "相見",
+                "explanation": "所執之相與見：把我、人等相執為實有、又執著能見之見。憨山說四見皆是緣起幻相，並非實有相見可指說。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32270,7 +34942,7 @@
       "sentence_id": "T08n0235_001_p0121_s003",
       "source_text": "何以故？",
       "source_hash": "sha256:78567a572ad3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32307,7 +34979,7 @@
           "content": {
             "literal_translation": "為什麼呢？",
             "colloquial_translation": "為什麼這樣說呢？",
-            "dharma_analysis": "須菩提問何以故，要把不解的理由說透。江味農《金剛般若波羅蜜經講義》說佛說我見等，意在令人領會我人等見皆為緣起之幻相，本非空寂覺性。憨山《金剛經決疑》說世尊說四相之見，非是實有相見可指說，將為遣除執情耳。理由一透，判語便不是權威，而是可自驗的道理：見解若是緣起幻相，抓著它便是不解。我們學法要學到能自驗：每聽一句，便問它要拆我哪一重執著。",
+            "dharma_analysis": "須菩提問何以故，要把不解的理由說透。江味農《金剛般若波羅蜜經講義》說佛說四見，意在令人領會四見皆為緣起之幻相，本非空寂覺性。憨山《金剛經決疑》說世尊說四相之見，非是實有相見可指說，將為遣除執情耳。理由一透，判語便不是權威，而是可自驗的道理：見解若是緣起幻相，抓著它便是不解。我們學法要學到能自驗：每聽一句，便問它要拆我哪一重執著。",
             "terms": [
               {
                 "term": "緣起之幻相",
@@ -32315,11 +34987,65 @@
               },
               {
                 "term": "空寂覺性",
-                "explanation": "空而寂靜的覺悟自性。與妄見相對：覺性本來清淨，我人等見本非覺性，只是幻相。"
+                "explanation": "空而寂靜的覺悟自性。與妄見相對：覺性本來清淨，四見本非覺性，只是幻相。"
               },
               {
                 "term": "自驗",
                 "explanation": "自己驗證道理。與盲信不同，自驗是把佛話用在自己心上，看執著是否真鬆動。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "為什麼呢？",
+            "colloquial_translation": "為什麼這樣說呢？",
+            "dharma_analysis": "須菩提問何以故，要說透不解的理由。江味農說，說「是名」是約相、約緣起而說，說「即非」是約性、約性空而說；四見是緣起假名，本來性空。憨山說，佛說四見，是為遣除眾生執著相見之情。由此可見，理由透了，判語便可自驗：見解既是緣起假名，抓著便是不解。",
+            "terms": [
+              {
+                "term": "何以故",
+                "explanation": "為什麼。此處須菩提自問自答，要把不解的理由說透，引出即非是名的總釋。"
+              },
+              {
+                "term": "四見",
+                "explanation": "我見、人見、眾生見、壽者見四種執見，是能執之見。四見是緣起假名，本來性空。"
+              },
+              {
+                "term": "四相",
+                "explanation": "我相、人相、眾生相、壽者相四種執相，是所執之相。與四見不同：四相是所執之相，四見是能執之見。"
+              },
+              {
+                "term": "緣起假名",
+                "explanation": "因緣和合而起的假名。與實有見解不同，緣起假名是隨緣而起、本來性空，我見亦復如是。"
+              },
+              {
+                "term": "性空",
+                "explanation": "諸法自性本空、無實體。說即非是約性、約性空而說，四見本來性空。"
+              },
+              {
+                "term": "執情",
+                "explanation": "執著之情、執著相見之情。佛說四見，是為了遣除眾生執著相見之情。"
+              },
+              {
+                "term": "即非是名",
+                "explanation": "即非明其不著有，是名明其不著空。說是名約相約緣起，說即非約性約性空。"
+              },
+              {
+                "term": "相見",
+                "explanation": "所執之相與見：把我、人等相執為實有、又執著能見之見。憨山說四見皆是緣起幻相，並非實有相見可指說。"
+              },
+              {
+                "term": "約",
+                "explanation": "就……而言。「約相、約緣起」是就相與緣起的層面說，「約性、約性空」是就性體與性空的層面說。"
               }
             ]
           }
@@ -32346,7 +35072,7 @@
           "content": {
             "literal_translation": "世尊所說的我見、人見、眾生見、壽者見，就不是我見、人見、眾生見、壽者見，只是稱為我見、人見、眾生見、壽者見。」",
             "colloquial_translation": "世尊說的「我見、人見、眾生見、壽者見」，其實不是實有的見，只是借這些名字來稱呼。」",
-            "dharma_analysis": "江味農釋：佛說我見等意在令人領會我人等見皆緣起幻相、本非空寂覺性；知幻即離，我見在甚麼處，離幻即覺，離我見又在甚麼處。若執實而存能離所離之念，即此仍是我見。憨山謂此「非」字與諸非字不同：前屢言非皆「不是」之義，今此非乃遣絕之辭，謂遣眾生心中所執之相見，非佛說有此相見，乃眾生之相見耳，故曰是名。此是全經破我的總匯：即我見而無我見，根株盡拔。",
+            "dharma_analysis": "江味農釋：佛說四見意在令人領會四見皆緣起幻相、本非空寂覺性；知幻即離，我見在甚麼處，離幻即覺，離我見又在甚麼處。若執實而存能離所離之念，即此仍是我見。憨山謂此「非」字與諸非字不同：前屢言非皆「不是」之義，今此非乃遣絕之辭，謂遣眾生心中所執之相見，非佛說有此相見，乃眾生之相見耳，故曰是名。此是全經破我的總匯：即我見而無我見，根株盡拔。",
             "terms": [
               {
                 "term": "即非我見、人見、眾生見、壽者見",
@@ -32372,7 +35098,7 @@
           "content": {
             "literal_translation": "世尊所說的我見、人見、眾生見、壽者見，就不是我見、人見、眾生見、壽者見，只是稱為我見、人見、眾生見、壽者見。」",
             "colloquial_translation": "世尊說的「我見、人見、眾生見、壽者見」，其實不是實有的見，只是借這些名字來稱呼。」",
-            "dharma_analysis": "這一句把我見也放進三段式：世尊說我見等，即非我見等，是名我見等。江味農《金剛般若波羅蜜經講義》說知幻即離、離幻即覺：直照本來無我無見的心源，我見之蹤影全無，一刀兩斷。憨山《金剛經決疑》說此非字乃遣絕之辭，謂遣眾生心中所執之相見。落點是最深的一刀：不跟我見辯論，不憂慮它難除，只認準清淨自性，徑直覺照。念起時不辨真假、不加了知，不起便得，我見自銷。",
+            "dharma_analysis": "這一句把四見也放進三段式：世尊說我見、人見、眾生見、壽者見，即非四見，是名四見。江味農《金剛般若波羅蜜經講義》說知幻即離、離幻即覺：直照本來無我無見的心源，我見之蹤影全無，一刀兩斷。憨山《金剛經決疑》說此非字乃遣絕之辭，謂遣眾生心中所執之相見。落點是最深的一刀：不跟我見辯論，不憂慮它難除，只認準清淨自性，徑直覺照。念起時不辨真假、不加了知，不起便得，我見自銷。",
             "terms": [
               {
                 "term": "即非我見",
@@ -32395,7 +35121,7 @@
       "sentence_id": "T08n0235_001_p0122_s001",
       "source_text": "「須菩提！",
       "source_hash": "sha256:883e9a6b61bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32448,6 +35174,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "「須菩提啊！",
+            "colloquial_translation": "「須菩提啊！",
+            "dharma_analysis": "佛叫須菩提，收全經修行要領。江味農《金剛般若波羅蜜經講義》標此科為正明不生，指出得此一結，前來義蘊無不畢宣。憨山《金剛經決疑》指出，到此始是真知真見、真信真解，人法雙忘、聖凡俱泯。話到盡頭反而簡單：千言萬語，只教人如是知、如是見、如是信解。",
+            "terms": [
+              {
+                "term": "正明不生",
+                "explanation": "正面說明法不生的道理。與側面譬喻不同，正明是直說一切法本不生，令人生起正知正見。"
+              },
+              {
+                "term": "人法雙忘",
+                "explanation": "我執與法執同時放下。與只忘人或只忘法不同，雙忘是能執所執俱空，心無寄託。"
+              },
+              {
+                "term": "聖凡俱泯",
+                "explanation": "聖與凡的分別一併消泯。與泯滅聖凡不同，俱泯是平等法界中無高下，聖凡皆是假名。"
+              },
+              {
+                "term": "如是知、如是見、如是信解",
+                "explanation": "如此而知、如此而見、如此而信解。下句正明其義：知依定、見依慧、解是定慧均等。"
+              },
+              {
+                "term": "須菩提",
+                "explanation": "當機長老。此處呼名收全經修行要領，引出下句如是知、如是見、如是信解。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32455,7 +35219,7 @@
       "sentence_id": "T08n0235_001_p0122_s002",
       "source_text": "發阿耨多羅三藐三菩提心者，於一切法，應如是知，如是見，如是信解，不生法相。",
       "source_hash": "sha256:97704500e10a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_muse_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32518,6 +35282,76 @@
               {
                 "term": "不生法相",
                 "explanation": "不生起法相之念，一念不生。與滅掉法相不同，不生是智無分別、法相本不生，非造作使無。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_muse_1",
+          "provider": "muse",
+          "model": "muse-spark",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiang_weinong_jiangyi",
+            "hanshan_jueyi"
+          ],
+          "created_at": "2026-12-18T18:20:00+08:00",
+          "content": {
+            "literal_translation": "發起無上正等正覺之心的人，對於一切法，應當這樣知、這樣見、這樣信解，不生起法相。",
+            "colloquial_translation": "發了無上菩提心的人，對一切法都要這樣認識、這樣看見、這樣信解，心裡不生起任何法相。",
+            "dharma_analysis": "這一句是全經修行的總綱：發菩提心者，於一切法應如是知、如是見、如是信解，不生法相。江味農《金剛般若波羅蜜經講義》指出，信是契合之意：智依止定而知、依止慧而見，定慧均等而解，契合一如故能不生法相。憨山《金剛經決疑》指出，到此人法雙忘、聖凡俱泯，言語道斷、心行處滅。落點：所遇之境、所修之行、所求之果，處處作如是觀——不硬壓念頭，只令念頭無處立足。",
+            "terms": [
+              {
+                "term": "阿耨多羅三藐三菩提心",
+                "explanation": "無上正等正覺之心，即菩提心。發此心者，於一切法應如是知、如是見、如是信解。"
+              },
+              {
+                "term": "一切法",
+                "explanation": "一切世間、出世間之法，通指所遇之境、所修之行、所求之果。於一切法皆應如是知、如是見、如是信解。"
+              },
+              {
+                "term": "如是知",
+                "explanation": "如此而知，依定而證知。與比量推知不同，如是知是定中了了證知，萬緣俱息而明明了了。"
+              },
+              {
+                "term": "如是見",
+                "explanation": "如此而見，依慧而照見。與肉眼見不同，如是見是慧照差別事相，無不洞見而不執著。"
+              },
+              {
+                "term": "信解",
+                "explanation": "相信並領解，契合一如之理。與盲信不同，信解是定慧均等後的契合，信為入道之門。"
+              },
+              {
+                "term": "定慧",
+                "explanation": "定是止息散亂，慧是照見事相。智依止定而知、依止慧而見，定慧均等而解，故能契合一如。"
+              },
+              {
+                "term": "一如",
+                "explanation": "定慧契合、理體一如。江味農指出因其於一如皆是之理契合無間、定慧均等，故能不生法相。"
+              },
+              {
+                "term": "如是觀",
+                "explanation": "如此而觀：遇境、修行、求果時，皆作如是知、如是見、如是信解之觀，不隨法相起念。"
+              },
+              {
+                "term": "不生法相",
+                "explanation": "不生起法相之念，一念不生。與滅掉法相不同，不生是智無分別、法相本不生，非造作使無。"
+              },
+              {
+                "term": "人法雙忘",
+                "explanation": "我執與法執同時放下。憨山指到此能執所執俱空，心無寄託。"
+              },
+              {
+                "term": "聖凡俱泯",
+                "explanation": "聖與凡的分別一併消泯。平等法界中無高下，聖凡皆是假名。"
+              },
+              {
+                "term": "言語道斷",
+                "explanation": "言語之路斷絕、說不出。性體非言說所及，說盡處正是斷處。"
+              },
+              {
+                "term": "心行處滅",
+                "explanation": "心念行處滅盡、不起攀緣。念念不起、性光自現，不可思議。"
               }
             ]
           }
