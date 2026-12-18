@@ -354,7 +354,7 @@
     "tongda_note": "通達判別只出現在 QA 報告與複核文件，絕不寫入譯文條目、不上站"
   },
   "quality_evaluation": {
-    "adopted": "2026-12-17 依外部評閱8點修訂為v1.2（處置見files/品質評鑑v1.2修訂報告-20261217.md）",
+    "adopted": "2026-12-17 依外部評閱8點修訂為v1.2（處置見files/品質評鑑v1.2修訂報告-20261217.md）；2026-12-18 使用者裁示新增法義流暢度稽核門修訂為 v1.2.1",
     "benchmark": {
       "blind_dir": "~/workspace/goals/buddahsutra-reader/hidden_files/sqa/benchmark_blind/",
       "blind_rule": "盲測題不進任何提示詞/few-shot/規則調校；每季及重大變更後跑；未建題前不宣稱盲測成績",
@@ -470,7 +470,7 @@
       "S2": "一般：語句不自然/語意過度簡化/註解不完整/術語不一致→修正後重新評分",
       "S3": "文字改善：用字/流暢度/可讀性→可接受列改善建議"
     },
-    "full_standard": "~/workspace/goals/buddahsutra-reader/files/佛經AI翻譯品質評鑑標準-v1.2-20261217.md",
+    "full_standard": "~/workspace/goals/buddahsutra-reader/files/佛經AI翻譯品質評鑑標準-v1.2.1-20261218.md",
     "grades": {
       "丁": "60-69 不佳",
       "丙": "70-79 普通",
@@ -514,7 +514,8 @@
         "pivotal_flagged_unqualified_after_fix": 0,
         "random_initial_unqualified_rate_max": 0.05
       },
-      "total_min": 80
+      "total_min": 80,
+      "fluency_gate": "法義流暢度稽核高嚴重度未清零不得推送（v1.2.1 §2.1/全本 §4.5、G6）"
     },
     "pilot_batch_rule": "每部經第一批為pilot批（正式批非試譯）：樞紐句全審、抽樣加倍，QA完成後再批量啟動後續批次",
     "qa_table_template": "~/workspace/goals/buddahsutra-reader/hidden_files/sqa/qa_table_template.md",
@@ -552,7 +553,7 @@
       "review_agreement_rate": "自檢與獨立審查判定相同比例；<90%（初始值待校準）依§3.10決策表升級",
       "historical_missing": "未記錄者標未記錄，不回填推測"
     },
-    "version": "v1.2",
+    "version": "v1.2.1",
     "work_types": {
       "main": "漢譯佛典白話轉譯",
       "basis_statement": "以所選漢譯底本為直接依據，不宣稱重建原始語文原義",
@@ -607,7 +608,29 @@
       "獨立審查初評缺陷率",
       "已發現問題修正完成率",
       "待查與未獨立審查句數"
-    ]
+    ],
+    "fluency_audit": {
+      "adopted": "2026-12-18 使用者裁示（實讀指正金剛經法義「我見等」語意不清，裁示列入譯經後 QA）",
+      "gate": "G6（全本 §2）；譯經完成後、整部 QA 總表呈報前必跑；訂正輪重寫法義後重跑受影響句",
+      "mechanical_flags": [
+        "deng_abbreviation：單一名詞＋等省略列舉（平等/等覺等成詞白名單豁免）",
+        "long_sentence_low_punctuation：法義單句>120字且停頓標點密度不足（平均子句>30字無停頓）",
+        "word_repetition：兩字詞即時重複疊用（漸漸/處處等疊詞白名單豁免）",
+        "unclear_reference：指代不清（此/彼/之無明確先行詞）",
+        "register_mixing：文白夾雜突兀",
+        "unexplained_term：術語未釋（法義專名未在名相說明涵蓋）",
+        "mechanical_pattern：句式機械重複（與 T47 範本化指標分工）"
+      ],
+      "semantic_review": "標記句逐筆以朗讀流暢度複判（拗口/歧義/跳躍/贅字）；成立者給訂正建議，不成立者剔除註明理由；標記數/成立數/誤報率記入 QA 總表",
+      "severity": {
+        "high": "歧義誤讀必改（S2 起跳，致義理誤解升 S1）；未清零不得推送",
+        "medium": "拗口跳躍應改（S3–S2）；逐筆處置或載明保留理由",
+        "low": "潤飾可改（S3）；列改善建議"
+      },
+      "sqa": "T88（標記型檢：三偵測器夾具驗證＋制度接線守衛；產出待複核清單不直接判死）",
+      "division_with_tongda": "通達檢義理與契心（有據/契心/次第/達意），流暢度檢閱讀順暢（拗口/歧義/跳躍/贅字）；達意與高嚴重度重疊處以流暢度稽核為逐句操作面",
+      "dimension_mapping": "D2 語句品質、D1 白話易懂之逐句操作面"
+    }
   },
   "reading_ux": {
     "never_start_from_preface": true,
@@ -713,5 +736,64 @@
       }
     ],
     "qa_traceability": "推送呈報附 diff 追溯表（檔案/hunk→使用者要求）；追溯不到的 hunk 移除或請使用者裁決"
+  },
+  "dharma_generation_v4": {
+    "adopted": "2026-12-18 使用者核准 D1–D10 全採建議值（審閱稿 files/v4譯經生成規格審閱稿-20261218.md）",
+    "prompt_version": "v4.1",
+    "system_prompt": "preferences/prompts/dharma-v4-system.md",
+    "user_template": "preferences/prompts/dharma-v4-user-template.md",
+    "rules": [
+      "列舉完整禁等壓縮",
+      "轉述白話成句",
+      "落點約束可省略禁重述",
+      "法義專名必入名相無配額",
+      "段落非配額",
+      "句型分帶",
+      "三欄定位",
+      "補充標示"
+    ],
+    "self_check_questions": [
+      "默唸朗讀",
+      "列舉全列",
+      "轉述主語與回對",
+      "落點來源與重述",
+      "專名承載",
+      "贅字檢"
+    ],
+    "sentence_bands": {
+      "呼告承接": [
+        60,
+        120
+      ],
+      "敘事": [
+        80,
+        160
+      ],
+      "列舉": [
+        120,
+        260
+      ],
+      "判釋": [
+        100,
+        240
+      ],
+      "樞紐": [
+        60,
+        320
+      ]
+    },
+    "process_gates": {
+      "batch_max_sentences": 30,
+      "inter_batch_review": "複核者非生成者；樞紐＋標記全審＋隨機5句；高嚴重度任一或中>2整批退回",
+      "distribution_monitoring": {
+        "avg_length_drift_pct_max": 10,
+        "exact_term_count_share_max": 0.9,
+        "luodian_rate_max": 0.7
+      },
+      "pilot_gate": "試譯≥20句跨句型，先過G6流暢度門＋獨立複核才得放大",
+      "anchor_transfer": "任務卡範例＝上一批複核通過句；舊法義去錨定"
+    },
+    "validation": "金剛心經66句重寫驗證（G6高嚴重度0＋朗讀複核＋引據三門不退步）",
+    "revision": "v4.1（2026-12-18）：自檢 q3 回對對象改註疏全本、q5 專名清單實答（66 句驗證首輪系統性發現）"
   }
 }
