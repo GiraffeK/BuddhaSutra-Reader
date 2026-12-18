@@ -247,7 +247,7 @@
     "name": "BuddahSutra-Reader preferences",
     "repo_mirror": "docs/preferences/",
     "source_of_truth": "~/workspace/goals/buddahsutra-reader/preferences/",
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "version": "1.1"
   },
   "publishing": {
@@ -690,5 +690,28 @@
     "user_facing_terms": {
       "trial_translation": "試譯/試改（不用 pilot 一詞，2026-12-16 使用者定）"
     }
+  },
+  "coding_guidelines": {
+    "adopted": "2026-12-18 使用者提供 AGENTS.md（CLAUDE.md）四條，Muse 已併入 ~/AGENTS.md；本站落點見 03-程式coding.md §11",
+    "bias": "caution over speed; trivial tasks use judgment",
+    "rules": [
+      {
+        "id": "think_before_coding",
+        "rule": "假設先寫明；多種解讀列選項請使用者拍板，不默默選、不自行擴大範圍；有更簡單作法要提出；不清楚就停下來問"
+      },
+      {
+        "id": "simplicity_first",
+        "rule": "最小程式解問題；不加未要求功能/單次抽象/未要求彈性/不可能情境錯誤處理；200行能50行就重寫"
+      },
+      {
+        "id": "surgical_changes",
+        "rule": "只動必須動的；不改善鄰近程式/註解/格式，不重構沒壞的；無關dead code只提及不刪；只清自己造成的孤兒；每行變更可追溯使用者要求，QA總表附diff追溯表"
+      },
+      {
+        "id": "goal_driven_execution",
+        "rule": "任務轉可驗證目標；多步驟寫 [步驟]→驗證:[檢查]；修bug先寫重現檢測；重構改前改後檢測皆過；本站以SQA+線上實測為驗證層"
+      }
+    ],
+    "qa_traceability": "推送呈報附 diff 追溯表（檔案/hunk→使用者要求）；追溯不到的 hunk 移除或請使用者裁決"
   }
 }
