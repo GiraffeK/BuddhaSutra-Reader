@@ -9,13 +9,13 @@
   <meta name="apple-mobile-web-app-title" content="大藏經閱讀" />
   <link rel="manifest" href="./manifest.json" />
   <title>大正新脩大藏經｜AI 白話翻譯與古大德註疏系統</title>
-  <link rel="stylesheet" href="./styles.css?v=Ver2.18" />
+  <link rel="stylesheet" href="./styles.css?v=Ver2.19" />
   <script>
     // Ver2.02 修復（2026-12-17）：版本自檢防混合版本供檔。推送後 Pages 傳播期間，
     // 瀏覽器快取可能拿到舊 index/app.js 而資料檔已更新（徽章舊版、首頁卡缺漏、譯文未載入）。
     // 以 no-cache 讀 builtin_stats 的 site_version 與本頁版本比對，不一致則帶破快取參數重載一次。
     (function () {
-      var PAGE_VERSION = "Ver2.18";
+      var PAGE_VERSION = "Ver2.19";
       try {
         fetch("./data/builtin_stats.json", { cache: "no-cache" })
           .then(function (r) { return r.ok ? r.json() : null; })
@@ -96,7 +96,7 @@
       } catch (e) {}
       try {
         if (window.fetch) {
-          window.__prayerBgTextPromise = fetch("./assets/buddha-prayer.b64.txt?v=" + "Ver2.18")
+          window.__prayerBgTextPromise = fetch("./assets/buddha-prayer.b64.txt?v=" + "Ver2.19")
             .then(function (r) { return r.ok ? r.text() : ""; })
             .catch(function () { return ""; });
         }
@@ -182,7 +182,7 @@
       <div class="brand-block">
         <span class="brand-title">大正新脩大藏經・AI 翻譯與古大德註疏</span>
         <span id="mobileBrandSutraTitle" class="mobile-brand-sutra">大正新脩大藏經</span>
-        <span id="topbarVersionSub" class="brand-sub" title="目前版本">Ver2.18</span>
+        <span id="topbarVersionSub" class="brand-sub" title="目前版本">Ver2.19</span>
       </div>
     </div>
 
@@ -230,6 +230,11 @@
       </div>
       <!-- Ver2.08：設定鈕齒輪改法輪；版本膠囊移除，版號改經名下小字 -->
       <button id="mobileSettingsBtn" type="button" class="mobile-only-btn mobile-settings-btn" aria-label="AI 引擎與本機設定" title="切換 AI 引擎、管理 API 金鑰與知識庫"><svg class="uico uico-solo uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg></button>
+    </div>
+    <!-- Ver2.19：讀經進度條（頂欄下緣 3px 細條、觸控區 20px；僅讀經頁顯示，可點按/拖曳跳句） -->
+    <div id="readingProgress" class="reading-progress" style="display:none;" role="slider" tabindex="0" aria-label="讀經進度" aria-valuemin="1" aria-valuemax="1" aria-valuenow="1" aria-valuetext="第 1/1 句">
+      <div class="reading-progress-track"><div id="readingProgressFill" class="reading-progress-fill"></div></div>
+      <div id="readingProgressTip" class="reading-progress-tip" style="display:none;"></div>
     </div>
   </header>
 
@@ -392,11 +397,11 @@
           <div class="ai-panel-wrap" id="aiPanelWrap">
             <div class="ai-panel-header">
               <div class="ai-panel-header-left">
-                <strong style="color:#6b411c;font-size:13.5px;">AI 白話翻譯</strong>
+                <strong class="ai-panel-title" style="color:#6b411c;font-size:13.5px;"><span class="ai-title-full">AI 白話翻譯</span><span class="ai-title-short">白話翻譯</span></strong>
                 <label id="followTtsTransWrap" class="follow-tts-toggle" title="開啟後，朗讀到哪一句就自動顯示該句翻譯與註疏；回經文點選別句即改從該句起讀並看翻譯">
                   <input type="checkbox" id="followTtsTransChk" checked />
                   <span class="switch-track" aria-hidden="true"></span>
-                  <span>隨讀翻譯</span>
+                  <span class="follow-label-full">隨讀翻譯</span><span class="follow-label-short">隨讀</span>
                 </label>
                 <button id="readFromSentenceBtn" class="tts-primary-btn" type="button" style="display:none;" title="從目前顯示的這一句開始朗讀"><svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>從此句朗讀</button>
                 <button id="ttsNextSentenceBtn" class="tts-next-btn" type="button" style="display:none;" title="移至本卷下一句" aria-label="下一句">下一句 ›</button>
@@ -425,7 +430,8 @@
 
           <div class="comm-full-panel" id="commFullPanel">
             <div class="comm-full-header">
-              <div class="comm-full-title-row">
+              <!-- Ver2.19：註疏標題列兩列分工（第一列大師選單＋卷次導覽；第二列對齊徽章＋ⓘ 圖示鈕） -->
+              <div class="comm-full-title-row comm-head-row-main">
                 <div class="master-picker-anchor" id="masterPickerAnchor">
                   <button id="masterPickerBtn" class="master-picker-btn" type="button" title="點選切換歷代古大德註疏全文">
                     <span id="commMasterTitle">古大德註疏全文</span>
@@ -437,14 +443,16 @@
                     <div id="mastersChips" class="master-popup-list"></div>
                   </div>
                 </div>
-                <span id="commAlignBadge" class="align-badge">尚未定位</span>
-                <!-- Ver2.16：註疏對齊說明（科判式註疏無法逐句對齊的限制說明） -->
-                <button id="commAlignInfoBtn" class="comm-align-info-btn" type="button" aria-label="對齊說明" title="對齊說明"><svg class="uico uico-solo uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>對齊說明</span></button>
+                <div class="comm-juan-controls">
+                  <button id="prevCommJuanBtn" class="mini-btn" title="註疏上一卷"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button>
+                  <select id="commJuanSelect" class="mini-select" title="切換此古大德註疏卷次"></select>
+                  <button id="nextCommJuanBtn" class="mini-btn" title="註疏下一卷"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z"/></svg></button>
+                </div>
               </div>
-              <div class="comm-juan-controls">
-                <button id="prevCommJuanBtn" class="mini-btn" title="註疏上一卷"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button>
-                <select id="commJuanSelect" class="mini-select" title="切換此古大德註疏卷次"></select>
-                <button id="nextCommJuanBtn" class="mini-btn" title="註疏下一卷"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z"/></svg></button>
+              <div class="comm-head-row-align">
+                <span id="commAlignBadge" class="align-badge">尚未定位</span>
+                <!-- Ver2.16：註疏對齊說明（科判式註疏無法逐句對齊的限制說明）；Ver2.19 改圖示鈕置第二列右端 -->
+                <button id="commAlignInfoBtn" class="comm-align-info-btn" type="button" aria-label="對齊說明" title="對齊說明"><svg class="uico uico-solo uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg></button>
               </div>
               <!-- Ver2.16：對齊說明浮層 -->
               <div id="commAlignInfoPopover" class="comm-align-info-popover" style="display:none;" role="dialog" aria-label="關於註疏對齊">
@@ -509,13 +517,12 @@
   <div id="byokModal" class="modal-backdrop" style="display:none;">
     <div class="modal-card">
       <div class="modal-header">
-        <h3><svg class="uico uico-head uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.18</span></h3>
+        <h3><svg class="uico uico-head uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.19</span></h3>
         <button id="closeByokModalBtn" class="modal-close-btn" aria-label="關閉"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
       </div>
       <div class="settings-main-tabs" role="tablist" aria-label="設定分類">
         <button type="button" class="settings-main-tab active" data-settings-tab="ai"><svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M11 2h2v2.6h-2zM5 5.6h14a2 2 0 0 1 2 2v8.6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7.6a2 2 0 0 1 2-2zm3.2 7.9a1.6 1.6 0 1 0 0-3.2 1.6 1.6 0 0 0 0 3.2zm7.6 0a1.6 1.6 0 1 0 0-3.2 1.6 1.6 0 0 0 0 3.2zM8.4 15.6h7.2v1.7H8.4z"/></svg>引擎</button>
         <button type="button" class="settings-main-tab" data-settings-tab="kb"><svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4c-1 0-1.99.9-1.99 2L2 8c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 4H4V4h16v2zM4 22h16c1.1 0 2-.9 2-2v-8H2v8c0 1.1.9 2 2 2zm6-8h4v2h-4v-2z"/></svg>知識庫</button>
-        <button type="button" class="settings-main-tab" data-settings-tab="lockscreen"><svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1H7c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-2-2-2zm0 18H7V5h10v14z"/></svg>鎖屏</button>
         <button type="button" class="settings-main-tab" data-settings-tab="help">❓ 幫助</button>
         <button type="button" class="settings-main-tab" data-settings-tab="prefs"><svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17v2h6v-2H3zM3 5v2h10V5H3zM13 21v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3v2h4v2h2V9H7zm14 4v-2H11v2h10zm-6-4h2V7h4V5h-4V3h-2v6z"/></svg>偏好</button>
         <button type="button" class="settings-main-tab" data-settings-tab="about"><svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>關於</button>
@@ -689,30 +696,11 @@
           </div>
         </div>
 
-        <!-- 分頁 3：手機鎖屏之顯示 -->
-        <div id="settingsPaneLockscreen" data-settings-pane="lockscreen" style="display:none;">
-          <h4 style="margin-top:0;">📱 手機鎖屏之顯示</h4>
-          <p class="modal-desc" style="font-size:12.5px;">
-            設定手機鎖屏朗讀（MP3 語音服務）時，鎖屏媒體卡片呈現經文的行數、翻頁方式與耗電模式；變更後立即生效並記憶於本機。
-          </p>
-          <div class="form-group" style="margin-bottom:0;">
-            <label for="lockScreenModeSelect">鎖屏顯示模式：</label>
-            <select id="lockScreenModeSelect">
-              <option value="artwork_page">6行封面（滿6行・倒數2字預切）</option>
-              <option value="artwork_page5">6行封面（第5行完翻頁・第6行接首行）</option>
-              <option value="artwork_page10">10行封面（滿10行・倒數2字預切・精簡字）</option>
-              <option value="artwork_scroll">6行封面（逐行高亮跟讀）</option>
-              <option value="text_2line">雙行即時經文（零閃爍・最即時）</option>
-              <option value="minimal">極簡省電（僅經名與卷／句進度）</option>
-            </select>
-          </div>
-        </div>
-
-        <!-- 分頁 4：幫助（內建使用說明書） -->
+        <!-- 分頁 3：幫助（內建使用說明書） -->
         <div id="settingsPaneHelp" data-settings-pane="help" style="display:none;">
           <div id="settingsHelpMount">
           <div id="helpContentShared">
-          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.18）</h4>
+          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.19）</h4>
           <p class="modal-desc" style="font-size:12.5px; margin-bottom:10px;">
             點選下列各節標題即可展開／收合詳細步驟；本說明書亦已備妥 Word 完整版（<code>docs/大正新脩大藏經AI閱讀系統_使用說明書.docx</code>）。
           </p>
@@ -776,14 +764,15 @@
                 <li><strong>⚙️ 偏好分頁：</strong>系統設定新增「偏好」分頁，集中入站祈請、隨讀看翻譯、經文注音、法義解析朗讀按鈕、語速、朗讀模式與聲紋；與閱讀工具列同一份設定，任一處改動即時同步。</li>
                 <li><strong>🎨 讀經背景與文字框透明度：</strong>偏好分頁可選讀經背景（經典／經匣雙框／蓮花／壇城／曼荼羅／梵文／竹林禮佛），並以滑桿調整文字框透明度（0–30%，預設 10%）：經文卡、譯文與註疏面板底色透出背景，文字、底線與高亮維持不透明。</li>
                 <li><strong>⏭ 法義朗讀與下一句：</strong>開啟「顯示法義解析朗讀按鈕」後，法義解析標題後有「朗讀」與「下一句」兩鈕：朗讀先唸當句經文原文、再唸法義解析；「下一句」移至本卷下一句，朗讀中按它會自動續唸下一句。</li>
+                <li><strong>📊 讀經進度條：</strong>讀經頁頂欄下緣有一條進度細條，顯示本卷讀到第幾句；點按或拖曳細條可跳至對應句（朗讀中跳句會自該句接續朗讀）。可在「偏好」分頁關閉。</li>
                 <li><strong>📖 正音詞典：</strong>點朗讀列旁「📖 正音」可新增「原詞 → 改唸為」（只改發音、不改原字）。</li>
                 <li><strong>☁️ 鎖屏不斷音 MP3：</strong>於「📖 正音」最下方填入 HF Space 網址，語音選單即會出現「曉臻／雲哲（鎖屏MP3）」，iPhone 鎖屏也能持續聽經。</li>
               </ul>
-              <p style="margin:6px 0 4px;"><strong>📱 手機鎖屏 6 種顯示模式（「📱 鎖屏」分頁調整）：</strong></p>
+              <p style="margin:6px 0 4px;"><strong>📱 手機鎖屏 6 種顯示模式（「偏好」分頁「鎖屏顯示」調整）：</strong></p>
               <ul class="help-mode-list">
-                <li><strong>6行封面（滿6行・倒數2字預切）</strong>【預設推薦】：大字顯示 6 行，唸至頁末倒數 2 字提前預翻。</li>
+                <li><strong>6行封面（滿6行・倒數2字預切）</strong>：大字顯示 6 行，唸至頁末倒數 2 字提前預翻。</li>
                 <li><strong>6行封面（第5行完翻頁・第6行接首行）</strong>：第 5 行唸完即翻頁，保留第 6 行於下頁首行，上下文不斷裂。</li>
-                <li><strong>10行封面（滿10行・倒數2字預切・精簡字）</strong>：精簡字級每行最寬 18 字含避頭尾，單頁容量最大、最少翻頁。</li>
+                <li><strong>10行封面（滿10行・倒數2字預切・精簡字）</strong>【預設】：精簡字級每行最寬 18 字含避頭尾，單頁容量最大、最少翻頁。</li>
                 <li><strong>6行封面（逐行高亮跟讀）</strong>：唸到哪行即時高亮該行，方便目視對照。</li>
                 <li><strong>雙行即時經文（零閃爍・最即時）</strong>：改用文字雙行同步，切換零閃爍、反應最快。</li>
                 <li><strong>極簡省電（僅經名與卷／句進度）</strong>：只顯示經名與進度，不繪製封面，最省電省流量。</li>
@@ -866,6 +855,11 @@
             <input type="range" id="prefCardOpacityRange" min="0" max="30" step="1" value="10" style="width:100%;" />
             <p class="modal-desc" style="font-size:12.5px;">經文卡、譯文與註疏面板底色透出背景的程度（0% 為實底、30% 最透）；文字、底線與高亮維持不透明。預設 10%。</p>
           </div>
+          <label class="follow-tts-toggle" style="display:flex;align-items:center;gap:8px;cursor:pointer;margin-top:10px;">
+            <input type="checkbox" id="prefProgressBarChk" checked />
+            <span>顯示讀經進度條</span>
+          </label>
+          <p class="modal-desc" style="font-size:12.5px;">讀經頁頂欄下緣顯示本卷閱讀進度細條，可點按或拖曳跳至對應句；首頁與祈請頁不顯示。預設開啟。</p>
 
           <hr style="margin: 14px 0; border: none; border-top: 1px solid #e4dccb;" />
 
@@ -899,9 +893,28 @@
             <div id="prefVoiceList" class="pref-voice-list" role="listbox" aria-label="聲紋選擇"></div>
             <p class="modal-desc" style="font-size:12.5px;">與閱讀工具列「聲紋」選單同步；TTS 聲紋鎖屏無聲音，鎖屏 MP3 待機不斷音。</p>
           </div>
+
+          <hr style="margin: 14px 0; border: none; border-top: 1px solid #e4dccb;" />
+
+          <!-- Ver2.19：鎖屏顯示（原「鎖屏」分頁整段移入偏好；控件 id 與儲存 key 不變） -->
+          <h4>📱 鎖屏顯示</h4>
+          <p class="modal-desc" style="font-size:12.5px;">
+            設定手機鎖屏朗讀（MP3 語音服務）時，鎖屏媒體卡片呈現經文的行數、翻頁方式與耗電模式；變更後立即生效並記憶於本機。預設為 10 行封面。
+          </p>
+          <div class="form-group" style="margin-bottom:0;">
+            <label for="lockScreenModeSelect" style="font-weight:600;">鎖屏顯示模式：</label>
+            <select id="lockScreenModeSelect">
+              <option value="artwork_page10">10行封面（滿10行・倒數2字預切・精簡字）</option>
+              <option value="artwork_page">6行封面（滿6行・倒數2字預切）</option>
+              <option value="artwork_page5">6行封面（第5行完翻頁・第6行接首行）</option>
+              <option value="artwork_scroll">6行封面（逐行高亮跟讀）</option>
+              <option value="text_2line">雙行即時經文（零閃爍・最即時）</option>
+              <option value="minimal">極簡省電（僅經名與卷／句進度）</option>
+            </select>
+          </div>
         </div>
 
-        <!-- 分頁 6：關於 -->
+        <!-- 分頁 5：關於 -->
         <div id="settingsPaneAbout" data-settings-pane="about" style="display:none;">
           <h4 style="margin-top:0;">ℹ️ 系統與隱私說明</h4>
           <p class="modal-desc" style="font-size:12.5px;">
@@ -1129,6 +1142,6 @@
        首頁時 appShell display:none 連提示一併消失，首頁分享複製成功卻看不見提示） -->
   <div id="cbetaToast" class="cbeta-toast" style="display:none;" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=Ver2.18"></script>
+  <script src="./app.js?v=Ver2.19"></script>
 </body>
 </html>

@@ -1,6 +1,8 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.18";
+const APP_VERSION = "Ver2.19";
+// Ver2.19：註疏標題列兩列分工（第一列大師選單＋卷次導覽；第二列對齊徽章縮短格式＋ⓘ 圖示鈕；徽章文字完整不截斷）
+// ＋鎖屏預設改 10 行封面、鎖屏設定移入偏好分頁（設定分頁六減為五）、鎖屏媒體資訊進度單位改「段」。
 // Ver2.18：設定彈窗固定高度＋文字框透明度偏好＋法義朗讀順序改原文→法義並新增「下一句」鈕
 // ＋朗讀控制列（主鈕膠囊＋下一句＋隨讀翻譯 switch）＋讀經背景擴及首頁＋首頁目錄鈕 ≡ 圖示＋目錄抽屜純覆蓋層開啟。
 // Ver2.17：梵網 F03 S3 訂正輪（捨請三問並陳擴充、傳奧貧不能置應作面註記、claim 原詞與分筆）。
@@ -3939,7 +3941,8 @@ function getLockScreenMode() {
     const val = localStorage.getItem(LOCKSCREEN_MODE_KEY);
     if (["artwork_page", "artwork_page5", "artwork_page10", "artwork_scroll", "text_2line", "minimal"].includes(val)) return val;
   } catch {}
-  return "artwork_page";
+  // Ver2.19：預設改 10 行封面（無儲存偏好時採用；既有已存選擇不覆寫）
+  return "artwork_page10";
 }
 
 function buildFlatLockScreenChunks(queue, maxChars = 11) {
@@ -4254,7 +4257,7 @@ function updateTtsMediaSession(playbackState, chunkProgressRatio = 0, options = 
         pageIdx10 += 1;
       }
       const pageStart10 = originFlat18 + pageIdx10 * 10;
-      artist = [juan, `第 ${pageIdx10 + 1}/${totalPages10} 頁`].filter(Boolean).join(" · ");
+      artist = [juan, `第 ${pageIdx10 + 1}/${totalPages10} 段`].filter(Boolean).join(" · ");
       artworkRows = ttsState.flatChunks18.slice(pageStart10, pageStart10 + 10).map((x) => normalizeDisplayGlyphs(x.text));
       artworkOpts = { highlightRow: -1, staticTitle: "", lineCount: 10 };
       if (pageIdx10 + 1 < totalPages10) {
@@ -4277,7 +4280,7 @@ function updateTtsMediaSession(playbackState, chunkProgressRatio = 0, options = 
         pageIdx += 1;
       }
       const pageStart = originFlat + pageIdx * 6;
-      artist = [juan, `第 ${pageIdx + 1}/${totalPages} 頁`].filter(Boolean).join(" · ");
+      artist = [juan, `第 ${pageIdx + 1}/${totalPages} 段`].filter(Boolean).join(" · ");
       artworkRows = ttsState.flatChunks.slice(pageStart, pageStart + 6).map((x) => normalizeDisplayGlyphs(x.text));
       artworkOpts = { highlightRow: -1, staticTitle: "" };
       if (pageIdx + 1 < totalPages) {
@@ -4295,7 +4298,7 @@ function updateTtsMediaSession(playbackState, chunkProgressRatio = 0, options = 
       const totalPages = Math.max(1, Math.ceil(Math.max(0, remainLen - 1) / 5));
       const pageIdx = Math.min(totalPages - 1, Math.floor(relPos / 5));
       const pageStart = originFlat + pageIdx * 5;
-      artist = [juan, `第 ${pageIdx + 1}/${totalPages} 頁`].filter(Boolean).join(" · ");
+      artist = [juan, `第 ${pageIdx + 1}/${totalPages} 段`].filter(Boolean).join(" · ");
       artworkRows = ttsState.flatChunks.slice(pageStart, pageStart + 6).map((x) => normalizeDisplayGlyphs(x.text));
       artworkOpts = { highlightRow: -1, staticTitle: "" };
       if (pageIdx + 1 < totalPages) {
@@ -4679,6 +4682,8 @@ function syncUiForSpeakingIndex(qIdx, options = {}) {
   const item = ttsState.queue[qIdx];
   if (!item) return;
   syncSpeakingHighlight(item.sentence_id);
+  // Ver2.19：朗讀推進即時更新讀經進度條（未勾隨讀時亦跟朗讀句）
+  refreshReadingProgress(item.sentence_id);
   if (!options.skipMediaSession) {
     updateTtsMediaSession("playing");
   }
@@ -4873,6 +4878,8 @@ function stopSutraTts() {
   }
   syncSpeakingHighlight(null);
   updateTtsButtons();
+  // Ver2.19：朗讀停止後進度條回目前選句
+  refreshReadingProgress();
   // Ver2.15：經文朗讀停止點連帶停止法義解析朗讀（切卷/停止鈕皆經此）
   stopDharmaTts();
 }
@@ -5942,6 +5949,142 @@ function setCardOpacity(pct) {
   if (range) range.value = String(val);
 }
 
+// Ver2.19：讀經進度條（頂欄下緣 3px 細條、觸控區 20px；使用者採案一）。
+// 進度＝本卷目前句序/本卷總句數（句序＝fascicleSentenceIds 段落順序，標題句計入，與底部句列序號一致）；
+// 選句（syncSentenceHighlight）、朗讀推進（syncUiForSpeakingIndex）、跳轉與切卷皆即時更新；首頁/祈請/進階頁不顯示。
+const PROGRESS_BAR_KEY = "buddhasutra_progress_bar";
+function progressBarEnabled() {
+  try {
+    return localStorage.getItem(PROGRESS_BAR_KEY) !== "0";
+  } catch {
+    return true;
+  }
+}
+function setProgressBarEnabled(on) {
+  try { localStorage.setItem(PROGRESS_BAR_KEY, on ? "1" : "0"); } catch {}
+  const chk = document.getElementById("prefProgressBarChk");
+  if (chk) chk.checked = Boolean(on);
+  refreshReadingProgress();
+}
+// 純計算：給定句子 id 清單與目前句，回傳 {n, m, ratio}（首句 1/m、中句、末句 m/m）
+function readingProgressCalc(ids, currentId) {
+  const m = Array.isArray(ids) ? ids.length : 0;
+  if (!m) return { n: 0, m: 0, ratio: 0 };
+  let idx = currentId ? ids.indexOf(currentId) : -1;
+  if (idx < 0) idx = 0;
+  return { n: idx + 1, m, ratio: (idx + 1) / m };
+}
+// 純計算：進度比例（0–1）→ 最近句序號（1 起算）
+function progressSentenceNumberAtRatio(ratio, total) {
+  if (!total) return 0;
+  const r = Math.min(1, Math.max(0, Number(ratio) || 0));
+  return Math.min(total, Math.max(1, Math.round(r * total)));
+}
+let progressDragState = null;
+let progressTipTimer = null;
+function showReadingProgressTip(n, m, ratio) {
+  const tip = document.getElementById("readingProgressTip");
+  if (!tip) return;
+  tip.textContent = `第 ${n}/${m} 句`;
+  tip.style.left = `${Math.min(96, Math.max(4, ratio * 100))}%`;
+  tip.style.display = "";
+}
+function hideReadingProgressTipSoon() {
+  if (progressTipTimer) clearTimeout(progressTipTimer);
+  progressTipTimer = setTimeout(() => {
+    const tip = document.getElementById("readingProgressTip");
+    if (tip) tip.style.display = "none";
+    progressTipTimer = null;
+  }, 2000);
+}
+function refreshReadingProgress(sentenceId) {
+  const bar = document.getElementById("readingProgress");
+  if (!bar) return;
+  const inReader = homeState.currentView === "reader" && Boolean(state.bundle?.sutra?.paragraphs?.length);
+  const show = progressBarEnabled() && inReader;
+  bar.style.display = show ? "" : "none";
+  if (!show || progressDragState) return;
+  const cur = sentenceId || state.lockedSentenceId || state.activeSentenceId;
+  const info = readingProgressCalc(fascicleSentenceIds(), cur);
+  const fill = document.getElementById("readingProgressFill");
+  if (fill) fill.style.width = `${(info.ratio * 100).toFixed(2)}%`;
+  bar.setAttribute("aria-valuemax", String(Math.max(1, info.m)));
+  bar.setAttribute("aria-valuenow", String(Math.max(1, info.n)));
+  bar.setAttribute("aria-valuetext", `第 ${info.n}/${info.m} 句`);
+}
+function jumpToProgressSentence(sentenceId) {
+  if (!sentenceId) return;
+  // 已鎖定該句時只捲動定位（handleSentenceClick 會把鎖定切換為解除，不得誤用）
+  if (state.lockedSentenceId !== sentenceId) {
+    handleSentenceClick(sentenceId);
+  }
+  const el = sentenceElById(sentenceId);
+  if (el) el.scrollIntoView({ behavior: "smooth", block: "center", inline: "nearest" });
+  scheduleSentencePositioning(sentenceId);
+  refreshReadingProgress(sentenceId);
+}
+function initReadingProgress() {
+  const bar = document.getElementById("readingProgress");
+  if (!bar) return;
+  const ratioFromEvent = (e) => {
+    const rect = bar.getBoundingClientRect();
+    if (!rect.width) return 0;
+    return Math.min(1, Math.max(0, (e.clientX - rect.left) / rect.width));
+  };
+  const dragUi = (ratio) => {
+    const ids = fascicleSentenceIds();
+    const n = progressSentenceNumberAtRatio(ratio, ids.length);
+    const fill = document.getElementById("readingProgressFill");
+    if (fill) fill.style.width = `${(ratio * 100).toFixed(2)}%`;
+    if (n) showReadingProgressTip(n, ids.length, ratio);
+    return n;
+  };
+  bar.addEventListener("pointerdown", (e) => {
+    if (!progressBarEnabled()) return;
+    e.preventDefault();
+    try { bar.setPointerCapture(e.pointerId); } catch {}
+    progressDragState = { pointerId: e.pointerId };
+    bar.classList.add("is-dragging");
+    if (progressTipTimer) { clearTimeout(progressTipTimer); progressTipTimer = null; }
+    dragUi(ratioFromEvent(e));
+  });
+  bar.addEventListener("pointermove", (e) => {
+    if (!progressDragState || e.pointerId !== progressDragState.pointerId) return;
+    dragUi(ratioFromEvent(e));
+  });
+  const endDrag = (e, commit) => {
+    if (!progressDragState || e.pointerId !== progressDragState.pointerId) return;
+    const ratio = ratioFromEvent(e);
+    progressDragState = null;
+    bar.classList.remove("is-dragging");
+    const ids = fascicleSentenceIds();
+    const n = progressSentenceNumberAtRatio(ratio, ids.length);
+    if (commit && n) {
+      showReadingProgressTip(n, ids.length, ratio);
+      jumpToProgressSentence(ids[n - 1]);
+    } else {
+      refreshReadingProgress();
+    }
+    hideReadingProgressTipSoon();
+  };
+  bar.addEventListener("pointerup", (e) => endDrag(e, true));
+  bar.addEventListener("pointercancel", (e) => endDrag(e, false));
+  bar.addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    e.preventDefault();
+    const ids = fascicleSentenceIds();
+    if (!ids.length) return;
+    const cur = state.lockedSentenceId || state.activeSentenceId;
+    const idx = Math.max(0, ids.indexOf(cur));
+    const nextIdx = Math.min(ids.length - 1, Math.max(0, idx + (e.key === "ArrowRight" ? 1 : -1)));
+    const n = nextIdx + 1;
+    showReadingProgressTip(n, ids.length, n / ids.length);
+    jumpToProgressSentence(ids[nextIdx]);
+    hideReadingProgressTipSoon();
+  });
+  refreshReadingProgress();
+}
+
 function renderPrefVoiceList() {
   const list = document.getElementById("prefVoiceList");
   if (!list || !els.ttsVoiceSelect) return;
@@ -5978,6 +6121,8 @@ function refreshPrefsPane() {
   if (opacityRange) opacityRange.value = String(cardOpacityValue());
   const opacityLabel = document.getElementById("prefCardOpacityVal");
   if (opacityLabel) opacityLabel.textContent = cardOpacityValue() + "%";
+  const progressChk = document.getElementById("prefProgressBarChk");
+  if (progressChk) progressChk.checked = progressBarEnabled();
   const rateSel = document.getElementById("prefTtsRateSelect");
   if (rateSel && els.ttsRateSelect) rateSel.value = els.ttsRateSelect.value;
   const loopSel = document.getElementById("prefTtsLoopModeSelect");
@@ -6000,6 +6145,8 @@ function initPrefsPane() {
   const opacityRange = document.getElementById("prefCardOpacityRange");
   opacityRange?.addEventListener("input", () => setCardOpacity(opacityRange.value));
   applyCardOpacity(cardOpacityValue());
+  const progressChk = document.getElementById("prefProgressBarChk");
+  progressChk?.addEventListener("change", () => setProgressBarEnabled(Boolean(progressChk.checked)));
   const rateSel = document.getElementById("prefTtsRateSelect");
   rateSel?.addEventListener("change", () => {
     if (!els.ttsRateSelect) return;
@@ -6033,6 +6180,7 @@ async function init() {
   safe(loadBuiltinPronunciationDict);
   safe(initBopomofoUi);
   safe(initPrefsPane);
+  safe(initReadingProgress);
   safe(initMobileUi);
   safe(initHomeUi);
   // 非同步步驟各自防護：任一步驟在舊瀏覽器失敗時顯示該區塊的錯誤即可，
@@ -6588,7 +6736,7 @@ function initByokModal() {
 }
 
 function switchSettingsMainTab(tabName = "ai") {
-  const valid = ["ai", "kb", "lockscreen", "help", "prefs", "about"].includes(tabName) ? tabName : "ai";
+  const valid = ["ai", "kb", "help", "prefs", "about"].includes(tabName) ? tabName : "ai";
   document.querySelectorAll(".settings-main-tab").forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.settingsTab === valid);
   });
@@ -8560,6 +8708,8 @@ async function loadFascicle(sutraId, fascicle, targetSentenceId = null, options 
     }
     els.sutraContent.scrollTop = 0;
   }
+  // Ver2.19：切卷/載入新卷後進度歸零重算（依新卷目前句）
+  refreshReadingProgress();
 
   // 手機版選完經文／卷次後自動收起左側目錄抽屜並切回經文頁
   if (isMobileViewport()) {
@@ -9232,7 +9382,7 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
     // 使用者手動切卷時不自動跨卷跳回，尊重其瀏覽位置
     alignCommentaryToSentence(alignId, { allowCrossJuan: !opts.manualJuan });
   } else {
-    els.commAlignBadge.textContent = `已載入第 ${data.juan} 卷（共 ${data.paragraphs?.length || 0} 段）`;
+    els.commAlignBadge.textContent = `卷${data.juan}・共${data.paragraphs?.length || 0}段`;
     els.commAlignBadge.className = "align-badge";
   }
   } finally {
@@ -9603,7 +9753,7 @@ function alignStaticChapterCommentary(sentenceId) {
   state.commAlignedIdx = targetIdx;
   state.commMatchedPhrase = phrase;
   highlightAndScrollCommentary(targetIdx, phrase);
-  els.commAlignBadge.textContent = phrase ? `大旨對照・${badgeChapter}（引「${phrase}」）` : `大旨對照・${badgeChapter}`;
+  els.commAlignBadge.textContent = phrase ? `大旨對照・${badgeChapter}・引「${phrase}」` : `大旨對照・${badgeChapter}`;
   els.commAlignBadge.className = "align-badge match";
 }
 
@@ -9731,7 +9881,7 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
             state.commMatchedPhrase = _hitIn ? _hitIn.phrase : null;
             highlightAndScrollCommentary(_idx, state.commMatchedPhrase);
             const _mapSourceLabel = typeof _alignMap?.source_label === "string" && _alignMap.source_label ? _alignMap.source_label : null;
-            els.commAlignBadge.textContent = _mapSourceLabel ? `對齊第 ${_mapPara} 段（依${_mapSourceLabel}）` : `對齊第 ${_mapPara} 段（依譯文註疏參照）`;
+            els.commAlignBadge.textContent = _mapSourceLabel ? `第${_mapPara}段・依${_mapSourceLabel}` : `第${_mapPara}段・依譯文註疏參照`;
             els.commAlignBadge.className = "align-badge match";
             lockCommSelection(900);
             return;
@@ -9972,13 +10122,13 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
     state.commAlignedIdx = hit.idx;
     state.commMatchedPhrase = hit.phrase;
     highlightAndScrollCommentary(hit.idx, hit.phrase);
-    els.commAlignBadge.textContent = `對齊第 ${hit.idx + 1} 段（引「${hit.phrase}」）`;
+    els.commAlignBadge.textContent = `第${hit.idx + 1}段・引「${hit.phrase}」`;
     els.commAlignBadge.className = "align-badge match";
     lockCommSelection(900); // Ver2.10：對齊捲動穩定前快照續效，捲動同步不得改選取
     return;
   }
 
-  els.commAlignBadge.textContent = `保持第 ${state.commCursorIdx + 1} 段（未明引經文）`;
+  els.commAlignBadge.textContent = `保持第${state.commCursorIdx + 1}段`;
   els.commAlignBadge.className = "align-badge hold";
   lockCommSelection(900); // Ver2.10：同上
 }
@@ -10081,6 +10231,8 @@ function syncSentenceHighlight() {
       (sid === batchTranslateState.currentSentenceId || batchTranslateState.currentSentenceIds?.has(sid));
     el.classList.toggle("batch-translating", Boolean(inActiveBatch));
   });
+  // Ver2.19：選句變更（點句/hover/捲動同步/跳轉）即時更新讀經進度條
+  refreshReadingProgress();
 }
 
 // ---------- 游標連動與 Cache-First 翻譯 ----------
@@ -12495,6 +12647,8 @@ function showHome() {
   renderHome();
   if (home) home.scrollTop = 0;
   updateTopbarVersionSub();
+  // Ver2.19：首頁不顯示讀經進度條
+  refreshReadingProgress();
 }
 
 function showReader() {
@@ -12506,6 +12660,8 @@ function showReader() {
   if (adv) adv.style.display = "none";
   if (shell) shell.style.display = "";
   updateTopbarVersionSub();
+  // Ver2.19：進讀經頁顯示進度條並依目前句更新
+  refreshReadingProgress();
 }
 
 function ensureReaderVisible() {
@@ -12536,6 +12692,8 @@ function openAdvanced(openApiSection = false) {
     adv.style.display = "block";
     adv.scrollTop = 0;
   }
+  // Ver2.19：進階說明頁不顯示讀經進度條
+  refreshReadingProgress();
   if (openApiSection) {
     const accs = document.querySelectorAll("#advancedHelpMount .help-acc");
     if (accs[1]) {
