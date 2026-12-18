@@ -1,6 +1,9 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.14";
+const APP_VERSION = "Ver2.15";
+// Ver2.15：對齊地圖第2批（心經/金剛/圓覺/占察，逐註疏門檻判定；地圖檔見 data/align_maps/）
+// ＋手機搜尋「本卷／全經」範圍切換（全經逐卷搜尋＋結果清單跳轉，generation token 防過期結果覆蓋）
+// ＋聲紋自製選單（TTS 加註鎖屏無聲音）＋法義解析朗讀按鈕（設定開關，預設隱藏）。
 // Ver2.14：頂欄經名簡稱（手機頂欄寬度有限，全名如「大方廣佛華嚴經（八十華嚴）」
 // 會擠壓右側圖示群；頂欄改顯示站上通用簡稱，全名保留於目錄/經卡/註疏標題不變）
 const SUTRA_SHORT_TITLES = {
@@ -3368,7 +3371,8 @@ function curateAllLocalVoices(allVoices) {
     const hit = allVoices.find((v) => spec.match.test(v.name || ""));
     if (hit) {
       const shortName = spec.label.replace(/（[^）]*）/, "");
-      curated.push({ voice: hit, value: hit.name, label: `${shortName}（TTS）` });
+      // Ver2.15：TTS 選項加註鎖屏無聲音（speechSynthesis 鎖屏即停，與鎖屏 MP3 區隔）
+      curated.push({ voice: hit, value: hit.name, label: `${shortName}（TTS，鎖屏無聲音）` });
     }
   }
   if (curated.length) return curated;
@@ -3388,7 +3392,7 @@ function curateAllLocalVoices(allVoices) {
   return sortedZh.slice(0, 12).map((v) => {
     const clean = normalizeVoiceDisplayName(v.name);
     const prefix = inferVoiceGender(v.name) === "male" ? "男聲" : "女聲";
-    return { voice: v, value: v.name, label: `${prefix}｜${clean}（TTS）` };
+    return { voice: v, value: v.name, label: `${prefix}｜${clean}（TTS，鎖屏無聲音）` };
   });
 }
 
@@ -3433,6 +3437,8 @@ function initSutraTts() {
       speakQueueIndex(ttsState.idx, ttsState.runId);
     }
   });
+  // Ver2.15：聲紋自製選單接線（選取寫回 select 觸發上方既有 change 路徑，值格式不變）
+  initTtsVoicePopover();
   window.addEventListener("beforeunload", stopSutraTts);
 }
 
@@ -3475,7 +3481,7 @@ function populateTtsVoices() {
   if (hasCloudMp3) {
     appendGroup("☁️ 鎖屏 MP3（待機不斷音）", CLOUD_TTS_VOICES);
   }
-  appendGroup("🔊 本機 TTS（離線）", localList);
+  appendGroup("🔊 本機 TTS（離線，鎖屏無聲音）", localList);
 
   // 未命中已存聲紋時依裝置自動分流：桌機預設本機 TTS（零延遲不佔雲端），手機預設鎖屏 MP3
   if (!matchedSaved) {
@@ -3498,6 +3504,64 @@ function syncTtsVoiceCheckmarks() {
     opt.dataset.baseLabel = base;
     opt.textContent = opt.value === curVal ? `✓ ${base}` : base;
   }
+  // Ver2.15：自製選單與隱藏 select 同步（同一資料來源，✓ 與選中態一致）
+  renderTtsVoicePopover();
+}
+
+// ---------- Ver2.15：聲紋自製下拉選單（呈現層；值仍寫入隱藏 select → 既有 change 路徑） ----------
+function renderTtsVoicePopover() {
+  const popover = document.getElementById("ttsVoicePopover");
+  if (!popover || !els.ttsVoiceSelect) return;
+  const curVal = els.ttsVoiceSelect.value;
+  let html = "";
+  const renderOption = (opt) => {
+    const base = opt.dataset.baseLabel || opt.textContent.replace(/^✓\s*/, "");
+    const selected = opt.value === curVal;
+    html += `<button type="button" class="tts-voice-item${selected ? " is-selected" : ""}" role="option" aria-selected="${selected}" data-value="${escapeHtml(opt.value)}"><span class="tts-voice-check">${selected ? "✓" : ""}</span>${escapeHtml(base)}</button>`;
+  };
+  for (const node of els.ttsVoiceSelect.children) {
+    if (node.tagName === "OPTGROUP") {
+      html += `<div class="tts-voice-group-label">${escapeHtml(node.label)}</div>`;
+      for (const opt of node.children) renderOption(opt);
+    } else if (node.tagName === "OPTION") {
+      renderOption(node);
+    }
+  }
+  popover.innerHTML = html || `<div class="tts-voice-empty">（無可用聲紋）</div>`;
+}
+
+function setTtsVoicePopoverOpen(open) {
+  const popover = document.getElementById("ttsVoicePopover");
+  const btn = document.getElementById("ttsVoiceBtn");
+  if (!popover) return;
+  popover.style.display = open ? "block" : "none";
+  btn?.setAttribute("aria-expanded", String(Boolean(open)));
+  if (open) renderTtsVoicePopover();
+}
+
+function initTtsVoicePopover() {
+  const btn = document.getElementById("ttsVoiceBtn");
+  const popover = document.getElementById("ttsVoicePopover");
+  if (!btn || !popover) return;
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    setTtsVoicePopoverOpen(popover.style.display === "none");
+  });
+  popover.addEventListener("click", (e) => {
+    const item = e.target.closest?.(".tts-voice-item");
+    if (!item || !els.ttsVoiceSelect) return;
+    els.ttsVoiceSelect.value = item.dataset.value;
+    els.ttsVoiceSelect.dispatchEvent(new Event("change", { bubbles: true }));
+    setTtsVoicePopoverOpen(false);
+  });
+  // 點選單外關閉、Esc 關閉
+  document.addEventListener("click", (e) => {
+    if (popover.style.display === "none") return;
+    if (!e.target.closest?.(".tts-voice-pill")) setTtsVoicePopoverOpen(false);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && popover.style.display !== "none") setTtsVoicePopoverOpen(false);
+  });
 }
 
 function syncTtsRateLabel() {
@@ -4690,6 +4754,8 @@ function enqueueTtsLookahead(runId, targetMaxIdx) {
 
 function speakQueueIndex(index, runId, shouldCancelFirst = true) {
   if (runId !== ttsState.runId || !ttsState.playing) return;
+  // Ver2.15：經文朗讀啟動/續播即停止法義解析朗讀（兩者互斥，共用同一語音出口）
+  if (ttsState.dharmaPlaying) stopDharmaTts();
   if (index >= ttsState.queue.length) {
     handleTtsFascicleComplete(runId);
     return;
@@ -4763,6 +4829,147 @@ function stopSutraTts() {
   }
   syncSpeakingHighlight(null);
   updateTtsButtons();
+  // Ver2.15：經文朗讀停止點連帶停止法義解析朗讀（切卷/停止鈕皆經此）
+  stopDharmaTts();
+}
+
+// ---------- Ver2.15：法義解析朗讀（共用既有 TTS 入口：聲紋/語速/雲端 MP3 路徑與經文朗讀相同，不另建平行 TTS） ----------
+function splitTextForTts(text, maxLen = 150) {
+  const parts = String(text || "").split(/(?<=[。！？；…])/);
+  const chunks = [];
+  let cur = "";
+  for (const part of parts) {
+    if (cur && (cur + part).length > maxLen) {
+      chunks.push(cur);
+      cur = part;
+    } else {
+      cur += part;
+    }
+    while (cur.length > maxLen) {
+      chunks.push(cur.slice(0, maxLen));
+      cur = cur.slice(maxLen);
+    }
+  }
+  if (cur.trim()) chunks.push(cur);
+  return chunks.filter((c) => c.trim());
+}
+
+function updateDharmaTtsBtn() {
+  const btn = document.getElementById("dharmaTtsBtn");
+  if (!btn) return;
+  const playing = Boolean(ttsState.dharmaPlaying);
+  btn.innerHTML = playing ? `${UICO.stop}停止` : `${UICO.speaker}朗讀`;
+  btn.classList.toggle("is-playing", playing);
+  btn.setAttribute("aria-label", playing ? "停止朗讀法義解析" : "朗讀法義解析");
+}
+
+function stopDharmaTts() {
+  ttsState.dharmaRunId = (ttsState.dharmaRunId || 0) + 1;
+  const wasCloud = ttsState.dharmaMode === "cloud_mp3";
+  ttsState.dharmaPlaying = false;
+  ttsState.dharmaSentenceId = null;
+  ttsState.dharmaMode = null;
+  if ("speechSynthesis" in window) {
+    try { window.speechSynthesis.cancel(); } catch {}
+  }
+  if (wasCloud && _cloudTtsAudio) {
+    try {
+      _cloudTtsAudio.onended = null;
+      _cloudTtsAudio.onerror = null;
+      _cloudTtsAudio.pause();
+    } catch {}
+  }
+  updateDharmaTtsBtn();
+}
+
+async function speakDharmaAnalysis(sentenceId) {
+  const entry = state.bundle?.translations?.[sentenceId];
+  const activeVer =
+    entry?.versions?.find((v) => v.version_id === entry.active_version_id && !isAiV1Version(v)) ||
+    [...(entry?.versions || [])].filter((v) => !isAiV1Version(v)).sort((a, b) => builtinVersionRank(b) - builtinVersionRank(a))[0] ||
+    entry?.versions?.[(entry?.versions?.length || 1) - 1] ||
+    {};
+  const text = String(activeVer.content?.dharma_analysis || "").trim();
+  if (!text) return;
+  // 與經文朗讀互斥：先停經文佇列（stopSutraTts 會連帶 stopDharmaTts，故在其後才建立法義朗讀狀態）
+  stopSutraTts();
+  const runId = (ttsState.dharmaRunId = (ttsState.dharmaRunId || 0) + 1);
+  const isCurrent = () => runId === ttsState.dharmaRunId && ttsState.dharmaPlaying;
+  ttsState.dharmaPlaying = true;
+  ttsState.dharmaSentenceId = sentenceId;
+  updateDharmaTtsBtn();
+  const finish = () => {
+    if (runId !== ttsState.dharmaRunId) return;
+    ttsState.dharmaPlaying = false;
+    ttsState.dharmaSentenceId = null;
+    ttsState.dharmaMode = null;
+    updateDharmaTtsBtn();
+  };
+  const chunks = splitTextForTts(normalizeSutraPronunciation(text));
+  const rate = parseFloat(els.ttsRateSelect?.value || "1.0") || 1.0;
+  // 本機 TTS 單段朗讀（法義段與原文段 TTS 路徑共用）
+  const speakChunksWithTts = async (ttsChunks) => {
+    if (!("speechSynthesis" in window)) throw new Error("此瀏覽器不支援語音合成");
+    const selectedName = els.ttsVoiceSelect?.value || "";
+    const voice = ttsState.voices.find((v) => v.name === selectedName) || ttsState.voices[0] || null;
+    for (const chunk of ttsChunks) {
+      if (!isCurrent()) return;
+      await new Promise((resolve, reject) => {
+        const utter = new SpeechSynthesisUtterance(chunk);
+        utter.rate = rate;
+        utter.volume = 1.0;
+        utter.pitch = 1.0;
+        if (voice) {
+          utter.voice = voice;
+          utter.lang = voice.lang || "zh-TW";
+        } else {
+          utter.lang = "zh-TW";
+        }
+        ttsState.currentUtter = utter;
+        utter.onend = () => resolve();
+        utter.onerror = (ev) => {
+          if (ev?.error === "interrupted" || ev?.error === "canceled") resolve();
+          else reject(new Error(ev?.error || "語音合成失敗"));
+        };
+        window.speechSynthesis.speak(utter);
+      });
+    }
+  };
+  try {
+    // 第一段：法義解析全文（TTS；使用者 10:56 規格：法義段用 TTS）
+    ttsState.dharmaMode = "speech";
+    await speakChunksWithTts(chunks);
+    if (!isCurrent()) return;
+    // 第二段：緊接唸當句經文原文一次（走既有經文朗讀路徑：選 MP3 聲紋用 MP3，否則 TTS；兩段間不插入停頓提示音）
+    const sourceText = String(findSentenceText(sentenceId) || "").trim();
+    if (sourceText) {
+      if (getSelectedCloudVoiceId() && getActiveTtsMp3Endpoint()) {
+        ttsState.dharmaMode = "cloud_mp3";
+        const endpoint = getActiveTtsMp3Endpoint();
+        const voiceId = getSelectedCloudVoiceId();
+        unlockCloudTtsAudio();
+        const blob = await fetchMp3BlobFromEndpoint(endpoint, normalizeSutraPronunciation(sourceText), voiceId, rate);
+        if (!isCurrent()) return;
+        const url = URL.createObjectURL(blob);
+        const audio = getCloudTtsAudio();
+        await new Promise((resolve, reject) => {
+          audio.onended = () => resolve();
+          audio.onerror = () => reject(new Error("MP3 播放失敗"));
+          audio.src = url;
+          audio.play().catch(reject);
+        });
+        URL.revokeObjectURL(url);
+      } else {
+        await speakChunksWithTts(splitTextForTts(normalizeSutraPronunciation(sourceText)));
+      }
+    }
+    finish();
+  } catch (err) {
+    if (isCurrent()) {
+      finish();
+      showCbetaToast(`⚠️ 法義解析朗讀失敗（${err?.message || err}）。`, 5);
+    }
+  }
 }
 
 // ---------- 手機版 RWD 抽屜與分頁切換 ----------
@@ -4940,7 +5147,197 @@ function initMobileUi() {
     inTextIdx = -1;
     highlightSearchInSutra("");
     document.querySelectorAll(".sentence.search-hit-current").forEach((el) => el.classList.remove("search-hit-current"));
+    // Ver2.15：關閉搜尋列即失效進行中的全經搜尋（generation token）
+    state.mobileSutraSearchToken = (state.mobileSutraSearchToken || 0) + 1;
+    if (mobileSutraSearchTimer) {
+      clearTimeout(mobileSutraSearchTimer);
+      mobileSutraSearchTimer = null;
+    }
+    hideMobileSutraSearchResults();
   }
+
+  // ---------- Ver2.15：搜尋範圍切換（本卷／全經） ----------
+  const mobileSearchScopeFascicleBtn = document.getElementById("mobileSearchScopeFascicle");
+  const mobileSearchScopeSutraBtn = document.getElementById("mobileSearchScopeSutra");
+  const mobileSutraSearchResults = document.getElementById("mobileSutraSearchResults");
+  let mobileSearchScope = "fascicle"; // "fascicle"（本卷）| "sutra"（全經）
+  let mobileSutraSearchTimer = null;
+
+  function hideMobileSutraSearchResults() {
+    if (mobileSutraSearchResults) {
+      mobileSutraSearchResults.style.display = "none";
+      mobileSutraSearchResults.innerHTML = "";
+    }
+  }
+
+  function setMobileSearchScope(scope) {
+    mobileSearchScope = scope === "sutra" ? "sutra" : "fascicle";
+    const sutraMode = mobileSearchScope === "sutra";
+    mobileSearchScopeFascicleBtn?.classList.toggle("is-active", !sutraMode);
+    mobileSearchScopeSutraBtn?.classList.toggle("is-active", sutraMode);
+    mobileSearchScopeFascicleBtn?.setAttribute("aria-pressed", String(!sutraMode));
+    mobileSearchScopeSutraBtn?.setAttribute("aria-pressed", String(sutraMode));
+    if (mobileInTextInput) {
+      mobileInTextInput.placeholder = sutraMode ? "搜尋全經經文關鍵字..." : "搜尋本卷經文關鍵字...";
+    }
+    // 全經模式隱藏上下筆鈕（結果清單點擊跳轉取代）；count 改顯示進度/筆數
+    if (mobileInTextPrevBtn) mobileInTextPrevBtn.style.display = sutraMode ? "none" : "";
+    if (mobileInTextNextBtn) mobileInTextNextBtn.style.display = sutraMode ? "none" : "";
+    // 切換範圍即失效進行中的全經搜尋，避免舊結果覆蓋新狀態
+    state.mobileSutraSearchToken = (state.mobileSutraSearchToken || 0) + 1;
+    if (mobileSutraSearchTimer) {
+      clearTimeout(mobileSutraSearchTimer);
+      mobileSutraSearchTimer = null;
+    }
+    hideMobileSutraSearchResults();
+    if (sutraMode) {
+      highlightSearchInSutra("");
+      inTextHits = [];
+      inTextIdx = -1;
+      document.querySelectorAll(".sentence.search-hit-current").forEach((el) => el.classList.remove("search-hit-current"));
+      if (mobileInTextCount) mobileInTextCount.textContent = "";
+      if ((mobileInTextInput?.value || "").trim()) scheduleMobileSutraSearch(0);
+    } else {
+      runMobileInTextSearch();
+    }
+    mobileInTextInput?.focus();
+  }
+
+  mobileSearchScopeFascicleBtn?.addEventListener("click", () => setMobileSearchScope("fascicle"));
+  mobileSearchScopeSutraBtn?.addEventListener("click", () => setMobileSearchScope("sutra"));
+
+  function scheduleMobileSutraSearch(delay = 300) {
+    if (mobileSutraSearchTimer) clearTimeout(mobileSutraSearchTimer);
+    mobileSutraSearchTimer = setTimeout(() => {
+      mobileSutraSearchTimer = null;
+      runMobileSutraSearch();
+    }, delay);
+  }
+
+  // 逐卷取經文段落：當前卷用現有 bundle；其他卷 Tier1 靜態 bundle → Tier2 IndexedDB 快取 → Tier3 CBETA 下載（成功存快取）
+  async function getFascicleParagraphsForSearch(sutraId, fascicle) {
+    if (sutraId === state.currentSutraId && fascicle === state.currentFascicle && state.bundle?.sutra?.paragraphs) {
+      return state.bundle.sutra.paragraphs;
+    }
+    if (!getHiddenPreloadedSet().has(sutraId)) {
+      try {
+        const res = await fetch(`./data/bundles/${sutraId}_${fascicle}.json?v=${encodeURIComponent(APP_VERSION)}`, { cache: "no-cache" });
+        if (res.ok) {
+          const bundle = await res.json();
+          if (bundle?.sutra?.paragraphs) return bundle.sutra.paragraphs;
+        }
+      } catch {}
+    }
+    try {
+      const cachedSutra = await dbHelper.getCustomFascicle(sutraId, fascicle);
+      if (cachedSutra && Number(cachedSutra.parser_version || 1) >= 3 && cachedSutra.paragraphs) {
+        return cachedSutra.paragraphs;
+      }
+    } catch {}
+    const fetchedSutra = await fetchSutraFascicleFromGitHubClient(sutraId, fascicle);
+    await dbHelper.saveCustomFascicle(sutraId, fascicle, fetchedSutra).catch(() => {});
+    return fetchedSutra.paragraphs || [];
+  }
+
+  // 命中片段：以正規化字形文字置中截取約 60 字，關鍵字以 <mark> 標示（先跳脫 HTML 再組裝）
+  function buildSutraSearchSnippetHtml(text, query, queryNorm) {
+    const normText = normalizeDisplayGlyphs(text);
+    let idx = queryNorm ? normText.indexOf(queryNorm) : -1;
+    let dispText = normText;
+    let dispQuery = queryNorm;
+    if (idx < 0) {
+      idx = text.indexOf(query);
+      dispText = text;
+      dispQuery = query;
+    }
+    if (idx < 0) return escapeHtml(dispText.slice(0, 60));
+    const half = 28;
+    const start = Math.max(0, idx - half);
+    const end = Math.min(dispText.length, idx + dispQuery.length + half);
+    const before = (start > 0 ? "…" : "") + dispText.slice(start, idx);
+    const hit = dispText.slice(idx, idx + dispQuery.length);
+    const after = dispText.slice(idx + dispQuery.length, end) + (end < dispText.length ? "…" : "");
+    return `${escapeHtml(before)}<mark>${escapeHtml(hit)}</mark>${escapeHtml(after)}`;
+  }
+
+  function renderMobileSutraSearchResults(query, results, failedFascicles) {
+    if (!mobileSutraSearchResults) return;
+    const queryNorm = normalizeDisplayGlyphs(query);
+    let html = `<div class="mobile-sutra-search-head">全經搜尋「${escapeHtml(query)}」・共 ${results.length} 筆${results.length > 200 ? "（僅顯示前 200 筆）" : ""}</div>`;
+    if (failedFascicles.length) {
+      html += `<div class="mobile-sutra-search-failed">第 ${failedFascicles.join("、")} 卷載入失敗，未納入搜尋</div>`;
+    }
+    if (!results.length) {
+      html += `<div class="mobile-sutra-search-empty">全經查無「${escapeHtml(query)}」</div>`;
+    } else {
+      for (const r of results.slice(0, 200)) {
+        html += `<button type="button" class="mobile-sutra-search-item" data-fascicle="${r.fascicle}" data-sentence-id="${escapeHtml(r.sentence_id)}"><span class="mobile-sutra-search-meta">卷 ${r.fascicle}・第 ${r.para_index} 段</span><span class="mobile-sutra-search-snippet">${buildSutraSearchSnippetHtml(r.text, query, queryNorm)}</span></button>`;
+      }
+    }
+    mobileSutraSearchResults.innerHTML = html;
+    mobileSutraSearchResults.style.display = "block";
+    mobileSutraSearchResults.scrollTop = 0;
+  }
+
+  async function runMobileSutraSearch() {
+    const query = (mobileInTextInput?.value || "").trim();
+    if (!query) {
+      state.mobileSutraSearchToken = (state.mobileSutraSearchToken || 0) + 1;
+      hideMobileSutraSearchResults();
+      if (mobileInTextCount) mobileInTextCount.textContent = "";
+      return;
+    }
+    const token = (state.mobileSutraSearchToken = (state.mobileSutraSearchToken || 0) + 1);
+    const sutraId = state.currentSutraId;
+    const totalFascicles = Number(state.bundle?.fascicle_count || 1);
+    const queryNorm = normalizeDisplayGlyphs(query);
+    const results = [];
+    const failedFascicles = [];
+    const isStale = () => token !== state.mobileSutraSearchToken || sutraId !== state.currentSutraId || mobileSearchScope !== "sutra";
+    if (mobileSutraSearchResults) {
+      mobileSutraSearchResults.innerHTML = `<div class="mobile-sutra-search-head">全經搜尋「${escapeHtml(query)}」・搜尋中…第 1/${totalFascicles} 卷</div>`;
+      mobileSutraSearchResults.style.display = "block";
+    }
+    for (let f = 1; f <= totalFascicles; f++) {
+      if (isStale()) return;
+      if (mobileInTextCount) mobileInTextCount.textContent = `${f}/${totalFascicles}卷`;
+      if (mobileSutraSearchResults) {
+        const head = mobileSutraSearchResults.querySelector(".mobile-sutra-search-head");
+        if (head) head.textContent = `全經搜尋「${query}」・搜尋中…第 ${f}/${totalFascicles} 卷`;
+      }
+      let paragraphs = null;
+      try {
+        paragraphs = await getFascicleParagraphsForSearch(sutraId, f);
+      } catch {
+        failedFascicles.push(f);
+      }
+      if (isStale()) return;
+      if (paragraphs) {
+        for (const p of paragraphs) {
+          for (const s of p.sentences || []) {
+            if (!s.text) continue;
+            if (s.text.includes(query) || (queryNorm && normalizeDisplayGlyphs(s.text).includes(queryNorm))) {
+              results.push({ fascicle: f, para_index: p.index, sentence_id: s.sentence_id, text: s.text });
+            }
+          }
+        }
+      }
+      // 讓出主執行緒更新進度，避免長卷搜尋卡住畫面
+      await new Promise((resolve) => setTimeout(resolve, 0));
+    }
+    if (isStale()) return;
+    if (mobileInTextCount) mobileInTextCount.textContent = `${results.length}筆`;
+    renderMobileSutraSearchResults(query, results, failedFascicles);
+  }
+
+  mobileSutraSearchResults?.addEventListener("click", (e) => {
+    const btn = e.target.closest?.(".mobile-sutra-search-item");
+    if (!btn) return;
+    const fascicle = Number(btn.dataset.fascicle);
+    const sentenceId = btn.dataset.sentenceId || null;
+    closeMobileInTextSearch();
+    jumpToSearchResult(state.currentSutraId, fascicle, sentenceId);
+  });
 
   const mobileSettingsBtn = document.getElementById("mobileSettingsBtn");
   const modalProviderSelect = document.getElementById("modalProviderSelect");
@@ -4971,11 +5368,27 @@ function initMobileUi() {
     }
   });
 
-  mobileInTextInput?.addEventListener("input", runMobileInTextSearch);
+  mobileInTextInput?.addEventListener("input", () => {
+    // Ver2.15：依搜尋範圍分流（本卷維持原行為；全經 debounce 300ms）
+    if (mobileSearchScope === "sutra") {
+      state.mobileSutraSearchToken = (state.mobileSutraSearchToken || 0) + 1;
+      scheduleMobileSutraSearch(300);
+    } else {
+      runMobileInTextSearch();
+    }
+  });
   mobileInTextInput?.addEventListener("keydown", (e) => {
     if (e.key === "Enter") {
       e.preventDefault();
-      if (inTextHits.length) focusInTextHit(inTextIdx + 1);
+      if (mobileSearchScope === "sutra") {
+        if (mobileSutraSearchTimer) {
+          clearTimeout(mobileSutraSearchTimer);
+          mobileSutraSearchTimer = null;
+        }
+        runMobileSutraSearch();
+      } else if (inTextHits.length) {
+        focusInTextHit(inTextIdx + 1);
+      }
     }
   });
   mobileInTextPrevBtn?.addEventListener("click", () => focusInTextHit(inTextIdx - 1));
@@ -7660,6 +8073,8 @@ async function loadFascicle(sutraId, fascicle, targetSentenceId = null, options 
   state.commAlignedIdx = null;
   state.commMatchedPhrase = null;
   hideCbetaToast();
+  // Ver2.15：切經切卷即失效進行中的全經搜尋（generation token，舊結果不得覆蓋新狀態）
+  state.mobileSutraSearchToken = (state.mobileSutraSearchToken || 0) + 1;
 
   els.sutraContent.innerHTML = `
     <div class="empty-state">
@@ -11283,6 +11698,8 @@ function renderAnalysisPanel(errorMsg = null) {
     syncSentenceHighlight();
   }
   const sid = state.activeSentenceId;
+  // Ver2.15：切句即停止法義解析朗讀（切卷由 loadFascicle→stopSutraTts 連帶停止）
+  if (ttsState.dharmaPlaying && ttsState.dharmaSentenceId !== sid) stopDharmaTts();
   if (!sid || !state.bundle) {
     els.analysisPanel.innerHTML = `
       <div class="empty-state" style="padding:18px;">
@@ -11333,11 +11750,16 @@ function renderAnalysisPanel(errorMsg = null) {
         </details>`
       : "";
 
+    // Ver2.15：法義解析朗讀按鈕（設定開啟且法義非空才顯示；預設隱藏）
+    const dharmaTtsBtnHtml =
+      dharmaTtsBtnEnabled() && String(c.dharma_analysis || "").trim()
+        ? `<button type="button" class="mini-btn dharma-tts-btn" id="dharmaTtsBtn" aria-label="朗讀法義解析" title="朗讀此句法義解析">${UICO.speaker}朗讀</button>`
+        : "";
     aiBodyHtml = `
       ${sourceBarHtml}
       <div class="section-block"><h4>白話直譯</h4><p>${buildDisplayGlyphHtml(c.literal_translation)}</p></div>
       <div class="section-block"><h4>白話口語化新譯</h4><p>${buildDisplayGlyphHtml(c.colloquial_translation)}</p></div>
-      <div class="section-block"><h4>法義解析</h4><p>${buildDisplayGlyphHtml(c.dharma_analysis)}</p></div>
+      <div class="section-block"><h4>法義解析${dharmaTtsBtnHtml}</h4><p>${buildDisplayGlyphHtml(c.dharma_analysis)}</p></div>
       ${termsHtml ? `<div class="section-block"><h4>名相註解</h4>${termsHtml}</div>` : ""}
       ${buildPreloadedGuideHtml(sid, false)}
       ${reasoningHtml}
@@ -11406,6 +11828,12 @@ function renderAnalysisPanel(errorMsg = null) {
   if (retranslateBtn) {
     retranslateBtn.addEventListener("click", () => triggerTranslateSentence(sid, true));
   }
+  // Ver2.15：法義解析朗讀按鈕（朗讀中再按停止；狀態與 ttsState.dharmaPlaying 同步）
+  document.getElementById("dharmaTtsBtn")?.addEventListener("click", () => {
+    if (ttsState.dharmaPlaying) stopDharmaTts();
+    else speakDharmaAnalysis(sid);
+  });
+  updateDharmaTtsBtn();
   // Ver1.77：譯文區金鑰入口 → 開四步導引（設定完成後自動譯此句）
   document.getElementById("apiKeyGuideEntryBtn")?.addEventListener("click", () => openApiKeyGuide(null, sid));
   document.getElementById("aiReasoningDetails")?.addEventListener("toggle", (ev) => {
@@ -11832,6 +12260,19 @@ function setPrayerSkipEntry(skip) {
   try { document.documentElement.classList.toggle("prayer-entry-skip", !!skip); } catch (e) { /* 忽略 */ }
   const t = homeEl("prayerEntryToggle");
   if (t) t.checked = !skip;
+}
+
+// Ver2.15：法義解析朗讀按鈕顯示偏好（預設隱藏；"1"=顯示，未設定或 "0" 皆隱藏）
+const DHARMA_TTS_BTN_KEY = "buddhasutra_dharma_tts_btn";
+function dharmaTtsBtnEnabled() {
+  return safeLocalGet(DHARMA_TTS_BTN_KEY) === "1";
+}
+function setDharmaTtsBtnEnabled(show) {
+  safeLocalSet(DHARMA_TTS_BTN_KEY, show ? "1" : "0");
+  const t = homeEl("dharmaTtsBtnToggle");
+  if (t) t.checked = !!show;
+  // 即時生效：重渲染翻譯面板（按鈕出現/消失不需重載）
+  if (typeof renderAnalysisPanel === "function") renderAnalysisPanel();
 }
 function prayerTodayStick() {
   const sticks = fortuneSticks();
@@ -13133,6 +13574,11 @@ function initHomeUi() {
   if (prayerEntryToggle) {
     prayerEntryToggle.checked = !prayerSkipEntry();
     prayerEntryToggle.addEventListener("change", () => setPrayerSkipEntry(!prayerEntryToggle.checked));
+  }
+  const dharmaTtsBtnToggle = homeEl("dharmaTtsBtnToggle");
+  if (dharmaTtsBtnToggle) {
+    dharmaTtsBtnToggle.checked = dharmaTtsBtnEnabled();
+    dharmaTtsBtnToggle.addEventListener("change", () => setDharmaTtsBtnEnabled(dharmaTtsBtnToggle.checked));
   }
   homeEl("homeResumeBtn")?.addEventListener("click", () => {
     const rec = readLastRead();

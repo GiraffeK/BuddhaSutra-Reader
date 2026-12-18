@@ -9,13 +9,13 @@
   <meta name="apple-mobile-web-app-title" content="大藏經閱讀" />
   <link rel="manifest" href="./manifest.json" />
   <title>大正新脩大藏經｜AI 白話翻譯與古大德註疏系統</title>
-  <link rel="stylesheet" href="./styles.css?v=Ver2.14" />
+  <link rel="stylesheet" href="./styles.css?v=Ver2.15" />
   <script>
     // Ver2.02 修復（2026-12-17）：版本自檢防混合版本供檔。推送後 Pages 傳播期間，
     // 瀏覽器快取可能拿到舊 index/app.js 而資料檔已更新（徽章舊版、首頁卡缺漏、譯文未載入）。
     // 以 no-cache 讀 builtin_stats 的 site_version 與本頁版本比對，不一致則帶破快取參數重載一次。
     (function () {
-      var PAGE_VERSION = "Ver2.14";
+      var PAGE_VERSION = "Ver2.15";
       try {
         fetch("./data/builtin_stats.json", { cache: "no-cache" })
           .then(function (r) { return r.ok ? r.json() : null; })
@@ -82,7 +82,7 @@
       } catch (e) {}
       try {
         if (window.fetch) {
-          window.__prayerBgTextPromise = fetch("./assets/buddha-prayer.b64.txt?v=" + "Ver2.14")
+          window.__prayerBgTextPromise = fetch("./assets/buddha-prayer.b64.txt?v=" + "Ver2.15")
             .then(function (r) { return r.ok ? r.text() : ""; })
             .catch(function () { return ""; });
         }
@@ -168,7 +168,7 @@
       <div class="brand-block">
         <span class="brand-title">大正新脩大藏經・AI 翻譯與古大德註疏</span>
         <span id="mobileBrandSutraTitle" class="mobile-brand-sutra">大正新脩大藏經</span>
-        <span id="topbarVersionSub" class="brand-sub" title="目前版本">Ver2.14</span>
+        <span id="topbarVersionSub" class="brand-sub" title="目前版本">Ver2.15</span>
       </div>
     </div>
 
@@ -219,8 +219,11 @@
     </div>
   </header>
 
-  <!-- 手機版：本卷內文搜尋列（點頂部 🔍 展開，專搜本卷經文＋上下筆跳轉） -->
+  <!-- 手機版：經文搜尋列（點頂部 🔍 展開；Ver2.15 加「本卷／全經」範圍切換：
+       本卷＝本卷高亮＋上下筆跳轉；全經＝逐卷搜尋整部經，結果清單點擊跳轉） -->
   <div id="mobileInTextSearchBar" class="mobile-intext-search-bar" style="display:none;">
+    <button id="mobileSearchScopeFascicle" type="button" class="mobile-search-scope-btn is-active" aria-pressed="true">本卷</button>
+    <button id="mobileSearchScopeSutra" type="button" class="mobile-search-scope-btn" aria-pressed="false">全經</button>
     <input
       id="mobileInTextSearchInput"
       class="mobile-intext-input"
@@ -233,6 +236,8 @@
     <button id="mobileInTextNextBtn" type="button" class="mini-btn" aria-label="下一筆"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></button>
     <button id="mobileInTextCloseBtn" type="button" class="mini-btn" aria-label="關閉搜尋"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
   </div>
+  <!-- Ver2.15：全經搜尋結果面板（搜尋列下方下拉清單） -->
+  <div id="mobileSutraSearchResults" class="mobile-sutra-search-results" style="display:none;"></div>
 
   <!-- 首頁（Ver1.74 混合式：第一次來落首頁，讀過的人回上次位置） -->
   <section id="homeView" class="home-view" style="display:none;">
@@ -349,9 +354,12 @@
                 <option value="next_fascicle">自動進入下一卷</option>
               </select>
             </span>
-            <span class="tts-select-pill tts-compact-pill" title="聲紋選擇（男聲／女聲／鎖屏MP3／本機TTS）">
+            <span class="tts-select-pill tts-compact-pill tts-voice-pill" title="聲紋選擇（男聲／女聲／鎖屏MP3／本機TTS）">
               <span class="tts-select-pill-label">聲紋</span>
-              <select id="ttsVoiceSelect" class="tts-select-overlay" aria-label="聲紋"></select>
+              <!-- Ver2.15：聲紋改自製下拉選單（iOS 原生選單字體過大且折行）；原生 select 隱藏保留為值載體，寫入路徑不變 -->
+              <button id="ttsVoiceBtn" type="button" class="tts-select-overlay tts-voice-overlay-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="聲紋"></button>
+              <select id="ttsVoiceSelect" class="tts-voice-select-hidden" aria-hidden="true" tabindex="-1"></select>
+              <div id="ttsVoicePopover" class="tts-voice-popover" role="listbox" aria-label="聲紋選擇" style="display:none;"></div>
             </span>
             <span class="tts-bar-divider" aria-hidden="true"></span>
             <button id="openTtsDictBtn" type="button" class="fasc-nav-btn tts-dict-btn" title="管理佛經破音字自訂正音表（原詞 → 讀音字）">正音</button>
@@ -475,7 +483,7 @@
   <div id="byokModal" class="modal-backdrop" style="display:none;">
     <div class="modal-card">
       <div class="modal-header">
-        <h3><svg class="uico uico-head uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.14</span></h3>
+        <h3><svg class="uico uico-head uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.15</span></h3>
         <button id="closeByokModalBtn" class="modal-close-btn" aria-label="關閉"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
       </div>
       <div class="settings-main-tabs" role="tablist" aria-label="設定分類">
@@ -677,7 +685,7 @@
         <div id="settingsPaneHelp" data-settings-pane="help" style="display:none;">
           <div id="settingsHelpMount">
           <div id="helpContentShared">
-          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.14）</h4>
+          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.15）</h4>
           <p class="modal-desc" style="font-size:12.5px; margin-bottom:10px;">
             點選下列各節標題即可展開／收合詳細步驟；本說明書亦已備妥 Word 完整版（<code>docs/大正新脩大藏經AI閱讀系統_使用說明書.docx</code>）。
           </p>
@@ -785,6 +793,15 @@
             <span>進入網站時先顯示祈請畫面</span>
           </label>
           <p class="modal-desc" style="font-size:12.5px;">關閉後，進站直接到首頁（或續讀上次經文）；祈請畫面上的「以後略過此畫面」亦可關閉此項，隨時可在此重新開啟。</p>
+
+          <hr style="margin: 14px 0; border: none; border-top: 1px solid #e4dccb;" />
+
+          <h4>🔊 法義解析朗讀</h4>
+          <label class="follow-tts-toggle" style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+            <input type="checkbox" id="dharmaTtsBtnToggle" />
+            <span>顯示法義解析朗讀按鈕</span>
+          </label>
+          <p class="modal-desc" style="font-size:12.5px;">開啟後，AI 翻譯面板「法義解析」標題後出現朗讀按鈕，可朗讀該句法義解析（沿用聲紋與語速設定）。預設隱藏。</p>
 
           <hr style="margin: 14px 0; border: none; border-top: 1px solid #e4dccb;" />
 
@@ -1014,6 +1031,6 @@
        首頁時 appShell display:none 連提示一併消失，首頁分享複製成功卻看不見提示） -->
   <div id="cbetaToast" class="cbeta-toast" style="display:none;" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=Ver2.14"></script>
+  <script src="./app.js?v=Ver2.15"></script>
 </body>
 </html>
