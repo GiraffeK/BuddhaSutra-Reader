@@ -1,0 +1,8828 @@
+{
+ "schema_version": "1.1",
+ "sutra_id": "T17n0839",
+ "source_label": "對齊地圖",
+ "built_from": "占察經建圖（法華 v6 管線適配）：容忍式單調骨架 DP＋idf trigram 窗選段＋單調插值；經牒錨（逐字牒段→釋段，牒段判定加4-gram覆蓋率≥0.5門檻、目標搜尋遇短結段即停）＋「經云「X」」經牒錨＋科判邊界錨＋錨點上限5與通用引文降權；門檻判定後 gated：切換註疏 ouyi_zhancha_xuanyi、ouyi_zhancha_yishu。條目 [卷,段,tier]。",
+ "map": {
+  "T17n0839_001_p0003_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    7,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0004_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    7,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0005_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    10,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0006_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    13,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0006_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    13,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0007_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    16,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0007_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    16,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0007_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    16,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0007_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    16,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0007_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    16,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0007_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    16,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0007_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    16,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0007_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    16,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0007_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    16,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0007_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    19,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0007_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    19,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0007_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    19,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0007_s013": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    19,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0007_s014": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    19,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0007_s015": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    19,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0007_s016": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    19,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0007_s017": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    19,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0007_s018": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    19,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0008_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    22,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0008_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    22,
+    "C"
+   ]
+  },
+  "T17n0839_001_p0008_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    22,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0008_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    22,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0008_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    22,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0009_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    24,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0009_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    24,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0010_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    28,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0010_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    7,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    31,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0010_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    31,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0010_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    34,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0010_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    34,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0010_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    34,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0010_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    34,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0010_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    34,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0010_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    37,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0010_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    37,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0010_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    40,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0010_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    40,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0011_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    43,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0011_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    43,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0011_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    43,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0011_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    43,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0011_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    43,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    46,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    46,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    46,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0012_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    49,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    49,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    7,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    49,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    49,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    49,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    49,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0012_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    52,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    52,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    55,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s013": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    58,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s014": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    58,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s015": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    58,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s016": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    61,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s017": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    61,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s018": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    4,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    64,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s019": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    4,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    67,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0012_s020": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    67,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0013_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    3,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    67,
+    "C"
+   ]
+  },
+  "T17n0839_001_p0013_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    5,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    70,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0013_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    5,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    70,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0013_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    5,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    73,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0013_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    5,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    76,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0013_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    5,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    76,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0013_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    5,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    76,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0013_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    5,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    76,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0013_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    5,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    76,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0014_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    5,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    79,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0014_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    6,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    79,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0014_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    6,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    79,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0014_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    6,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    79,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0014_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    6,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    82,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0014_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    6,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    82,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0015_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    85,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0015_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    85,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0015_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    7,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    85,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0015_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    85,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0015_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    7,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    85,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0015_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    85,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0015_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    7,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    85,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0015_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    85,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0015_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    8,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    85,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0015_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    8,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    88,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0016_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    8,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    90,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0016_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    94,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0016_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    9,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    97,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0016_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    9,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    97,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0016_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    9,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    90,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0016_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    9,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    104,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0016_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    107,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0016_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    110,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0016_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    116,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0017_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    10,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    119,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0017_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    10,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    119,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0017_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    119,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0017_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    119,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0017_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    122,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0017_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    122,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0017_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    122,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0017_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    12,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    124,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0017_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    12,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    128,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0018_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    12,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    131,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0018_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    12,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    131,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0018_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    12,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    131,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0018_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    131,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0018_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    131,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0019_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    134,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0019_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    137,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0019_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    140,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0019_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    140,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0019_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    140,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0019_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    140,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0019_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    140,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0019_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    140,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0019_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    140,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0020_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    145,
+    "C"
+   ]
+  },
+  "T17n0839_001_p0020_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    145,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0020_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    145,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0020_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    145,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0020_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    145,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0020_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    145,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0020_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    145,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0020_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    145,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0020_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    145,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0020_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    145,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0020_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    145,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0020_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    145,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0021_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    145,
+    "C"
+   ]
+  },
+  "T17n0839_001_p0021_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    147,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0021_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    151,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0021_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    151,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0021_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    151,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0021_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    151,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0021_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    151,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0021_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    151,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0022_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    153,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0022_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    153,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0023_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    153,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0023_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    153,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0024_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    157,
+    "C"
+   ]
+  },
+  "T17n0839_001_p0024_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    157,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0024_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    157,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0024_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    157,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0024_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    14,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    157,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0024_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    14,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    157,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0024_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    14,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    157,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0024_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    157,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0025_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    21,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    160,
+    "C"
+   ]
+  },
+  "T17n0839_001_p0025_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    160,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0025_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    21,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    160,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0025_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    15,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    166,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0025_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    16,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    171,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0025_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    171,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0025_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    171,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0025_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    21,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    171,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0025_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    171,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0026_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    21,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    171,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0027_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    17,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    171,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0027_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    171,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0028_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    171,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0028_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    171,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0029_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    23,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    174,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0029_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    19,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    174,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0030_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    177,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0031_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    180,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0031_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    23,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    183,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0031_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    183,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0032_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    23,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    186,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0032_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    20,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    186,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0032_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    21,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    189,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0032_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    21,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    189,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0032_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    21,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    189,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0032_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    22,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    189,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0032_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    22,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    189,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0032_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    22,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    189,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0032_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    22,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    189,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0032_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    23,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    189,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0032_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    23,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    189,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0033_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    23,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    191,
+    "C"
+   ]
+  },
+  "T17n0839_001_p0033_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    24,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    191,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0033_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    24,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    191,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0033_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    194,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0033_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    24,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    194,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0033_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    25,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    194,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0033_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    194,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0033_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    25,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    194,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0033_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    25,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    194,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0033_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    26,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    194,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0033_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    26,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    194,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0033_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    198,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0033_s013": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    203,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0033_s014": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    27,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    203,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0033_s015": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    203,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0033_s016": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    203,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0033_s017": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    28,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    203,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0034_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    203,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0034_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    28,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    203,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0034_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    41,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    203,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0035_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    206,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0035_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    206,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0036_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    209,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0036_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    30,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    212,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0036_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    30,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    212,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0036_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    30,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    212,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0037_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    215,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0037_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    215,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0037_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    215,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0037_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    24,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    218,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0037_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    218,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0037_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    218,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0037_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    220,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0037_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    222,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0037_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    222,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0037_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    223,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0037_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    227,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0038_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0038_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    34,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0039_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0039_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    34,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0039_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0039_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0039_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0039_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0039_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0039_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0039_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0039_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    37,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0039_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    37,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0039_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    37,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    232,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0040_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    37,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    235,
+    "C"
+   ]
+  },
+  "T17n0839_001_p0040_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    235,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0040_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    235,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0040_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    235,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0040_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    238,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0040_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    238,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0040_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    238,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0040_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    238,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0040_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    238,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0040_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    238,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0040_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    243,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    243,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    243,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s013": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s014": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s015": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s016": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s017": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s018": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s019": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s020": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s021": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s022": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s023": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s024": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s025": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s026": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s027": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s028": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s029": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s030": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s031": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s032": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s033": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s034": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s035": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s036": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s037": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s038": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s039": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s040": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s041": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s042": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s043": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s044": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s045": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s046": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s047": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s048": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s049": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s050": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s051": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s052": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s053": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s054": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s055": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s056": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s057": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s058": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s059": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s060": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s061": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s062": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s063": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s064": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s065": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s066": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s067": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s068": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s069": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s070": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s071": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s072": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s073": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s074": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s075": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s076": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s077": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s078": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s079": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s080": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s081": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s082": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s083": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s084": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s085": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s086": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s087": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s088": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s089": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s090": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s091": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s092": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s093": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s094": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s095": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s096": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s097": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s098": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s099": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s100": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s101": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s102": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s103": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s104": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s105": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s106": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s107": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s108": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s109": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s110": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s111": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s112": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s113": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s114": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s115": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s116": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s117": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s118": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s119": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s120": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s121": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s122": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s123": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s124": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s125": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s126": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s127": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s128": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s129": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s130": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s131": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s132": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s133": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s134": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s135": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s136": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s137": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s138": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s139": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s140": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s141": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s142": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s143": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s144": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s145": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s146": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s147": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s148": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s149": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s150": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s151": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s152": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s153": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s154": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s155": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s156": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s157": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s158": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s159": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s160": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    245,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s161": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    247,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s162": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    247,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s163": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    247,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s164": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    247,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s165": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    247,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s166": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    247,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s167": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    247,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s168": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    247,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s169": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    247,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s170": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    247,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s171": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    247,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s172": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s173": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s174": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s175": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s176": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s177": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s178": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s179": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s180": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s181": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s182": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s183": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s184": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s185": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s186": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0041_s187": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s188": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0041_s189": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    249,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0042_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    256,
+    "C"
+   ]
+  },
+  "T17n0839_001_p0042_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    252,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0042_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    256,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0042_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    256,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0042_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    256,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0043_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    259,
+    "B"
+   ]
+  },
+  "T17n0839_001_p0043_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    259,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0043_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    264,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0043_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    264,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0043_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    267,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0044_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    270,
+    "A"
+   ]
+  },
+  "T17n0839_001_p0044_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    1,
+    270,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0003_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    6,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    9,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0004_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    24,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    9,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    24,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    9,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    13,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    17,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    20,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    23,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0004_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    23,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    23,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    23,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    23,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0004_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    23,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s013": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    23,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s014": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    26,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s015": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    29,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s016": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    29,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s017": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    29,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s018": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    29,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0004_s019": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    29,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0005_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    32,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0005_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    35,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0005_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    35,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0005_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    35,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0005_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    35,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0005_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    35,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0005_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    35,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0005_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    35,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0005_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    35,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0005_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    35,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0005_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    35,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0005_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    35,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0005_s013": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    38,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0005_s014": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    41,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0005_s015": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    41,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0006_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    12,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    44,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0006_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    13,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    44,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0006_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    14,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    44,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0006_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    14,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    44,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0006_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    14,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    44,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0006_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    15,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    44,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0006_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    47,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0006_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    37,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    50,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0006_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    53,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0006_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    21,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    56,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0006_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    18,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    56,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0006_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    56,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0007_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    18,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    59,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0007_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    59,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0008_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    11,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    59,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0008_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    10,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    59,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0008_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    20,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    59,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0008_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    21,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    59,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0008_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    59,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0008_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    59,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0008_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    62,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0008_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    62,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0008_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    65,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0008_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    65,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0009_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    68,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0009_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    68,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0009_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    26,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    68,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0009_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    68,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0009_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    68,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0009_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    68,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0009_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    28,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    68,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0009_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    71,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0009_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    28,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    73,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0009_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    29,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    73,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0009_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    30,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    73,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0009_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    30,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    73,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0009_s013": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    30,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    77,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0009_s014": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    73,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0009_s015": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    77,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0009_s016": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    77,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0009_s017": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    77,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0009_s018": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    77,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0010_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    77,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0010_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    34,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    77,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0010_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    34,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    77,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0010_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    80,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0010_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    80,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0010_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    83,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0010_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    83,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0010_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    37,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    85,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0010_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    85,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0011_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    86,
+    "C"
+   ]
+  },
+  "T17n0839_002_p0011_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    89,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0011_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    93,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0011_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    93,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0011_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    40,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    93,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0011_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    38,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    93,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0011_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    97,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0011_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    97,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0011_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    97,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0011_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    97,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0011_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    97,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0011_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    97,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0012_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    97,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0012_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    97,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0012_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    97,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0012_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    40,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    100,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0012_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    93,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0012_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    103,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0013_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    106,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0013_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    106,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0013_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    109,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0013_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    40,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    109,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0013_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    40,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    109,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0014_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    112,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0014_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    115,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0014_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    118,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0014_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    40,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    118,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0014_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    118,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0014_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    118,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0015_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    118,
+    "C"
+   ]
+  },
+  "T17n0839_002_p0015_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    120,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0015_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    124,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0015_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    124,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0015_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    40,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    127,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0015_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    130,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0015_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    39,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    133,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0015_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    40,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    133,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0015_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    40,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    136,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0015_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    40,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    136,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0015_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    136,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0015_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    139,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0015_s013": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    139,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0015_s014": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    142,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0016_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    145,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0016_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    145,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0016_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    145,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0016_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    145,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0016_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    145,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0016_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    145,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0016_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    145,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0017_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    148,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0017_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    148,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0017_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    148,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0017_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    148,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0017_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    148,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0017_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    151,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0017_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    154,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0018_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    157,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0018_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    160,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0018_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    160,
+    "C"
+   ]
+  },
+  "T17n0839_002_p0018_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    160,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0018_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    160,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0018_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    160,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0018_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    160,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0018_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    160,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0018_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    160,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0018_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    160,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0018_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    160,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0018_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    160,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0018_s013": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    160,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    163,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    163,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    166,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    166,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    166,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    168,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    168,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    168,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    168,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    168,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    171,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0019_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    171,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s013": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    171,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s014": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    171,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s015": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    174,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s016": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    174,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0019_s017": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    177,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0020_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    35,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    180,
+    "C"
+   ]
+  },
+  "T17n0839_002_p0020_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    180,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0021_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    183,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0021_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    183,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0021_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    183,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0021_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    186,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0021_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    186,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0021_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    186,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0022_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    189,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0022_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    189,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0022_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    189,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0022_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    189,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0022_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    189,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0022_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    28,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    189,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0022_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    189,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0022_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    189,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0022_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    189,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0022_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    189,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0023_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    192,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0023_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    192,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0023_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    192,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0023_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    192,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0023_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    192,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0023_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    192,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0023_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    192,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0024_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    195,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0024_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    195,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0024_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    197,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0024_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    199,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0024_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    201,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0024_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    203,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0024_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    205,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0024_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    207,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0024_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    209,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0024_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    211,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0024_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    213,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0024_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    215,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0024_s013": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    217,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0025_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    220,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0026_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    225,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0026_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    225,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0026_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    225,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0026_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    225,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0026_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    225,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0026_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    225,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0026_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    225,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0026_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    228,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0026_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    28,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    228,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0026_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    228,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0026_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    28,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    228,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0026_s012": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    28,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    228,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0026_s013": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    228,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0026_s014": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    228,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0026_s015": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    231,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0027_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0027_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0027_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0027_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0027_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0027_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0027_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0028_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0028_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0028_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0028_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0028_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0028_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0028_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0028_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0028_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0028_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0028_s011": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    236,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0029_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    239,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0029_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    239,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0029_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    242,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0029_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    242,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0029_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    242,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0029_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    244,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0030_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    248,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0030_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    32,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    248,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0030_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    251,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0030_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    253,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0030_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    256,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0030_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    33,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    256,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0030_s007": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    258,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0030_s008": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    32,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    258,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0030_s009": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    258,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0030_s010": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    258,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0031_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    262,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0031_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    262,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0031_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    262,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0031_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "A"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    265,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0031_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    265,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0031_s006": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    265,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0032_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    265,
+    "C"
+   ]
+  },
+  "T17n0839_002_p0032_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    267,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0033_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    271,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0033_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    271,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0033_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    271,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0034_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    274,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0034_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    274,
+    "B"
+   ]
+  },
+  "T17n0839_002_p0034_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    274,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0034_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    274,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0035_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    279,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0036_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    279,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0036_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    279,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0037_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    282,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0037_s002": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    282,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0037_s003": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    31,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    282,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0037_s004": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    41,
+    "B"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    282,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0037_s005": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    282,
+    "A"
+   ]
+  },
+  "T17n0839_002_p0038_s001": {
+   "ouyi_zhancha_xuanyi": [
+    1,
+    36,
+    "C"
+   ],
+   "ouyi_zhancha_yishu": [
+    2,
+    284,
+    "A"
+   ]
+  }
+ }
+}
