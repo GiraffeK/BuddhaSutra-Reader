@@ -1,6 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.15";
+const APP_VERSION = "Ver2.16";
+// Ver2.16：註疏對齊說明（註疏框標題列「ⓘ 對齊說明」浮層＋說明書新節：科判式註疏無法逐句對齊的限制說明）。
 // Ver2.15：對齊地圖第2批（心經/金剛/圓覺/占察，逐註疏門檻判定；地圖檔見 data/align_maps/）
 // ＋手機搜尋「本卷／全經」範圍切換（全經逐卷搜尋＋結果清單跳轉，generation token 防過期結果覆蓋）
 // ＋聲紋自製選單（TTS 加註鎖屏無聲音）＋法義解析朗讀按鈕（設定開關，預設隱藏）。
@@ -5944,6 +5945,40 @@ function bindEvents() {
   els.masterPickerBtn.addEventListener("click", (e) => {
     e.stopPropagation();
     toggleMasterPopup();
+  });
+
+  // Ver2.16：對齊說明浮層（註疏框標題列「ⓘ 對齊說明」；點外/Esc/關閉鈕關閉）
+  const commAlignInfoBtn = document.getElementById("commAlignInfoBtn");
+  const commAlignInfoPopover = document.getElementById("commAlignInfoPopover");
+  const commAlignInfoCloseBtn = document.getElementById("commAlignInfoCloseBtn");
+  function closeCommAlignInfo() {
+    if (commAlignInfoPopover) commAlignInfoPopover.style.display = "none";
+    commAlignInfoBtn?.setAttribute("aria-expanded", "false");
+  }
+  commAlignInfoBtn?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (!commAlignInfoPopover) return;
+    const willOpen = commAlignInfoPopover.style.display === "none";
+    commAlignInfoPopover.style.display = willOpen ? "block" : "none";
+    commAlignInfoBtn.setAttribute("aria-expanded", String(willOpen));
+  });
+  commAlignInfoCloseBtn?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    closeCommAlignInfo();
+  });
+  document.addEventListener("click", (e) => {
+    if (
+      commAlignInfoPopover &&
+      commAlignInfoPopover.style.display !== "none" &&
+      !commAlignInfoPopover.contains(e.target) &&
+      e.target !== commAlignInfoBtn &&
+      !commAlignInfoBtn?.contains(e.target)
+    ) {
+      closeCommAlignInfo();
+    }
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeCommAlignInfo();
   });
 
   document.addEventListener("click", (e) => {
