@@ -2506,6 +2506,9 @@ mark.comm-hit {
     z-index: 40;
     flex-direction: row;
     align-items: center;
+    /* Ver2.14：覆寫 1400px 區塊的 flex-wrap:wrap——手機頂欄維持單列，
+       右側四鈕不被長經名擠到第二行；經名以簡稱＋ellipsis 收縮 */
+    flex-wrap: nowrap;
     gap: 6px;
     padding: 6px 10px;
   }
@@ -2520,6 +2523,7 @@ mark.comm-hit {
   .brand-block {
     flex: 1;
     min-width: 0;
+    overflow: hidden;
   }
 
   /* Ver1.81：手機頂欄圖示鈕統一 40×40 米白容器＋深棕實心 SVG（Ver2.05 ☰ 目錄鈕移除） */
@@ -2653,6 +2657,11 @@ mark.comm-hit {
     display: none;
   }
 
+  /* Ver2.14：Home 鈕不收縮；經名簡稱單行 ellipsis，頂欄高度固定單列 */
+  .topbar-left .home-nav-btn {
+    flex-shrink: 0;
+  }
+
   .mobile-brand-sutra {
     display: block;
     font-family: var(--font-serif);
@@ -2665,6 +2674,7 @@ mark.comm-hit {
     overflow: hidden;
     text-overflow: ellipsis;
     min-width: 0;
+    max-width: 100%;
     text-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
   }
 
@@ -2967,13 +2977,28 @@ mark.comm-hit {
     gap: 4px;
   }
 
+  /* Ver2.14：手機顯示對齊徽章；標題列可換行，徽章空間不足時落到第二行，
+     文字完整換行顯示（段號＋來源），不以 ellipsis 截斷來源字樣 */
+  .comm-full-title-row {
+    flex-wrap: wrap;
+    row-gap: 3px;
+  }
+
   .comm-full-title-row .master-picker-btn {
     font-size: 12px;
     padding: 3px 6px;
   }
 
   .align-badge {
-    display: none;
+    flex: 0 1 auto;
+    max-width: 100%;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    font-size: 10.5px;
+    line-height: 1.35;
+    padding: 2px 7px;
+    border-radius: 10px;
   }
 
   /* 段落跳轉器上移，避開底部導覽列 */

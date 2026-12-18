@@ -1,6 +1,32 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.13";
+const APP_VERSION = "Ver2.14";
+// Ver2.14：頂欄經名簡稱（手機頂欄寬度有限，全名如「大方廣佛華嚴經（八十華嚴）」
+// 會擠壓右側圖示群；頂欄改顯示站上通用簡稱，全名保留於目錄/經卡/註疏標題不變）
+const SUTRA_SHORT_TITLES = {
+  T10n0279: "華嚴經",
+  T19n0945: "楞嚴經",
+  T08n0235: "金剛經",
+  T08n0251: "心經",
+  T17n0842: "圓覺經",
+  T14n0475: "維摩詰經",
+  T13n0411: "地藏十輪經",
+  T48n2008: "六祖壇經",
+  T16n0670: "楞伽經",
+  T17n0839: "占察經",
+  T12n0366: "阿彌陀經",
+  T32n1666: "起信論",
+  T09n0262: "法華經",
+  T16n0676: "解深密經",
+  T12n0353: "勝鬘經",
+  T14n0450: "藥師經",
+  T12n0360: "無量壽經",
+  T24n1484: "梵網戒本",
+};
+function topbarSutraShortTitle(bundle) {
+  const sid = bundle?.sutra?.sutra_id || state.currentSutraId || "";
+  return SUTRA_SHORT_TITLES[sid] || bundle?.sutra?.sutra_title || "大正新脩大藏經";
+}
 // Ver1.81：統一實心 SVG 圖示（深棕 #5d3c1a；容器米白 #fdf6e3），與 index.html 同一套路徑
 const UICO = {
   // Ver2.07：設定圖示齒輪改法輪（八輻線條，與頂欄其他圖示同尺寸同線寬）
@@ -7749,7 +7775,11 @@ async function loadFascicle(sutraId, fascicle, targetSentenceId = null, options 
   }
 
   const mobileBrandSutra = document.getElementById("mobileBrandSutraTitle");
-  if (mobileBrandSutra) mobileBrandSutra.textContent = normalizeDisplayGlyphs(bundle.sutra?.sutra_title || "大正新脩大藏經");
+  if (mobileBrandSutra) {
+    // Ver2.14：頂欄顯示簡稱（全名放 title 提示）；目錄/經卡仍用全名
+    mobileBrandSutra.textContent = normalizeDisplayGlyphs(topbarSutraShortTitle(bundle));
+    mobileBrandSutra.title = normalizeDisplayGlyphs(bundle.sutra?.sutra_title || "大正新脩大藏經");
+  }
 
   renderFascicleSwitcher();
   updateKbStats();
