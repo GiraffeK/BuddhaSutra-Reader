@@ -1,7 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.22";
-// Ver2.22：法義朗讀 iOS 手勢解鎖熱修（tap 同步解鎖 speechSynthesis＋首段 start 驗證重送＋watchdog 啟動證明門檻；Ver2.21 回退骨架不變）
+const APP_VERSION = "Ver2.23";
+// Ver2.23：法義段改走雲端 MP3 管線（逐段取檔＋預取＋playbackRate，單段失敗退回 TTS）＋「見」字正音（xiàn 長詞鎖定、jiàn 以建代唸）；Ver2.22 手勢解鎖與回退骨架不變
 // Ver2.19：註疏標題列兩列分工（第一列大師選單＋卷次導覽；第二列對齊徽章縮短格式＋ⓘ 圖示鈕；徽章文字完整不截斷）
 // ＋鎖屏預設改 10 行封面、鎖屏設定移入偏好分頁（設定分頁六減為五）、鎖屏媒體資訊進度單位改「段」。
 // Ver2.18：設定彈窗固定高度＋文字框透明度偏好＋法義朗讀順序改原文→法義並新增「下一句」鈕
@@ -4356,46 +4356,65 @@ function updateTtsMediaSession(playbackState, chunkProgressRatio = 0, options = 
       });
     }
 
-    if (!_ttsMediaSessionBound) {
-      _ttsMediaSessionBound = true;
-      const safeSet = (action, fn) => {
-        try {
-          navigator.mediaSession.setActionHandler(action, fn);
-        } catch {}
-      };
-      safeSet("play", () => {
-        if (!ttsState.playing) {
-          startSutraTts();
-          return;
-        }
-        if (ttsState.mode === "cloud_mp3") {
-          resumeCloudTtsPlayback();
-          return;
-        }
-        if (ttsState.paused) toggleSutraTts();
-      });
-      safeSet("pause", () => {
-        if (ttsState.playing && !ttsState.paused) toggleSutraTts();
-      });
-      safeSet("stop", () => stopSutraTts());
-      safeSet("previoustrack", () => {
-        if (!ttsState.playing || !ttsState.queue.length) return;
-        const prevIdx = Math.max(0, ttsState.idx - 1);
-        ttsState.paused = false;
-        ttsState.runId += 1;
-        updateTtsButtons();
-        speakQueueIndex(prevIdx, ttsState.runId, true);
-      });
-      safeSet("nexttrack", () => {
-        if (!ttsState.playing || !ttsState.queue.length) return;
-        const nextIdx = Math.min(ttsState.queue.length - 1, ttsState.idx + 1);
-        ttsState.paused = false;
-        ttsState.runId += 1;
-        updateTtsButtons();
-        speakQueueIndex(nextIdx, ttsState.runId, true);
-      });
-    }
+    bindTtsMediaSessionHandlers();
   } catch {}
+}
+
+// 鎖屏控制綁定（經文朗讀與法義朗讀共用；法義播放中優先作用於法義）
+function bindTtsMediaSessionHandlers() {
+  if (_ttsMediaSessionBound) return;
+  if (typeof navigator === "undefined" || !("mediaSession" in navigator)) return;
+  _ttsMediaSessionBound = true;
+  const safeSet = (action, fn) => {
+    try {
+      navigator.mediaSession.setActionHandler(action, fn);
+    } catch {}
+  };
+  safeSet("play", () => {
+    if (ttsState.dharmaPlaying) {
+      resumeDharmaMp3();
+      return;
+    }
+    if (!ttsState.playing) {
+      startSutraTts();
+      return;
+    }
+    if (ttsState.mode === "cloud_mp3") {
+      resumeCloudTtsPlayback();
+      return;
+    }
+    if (ttsState.paused) toggleSutraTts();
+  });
+  safeSet("pause", () => {
+    if (ttsState.dharmaPlaying) {
+      pauseDharmaMp3();
+      return;
+    }
+    if (ttsState.playing && !ttsState.paused) toggleSutraTts();
+  });
+  safeSet("stop", () => {
+    if (ttsState.dharmaPlaying) {
+      stopDharmaTts();
+      return;
+    }
+    stopSutraTts();
+  });
+  safeSet("previoustrack", () => {
+    if (!ttsState.playing || !ttsState.queue.length) return;
+    const prevIdx = Math.max(0, ttsState.idx - 1);
+    ttsState.paused = false;
+    ttsState.runId += 1;
+    updateTtsButtons();
+    speakQueueIndex(prevIdx, ttsState.runId, true);
+  });
+  safeSet("nexttrack", () => {
+    if (!ttsState.playing || !ttsState.queue.length) return;
+    const nextIdx = Math.min(ttsState.queue.length - 1, ttsState.idx + 1);
+    ttsState.paused = false;
+    ttsState.runId += 1;
+    updateTtsButtons();
+    speakQueueIndex(nextIdx, ttsState.runId, true);
+  });
 }
 
 async function acquireScreenWakeLock() {
@@ -4994,6 +5013,14 @@ function stopDharmaTts() {
       _cloudTtsAudio.pause();
     } catch {}
   }
+  // Ver2.23：法義 MP3 世代作廢——喚醒在途段等待、回收預取 Blob URL，遲到取檔由 isCurrent 攔截
+  if (_dharmaMp3Waiter) {
+    const waiter = _dharmaMp3Waiter;
+    _dharmaMp3Waiter = null;
+    waiter();
+  }
+  _dharmaMp3Paused = false;
+  clearDharmaMp3Prefetch();
   updateDharmaTtsBtn();
 }
 
@@ -5037,6 +5064,85 @@ function unlockSpeechSynthesis() {
   } catch {}
 }
 
+// ---------- Ver2.23：法義段改走雲端 MP3 管線（使用者採方案 A） ----------
+// 法義段逐段取 MP3（與經文鎖屏 MP3 同服務）、<audio> 逐段播放、ended 推進，播放中預取下兩段消除間隙；
+// 單段取檔逾時/失敗退回瀏覽器 TTS（保留 2.22 手勢解鎖與 start 驗證），全段失敗才顯示友善錯誤。
+// 語速以 playbackRate 套用（preservesPitch 保留音高），取檔以 1.0x 合成。
+const DHARMA_MP3_FETCH_TIMEOUT_MS = 10000;
+let _dharmaMp3Prefetch = new Map(); // chunkIdx -> Promise<blobUrl|null>
+let _dharmaMp3Urls = new Set();
+let _dharmaMp3Waiter = null; // 進行中段落的 resolve（停止時喚醒，避免 await 懸置）
+let _dharmaMp3Paused = false;
+
+// 法義 MP3 聲紋映射：已選雲端聲紋直接用；TTS 聲紋依名稱映射至對應雲端聲紋，未知者依性別預設
+function getDharmaMp3VoiceId() {
+  const cloud = getSelectedCloudVoiceId();
+  if (cloud) return cloud;
+  const name = String(els.ttsVoiceSelect?.value || "");
+  if (/曉臻|hsiaochen/i.test(name)) return "zh-TW-HsiaoChenNeural";
+  if (/曉曉|晓晓|xiaoxiao/i.test(name)) return "zh-CN-XiaoxiaoNeural";
+  if (/雲哲|云哲|yunjhe/i.test(name)) return "zh-TW-YunJheNeural";
+  if (/雲健|云健|yunjian/i.test(name)) return "zh-CN-YunjianNeural";
+  const voice = (ttsState.voices || []).find((v) => v.name === name);
+  const gender = voice ? inferVoiceGender(voice.name) : ttsState.gender;
+  return gender === "male" ? "zh-TW-YunJheNeural" : "zh-TW-HsiaoChenNeural";
+}
+
+function clearDharmaMp3Prefetch() {
+  _dharmaMp3Prefetch.clear();
+  for (const u of _dharmaMp3Urls) {
+    try { URL.revokeObjectURL(u); } catch {}
+  }
+  _dharmaMp3Urls.clear();
+}
+
+// 鎖屏資訊（沿用經文朗讀樣式，進度改法義段進度）
+function updateDharmaMediaSession(playbackState, segIdx = 0, segTotal = 0) {
+  if (typeof navigator === "undefined" || !("mediaSession" in navigator)) return;
+  try {
+    navigator.mediaSession.playbackState = playbackState;
+    if (playbackState === "none") return;
+    if (typeof bindTtsMediaSessionHandlers === "function") bindTtsMediaSessionHandlers();
+    if (typeof MediaMetadata === "undefined") return;
+    const sutraTitle = normalizeDisplayGlyphs(state.bundle?.sutra?.sutra_title || state.currentSutraId || "佛經朗讀");
+    const juan = state.currentFascicle ? `卷第 ${state.currentFascicle}` : "";
+    const artist = [juan, segTotal ? `法義第 ${segIdx + 1}/${segTotal} 段` : "法義解析"].filter(Boolean).join(" · ");
+    let artwork = [];
+    if (typeof getArtworkWithPingPong === "function") {
+      const artworkUrl = getArtworkWithPingPong([], { highlightRow: -1, staticTitle: sutraTitle });
+      if (artworkUrl) artwork = [{ src: artworkUrl, sizes: `${ARTWORK_W}x${ARTWORK_H}`, type: "image/jpeg" }];
+    }
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: `${sutraTitle}・法義解析`,
+      artist,
+      album: "",
+      artwork,
+    });
+  } catch {}
+}
+
+function pauseDharmaMp3() {
+  if (!ttsState.dharmaPlaying || _dharmaMp3Paused) return;
+  _dharmaMp3Paused = true;
+  if (ttsState.dharmaMode === "cloud_mp3" && _cloudTtsAudio) {
+    try { _cloudTtsAudio.pause(); } catch {}
+  } else if ("speechSynthesis" in window) {
+    try { window.speechSynthesis.pause(); } catch {}
+  }
+  updateDharmaMediaSession("paused", ttsState.dharmaSegIdx || 0, ttsState.dharmaSegTotal || 0);
+}
+
+function resumeDharmaMp3() {
+  if (!ttsState.dharmaPlaying || !_dharmaMp3Paused) return;
+  _dharmaMp3Paused = false;
+  if (ttsState.dharmaMode === "cloud_mp3" && _cloudTtsAudio) {
+    try { _cloudTtsAudio.play().catch(() => {}); } catch {}
+  } else if ("speechSynthesis" in window) {
+    try { window.speechSynthesis.resume(); } catch {}
+  }
+  updateDharmaMediaSession("playing", ttsState.dharmaSegIdx || 0, ttsState.dharmaSegTotal || 0);
+}
+
 async function speakDharmaAnalysis(sentenceId) {
   const entry = state.bundle?.translations?.[sentenceId];
   const activeVer =
@@ -5050,6 +5156,8 @@ async function speakDharmaAnalysis(sentenceId) {
   stopSutraTts();
   // Ver2.22：stopSutraTts 會 cancel 語音佇列，解鎖須在其後、且仍在本函式同步前綴（tap 堆疊內）執行
   unlockSpeechSynthesis();
+  // Ver2.23：法義段改走 MP3，<audio> 亦須在 tap 堆疊內同步解鎖（同經文 MP3 路徑）
+  unlockCloudTtsAudio();
   const runId = (ttsState.dharmaRunId = (ttsState.dharmaRunId || 0) + 1);
   const isCurrent = () => runId === ttsState.dharmaRunId && ttsState.dharmaPlaying;
   ttsState.dharmaPlaying = true;
@@ -5060,21 +5168,22 @@ async function speakDharmaAnalysis(sentenceId) {
     ttsState.dharmaPlaying = false;
     ttsState.dharmaSentenceId = null;
     ttsState.dharmaMode = null;
+    _dharmaMp3Paused = false;
+    clearDharmaMp3Prefetch();
+    updateDharmaMediaSession("none");
     updateDharmaTtsBtn();
   };
   const rate = parseFloat(els.ttsRateSelect?.value || "1.0") || 1.0;
   // Ver2.21 差異 (c)：分段上限自適應 ≤13 秒/段（2.17 為固定 150 字，長法義逾 iOS 截停必卡）
   const chunks = splitTextForTts(normalizeSutraPronunciation(text), dharmaSegmentMaxChars(rate));
-  // 本機 TTS 逐段朗讀（Ver2.17 骨架：逐段 await onend，與經文朗讀同構的單純迴圈；
-  // 法義段與原文段 TTS 路徑共用）
-  const speakChunksWithTts = async (ttsChunks) => {
-    if (!("speechSynthesis" in window)) throw new Error("此瀏覽器不支援語音合成");
-    const selectedName = els.ttsVoiceSelect?.value || "";
-    const voice = ttsState.voices.find((v) => v.name === selectedName) || ttsState.voices[0] || null;
-    // Ver2.22：單段送出含 start 驗證——speak 後 2 秒內無 start 且非 speaking 視為被 iOS 靜默丟棄，
-    // cancel 後重送一次；重送仍未啟動即失敗（友善錯誤），不得靜默跑完。watchdog 推進加啟動證明
-    // 門檻：該段曾收到 start（或 speaking 曾為 true）且引擎已停下才算完成，從未啟動者走重送路徑
-    const speakOneChunk = (chunk) => new Promise((resolve, reject) => {
+  // 本機 TTS 單段送出（Ver2.17 骨架：逐段 await onend，與經文朗讀同構的單純迴圈；
+  // 法義段 TTS 回退與原文段 TTS 路徑共用）
+  const selectedName = els.ttsVoiceSelect?.value || "";
+  const voice = ttsState.voices.find((v) => v.name === selectedName) || ttsState.voices[0] || null;
+  // Ver2.22：單段送出含 start 驗證——speak 後 2 秒內無 start 且非 speaking 視為被 iOS 靜默丟棄，
+  // cancel 後重送一次；重送仍未啟動即失敗（友善錯誤），不得靜默跑完。watchdog 推進加啟動證明
+  // 門檻：該段曾收到 start（或 speaking 曾為 true）且引擎已停下才算完成，從未啟動者走重送路徑
+  const speakOneChunk = (chunk) => new Promise((resolve, reject) => {
       let settled = false;
       let attempt = 0;
       let started = false;
@@ -5139,15 +5248,108 @@ async function speakDharmaAnalysis(sentenceId) {
         window.speechSynthesis.speak(utter);
       };
       send();
-    });
+  });
+  const speakChunksWithTts = async (ttsChunks) => {
+    if (!("speechSynthesis" in window)) throw new Error("此瀏覽器不支援語音合成");
     for (const chunk of ttsChunks) {
       if (!isCurrent()) return;
       await speakOneChunk(chunk);
     }
   };
+  // Ver2.23：法義段 MP3 管線——逐段取檔（單段逾時 10 秒）、播放中預取下兩段、ended 推進；
+  // 取檔/播放失敗該段退回 TTS（speakOneChunk 保留 2.22 start 驗證），全段失敗才拋錯走友善訊息。
+  // 語速以 playbackRate 套用（preservesPitch），取檔以 1.0x 合成。
+  const dharmaMp3Endpoint = getActiveTtsMp3Endpoint();
+  const dharmaMp3VoiceId = getDharmaMp3VoiceId();
+  const fetchDharmaMp3Chunk = (ci) => {
+    if (!dharmaMp3Endpoint || ci < 0 || ci >= chunks.length) return Promise.resolve(null);
+    if (_dharmaMp3Prefetch.has(ci)) return _dharmaMp3Prefetch.get(ci);
+    const p = (async () => {
+      try {
+        const blob = await Promise.race([
+          fetchMp3BlobFromEndpoint(dharmaMp3Endpoint, chunks[ci], dharmaMp3VoiceId, 1.0),
+          new Promise((_, reject) => setTimeout(() => reject(new Error("MP3 取檔逾時")), DHARMA_MP3_FETCH_TIMEOUT_MS)),
+        ]);
+        if (!isCurrent()) return null;
+        const url = URL.createObjectURL(blob);
+        _dharmaMp3Urls.add(url);
+        return url;
+      } catch {
+        return null;
+      }
+    })();
+    _dharmaMp3Prefetch.set(ci, p);
+    return p;
+  };
+  const playDharmaMp3Chunk = (url) => new Promise((resolve, reject) => {
+    const audio = getCloudTtsAudio();
+    _dharmaMp3Waiter = () => resolve();
+    audio.onended = () => { _dharmaMp3Waiter = null; resolve(); };
+    audio.onerror = () => { _dharmaMp3Waiter = null; reject(new Error("MP3 播放失敗")); };
+    audio.loop = false;
+    audio.src = url;
+    audio.playbackRate = rate;
+    try { audio.preservesPitch = true; } catch {}
+    try { audio.webkitPreservesPitch = true; } catch {}
+    audio.play().catch((err) => { _dharmaMp3Waiter = null; reject(err); });
+  });
+  const speakDharmaChunksWithMp3 = async () => {
+    ttsState.dharmaSegTotal = chunks.length;
+    let spokenAny = false;
+    let wakeHintTimer = setTimeout(() => {
+      if (isCurrent()) showCbetaToast("⏳ 正在喚醒雲端鎖屏 MP3 語音服務（首次約 10～20 秒，喚醒後即秒播）...", 8);
+    }, 2500);
+    try {
+      for (let ci = 0; ci < chunks.length; ci++) {
+        if (!isCurrent()) return;
+        ttsState.dharmaSegIdx = ci;
+        fetchDharmaMp3Chunk(ci + 1);
+        fetchDharmaMp3Chunk(ci + 2);
+        let url = await fetchDharmaMp3Chunk(ci);
+        if (!isCurrent()) return;
+        if (!url) {
+          // 預取逾時/失敗（冷啟動）重取一次，仍失敗才退回 TTS
+          _dharmaMp3Prefetch.delete(ci);
+          url = await fetchDharmaMp3Chunk(ci);
+          if (!isCurrent()) return;
+        }
+        if (wakeHintTimer) { clearTimeout(wakeHintTimer); wakeHintTimer = null; }
+        if (url) {
+          ttsState.dharmaMode = "cloud_mp3";
+          updateDharmaMediaSession("playing", ci, chunks.length);
+          try {
+            await playDharmaMp3Chunk(url);
+            if (!isCurrent()) return;
+            spokenAny = true;
+            _dharmaMp3Prefetch.delete(ci);
+            if (_dharmaMp3Urls.has(url)) { URL.revokeObjectURL(url); _dharmaMp3Urls.delete(url); }
+            continue;
+          } catch {
+            if (!isCurrent()) return;
+            // MP3 播放失敗退回 TTS 唸本段
+          }
+        }
+        ttsState.dharmaMode = "speech";
+        updateDharmaMediaSession("playing", ci, chunks.length);
+        try {
+          await speakOneChunk(chunks[ci]);
+          spokenAny = true;
+        } catch {
+          if (!isCurrent()) return;
+          // 本段 MP3 與 TTS 皆失敗：續唸下一段，全段失敗才友善錯誤
+        }
+      }
+    } finally {
+      if (wakeHintTimer) clearTimeout(wakeHintTimer);
+    }
+    if (!spokenAny) throw new Error("法義段全段失敗");
+  };
   try {
     // Ver2.21 差異 (a)：先唸當句經文原文，再唸法義解析全文（使用者 2026-12-18 13:47 定案；2.17 為法義先行）
     const sourceText = String(findSentenceText(sentenceId) || "").trim();
+    // Ver2.23：經文段播放期間預取法義 MP3 前兩段，法義段起播零等待
+    fetchDharmaMp3Chunk(0);
+    fetchDharmaMp3Chunk(1);
     if (sourceText) {
       const speakSourceWithTts = () =>
         speakChunksWithTts(splitTextForTts(normalizeSutraPronunciation(sourceText), dharmaSegmentMaxChars(rate)));
@@ -5182,9 +5384,13 @@ async function speakDharmaAnalysis(sentenceId) {
       }
     }
     if (!isCurrent()) return;
-    // 第二段：法義解析全文（TTS 逐段朗讀）
-    ttsState.dharmaMode = "speech";
-    await speakChunksWithTts(chunks);
+    // 第二段：法義解析全文（Ver2.23 MP3 優先逐段播放，單段失敗退回 TTS；無端點時純 TTS）
+    if (dharmaMp3Endpoint) {
+      await speakDharmaChunksWithMp3();
+    } else {
+      ttsState.dharmaMode = "speech";
+      await speakChunksWithTts(chunks);
+    }
     if (!isCurrent()) return;
     finish();
   } catch (err) {
