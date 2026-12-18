@@ -1,6 +1,8 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.17";
+const APP_VERSION = "Ver2.18";
+// Ver2.18：設定彈窗固定高度＋文字框透明度偏好＋法義朗讀順序改原文→法義並新增「下一句」鈕
+// ＋朗讀控制列（主鈕膠囊＋下一句＋隨讀翻譯 switch）＋讀經背景擴及首頁＋首頁目錄鈕 ≡ 圖示＋目錄抽屜純覆蓋層開啟。
 // Ver2.17：梵網 F03 S3 訂正輪（捨請三問並陳擴充、傳奧貧不能置應作面註記、claim 原詞與分筆）。
 // Ver2.16：註疏對齊說明（註疏框標題列「ⓘ 對齊說明」浮層＋說明書新節：科判式註疏無法逐句對齊的限制說明）。
 // Ver2.15：對齊地圖第2批（心經/金剛/圓覺/占察，逐註疏門檻判定；地圖檔見 data/align_maps/）
@@ -218,6 +220,7 @@ const els = {
   mobileGoAiBtn: document.getElementById("mobileGoAiBtn"),
   mobileReadFromBtn: document.getElementById("mobileReadFromBtn"),
   readFromSentenceBtn: document.getElementById("readFromSentenceBtn"),
+  ttsNextSentenceBtn: document.getElementById("ttsNextSentenceBtn"),
   mobileBatchTranslateBtn: document.getElementById("mobileBatchTranslateBtn"),
   desktopBatchTranslateBtn: document.getElementById("desktopBatchTranslateBtn"),
   mobileGoCommBtn: document.getElementById("mobileGoCommBtn"),
@@ -4904,6 +4907,68 @@ function updateDharmaTtsBtn() {
   btn.setAttribute("aria-label", playing ? "停止朗讀法義解析" : "朗讀法義解析");
 }
 
+// Ver2.18「下一句」：本卷句子序清單與下一句查詢（不跨卷）
+function fascicleSentenceIds() {
+  const ids = [];
+  for (const p of state.bundle?.sutra?.paragraphs || []) {
+    for (const s of p.sentences || []) ids.push(s.sentence_id);
+  }
+  return ids;
+}
+function nextSentenceIdInFascicle(sentenceId) {
+  const ids = fascicleSentenceIds();
+  const idx = ids.indexOf(sentenceId);
+  return idx >= 0 && idx + 1 < ids.length ? ids[idx + 1] : null;
+}
+function updateNextSentenceBtns() {
+  const cur = state.lockedSentenceId || state.activeSentenceId;
+  const hasNext = Boolean(cur && nextSentenceIdInFascicle(cur));
+  for (const id of ["dharmaNextBtn", "ttsNextSentenceBtn"]) {
+    const btn = document.getElementById(id);
+    if (!btn) continue;
+    btn.disabled = !hasNext;
+    btn.title = hasNext ? "移至本卷下一句" : "已到卷末";
+    btn.setAttribute("aria-label", hasNext ? "下一句" : "已到卷末");
+  }
+}
+function updateDharmaNextBtn() {
+  updateNextSentenceBtns();
+}
+// 共用移句邏輯（法義列與朗讀控制列兩處「下一句」行為一致）：移選取至本卷下一句並捲動跟隨；卷末提示不跳卷
+function moveToNextSentence() {
+  const cur = state.lockedSentenceId || state.activeSentenceId;
+  const nextId = cur ? nextSentenceIdInFascicle(cur) : null;
+  if (!nextId) {
+    showCbetaToast("已到卷末", 3);
+    updateNextSentenceBtns();
+    return null;
+  }
+  handleSentenceClick(nextId);
+  const el = sentenceElById(nextId);
+  if (el) el.scrollIntoView({ behavior: "smooth", block: "center", inline: "nearest" });
+  updateNextSentenceBtns();
+  return nextId;
+}
+function goNextSentenceFromDharma() {
+  const wasPlaying = Boolean(ttsState.dharmaPlaying);
+  // 朗讀中連動：tap 當下先同步解鎖 MP3 audio（下一句原文段 MP3 需在手勢堆疊內解鎖）
+  if (wasPlaying) unlockCloudTtsAudio();
+  const nextId = moveToNextSentence();
+  // 法義朗讀中按下一句：停止目前朗讀（選句切換已連帶停止）並自動開始下一句朗讀序列（經文→法義）；
+  // 閒置時只移選取、不自動朗讀
+  if (nextId && wasPlaying) speakDharmaAnalysis(nextId);
+}
+// Ver2.18 朗讀控制列「下一句」：主朗讀進行中點按，停止目前並自下一句接續朗讀
+function goNextSentenceFromControl() {
+  const wasMainPlaying = Boolean(ttsState.playing);
+  const nextId = moveToNextSentence();
+  if (!nextId || !wasMainPlaying) return;
+  // handleSentenceClick 已在佇列命中時跳轉續讀；未命中（佇列不含下一句）則自下一句重新起讀
+  if (findQueueIdxForSentence(ttsState.queue || [], nextId) === -1) {
+    startSutraTts({ fromSentenceId: nextId });
+  }
+}
+
 function stopDharmaTts() {
   ttsState.dharmaRunId = (ttsState.dharmaRunId || 0) + 1;
   const wasCloud = ttsState.dharmaMode === "cloud_mp3";
@@ -4977,11 +5042,8 @@ async function speakDharmaAnalysis(sentenceId) {
     }
   };
   try {
-    // 第一段：法義解析全文（TTS；使用者 10:56 規格：法義段用 TTS）
-    ttsState.dharmaMode = "speech";
-    await speakChunksWithTts(chunks);
-    if (!isCurrent()) return;
-    // 第二段：緊接唸當句經文原文一次（走既有經文朗讀路徑：選 MP3 聲紋用 MP3，否則 TTS；兩段間不插入停頓提示音）
+    // Ver2.18 順序：先唸當句經文原文，再唸法義解析全文（使用者 2026-12-18 13:47 改定）
+    // 第一段：當句經文原文一次（走既有經文朗讀路徑：選 MP3 聲紋用 MP3，否則 TTS；兩段間不插入停頓提示音）
     const sourceText = String(findSentenceText(sentenceId) || "").trim();
     if (sourceText) {
       const speakSourceWithTts = () =>
@@ -5016,6 +5078,11 @@ async function speakDharmaAnalysis(sentenceId) {
         await speakSourceWithTts();
       }
     }
+    if (!isCurrent()) return;
+    // 第二段：法義解析全文（TTS）
+    ttsState.dharmaMode = "speech";
+    await speakChunksWithTts(chunks);
+    if (!isCurrent()) return;
     finish();
   } catch (err) {
     if (isCurrent()) {
@@ -5044,9 +5111,14 @@ function toggleMobileDrawer(open) {
   // 關閉後（等滑出動畫結束）再搬回 appShell 原位，桌面版面不受影響。
   if (next) {
     const shell = document.getElementById("appShell");
-    if (shell && shell.style.display === "none") relocateDrawerToBody();
+    if (shell && shell.style.display === "none") {
+      relocateDrawerToBody();
+      // Ver2.18：底層非讀經頁（首頁/進階頁）時以純覆蓋層開啟目錄，底層 view 與捲動位置不動
+      document.body.classList.add("catalog-overlay-open");
+    }
   }
   document.body.classList.toggle("mobile-drawer-open", next);
+  if (!next) document.body.classList.remove("catalog-overlay-open");
   if (!next && drawerRelocated) {
     setTimeout(() => {
       if (!document.body.classList.contains("mobile-drawer-open")) restoreDrawerToShell();
@@ -5844,6 +5916,32 @@ function setReaderBg(v) {
   if (sel) sel.value = val;
 }
 
+// 文字框透明度（0–30%，預設 10%）：卡面底色 rgba alpha＝1−透明度；文字/底線/高亮/邊框不透明。
+// head 早期 script 已繪製前套用 --card-alpha，此處負責滑桿即時生效與偏好頁同步。
+const CARD_OPACITY_KEY = "buddhasutra_card_opacity";
+const CARD_OPACITY_DEFAULT = 10;
+function cardOpacityValue() {
+  try {
+    const n = parseInt(localStorage.getItem(CARD_OPACITY_KEY), 10);
+    return n >= 0 && n <= 30 ? n : CARD_OPACITY_DEFAULT;
+  } catch {
+    return CARD_OPACITY_DEFAULT;
+  }
+}
+function applyCardOpacity(pct) {
+  const val = Math.min(30, Math.max(0, Math.round(Number(pct) || 0)));
+  document.documentElement.style.setProperty("--card-alpha", String((100 - val) / 100));
+  const label = document.getElementById("prefCardOpacityVal");
+  if (label) label.textContent = val + "%";
+  return val;
+}
+function setCardOpacity(pct) {
+  const val = applyCardOpacity(pct);
+  try { localStorage.setItem(CARD_OPACITY_KEY, String(val)); } catch {}
+  const range = document.getElementById("prefCardOpacityRange");
+  if (range) range.value = String(val);
+}
+
 function renderPrefVoiceList() {
   const list = document.getElementById("prefVoiceList");
   if (!list || !els.ttsVoiceSelect) return;
@@ -5876,6 +5974,10 @@ function refreshPrefsPane() {
   if (bopoSel) bopoSel.value = bopomofoState.mode;
   const bgSel = document.getElementById("prefReaderBgSelect");
   if (bgSel) bgSel.value = readerBgValue();
+  const opacityRange = document.getElementById("prefCardOpacityRange");
+  if (opacityRange) opacityRange.value = String(cardOpacityValue());
+  const opacityLabel = document.getElementById("prefCardOpacityVal");
+  if (opacityLabel) opacityLabel.textContent = cardOpacityValue() + "%";
   const rateSel = document.getElementById("prefTtsRateSelect");
   if (rateSel && els.ttsRateSelect) rateSel.value = els.ttsRateSelect.value;
   const loopSel = document.getElementById("prefTtsLoopModeSelect");
@@ -5895,6 +5997,9 @@ function initPrefsPane() {
   const bgSel = document.getElementById("prefReaderBgSelect");
   bgSel?.addEventListener("change", () => setReaderBg(bgSel.value));
   applyReaderBg(readerBgValue());
+  const opacityRange = document.getElementById("prefCardOpacityRange");
+  opacityRange?.addEventListener("input", () => setCardOpacity(opacityRange.value));
+  applyCardOpacity(cardOpacityValue());
   const rateSel = document.getElementById("prefTtsRateSelect");
   rateSel?.addEventListener("change", () => {
     if (!els.ttsRateSelect) return;
@@ -6047,6 +6152,8 @@ function bindEvents() {
   };
   els.readFromSentenceBtn?.addEventListener("click", readFromSelectedSentence);
   els.mobileReadFromBtn?.addEventListener("click", readFromSelectedSentence);
+  // Ver2.18 朗讀控制列「下一句」
+  els.ttsNextSentenceBtn?.addEventListener("click", goNextSentenceFromControl);
 
   els.jumpParaBtn.addEventListener("click", () => {
     const idx = parseInt(els.jumpParaInput.value, 10);
@@ -11697,6 +11804,10 @@ function syncLockHeaderBadge() {
   if (els.readFromSentenceBtn) {
     els.readFromSentenceBtn.style.display = state.activeSentenceId ? "inline-flex" : "none";
   }
+  if (els.ttsNextSentenceBtn) {
+    els.ttsNextSentenceBtn.style.display = state.activeSentenceId ? "inline-flex" : "none";
+  }
+  updateNextSentenceBtns();
 }
 
 function tagEntryVersionsOrigin(entry, origin) {
@@ -11965,9 +12076,10 @@ function renderAnalysisPanel(errorMsg = null) {
       : "";
 
     // Ver2.15：法義解析朗讀按鈕（設定開啟且法義非空才顯示；預設隱藏）
+    // Ver2.18：朗讀鈕右側新增「下一句」鈕（顯示條件一致）
     const dharmaTtsBtnHtml =
       dharmaTtsBtnEnabled() && String(c.dharma_analysis || "").trim()
-        ? `<button type="button" class="mini-btn dharma-tts-btn" id="dharmaTtsBtn" aria-label="朗讀法義解析" title="朗讀此句法義解析">${UICO.speaker}朗讀</button>`
+        ? `<button type="button" class="mini-btn dharma-tts-btn" id="dharmaTtsBtn" aria-label="朗讀法義解析" title="朗讀此句法義解析">${UICO.speaker}朗讀</button><button type="button" class="mini-btn dharma-next-btn" id="dharmaNextBtn" aria-label="下一句" title="移至本卷下一句">${UICO.skip}下一句</button>`
         : "";
     aiBodyHtml = `
       ${sourceBarHtml}
@@ -12047,13 +12159,16 @@ function renderAnalysisPanel(errorMsg = null) {
     if (ttsState.dharmaPlaying) {
       stopDharmaTts();
     } else {
-      // iOS 手勢預解鎖：法義段 TTS 唸完才串接原文段 MP3，屆時 play() 已脫離 tap 手勢堆疊會被
+      // iOS 手勢預解鎖：原文段 MP3 需先 fetch 取檔，play() 屆時已脫離 tap 手勢堆疊會被
       // NotAllowedError 拒絕；須在 tap 當下同步解鎖共用 audio 元素（比照經文朗讀啟動路徑）
       unlockCloudTtsAudio();
       speakDharmaAnalysis(sid);
     }
   });
+  // Ver2.18：下一句（朗讀中連動自動續唸下一句；閒置只移選取）
+  document.getElementById("dharmaNextBtn")?.addEventListener("click", () => goNextSentenceFromDharma());
   updateDharmaTtsBtn();
+  updateDharmaNextBtn();
   // Ver1.77：譯文區金鑰入口 → 開四步導引（設定完成後自動譯此句）
   document.getElementById("apiKeyGuideEntryBtn")?.addEventListener("click", () => openApiKeyGuide(null, sid));
   document.getElementById("aiReasoningDetails")?.addEventListener("toggle", (ev) => {
@@ -13071,10 +13186,9 @@ function openSutraFromHome(sutraId, fascicle, sentenceId = null) {
 }
 
 function openFullCatalogFromHome() {
-  showReader();
-  if (isMobileViewport()) {
-    toggleMobileDrawer(true);
-  } else if (els.searchInput) {
+  // Ver2.18：目錄抽屜純覆蓋層開啟，不得切換底層 view（首頁開目錄底層保持首頁與捲動位置）
+  toggleMobileDrawer(true);
+  if (!isMobileViewport() && els.searchInput) {
     els.searchInput.focus();
   }
 }
