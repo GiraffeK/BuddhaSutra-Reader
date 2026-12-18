@@ -1,7 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.23";
-// Ver2.23：法義段改走雲端 MP3 管線（逐段取檔＋預取＋playbackRate，單段失敗退回 TTS）＋「見」字正音（xiàn 長詞鎖定、jiàn 以建代唸）；Ver2.22 手勢解鎖與回退骨架不變
+const APP_VERSION = "Ver2.24";
+// Ver2.24：「見」字讀音全量盤點修訂（顯見/八還顯見改 jiàn、見在移除 xiàn 鎖定、捉襟見肘等 xiàn 成語鎖定）＋TTS 分段標點回溯切分；Ver2.23 法義 MP3 管線與 Ver2.22 手勢解鎖不變
 // Ver2.19：註疏標題列兩列分工（第一列大師選單＋卷次導覽；第二列對齊徽章縮短格式＋ⓘ 圖示鈕；徽章文字完整不截斷）
 // ＋鎖屏預設改 10 行封面、鎖屏設定移入偏好分頁（設定分頁六減為五）、鎖屏媒體資訊進度單位改「段」。
 // Ver2.18：設定彈窗固定高度＋文字框透明度偏好＋法義朗讀順序改原文→法義並新增「下一句」鈕
@@ -4917,12 +4917,29 @@ function splitTextForTts(text, maxLen = 150) {
       cur += part;
     }
     while (cur.length > maxLen) {
-      chunks.push(cur.slice(0, maxLen));
-      cur = cur.slice(maxLen);
+      // Ver2.24：硬切前先回溯至最近標點（，、：；）切分，避免把詞切成兩半或讓破音字
+      // 落在段首孤字（引擎對段首孤字判讀更不穩）；回溯點須在上限後半段，否則維持硬切
+      const win = cur.slice(0, maxLen);
+      const cut = Math.max(win.lastIndexOf("，"), win.lastIndexOf("、"), win.lastIndexOf("："), win.lastIndexOf("；"));
+      const at = cut >= Math.floor(maxLen * 0.5) ? cut + 1 : maxLen;
+      chunks.push(cur.slice(0, at));
+      cur = cur.slice(at);
     }
   }
   if (cur.trim()) chunks.push(cur);
-  return chunks.filter((c) => c.trim());
+  // Ver2.24：段首標點（、，。；：）併回前段尾，避免段落以標點開頭
+  const merged = [];
+  for (const c of chunks) {
+    const m = c.match(/^[、，。；：]+/);
+    if (m && merged.length) {
+      merged[merged.length - 1] += m[0];
+      const rest = c.slice(m[0].length);
+      if (rest.trim()) merged.push(rest);
+    } else {
+      merged.push(c);
+    }
+  }
+  return merged.filter((c) => c.trim());
 }
 
 function updateDharmaTtsBtn() {
