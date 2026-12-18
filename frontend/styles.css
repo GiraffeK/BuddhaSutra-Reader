@@ -1302,6 +1302,68 @@ body {
   color: var(--amber-warn);
 }
 
+/* Ver2.16：註疏對齊說明鈕與浮層（標題列與徽章共存；手機徽章換行時鈕不擠壓） */
+.comm-full-header {
+  position: relative;
+}
+
+.comm-align-info-btn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 7px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--accent-dark);
+  background: #fffdf8;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.comm-align-info-btn .uico {
+  width: 13px;
+  height: 13px;
+}
+
+.comm-align-info-popover {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 8px;
+  z-index: 90;
+  width: min(340px, calc(100vw - 24px));
+  background: #fffdf8;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(45, 32, 14, 0.24);
+  padding: 10px 12px 12px;
+  text-align: left;
+}
+
+.comm-align-info-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.comm-align-info-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--accent-dark);
+}
+
+.comm-align-info-body {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--text-main);
+}
+
 .comm-juan-controls {
   display: flex;
   align-items: center;
