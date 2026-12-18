@@ -1,7 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.21";
-// Ver2.21：法義朗讀回退 Ver2.17 骨架（逐段 await onend；差異三項：經文→法義順序、下一句合併、自適應分段 ≤13 秒＋極簡 watchdog）
+const APP_VERSION = "Ver2.22";
+// Ver2.22：法義朗讀 iOS 手勢解鎖熱修（tap 同步解鎖 speechSynthesis＋首段 start 驗證重送＋watchdog 啟動證明門檻；Ver2.21 回退骨架不變）
 // Ver2.19：註疏標題列兩列分工（第一列大師選單＋卷次導覽；第二列對齊徽章縮短格式＋ⓘ 圖示鈕；徽章文字完整不截斷）
 // ＋鎖屏預設改 10 行封面、鎖屏設定移入偏好分頁（設定分頁六減為五）、鎖屏媒體資訊進度單位改「段」。
 // Ver2.18：設定彈窗固定高度＋文字框透明度偏好＋法義朗讀順序改原文→法義並新增「下一句」鈕
@@ -5004,6 +5004,8 @@ function stopDharmaTts() {
 // (a) 順序經文→法義（使用者 13:47 定案）；(b) 下一句合併三種接續（15:15 定案，見 goNextSentenceFromControl）；
 // (c) 分段上限自適應 ≤13 秒/段（唯一物理修正：150 字在 0.85x 約 35–40 秒逾 iOS 約 15 秒截停，長法義必卡）。
 // 防禦僅極簡 watchdog 一個：段逾時（估時＋8 秒）且 synthesis 非 speaking 才推進，避免 onend 永不觸發的卡死。
+// Ver2.22 熱修（實機「只聽到經文」）：tap 堆疊內同步解鎖 speechSynthesis（unlockSpeechSynthesis）＋
+// 每段 start 驗證（2 秒無 start 重送一次、再失敗友善錯誤）＋watchdog 啟動證明門檻（未啟動段不當完成跳過）。
 const DHARMA_TTS_SEGMENT_MAX_CHARS = 60;
 // 分段上限依語速自適應：單段估時 ≤13 秒（iOS 約 15 秒截停門檻內）；0.85x→44 字、1.0x→52 字、0.5x→30 字
 function dharmaSegmentMaxChars(rate) {
@@ -5013,6 +5015,26 @@ function estimateDharmaSegmentMs(text, rate) {
   const chars = String(text || "").length;
   const charsPerSec = 4.0 * (rate || 1.0);
   return Math.max(12000, Math.round((chars / charsPerSec) * 1000) + 8000);
+}
+// Ver2.22：iOS 手勢鏈解鎖 speechSynthesis（實機根因：Ver2.18 起順序經文→法義，經文段 MP3
+// fetch await 數秒後法義 speak() 已脫離 tap 手勢，iOS 靜默丟棄——無 start、無 error、speaking
+// 恆 false，watchdog 逐段靜默推進；Ver2.17 法義先行、speak 在手勢鏈內故可唸）。
+// 解鎖法：tap 堆疊內同步 speak 一個無聲 utterance（「。」volume=0、rate=10 瞬間結束，不 cancel
+// 以免誤殺緊接排入的真段落）；解鎖一次後同頁面後續 speak 皆可啟動。首段 start 驗證為後盾。
+const DHARMA_TTS_START_TIMEOUT_MS = 2000;
+let _speechSynthesisUnlocked = false;
+function unlockSpeechSynthesis() {
+  if (_speechSynthesisUnlocked) return;
+  if (!("speechSynthesis" in window)) return;
+  _speechSynthesisUnlocked = true;
+  try {
+    const u = new SpeechSynthesisUtterance("。");
+    u.volume = 0;
+    u.rate = 10;
+    u.lang = "zh-TW";
+    u.onerror = () => {};
+    window.speechSynthesis.speak(u);
+  } catch {}
 }
 
 async function speakDharmaAnalysis(sentenceId) {
@@ -5026,6 +5048,8 @@ async function speakDharmaAnalysis(sentenceId) {
   if (!text) return;
   // 與經文朗讀互斥：先停經文佇列（stopSutraTts 會連帶 stopDharmaTts，故在其後才建立法義朗讀狀態）
   stopSutraTts();
+  // Ver2.22：stopSutraTts 會 cancel 語音佇列，解鎖須在其後、且仍在本函式同步前綴（tap 堆疊內）執行
+  unlockSpeechSynthesis();
   const runId = (ttsState.dharmaRunId = (ttsState.dharmaRunId || 0) + 1);
   const isCurrent = () => runId === ttsState.dharmaRunId && ttsState.dharmaPlaying;
   ttsState.dharmaPlaying = true;
@@ -5047,18 +5071,33 @@ async function speakDharmaAnalysis(sentenceId) {
     if (!("speechSynthesis" in window)) throw new Error("此瀏覽器不支援語音合成");
     const selectedName = els.ttsVoiceSelect?.value || "";
     const voice = ttsState.voices.find((v) => v.name === selectedName) || ttsState.voices[0] || null;
-    for (const chunk of ttsChunks) {
-      if (!isCurrent()) return;
-      await new Promise((resolve, reject) => {
-        let settled = false;
-        let recheck = null;
-        const settle = (fn) => {
-          if (settled) return;
-          settled = true;
-          clearTimeout(wd);
-          if (recheck) clearInterval(recheck);
-          fn();
-        };
+    // Ver2.22：單段送出含 start 驗證——speak 後 2 秒內無 start 且非 speaking 視為被 iOS 靜默丟棄，
+    // cancel 後重送一次；重送仍未啟動即失敗（友善錯誤），不得靜默跑完。watchdog 推進加啟動證明
+    // 門檻：該段曾收到 start（或 speaking 曾為 true）且引擎已停下才算完成，從未啟動者走重送路徑
+    const speakOneChunk = (chunk) => new Promise((resolve, reject) => {
+      let settled = false;
+      let attempt = 0;
+      let started = false;
+      let startTimer = null;
+      let startPoll = null;
+      let wd = null;
+      let recheck = null;
+      const clearTimers = () => {
+        if (startTimer) clearTimeout(startTimer);
+        if (startPoll) clearInterval(startPoll);
+        if (wd) clearTimeout(wd);
+        if (recheck) clearInterval(recheck);
+      };
+      const settle = (fn) => {
+        if (settled) return;
+        settled = true;
+        clearTimers();
+        fn();
+      };
+      const send = () => {
+        attempt += 1;
+        const myAttempt = attempt;
+        started = false;
         const utter = new SpeechSynthesisUtterance(chunk);
         utter.rate = rate;
         utter.volume = 1.0;
@@ -5070,20 +5109,40 @@ async function speakDharmaAnalysis(sentenceId) {
           utter.lang = "zh-TW";
         }
         ttsState.currentUtter = utter;
-        utter.onend = () => settle(resolve);
+        utter.onstart = () => { started = true; };
+        utter.onend = () => { if (myAttempt === attempt) settle(resolve); };
         utter.onerror = (ev) => {
+          if (myAttempt !== attempt) return;
           if (ev?.error === "interrupted" || ev?.error === "canceled") settle(resolve);
           else settle(() => reject(new Error(ev?.error || "語音合成失敗")));
         };
-        // Ver2.21 極簡 watchdog（唯一防禦）：段逾時（估時＋8 秒）且 synthesis 非 speaking 才推進，
-        // 避免 onend 永不觸發的卡死；speaking 中則每秒複查，引擎停下即推進
-        const wd = setTimeout(() => {
+        startPoll = setInterval(() => {
+          if (window.speechSynthesis.speaking) started = true;
+        }, 250);
+        startTimer = setTimeout(() => {
+          if (settled || started) return;
+          if (attempt < 2) {
+            try { window.speechSynthesis.cancel(); } catch {}
+            clearTimers();
+            send();
+          } else {
+            settle(() => reject(new Error("語音合成未啟動")));
+          }
+        }, DHARMA_TTS_START_TIMEOUT_MS);
+        // Ver2.21 極簡 watchdog＋Ver2.22 啟動證明門檻：段逾時（估時＋8 秒）且已啟動且非 speaking
+        // 才推進；speaking 中則每秒複查，引擎停下即推進
+        wd = setTimeout(() => {
           recheck = setInterval(() => {
-            if (!window.speechSynthesis.speaking) settle(resolve);
+            if (started && !window.speechSynthesis.speaking) settle(resolve);
           }, 1000);
         }, estimateDharmaSegmentMs(chunk, rate));
         window.speechSynthesis.speak(utter);
-      });
+      };
+      send();
+    });
+    for (const chunk of ttsChunks) {
+      if (!isCurrent()) return;
+      await speakOneChunk(chunk);
     }
   };
   try {
@@ -12349,7 +12408,8 @@ function renderAnalysisPanel(errorMsg = null) {
       stopDharmaTts();
     } else {
       // iOS 手勢預解鎖：原文段 MP3 需先 fetch 取檔，play() 屆時已脫離 tap 手勢堆疊會被
-      // NotAllowedError 拒絕；須在 tap 當下同步解鎖共用 audio 元素（比照經文朗讀啟動路徑）
+      // NotAllowedError 拒絕；須在 tap 當下同步解鎖共用 audio 元素（比照經文朗讀啟動路徑）。
+      // speechSynthesis 解鎖在 speakDharmaAnalysis 同步前綴（stopSutraTts 的 cancel 之後、仍在 tap 堆疊內）
       unlockCloudTtsAudio();
       speakDharmaAnalysis(sid);
     }
