@@ -883,6 +883,21 @@ body {
   background: var(--accent-soft);
 }
 
+/* Ver2.15：法義解析朗讀按鈕（標題後小鈕；朗讀中呈停止態） */
+.dharma-tts-btn {
+  margin-left: 8px;
+  vertical-align: middle;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.dharma-tts-btn.is-playing {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
 .masters-chips {
   display: flex;
   flex-wrap: wrap;
@@ -2358,6 +2373,84 @@ mark.comm-hit {
   max-width: 190px;
 }
 
+/* Ver2.15：聲紋自製下拉選單（取代 iOS 原生選單大字體/折行；原生 select 隱藏作值載體） */
+.tts-voice-select-hidden {
+  display: none;
+}
+
+.tts-voice-overlay-btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+}
+
+.tts-voice-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 80;
+  width: max-content;
+  min-width: 230px;
+  max-width: calc(100vw - 16px);
+  max-height: 50vh;
+  overflow-y: auto;
+  background: #fffdf8;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(45, 32, 14, 0.24);
+  padding: 4px 0;
+  text-align: left;
+  cursor: default;
+}
+
+.tts-voice-group-label {
+  padding: 6px 12px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--accent-dark);
+  background: #f4ebd6;
+  border-bottom: 1px solid #f2ead9;
+  white-space: nowrap;
+}
+
+.tts-voice-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  border: none;
+  background: transparent;
+  font-size: 13.5px;
+  line-height: 1.4;
+  white-space: nowrap;
+  color: var(--text-main);
+  cursor: pointer;
+}
+
+.tts-voice-item:active,
+.tts-voice-item:hover {
+  background: #f8eed8;
+}
+
+.tts-voice-item.is-selected {
+  font-weight: 700;
+  color: var(--accent-dark);
+}
+
+.tts-voice-check {
+  display: inline-block;
+  width: 16px;
+  color: var(--accent);
+}
+
+.tts-voice-empty {
+  padding: 8px 12px;
+  font-size: 13px;
+  color: var(--accent-dark);
+  white-space: nowrap;
+}
+
 .tts-gender-toggle {
   display: inline-flex;
   border: 1px solid var(--border);
@@ -2646,6 +2739,100 @@ mark.comm-hit {
     white-space: nowrap;
     min-width: 34px;
     text-align: center;
+  }
+
+  /* Ver2.15：搜尋範圍切換鈕（本卷／全經） */
+  .mobile-search-scope-btn {
+    flex-shrink: 0;
+    padding: 5px 9px;
+    border: 1px solid #d5be92;
+    border-radius: 999px;
+    background: #fffdf8;
+    color: var(--accent-dark);
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+  }
+
+  .mobile-search-scope-btn.is-active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+
+  /* Ver2.15：全經搜尋結果面板（搜尋列下方） */
+  .mobile-sutra-search-results {
+    max-height: 50vh;
+    overflow-y: auto;
+    background: #fffdf8;
+    border-bottom: 1px solid #d5be92;
+    box-shadow: 0 10px 24px rgba(45, 32, 14, 0.16);
+    flex-shrink: 0;
+    z-index: 34;
+  }
+
+  .mobile-sutra-search-head {
+    padding: 7px 12px;
+    font-size: 11.5px;
+    color: var(--accent-dark);
+    background: #f4ebd6;
+    border-bottom: 1px solid var(--border);
+    font-weight: 700;
+    position: sticky;
+    top: 0;
+  }
+
+  .mobile-sutra-search-failed {
+    padding: 6px 12px;
+    font-size: 11.5px;
+    color: #9a5b13;
+    background: #fef3dc;
+    border-bottom: 1px solid #f2ead9;
+  }
+
+  .mobile-sutra-search-empty {
+    padding: 10px 12px;
+    font-size: 12.5px;
+    color: var(--accent-dark);
+  }
+
+  .mobile-sutra-search-item {
+    width: 100%;
+    text-align: left;
+    padding: 7px 12px;
+    border: none;
+    border-bottom: 1px solid #f2ead9;
+    background: transparent;
+    cursor: pointer;
+    display: block;
+  }
+
+  .mobile-sutra-search-item:active {
+    background: #f8eed8;
+  }
+
+  .mobile-sutra-search-meta {
+    display: block;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--accent-dark);
+    margin-bottom: 2px;
+  }
+
+  .mobile-sutra-search-snippet {
+    display: block;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--text-main);
+    word-break: break-all;
+  }
+
+  .mobile-sutra-search-snippet mark {
+    background: #ffe08a;
+    color: inherit;
+    padding: 0 1px;
+    border-radius: 2px;
   }
 
   .brand-icon {
