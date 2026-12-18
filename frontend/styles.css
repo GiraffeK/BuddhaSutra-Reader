@@ -113,6 +113,62 @@ body {
   flex-shrink: 0;
 }
 
+/* Ver2.19：讀經進度條——頂欄下緣 3px 細條，觸控區擴大至 20px（視覺仍 3px）。
+   頂欄左右群組 z-index 高於進度條，確保頂欄按鈕點按不被 20px 觸控區遮擋；
+   進度條拖曳以 pointer capture 續行，滑過按鈕區不中斷。 */
+.topbar-left,
+.topbar-right {
+  position: relative;
+  z-index: 6;
+}
+
+.reading-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 20px;
+  z-index: 5;
+  cursor: pointer;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.reading-progress-track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: #e3d5b8;
+}
+
+.reading-progress-fill {
+  height: 100%;
+  width: 0;
+  background: #8c5a2b;
+  transition: width 0.25s ease;
+}
+
+.reading-progress.is-dragging .reading-progress-fill {
+  transition: none;
+}
+
+.reading-progress-tip {
+  position: absolute;
+  bottom: 22px;
+  transform: translateX(-50%);
+  background: #5d3c1a;
+  color: #fffdf8;
+  padding: 2px 9px;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
 /* 中等桌面寬度時將主導覽與設定列分行，避免操作區擠壓。 */
 @media (max-width: 1400px) {
   .topbar {
@@ -1118,17 +1174,31 @@ html.reader-bg-bamboo .home-view {
   padding: 6px 10px;
   background: #e6d5b3;
   border-bottom: 1px solid #d5be92;
-  flex-wrap: wrap;
+  /* Ver2.19 修復：控制列保證單列（原 wrap 使「下一句」在 390px 掉到第二列、標題列留大片空白） */
+  flex-wrap: nowrap;
 }
 
 .ai-panel-header-left {
   display: flex;
   align-items: center;
   gap: 6px;
-  flex-wrap: wrap;
-  row-gap: 6px;
+  flex-wrap: nowrap;
   flex: 1;
   min-width: 0;
+}
+
+/* 標題為唯一可縮元件：min-width:0＋ellipsis 吸收寬度，窄版面另縮為「白話翻譯」 */
+.ai-panel-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex-shrink: 1;
+}
+
+.ai-title-short,
+.follow-label-short {
+  display: none;
 }
 
 /* Ver2.18 朗讀控制列：主按鈕（深棕底白字膠囊）＋下一句（描邊膠囊）＋隨讀翻譯 switch */
@@ -1219,13 +1289,22 @@ html.reader-bg-bamboo .home-view {
 #followTtsTransWrap input:checked + .switch-track::after { transform: translateX(18px); }
 #followTtsTransWrap input:focus-visible + .switch-track { outline: 2px solid var(--accent); outline-offset: 2px; }
 
+/* Ver2.19 修復：窄版面單列寬度預算——標題縮「白話翻譯」、隨讀標籤縮「隨讀」、按鈕 padding 收緊（字級 13px、觸控高 40px 不變）；
+   標題列「連續譯經」在手機隱藏（底部快捷列已有同功能鈕），四元件合計寬 ≤ 360px 容器 */
 @media (max-width: 480px) {
-  .tts-primary-btn { padding: 0 10px; font-size: 12.5px; }
-  .tts-next-btn { padding: 0 9px; font-size: 12.5px; }
-  #followTtsTransWrap { font-size: 12px; }
+  .ai-panel-header { padding: 6px 8px; gap: 5px; }
+  .ai-panel-header-left { gap: 5px; }
+  .ai-title-full, .follow-label-full { display: none; }
+  .ai-title-short, .follow-label-short { display: inline; }
+  .tts-primary-btn { padding: 0 9px; font-size: 13px; gap: 3px; }
+  .tts-primary-btn .uico { width: 14px; height: 14px; }
+  .tts-next-btn { padding: 0 8px; font-size: 13px; }
+  #followTtsTransWrap { font-size: 12.5px; gap: 5px; padding: 0; }
+  #followTtsTransWrap .switch-track { width: 34px; }
+  #followTtsTransWrap input:checked + .switch-track::after { transform: translateX(12px); }
+  .ai-panel-header .batch-header-btn { display: none; }
 }
 
-.ai-panel-header-left strong,
 .ai-panel-header-left .badge-lock,
 .ai-panel-header-left .follow-tts-toggle,
 .ai-panel-header .mini-btn {
@@ -1418,13 +1497,13 @@ html.reader-bg-bamboo .home-view {
   line-height: 1.45;
 }
 
+/* Ver2.19：註疏標題列兩列分工（第一列大師選單＋卷次導覽；第二列對齊徽章＋ⓘ 圖示鈕） */
 .comm-full-header {
   flex-shrink: 0;
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-  flex-wrap: nowrap;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
   padding: 6px 10px;
   background: #e6d5b3;
   border-bottom: 1px solid #d5be92;
@@ -1435,20 +1514,28 @@ html.reader-bg-bamboo .home-view {
   align-items: center;
   gap: 6px;
   flex-wrap: nowrap;
-  flex: 1;
   min-width: 0;
 }
 
 .comm-full-title-row .master-picker-anchor {
   min-width: 0;
-  flex: 0 1 auto;
+  flex: 1 1 auto;
 }
 
 .comm-full-title-row .master-picker-btn {
+  width: 100%;
   max-width: 100%;
-  padding: 3px 8px;
+  padding: 4px 9px;
   font-size: 12.5px;
   white-space: nowrap;
+  text-align: left;
+}
+
+.comm-head-row-align {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
 }
 
 #commMasterTitle {
@@ -1460,12 +1547,15 @@ html.reader-bg-bamboo .home-view {
 .align-badge {
   flex: 0 1 auto;
   min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  max-width: 100%;
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+  overflow-wrap: anywhere;
   font-size: 11px;
-  padding: 2px 7px;
-  border-radius: 999px;
+  line-height: 1.35;
+  padding: 2px 8px;
+  border-radius: 10px;
   background: var(--green-kb-bg);
   color: var(--green-kb);
   font-weight: 600;
@@ -1481,26 +1571,26 @@ html.reader-bg-bamboo .home-view {
   position: relative;
 }
 
+/* Ver2.19：ⓘ 圖示鈕（圓形描邊、僅圖示，置第二列右端；aria-label 保留「對齊說明」） */
 .comm-align-info-btn {
   flex: 0 0 auto;
+  margin-left: auto;
   display: inline-flex;
   align-items: center;
-  gap: 3px;
-  padding: 2px 7px;
-  font-size: 11px;
-  font-weight: 600;
-  line-height: 1.3;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
   color: var(--accent-dark);
   background: #fffdf8;
-  border: 1px solid var(--border);
-  border-radius: 999px;
+  border: 1.5px solid var(--accent);
+  border-radius: 50%;
   cursor: pointer;
-  white-space: nowrap;
 }
 
 .comm-align-info-btn .uico {
-  width: 13px;
-  height: 13px;
+  width: 15px;
+  height: 15px;
 }
 
 .comm-align-info-popover {
@@ -3485,16 +3575,15 @@ mark.comm-hit {
     gap: 4px;
   }
 
-  /* Ver2.14：手機顯示對齊徽章；標題列可換行，徽章空間不足時落到第二行，
-     文字完整換行顯示（段號＋來源），不以 ellipsis 截斷來源字樣 */
+  /* Ver2.19：手機兩列分工——第一列大師選單（名稱 ellipsis）＋卷次導覽不換行；
+     第二列徽章文字完整換行（段號＋來源），360px 亦不截斷 */
   .comm-full-title-row {
-    flex-wrap: wrap;
-    row-gap: 3px;
+    flex-wrap: nowrap;
   }
 
   .comm-full-title-row .master-picker-btn {
     font-size: 12px;
-    padding: 3px 6px;
+    padding: 4px 7px;
   }
 
   .align-badge {
@@ -3503,6 +3592,7 @@ mark.comm-hit {
     white-space: normal;
     overflow: visible;
     text-overflow: clip;
+    overflow-wrap: anywhere;
     font-size: 10.5px;
     line-height: 1.35;
     padding: 2px 7px;
@@ -3859,7 +3949,7 @@ mark.comm-hit {
 /* 系統設定彈窗 6 大分類頁籤（列高固定、六鈕等高、標題文字同一水平線；選中態只改底色不改尺寸） */
 .settings-main-tabs {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 3px;
   height: 46px;
   box-sizing: border-box;
