@@ -9,13 +9,13 @@
   <meta name="apple-mobile-web-app-title" content="大藏經閱讀" />
   <link rel="manifest" href="./manifest.json" />
   <title>大正新脩大藏經｜AI 白話翻譯與古大德註疏系統</title>
-  <link rel="stylesheet" href="./styles.css?v=Ver2.16" />
+  <link rel="stylesheet" href="./styles.css?v=Ver2.17" />
   <script>
     // Ver2.02 修復（2026-12-17）：版本自檢防混合版本供檔。推送後 Pages 傳播期間，
     // 瀏覽器快取可能拿到舊 index/app.js 而資料檔已更新（徽章舊版、首頁卡缺漏、譯文未載入）。
     // 以 no-cache 讀 builtin_stats 的 site_version 與本頁版本比對，不一致則帶破快取參數重載一次。
     (function () {
-      var PAGE_VERSION = "Ver2.16";
+      var PAGE_VERSION = "Ver2.17";
       try {
         fetch("./data/builtin_stats.json", { cache: "no-cache" })
           .then(function (r) { return r.ok ? r.json() : null; })
@@ -67,6 +67,13 @@
         }
       } catch (e) {}
       try {
+        // 讀經背景偏好繪製前套用（只作用 #appShell 讀經頁，首頁/祈請頁不受影響）
+        var readerBg = window.localStorage ? localStorage.getItem("buddhasutra_reader_bg") : null;
+        if (readerBg === "frame" || readerBg === "lotus" || readerBg === "altar" || readerBg === "mandala" || readerBg === "om" || readerBg === "bamboo") {
+          document.documentElement.className += " reader-bg-" + readerBg;
+        }
+      } catch (e) {}
+      try {
         var lastReadRaw = window.localStorage ? localStorage.getItem("buddhasutra_last_read") : null;
         if (lastReadRaw) {
           var lastRead = JSON.parse(lastReadRaw);
@@ -82,7 +89,7 @@
       } catch (e) {}
       try {
         if (window.fetch) {
-          window.__prayerBgTextPromise = fetch("./assets/buddha-prayer.b64.txt?v=" + "Ver2.16")
+          window.__prayerBgTextPromise = fetch("./assets/buddha-prayer.b64.txt?v=" + "Ver2.17")
             .then(function (r) { return r.ok ? r.text() : ""; })
             .catch(function () { return ""; });
         }
@@ -168,7 +175,7 @@
       <div class="brand-block">
         <span class="brand-title">大正新脩大藏經・AI 翻譯與古大德註疏</span>
         <span id="mobileBrandSutraTitle" class="mobile-brand-sutra">大正新脩大藏經</span>
-        <span id="topbarVersionSub" class="brand-sub" title="目前版本">Ver2.16</span>
+        <span id="topbarVersionSub" class="brand-sub" title="目前版本">Ver2.17</span>
       </div>
     </div>
 
@@ -275,7 +282,7 @@
         <div class="home-chips" id="homeCatalogChips"></div>
         <div id="homeCatalogRows"></div>
         <button type="button" id="homeCatalogMoreBtn" class="home-more-btn">開啟完整目錄 →</button>
-        <div class="home-hint">標「雲端原文」的經尚未翻譯：點入可讀 CBETA 原文，也能用自己的 API 金鑰逐句譯經（見<button type="button" id="homeAdvApiLink" class="home-inline-link">進階功能說明</button>）。</div>
+        <div class="home-hint">標「雲端」或「已入庫」的經尚未翻譯：點入可讀 CBETA 原文，也能用自己的 API 金鑰逐句譯經（見<button type="button" id="homeAdvApiLink" class="home-inline-link">進階功能說明</button>）。</div>
       </div>
     </div>
   </section>
@@ -423,7 +430,7 @@
                 </div>
                 <span id="commAlignBadge" class="align-badge">尚未定位</span>
                 <!-- Ver2.16：註疏對齊說明（科判式註疏無法逐句對齊的限制說明） -->
-                <button id="commAlignInfoBtn" class="comm-align-info-btn" type="button" aria-label="對齊說明" title="對齊說明"><svg class="uico uico-solo uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>對齊說明</span></button>
+                <button id="commAlignInfoBtn" class="comm-align-info-btn" type="button" aria-label="對齊說明" title="對齊說明"><svg class="uico uico-solo uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>對齊說明</span></button>
               </div>
               <div class="comm-juan-controls">
                 <button id="prevCommJuanBtn" class="mini-btn" title="註疏上一卷"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button>
@@ -493,7 +500,7 @@
   <div id="byokModal" class="modal-backdrop" style="display:none;">
     <div class="modal-card">
       <div class="modal-header">
-        <h3><svg class="uico uico-head uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.16</span></h3>
+        <h3><svg class="uico uico-head uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.17</span></h3>
         <button id="closeByokModalBtn" class="modal-close-btn" aria-label="關閉"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
       </div>
       <div class="settings-main-tabs" role="tablist" aria-label="設定分類">
@@ -501,6 +508,7 @@
         <button type="button" class="settings-main-tab" data-settings-tab="kb"><svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4c-1 0-1.99.9-1.99 2L2 8c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 4H4V4h16v2zM4 22h16c1.1 0 2-.9 2-2v-8H2v8c0 1.1.9 2 2 2zm6-8h4v2h-4v-2z"/></svg>知識庫</button>
         <button type="button" class="settings-main-tab" data-settings-tab="lockscreen"><svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1H7c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-2-2-2zm0 18H7V5h10v14z"/></svg>鎖屏</button>
         <button type="button" class="settings-main-tab" data-settings-tab="help">❓ 幫助</button>
+        <button type="button" class="settings-main-tab" data-settings-tab="prefs"><svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17v2h6v-2H3zM3 5v2h10V5H3zM13 21v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3v2h4v2h2V9H7zm14 4v-2H11v2h10zm-6-4h2V7h4V5h-4V3h-2v6z"/></svg>偏好</button>
         <button type="button" class="settings-main-tab" data-settings-tab="about"><svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>關於</button>
       </div>
       <div class="modal-body">
@@ -695,7 +703,7 @@
         <div id="settingsPaneHelp" data-settings-pane="help" style="display:none;">
           <div id="settingsHelpMount">
           <div id="helpContentShared">
-          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.16）</h4>
+          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.17）</h4>
           <p class="modal-desc" style="font-size:12.5px; margin-bottom:10px;">
             點選下列各節標題即可展開／收合詳細步驟；本說明書亦已備妥 Word 完整版（<code>docs/大正新脩大藏經AI閱讀系統_使用說明書.docx</code>）。
           </p>
@@ -756,6 +764,7 @@
             <div class="help-acc-body">
               <ul>
                 <li><strong>🔊 朗讀與注音：</strong>點「朗讀原文」自選取句（未選句則跳過序文從正經）開讀，點任一句即刻跳轉；點「注音:關」切換「關 → 難字 → 全字」（《楞嚴經》10 卷已依 CH380 注音版校訂）。</li>
+                <li><strong>⚙️ 偏好分頁：</strong>系統設定新增「偏好」分頁，集中入站祈請、隨讀看翻譯、經文注音、法義解析朗讀按鈕、語速、朗讀模式與聲紋；與閱讀工具列同一份設定，任一處改動即時同步。</li>
                 <li><strong>📖 正音詞典：</strong>點朗讀列旁「📖 正音」可新增「原詞 → 改唸為」（只改發音、不改原字）。</li>
                 <li><strong>☁️ 鎖屏不斷音 MP3：</strong>於「📖 正音」最下方填入 HF Space 網址，語音選單即會出現「曉臻／雲哲（鎖屏MP3）」，iPhone 鎖屏也能持續聽經。</li>
               </ul>
@@ -802,8 +811,8 @@
           </div>
         </div>
 
-        <!-- 分頁 5：關於 -->
-        <div id="settingsPaneAbout" data-settings-pane="about" style="display:none;">
+        <!-- 分頁 5：偏好（閱讀與朗讀偏好集中；與閱讀工具列同一份設定、雙向同步） -->
+        <div id="settingsPanePrefs" data-settings-pane="prefs" style="display:none;">
           <h4 style="margin-top:0;">🙏 入站祈請</h4>
           <label class="follow-tts-toggle" style="display:flex;align-items:center;gap:8px;cursor:pointer;">
             <input type="checkbox" id="prayerEntryToggle" checked />
@@ -813,16 +822,72 @@
 
           <hr style="margin: 14px 0; border: none; border-top: 1px solid #e4dccb;" />
 
-          <h4>🔊 法義解析朗讀</h4>
+          <h4>📖 閱讀偏好</h4>
+          <label class="follow-tts-toggle" style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+            <input type="checkbox" id="prefFollowTtsTransChk" checked />
+            <span>隨讀看翻譯</span>
+          </label>
+          <p class="modal-desc" style="font-size:12.5px;">勾選後，朗讀到哪一句就自動顯示該句翻譯與註疏；與 AI 翻譯面板上的同名開關同步。</p>
+          <div class="form-group" style="margin-top:10px;">
+            <label for="prefBopomofoSelect" style="font-weight:600;">經文注音顯示</label>
+            <select id="prefBopomofoSelect" class="pref-select">
+              <option value="off">關</option>
+              <option value="rare">難字與破音字</option>
+              <option value="all">全字注音</option>
+            </select>
+            <p class="modal-desc" style="font-size:12.5px;">與閱讀工具列「注」按鈕同步（不影響朗讀與複製）。</p>
+          </div>
+          <div class="form-group" style="margin-top:10px;">
+            <label for="prefReaderBgSelect" style="font-weight:600;">讀經背景</label>
+            <select id="prefReaderBgSelect" class="pref-select">
+              <option value="classic">經典（現行）</option>
+              <option value="frame">經匣雙框</option>
+              <option value="lotus">蓮花</option>
+              <option value="altar">壇城</option>
+              <option value="mandala">曼荼羅</option>
+              <option value="om">梵文</option>
+              <option value="bamboo">竹林禮佛</option>
+            </select>
+            <p class="modal-desc" style="font-size:12.5px;">只作用於讀經頁背景，經文卡與字色不變，不影響可讀性。預設經典。</p>
+          </div>
+
+          <hr style="margin: 14px 0; border: none; border-top: 1px solid #e4dccb;" />
+
+          <h4>🔊 朗讀偏好</h4>
           <label class="follow-tts-toggle" style="display:flex;align-items:center;gap:8px;cursor:pointer;">
             <input type="checkbox" id="dharmaTtsBtnToggle" />
             <span>顯示法義解析朗讀按鈕</span>
           </label>
           <p class="modal-desc" style="font-size:12.5px;">開啟後，AI 翻譯面板「法義解析」標題後出現朗讀按鈕，可朗讀該句法義解析（沿用聲紋與語速設定）。預設隱藏。</p>
+          <div class="form-group" style="margin-top:10px;">
+            <label for="prefTtsRateSelect" style="font-weight:600;">朗讀語速</label>
+            <select id="prefTtsRateSelect" class="pref-select">
+              <option value="0.75">0.75x</option>
+              <option value="0.85">0.85x</option>
+              <option value="0.95">0.95x</option>
+              <option value="1.0">1.0x</option>
+              <option value="1.1">1.1x</option>
+              <option value="1.25">1.25x</option>
+            </select>
+          </div>
+          <div class="form-group" style="margin-top:10px;">
+            <label for="prefTtsLoopModeSelect" style="font-weight:600;">朗讀模式</label>
+            <select id="prefTtsLoopModeSelect" class="pref-select">
+              <option value="once">單次（讀完一次停止）</option>
+              <option value="repeat">本卷重複朗讀</option>
+              <option value="next_fascicle">自動進入下一卷</option>
+            </select>
+          </div>
+          <div class="form-group" style="margin-top:10px;">
+            <label style="font-weight:600;">聲紋</label>
+            <div id="prefVoiceList" class="pref-voice-list" role="listbox" aria-label="聲紋選擇"></div>
+            <p class="modal-desc" style="font-size:12.5px;">與閱讀工具列「聲紋」選單同步；TTS 聲紋鎖屏無聲音，鎖屏 MP3 待機不斷音。</p>
+          </div>
+        </div>
 
-          <hr style="margin: 14px 0; border: none; border-top: 1px solid #e4dccb;" />
-
-          <h4>ℹ️ 系統與隱私說明</h4>
+        <!-- 分頁 6：關於 -->
+        <div id="settingsPaneAbout" data-settings-pane="about" style="display:none;">
+          <h4 style="margin-top:0;">ℹ️ 系統與隱私說明</h4>
           <p class="modal-desc" style="font-size:12.5px;">
             當前運作模式：<strong id="appModeLabel">偵測中...</strong><br />
             Gemini 與 NVIDIA NIM 各自使用獨立的 API Key；所有個人金鑰與翻譯記錄僅儲存於您本機瀏覽器（LocalStorage / IndexedDB），絕不上傳至第三方伺服器。
@@ -1048,6 +1113,6 @@
        首頁時 appShell display:none 連提示一併消失，首頁分享複製成功卻看不見提示） -->
   <div id="cbetaToast" class="cbeta-toast" style="display:none;" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=Ver2.16"></script>
+  <script src="./app.js?v=Ver2.17"></script>
 </body>
 </html>

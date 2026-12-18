@@ -1,6 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.16";
+const APP_VERSION = "Ver2.17";
+// Ver2.17：梵網 F03 S3 訂正輪（捨請三問並陳擴充、傳奧貧不能置應作面註記、claim 原詞與分筆）。
 // Ver2.16：註疏對齊說明（註疏框標題列「ⓘ 對齊說明」浮層＋說明書新節：科判式註疏無法逐句對齊的限制說明）。
 // Ver2.15：對齊地圖第2批（心經/金剛/圓覺/占察，逐註疏門檻判定；地圖檔見 data/align_maps/）
 // ＋手機搜尋「本卷／全經」範圍切換（全經逐卷搜尋＋結果清單跳轉，generation token 防過期結果覆蓋）
@@ -3423,6 +3424,8 @@ function initSutraTts() {
   els.ttsRateSelect?.addEventListener("change", () => {
     localStorage.setItem("buddhasutra_tts_rate", els.ttsRateSelect.value);
     syncTtsRateLabel();
+    const prefRateSel = document.getElementById("prefTtsRateSelect");
+    if (prefRateSel) prefRateSel.value = els.ttsRateSelect.value;
     if (ttsState.playing && !ttsState.paused) {
       speakQueueIndex(ttsState.idx, ttsState.runId);
     }
@@ -3430,6 +3433,8 @@ function initSutraTts() {
   els.ttsLoopModeSelect?.addEventListener("change", () => {
     localStorage.setItem("buddhasutra_tts_loop_mode", els.ttsLoopModeSelect.value);
     syncTtsLoopModeLabel();
+    const prefLoopSel = document.getElementById("prefTtsLoopModeSelect");
+    if (prefLoopSel) prefLoopSel.value = els.ttsLoopModeSelect.value;
   });
   els.ttsVoiceSelect?.addEventListener("change", () => {
     localStorage.setItem("buddhasutra_tts_voice", els.ttsVoiceSelect.value);
@@ -3507,6 +3512,8 @@ function syncTtsVoiceCheckmarks() {
   }
   // Ver2.15：自製選單與隱藏 select 同步（同一資料來源，✓ 與選中態一致）
   renderTtsVoicePopover();
+  // 設定「偏好」聲紋鏡像清單同步（同一值路徑）
+  renderPrefVoiceList();
 }
 
 // ---------- Ver2.15：聲紋自製下拉選單（呈現層；值仍寫入隱藏 select → 既有 change 路徑） ----------
@@ -3531,13 +3538,44 @@ function renderTtsVoicePopover() {
   popover.innerHTML = html || `<div class="tts-voice-empty">（無可用聲紋）</div>`;
 }
 
+function positionTtsVoicePopover() {
+  const popover = document.getElementById("ttsVoicePopover");
+  const btn = document.getElementById("ttsVoiceBtn");
+  if (!popover || !btn || popover.style.display === "none") return;
+  const rect = btn.getBoundingClientRect();
+  const margin = 8;
+  const pw = popover.offsetWidth;
+  const ph = popover.offsetHeight;
+  // 水平：右緣對齊按鈕右緣，夾在視窗內
+  let left = rect.right - pw;
+  left = Math.max(margin, Math.min(left, window.innerWidth - pw - margin));
+  // 垂直：預設按鈕下方；下方空間不足改開上方
+  let top = rect.bottom + 6;
+  if (top + ph > window.innerHeight - margin && rect.top - ph - 6 >= margin) {
+    top = rect.top - ph - 6;
+  }
+  popover.style.left = `${left}px`;
+  popover.style.top = `${top}px`;
+}
+
 function setTtsVoicePopoverOpen(open) {
   const popover = document.getElementById("ttsVoicePopover");
   const btn = document.getElementById("ttsVoiceBtn");
   if (!popover) return;
-  popover.style.display = open ? "block" : "none";
+  if (open) {
+    // 移至 body 層級：避免被 .tts-bar（手機 overflow-x:auto）等祖先裁切
+    if (popover.parentElement !== document.body) document.body.appendChild(popover);
+    renderTtsVoicePopover();
+    popover.style.display = "block";
+    positionTtsVoicePopover();
+    window.addEventListener("resize", positionTtsVoicePopover);
+    window.addEventListener("scroll", positionTtsVoicePopover, true);
+  } else {
+    popover.style.display = "none";
+    window.removeEventListener("resize", positionTtsVoicePopover);
+    window.removeEventListener("scroll", positionTtsVoicePopover, true);
+  }
   btn?.setAttribute("aria-expanded", String(Boolean(open)));
-  if (open) renderTtsVoicePopover();
 }
 
 function initTtsVoicePopover() {
@@ -3555,10 +3593,12 @@ function initTtsVoicePopover() {
     els.ttsVoiceSelect.dispatchEvent(new Event("change", { bubbles: true }));
     setTtsVoicePopoverOpen(false);
   });
-  // 點選單外關閉、Esc 關閉
+  // 點選單外關閉、Esc 關閉（popover 開啟時移至 body，須同時排除 pill 與 popover 本身）
   document.addEventListener("click", (e) => {
     if (popover.style.display === "none") return;
-    if (!e.target.closest?.(".tts-voice-pill")) setTtsVoicePopoverOpen(false);
+    if (!e.target.closest?.(".tts-voice-pill") && !e.target.closest?.("#ttsVoicePopover")) {
+      setTtsVoicePopoverOpen(false);
+    }
   });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && popover.style.display !== "none") setTtsVoicePopoverOpen(false);
@@ -4944,31 +4984,44 @@ async function speakDharmaAnalysis(sentenceId) {
     // 第二段：緊接唸當句經文原文一次（走既有經文朗讀路徑：選 MP3 聲紋用 MP3，否則 TTS；兩段間不插入停頓提示音）
     const sourceText = String(findSentenceText(sentenceId) || "").trim();
     if (sourceText) {
+      const speakSourceWithTts = () =>
+        speakChunksWithTts(splitTextForTts(normalizeSutraPronunciation(sourceText)));
       if (getSelectedCloudVoiceId() && getActiveTtsMp3Endpoint()) {
-        ttsState.dharmaMode = "cloud_mp3";
-        const endpoint = getActiveTtsMp3Endpoint();
-        const voiceId = getSelectedCloudVoiceId();
-        unlockCloudTtsAudio();
-        const blob = await fetchMp3BlobFromEndpoint(endpoint, normalizeSutraPronunciation(sourceText), voiceId, rate);
-        if (!isCurrent()) return;
-        const url = URL.createObjectURL(blob);
-        const audio = getCloudTtsAudio();
-        await new Promise((resolve, reject) => {
-          audio.onended = () => resolve();
-          audio.onerror = () => reject(new Error("MP3 播放失敗"));
-          audio.src = url;
-          audio.play().catch(reject);
-        });
-        URL.revokeObjectURL(url);
+        try {
+          ttsState.dharmaMode = "cloud_mp3";
+          const endpoint = getActiveTtsMp3Endpoint();
+          const voiceId = getSelectedCloudVoiceId();
+          unlockCloudTtsAudio();
+          const blob = await fetchMp3BlobFromEndpoint(endpoint, normalizeSutraPronunciation(sourceText), voiceId, rate);
+          if (!isCurrent()) return;
+          const url = URL.createObjectURL(blob);
+          const audio = getCloudTtsAudio();
+          try {
+            await new Promise((resolve, reject) => {
+              audio.onended = () => resolve();
+              audio.onerror = () => reject(new Error("MP3 播放失敗"));
+              audio.src = url;
+              audio.play().catch(reject);
+            });
+          } finally {
+            URL.revokeObjectURL(url);
+          }
+        } catch (mp3Err) {
+          // MP3 段失敗（iOS NotAllowedError 拒播、取檔失敗等）自動退回 TTS 唸原文，不跳錯誤訊息
+          if (!isCurrent()) return;
+          ttsState.dharmaMode = "speech";
+          await speakSourceWithTts();
+        }
       } else {
-        await speakChunksWithTts(splitTextForTts(normalizeSutraPronunciation(sourceText)));
+        await speakSourceWithTts();
       }
     }
     finish();
   } catch (err) {
     if (isCurrent()) {
       finish();
-      showCbetaToast(`⚠️ 法義解析朗讀失敗（${err?.message || err}）。`, 5);
+      // 友善文案：不露出英文原始錯誤（如 iOS NotAllowedError 原文）
+      showCbetaToast("⚠️ 法義解析朗讀失敗，請再試一次。", 5);
     }
   }
 }
@@ -5466,6 +5519,8 @@ function updateBopomofoButtonUi() {
   if (!btn) return;
   const labelMap = { off: "注:關", rare: "注:難", all: "注:全" };
   btn.textContent = labelMap[bopomofoState.mode] || "注:關";
+  const prefBopoSel = document.getElementById("prefBopomofoSelect");
+  if (prefBopoSel) prefBopoSel.value = bopomofoState.mode;
   btn.classList.toggle("active", bopomofoState.mode !== "off");
   els.sutraContent?.classList.toggle("bopomofo-on", bopomofoState.mode !== "off");
 }
@@ -5735,10 +5790,17 @@ function initBopomofoUi() {
     });
   }
 
-  els.bopomofoToggleBtn?.addEventListener("click", async () => {
+  els.bopomofoToggleBtn?.addEventListener("click", () => {
     const order = ["off", "rare", "all"];
     const next = order[(order.indexOf(bopomofoState.mode) + 1) % order.length];
-    bopomofoState.mode = next;
+    setBopomofoMode(next);
+  });
+}
+
+// 注音模式共用 setter：工具列「注」鈕與設定「偏好」鏡像選單同走此路徑（同一 key、同一重渲染）
+async function setBopomofoMode(next) {
+  if (!["off", "rare", "all"].includes(next)) return;
+  bopomofoState.mode = next;
     try {
       localStorage.setItem(BOPOMOFO_MODE_KEY, next);
     } catch {}
@@ -5754,7 +5816,105 @@ function initBopomofoUi() {
       }
     }
     rerenderSutraPreservingScroll();
+}
+
+// ---------- 設定「偏好」分頁（鏡像控制：寫回既有控件並觸發既有 change 路徑，不建平行狀態） ----------
+// 讀經背景七選一（經典/經匣雙框/蓮花/壇城/曼荼羅/梵文/竹林禮佛）：class 掛 html、CSS 只作用 #appShell，首頁與祈請頁不受影響；
+// head 早期 script 已繪製前套用，此處負責切換即時生效與偏好頁同步。
+const READER_BG_KEY = "buddhasutra_reader_bg";
+function readerBgValue() {
+  try {
+    const v = localStorage.getItem(READER_BG_KEY);
+    return ["classic", "frame", "lotus", "altar", "mandala", "om", "bamboo"].includes(v) ? v : "classic";
+  } catch {
+    return "classic";
+  }
+}
+function applyReaderBg(v) {
+  const val = ["classic", "frame", "lotus", "altar", "mandala", "om", "bamboo"].includes(v) ? v : "classic";
+  const root = document.documentElement;
+  root.classList.remove("reader-bg-frame", "reader-bg-lotus", "reader-bg-altar", "reader-bg-mandala", "reader-bg-om", "reader-bg-bamboo");
+  if (val !== "classic") root.classList.add("reader-bg-" + val);
+  return val;
+}
+function setReaderBg(v) {
+  const val = applyReaderBg(v);
+  try { localStorage.setItem(READER_BG_KEY, val); } catch {}
+  const sel = document.getElementById("prefReaderBgSelect");
+  if (sel) sel.value = val;
+}
+
+function renderPrefVoiceList() {
+  const list = document.getElementById("prefVoiceList");
+  if (!list || !els.ttsVoiceSelect) return;
+  const curVal = els.ttsVoiceSelect.value;
+  let html = "";
+  const renderOption = (opt) => {
+    const base = opt.dataset.baseLabel || opt.textContent.replace(/^✓\s*/, "");
+    const selected = opt.value === curVal;
+    html += `<button type="button" class="tts-voice-item${selected ? " is-selected" : ""}" role="option" aria-selected="${selected}" data-value="${escapeHtml(opt.value)}"><span class="tts-voice-check">${selected ? "✓" : ""}</span>${escapeHtml(base)}</button>`;
+  };
+  for (const node of els.ttsVoiceSelect.children) {
+    if (node.tagName === "OPTGROUP") {
+      html += `<div class="tts-voice-group-label">${escapeHtml(node.label)}</div>`;
+      for (const opt of node.children) renderOption(opt);
+    } else if (node.tagName === "OPTION") {
+      renderOption(node);
+    }
+  }
+  list.innerHTML = html || `<div class="tts-voice-empty">（無可用聲紋）</div>`;
+}
+
+function refreshPrefsPane() {
+  const prayerT = document.getElementById("prayerEntryToggle");
+  if (prayerT) prayerT.checked = !prayerSkipEntry();
+  const dharmaT = document.getElementById("dharmaTtsBtnToggle");
+  if (dharmaT) dharmaT.checked = dharmaTtsBtnEnabled();
+  const followChk = document.getElementById("prefFollowTtsTransChk");
+  if (followChk) followChk.checked = Boolean(state.followTtsTranslation);
+  const bopoSel = document.getElementById("prefBopomofoSelect");
+  if (bopoSel) bopoSel.value = bopomofoState.mode;
+  const bgSel = document.getElementById("prefReaderBgSelect");
+  if (bgSel) bgSel.value = readerBgValue();
+  const rateSel = document.getElementById("prefTtsRateSelect");
+  if (rateSel && els.ttsRateSelect) rateSel.value = els.ttsRateSelect.value;
+  const loopSel = document.getElementById("prefTtsLoopModeSelect");
+  if (loopSel && els.ttsLoopModeSelect) loopSel.value = els.ttsLoopModeSelect.value;
+  renderPrefVoiceList();
+}
+
+function initPrefsPane() {
+  const followChk = document.getElementById("prefFollowTtsTransChk");
+  followChk?.addEventListener("change", () => {
+    if (!els.followTtsTransChk) return;
+    els.followTtsTransChk.checked = Boolean(followChk.checked);
+    els.followTtsTransChk.dispatchEvent(new Event("change", { bubbles: true }));
   });
+  const bopoSel = document.getElementById("prefBopomofoSelect");
+  bopoSel?.addEventListener("change", () => setBopomofoMode(bopoSel.value));
+  const bgSel = document.getElementById("prefReaderBgSelect");
+  bgSel?.addEventListener("change", () => setReaderBg(bgSel.value));
+  applyReaderBg(readerBgValue());
+  const rateSel = document.getElementById("prefTtsRateSelect");
+  rateSel?.addEventListener("change", () => {
+    if (!els.ttsRateSelect) return;
+    els.ttsRateSelect.value = rateSel.value;
+    els.ttsRateSelect.dispatchEvent(new Event("change", { bubbles: true }));
+  });
+  const loopSel = document.getElementById("prefTtsLoopModeSelect");
+  loopSel?.addEventListener("change", () => {
+    if (!els.ttsLoopModeSelect) return;
+    els.ttsLoopModeSelect.value = loopSel.value;
+    els.ttsLoopModeSelect.dispatchEvent(new Event("change", { bubbles: true }));
+  });
+  const voiceList = document.getElementById("prefVoiceList");
+  voiceList?.addEventListener("click", (e) => {
+    const item = e.target.closest?.(".tts-voice-item");
+    if (!item || !els.ttsVoiceSelect) return;
+    els.ttsVoiceSelect.value = item.dataset.value;
+    els.ttsVoiceSelect.dispatchEvent(new Event("change", { bubbles: true }));
+  });
+  refreshPrefsPane();
 }
 
 // ---------- 初始化 ----------
@@ -5767,6 +5927,7 @@ async function init() {
   safe(initTtsDictUi);
   safe(loadBuiltinPronunciationDict);
   safe(initBopomofoUi);
+  safe(initPrefsPane);
   safe(initMobileUi);
   safe(initHomeUi);
   // 非同步步驟各自防護：任一步驟在舊瀏覽器失敗時顯示該區塊的錯誤即可，
@@ -5849,6 +6010,8 @@ function bindEvents() {
     els.followTtsTransChk.checked = Boolean(state.followTtsTranslation);
     els.followTtsTransChk.addEventListener("change", () => {
       state.followTtsTranslation = Boolean(els.followTtsTransChk.checked);
+      const prefFollowChk = document.getElementById("prefFollowTtsTransChk");
+      if (prefFollowChk) prefFollowChk.checked = state.followTtsTranslation;
       try {
         localStorage.setItem(FOLLOW_TTS_TRANS_KEY, state.followTtsTranslation ? "1" : "0");
       } catch {}
@@ -6318,7 +6481,7 @@ function initByokModal() {
 }
 
 function switchSettingsMainTab(tabName = "ai") {
-  const valid = ["ai", "kb", "lockscreen", "help", "about"].includes(tabName) ? tabName : "ai";
+  const valid = ["ai", "kb", "lockscreen", "help", "prefs", "about"].includes(tabName) ? tabName : "ai";
   document.querySelectorAll(".settings-main-tab").forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.settingsTab === valid);
   });
@@ -6332,11 +6495,15 @@ function switchSettingsMainTab(tabName = "ai") {
   if (valid === "help") {
     mountHelpContent("settings");
   }
+  if (valid === "prefs") {
+    refreshPrefsPane();
+  }
 }
 
 async function openByokModal(initialTab = null) {
   if (els.byokModal) els.byokModal.style.display = "flex";
   switchSettingsMainTab("ai");
+  refreshPrefsPane();
   if (els.byokApiKeyInput) els.byokApiKeyInput.value = state.userApiKey;
   if (els.nvidiaApiKeyInput) els.nvidiaApiKeyInput.value = state.nvidiaApiKey;
   if (els.nvidiaProxyUrlInput) els.nvidiaProxyUrlInput.value = state.nvidiaProxyUrl;
@@ -7135,6 +7302,21 @@ function isSutraInStock(sutra) {
   return sutra.status === "available" || (Array.isArray(sutra.local_fascicles) && sutra.local_fascicles.length > 0);
 }
 
+// 目錄狀態四分（入庫×已譯）：入庫已譯／已入庫（淺綠）、雲端已譯／雲端（淺藍），無 CBETA 編號者「建置中」。
+// 側邊欄徽章與首頁目錄列標籤共用同一判定（isSutraInStock＋translatedSutraIds），不得另建平行判定。
+function sutraStatusInfo(sutra, translatedSet) {
+  const hasCbetaId = /^[A-Z]+\d+n\d+[A-Za-z]?$/.test(sutra.sutra_id || "");
+  const inStock = isSutraInStock(sutra);
+  const translated = (translatedSet || translatedSutraIds()).has(sutra.sutra_id);
+  if (inStock) {
+    return { text: translated ? "入庫已譯" : "已入庫", badgeClass: "badge-avail", tagClass: "start", inStock, translated };
+  }
+  if (hasCbetaId) {
+    return { text: translated ? "雲端已譯" : "雲端", badgeClass: "badge-cbeta", tagClass: "cloud", inStock, translated };
+  }
+  return { text: "建置中", badgeClass: "badge-planned", tagClass: "cloud", inStock, translated };
+}
+
 async function deleteLocalSutra(sutra) {
   const ok = window.confirm(
     `確定要將《${sutra.title}》（${sutra.sutra_id}）從本機移除並退回「雲端」嗎？\n\n將連同清除此經已下載的經文原文與已生成的 AI 白話翻譯（日後隨時可再點選從雲端重新下載）。`
@@ -7193,11 +7375,8 @@ function createSutraNodeEl(sutra) {
     (inStock || hasCbetaId ? "" : " planned") +
     (sutra.sutra_id === state.currentSutraId ? " active" : "");
 
-  const badge = inStock
-    ? `<span class="badge-avail">已入庫</span>`
-    : hasCbetaId
-      ? `<span class="badge-cbeta">雲端</span>`
-      : `<span class="badge-planned">建置中</span>`;
+  const statusInfo = sutraStatusInfo(sutra);
+  const badge = `<span class="${statusInfo.badgeClass}">${statusInfo.text}</span>`;
 
   const isActiveSutra = sutra.sutra_id === state.currentSutraId;
   const isExpanded = inStock && state.expandedFascicleSutraId === sutra.sutra_id;
@@ -11865,8 +12044,14 @@ function renderAnalysisPanel(errorMsg = null) {
   }
   // Ver2.15：法義解析朗讀按鈕（朗讀中再按停止；狀態與 ttsState.dharmaPlaying 同步）
   document.getElementById("dharmaTtsBtn")?.addEventListener("click", () => {
-    if (ttsState.dharmaPlaying) stopDharmaTts();
-    else speakDharmaAnalysis(sid);
+    if (ttsState.dharmaPlaying) {
+      stopDharmaTts();
+    } else {
+      // iOS 手勢預解鎖：法義段 TTS 唸完才串接原文段 MP3，屆時 play() 已脫離 tap 手勢堆疊會被
+      // NotAllowedError 拒絕；須在 tap 當下同步解鎖共用 audio 元素（比照經文朗讀啟動路徑）
+      unlockCloudTtsAudio();
+      speakDharmaAnalysis(sid);
+    }
   });
   updateDharmaTtsBtn();
   // Ver1.77：譯文區金鑰入口 → 開四步導引（設定完成後自動譯此句）
@@ -12090,6 +12275,8 @@ async function loadHomeData() {
     if (homeRes.ok) homeState.homeData = await homeRes.json();
     if (statsRes.ok) homeState.builtinStats = await statsRes.json();
     if (poolRes.ok) homeState.fortunePool = await poolRes.json();
+    // 目錄狀態四分的「已譯」判定依賴 builtinStats：目錄若先渲染，統計到齊後重渲染一次補上已譯後綴
+    if (state.catalog) renderCatalogTree(els.searchInput?.value.trim() || "");
   } catch (e) {
     console.warn("home data load failed:", e);
   }
@@ -12851,14 +13038,15 @@ function renderHomeCatalog() {
   rowsWrap.innerHTML = "";
   const CAP = 30;
   for (const s of matches.slice(0, CAP)) {
-    const isTranslated = translated.has(s.sutra_id);
+    const statusInfo = sutraStatusInfo(s, translated);
+    const isTranslated = statusInfo.translated;
     const row = document.createElement("button");
     row.type = "button";
     row.className = "home-catalog-row";
     row.innerHTML =
        `<span><span class="home-catalog-name">${buildDisplayGlyphHtml(s.title)}</span>` +
  `<div class="home-catalog-meta">${escapeHtml(s.sutra_id)}・${buildDisplayGlyphHtml(s.translator || "")}・${s.fascicle_count || 1} 卷</div></span>` +
-      `<span class="home-tag ${isTranslated ? "start" : "cloud"}">${isTranslated ? "已譯" : "雲端原文"}</span>`;
+      `<span class="home-tag ${statusInfo.tagClass}">${statusInfo.text}</span>`;
     row.addEventListener("click", () => {
       openSutraFromHome(s.sutra_id, 1);
       if (!isTranslated) {
