@@ -1,6 +1,6 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.12";
+const APP_VERSION = "Ver2.13";
 // Ver1.81：統一實心 SVG 圖示（深棕 #5d3c1a；容器米白 #fdf6e3），與 index.html 同一套路徑
 const UICO = {
   // Ver2.07：設定圖示齒輪改法輪（八輻線條，與頂欄其他圖示同尺寸同線寬）
@@ -72,6 +72,7 @@ const state = {
   selectedMasterId: null,
   masterSelectionManual: false, // 使用者手動切換註疏後為 true，品級預設覆寫不再自動改選（切經重置）
   commFull: null, // { master, juan, total_juans, paragraphs, local_juans, fetched_from_cbeta }
+  commLoadToken: 0, // Ver2.13：註疏載入世代序號（世代守衛：舊載入完成後不得套用，防外來句 id 污染譯文面板）
   alignMap: null, // Ver2.11：譯文 citations 靜態對齊地圖 { sutra_id, map }（確定性對齊優先）
   alignMapSutraId: null,
   alignMapAttempted: false,
@@ -7708,6 +7709,11 @@ async function loadFascicle(sutraId, fascicle, targetSentenceId = null, options 
 
   state.bundle = bundle;
 
+  // Ver2.13 目標句驗證（提前至品級預設選註疏之前）：外來 id 不得參與選註疏/選取
+  if (targetSentenceId && !findSentenceText(targetSentenceId)) {
+    targetSentenceId = null;
+  }
+
   if (bundle.fetched_from_cbeta) {
     showCbetaToast(
       `✓ 已自動從 CBETA 下載「${normalizeDisplayGlyphs(bundle.sutra.sutra_title)}」第 ${fascicle} 卷，並永久存入本地知識庫！`,
@@ -7761,6 +7767,12 @@ async function loadFascicle(sutraId, fascicle, targetSentenceId = null, options 
     }
   }
 
+  // Ver2.13 目標句驗證：targetSentenceId 不在新 bundle 經句中（續讀/搜尋殘留的外來 id）時
+  // 不得設為 active/locked（譯文面板會原文空白誤顯「尚無譯文」），改走 initialId 路徑。
+  if (targetSentenceId && !findSentenceText(targetSentenceId)) {
+    targetSentenceId = null;
+  }
+
   if (targetSentenceId) {
     state.activeSentenceId = targetSentenceId;
     state.lockedSentenceId = targetSentenceId;
@@ -7772,7 +7784,7 @@ async function loadFascicle(sutraId, fascicle, targetSentenceId = null, options 
   } else {
     const mainStartId = findMainSutraStartSentenceId(bundle.sutra?.paragraphs);
     const firstCachedId = Object.keys(bundle.translations || {})[0];
-    const initialId = mainStartId || firstCachedId || null;
+    const initialId = [mainStartId, firstCachedId].find((id) => id && findSentenceText(id)) || null;
     if (initialId) {
       state.activeSentenceId = initialId;
       renderAnalysisPanel();
@@ -8276,6 +8288,11 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
   // Ver2.10：切換開始即快照（選單開啟時已快照者沿用，不被期間漂移覆寫）
   if (!commAlignSnapshotActive()) snapshotCommAlignTarget();
   const alignTargetId = state.commAlignSnapshotId || state.lockedSentenceId || state.activeSentenceId;
+  // Ver2.13：註疏載入世代守衛——捕捉本次載入的經/卷與世代序號；載入期間使用者切卷/切經
+  // （或新載入啟動）後，舊載入完成時一律放棄套用：不覆寫 commFull、不把 activeSentenceId
+  // 回復為舊卷外來 id（外來 id 會使譯文面板原文引用空白、誤顯「尚無譯文」）。
+  const _commLoad = { sutraId: state.currentSutraId, fascicle: state.currentFascicle, token: (state.commLoadToken = (state.commLoadToken || 0) + 1) };
+  const _commLoadStale = () => _commLoad.token !== state.commLoadToken || _commLoad.sutraId !== state.currentSutraId || _commLoad.fascicle !== state.currentFascicle;
   try {
   // Ver2.08：手動切卷登記保留（同註疏＋同經句＋同經文卷期間不自動跟隨切卷）；切換註疏（無 explicitJuan）清除保留
   if (opts.manualJuan) {
@@ -8310,6 +8327,9 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
     }
   }
 
+  // Ver2.13 世代守衛：await 期間已切卷/切經或新載入啟動 → 放棄套用本次結果
+  if (_commLoadStale()) return;
+
   if (!data) {
     // 純前端模式
     if (masterMeta && masterMeta.role === "basis") {
@@ -8327,11 +8347,13 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
         const res = await fetch(`./data/commentaries/${masterId}/001.json?v=${encodeURIComponent(APP_VERSION)}`, { cache: "no-cache" });
         if (!res.ok) throw new Error(`靜態註疏載入失敗（HTTP ${res.status}）`);
         data = await res.json();
+        if (_commLoadStale()) return; // Ver2.13 世代守衛
         data.master = masterMeta;
         data.juan = 1;
         data.total_juans = 1;
         data.local_juans = [1];
       } catch (err) {
+        if (_commLoadStale()) return; // Ver2.13 世代守衛：舊載入失敗不得覆寫新卷註疏區
         state.commFull = null;
         els.commAlignBadge.textContent = "載入失敗";
         els.commFullBody.innerHTML = `<div class="error-box">⚠️ 載入 ${escapeHtml(masterMeta.name || masterId)} 靜態註疏失敗：${escapeHtml(err.message)}</div>`;
@@ -8355,6 +8377,7 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
       };
     } else {
       const commIndex = await getCommIndex();
+      if (_commLoadStale()) return; // Ver2.13 世代守衛
       const sutraTotal = state.bundle?.fascicle_count || 1;
       const targetJuan =
         explicitJuan !== null
@@ -8372,14 +8395,17 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
           data.local_juans = localJuans.length ? localJuans : [targetJuan];
         }
       } catch {}
+      if (_commLoadStale()) return; // Ver2.13 世代守衛
 
       // Tier 2：若靜態檔未收錄該卷，直接從 CBETA GitHub xml-p5a 即時下載解析
       if (!data && masterMeta?.cbeta_id) {
         try {
           els.commAlignBadge.textContent = `自 CBETA 下載卷 ${targetJuan}...`;
           data = await fetchCommentaryFromGitHubClient(masterMeta, targetJuan);
+          if (_commLoadStale()) return; // Ver2.13 世代守衛
           data.local_juans = Array.from(new Set([...localJuans, data.juan || targetJuan])).sort((a, b) => a - b);
         } catch (err) {
+          if (_commLoadStale()) return; // Ver2.13 世代守衛：舊載入失敗不得覆寫新卷註疏區
           state.commFull = null;
           els.commAlignBadge.textContent = "載入失敗";
           els.commFullBody.innerHTML = `<div class="error-box">⚠️ 載入 ${escapeHtml(masterMeta?.name || masterId)} 第 ${targetJuan} 卷失敗：${escapeHtml(err.message)}</div>`;
@@ -8400,6 +8426,7 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
       }
 
       if (!data) {
+        if (_commLoadStale()) return; // Ver2.13 世代守衛
         state.commFull = null;
         els.commAlignBadge.textContent = "暫無此卷註疏";
         els.commFullBody.innerHTML = `<div class="empty-state" style="padding:24px;">${escapeHtml(masterMeta?.name || masterId)} 第 ${targetJuan} 卷暫無資料。</div>`;
@@ -8414,6 +8441,9 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
     } catch {}
   }
 
+  // Ver2.13 世代守衛（套用前最終檢查）：已切卷/切經或新載入啟動 → 不套用 data/commFull、不回復選取
+  if (_commLoadStale()) return;
+
   state.commFull = data;
   state.commCursorIdx = 0;
   state.commAlignedIdx = null;
@@ -8423,11 +8453,15 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
 
   // Ver2.10：對齊目標只認快照句；期間選取若被捲動同步改動，一律回復快照句再對齊
   if (alignTargetId && state.activeSentenceId !== alignTargetId) {
-    state.activeSentenceId = alignTargetId;
-    syncSentenceHighlight();
-    renderAnalysisPanel();
+    // Ver2.13 外來 id 防禦：對齊目標不在當前 bundle 經句中（切卷/切經殘留）時不強制回復，
+    // 否則譯文面板原文引用空白、誤顯「尚無譯文」
+    if (findSentenceText(alignTargetId)) {
+      state.activeSentenceId = alignTargetId;
+      syncSentenceHighlight();
+      renderAnalysisPanel();
+    }
   }
-  const alignId = alignTargetId || state.activeSentenceId;
+  const alignId = alignTargetId && findSentenceText(alignTargetId) ? alignTargetId : state.activeSentenceId;
   if (alignId) {
     // 使用者手動切卷時不自動跨卷跳回，尊重其瀏覽位置
     alignCommentaryToSentence(alignId, { allowCrossJuan: !opts.manualJuan });
@@ -8436,8 +8470,12 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
     els.commAlignBadge.className = "align-badge";
   }
   } finally {
-    state.commSwitching = false;
-    lockCommSelection(900); // Ver2.09：對齊捲動穩定前續鎖，捲動同步不得改選取
+    // Ver2.13 世代守衛：僅最新載入可清除 commSwitching 並續鎖；舊載入放棄套用，
+    // 不得清掉新載入的切換鎖定狀態
+    if (_commLoad.token === state.commLoadToken) {
+      state.commSwitching = false;
+      lockCommSelection(900); // Ver2.09：對齊捲動穩定前續鎖，捲動同步不得改選取
+    }
   }
 }
 
@@ -8859,6 +8897,11 @@ async function ensureAlignMap(sutraId) {
 }
 
 async function alignCommentaryToSentence(sentenceId, opts = {}) {
+  // Ver2.13 外來 id 防禦：快照句不在當前 bundle 經句中（切卷/切經後殘留）→ 清除快照，
+  // 不強制回復 activeSentenceId（外來 id 會使譯文面板原文引用空白、誤顯「尚無譯文」）。
+  if (commAlignSnapshotActive() && state.commAlignSnapshotId && !findSentenceText(state.commAlignSnapshotId)) {
+    state.commAlignSnapshotId = null;
+  }
   // Ver2.10：快照有效期間對齊只認快照句——選取若已漂移（版面位移 mouseenter），
   // 回復快照句為選取並以之對齊，杜絕「點殺戒句→切智顗→誤對齊結罪句流通段」的時序競態。
   if (commAlignSnapshotActive() && state.commAlignSnapshotId && sentenceId !== state.commAlignSnapshotId) {
@@ -8874,10 +8917,10 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
   if (await applyChapterCommentaryDefault(sentenceId)) return;
   if (!state.commFull || !state.commFull.paragraphs?.length) return;
 
-  if (state.commFull.master && state.commFull.master.align_mode === "chapter") {
-    alignStaticChapterCommentary(sentenceId);
-    return;
-  }
+  // Ver2.13：品級對齊（align_mode chapter，如圓測補篇、弘一十輪大旨）改為地圖未命中時的
+  // fallback——補篇已有確定性對齊地圖（品八 282 句），地圖定錨優先於品級對照；
+  // 無地圖的品級註疏（十輪）行為不變。
+  const _isChapterMode = !!(state.commFull.master && state.commFull.master.align_mode === "chapter");
 
   const targetSent = findSentenceText(sentenceId);
   if (!targetSent) return;
@@ -8930,6 +8973,12 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
         }
       }
     }
+  }
+
+  // Ver2.13：地圖未命中（或混合落點改採啟發式判定前）的品級註疏走品級對照
+  if (_isChapterMode) {
+    alignStaticChapterCommentary(sentenceId);
+    return;
   }
 
   const hit = findBestCommentaryMatch(targetSent, state.commCursorIdx);
@@ -11195,6 +11244,14 @@ function getEntryStoragePathLabel(activeVer) {
 // ---------- 渲染上方 AI 翻譯面板 ----------
 function renderAnalysisPanel(errorMsg = null) {
   syncLockHeaderBadge();
+  // Ver2.13 自癒：activeSentenceId 不在當前 bundle 經句中（切卷/背景回復殘留的外來 id）、
+  // 但 lockedSentenceId 在時，改以鎖定句渲染並同步 activeSentenceId——句列看 locked||active
+  // 顯示「譯文就緒」、面板只看 active，外來 active 會使面板原文空白誤顯「尚無譯文」。
+  if (state.bundle && state.activeSentenceId && !findSentenceText(state.activeSentenceId)
+      && state.lockedSentenceId && findSentenceText(state.lockedSentenceId)) {
+    state.activeSentenceId = state.lockedSentenceId;
+    syncSentenceHighlight();
+  }
   const sid = state.activeSentenceId;
   if (!sid || !state.bundle) {
     els.analysisPanel.innerHTML = `
