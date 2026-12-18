@@ -1021,18 +1021,7 @@ html.reader-bg-bamboo .home-view {
 }
 
 /* Ver2.18：下一句按鈕（與朗讀鈕同列同式；卷末停用） */
-.dharma-next-btn {
-  margin-left: 6px;
-  vertical-align: middle;
-  display: inline-flex;
-  align-items: center;
-  gap: 3px;
-}
 
-.dharma-next-btn:disabled {
-  opacity: 0.45;
-  cursor: not-allowed;
-}
 
 .masters-chips {
   display: flex;
@@ -1201,14 +1190,16 @@ html.reader-bg-bamboo .home-view {
   display: none;
 }
 
-/* Ver2.18 朗讀控制列：主按鈕（深棕底白字膠囊）＋下一句（描邊膠囊）＋隨讀翻譯 switch */
+/* Ver2.18 朗讀控制列：主按鈕（深棕底白字）＋下一句（描邊）＋隨讀翻譯 switch；
+   Ver2.20：按鈕改細長比例（視覺高 32px、圓角 8px；觸控區以偽元素擴至 40px 高） */
 .tts-primary-btn {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  min-height: 40px;
-  padding: 0 14px;
-  border-radius: 999px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 8px;
   background: #8c5a2b;
   border: 1px solid #8c5a2b;
   color: #fff;
@@ -1223,11 +1214,12 @@ html.reader-bg-bamboo .home-view {
 .tts-primary-btn .uico { width: 16px; height: 16px; }
 
 .tts-next-btn {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  min-height: 40px;
+  height: 32px;
   padding: 0 12px;
-  border-radius: 999px;
+  border-radius: 8px;
   background: transparent;
   border: 1.5px solid #8c5a2b;
   color: #8c5a2b;
@@ -1244,14 +1236,25 @@ html.reader-bg-bamboo .home-view {
   cursor: not-allowed;
 }
 
+/* Ver2.20：細長鈕觸控區擴至 40px 高（視覺 32px 不變） */
+.tts-primary-btn::before,
+.tts-next-btn::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -4px;
+  bottom: -4px;
+}
+
 #followTtsTransWrap {
   position: relative;
   background: transparent;
   border: none;
   padding: 0 2px;
-  gap: 6px;
+  gap: 5px;
   min-height: 40px;
-  font-size: 12.5px;
+  font-size: 13px;
 }
 
 #followTtsTransWrap input[type="checkbox"] {
@@ -1266,8 +1269,8 @@ html.reader-bg-bamboo .home-view {
 #followTtsTransWrap .switch-track {
   position: relative;
   flex-shrink: 0;
-  width: 40px;
-  height: 22px;
+  width: 30px;
+  height: 17px;
   border-radius: 999px;
   background: #b9ab8f;
   transition: background 0.15s ease;
@@ -1278,15 +1281,15 @@ html.reader-bg-bamboo .home-view {
   position: absolute;
   top: 2px;
   left: 2px;
-  width: 18px;
-  height: 18px;
+  width: 13px;
+  height: 13px;
   border-radius: 50%;
   background: #fffdf8;
   transition: transform 0.15s ease;
 }
 
 #followTtsTransWrap input:checked + .switch-track { background: #8c5a2b; }
-#followTtsTransWrap input:checked + .switch-track::after { transform: translateX(18px); }
+#followTtsTransWrap input:checked + .switch-track::after { transform: translateX(13px); }
 #followTtsTransWrap input:focus-visible + .switch-track { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* Ver2.19 修復：窄版面單列寬度預算——標題縮「白話翻譯」、隨讀標籤縮「隨讀」、按鈕 padding 收緊（字級 13px、觸控高 40px 不變）；
@@ -1299,9 +1302,9 @@ html.reader-bg-bamboo .home-view {
   .tts-primary-btn { padding: 0 9px; font-size: 13px; gap: 3px; }
   .tts-primary-btn .uico { width: 14px; height: 14px; }
   .tts-next-btn { padding: 0 8px; font-size: 13px; }
-  #followTtsTransWrap { font-size: 12.5px; gap: 5px; padding: 0; }
-  #followTtsTransWrap .switch-track { width: 34px; }
-  #followTtsTransWrap input:checked + .switch-track::after { transform: translateX(12px); }
+  #followTtsTransWrap { font-size: 13px; gap: 5px; padding: 0; }
+  #followTtsTransWrap .switch-track { width: 30px; }
+  #followTtsTransWrap input:checked + .switch-track::after { transform: translateX(13px); }
   .ai-panel-header .batch-header-btn { display: none; }
 }
 
