@@ -1,7 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.33";
-// Ver2.33：V3 止血標示（使用者 2026-12-19 裁示路線1：V3 標「舊版・修訂中」、V4 標「修訂版」、V2 標「舊版」；未全量修訂的經在版本區加修訂提示；有 v4 的句子預設顯示 v4）
+const APP_VERSION = "Ver2.34";
+// Ver2.34：華嚴 V3 修訂第 0 批（26 句誤譯級就地修訂，乙案；使用者 2026-12-19 核准）
 // Ver2.32：楞嚴 C2 段 300 句 v4_claude_1 組裝（Claude Code 接手第二段，三層門驗收過149/輕微151/不過0）
 // Ver2.28：心經 v4（v4_claude_1）16 句組裝上線（Claude Code 重譯、三層門驗收通過；前端接線認 v4_claude_，SQA T90 擴守衛）
 // Ver2.27：楞嚴經 v4（v4_gemini_1）第 2 段 450 句組裝上線（Neon 重譯、三層門驗收通過；同分定性重做 1 句）
@@ -12386,7 +12386,7 @@ function mergePreloadedAndLocalEntry(preEntry, localEntry) {
   };
 }
 
-// 版本狀態標籤（Ver2.33 V3 止血標示，使用者 2026-12-19 裁示）：
+// 版本狀態標籤（Ver2.34 V3 止血標示，使用者 2026-12-19 裁示）：
 // V4＝已按現行標準（逐句參照古註、引據三門）修訂的版本；V3＝待修舊版；V2＝更舊版本。
 function versionStatusLabel(ver) {
   if (!ver || typeof ver !== "object") return "";
@@ -12399,7 +12399,7 @@ function versionStatusLabel(ver) {
   return "";
 }
 
-// 各經譯文修訂狀態（Ver2.33）：done＝全量修訂完成（不顯示提示）；
+// 各經譯文修訂狀態（Ver2.34）：done＝全量修訂完成（不顯示提示）；
 // revising＝修訂進行中；其餘未列者＝待修訂。revising 與待修訂顯示同一提示文案。
 // 修訂順序（使用者 2026-12-19）：華嚴先，次法華、無量壽、觀無量壽（未上站）、阿彌陀、藥師、勝鬘。
 const SUTRA_REVISION_DONE = new Set(["T08n0251"]); // 心經：16 句 v4_claude_1＋3 句 v4_muse_1 全量修訂完成
