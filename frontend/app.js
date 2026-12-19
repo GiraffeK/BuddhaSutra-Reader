@@ -1,6 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.27";
+const APP_VERSION = "Ver2.28";
+// Ver2.28：心經 v4（v4_claude_1）16 句組裝上線（Claude Code 重譯、三層門驗收通過；前端接線認 v4_claude_，SQA T90 擴守衛）
 // Ver2.27：楞嚴經 v4（v4_gemini_1）第 2 段 450 句組裝上線（Neon 重譯、三層門驗收通過；同分定性重做 1 句）
 // Ver2.25：前端 v4 版本接線修復（builtinVersionRank v4→4、V4 標籤×3、isBuiltinVersion 認 v4_muse_/v4_gemini_），回訪使用者可見 v4；Neon 匯入機械門 T90/T91＋scripts/neon_import 隨附（不進站）
 // Ver2.24：「見」字讀音全量盤點修訂（顯見/八還顯見改 jiàn、見在移除 xiàn 鎖定、捉襟見肘等 xiàn 成語鎖定）＋TTS 分段標點回溯切分；Ver2.23 法義 MP3 管線與 Ver2.22 手勢解鎖不變
@@ -12302,7 +12303,7 @@ function isBuiltinVersion(ver) {
   if (prov === "muse" || prov === "seed_kb") return true;
   const vid = String(ver.version_id || "").toLowerCase();
   return vid.startsWith("v_muse_") || vid.startsWith("v2_muse_") || vid.startsWith("v3_muse_") ||
-    vid.startsWith("v4_muse_") || vid.startsWith("v4_gemini_");
+    vid.startsWith("v4_muse_") || vid.startsWith("v4_gemini_") || vid.startsWith("v4_claude_");
 }
 
 // AI V1 判定（2026-12-15 政策：捨棄 AI V1、保留 V2/V3，使用者自譯不受影響）。
@@ -12411,6 +12412,7 @@ function compactModelFamilyTag(ver) {
   const raw = String(ver?.model || ver?.provider || "").toLowerCase();
   if (!raw || raw.includes("seed_kb") || raw === "imported") return "";
   if (raw.includes("muse")) return "(muse-spark)";
+  if (raw.includes("claude")) return "(claude)";
   if (raw.includes("nemotron")) return "(nemotron)";
   if (raw.includes("gemini")) return "(gemini)";
   if (raw.includes("kimi")) return "(kimi)";
