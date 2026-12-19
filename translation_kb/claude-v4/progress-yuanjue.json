@@ -2,8 +2,8 @@
  "sutra_id": "T17n0842",
  "sutra_name": "大方廣圓覺修多羅了義經",
  "version_id": "v4_claude_1",
- "state": "not_started",
- "current_segment": null,
+ "state": "awaiting_checkpoint",
+ "current_segment": 1,
  "queue_note": "Claude 佇列：楞嚴 C10 → 金剛 → 圓覺（使用者 2026-12-19 13:45 定）",
  "segments": [
   {
@@ -14,7 +14,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "checkpoint"
   },
   {
    "segment": 2,
@@ -41,11 +41,11 @@
   "001": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/yuanjue/out-batch-001.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "段首批停點；寫檔前自驗修正 3 輪（band、literal==source、鄰句引據版本）後通過；部分引據取鄰句摘錄（牒文涵蓋本句，validator 回報 NEIGHBOR 12 處）"
   },
   "002": {
    "segment": 1,
@@ -452,5 +452,15 @@
    "retries": 0,
    "note": ""
   }
+ },
+ "last_msg_read": 11,
+ "checkpoint": {
+  "state": "CHECKPOINT",
+  "sutra": "yuanjue",
+  "segment": 1,
+  "batches": "001",
+  "done": 1,
+  "failed": [],
+  "awaiting": "Muse 段首批驗收 msg-012"
  }
 }
