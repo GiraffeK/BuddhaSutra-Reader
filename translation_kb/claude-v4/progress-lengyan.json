@@ -3,7 +3,7 @@
   "sutra_name": "楞嚴經",
   "version_id": "v4_claude_1",
   "state": "awaiting_checkpoint",
-  "current_segment": "C4",
+  "current_segment": "C5",
   "neon_completed": {
     "segments": [
       1,
@@ -80,7 +80,7 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "checkpoint",
+      "status": "passed",
       "checkpoint": {
         "state": "CHECKPOINT",
         "sutra": "lengyan",
@@ -99,7 +99,16 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "pending"
+      "status": "checkpoint",
+      "checkpoint": {
+        "state": "CHECKPOINT",
+        "sutra": "lengyan",
+        "segment": "C5",
+        "batches": "L-081-L-100",
+        "done": 20,
+        "failed": [],
+        "awaiting": "Muse 三層門驗收"
+      }
     },
     {
       "segment": "C6",
@@ -873,122 +882,182 @@
     "L-081": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-081.json",
+      "self_check": "pass",
+      "note": "段首批；草稿試跑修正 1 次（引文括號處理、呼告句字數帶）"
     },
     "L-082": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-082.json",
+      "self_check": "pass",
+      "note": "試跑字數帶修正 1 次"
     },
     "L-083": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-083.json",
+      "self_check": "pass",
+      "note": "試跑字數帶修正 1 次"
     },
     "L-084": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-084.json",
+      "self_check": "pass",
+      "note": "試跑字數帶修正 1 次"
     },
     "L-085": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-085.json",
+      "self_check": "pass",
+      "note": "試跑字數帶與核心詞修正 1 次"
     },
     "L-086": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-086.json",
+      "self_check": "pass",
+      "note": "試跑字數帶、流程詞修正 1 次"
     },
     "L-087": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-087.json",
+      "self_check": "pass",
+      "note": "試跑字數帶修正 1 次"
     },
     "L-088": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-088.json",
+      "self_check": "pass",
+      "note": "試跑核心詞與字數帶修正 1 次"
     },
     "L-089": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-089.json",
+      "self_check": "pass",
+      "note": "試跑字數帶、q3 頁碼、核心詞修正 1 次"
     },
     "L-090": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-090.json",
+      "self_check": "pass",
+      "note": "試跑字數帶與 q3 頁碼修正 1 次"
     },
     "L-091": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-091.json",
+      "self_check": "pass",
+      "note": "試跑字數帶與核心詞修正 1 次"
     },
     "L-092": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-092.json",
+      "self_check": "pass",
+      "note": "試跑字數帶、q3 頁碼與引號跨句修正 1 次"
     },
     "L-093": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-093.json",
+      "self_check": "pass",
+      "note": "試跑字數帶修正 1 次"
     },
     "L-094": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-094.json",
+      "self_check": "pass",
+      "note": "試跑字數帶與譯文欄位修正 1 次"
     },
     "L-095": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-095.json",
+      "self_check": "pass",
+      "note": "試跑 q3 頁碼與引號跨句修正 1 次"
     },
     "L-096": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-096.json",
+      "self_check": "pass",
+      "note": "試跑字數帶、譯文欄位與核心詞修正 1 次"
     },
     "L-097": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-097.json",
+      "self_check": "pass",
+      "note": "試跑字數帶修正 1 次"
     },
     "L-098": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-098.json",
+      "self_check": "pass",
+      "note": "試跑核心詞修正 1 次"
     },
     "L-099": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-099.json",
+      "self_check": "pass",
+      "note": "試跑字數帶與核心詞修正 1 次"
     },
     "L-100": {
       "segment": "C5",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-100.json",
+      "self_check": "pass",
+      "note": "首次寫檔即通過驗證"
     },
     "L-101": {
       "segment": "C6",
