@@ -37193,7 +37193,7 @@
       "sentence_id": "T19n0945_003_p0037_s010",
       "source_text": "阿難！",
       "source_hash": "sha256:f4aab294e48a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37249,6 +37249,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "阿難啊！",
+            "colloquial_translation": "阿難！",
+            "dharma_analysis": "這是呼告句，只呼阿難之名，位置在上句問空是否無因自生之後、下句責問無因說之前。憨山《通議》說：「虗空因色而顯，以空是色之體，故假鑿井以發明之。」這與這句所在的鑿井論證方向一致。這句只點呼名與承接，不預演下句。",
+            "terms": [
+              {
+                "term": "阿難",
+                "explanation": "佛弟子，是被呼喚的聽法者。本句只是呼名，銜接前一問與後一責問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37256,7 +37277,7 @@
       "sentence_id": "T19n0945_003_p0037_s011",
       "source_text": "若復此空無因自生，未鑿土前何不無礙？",
       "source_hash": "sha256:48bed9ab2eb2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37314,6 +37335,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果這虛空又是沒有原因而自己生出，那麼在還沒鑿土之前，為什麼不是沒有阻礙？",
+            "colloquial_translation": "如果這個空是沒有原因、自己就有的，那還沒挖土以前，怎麼不早就一片通暢、沒有阻礙？",
+            "dharma_analysis": "這句徵問空的來源，取第三個選項：若空無因自生，未鑿土前就該通而無礙。交光《正脈疏》說：「言未鑿無空，明因鑿有，何成無因耶？」憨山《通議》說，鑿井之空不因土出、不因鑿出、又非無因。依此義，空要等鑿後才見，便不能說是無因，經文借未鑿前的阻礙來反證無因之說不成。",
+            "terms": [
+              {
+                "term": "無因自生",
+                "explanation": "沒有原因而自己生出。與因土出、因鑿出並列，是被追究的一種說法。"
+              },
+              {
+                "term": "未鑿土前",
+                "explanation": "還沒鑿土的時候。是檢驗無因說的時間點。"
+              },
+              {
+                "term": "無礙",
+                "explanation": "沒有阻礙。與土的阻隔相對，是無因說成立時本該有的現象。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37321,7 +37372,7 @@
       "sentence_id": "T19n0945_003_p0037_s012",
       "source_text": "唯見大地逈無通達。",
       "source_hash": "sha256:6e438fb68820",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37378,6 +37429,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "只看見大地遼遠，沒有通達之處。",
+            "colloquial_translation": "看到的只有大地，一眼望去，沒有哪裡是通開的。",
+            "dharma_analysis": "未鑿之前所見的實況被指出：只見大地，沒有通達之處。交光《正脈疏》說：「逈，遠貌，謂極目而視也。」憨山《通議》說：「虗空融貫大地，但見色礙而不見空，因鑿井出空，則知虗空為處不徧矣！」依此義，未鑿時只見土的阻礙而不見空，所以空不是無因而自有。",
+            "terms": [
+              {
+                "term": "大地",
+                "explanation": "土地。是鑿井之處所見的實物，與虛空相對。"
+              },
+              {
+                "term": "逈",
+                "explanation": "遠貌，指極目而視。交光說明此字的意思。"
+              },
+              {
+                "term": "無通達",
+                "explanation": "沒有通達的地方。與有空可通相對，是未鑿前所見。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37385,7 +37466,7 @@
       "sentence_id": "T19n0945_003_p0037_s013",
       "source_text": "若因土出，則土出時應見空入。",
       "source_hash": "sha256:e670384de776",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37442,6 +37523,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果是因為土出來，那麼土出來的時候，應該看見空進來。",
+            "colloquial_translation": "假如空是靠土移出才有的，那土被取走的時候，就該看到空跟著進來。",
+            "dharma_analysis": "因土出空是第一個被破的計執，經文先立其推論：土出之時，應當見空入。交光《正脈疏》說：「意謂既言空因土出而後有，須土先出而空後入，如開池引水者可也。」憨山《通議》說，鑿井之空不因土出、不因鑿出、又非無因。依此義，空若真因土出而生，土出之時就該見空入，經文先把這一邊的推論擺出來。",
+            "terms": [
+              {
+                "term": "因土出",
+                "explanation": "因為土出來。是計執空之來源的一種說法。"
+              },
+              {
+                "term": "土出時",
+                "explanation": "土出來的時候。是檢驗空是否因土而來的時間點。"
+              },
+              {
+                "term": "見空入",
+                "explanation": "看見空進來。若空因土出，本該有的現象。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37449,7 +37560,7 @@
       "sentence_id": "T19n0945_003_p0037_s014",
       "source_text": "若土先出無空入者，云何虛空因土而出？",
       "source_hash": "sha256:08c4ebdc1bc3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37505,6 +37616,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果土先出來而沒有空進來，怎麼說虛空是因為土而出來的？",
+            "colloquial_translation": "要是土先出去了，卻沒有看到空進來，那怎麼還能說空是因土才出現的？",
+            "dharma_analysis": "這句承上推論：土先出卻沒有空入，就不能說虛空因土而出。交光《正脈疏》說：「然土出可見，空入何相？」依此義，土出可以看見，空入卻沒有任何相狀可指，因土而出的說法便沒有著落。",
+            "terms": [
+              {
+                "term": "土先出",
+                "explanation": "土先出來。是空因土出之說所要求的次第。"
+              },
+              {
+                "term": "無空入",
+                "explanation": "沒有空進來。與見空入相對，是現見的情形。"
+              },
+              {
+                "term": "虛空因土而出",
+                "explanation": "虛空由土而出。是被追問的說法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37512,7 +37652,7 @@
       "sentence_id": "T19n0945_003_p0037_s015",
       "source_text": "若無出入，則應空、土元無異因；",
       "source_hash": "sha256:4be19af2e37f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37568,6 +37708,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果沒有出入，那就應該空和土原本沒有不同的因；",
+            "colloquial_translation": "假如說空沒有出也沒有入，那空和土本來就該是同一個因生出來的；",
+            "dharma_analysis": "空無出入的假設被反過來推演：若說空沒有出入，空與土便沒有不同的來由。交光《正脈疏》說：「意謂既言空無出入，則土未出時，應即有空，而空土一體不分，故曰則應空土元無異因也。」依此義，空既無出入，土未出時空就已在，空與土渾成一體，所以經文說兩者原無不同的因。",
+            "terms": [
+              {
+                "term": "無出入",
+                "explanation": "沒有出也沒有入。是對空的一種主張。"
+              },
+              {
+                "term": "空土元無異因",
+                "explanation": "空與土原本沒有不同的因。是無出入說推出的結果。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37575,7 +37740,7 @@
       "sentence_id": "T19n0945_003_p0037_s016",
       "source_text": "無異則同，則土出時空何不出？",
       "source_hash": "sha256:5cb4025d754a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37632,6 +37797,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "沒有不同就是相同，那麼土出來的時候，空為什麼不出來？",
+            "colloquial_translation": "要是沒有分別就等於是同一個，那土出去的時候，空怎麼沒有跟著出去？",
+            "dharma_analysis": "這句順承上句，指出空與土若無異因便是同一，土出時空也該一起出。交光《正脈疏》說：「一體遂成同出之謬，故難曰無異云云。」依此義，空土一體則土出時空必同出，現見空並不隨土出去，這個「同」便成了謬誤。",
+            "terms": [
+              {
+                "term": "無異則同",
+                "explanation": "沒有不同就是相同。是由空土無異因推出的結論。"
+              },
+              {
+                "term": "土出時空何不出",
+                "explanation": "土出來時空為什麼不出來。是以現見事實反問同出之說。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37639,7 +37829,7 @@
       "sentence_id": "T19n0945_003_p0037_s017",
       "source_text": "若因鑿出，則鑿出空，應非出土；",
       "source_hash": "sha256:674c19eb2282",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37696,6 +37886,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果是因為鑿而出，那麼鑿出的是空，應該不是出土；",
+            "colloquial_translation": "假如空是靠鑿才出來的，那鑿出來的是空才對，不該是挖出土；",
+            "dharma_analysis": "空因鑿出是第二個被破的計執：若空只因鑿出，鑿出的便應是空、不是土。交光《正脈疏》說：「意謂既言空獨因鑿，不因出土，即應惟以鑿空，何必鑿土？」憨山《通議》說，鑿井之空不因土出、不因鑿出、又非無因。依此義，空若單由鑿出，鑿便只在出空而不在出土，與眼前鑿井必出土的事實不合。",
+            "terms": [
+              {
+                "term": "因鑿出",
+                "explanation": "因為鑿而出。是計執空之來源的另一種說法。"
+              },
+              {
+                "term": "鑿出空",
+                "explanation": "鑿出來的是空。是因鑿出說推出的結果。"
+              },
+              {
+                "term": "應非出土",
+                "explanation": "應該不是出土。與現見鑿必出土相違。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37703,7 +37923,7 @@
       "sentence_id": "T19n0945_003_p0037_s018",
       "source_text": "不因鑿出，鑿自出土，云何見空？",
       "source_hash": "sha256:7b0707e61bfa",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37759,6 +37979,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果不是因鑿而出，鑿只出土，怎麼看得見空？",
+            "colloquial_translation": "要是空不是靠鑿出來的，那鑿只是把土挖出來，怎麼還會看到空？",
+            "dharma_analysis": "這句取因鑿出的另一邊：不因鑿出，鑿只出土，怎麼又見空。交光《正脈疏》說：「意謂若言空非因鑿，與鑿無干，鑿應惟出於土，應不見空，今何隨鑿隨見虗空？」依此義，說空與鑿無干，就解釋不了隨鑿隨見空的事實；因鑿與不因鑿，兩邊都落空。",
+            "terms": [
+              {
+                "term": "不因鑿出",
+                "explanation": "不是因為鑿而出。是因鑿出說的反面。"
+              },
+              {
+                "term": "鑿自出土",
+                "explanation": "鑿只出土。是不因鑿出時鑿的作用。"
+              },
+              {
+                "term": "云何見空",
+                "explanation": "怎麼看見空。是以現見事實反問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37766,7 +38015,7 @@
       "sentence_id": "T19n0945_003_p0037_s019",
       "source_text": "汝更審諦、諦審、諦觀，鑿從人手隨方運轉，土因地移，如是虛空因何所出？",
       "source_hash": "sha256:9e1876b92cc1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37823,6 +38072,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "你再仔細審察、審察、觀察：鑿是從人的手隨著方位運轉，土因為地而移動，這樣虛空是因為什麼而出來的？",
+            "colloquial_translation": "你再好好想、仔細看：鑿子是人手拿著往各處挖，土是從地裡被移開，那這虛空到底是從什麼出來的？",
+            "dharma_analysis": "鑿井的過程被要求再三詳察：鑿由人手隨方運轉，土從地中移出，虛空從何而出。交光《正脈疏》說：「疊言審諦，令極詳察也。」又說：「隨方運轉，選地施功也。」又說：「土因地移者，土從地中移出也。」依此義，手、鑿、土、地都歷歷可見，其中沒有一處可指為空的出處。",
+            "terms": [
+              {
+                "term": "審諦",
+                "explanation": "詳細審察。經文連說審諦、諦審、諦觀，要阿難極詳察。"
+              },
+              {
+                "term": "諦審",
+                "explanation": "仔細審察。與審諦相疊，加重詳察的語氣。"
+              },
+              {
+                "term": "諦觀",
+                "explanation": "仔細觀看。三詞相疊，令其極詳察。"
+              },
+              {
+                "term": "隨方運轉",
+                "explanation": "隨著方位轉動施工。交光說是選地施功。"
+              },
+              {
+                "term": "土因地移",
+                "explanation": "土從地中移出。是鑿井時土的來處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37830,7 +38116,7 @@
       "sentence_id": "T19n0945_003_p0037_s020",
       "source_text": "鑿、空虛實不相為用，非和非合，不應虛空無從自出。",
       "source_hash": "sha256:eae7d4cdd98a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37887,6 +38173,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "鑿與空一實一虛，不能互相為用，不是和也不是合，不應當說虛空沒有來處而自己出來。",
+            "colloquial_translation": "鑿是實的、空是虛的，兩者的作用互不相干，既不是和，也不是合，所以不能說虛空是沒有來處、自己冒出來的。",
+            "dharma_analysis": "這句收結鑿井的推破：鑿與空一實一虛，作用互不相及，非和非合，所以空也不能無來處而自出。交光《正脈疏》說：「意言鑿須鑿實，空乃是虗。」又說：「前風空言其性乖，此鑿空謂其用皆背，不成和合相生之義矣。」依此義，前面風與空是體性乖隔，這裡鑿與空是作用相背，兩處都不成和合相生。",
+            "terms": [
+              {
+                "term": "虛實",
+                "explanation": "一虛一實。鑿須鑿實，空是虛，兩者性質不同。"
+              },
+              {
+                "term": "不相為用",
+                "explanation": "不能互相為用。交光說鑿與空是作用相背。"
+              },
+              {
+                "term": "非和非合",
+                "explanation": "不是和也不是合。與和合相生相對，是對兩者關係的否定。"
+              },
+              {
+                "term": "無從自出",
+                "explanation": "沒有來處而自己出來。與有所從出相對，是經文所否定的。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37894,7 +38213,7 @@
       "sentence_id": "T19n0945_003_p0037_s021",
       "source_text": "若此虛空性圓周遍本不動搖，當知現前地、水、火、風均名五大，性真圓融，皆如來藏，本無生滅。",
       "source_hash": "sha256:425b4bdec4e6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37959,6 +38278,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果這虛空的性圓滿周遍，本來不動搖，應當知道眼前的地、水、火、風，連同虛空，都稱為五大，性真實圓融，都是如來藏，本來沒有生滅。",
+            "colloquial_translation": "如果這虛空的性本來就圓滿周遍、不會動搖，那就該明白：眼前的地、水、火、風，連同虛空，合起來稱為五大，它們的性都是真實而圓融的，全是如來藏，本來就沒有生滅可言。",
+            "dharma_analysis": "空性的圓滿周遍結到五大同是如來藏：空性圓周遍、本不動搖，地水火風均名五大，性真圓融，皆如來藏，本無生滅。憨山《通議》說：「若了此虗空性圓周徧，則知現前地、水、火、風均名五大，性真圓融本如來藏，循業發現矣！」交光《正脈疏》說：「今言空性圓滿，色不為礙，故曰圓周徧矣。」依此義，空性不被色礙才說圓周徧，五大都收歸如來藏而本無生滅。",
+            "terms": [
+              {
+                "term": "圓周遍",
+                "explanation": "圓滿周遍。交光說空性圓滿、色不為礙，才稱圓周遍；與尋常說空周遍而被色礙不同。"
+              },
+              {
+                "term": "不動搖",
+                "explanation": "不動搖。是空性常住的一面，與有生滅相對。"
+              },
+              {
+                "term": "地水火風",
+                "explanation": "四大種的總稱：地性堅硬、水性潤下、火性炎上、風性動搖，是色法所依的四種性。本句說這四者與虛空合稱五大，性真圓融，都是如來藏，本來沒有生滅，不是離開藏性而別有自體。"
+              },
+              {
+                "term": "五大",
+                "explanation": "地、水、火、風、空合稱的五大。經文說均名五大。"
+              },
+              {
+                "term": "性真圓融",
+                "explanation": "性是真實而圓融的。是對五大之性的斷語。"
+              },
+              {
+                "term": "如來藏",
+                "explanation": "本具一切法的藏性。五大都以它為本。"
+              },
+              {
+                "term": "無生滅",
+                "explanation": "沒有生起與滅去。與有生有滅的相對，是五大藏性的一面。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37966,7 +38331,7 @@
       "sentence_id": "T19n0945_003_p0037_s022",
       "source_text": "阿難！",
       "source_hash": "sha256:f4aab294e48a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38023,6 +38388,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "阿難啊！",
+            "colloquial_translation": "阿難！",
+            "dharma_analysis": "這是呼告句，只呼阿難之名，位置在空大總結為五大之後、轉問阿難心迷之前。交光《正脈疏》說：「以上結定空大，向下方是合四成五之意。」這與這句呼名後轉入下一段的方向一致，這句不預演下句內容。",
+            "terms": [
+              {
+                "term": "阿難",
+                "explanation": "佛弟子，是被呼喚的聽法者。本句只是呼名，銜接前一段結論與後一段責問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38030,7 +38416,7 @@
       "sentence_id": "T19n0945_003_p0037_s023",
       "source_text": "汝心昏迷，不悟四大元如來藏，當觀虛空為出為入？",
       "source_hash": "sha256:a8963176c760",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38087,6 +38473,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "你的心昏沉迷惑，不能悟得四大本來就是如來藏，應當觀察虛空是出還是入？",
+            "colloquial_translation": "你的心昏昏沉沉、迷迷糊糊，沒有悟到四大本來就是如來藏，那就來看看，虛空是出來的還是進去的？",
+            "dharma_analysis": "心昏迷的阿難因而不悟四大本是如來藏，經文教他回頭觀察虛空是出還是入。交光《正脈疏》說：「由昏故迷，相因而致。」又說：「然既暗惑於邪，必背馳於正，故即不悟四大元如來藏，非和非合，亦非不和合也。」依此義，昏與迷互為因果，迷於邪便不悟四大元是如來藏；下面要他觀虛空，是借空大回頭看四大。",
+            "terms": [
+              {
+                "term": "昏迷",
+                "explanation": "心昏昧而迷惑。交光說由昏故迷，相因而致。"
+              },
+              {
+                "term": "四大元如來藏",
+                "explanation": "四大本來就是如來藏。是阿難所不悟的。"
+              },
+              {
+                "term": "為出為入",
+                "explanation": "是出還是入。是要阿難觀察虛空的一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38094,7 +38509,7 @@
       "sentence_id": "T19n0945_003_p0037_s024",
       "source_text": "為非出入？",
       "source_hash": "sha256:c3ec9f109518",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38151,6 +38566,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "還是說，不是出也不是入？",
+            "colloquial_translation": "還是說，既不出也不入？",
+            "dharma_analysis": "非出入的另一邊被補問：虛空是為出入，還是非出入。交光《正脈疏》說：「下却教其觀空大，以審其有出有入乎，及無出入乎。」這句只點出有出入與無出入兩邊並問，不預演下句。",
+            "terms": [
+              {
+                "term": "為非出入",
+                "explanation": "還是非出入。與上句為出為入並問，是另一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38158,7 +38594,7 @@
       "sentence_id": "T19n0945_003_p0037_s025",
       "source_text": "汝全不知如來藏中性覺真空、性空真覺，清淨本然周遍法界，隨眾生心應所知量。",
       "source_hash": "sha256:04f1e47f7f11",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38223,6 +38659,51 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "你完全不知道，如來藏中性覺是真空、性空是真覺，清淨本然，周遍法界，隨著眾生的心，應合所能知的量。",
+            "colloquial_translation": "你完全不明白，在如來藏裡，覺性就是真空、空性就是真覺，清淨、本來如此，遍滿法界，順著眾生的心，應著他們所能知的分量。",
+            "dharma_analysis": "性覺真空的義理被指出為阿難所不知：性覺真空、性空真覺，清淨本然周遍法界，隨眾生心應所知量。交光《正脈疏》說：「今將前指性之空換為覺字，即改寂為照，義無傷也。」又說：「則此中空字，乃是虗空之空字。」依此義，這裡的覺字是把前面所指性的空改成照，真空的空字則指虛空。",
+            "terms": [
+              {
+                "term": "如來藏",
+                "explanation": "隱含一切法的本性之藏。是性覺真空所在之處。"
+              },
+              {
+                "term": "性覺真空",
+                "explanation": "性覺即真空。交光說覺字是把前面指性的空改為照。"
+              },
+              {
+                "term": "性空真覺",
+                "explanation": "性空即真覺。與性覺真空上下交換，是同一義的另一說法。"
+              },
+              {
+                "term": "清淨本然",
+                "explanation": "離過而本來如此。與新成不同，是本來具足。"
+              },
+              {
+                "term": "周遍法界",
+                "explanation": "周遍滿於法界。與局於一處不同。"
+              },
+              {
+                "term": "隨眾生心",
+                "explanation": "隨著眾生的心。與固定不變不同。"
+              },
+              {
+                "term": "應所知量",
+                "explanation": "應合所能知的量。與無量可應不同，是隨心而現的分際。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38230,7 +38711,7 @@
       "sentence_id": "T19n0945_003_p0038_s001",
       "source_text": "「阿難！",
       "source_hash": "sha256:38216f041121",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38287,6 +38768,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "「阿難啊！",
+            "colloquial_translation": "「阿難！",
+            "dharma_analysis": "這是呼告句，只呼阿難之名，位置在說完性覺真空之後、轉入以井為喻之前。憨山《通議》說：「虗空因色而顯，以空是色之體，故假鑿井以發明之。」這與下面借井喻空的方向一致，這句只點呼名與承接，不預演下句內容。",
+            "terms": [
+              {
+                "term": "阿難",
+                "explanation": "佛弟子，是被呼喚的聽法者。本句只是呼名，銜接前一段與以井為喻的一段。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38294,7 +38796,7 @@
       "sentence_id": "T19n0945_003_p0038_s002",
       "source_text": "如一井空、空生一井，十方虛空亦復如是，圓滿十方，寧有方所？",
       "source_hash": "sha256:9d67e4dcf1e1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38350,6 +38852,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如同一口井的空，是空生出一口井；十方虛空也是這樣，圓滿十方，哪有一定的方所？",
+            "colloquial_translation": "就像一口井裡的空，其實是空生出這一口井；十方的虛空也是這樣，圓滿遍滿十方，哪裡有固定的處所？",
+            "dharma_analysis": "一井空的譬喻用來說空：好比一口井的空，是空生出這一口井；十方虛空也是這樣，圓滿十方，哪有一定的方所。憨山《通議》說：「虗空因色而顯，以空是色之體，故假鑿井以發明之。」又說：「故曰喻如虗空徧至一切色非色處。」依此義，借井來發明空，空遍至色與非色處，所以不能指定某一方所。",
+            "terms": [
+              {
+                "term": "一井空",
+                "explanation": "一口井的空。是借來發明空的例子。"
+              },
+              {
+                "term": "空生一井",
+                "explanation": "空生出一口井。與只有一口井的空相對，是以空為主說井。"
+              },
+              {
+                "term": "十方虛空",
+                "explanation": "十個方向的虛空。與一井之空相對，是同一個空的全貌。"
+              },
+              {
+                "term": "圓滿十方",
+                "explanation": "圓滿於十個方向。與局於一處相對，是空的周遍。"
+              },
+              {
+                "term": "方所",
+                "explanation": "固定的處所方位。與無處所相對，是被反問的。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38357,7 +38896,7 @@
       "sentence_id": "T19n0945_003_p0038_s003",
       "source_text": "循業發現，世間無知，惑為因緣及自然性；",
       "source_hash": "sha256:c761912a4e31",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38415,6 +38954,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "隨著業顯現，世間人不知道，迷惑地認為是因緣和自然性；",
+            "colloquial_translation": "順著業顯現出來，世間人不明白，就迷惑成因緣或自然的性；",
+            "dharma_analysis": "這句收結空大的說明：循業發現，世間無知，迷惑地認為是因緣及自然性。憨山《通議》說：「若了循業發現，則性真周徧之義顯矣！」交光《正脈疏》則說，淺智眾生執生起的近因而惑為因緣性，無智眾生執難改的現量（現前所見）而惑為自然性。依此義，憨山從了知循業發現說性真周遍，交光從所生的兩種迷惑說，兩家各取一面。",
+            "terms": [
+              {
+                "term": "循業發現",
+                "explanation": "隨著業力而顯現。憨山說了知此義，性真周遍之義便顯；交光說它使人不得自在。"
+              },
+              {
+                "term": "世間無知",
+                "explanation": "世間人不知道。與知此義的人不同，是被迷惑的一邊。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "依緣和合而生。交光說淺智眾生執生起的近因而惑為因緣性。"
+              },
+              {
+                "term": "自然性",
+                "explanation": "指把事物看作本來就如此、無可改變的執著。交光說，執難改的現前所見，容易生起這種執著。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38422,7 +38995,7 @@
       "sentence_id": "T19n0945_003_p0038_s004",
       "source_text": "皆是識心分別計度，但有言說，都無實義！",
       "source_hash": "sha256:7f76d2241830",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38480,6 +39053,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "都是識心分別計度，只有言說，全無實義！",
+            "colloquial_translation": "全是識心在分別、推度，只有說法，一點實在的義理也沒有！",
+            "dharma_analysis": "這句總斷前面兩種迷惑：都是識心分別計度，只有言說，全無實義。依經文直述，這裡的分別指識心妄生區別而推度，不是辨別事物。交光《正脈疏》說：「是皆為一循業之所惑耳。」憨山《通議》說：「此計四大和合發明者妄矣！」依此義，兩種迷惑同被判為所惑、為妄；只有言說、全無實義，則依經文直述。",
+            "terms": [
+              {
+                "term": "識心",
+                "explanation": "能分別的心識。與真性不同，是計度的主體。"
+              },
+              {
+                "term": "分別計度",
+                "explanation": "以識心妄生區別而推度。此處指妄生區別的分別心；與如實知見不同。"
+              },
+              {
+                "term": "言說",
+                "explanation": "只有說法。與實義相對，是計度的結果。"
+              },
+              {
+                "term": "實義",
+                "explanation": "真實的義理。與言說相對，是經文判所惑之說所沒有的。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38487,7 +39094,7 @@
       "sentence_id": "T19n0945_003_p0039_s001",
       "source_text": "「阿難！",
       "source_hash": "sha256:38216f041121",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38543,6 +39150,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "「阿難啊！",
+            "colloquial_translation": "「阿難！",
+            "dharma_analysis": "這是呼告句，只呼阿難之名，位置在空大說完之後、轉入下一段之前。依經文直述，這句只點呼名與次第，不寫任何義理，也不預演下句的內容。",
+            "terms": [
+              {
+                "term": "阿難",
+                "explanation": "佛弟子，是被呼喚的聽法者。本句只是呼名，銜接空大一段與下一段。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38550,7 +39176,7 @@
       "sentence_id": "T19n0945_003_p0039_s002",
       "source_text": "見覺無知，因色空有。",
       "source_hash": "sha256:f41049a47a4e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38607,6 +39233,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "見覺沒有知，因色與空才有。",
+            "colloquial_translation": "見覺沒有所知，是因為色和空才有的。",
+            "dharma_analysis": "見大（見性之大）一段在此開出，先說見覺無知。交光《正脈疏》說：「見覺者，猶言見性也。」又說：「無知者，離塵無別所知。」憨山《通議》則說，這見本無對待，迷而成妄見，對色空的妄境才形成了別，本來並無所知。依此義，兩家對「無知」各有角度：交光就離塵沒有別的所知說，憨山就本無所知、因境才形了別說。",
+            "terms": [
+              {
+                "term": "見覺",
+                "explanation": "交光說猶言見性，即能見的覺性。是本句所說的主體。"
+              },
+              {
+                "term": "無知",
+                "explanation": "交光說離塵沒有別的所知；憨山說本無所知，因對妄境才形了別。"
+              },
+              {
+                "term": "因色空有",
+                "explanation": "因色與空才有。交光說是解釋上一句，雙離明暗便沒有見的自相。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38614,7 +39270,7 @@
       "sentence_id": "T19n0945_003_p0039_s003",
       "source_text": "如汝今者在祇陀林，朝明、夕昏，設居中宵，白月則光、黑月便暗；",
       "source_hash": "sha256:781726020e15",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38672,6 +39328,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如你現在在祇陀林，早晨明亮、傍晚昏暗，假設在半夜，白月就有光、黑月就暗；",
+            "colloquial_translation": "像你現在身在祇陀林，早上亮、傍晚暗，要是在半夜，月光明的時候有光，沒有月亮時就暗；",
+            "dharma_analysis": "朝明、夕昏的明暗就取自眼前：現在在祇陀林，早晨明、傍晚昏，若在半夜，白月就有光，黑月便暗。交光《正脈疏》說：「朝明夕昏，晝之明暗也。」又說：「白月黑月，夜之明暗也。」依此義，經文由晝到夜歷舉目前所現的明暗。",
+            "terms": [
+              {
+                "term": "朝明夕昏",
+                "explanation": "早晨明、傍晚昏。交光說是白天的明暗。"
+              },
+              {
+                "term": "白月則光黑月便暗",
+                "explanation": "白月有光、黑月就暗。交光說是夜裡的明暗。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38679,7 +39360,7 @@
       "sentence_id": "T19n0945_003_p0039_s004",
       "source_text": "則明暗等因見分析。",
       "source_hash": "sha256:79196d38d200",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38737,6 +39418,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "那麼明、暗等都因見而分析。",
+            "colloquial_translation": "那麼這些明、暗，都是因為有見才分得出來。",
+            "dharma_analysis": "這句承上歷舉的明暗：明暗等因見分析。交光《正脈疏》說：「等，即等於空耳。」又說：「因見分析者，因此塵而見得分析也。」又說：「方表見托塵立，不可言塵因見分析。」依此義，經文是說因為有塵，見才得以分析明暗，並不是塵靠見才成立。",
+            "terms": [
+              {
+                "term": "明暗",
+                "explanation": "明與暗。是上句所舉的晝夜現象。"
+              },
+              {
+                "term": "等",
+                "explanation": "交光說等於空。與只指明暗相對，是連空一併包括。"
+              },
+              {
+                "term": "因見分析",
+                "explanation": "因見而得分析。交光說是因塵而見得分析，並不是塵因見成立。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38744,7 +39454,7 @@
       "sentence_id": "T19n0945_003_p0039_s005",
       "source_text": "此見為復與明、暗相并太虛空為同一體？",
       "source_hash": "sha256:7f9756afcb73",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38802,6 +39512,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "這個見是與明、暗以及太虛空同為一體嗎？",
+            "colloquial_translation": "這個見，和明、暗加上太虛空，是同一個東西嗎？",
+            "dharma_analysis": "這句以同異審問見：此見與明、暗及太虛空是同一體嗎。交光引擕李的說法，這一問共有四句：一同，二異，三或同或異，四非同非異，這句屬問同的一句。憨山《通議》說，見本無所知，對色空妄境才形了別，所以用明、暗、虛空的一與異來破。依此義，這句是以一體開始審問。",
+            "terms": [
+              {
+                "term": "此見",
+                "explanation": "這個見。是被審問同異的對象。"
+              },
+              {
+                "term": "明暗",
+                "explanation": "明與暗。是與見相對審問的塵相。"
+              },
+              {
+                "term": "太虛空",
+                "explanation": "太虛的空。與明暗並列，是與見相對審問的另一項。"
+              },
+              {
+                "term": "同一體",
+                "explanation": "同為一個體。是這一問所問的一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38809,7 +39553,7 @@
       "sentence_id": "T19n0945_003_p0039_s006",
       "source_text": "為非一體？",
       "source_hash": "sha256:392d749e5d27",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38866,6 +39610,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "還是不是一體？",
+            "colloquial_translation": "還是說，它不是一體？",
+            "dharma_analysis": "非一體的另一邊被問：此見是不是與明、暗、太虛空不是一體。憨山《通議》說：「若異，則離於虗空、明、暗之外，別求此見形相而不可得。」依此義，這一邊的意思是見離開虛空、明、暗而別有，這句只問，不預演下句。",
+            "terms": [
+              {
+                "term": "為非一體",
+                "explanation": "還是不是一體。與上句同一體並問，是另一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38873,7 +39638,7 @@
       "sentence_id": "T19n0945_003_p0039_s007",
       "source_text": "或同非同？",
       "source_hash": "sha256:888b0b9c6474",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38930,6 +39695,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "或者同，或者不同？",
+            "colloquial_translation": "或者相同，或者不同？",
+            "dharma_analysis": "或同、或非同的追問加在同異之後：此見是或同、或非同。交光引擕李的說法，這一問共分四句；依此義，這句是同異兩問之後再問的一層，只問，不預演下句。",
+            "terms": [
+              {
+                "term": "或同非同",
+                "explanation": "或者同、或者不同。是對同的一邊再加一層追問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38937,7 +39723,7 @@
       "sentence_id": "T19n0945_003_p0039_s008",
       "source_text": "或異非異？",
       "source_hash": "sha256:d1bdba450a27",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38995,6 +39781,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "或者異，或者不異？",
+            "colloquial_translation": "或者相異，或者不相異？",
+            "dharma_analysis": "或異、或非異的追問加在異邊之後：此見是或異、或非異。交光說：「牒中開色對空，破中開色攝空。」這與這句仍屬設問而尚未入破的位置方向一致，這句只問，不預演下句。",
+            "terms": [
+              {
+                "term": "或異非異",
+                "explanation": "或者異、或者不異。是對異的一邊再加一層追問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39002,7 +39809,7 @@
       "sentence_id": "T19n0945_003_p0039_s009",
       "source_text": "阿難！",
       "source_hash": "sha256:f4aab294e48a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39059,6 +39866,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "阿難啊！",
+            "colloquial_translation": "阿難！",
+            "dharma_analysis": "這是呼告句，只呼阿難之名，位置在四問設問之後、開始破斥之前。交光說：「牒中開色對空，破中開色攝空。」這與這句承前啟下的位置方向一致，這句只點呼名與轉折，不預演下句。",
+            "terms": [
+              {
+                "term": "阿難",
+                "explanation": "佛弟子，是被呼喚的聽法者。本句是四問之後的呼名，標示轉入破斥。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39066,7 +39894,7 @@
       "sentence_id": "T19n0945_003_p0039_s010",
       "source_text": "此見若復與明與暗及與虛空元一體者，則明與暗二體相亡，暗時無明，明時非暗。",
       "source_hash": "sha256:e25ec4aaa820",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39123,6 +39951,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "這個見若又與明、與暗以及與虛空原來是一體，那麼明與暗兩體便互相消亡，暗時沒有明，明時不是暗。",
+            "colloquial_translation": "這個見要是原本就和明、和暗、和虛空是同一個體，那明和暗兩個體就會互相消失：暗的時候沒有明，明的時候就不是暗。",
+            "dharma_analysis": "同一體的說法先被破：若此見與明、暗、虛空原是一體，明與暗兩體便互相消亡，暗時沒有明，明時不是暗。交光《正脈疏》說：「此是先將外塵互相凌奪之相標定也。」憨山《通議》說：「若一，則既一於明而不到暗，必一於暗而不到明，兩不相到則不能雙見明、暗矣！」依此義，交光重在外塵明暗互相凌奪，憨山重在見一於明便不到暗，兩說各取一面。",
+            "terms": [
+              {
+                "term": "此見",
+                "explanation": "這個見。是被審問同異的對象。"
+              },
+              {
+                "term": "元一體",
+                "explanation": "原本是一體。是被破的一邊。"
+              },
+              {
+                "term": "二體相亡",
+                "explanation": "明與暗兩體互相消亡。是一體之說推出的結果。"
+              },
+              {
+                "term": "暗時無明",
+                "explanation": "暗的時候沒有明。是二體相亡的一面。"
+              },
+              {
+                "term": "明時非暗",
+                "explanation": "明的時候不是暗。是二體相亡的另一面。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39130,7 +39996,7 @@
       "sentence_id": "T19n0945_003_p0039_s011",
       "source_text": "若與暗一，明則見亡；",
       "source_hash": "sha256:5e4cf7352f61",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39188,6 +40054,32 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果與暗是一，明來時見就亡了；",
+            "colloquial_translation": "要是見和暗是同一個，那明一來，見也跟著消失了；",
+            "dharma_analysis": "與暗為一的一體說先被逐項破：若見與暗是一，明來時見就隨暗亡了。交光《正脈疏》說：「言既與暗一體，則明時暗亡，見安得而不亡哉？」憨山《通議》說：「若一，則既一於明而不到暗，必一於暗而不到明，兩不相到則不能雙見明、暗矣！」依此義，交光從見隨暗亡說，憨山從一於暗便到不了明說，都是指出一體之說的過失。",
+            "terms": [
+              {
+                "term": "與暗一",
+                "explanation": "與暗是一個。是一體之說所設的一邊。"
+              },
+              {
+                "term": "明則見亡",
+                "explanation": "明來時見就亡了。是與暗一體推出的結果。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39195,7 +40087,7 @@
       "sentence_id": "T19n0945_003_p0039_s012",
       "source_text": "必一於明，暗時當滅，滅則云何見明見暗？",
       "source_hash": "sha256:a1b16affe5dd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39252,6 +40144,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "必定與明為一，暗的時候就該滅，滅了又怎麼能見明、見暗？",
+            "colloquial_translation": "要是見一定跟明是同一個，那暗來的時候它就該滅掉，滅掉了，還怎麼看見明、看見暗？",
+            "dharma_analysis": "與明為一的另一邊被取來破：必定與明為一，暗時見就該滅，滅了怎麼還能見明見暗。交光《正脈疏》說：「於明亦然。」又說：「隨明亦然，其謬當自顯矣。」憨山《通議》說：「若一，則既一於明而不到暗，必一於暗而不到明，兩不相到則不能雙見明、暗矣！」依此義，與明為一，暗來時明滅，見便隨明而滅，過失與上句相同。",
+            "terms": [
+              {
+                "term": "必一於明",
+                "explanation": "一定與明是一個。是一體之說所設的另一邊。"
+              },
+              {
+                "term": "暗時當滅",
+                "explanation": "暗的時候就該滅。是與明一體推出的結果。"
+              },
+              {
+                "term": "見明見暗",
+                "explanation": "見明與見暗。是見滅之後所要問的。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39259,7 +40181,7 @@
       "sentence_id": "T19n0945_003_p0039_s013",
       "source_text": "若暗明殊，見無生滅，一云何成？",
       "source_hash": "sha256:62aa12fe01b6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39317,6 +40239,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果暗與明不同，見沒有生滅，怎麼成為一？",
+            "colloquial_translation": "假如暗和明是兩回事，見卻沒有生也沒有滅，那怎麼能說它們是一體？",
+            "dharma_analysis": "明暗各自不同的一面被轉問：明暗各自不同，見卻沒有生滅，怎麼還能說是一體。交光《正脈疏》說，明暗儘管各異，見的體卻恆常存在，顯出見不是與明暗一體。依此義，明暗更替而見體不隨之生滅，所以見與明暗不能是一。",
+            "terms": [
+              {
+                "term": "暗明殊",
+                "explanation": "暗與明不同。是明暗各自相異的一面。"
+              },
+              {
+                "term": "見無生滅",
+                "explanation": "見沒有生也沒有滅。與明暗的更替相對，是見體恆在的一面。"
+              },
+              {
+                "term": "一云何成",
+                "explanation": "一體怎麼成立。是對同一體之說的反問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39324,7 +40275,7 @@
       "sentence_id": "T19n0945_003_p0039_s014",
       "source_text": "若此見精與暗與明非一體者，汝離明暗及與虛空，分析見元作何形相？",
       "source_hash": "sha256:1855de2b4ff0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39381,6 +40332,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果這見精與暗與明不是一體，你離開明、暗以及虛空，分析見的本元，是什麼形相？",
+            "colloquial_translation": "要是這個見精和暗、和明不是同一體，那你把明、暗和虛空都離開，去分析見的本源，它會是什麼樣子？",
+            "dharma_analysis": "見精與明暗非一體的另一邊被轉問：若此見精與明暗非一體，離開明、暗與虛空，見的本元是什麼形相。憨山《通議》說：「若異，則離於虗空、明、暗之外，別求此見形相而不可得。」依此義，說見另成一體，就得在虛空、明、暗之外另指出見的形相。",
+            "terms": [
+              {
+                "term": "見精",
+                "explanation": "見的精體，即能見之性。憨山說見大是八識的見分，亦名見精。"
+              },
+              {
+                "term": "非一體",
+                "explanation": "不是一體。與一體相對，是被追問的另一邊。"
+              },
+              {
+                "term": "分析見元",
+                "explanation": "分析見的本元。是離開明暗虛空去尋見的本源。"
+              },
+              {
+                "term": "形相",
+                "explanation": "形狀相貌。與無相相對，是見離三之後應有的相貌。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39388,7 +40372,7 @@
       "sentence_id": "T19n0945_003_p0039_s015",
       "source_text": "離明、離暗及離虛空，是見元同龜毛、兔角。",
       "source_hash": "sha256:74df14f63f13",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39446,6 +40430,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "離開明、離開暗以及離開虛空，這見元就同龜毛、兔角。",
+            "colloquial_translation": "離開了明、離開了暗、也離開了虛空，這個見的本源就像烏龜的毛、兔子的角一樣，根本沒有。",
+            "dharma_analysis": "離明、離暗、離虛空的見元被直斷：離了明、暗、虛空，見元便同龜毛、兔角。交光《正脈疏》說：「直斷之也。」又說：「此亦設言離而顯其無自體也。」憨山《通議》說：「若異，則離於虗空、明、暗之外，別求此見形相而不可得。」依此義，離開三者找不到見的形相，顯出見沒有離三而獨立的自體。",
+            "terms": [
+              {
+                "term": "離明離暗及離虛空",
+                "explanation": "離開明、離開暗、離開虛空。是設言離開三者來看見的本元。"
+              },
+              {
+                "term": "見元",
+                "explanation": "見的本元。與明暗虛空相對，是被追尋的根本。"
+              },
+              {
+                "term": "龜毛兔角",
+                "explanation": "烏龜的毛、兔子的角。世間沒有，比喻只有名而沒有實體。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39453,7 +40467,7 @@
       "sentence_id": "T19n0945_003_p0039_s016",
       "source_text": "明、暗、虛空三事俱異，從何立見？",
       "source_hash": "sha256:2a171213f9bf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39511,6 +40525,32 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "明、暗、虛空三件事都不同，從哪裡成立見？",
+            "colloquial_translation": "明、暗、虛空這三樣都不相同，那見是從哪裡立得起來的？",
+            "dharma_analysis": "三事皆離的收結落在從何立見：明、暗、虛空三事俱異，見從哪裡立。交光《正脈疏》說：「俱異之異，訓作離字讀之。」又說：「葢言三者俱離，則此見元無自體，故曰從何立見也。」憨山《通議》說：「異此三處，從何立見？」依此義，兩家都把問落在離開三處則見無從安立。",
+            "terms": [
+              {
+                "term": "三事俱異",
+                "explanation": "明、暗、虛空三事都異。交光說這個異字當離字讀。"
+              },
+              {
+                "term": "從何立見",
+                "explanation": "見從哪裡成立。與有所立相對，是離三之後的反問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39518,7 +40558,7 @@
       "sentence_id": "T19n0945_003_p0039_s017",
       "source_text": "明、暗相背，云何或同？",
       "source_hash": "sha256:d9615730b58d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39576,6 +40616,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "明與暗互相違背，怎麼說或許相同？",
+            "colloquial_translation": "明和暗本來就相反，怎麼能說有可能相同？",
+            "dharma_analysis": "明與暗相背，同的一邊被反問：怎能說或同。憨山《通議》說：「且明、暗相背，難言或同；離三無體，難言或異；空見不分，難言非同；明、暗遷而性不改，難言非異；況見有知而空頑無知，非和合矣！」依此義，明暗相背，便難以說見與它們或同。",
+            "terms": [
+              {
+                "term": "明暗相背",
+                "explanation": "明與暗互相違背。是難說或同的理由。"
+              },
+              {
+                "term": "或同",
+                "explanation": "或許相同。是被反問的一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39583,7 +40648,7 @@
       "sentence_id": "T19n0945_003_p0039_s018",
       "source_text": "離三元無，云何或異？",
       "source_hash": "sha256:48ebbf3e78e2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39641,6 +40706,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "離開三者原本就沒有，怎麼說或許相異？",
+            "colloquial_translation": "離了這三樣本來就沒有，怎能說或許不同？",
+            "dharma_analysis": "離三元無，怎能說或異：離開三者原本就沒有。憨山《通議》說：「且明、暗相背，難言或同；離三無體，難言或異；空見不分，難言非同；明、暗遷而性不改，難言非異；況見有知而空頑無知，非和合矣！」依此義，離了三者便沒有體，難以說見與它們或異。",
+            "terms": [
+              {
+                "term": "離三元無",
+                "explanation": "離開三者原本就沒有。是難說或異的理由。"
+              },
+              {
+                "term": "或異",
+                "explanation": "或許相異。是被反問的一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39648,7 +40738,7 @@
       "sentence_id": "T19n0945_003_p0039_s019",
       "source_text": "分空、分見本無邊畔，云何非同？",
       "source_hash": "sha256:120d7be043a8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39706,6 +40796,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "分出來的空、分出來的見，本來沒有邊界，怎麼說不是相同？",
+            "colloquial_translation": "被分出來的空和被分出來的見，本來沒有界線，怎麼能說它們不是一樣的？",
+            "dharma_analysis": "這句問分空與分見：分開的空與見本無邊界，怎麼說非同。憨山《通議》說：「且明、暗相背，難言或同；離三無體，難言或異；空見不分，難言非同；明、暗遷而性不改，難言非異；況見有知而空頑無知，非和合矣！」交光《正脈疏》說：「分空二句，以空攝色而對見也。」與這句方向一致。依此義，空與見分不出界限，便難以說見與空不同。",
+            "terms": [
+              {
+                "term": "分空分見",
+                "explanation": "分出來的空與分出來的見。是設言分開來看的兩者。"
+              },
+              {
+                "term": "無邊畔",
+                "explanation": "沒有邊界。與有界限相對，是分不出空與見的原因。"
+              },
+              {
+                "term": "非同",
+                "explanation": "不是相同。是被反問的一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39713,7 +40833,7 @@
       "sentence_id": "T19n0945_003_p0039_s020",
       "source_text": "見暗、見明性非遷改，云何非異？",
       "source_hash": "sha256:4ff84a90b56e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39770,6 +40890,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "見暗、見明，性並沒有遷變更改，怎麼說不是相異？",
+            "colloquial_translation": "看到暗、看到明的時候，見的性並沒有跟著變，怎麼能說見和明暗不是兩樣？",
+            "dharma_analysis": "見暗與見明時見性不變，怎麼說非異，經文這樣問。交光《正脈疏》說：「見暗二句，言塵殊見一，顯然不同，故曰云何非異。」憨山《通議》說：「且明、暗相背，難言或同；離三無體，難言或異；空見不分，難言非同；明、暗遷而性不改，難言非異；況見有知而空頑無知，非和合矣！」依此義，塵相有變而見性不變，便難以說見與塵非異。",
+            "terms": [
+              {
+                "term": "見暗見明",
+                "explanation": "看到暗、看到明。是見在不同塵相上的兩種情況。"
+              },
+              {
+                "term": "性非遷改",
+                "explanation": "性沒有遷變更改。與明暗更替相對，是見性不變的一面。"
+              },
+              {
+                "term": "非異",
+                "explanation": "不是相異。是被反問的一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39777,7 +40927,7 @@
       "sentence_id": "T19n0945_003_p0039_s021",
       "source_text": "汝更細審，微細審詳，審諦審觀，明從太陽，暗隨黑月，通屬虛空，壅歸大地，如是見精因何所出？",
       "source_hash": "sha256:6bac10ba9cc8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39833,6 +40983,56 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "你再細審，微細審詳，審諦審觀：明來自太陽，暗隨黑月，通屬虛空，壅歸大地，這樣見精因什麼而出？",
+            "colloquial_translation": "你再仔細審查、更微細地詳察、審慎地觀看：明是從太陽來，暗是跟著黑月，通暢的歸給虛空，阻塞的歸給大地，這樣一來，見精是從哪裡出來的？",
+            "dharma_analysis": "見的出處被再三叮囑細審：細審、微細審詳、審諦審觀，明從太陽，暗隨黑月，通屬虛空，壅歸大地，見精因何所出。交光《正脈疏》說：「汝更三句，壘言以教其著眼之意。」又說：「此亦開色對空，而加通壅，盡其詳也。」依此義，細審一層比一層細，明暗通壅四種塵相都歸原處，其中沒有一處可指為見精的所出。",
+            "terms": [
+              {
+                "term": "細審",
+                "explanation": "細細審察。是叮囑的第一層。"
+              },
+              {
+                "term": "微細審詳",
+                "explanation": "更微細地詳察。交光說細不徒細而加微細，審不徒審而加詳審。"
+              },
+              {
+                "term": "審諦審觀",
+                "explanation": "諦觀是切實察看，再加以審察，是比細審更切的察看。"
+              },
+              {
+                "term": "明從太陽",
+                "explanation": "明來自太陽。是明的來處。"
+              },
+              {
+                "term": "暗隨黑月",
+                "explanation": "暗跟著黑月。是暗的來處。"
+              },
+              {
+                "term": "通屬虛空",
+                "explanation": "通暢的歸屬於虛空。是通的來處。"
+              },
+              {
+                "term": "壅歸大地",
+                "explanation": "阻塞的歸屬於大地。是壅的來處。"
+              },
+              {
+                "term": "見精",
+                "explanation": "見的精體，即能見之性。憨山說見大是八識的見分，亦名見精。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39840,7 +41040,7 @@
       "sentence_id": "T19n0945_003_p0039_s022",
       "source_text": "見覺、空頑，非和非合，不應見精無從自出。",
       "source_hash": "sha256:0b27d2261403",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39897,6 +41097,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "見覺與空頑，非和非合，不應當說見精沒有來處而自己出來。",
+            "colloquial_translation": "有覺知的見和頑然無知的空，既不是和也不是合，所以不能說見精是沒有來處、自己出來的。",
+            "dharma_analysis": "見的推破收結在非和非合：見有知，空頑無知，非和非合，所以見精也不能無來處而自出。憨山《通議》說：「況見有知而空頑無知，非和合矣！」交光《正脈疏》說：「葢以性體異而言其不成和合也。」依此義，見與空性體不同，就不成和合，見精也不是無從而有。",
+            "terms": [
+              {
+                "term": "見覺",
+                "explanation": "能見的覺知。與空頑無知相對，是有知的一邊。"
+              },
+              {
+                "term": "空頑",
+                "explanation": "頑然無知的空。與見覺相對，是無知的一邊。"
+              },
+              {
+                "term": "非和非合",
+                "explanation": "不是和也不是合。與和合相生相對，是對兩者關係的否定。"
+              },
+              {
+                "term": "見精",
+                "explanation": "見的精體，即能見之性。是被追問出處的對象。"
+              },
+              {
+                "term": "無從自出",
+                "explanation": "沒有來處而自己出來。與有所從出相對，是經文所否定的。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39904,7 +41142,7 @@
       "sentence_id": "T19n0945_003_p0039_s023",
       "source_text": "若見、聞、知性圓周遍，本不動搖，當知無邊不動虛空并其動搖地、水、火，風，均名六大。",
       "source_hash": "sha256:3ce7dd0537d6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39961,6 +41199,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果見、聞、知的性圓滿周遍，本來不動搖，應當知道，無邊而不動的虛空，連同動搖的地、水、火、風，都稱為六大。",
+            "colloquial_translation": "如果見、聞、知的性是圓滿周遍、本來不動搖的，那就該明白：無邊不動的虛空，加上會動搖的地、水、火、風，一起稱為六大。",
+            "dharma_analysis": "見、聞、知性被合入大種：見聞知性圓周遍、本不動搖，則無邊不動的虛空與動搖的地、水、火、風，都稱為六大。憨山《通議》說，見聞知性若圓周遍、本不動搖，便知虛空與其四大性真圓融。交光《正脈疏》說：「向下不動與動搖，皆就相言。」又說：「空之相即不動，四相猶動，合會以性，俱不動矣。」依此義，不動與動搖只就相說，合會於性便都不動。",
+            "terms": [
+              {
+                "term": "見聞知性",
+                "explanation": "見、聞、知的性。是本句條件的主體。"
+              },
+              {
+                "term": "圓周遍",
+                "explanation": "圓滿周遍。是見聞知性的一面，與有局限相對。"
+              },
+              {
+                "term": "不動搖",
+                "explanation": "本來不動搖。是見聞知性常住的一面。"
+              },
+              {
+                "term": "無邊不動虛空",
+                "explanation": "沒有邊際而不動的虛空。交光說空的相是不動的。"
+              },
+              {
+                "term": "動搖地水火風",
+                "explanation": "地、水、火、風的相狀仍在動搖。交光所說『四相』指地水火風之相，不是佛經另指的我、人、眾生、壽者四相。"
+              },
+              {
+                "term": "六大",
+                "explanation": "地、水、火、風、空與見聞知性合稱的六大。經文說均名六大。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39968,7 +41248,7 @@
       "sentence_id": "T19n0945_003_p0039_s024",
       "source_text": "性真圓融，皆如來藏，本無生滅。",
       "source_hash": "sha256:08af7a167b49",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40025,6 +41305,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "性真實圓融，都是如來藏，本來沒有生滅。",
+            "colloquial_translation": "性是真實而圓融的，全是如來藏，本來就沒有生滅可言。",
+            "dharma_analysis": "六大同為如來藏被結定：性真圓融，皆如來藏，本無生滅。憨山《通議》說，這是性真圓融本是如來藏。交光《正脈疏》就空大一段說：「皆如來藏一句，文總五大，意通上下。」又說：「上通性真圓融，下通本無生滅，總與申其源委。」依此義，這三句同一結法，如來藏一句總攝上下兩句。",
+            "terms": [
+              {
+                "term": "性真圓融",
+                "explanation": "性是真實而圓融的。是對所結諸大之性的斷語。"
+              },
+              {
+                "term": "如來藏",
+                "explanation": "本具一切法的藏性。諸大都以它為本。"
+              },
+              {
+                "term": "本無生滅",
+                "explanation": "本來沒有生起與滅去。與有生有滅相對，是藏性的一面。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40032,7 +41342,7 @@
       "sentence_id": "T19n0945_003_p0039_s025",
       "source_text": "阿難！",
       "source_hash": "sha256:f4aab294e48a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40089,6 +41399,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "阿難啊！",
+            "colloquial_translation": "阿難！",
+            "dharma_analysis": "這是呼告句，只呼阿難之名，位置在見、聞、知性合入大種的總結之後、轉入下一問之前。依經文直述，這句只點呼名與次第，不寫任何義理，也不預演下句的內容。",
+            "terms": [
+              {
+                "term": "阿難",
+                "explanation": "佛弟子，是被呼喚的聽法者。本句是上一段總結之後的呼名，標示轉入下一問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40096,7 +41425,7 @@
       "sentence_id": "T19n0945_003_p0039_s026",
       "source_text": "汝性沈淪，不悟汝之見、聞、覺，知本如來藏。",
       "source_hash": "sha256:89bcaebcb4cd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40153,6 +41482,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "你的性沉淪，不能悟得你的見、聞、覺、知本來就是如來藏。",
+            "colloquial_translation": "你的性沉溺下去，沒有悟到自己的見、聞、覺、知，本來就是如來藏。",
+            "dharma_analysis": "性沉淪而不悟的阿難被責問：你的性沉淪，不能悟得自己的見、聞、覺、知本來是如來藏。交光《正脈疏》說：「沉淪者，溺於權見，無超拔之智也。」又說：「此則不悟者見大，而當觀者亦見大也。」依此義，沉淪是溺在權見而沒有超拔的智，不悟的對象正是見大本身。",
+            "terms": [
+              {
+                "term": "沈淪",
+                "explanation": "沉溺下去而不能出。交光說是溺於權見，沒有超拔之智。"
+              },
+              {
+                "term": "不悟",
+                "explanation": "沒有悟得。與悟相對，是阿難所處的狀態。"
+              },
+              {
+                "term": "見聞覺知",
+                "explanation": "見、聞、覺、知。是阿難所不悟本是如來藏的對象。"
+              },
+              {
+                "term": "如來藏",
+                "explanation": "隱含一切法的本性之藏。是見聞覺知的本來。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40160,7 +41522,7 @@
       "sentence_id": "T19n0945_003_p0039_s027",
       "source_text": "汝當觀此見、聞、覺、知，為生、為滅？",
       "source_hash": "sha256:4d3b73b412f5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40218,6 +41580,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "你應當觀察這見、聞、覺、知，是生還是滅？",
+            "colloquial_translation": "你該來看看這個見、聞、覺、知，到底是生出來的，還是滅掉的？",
+            "dharma_analysis": "回頭觀察見、聞、覺、知被教示：它是生還是滅。交光《正脈疏》說：「此則不悟者見大，而當觀者亦見大也。」又說：「生滅就自體言，同異對外塵言。」依此義，生滅是就見聞覺知自己的體來問，所觀的仍是不悟的那個見大。",
+            "terms": [
+              {
+                "term": "見聞覺知",
+                "explanation": "六根的覺知作用：眼能見、耳能聞、鼻舌身能覺觸、意能知，是見大的作用。本句佛教阿難回頭觀察這見聞覺知的自體，問它是生還是滅；交光說不悟的是見大，要觀的也是見大。"
+              },
+              {
+                "term": "為生為滅",
+                "explanation": "是生還是滅。交光說生滅是就自體來問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40225,7 +41612,7 @@
       "sentence_id": "T19n0945_003_p0039_s028",
       "source_text": "為同、為異？",
       "source_hash": "sha256:b1eb3f39e4f2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40282,6 +41669,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "是同，還是異？",
+            "colloquial_translation": "是相同，還是不同？",
+            "dharma_analysis": "外塵一面的同異被換問：此見、聞、覺、知與外塵是同還是異。交光《正脈疏》說：「生滅就自體言，同異對外塵言。」依此義，這句問的是對外塵的同異，只問，不預演下句。",
+            "terms": [
+              {
+                "term": "為同為異",
+                "explanation": "是同還是異。交光說同異是對外塵說的。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40289,7 +41697,7 @@
       "sentence_id": "T19n0945_003_p0039_s029",
       "source_text": "為非生滅？",
       "source_hash": "sha256:d5bb8b95a234",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40346,6 +41754,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "還是非生滅？",
+            "colloquial_translation": "還是說不生不滅？",
+            "dharma_analysis": "生滅一邊的另一面在此被追問：見等是否非生滅。交光《正脈疏》說生滅是就自體說；用意是令阿難悟見等非生滅同異，也非不生滅同異。這句只問非生滅一邊，不預演下句。",
+            "terms": [
+              {
+                "term": "為非生滅",
+                "explanation": "還是非生滅。與上面為生為滅並問，是另一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40353,7 +41782,7 @@
       "sentence_id": "T19n0945_003_p0039_s030",
       "source_text": "為非同異？",
       "source_hash": "sha256:97e2b9c37308",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40410,6 +41839,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "還是非同異？",
+            "colloquial_translation": "還是說非同非異？",
+            "dharma_analysis": "非同異的另一面被追問：見、聞、覺、知是否非同異。交光《正脈疏》說同異是對外塵說的；用意是令阿難悟見等也非不生滅同異。這句只問非同異一邊，不預演下句。",
+            "terms": [
+              {
+                "term": "為非同異",
+                "explanation": "還是非同異。與上面為同為異並問，是另一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40417,7 +41867,7 @@
       "sentence_id": "T19n0945_003_p0039_s031",
       "source_text": "汝曾不知如來藏中性見覺明、覺精明見，清淨本然周遍法界，隨眾生心應所知量。",
       "source_hash": "sha256:67586dcfd9eb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40481,6 +41931,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "你不曾知道如來藏中性見覺明、覺精明見，清淨本然，周遍法界，隨著眾生的心，應合所能知的量。",
+            "colloquial_translation": "你一直不明白，在如來藏裡，性見就是覺明、覺精就是明見，清淨、本來如此，遍滿法界，順著眾生的心，應著他們所能知的分量。",
+            "dharma_analysis": "這句指出阿難不知如來藏中的義理：性見覺明、覺精明見，清淨本然周遍法界，隨眾生心應所知量。交光《正脈疏》說：「性見覺明者，言性中之見，即覺上之明也。」又說：「覺精明見者，言真覺之精，即性明之見也。」憨山《通議》說，這是本然周遍，只是隨眾生心量循業而發現。依此義，性見與覺明、覺精與明見是同一體性的兩面說法。",
+            "terms": [
+              {
+                "term": "如來藏",
+                "explanation": "隱含一切法的本性之藏。是性見覺明所在之處。"
+              },
+              {
+                "term": "性見覺明",
+                "explanation": "性中之見，即覺上之明。交光的解釋；與凡夫根結之見不同。"
+              },
+              {
+                "term": "覺精明見",
+                "explanation": "真覺之精，即性明之見。交光的解釋；與性見覺明上下交換。"
+              },
+              {
+                "term": "清淨本然",
+                "explanation": "離過而本來如此。與新成不同，是本來具足。"
+              },
+              {
+                "term": "周遍法界",
+                "explanation": "周遍滿於法界。與局於一處不同。"
+              },
+              {
+                "term": "隨眾生心",
+                "explanation": "隨著眾生的心。與固定不變不同。"
+              },
+              {
+                "term": "應所知量",
+                "explanation": "應合所能知的量。是隨心而現的分際。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40488,7 +41984,7 @@
       "sentence_id": "T19n0945_003_p0039_s032",
       "source_text": "如一見根見周法界，聽、嗅、嘗、觸、覺觸覺知，妙德瑩然，遍周法界，圓滿十虛，寧有方所？",
       "source_hash": "sha256:6088ec976118",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40546,6 +42042,59 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如同一個見根能見遍法界，聽、嗅、嘗、觸、覺觸、覺知也都妙德明潔、周遍法界、圓滿十方虛空，哪有一定的方所？",
+            "colloquial_translation": "就像一個見根能見到遍滿整個法界，聽、嗅、嘗、觸、覺觸、覺知，這些妙德也都明潔顯然，周遍法界，圓滿十方虛空，哪裡有固定的處所？",
+            "dharma_analysis": "這句以見根為例，說各根的妙用都周遍法界：如一個見根見周法界，聽、嗅、嘗、觸、覺觸、覺知也都妙德瑩然，遍周法界，圓滿十虛，哪有一定的方所。交光《正脈疏》說：「見周法界者，牒前見之徧周法界也。」又引溫陵說：「甞觸即舌根，以味合方覺，故亦名觸覺。」依此義，其餘各項與見根一樣周遍法界，沒有固定的方所。",
+            "terms": [
+              {
+                "term": "見根",
+                "explanation": "能見之根。是被舉為例子的一項。"
+              },
+              {
+                "term": "見周法界",
+                "explanation": "見遍周法界。交光說是牒前面見的遍周法界。"
+              },
+              {
+                "term": "聽嗅嘗觸",
+                "explanation": "聽、嗅、嘗、觸。是與見根並舉的其餘各項。"
+              },
+              {
+                "term": "覺觸",
+                "explanation": "舌根嘗味、身根受觸而覺知。交光引溫陵說，嘗觸即舌根，以味合方覺，所以也叫觸覺。"
+              },
+              {
+                "term": "覺知",
+                "explanation": "身、意二根的覺知。溫陵說，觸覺知是身意二根。"
+              },
+              {
+                "term": "妙德瑩然",
+                "explanation": "妙的功德，明潔顯然。是各項共有的特性。"
+              },
+              {
+                "term": "遍周法界",
+                "explanation": "周遍於法界。與局於一處相對。"
+              },
+              {
+                "term": "圓滿十虛",
+                "explanation": "圓滿於十方虛空。是周遍的另一種說法。"
+              },
+              {
+                "term": "方所",
+                "explanation": "固定的處所方位。與無處所相對，是被反問的。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40553,7 +42102,7 @@
       "sentence_id": "T19n0945_003_p0039_s033",
       "source_text": "循業發現，世間無知，惑為因緣及自然性。",
       "source_hash": "sha256:09efff3faa31",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40611,6 +42160,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "隨著業顯現，世間人不知道，迷惑地認為是因緣和自然性。",
+            "colloquial_translation": "這都是順著業顯現出來的，世間人不明白，才把它誤當成因緣或自然的性。",
+            "dharma_analysis": "這句收結見大的說明：循業發現，世間無知，迷惑地認為是因緣及自然性。交光《正脈疏》說：「是故此之四字，雙具兩種不自在意。」又說：「然此四字，正是致下二惑之由，故分屬下文。」憨山《通議》說：「若了循業發現，則性真周徧之義顯矣！」依此義，交光從循業帶來的不自在與兩種迷惑說，憨山從了知循業發現便顯性真周遍說，兩家各取一面。",
+            "terms": [
+              {
+                "term": "循業發現",
+                "explanation": "隨著業力而顯現。交光說它雙具兩種不自在；憨山說了知它則性真周遍之義便顯。"
+              },
+              {
+                "term": "世間無知",
+                "explanation": "世間人不知道。與知此義的人不同，是被迷惑的一邊。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "依緣和合而生。是世間人所惑的一種說法。"
+              },
+              {
+                "term": "自然性",
+                "explanation": "不依緣自己如此。是世間人所惑的另一種說法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40618,7 +42201,7 @@
       "sentence_id": "T19n0945_003_p0039_s034",
       "source_text": "皆是識心分別計度，但有言說，都無實義！",
       "source_hash": "sha256:7f76d2241830",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40676,6 +42259,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "全都是識心分別計度，只有言說，都沒有實義！",
+            "colloquial_translation": "這些全是識心在分別、在推度，只是說法而已，沒有一點實義！",
+            "dharma_analysis": "這句總斷：全是識心分別計度，只有言說，沒有實義。依經文直述，這裡的分別指識心妄生區別而推度，不是辨別事物。交光《正脈疏》說：「是皆為一循業之所惑耳。」憨山《通議》說：「此計四大和合發明者妄矣！」依此義，所惑與妄是同一方向的判語；言說無實義則依經文直述。",
+            "terms": [
+              {
+                "term": "識心",
+                "explanation": "能分別的心識。與真性不同，是計度的主體。"
+              },
+              {
+                "term": "分別計度",
+                "explanation": "以識心妄生區別而推度。此處指妄生區別的分別心；與如實知見不同。"
+              },
+              {
+                "term": "言說",
+                "explanation": "只有說法。與實義相對，是計度的結果。"
+              },
+              {
+                "term": "實義",
+                "explanation": "真實的義理。與言說相對，是所惑之說沒有的。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40683,7 +42300,7 @@
       "sentence_id": "T19n0945_003_p0040_s001",
       "source_text": "「阿難！",
       "source_hash": "sha256:38216f041121",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40739,6 +42356,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "「阿難啊！",
+            "colloquial_translation": "「阿難！",
+            "dharma_analysis": "這是呼告句，只呼阿難之名，位置在見大一段總斷之後、轉入識大之前。依經文直述，這句只點呼名與次第，不寫任何義理，也不預演下句的內容。",
+            "terms": [
+              {
+                "term": "阿難",
+                "explanation": "佛弟子，是被呼喚的聽法者。本句是上一段總斷之後的呼名，標示轉入下一段。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40746,7 +42382,7 @@
       "sentence_id": "T19n0945_003_p0040_s002",
       "source_text": "識性無源，因於六種根塵妄出。",
       "source_hash": "sha256:b76d86ddd663",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40802,6 +42438,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "識性沒有來源，是因於六種根塵而妄出。",
+            "colloquial_translation": "識的性沒有源頭，是因為六種根與塵相對才妄生出來的。",
+            "dharma_analysis": "識性本無來源被點明：識性無源，因於六種根塵妄出。憨山《通議》說：「識性無源，因於六種根塵妄出，故約見、相二分以破。」依此義，識性不是自有源頭，而是由根與塵相對妄現而出，所以破它要從見分與相分兩邊來看。",
+            "terms": [
+              {
+                "term": "識性",
+                "explanation": "識的性。是被追問來源的對象。"
+              },
+              {
+                "term": "無源",
+                "explanation": "沒有來源。與有本相對，是識性的一面。"
+              },
+              {
+                "term": "六種根塵",
+                "explanation": "六種根與六種塵。是識性妄出所因。"
+              },
+              {
+                "term": "妄出",
+                "explanation": "虛妄而出。與真實自有相對，是識性出現的方式。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40809,7 +42478,7 @@
       "sentence_id": "T19n0945_003_p0040_s003",
       "source_text": "汝今遍觀此會聖眾，用目循歷，其目周視，但如鏡中無別分析；",
       "source_hash": "sha256:f0b1b938f54b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40867,6 +42536,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "你現在遍觀這個法會的聖眾，用眼睛依次經歷，眼睛周遍看去，只像鏡中一樣，沒有別的分析；",
+            "colloquial_translation": "你現在把這法會的聖眾都看一遍，眼睛一個一個掃過去，周遍看去，就像鏡子照物那樣，沒有另外分析；",
+            "dharma_analysis": "遍觀聖眾的眼光被舉作例證：你現在遍看法會聖眾，用眼睛依次經歷，周遍看去，只像鏡中，沒有別的分析。交光《正脈疏》說：「萬象對照，一念不生，正是根相。」依此義，這時眼根只是對照萬象，一念不生，還沒有另外起分析的念。",
+            "terms": [
+              {
+                "term": "遍觀",
+                "explanation": "普遍地看。是用眼看遍法會聖眾的動作。"
+              },
+              {
+                "term": "用目循歷",
+                "explanation": "用眼睛依次經歷。與只看一處相對。"
+              },
+              {
+                "term": "周視",
+                "explanation": "周遍地看。是眼睛看遍一圈。"
+              },
+              {
+                "term": "鏡中無別分析",
+                "explanation": "只像鏡中映照，沒有另外分析。交光說是萬象對照、一念不生的根相。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40874,7 +42576,7 @@
       "sentence_id": "T19n0945_003_p0040_s004",
       "source_text": "汝識於中次第標指，此是文殊、此富樓那、此目犍連、此須菩提、此舍利弗。",
       "source_hash": "sha256:2bc591738a9c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40931,6 +42633,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "你的識在這中間依次標出指認：這是文殊、這是富樓那、這是目犍連、這是須菩提、這是舍利弗。",
+            "colloquial_translation": "你的識在其中依序標出、指認：這位是文殊、這位是富樓那、這位是目犍連、這位是須菩提、這位是舍利弗。",
+            "dharma_analysis": "識起而標指的動作被指出：你的識在其中依次標出，指認某是某。交光《正脈疏》說：「此即眼識，仍兼隨眼家明了意識。」又說：「隨眼意識名計度分別，亦對性境起第二念，計執名字，如標文殊等是也。」依此義，標指名字是隨眼意識起第二念計執名字，與上句鏡中無別分析不同。",
+            "terms": [
+              {
+                "term": "識",
+                "explanation": "能了別的心識。交光說這裡是眼識兼隨眼的意識。"
+              },
+              {
+                "term": "次第標指",
+                "explanation": "依次標出指認。交光說是隨眼意識計執名字。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40938,7 +42665,7 @@
       "sentence_id": "T19n0945_003_p0040_s005",
       "source_text": "此識了知，為生於見？",
       "source_hash": "sha256:3fc0f6bde352",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40996,6 +42723,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "這個識的了知，是生於見嗎？",
+            "colloquial_translation": "這個識能了知，是從見生出來的嗎？",
+            "dharma_analysis": "生於見的一邊先被追問識的來源：這個識的了知，是生於見嗎。憨山《通議》說：「識性無源，因於六種根塵妄出，故約見、相二分以破。」依此義，這句先從見、相二分中的見分一邊問，只問，不預演下句。",
+            "terms": [
+              {
+                "term": "此識了知",
+                "explanation": "這個識的了知。是被追問來源的對象。"
+              },
+              {
+                "term": "生於見",
+                "explanation": "從見而生。是追問來源的一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41003,7 +42755,7 @@
       "sentence_id": "T19n0945_003_p0040_s006",
       "source_text": "為生於相？",
       "source_hash": "sha256:4ba259c77b26",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41061,6 +42813,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "還是生於相？",
+            "colloquial_translation": "還是說，生於相？",
+            "dharma_analysis": "生於相的另一邊接著被問：這個識的了知，是否生於相。憨山《通議》說：「識性無源，因於六種根塵妄出，故約見、相二分以破。」依此義，這句是見、相二分中的相分一邊，只問，不預演下句。",
+            "terms": [
+              {
+                "term": "為生於相",
+                "explanation": "還是生於相。與上句生於見並問，是另一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41068,7 +42841,7 @@
       "sentence_id": "T19n0945_003_p0040_s007",
       "source_text": "為生虛空？",
       "source_hash": "sha256:b1cd232a6649",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41124,6 +42897,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "還是生於虛空？",
+            "colloquial_translation": "還是說，生於虛空？",
+            "dharma_analysis": "生於虛空的第三邊被問：這個識的了知，是否生於虛空。交光《正脈疏》設問說：「問：虗空尚可屬塵，無因似非就根塵辯？」依此義，虛空仍可算在塵這一邊，這一問仍在根塵的範圍裡；這句只問，不預演下句。",
+            "terms": [
+              {
+                "term": "為生虛空",
+                "explanation": "還是生於虛空。與生於見、生於相並問，是第三邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41131,7 +42925,7 @@
       "sentence_id": "T19n0945_003_p0040_s008",
       "source_text": "為無所因突然而出？",
       "source_hash": "sha256:2a50a78578db",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41189,6 +42983,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "還是沒有任何所因，突然而出？",
+            "colloquial_translation": "還是沒有原因，忽然冒出來？",
+            "dharma_analysis": "無所因而突然出現的最後一邊被問：識是否沒有所因而突然出現。交光《正脈疏》說：「答云：須約不依根等方成無因，故亦是就根塵辯。」依此義，無因這一邊也要從不依根塵來說，所以仍屬根塵的辯論；這句只問，不預演下句。",
+            "terms": [
+              {
+                "term": "無所因突然而出",
+                "explanation": "沒有所因而忽然出現。是追問來源的第四邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41196,7 +43011,7 @@
       "sentence_id": "T19n0945_003_p0040_s009",
       "source_text": "阿難！",
       "source_hash": "sha256:f4aab294e48a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41252,6 +43067,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "阿難啊！",
+            "colloquial_translation": "阿難！",
+            "dharma_analysis": "這是呼告句，只呼阿難之名，位置在識從何來的四問之後、逐項破斥之前。憨山《通議》說：「識性無源，因於六種根塵妄出，故約見、相二分以破。」這與這句承前啟下、轉入破斥的方向一致，這句不預演下句。",
+            "terms": [
+              {
+                "term": "阿難",
+                "explanation": "佛弟子，是被呼喚的聽法者。本句是四問之後的呼名，標示轉入破斥。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41259,7 +43095,7 @@
       "sentence_id": "T19n0945_003_p0040_s010",
       "source_text": "若汝識性生於見中，如無明、暗及與色、空，四種必無，元無汝見；",
       "source_hash": "sha256:3d28fb4fcb56",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41316,6 +43152,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果你的識性生在見中，像明、暗與色、空四種一定都沒有，那就原本沒有你的見；",
+            "colloquial_translation": "假如你的識性是從見裡生出來的，那明、暗、色、空這四樣一定都沒有，也就根本沒有你的見了；",
+            "dharma_analysis": "識生於見中的一邊被破：若識性生在見中，明、暗、色、空四種必無，原本就沒有你的見。去塵則根先無自體，四種必無，識便無從發起。交光《正脈疏》說：「見即根也。」憨山《通議》說：「識性無源，因於六種根塵妄出，故約見、相二分以破。」依此義，交光直說見就是根，憨山則以見分為見、相二分之一，兩家都把見放在根這一邊來破。",
+            "terms": [
+              {
+                "term": "識性",
+                "explanation": "識的性。是被追問是否生於見中的對象。"
+              },
+              {
+                "term": "生於見中",
+                "explanation": "生在見之中。是追問來源的一邊，見即是根。"
+              },
+              {
+                "term": "明暗",
+                "explanation": "明與暗。是見所對的兩種塵相。"
+              },
+              {
+                "term": "色空",
+                "explanation": "色與空。是見所對的另兩種塵相。"
+              },
+              {
+                "term": "四種必無",
+                "explanation": "四種一定都沒有。是假設識生於見中所推出的前提。"
+              },
+              {
+                "term": "元無汝見",
+                "explanation": "原本沒有你的見。是四種必無所推出的結果。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41323,7 +43201,7 @@
       "sentence_id": "T19n0945_003_p0040_s011",
       "source_text": "見性尚無，從何發識？",
       "source_hash": "sha256:674e609715bf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41379,6 +43257,32 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "見性都沒有了，識從哪裡發出來？",
+            "colloquial_translation": "見性尚且沒有，從哪裡發出識？",
+            "dharma_analysis": "見性尚且沒有，識從何而發，承上這樣推論。交光《正脈疏》說：「見即根也。」憨山《通議》說，離開見、相二分，識性本空，所以問識從何發。依此義，見既是根，根沒有自體，識就無從發起，這句只收結，不預演下句。",
+            "terms": [
+              {
+                "term": "見性尚無",
+                "explanation": "見的性尚且沒有。是上句四種必無所推出的結果。"
+              },
+              {
+                "term": "從何發識",
+                "explanation": "從哪裡發出識。是對識的來源的反問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41386,7 +43290,7 @@
       "sentence_id": "T19n0945_003_p0040_s012",
       "source_text": "若汝識性生於相中、不從見生，既不見明、亦不見暗，明暗不矚，即無色、空；",
       "source_hash": "sha256:761b6e944474",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41443,6 +43347,47 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果你的識性生在相中，不是從見生，既不見明，也不見暗，明暗不矚，就沒有色、空；",
+            "colloquial_translation": "要是你的識性是生在相裡，不是從見生出來，那既看不見明，也看不見暗，明暗都不看，就沒有色和空了；",
+            "dharma_analysis": "識生於相中的一邊被破：若識性生在相中、不從見生，既不見明暗，明暗不矚，色、空也就沒有。交光《正脈疏》說：「相，即塵也。」又說：「明暗二句，方是轉成無塵之過。」又說：「明暗色空，相即互用。」依此義，相是塵，不見明暗就沒有色、空這些塵相。",
+            "terms": [
+              {
+                "term": "識性",
+                "explanation": "識的性。是被追問是否生於相中的對象。"
+              },
+              {
+                "term": "生於相中",
+                "explanation": "生在相之中。是追問來源的另一邊，相即是塵。"
+              },
+              {
+                "term": "不從見生",
+                "explanation": "不是從見而生。與上一邊生於見相對。"
+              },
+              {
+                "term": "既不見明亦不見暗",
+                "explanation": "既看不見明，也看不見暗。是不從見生所推出的結果。"
+              },
+              {
+                "term": "明暗不矚",
+                "explanation": "明暗都不看。交光說明暗二句是轉成無塵之過。"
+              },
+              {
+                "term": "即無色空",
+                "explanation": "不見明暗，便沒有色與空。交光說相即互用，指明暗與色空相即而互用，所以不見明暗即無色空。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41450,7 +43395,7 @@
       "sentence_id": "T19n0945_003_p0040_s013",
       "source_text": "彼相尚無，識從何發？",
       "source_hash": "sha256:3b850ee258ad",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41506,6 +43451,32 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "那個相尚且沒有，識從哪裡發出？",
+            "colloquial_translation": "相都沒有了，識又從哪裡發出來？",
+            "dharma_analysis": "相尚且沒有，識從何發，相一邊的破斥收結在此。交光《正脈疏》說：「彼相二句，結成其非也。」憨山《通議》說，離開見、相二分，識性本空，所以問識從何發。依此義，相既沒有，識便無從發起，這句只收結，不預演下句。",
+            "terms": [
+              {
+                "term": "彼相尚無",
+                "explanation": "那個相尚且沒有。是上句推出的結果。"
+              },
+              {
+                "term": "識從何發",
+                "explanation": "識從哪裡發出。是對識的來源的反問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41513,7 +43484,7 @@
       "sentence_id": "T19n0945_003_p0040_s014",
       "source_text": "若生於空，非相、非見，非見無辯，自不能知明、暗、色、空；",
       "source_hash": "sha256:bbffc91b245d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41571,6 +43542,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果生在空，不是相、不是見，不是見就沒有辨別，自己不能知道明、暗、色、空；",
+            "colloquial_translation": "若是生在空裡，它既不是相，也不是見，不是見就沒法辨別，自己就沒辦法知道明、暗、色、空；",
+            "dharma_analysis": "識生於空的一邊被破：若生於空，就非相非見，非見無辯，自己不能知明、暗、色、空。憨山《通議》說，若識生於空，就是非相非見，非見便瞢然無辯。交光《正脈疏》說：「非見三句，同上去根無塵。」這與上面破見一邊的方向一致。依此義，識若離見，便沒有辨別明暗色空的能力。",
+            "terms": [
+              {
+                "term": "生於空",
+                "explanation": "生在空之中。是追問來源的第三邊。"
+              },
+              {
+                "term": "非相非見",
+                "explanation": "不是相也不是見。是生於空所推出的前提。"
+              },
+              {
+                "term": "非見無辯",
+                "explanation": "不是見就沒有辨別。是非見所推出的結果。"
+              },
+              {
+                "term": "明暗色空",
+                "explanation": "明、暗、色、空四種。是見與相所對的四種塵相。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41578,7 +43583,7 @@
       "sentence_id": "T19n0945_003_p0040_s015",
       "source_text": "非相滅緣，見、聞、覺、知無處安立。",
       "source_hash": "sha256:c0fcdeb92e43",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41636,6 +43641,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "不是相，緣就滅了，見、聞、覺、知沒有處所可以安立。",
+            "colloquial_translation": "不是相，緣也就滅了，這樣見、聞、覺、知就沒有地方可以立足。",
+            "dharma_analysis": "非相則緣滅，見、聞、覺、知無處安立，識生於空的一邊續被破。憨山《通議》說，若非相就無前緣，而見聞覺知無處安立。交光《正脈疏》說：「非相三句，同上除塵無根。」這與上面破相一邊的方向一致。依此義，沒有相作為前緣，見聞覺知便無處安立。",
+            "terms": [
+              {
+                "term": "非相滅緣",
+                "explanation": "不是相，緣就滅了。是生於空所推出的另一面。"
+              },
+              {
+                "term": "見聞覺知",
+                "explanation": "見、聞、覺、知。是被推出無處安立的對象。"
+              },
+              {
+                "term": "無處安立",
+                "explanation": "沒有處所可以安立。與有所依相對，是非相所推出的結果。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41643,7 +43678,7 @@
       "sentence_id": "T19n0945_003_p0040_s016",
       "source_text": "處此二非，空非同無，有非同物；",
       "source_hash": "sha256:d51e7042b377",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41701,6 +43736,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "處在這兩個「非」之間，空不等同於無，有不等同於物；",
+            "colloquial_translation": "夾在這兩個「不是」之間，說是空又不等於什麼都沒有，說是有又不同於一般的物；",
+            "dharma_analysis": "非相非見之間的識體被指出兩邊都不成：說空，不等同於無；說有，不等同於物。憨山《通議》說，若說是空，就同於無；若說是有，又不同於物。依此義，識體處在非相非見之間，說空說有兩邊都沒有著落，這句只點出兩邊的限度，不預演下句。",
+            "terms": [
+              {
+                "term": "處此二非",
+                "explanation": "處在這兩個非之間，即非相與非見之間。是識體所處的位置。"
+              },
+              {
+                "term": "空非同無",
+                "explanation": "若說是空，不等同於無。與同於無相對，是空的一邊的限度。"
+              },
+              {
+                "term": "有非同物",
+                "explanation": "若說是有，不等同於物。與同於物相對，是有的一邊的限度。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41708,7 +43772,7 @@
       "sentence_id": "T19n0945_003_p0040_s017",
       "source_text": "縱發汝識，欲何分別？",
       "source_hash": "sha256:1a9157680d11",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41765,6 +43829,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "縱然發出你的識，想要分別什麼？",
+            "colloquial_translation": "就算識發出來了，它還能分別什麼？",
+            "dharma_analysis": "縱使發出識也沒有可分別的，承上收結在此。交光《正脈疏》引溫陵說：「既自無體，安能有用耶？」依此義，識既自無體，縱使發出來也無從起分別的作用，這句只收結，不預演下句。",
+            "terms": [
+              {
+                "term": "縱發汝識",
+                "explanation": "縱然發出你的識。是假設識發出來的情況。"
+              },
+              {
+                "term": "欲何分別",
+                "explanation": "想要分別什麼。與有所分別相對，是對識的用的反問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41772,7 +43861,7 @@
       "sentence_id": "T19n0945_003_p0040_s018",
       "source_text": "若無所因突然而出，何不日中別識明月？",
       "source_hash": "sha256:87446d376f27",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41830,6 +43919,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果沒有所因而突然出現，為什麼不在日中分別出明月？",
+            "colloquial_translation": "要是識沒有原因就突然冒出來，那為什麼在大白天不能認出明月？",
+            "dharma_analysis": "日中不識明月被用來反問無因而出：若識無所因而突然出現，為什麼白天日中不能分別出明月。交光《正脈疏》說：「言日中無月分別，明月之識既不得起，然則識豈無因生乎？」依此義，日中不起明月之識，可見識不是沒有所因而突然出現。",
+            "terms": [
+              {
+                "term": "無所因突然而出",
+                "explanation": "沒有所因而忽然出現。是被反問的一邊。"
+              },
+              {
+                "term": "日中",
+                "explanation": "白天太陽當空的時候。是檢驗無因說的時間。"
+              },
+              {
+                "term": "別識明月",
+                "explanation": "分別出明月。與不能分別相對，是無因說成立時本該有的現象。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41837,7 +43955,7 @@
       "sentence_id": "T19n0945_003_p0040_s019",
       "source_text": "汝更細詳、微細詳審，見託汝睛，相推前境，可狀成有，不相成無，如是識緣因何所出？",
       "source_hash": "sha256:9e038bfe44ef",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41893,6 +44011,51 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "你再細詳、微細詳審：見託於你的眼睛，相推向前境，可以成形狀的就成有，不相成的就成無，這樣識緣是因什麼而出？",
+            "colloquial_translation": "你再仔細想、更微細地詳審：見是依靠你的眼睛，相是推著前面的境，能成形狀的就成有，不能相成的就成無，這樣識緣到底是從哪裡出來？",
+            "dharma_analysis": "識緣的出處被要求再細詳：見託汝睛，相推前境，可狀成有，不相成無，識緣因何所出。交光《正脈疏》說：「見託二句，根塵也。」又說：「可狀二句，色空也。」又說：「言此四者，各不相混，詳察此識，從何出乎？」依此義，根、塵、色、空四者各自分明，找不到識緣的出處。",
+            "terms": [
+              {
+                "term": "細詳",
+                "explanation": "仔細詳察。是叮囑的第一層。"
+              },
+              {
+                "term": "微細詳審",
+                "explanation": "更微細地詳審。是叮囑的第二層，比細詳更深一層。"
+              },
+              {
+                "term": "見託汝睛",
+                "explanation": "見依託你的眼睛。交光說這句與下句指根塵。"
+              },
+              {
+                "term": "相推前境",
+                "explanation": "相推向前面的境。交光說見託二句指根塵。"
+              },
+              {
+                "term": "可狀成有",
+                "explanation": "可以成形狀的成有。交光說這句與下句指色空。"
+              },
+              {
+                "term": "不相成無",
+                "explanation": "不能相成的成無。交光說這句與上句指色空。"
+              },
+              {
+                "term": "識緣",
+                "explanation": "識所攀緣的。是被追問出處的對象。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41900,7 +44063,7 @@
       "sentence_id": "T19n0945_003_p0040_s020",
       "source_text": "識動、見澄，非和非合；",
       "source_hash": "sha256:5d3a8c577fd4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41957,6 +44120,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "識動，見澄，不是和也不是合；",
+            "colloquial_translation": "識是動的，見是澄靜的，兩者既不是和，也不是合；",
+            "dharma_analysis": "識與見非和非合被指出：識動見澄，不是和也不是合。交光《正脈疏》引溫陵說：「識有分別名動，見無分別名澄。」又說：「識動見澄，性相隔異，見與識隔，聞知亦然，皆非和合也。」依此義，這裡的分別指識的了別作用，識有了別叫動，見沒有了別叫澄，性相隔異所以不成和合。",
+            "terms": [
+              {
+                "term": "識動",
+                "explanation": "識有了別的作用，叫動。溫陵說識有分別名動。"
+              },
+              {
+                "term": "見澄",
+                "explanation": "見沒有了別，叫澄。溫陵說見無分別名澄。"
+              },
+              {
+                "term": "非和非合",
+                "explanation": "既不是和合，也不是不和合。交光說性相隔異，指識與見的性與相彼此隔異，所以不成和合。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41964,7 +44156,7 @@
       "sentence_id": "T19n0945_003_p0040_s021",
       "source_text": "聞、聽、覺、知亦復如是，不應識緣無從自出。",
       "source_hash": "sha256:46732ff4f9c0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42022,6 +44214,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "聞、聽、覺、知也是這樣，不應當說識緣沒有來處而自己出來。",
+            "colloquial_translation": "聞、聽、覺、知也是同樣的道理，所以不能說識緣是沒有來處、自己冒出來的。",
+            "dharma_analysis": "聞、聽、覺、知被納入同一推破作結：聞、聽、覺、知也是這樣，不能說識緣無從自出。交光《正脈疏》引溫陵說：「識動見澄，性相隔異，見與識隔，聞知亦然，皆非和合也。」依此義，聞、知與識同樣性相隔異（性與相彼此隔異）而非和合，所以識緣不是沒有來處而自己出來。",
+            "terms": [
+              {
+                "term": "聞聽覺知",
+                "explanation": "聞、聽、覺、知。是與見並舉的其餘各項，同樣不與識和合。"
+              },
+              {
+                "term": "識緣",
+                "explanation": "識所攀緣的。是被追問出處的對象。"
+              },
+              {
+                "term": "無從自出",
+                "explanation": "沒有來處而自己出來。與有所從出相對，是經文所否定的。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42029,7 +44250,7 @@
       "sentence_id": "T19n0945_003_p0040_s022",
       "source_text": "若此識心本無所從，當知了別見、聞、覺、知，圓滿湛然，性非從所；",
       "source_hash": "sha256:194b0a3b7a34",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42086,6 +44307,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如果這識心本來沒有所從，應當知道，了別見、聞、覺、知，圓滿湛然，性並非從某處而來；",
+            "colloquial_translation": "要是這個識心本來就沒有從哪裡來，那就該明白：能了別的見、聞、覺、知，圓滿而澄明，它的性不是從哪個地方生出來的；",
+            "dharma_analysis": "了別見聞覺知的性不從所，由識心本無所從推出。交光《正脈疏》說：「本無所從者，不從根塵諸緣所出也。」又說：「性非從所，亦不屬諸緣之意也。」對於了別見聞覺知，交光說管見以為是會前根大，舊說則別指六識，交光認為管見合理，因為舊說缺根大，湊不成七數。依此義，識心不從諸緣而出，圓滿湛然。",
+            "terms": [
+              {
+                "term": "識心",
+                "explanation": "能了別的心識。是被問是否有所從的對象。"
+              },
+              {
+                "term": "本無所從",
+                "explanation": "本來沒有所從。交光說是不從根塵諸緣所出。"
+              },
+              {
+                "term": "了別見聞覺知",
+                "explanation": "識的了別作用，了別見、聞、覺、知。舊說別指六識（眼、耳、鼻、舌、身、意六識），交光取管見說，會前根大而言。"
+              },
+              {
+                "term": "圓滿湛然",
+                "explanation": "圓滿而澄明。是了別見聞覺知性的一面。"
+              },
+              {
+                "term": "性非從所",
+                "explanation": "性不是從某處而來。交光說亦不屬諸緣之意。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42093,7 +44352,7 @@
       "sentence_id": "T19n0945_003_p0040_s023",
       "source_text": "兼彼虛空、地、水、火、風，均名七大。",
       "source_hash": "sha256:a886aa6d8951",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42151,6 +44410,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "兼及那虛空、地、水、火、風，都稱為七大。",
+            "colloquial_translation": "再把那虛空和地、水、火、風也合進來，總共稱為七大。",
+            "dharma_analysis": "虛空、地、水、火、風被併入合稱七大：兼彼虛空、地、水、火、風，均名七大。交光《正脈疏》說：「準前二大，當知下俱無本大，而舊謂別指六識，既異前文而又缺根大，何成七數乎？」憨山《通議》說：「今七大之文一一皆云性真圓融，循業發現，即當觀中第二明空即是色。」依此義，七大的算法要與前文相接，不能只把了別見聞覺知別指為六識；憨山則就七大各句都說性真圓融，來看它所顯的義理。",
+            "terms": [
+              {
+                "term": "虛空",
+                "explanation": "空大，是七大之一，指無礙容受的空性，與地水火風並列。本句把空與四大、見、識合稱七大；憨山說七大的文一一都說性真圓融、循業發現，空在此不是斷滅的空無。"
+              },
+              {
+                "term": "地水火風",
+                "explanation": "四大種：地性堅硬、水性潤下、火性炎上、風性動搖。本句把這四者與空、見、識合稱七大；交光說七數必須與前文相接，若把見聞覺知別指為六識而缺了根大，便湊不成七數。"
+              },
+              {
+                "term": "七大",
+                "explanation": "地、水、火、風、空、見、識合稱的七大（前五大加見大、識大）。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42158,7 +44447,7 @@
       "sentence_id": "T19n0945_003_p0040_s024",
       "source_text": "性真圓融，皆如來藏，本無生滅。",
       "source_hash": "sha256:08af7a167b49",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42219,6 +44508,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "性是真實圓融的，全都是如來藏，本來沒有生滅。",
+            "colloquial_translation": "它們的性真實而圓融，統統是如來藏，本來就談不上生滅。",
+            "dharma_analysis": "七大同為如來藏被結定：性真圓融，皆如來藏，本無生滅。交光《正脈疏》就空大與五大一段說：「性真圓融，即前性圓周徧。」又說：「本無生滅，即前本不動搖。」又說：「皆如來藏一句，文總五大，意通上下。」依此義，這三句與前面空大一段的結法相同，如來藏一句總攝上下兩句。",
+            "terms": [
+              {
+                "term": "性真圓融",
+                "explanation": "性是真實而圓融的。是對所結諸大之性的斷語。"
+              },
+              {
+                "term": "如來藏",
+                "explanation": "本具一切法的藏性。諸大都以它為本。"
+              },
+              {
+                "term": "本無生滅",
+                "explanation": "本來沒有生起與滅去。與有生有滅相對，是藏性的一面。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42226,7 +44544,7 @@
       "sentence_id": "T19n0945_003_p0040_s025",
       "source_text": "阿難！",
       "source_hash": "sha256:f4aab294e48a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42283,6 +44601,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "阿難啊！",
+            "colloquial_translation": "阿難！",
+            "dharma_analysis": "這是呼告句，只呼阿難之名，位置在七大總結之後、轉入下一問之前。依經文直述，這句只點呼名與次第，不寫任何義理，也不預演下句的內容。",
+            "terms": [
+              {
+                "term": "阿難",
+                "explanation": "佛弟子，是被呼喚的聽法者。本句是上一段總結之後的呼名，標示轉入下一問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42290,7 +44627,7 @@
       "sentence_id": "T19n0945_003_p0040_s026",
       "source_text": "汝心麁浮，不悟見、聞發明了知，本如來藏。",
       "source_hash": "sha256:f8c17dce4c36",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42348,6 +44685,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "你的心粗糙浮動，不悟、不發明見、聞、了知本來就是如來藏。",
+            "colloquial_translation": "你的心粗淺浮躁，沒有悟到、也沒有弄明白：見、聞、了知，本來就是如來藏。",
+            "dharma_analysis": "這句責阿難心粗浮而不悟見聞了知本是如來藏。交光《正脈疏》說：「麤浮者，乏於精切之深慧，而惑於著相之淺談。」又說：「不字雙貫悟字與發明二字。」對了知一詞，交光說：「了知即是覺知，譯之誤耳。」又說：「或了知屬意識，而缺一覺字，非誤則略，智者詳之。」依此義，了知有譯誤與省略兩說，留待智者詳審。",
+            "terms": [
+              {
+                "term": "麁浮",
+                "explanation": "粗糙浮動。交光說是缺乏精切的深慧，又惑於著相的淺談。"
+              },
+              {
+                "term": "不悟",
+                "explanation": "沒有悟得。交光說不字雙貫悟字與發明二字。"
+              },
+              {
+                "term": "見聞發明了知",
+                "explanation": "見、聞的發明與了知。交光說了知或是覺知的誤譯，或屬意識而省略覺字。"
+              },
+              {
+                "term": "如來藏",
+                "explanation": "隱含一切法的本性之藏。是見聞了知的本來。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42355,7 +44725,7 @@
       "sentence_id": "T19n0945_003_p0040_s027",
       "source_text": "汝應觀此六處識心，為同、為異？",
       "source_hash": "sha256:28857a420df8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42413,6 +44783,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "你應當觀察這六處識心，是同還是異？",
+            "colloquial_translation": "你來觀察這六處的識心，它們是相同的，還是不同的？",
+            "dharma_analysis": "這句教阿難觀察六處識心：是同還是異。交光《正脈疏》說：「例上科，惟指本大六識而言，同異對根塵言，空有就自體言，餘準上。」依此義，六處識心指本大的六識，同異是對根塵來問，空有則就識自體來問。",
+            "terms": [
+              {
+                "term": "六處識心",
+                "explanation": "六處的識心。交光說只指本大的六識。"
+              },
+              {
+                "term": "為同為異",
+                "explanation": "是同還是異。交光說同異是對根塵說的。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42420,7 +44815,7 @@
       "sentence_id": "T19n0945_003_p0040_s028",
       "source_text": "為空、為有？",
       "source_hash": "sha256:ad711a10e81e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42477,6 +44872,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "是空，還是有？",
+            "colloquial_translation": "是空的，還是有的？",
+            "dharma_analysis": "這句接上問，換從識自體一面問：六處識心是空還是有。交光《正脈疏》說，同異是對根塵說的，空有是就自體說的，其餘準照上文。依此義，這一問是就識自體來問，這句只問，不預演下句。",
+            "terms": [
+              {
+                "term": "為空為有",
+                "explanation": "是空還是有。交光說空有是就識自體來問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42484,7 +44900,7 @@
       "sentence_id": "T19n0945_003_p0040_s029",
       "source_text": "為非同異？",
       "source_hash": "sha256:97e2b9c37308",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42541,6 +44957,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "還是非同異？",
+            "colloquial_translation": "還是說非同非異？",
+            "dharma_analysis": "六處識心的非同異被追問另一面：六處識心是否非同異。交光《正脈疏》說，同異是對根塵說的，空有是就自體說的，其餘準照上文。依此義，這一問是對根塵的同異再問另一邊，這句只問非同異一邊，不預演下句。",
+            "terms": [
+              {
+                "term": "為非同異",
+                "explanation": "還是非同異。與上面為同為異並問，是另一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42548,7 +44985,7 @@
       "sentence_id": "T19n0945_003_p0040_s030",
       "source_text": "為非空有？",
       "source_hash": "sha256:4e9d4d04ee6b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42605,6 +45042,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "還是非空有？",
+            "colloquial_translation": "還是說非空非有？",
+            "dharma_analysis": "這句是對空有一邊的另一面追問：六處識心是否非空有。交光《正脈疏》說，同異是對根塵說的，空有是就自體說的，其餘準照上文。依此義，這一問是就識自體的空有再問另一邊，這句只問非空有一邊，不預演下句。",
+            "terms": [
+              {
+                "term": "為非空有",
+                "explanation": "還是非空有。與上面為空為有並問，是另一邊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42612,7 +45070,7 @@
       "sentence_id": "T19n0945_003_p0040_s031",
       "source_text": "汝元不知如來藏中性識明知、覺明真識，妙覺湛然，遍周法界，含吐十虛，寧有方所？",
       "source_hash": "sha256:5690f0ec875f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42677,6 +45135,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "你原本不知道如來藏中性識明知、覺明真識，妙覺湛然，遍周法界，含吐十虛，哪有一定的方所？",
+            "colloquial_translation": "你根本不明白，在如來藏裡，性識就是明知、覺明就是真識，妙覺澄湛，遍滿法界，含著吐著十方虛空，哪裡有固定的處所？",
+            "dharma_analysis": "這句指出阿難不知如來藏中識的義理：性識明知、覺明真識，妙覺湛然，遍周法界，含吐十虛，哪有方所。憨山《通議》說，這是循業發現，絕非妄心計度所能知。交光《正脈疏》說：「覺明真識者，本覺之明，即性真之識也。」又說：「徧周法界者，葢覺性如鏡，識但如影。」依此義，識的周遍是約覺性如鏡來說的。",
+            "terms": [
+              {
+                "term": "如來藏",
+                "explanation": "隱含一切法的本性之藏。是性識明知所在之處。"
+              },
+              {
+                "term": "性識明知",
+                "explanation": "性真之識，即明知。交光說以性融大。"
+              },
+              {
+                "term": "覺明真識",
+                "explanation": "本覺之明，即性真之識。交光說直指性體之意。"
+              },
+              {
+                "term": "妙覺湛然",
+                "explanation": "妙覺澄湛。交光說直稱妙覺即性體，不必再說清淨。"
+              },
+              {
+                "term": "遍周法界",
+                "explanation": "周遍於法界。交光說覺性如鏡，識但如影。"
+              },
+              {
+                "term": "含吐十虛",
+                "explanation": "含著、吐出十方虛空。交光說亦約覺性轉顯，有含有吐。"
+              },
+              {
+                "term": "方所",
+                "explanation": "固定的處所方位。與無處所相對，是被反問的。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42684,7 +45188,7 @@
       "sentence_id": "T19n0945_003_p0040_s032",
       "source_text": "循業發現，世間無知，惑為因緣及自然性；",
       "source_hash": "sha256:c761912a4e31",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42742,6 +45246,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "隨著業顯現，世間人不知道，迷惑地認為是因緣和自然性；",
+            "colloquial_translation": "它是順著業顯現出來的，世間人不明白，才把它誤當成因緣或自然的性；",
+            "dharma_analysis": "這句收結識大的說明：循業發現，世間無知，惑為因緣及自然性。交光《正脈疏》說：「故此四字，非但只表不循業則不得發現，兼表循業則不得不發現，而二俱無自由分矣。」又說：「良以業之起也，似有由藉。」又說：「業之成也，似難改移。」依此義，業的生起似有所憑藉，業的成就似難改移，世間人由此惑為因緣或自然性。",
+            "terms": [
+              {
+                "term": "循業發現",
+                "explanation": "隨著業力而顯現。交光說不循業不得發現，循業則不得不發現，兩邊都無自由。"
+              },
+              {
+                "term": "世間無知",
+                "explanation": "世間人不知道。與知此義的人不同，是被迷惑的一邊。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "依緣和合而生。交光說是執業生起的近由所惑。"
+              },
+              {
+                "term": "自然性",
+                "explanation": "不依緣自己如此。交光說是執業難改移的現量（現前所見）所惑。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42749,7 +45286,7 @@
       "sentence_id": "T19n0945_003_p0040_s033",
       "source_text": "皆是識心分別計度，但有言說，都無實義。」",
       "source_hash": "sha256:29445d5af92d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42806,6 +45343,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "全都是識心分別計度，只有言說，都沒有實義。」",
+            "colloquial_translation": "這些全是識心在分別、推度，說法而已，並沒有真實的義理。」",
+            "dharma_analysis": "這句總斷：全是識心分別計度，只有言說，沒有實義。依經文直述，這裡的分別指識心妄生區別而推度，不是辨別事物。憨山《通議》說：「此計四大和合發明者妄矣！」交光《正脈疏》說：「向使只隨心應量，而不必循業，則眾生皆應達唯心之旨，而不至種種惑矣。」依此義，所惑之計是妄，若只隨心應量便不至有種種惑；言說無實義則依經文直述。",
+            "terms": [
+              {
+                "term": "識心",
+                "explanation": "能分別的心識。與真性不同，是計度的主體。"
+              },
+              {
+                "term": "分別計度",
+                "explanation": "以識心妄生區別而推度。此處指妄生區別的分別心；與如實知見不同。"
+              },
+              {
+                "term": "言說",
+                "explanation": "只有說法。與實義相對，是計度的結果。"
+              },
+              {
+                "term": "實義",
+                "explanation": "真實的義理。與言說相對，是所惑之說沒有的。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42813,7 +45384,7 @@
       "sentence_id": "T19n0945_003_p0041_s001",
       "source_text": "爾時，阿難及諸大眾，蒙佛如來微妙開示，身心蕩然得無罣礙。",
       "source_hash": "sha256:c08d51aa7109",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42870,6 +45441,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "那時，阿難和大眾，承蒙佛如來微妙的開示，身心蕩然，得到沒有罣礙。",
+            "colloquial_translation": "這時候，阿難和在場的大眾，蒙受佛如來微妙的開示，身和心都豁然開闊，得到了沒有牽掛阻礙的自在。",
+            "dharma_analysis": "這句寫阿難與大眾蒙開示而身心無罣礙：蒙佛如來微妙開示，身心蕩然，得無罣礙。交光《正脈疏》說：「無罣礙者，妄身妄心不復繫罣隔礙也。」又說，微妙開示是承破妄顯真各文而總撮大要。憨山《通議》說：「自非如來大悲開示，何以一旦超悟至此哉？」依此義，無罣礙是妄身妄心不再繫罣。",
+            "terms": [
+              {
+                "term": "微妙開示",
+                "explanation": "微妙的開示。交光說是承破妄顯真各文的總撮大要。"
+              },
+              {
+                "term": "身心蕩然",
+                "explanation": "身指法身，心指真心，蕩然是周遍的樣子。交光說，法身真心本自現成，悟時不再被妄身妄心繫縛。"
+              },
+              {
+                "term": "無罣礙",
+                "explanation": "沒有罣礙。交光說是妄身妄心不再繫罣隔礙。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42877,7 +45478,7 @@
       "sentence_id": "T19n0945_003_p0041_s002",
       "source_text": "是諸大眾，各各自知心遍十方，見十方空如觀掌中所持葉物。",
       "source_hash": "sha256:81c8ad8d65fa",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42935,6 +45536,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "這些大眾各自知道心遍滿十方，看見十方虛空，就像觀看手掌中所拿的葉片物。",
+            "colloquial_translation": "在場的大眾，每個人都知道自己的心遍滿十方，看十方虛空，就像看手裡拿著的一片葉子。",
+            "dharma_analysis": "大眾自知心遍十方被寫出：各各自知心遍十方，見十方空如觀掌中所持葉物。交光《正脈疏》說：「眾則位兼深淺，知則悟兼證解。」又說：「由心觀空，故空小如葉耳。」憨山《通議》說：「向以虗空為大，今悟妙心廣大，故觀十方空如手持葉物耳！」依此義，交光重在大眾位有深淺、知有證解，憨山重在原以虛空為大、今悟心更廣大，兩家各取一面。",
+            "terms": [
+              {
+                "term": "自知",
+                "explanation": "自己知道。交光說知則悟兼證解。"
+              },
+              {
+                "term": "心遍十方",
+                "explanation": "心遍滿十方。交光說是極盡十方之量。"
+              },
+              {
+                "term": "見十方空",
+                "explanation": "看見十方虛空。交光說虛空是依報最大者。"
+              },
+              {
+                "term": "掌中所持葉物",
+                "explanation": "手掌中所拿的葉片物。交光說是貝葉，常持以書字。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42942,7 +45577,7 @@
       "sentence_id": "T19n0945_003_p0041_s003",
       "source_text": "一切世間諸所有物，皆即菩提妙明元心，心精遍圓含裹十方。",
       "source_hash": "sha256:1a65b0453106",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42999,6 +45634,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "一切世間所有的物，都即是菩提妙明元心，心精遍滿圓融，含裹十方。",
+            "colloquial_translation": "世間所有的一切東西，全都就是菩提妙明的本心；心精周遍圓滿，把十方都含裹在裡面。",
+            "dharma_analysis": "悟物即是心的大眾被寫出：一切物皆即菩提妙明元心，心精遍圓含裹十方。交光說，妙明元即如來藏心，今悟全物皆心，純真無妄。交光《正脈疏》又說：「首二句即器界萬法，俱屬依報。」又說菩提指本覺果體。又說：「心精徧圓，含裹十方，是為法身。」憨山說，向以諸物作障，今了知一切物即是心。依此義，萬物是心所含裹，不是障。",
+            "terms": [
+              {
+                "term": "一切世間諸所有物",
+                "explanation": "一切世間所有之物，屬依報（眾生所依的器界）。交光說，首二句即器界萬法，俱屬依報。"
+              },
+              {
+                "term": "菩提妙明元心",
+                "explanation": "菩提的妙明本心。交光說菩提指本覺果體。交光說妙明元即如來藏心，今悟全物皆心。"
+              },
+              {
+                "term": "心精遍圓",
+                "explanation": "心精遍圓含裹十方，這樣的身叫法身（與肉身含裹五臟不同）。"
+              },
+              {
+                "term": "含裹十方",
+                "explanation": "含裹十方。交光說是以含裹為相的法身，與肉身含裹五臟不同。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43006,7 +45675,7 @@
       "sentence_id": "T19n0945_003_p0041_s004",
       "source_text": "反觀父母所生之身，猶彼十方虛空之中吹一微塵，若存若亡；",
       "source_hash": "sha256:ce2f27305d36",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43063,6 +45732,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "反觀父母所生的身，如同那十方虛空之中吹起一粒微塵，若存若亡；",
+            "colloquial_translation": "回頭看父母所生的這個身體，就像十方虛空裡吹起的一粒微塵，一會兒像在、一會兒像不在；",
+            "dharma_analysis": "反觀肉身渺小的大眾被寫出：反觀父母所生之身，如十方虛空中吹起一粒微塵，若存若亡。交光《正脈疏》說：「十方虗空，喻能形之法身。」又說：「微塵，喻所形之肉身。」又說：「若存若亡，狀其渺漠將淪於盡。」憨山《通議》說，向來認這身為實而生愛戀，今則反觀此身如十方空中的一塵。依此義，虛空與微塵是以法身對比肉身而說。",
+            "terms": [
+              {
+                "term": "父母所生之身",
+                "explanation": "父母所生的身，即肉身。交光說是屬正報。"
+              },
+              {
+                "term": "十方虛空",
+                "explanation": "十個方向的虛空。交光說它喻能形的法身（領上文法身虛豁曠蕩、包越虛空之外）；法身指悟後所獲的清淨妙法身，不是肉身。"
+              },
+              {
+                "term": "吹一微塵",
+                "explanation": "吹起一粒微塵。交光說喻所形的肉身。"
+              },
+              {
+                "term": "若存若亡",
+                "explanation": "像存在又像不存在。交光說是狀其渺漠將淪於盡。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43070,7 +45773,7 @@
       "sentence_id": "T19n0945_003_p0041_s005",
       "source_text": "如湛巨海流一浮漚，起滅無從。",
       "source_hash": "sha256:7c0b06165340",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43128,6 +45831,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "如同湛然巨海中流出一個浮泡，生起與滅去都沒有所從。",
+            "colloquial_translation": "就像清澈大海裡冒出的一個泡沫，冒起、破滅，都找不到從哪裡來、往哪裡去。",
+            "dharma_analysis": "這句再以浮漚喻肉身：如湛然巨海流出一個浮漚，起滅無從。交光《正脈疏》說：「湛明不動，巨表無邊。」又說：「起滅無從者，起無從來，滅無從去也。」憨山《通議》說，向來認這身為實，今則反觀此身如湛巨海中浮起的一漚，起滅無從，了不可得。依此義，海喻湛明無邊，漚喻身的起滅都無所從。",
+            "terms": [
+              {
+                "term": "湛巨海",
+                "explanation": "湛明不動的巨海。交光說湛是湛明不動，巨表無邊。"
+              },
+              {
+                "term": "一浮漚",
+                "explanation": "一個浮起的水泡。是用來比喻肉身的起滅。"
+              },
+              {
+                "term": "起滅無從",
+                "explanation": "生起沒有來處、滅去沒有去處。交光說起無從來，滅無從去。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43135,7 +45868,7 @@
       "sentence_id": "T19n0945_003_p0041_s006",
       "source_text": "了然自知獲本妙心，常住不滅。",
       "source_hash": "sha256:49f2da863474",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43192,6 +45925,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "明白清楚地自己知道，獲得本來的妙心，常住不滅。",
+            "colloquial_translation": "清清楚楚地自己明白了，得到了本來就有的妙心，常住不滅。",
+            "dharma_analysis": "大眾悟後所得在此寫明：了然自知，獲本妙心，常住不滅。交光《正脈疏》說：「了然自知者，指掌分明，不由他悟也。」又說：「本妙心者，本來面目，恒徧一切，但惟迷不自知，非今新得也。」又說：「常無始終，住無去來，無始終去來，故永不滅矣。」憨山《通議》說，一向迷真而執妄想生滅為心，今則了悟。依此義，本妙心不是新得。",
+            "terms": [
+              {
+                "term": "了然自知",
+                "explanation": "明白清楚地自己知道。交光說是指掌分明，不由他悟。"
+              },
+              {
+                "term": "本妙心",
+                "explanation": "本來就有的妙心。交光說是本來面目，非今新得。"
+              },
+              {
+                "term": "常住不滅",
+                "explanation": "常住而不滅。交光說常無始終，住無去來，故永不滅。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43199,7 +45962,7 @@
       "sentence_id": "T19n0945_003_p0041_s007",
       "source_text": "禮佛合掌，得未曾有，於如來前說偈讚佛：",
       "source_hash": "sha256:bfd93deea16f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43257,6 +46020,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "禮佛合掌，得到未曾有，在如來面前說偈讚佛：",
+            "colloquial_translation": "向佛頂禮、合起手掌，得到從未有過的體會，在如來面前說了偈頌來讚歎佛：",
+            "dharma_analysis": "這句寫大眾禮佛後說偈：禮佛合掌，得未曾有，於如來前說偈讚佛。交光《正脈疏》說：「得未曾有，言從來未得此等妙悟，而今始得之。」又說：「除圓教菩薩元具圓解者，其餘凡小權教，皆得未曾有也。」憨山《通議》說：「故說偈陳情讚佛。」依此義，得未曾有是從來未得此等妙悟而今始得，說偈是陳情讚佛。",
+            "terms": [
+              {
+                "term": "禮佛合掌",
+                "explanation": "向佛禮拜、合起手掌。是表達恭敬的動作。"
+              },
+              {
+                "term": "得未曾有",
+                "explanation": "得到從未有過的。交光說是從來未得此等妙悟而今始得。"
+              },
+              {
+                "term": "說偈讚佛",
+                "explanation": "說出偈頌讚歎佛。憨山說是說偈陳情讚佛。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43264,7 +46057,7 @@
       "sentence_id": "T19n0945_003_p0042_s001",
       "source_text": "「妙湛總持不動尊，首楞嚴王世希有！",
       "source_hash": "sha256:3e435a7ec522",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43321,6 +46114,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "「妙湛、總持、不動的尊者，首楞嚴王，世間稀有！",
+            "colloquial_translation": "「您是妙湛、總持、不動的世尊；首楞嚴王這個法，世間少有！",
+            "dharma_analysis": "這是阿難讚佛的偈頭：妙湛總持不動尊，首楞嚴王世希有。交光《正脈疏》引孤山說：「妙湛讚真諦，般若德也。」又說：「不動讚中諦，法身德也。」憨山《通議》說：「以此法身為諸法體，三德具足，故曰總持。」又說：「初句讚佛，此單讚佛法身而三身具焉，不必別也。」依此義，孤山分配三諦三德，憨山單讚法身而具三身，兩家並陳。",
+            "terms": [
+              {
+                "term": "妙湛",
+                "explanation": "孤山說讚真諦、般若德；憨山說清淨妙法身湛然應一切。"
+              },
+              {
+                "term": "總持",
+                "explanation": "孤山說讚俗諦、解脫德；憨山說以法身為諸法體、三德具足。"
+              },
+              {
+                "term": "不動尊",
+                "explanation": "世尊十號之一。孤山說不動讚中諦、法身德（妙湛讚真諦、總持讚俗諦、不動讚中諦，三者合為三諦）；憨山說單讚法身而三身具焉，三身指法身、報身、化身。"
+              },
+              {
+                "term": "首楞嚴王",
+                "explanation": "憨山說這句讚法，指大佛頂首楞嚴王。"
+              },
+              {
+                "term": "世希有",
+                "explanation": "世間少有。是對首楞嚴王的讚歎。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43328,7 +46159,7 @@
       "sentence_id": "T19n0945_003_p0042_s002",
       "source_text": "銷我億劫顛倒想，不歷僧祇獲法身。",
       "source_hash": "sha256:6d33fe132668",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43384,6 +46215,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "銷去我億劫的顛倒想，不經歷僧祇劫就獲得法身。",
+            "colloquial_translation": "我多少劫以來的顛倒妄想都消除了，不必經過無數長劫，就得到了法身。",
+            "dharma_analysis": "這句陳說獲益：銷我億劫顛倒想，不歷僧祇獲法身。憨山《通議》說：「議曰：此二句通陳獲益也。」又說：「從前所徵破者，而佛呵云皆由執此顛倒妄想誤為真實，今皆了悟，盡淨消除。」又說：「正所謂狂心不歇，歇即菩提，勝淨明心本周法界，不從人得，何藉劬勞肯綮修證也。」依此義，顛倒想是誤以妄想為真實，今盡淨消除，所以不經僧祇就獲法身。",
+            "terms": [
+              {
+                "term": "億劫顛倒想",
+                "explanation": "多劫以來的顛倒妄想。憨山說是誤把妄想當真實。"
+              },
+              {
+                "term": "不歷僧祇",
+                "explanation": "僧祇是梵語音譯（阿僧祇），指無數的極長劫數；不歷僧祇是不經歷僧祇劫。"
+              },
+              {
+                "term": "獲法身",
+                "explanation": "獲得法身。憨山說悟後頓獲，不須更歷僧祇。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43391,7 +46251,7 @@
       "sentence_id": "T19n0945_003_p0042_s003",
       "source_text": "願今得果成寶王，還度如是恒沙眾；",
       "source_hash": "sha256:95fe54259d79",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43448,6 +46308,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "願現在得到果位成為寶王，再回來度像這樣如恆河沙數的眾生；",
+            "colloquial_translation": "我發願現在就證得佛果、成為法寶之王，再回頭來度脫像這樣數如恆河沙的眾生；",
+            "dharma_analysis": "這句發大願：願今得果成寶王，還度恒沙眾。交光《正脈疏》說，首二句大端是自利上求佛界、利他下度眾生；溫陵分智心、悲心，孤山分佛道誓成、眾生誓度。交光自判：首句攝煩惱誓斷，斷盡煩惱方究竟佛道；次句攝法門誓學，備達法門方廣度眾生。憨山說，小乘（聲聞、緣覺乘）一向不肯利生，今悟無心外眾生，故願度恆沙眾。依此義，都是上求下化。",
+            "terms": [
+              {
+                "term": "願今得果",
+                "explanation": "願現在得究竟菩提之果。今字有求其不久即成、不待僧祇之意。"
+              },
+              {
+                "term": "成寶王",
+                "explanation": "成為寶王。交光說寶王是稱位為大寶。"
+              },
+              {
+                "term": "還度",
+                "explanation": "還回來度。交光說不止願成佛，更還願度眾生，不是待成後才度。"
+              },
+              {
+                "term": "恒沙眾",
+                "explanation": "如恆河沙數的眾生。憨山說悟無心外之眾生，故願度恆沙之眾。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43455,7 +46349,7 @@
       "sentence_id": "T19n0945_003_p0042_s004",
       "source_text": "將此深心奉塵剎，是則名為報佛恩。",
       "source_hash": "sha256:08165493c084",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43513,6 +46407,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "把這深心奉獻給塵剎，這就稱為報佛恩。",
+            "colloquial_translation": "把這個深切的心願奉獻給無數佛剎，這樣就叫做報答佛的恩。",
+            "dharma_analysis": "這句以深心報佛恩：將此深心奉塵剎，是則名為報佛恩。交光《正脈疏》說：「報佛恩者，葢雙運二種深心，以莊嚴一切佛土，為報佛微妙開示之恩也。」又說，奉塵剎若只解作侍佛度生，偏屬似非。憨山《通議》說：「上求下化是謂深心，將此深心以奉多佛，所感佛恩而無可報者，唯此利生可報耳！」依此義，兩家對奉塵剎的解法不同，並陳。",
+            "terms": [
+              {
+                "term": "深心",
+                "explanation": "上求下化的心。憨山說上求下化是謂深心；交光說雙運二種深心。"
+              },
+              {
+                "term": "奉塵剎",
+                "explanation": "奉獻給塵剎。憨山說是奉多佛；交光說以莊嚴佛土釋之較切。"
+              },
+              {
+                "term": "報佛恩",
+                "explanation": "報答佛恩。交光說是以莊嚴佛土報佛微妙開示之恩；憨山說唯此利生可報。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43520,7 +46444,7 @@
       "sentence_id": "T19n0945_003_p0042_s005",
       "source_text": "伏請世尊為證明，五濁惡世誓先入，如一眾生未成佛，終不於此取泥洹。",
       "source_hash": "sha256:73879e489cc7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43577,6 +46501,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "伏請世尊為我作證明，五濁惡世我誓願先進入，如果有一個眾生沒有成佛，我終不在此取泥洹。",
+            "colloquial_translation": "懇請世尊為我作證，在五濁惡世，我發誓先進去；只要還有一個眾生沒有成佛，我就絕不在這裡入涅槃。",
+            "dharma_analysis": "這句請證明並立誓：伏請世尊為證明，五濁惡世誓先入，一眾生未成佛，終不取泥洹。交光《正脈疏》說：「請證明者，求以威神加被，令其終不違於本願也。」又說五濁是劫濁、見濁、煩惱濁、眾生濁、命濁。憨山說，五濁惡世難入而今誓入，仗如來加被庶遠魔事（魔的擾亂），所以請證明。依此義，兩家都說請證明是求加被，一說不違本願，一說遠魔事。",
+            "terms": [
+              {
+                "term": "證明",
+                "explanation": "請佛作證明。交光說是求以威神加被，令終不違於本願。"
+              },
+              {
+                "term": "五濁惡世",
+                "explanation": "五濁的惡世。交光說五濁是劫濁、見濁、煩惱濁、眾生濁、命濁。"
+              },
+              {
+                "term": "誓先入",
+                "explanation": "發誓先進入。交光說有悲愍心與勇猛心兩意。"
+              },
+              {
+                "term": "一眾生未成佛",
+                "explanation": "只要有一個眾生沒有成佛。是誓願度盡眾生的條件。"
+              },
+              {
+                "term": "終不於此取泥洹",
+                "explanation": "泥洹是梵語音譯，此云滅度，是涅槃的別名。終不於此取泥洹，是不取二乘獨得的泥洹，也不取諸佛的泥洹，眾生度盡方證菩提。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43584,7 +46546,7 @@
       "sentence_id": "T19n0945_003_p0042_s006",
       "source_text": "大雄大力大慈悲！",
       "source_hash": "sha256:4545bda937ee",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43642,6 +46604,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "大雄啊、大力啊、大慈悲啊！",
+            "colloquial_translation": "具大雄、大力、大慈悲的世尊啊！",
+            "dharma_analysis": "這是呼稱世尊的句子：大雄、大力、大慈悲。交光《正脈疏》說，能破眾生惑的堅體叫大雄，能拔眾生惑的深根叫大力，究竟給眾生二嚴之樂叫大慈，究竟拔眾生二死之苦叫大悲。依此義，三個稱號是阿難立下誓願之後，稱佛能破惑拔苦、與樂拔苦的德號，位置在誓願與下面的請求之間。",
+            "terms": [
+              {
+                "term": "大雄",
+                "explanation": "能破眾生惑的堅體，稱佛破惑之德。"
+              },
+              {
+                "term": "大力",
+                "explanation": "能拔眾生惑的深根，稱佛拔惑之德。"
+              },
+              {
+                "term": "大慈悲",
+                "explanation": "大慈是究竟給眾生二嚴之樂，大悲是究竟拔眾生二死之苦。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43649,7 +46640,7 @@
       "sentence_id": "T19n0945_003_p0042_s007",
       "source_text": "希更審除微細惑；",
       "source_hash": "sha256:cc6ac8bb41c6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43706,6 +46697,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "希望更詳審地除去微細的惑；",
+            "colloquial_translation": "盼望您再詳細審察，替我除掉微細的惑；",
+            "dharma_analysis": "除去微細惑的請求出自阿難：盼望世尊再詳審地除去微細的惑。交光《正脈疏》說，微細惑該攝塵沙惑及根本無明別惑；希除是求佛以大雄大力加被，破其體而拔其根。依此義，這句是阿難在呼告世尊之後，請求佛加被除去初悟後仍存的微細惑，位置在呼告與登無上覺的願望之間。",
+            "terms": [
+              {
+                "term": "希",
+                "explanation": "盼望、懇求之意，是阿難偈中向佛請求的語氣詞。交光說希除是求佛以大雄大力加被，破微細惑之體而拔其根，所以這裡的盼望不是泛泛的希望，而是求佛加被除惑。"
+              },
+              {
+                "term": "審除",
+                "explanation": "詳審而除去。是請求的方式。"
+              },
+              {
+                "term": "微細惑",
+                "explanation": "該攝塵沙惑及根本無明別惑的微細之惑，是阿難初悟後仍存、請佛審除的對象。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43713,7 +46733,7 @@
       "sentence_id": "T19n0945_003_p0042_s008",
       "source_text": "令我早登無上覺，於十方界坐道場。",
       "source_hash": "sha256:f7de4133f120",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43771,6 +46791,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "令我早日登上無上覺，在十方世界坐於道場。",
+            "colloquial_translation": "讓我早日登上無上的覺悟，在十方世界都能坐在道場。",
+            "dharma_analysis": "這句續寫請求的目的：令我早登無上覺，於十方界坐道場。交光《正脈疏》說：「登無上覺者，求佛以大悲加之，盡二死而究竟法身。」又說：「坐道場者，求佛以大慈加之，滿二嚴而現座說法，方是果後度生矣。」憨山《通議》說：「意欲速證菩提於十方現坐道場也。」依此義，登無上覺與坐道場是請佛以慈悲加被的兩個目標。",
+            "terms": [
+              {
+                "term": "早登",
+                "explanation": "早日登上。交光說早字與今字同。"
+              },
+              {
+                "term": "無上覺",
+                "explanation": "無上的覺。交光說登無上覺是盡二死而究竟法身。"
+              },
+              {
+                "term": "十方界",
+                "explanation": "十方世界。是坐道場之處。"
+              },
+              {
+                "term": "坐道場",
+                "explanation": "坐在道場。交光說是滿二嚴而現座說法，方是果後度生。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43778,7 +46832,7 @@
       "sentence_id": "T19n0945_003_p0042_s009",
       "source_text": "舜若多性可銷亡，爍迦囉心無動轉！」",
       "source_hash": "sha256:b8fff77a84fe",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43835,6 +46889,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "舜若多的性可以銷亡，爍迦囉的心沒有動轉！」",
+            "colloquial_translation": "就算空性都可能消亡，我這堅固的心也不會動搖！」",
+            "dharma_analysis": "這句立堅固不退的誓：舜若多性可銷亡，爍迦囉心無動轉。憨山《通議》說：「議曰：此誓不退堅固心也。」又說：「意謂虗空無形可使銷亡，而我願力堅固之心永無動轉。」交光《正脈疏》引溫陵說：「謂空性無體，尚可銷亡，「我心堅固，終無動轉。」依此義，舜若多譯為空，爍迦囉譯為堅固，兩家都以空性可銷而我心不動作對比。",
+            "terms": [
+              {
+                "term": "舜若多",
+                "explanation": "梵語，這裡譯為空。憨山說譯虛空，溫陵說譯空。"
+              },
+              {
+                "term": "可銷亡",
+                "explanation": "可以銷亡。是以空性無體來襯托下句的堅固。"
+              },
+              {
+                "term": "爍迦囉",
+                "explanation": "梵語，這裡譯為堅固。"
+              },
+              {
+                "term": "無動轉",
+                "explanation": "沒有動搖轉變。是堅固心的表現。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43842,7 +46930,7 @@
       "sentence_id": "T19n0945_003_p0043_s001",
       "source_text": "大佛頂萬行首楞嚴經卷第三",
       "source_hash": "sha256:0bf52f3b30d4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43895,6 +46983,25 @@
               {
                 "term": "如來藏",
                 "explanation": "眾生本具的佛性真心，含藏如來一切功德，雖被煩惱纏縛而本性不變。與生滅識心相對，它是七大當體的真實體性。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-19T10:55:47+08:00",
+          "content": {
+            "literal_translation": "大佛頂萬行首楞嚴經，第三卷。",
+            "colloquial_translation": "《大佛頂萬行首楞嚴經》第三卷到此結束。",
+            "dharma_analysis": "卷第三的卷末題記在此收束本卷。依經文直述，這句只標出經名與卷次，表示卷第三到此結束，位置在阿難所說的偈頌全部說完之後、下一卷開始之前；這句不寫任何義理，也不預演下一卷的內容。",
+            "terms": [
+              {
+                "term": "大佛頂萬行首楞嚴經",
+                "explanation": "本經的經名。這裡是卷第三的卷末題記。"
               }
             ]
           }
