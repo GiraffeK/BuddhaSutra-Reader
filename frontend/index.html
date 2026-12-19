@@ -9,13 +9,13 @@
   <meta name="apple-mobile-web-app-title" content="大藏經閱讀" />
   <link rel="manifest" href="./manifest.json" />
   <title>大正新脩大藏經｜AI 白話翻譯與古大德註疏系統</title>
-  <link rel="stylesheet" href="./styles.css?v=Ver2.29" />
+  <link rel="stylesheet" href="./styles.css?v=Ver2.30" />
   <script>
     // Ver2.02 修復（2026-12-17）：版本自檢防混合版本供檔。推送後 Pages 傳播期間，
     // 瀏覽器快取可能拿到舊 index/app.js 而資料檔已更新（徽章舊版、首頁卡缺漏、譯文未載入）。
     // 以 no-cache 讀 builtin_stats 的 site_version 與本頁版本比對，不一致則帶破快取參數重載一次。
     (function () {
-      var PAGE_VERSION = "Ver2.29";
+      var PAGE_VERSION = "Ver2.30";
       try {
         fetch("./data/builtin_stats.json", { cache: "no-cache" })
           .then(function (r) { return r.ok ? r.json() : null; })
@@ -96,7 +96,7 @@
       } catch (e) {}
       try {
         if (window.fetch) {
-          window.__prayerBgTextPromise = fetch("./assets/buddha-prayer.b64.txt?v=" + "Ver2.29")
+          window.__prayerBgTextPromise = fetch("./assets/buddha-prayer.b64.txt?v=" + "Ver2.30")
             .then(function (r) { return r.ok ? r.text() : ""; })
             .catch(function () { return ""; });
         }
@@ -182,7 +182,7 @@
       <div class="brand-block">
         <span class="brand-title">大正新脩大藏經・AI 翻譯與古大德註疏</span>
         <span id="mobileBrandSutraTitle" class="mobile-brand-sutra">大正新脩大藏經</span>
-        <span id="topbarVersionSub" class="brand-sub" title="目前版本">Ver2.29</span>
+        <span id="topbarVersionSub" class="brand-sub" title="目前版本">Ver2.30</span>
       </div>
     </div>
 
@@ -517,7 +517,7 @@
   <div id="byokModal" class="modal-backdrop" style="display:none;">
     <div class="modal-card">
       <div class="modal-header">
-        <h3><svg class="uico uico-head uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.29</span></h3>
+        <h3><svg class="uico uico-head uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.30</span></h3>
         <button id="closeByokModalBtn" class="modal-close-btn" aria-label="關閉"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
       </div>
       <div class="settings-main-tabs" role="tablist" aria-label="設定分類">
@@ -700,7 +700,7 @@
         <div id="settingsPaneHelp" data-settings-pane="help" style="display:none;">
           <div id="settingsHelpMount">
           <div id="helpContentShared">
-          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.29）</h4>
+          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.30）</h4>
           <p class="modal-desc" style="font-size:12.5px; margin-bottom:10px;">
             點選下列各節標題即可展開／收合詳細步驟；本說明書亦已備妥 Word 完整版（<code>docs/大正新脩大藏經AI閱讀系統_使用說明書.docx</code>）。
           </p>
@@ -1142,6 +1142,6 @@
        首頁時 appShell display:none 連提示一併消失，首頁分享複製成功卻看不見提示） -->
   <div id="cbetaToast" class="cbeta-toast" style="display:none;" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=Ver2.29"></script>
+  <script src="./app.js?v=Ver2.30"></script>
 </body>
 </html>
