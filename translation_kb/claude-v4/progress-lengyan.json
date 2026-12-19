@@ -3,7 +3,7 @@
   "sutra_name": "楞嚴經",
   "version_id": "v4_claude_1",
   "state": "awaiting_checkpoint",
-  "current_segment": "C1",
+  "current_segment": "C2",
   "neon_completed": {
     "segments": [
       1,
@@ -23,7 +23,7 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "checkpoint",
+      "status": "passed",
       "checkpoint": {
         "state": "CHECKPOINT",
         "sutra": "lengyan",
@@ -42,7 +42,16 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "pending"
+      "status": "checkpoint",
+      "checkpoint": {
+        "state": "CHECKPOINT",
+        "sutra": "lengyan",
+        "segment": "C2",
+        "batches": "L-021-L-040",
+        "done": 20,
+        "failed": [],
+        "awaiting": "Muse 三層門驗收"
+      }
     },
     {
       "segment": "C3",
@@ -306,122 +315,182 @@
     "L-021": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-021.json",
+      "self_check": "pass",
+      "note": "名相/呼告字數修正1次；引據6條"
     },
     "L-022": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-022.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 1 句（p0039_s001 裸呼告）"
     },
     "L-023": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-023.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 1 句（p0039_s025 裸呼告）"
     },
     "L-024": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-024.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 1 句（p0040_s001 裸呼告）"
     },
     "L-025": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-025.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-026": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-026.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 1 句（p0040_s025 裸呼告）"
     },
     "L-027": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-027.json",
+      "self_check": "pass",
+      "note": "直譯與經文同形修正1次；insufficient_excerpt 4 句（大雄呼稱、希更審除、卷三卷末題記，另1句見名相）"
     },
     "L-028": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-028.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 1 句（譯者署名）"
     },
     "L-029": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-029.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 0 句"
     },
     "L-030": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-030.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 0 句；s017/s018 僅科段型引據，法義降格為方向一致"
     },
     "L-031": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-031.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 1 句（p0011_s001 裸呼告）；首次驗證 q3 缺 ref，已修正重驗通過"
     },
     "L-032": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-032.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 1 句（p0011_s012 裸呼告）；s019 僅方向一致引據"
     },
     "L-033": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-033.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 5 句（何以故、富樓那×2、於意云何、世尊，皆裸呼告或徵問語）"
     },
     "L-034": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-034.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 5 句（裸呼告/徵問語：p0020_s001,s005,s006,s008；另 p0020_s001 呼名）"
     },
     "L-035": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-035.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 2 句（p0020_s021 徵問語、s022 裸呼告）；s010/s011 僅方向一致引據"
     },
     "L-036": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-036.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 1 句（p0021_s001 裸呼告）"
     },
     "L-037": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-037.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 8 句（s014、s015–s021：該段註疏無逐句判釋，其中 s015–s021 為無判釋段的即句系列）"
     },
     "L-038": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-038.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 1 句（p0023_s003 徵問語）"
     },
     "L-039": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-039.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 1 句（p0025_s014 裸呼告）"
     },
     "L-040": {
       "segment": "C2",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-040.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 2 句（p0027_s005、p0028_s003 裸呼告）"
     },
     "L-041": {
       "segment": "C3",

@@ -1,0 +1,649 @@
+{
+ "pack": "claude-lengyan-handover-v1",
+ "sutra_id": "T19n0945",
+ "batch_no": "L-033",
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T19n0945_004_p0014_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_tongyi",
+    "jiaoguang_zhengmai"
+   ],
+   "content": {
+    "literal_translation": "富樓那說：「像這樣的迷人，也不是因迷，又不是因悟。",
+    "colloquial_translation": "富樓那說：「這樣的迷路人，既不是因為迷而有，也不是因為悟而出。",
+    "dharma_analysis": "此句是富樓那回答佛前問：如此迷人既不因迷，也不因悟。憨山說迷方一喻是使人知道昔本不迷，今亦無悟；交光說法中只說妄依真起，如影依鏡現，並非鏡自生，且迷方者悟在他方、迷在此方，不能以他方之悟為此方之迷根。",
+    "terms": [
+     {
+      "term": "如是迷人",
+      "explanation": "像這樣的迷人。指佛所設迷方之喻中的人。"
+     },
+     {
+      "term": "不因迷又不因悟",
+      "explanation": "既不因迷，又不因悟。交光說迷不自為生迷之根，悟也不作生迷之根。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_tongyi",
+     "paragraph_ref": "X12n0279_j04_p0047",
+     "quote": "迷方一喻，使知昔本不迷，今亦無悟。",
+     "supports": "迷方一喻使知昔本不迷，今亦無悟。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0165",
+     "quote": "答：法中正不許真能起妄，惟說妄依真起，如影依鏡現，終非鏡自生也。",
+     "supports": "妄依真起，如影依鏡現，終非鏡自生。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0165",
+     "quote": "且迷方者，悟在他方，迷在此方，豈以他方之悟，為此方之迷根乎？",
+     "supports": "他方之悟不為此方之迷根。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「富樓那言：如是迷人，亦不因迷又不因悟」：答語一句，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "憨山引句回對 X12n0279_j04_p0047「迷方一喻，使知昔本不迷，今亦無悟。」；交光引句回對 X12n0275_j04_p0165「答：法中正不許真能起妄，惟說妄依真起，如影依鏡現，終非鏡自生也。」；交光引句回對 X12n0275_j04_p0165「且迷方者，悟在他方，迷在此方，豈以他方之悟，為此方之迷根乎？」。三處引句皆為完整判釋句，憨山一句、交光兩句，方向一致。",
+    "q4_landing": "落點止於不因迷也不因悟，不預演何以故。",
+    "q5_terms": "專名清單：如是迷人→已釋；不因迷又不因悟→已釋。",
+    "q6_redundancy": "本句為答語的結論，與上句佛之問層次不同。"
+   }
+  },
+  {
+   "sentence_id": "T19n0945_004_p0014_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "為什麼呢？",
+    "colloquial_translation": "為什麼會這樣呢？",
+    "dharma_analysis": "這是承接句，只點出前一句結論之後、理由之前的位置，用何以故提起下文的理由。依經文直述，這句不寫任何義理，也不預演下句迷本無根的內容。",
+    "terms": [
+     {
+      "term": "何以故",
+      "explanation": "為什麼。徵問語，提起下文的理由。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「何以故」：三字徵問，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "X12n0279_j04_p0047 與 X12n0275_j04_p0163 只是談四喻與下文理由的段落，沒有一句說這個徵問轉折，故不立引據，法義只依經文直述。",
+    "q4_landing": "承接落點只寫次第位置。",
+    "q5_terms": "專名清單：何以故→已釋。",
+    "q6_redundancy": "只點徵問與次第，不預演下句，無雷同。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T19n0945_004_p0014_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_tongyi",
+    "jiaoguang_zhengmai"
+   ],
+   "content": {
+    "literal_translation": "迷本來沒有根，怎麼會因迷而有？",
+    "colloquial_translation": "迷本來沒有根，怎能是因迷而有？",
+    "dharma_analysis": "此句是答語的第一個理由：迷本無根，怎能因迷而有。交光說迷本無根，是諸法展轉皆因無明，而無明更無所因；又說迷不自為生迷之根，是回答因迷之難。憨山說迷方一喻使知昔本不迷。",
+    "terms": [
+     {
+      "term": "迷本無根",
+      "explanation": "迷本來沒有根。交光說是諸法展轉皆因無明，無明更無所因。"
+     },
+     {
+      "term": "云何因迷",
+      "explanation": "怎麼因迷。交光說迷不自為生迷之根。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_tongyi",
+     "paragraph_ref": "X12n0279_j04_p0047",
+     "quote": "迷方一喻，使知昔本不迷，今亦無悟。",
+     "supports": "迷方一喻使知昔本不迷。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0163",
+     "quote": "迷本無根者，諸法展轉，皆因無明，而無明更無所因也。",
+     "supports": "迷本無根是無明更無所因。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0163",
+     "quote": "又迷不自為生迷之根，以原答因迷之難也。",
+     "supports": "迷不自為生迷之根，答因迷之難。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「迷本無根，云何因迷」：先斷後問，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "憨山引句回對 X12n0279_j04_p0047「迷方一喻，使知昔本不迷，今亦無悟。」；交光引句回對 X12n0275_j04_p0163「迷本無根者，諸法展轉，皆因無明，而無明更無所因也。」；交光引句回對 X12n0275_j04_p0163「又迷不自為生迷之根，以原答因迷之難也。」。三處引句皆為完整判釋句，憨山一句、交光兩句，方向一致。",
+    "q4_landing": "承接落點止於云何因迷，不預演悟非生迷。",
+    "q5_terms": "專名清單：迷本無根→已釋；云何因迷→已釋。",
+    "q6_redundancy": "本句答因迷，與下句答因悟各管一端，不重複。"
+   }
+  },
+  {
+   "sentence_id": "T19n0945_004_p0014_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_tongyi",
+    "jiaoguang_zhengmai"
+   ],
+   "content": {
+    "literal_translation": "悟不是生迷的，怎麼會因悟而出？」",
+    "colloquial_translation": "悟並不會生出迷，怎能是因悟而出？」",
+    "dharma_analysis": "此句是答語的第二個理由：悟不生迷，怎能因悟而出。交光說悟與迷相反，安得相生，所以悟也不作生迷之根，又說法中只說妄依真起，並非鏡自生；憨山說空華一喻使知悟不生迷。",
+    "terms": [
+     {
+      "term": "悟非生迷",
+      "explanation": "悟不是生迷的。交光說悟迷相反，安得相生。"
+     },
+     {
+      "term": "云何因悟",
+      "explanation": "怎麼因悟。交光說悟不作生迷之根。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_tongyi",
+     "paragraph_ref": "X12n0279_j04_p0047",
+     "quote": "空華一喻，使知真元無妄，悟不生迷。",
+     "supports": "空華一喻使知悟不生迷。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0163",
+     "quote": "悟非生迷者，悟迷相反，安得相生，故亦不作生迷之根也。",
+     "supports": "悟迷相反，安得相生。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0165",
+     "quote": "答：法中正不許真能起妄，惟說妄依真起，如影依鏡現，終非鏡自生也。",
+     "supports": "妄依真起，如影依鏡現，終非鏡自生。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「悟非生迷，云何因悟」：先斷後問，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "憨山引句回對 X12n0279_j04_p0047「空華一喻，使知真元無妄，悟不生迷。」；交光引句回對 X12n0275_j04_p0163「悟非生迷者，悟迷相反，安得相生，故亦不作生迷之根也。」；交光引句回對 X12n0275_j04_p0165「答：法中正不許真能起妄，惟說妄依真起，如影依鏡現，終非鏡自生也。」。三處引句皆為完整判釋句，憨山一句、交光兩句，方向一致。",
+    "q4_landing": "承接落點止於云何因悟，不預演佛的答喻。",
+    "q5_terms": "專名清單：悟非生迷→已釋；云何因悟→已釋。",
+    "q6_redundancy": "本句答因悟，與上句答因迷各管一端，不重複。"
+   }
+  },
+  {
+   "sentence_id": "T19n0945_004_p0015_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_tongyi",
+    "jiaoguang_zhengmai"
+   ],
+   "content": {
+    "literal_translation": "佛說：「那迷惑的人正在迷的時候，忽然有悟的人指示他令他悟；",
+    "colloquial_translation": "佛說：「那個迷惑的人正在迷糊的時候，忽然有個已經悟的人來指點他，讓他明白；",
+    "dharma_analysis": "此句說那迷惑的人正在迷時，忽然有悟人指示令他悟。交光說這裡所說的悟，須於指示之後久久觀省，忽然一朝四方朗然轉正，才算是悟，並以宗下教人絕解久久、忽然心空人法頓脫為現量實悟；憨山說迷方一喻使知昔本不迷，今亦無悟，兩家著眼不同。",
+    "terms": [
+     {
+      "term": "迷人正在迷時",
+      "explanation": "迷惑的人正在迷的時候。經文直述，是迷方之喻。"
+     },
+     {
+      "term": "悟人指示令悟",
+      "explanation": "悟的人指示令他悟。交光說須於指示之後久久觀省，方為悟。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_tongyi",
+     "paragraph_ref": "X12n0279_j04_p0047",
+     "quote": "迷方一喻，使知昔本不迷，今亦無悟。",
+     "supports": "迷方一喻使知昔本不迷，今亦無悟。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0169",
+     "quote": "答：此言悟者，亦須於指示之後，久久觀省，忽於一朝四方朗然轉正，始為悟也。",
+     "supports": "悟者須久久觀省，一朝四方朗然轉正，始為悟。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0169",
+     "quote": "觀省云者，正如宗下，教人絕解久久，及照參心，忽然心空，人法頓脫，方為現量實悟，永不復迷也。",
+     "supports": "觀省如宗下絕解久久，忽然心空，方為現量實悟。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「佛言：彼之迷人正在迷時，倐有悟人指示令悟」：喻中一事，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "憨山引句回對 X12n0279_j04_p0047「迷方一喻，使知昔本不迷，今亦無悟。」；交光引句回對 X12n0275_j04_p0169「答：此言悟者，亦須於指示之後，久久觀省，忽於一朝四方朗然轉正，始為悟也。」；交光引句回對 X12n0275_j04_p0169「觀省云者，正如宗下，教人絕解久久，及照參心，忽然心空，人法頓脫，方為現量實悟，永不復迷也。」。三處引句皆為完整判釋句，憨山一句、交光兩句；兩家著眼不同，並陳。",
+    "q4_landing": "落點止於指示令悟，不預演於意云何。",
+    "q5_terms": "專名清單：迷人正在迷時→已釋；悟人指示令悟→已釋。",
+    "q6_redundancy": "本句講悟人指示，與上句答語層次不同。"
+   }
+  },
+  {
+   "sentence_id": "T19n0945_004_p0015_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "富樓那啊！",
+    "colloquial_translation": "富樓那！",
+    "dharma_analysis": "這是呼告句，只呼富樓那之名，位置在悟人指示令悟之後、轉入下一個問句之前。依經文直述，這句只點呼名與次第，不寫任何義理，也不預演下句的內容。",
+    "terms": [
+     {
+      "term": "富樓那",
+      "explanation": "佛弟子，是被呼喚的聽法者。這句是譬喻鋪陳之後的呼名，標示轉入下一個問句。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「富樓那」：單純呼名，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "X12n0279_j04_p0047 與 X12n0275_j04_p0166 只是談迷方之喻的段落，沒有一句說這個呼名轉折，故不立引據，法義只依經文直述。",
+    "q4_landing": "裸呼告落點省略，只寫次第位置。",
+    "q5_terms": "專名清單：富樓那→已釋。",
+    "q6_redundancy": "只點呼名與次第，不預演下句，無雷同。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T19n0945_004_p0015_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "你的意思如何？",
+    "colloquial_translation": "你覺得怎麼樣？",
+    "dharma_analysis": "這是承接句，只點出呼名之後、正式發問之前的位置，用於意云何徵求對方的意見。依經文直述，這句不寫任何義理，也不預演下句此人縱迷的內容。",
+    "terms": [
+     {
+      "term": "於意云何",
+      "explanation": "你的意思如何。徵問語，請對方表示意見。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「於意云何」：四字徵問，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "X12n0279_j04_p0047 與 X12n0275_j04_p0166 只是談迷方之喻的段落，沒有一句說這個徵問轉折，故不立引據，法義只依經文直述。",
+    "q4_landing": "承接落點只寫次第位置。",
+    "q5_terms": "專名清單：於意云何→已釋。",
+    "q6_redundancy": "只點徵問與次第，不預演下句，無雷同。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T19n0945_004_p0015_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_tongyi",
+    "jiaoguang_zhengmai"
+   ],
+   "content": {
+    "literal_translation": "這人縱使迷，在這個聚落中還會再生迷嗎？」",
+    "colloquial_translation": "這個人就算原先迷了，在這個村落裡還會再產生迷惑嗎？」",
+    "dharma_analysis": "此句是佛的設問：此人縱使先前迷，於此聚落是否還會再生迷。交光說縱迷是縱使先迷，又說此處所說的悟，須於指示之後久久觀省，忽然一朝四方朗然轉正，才算是悟；憨山說迷方一喻使知昔本不迷，今亦無悟。",
+    "terms": [
+     {
+      "term": "此人縱迷",
+      "explanation": "這個人縱使迷。交光說縱迷是縱使先迷。"
+     },
+     {
+      "term": "更生迷不",
+      "explanation": "還會再生迷嗎。經文直述，是設問。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_tongyi",
+     "paragraph_ref": "X12n0279_j04_p0047",
+     "quote": "迷方一喻，使知昔本不迷，今亦無悟。",
+     "supports": "迷方一喻使知昔本不迷，今亦無悟。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0167",
+     "quote": "縱迷者，縱使先迷，或久述也。",
+     "supports": "縱迷是縱使先迷。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0169",
+     "quote": "答：此言悟者，亦須於指示之後，久久觀省，忽於一朝四方朗然轉正，始為悟也。",
+     "supports": "悟者須久久觀省，始為悟。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「此人縱迷，於此聚落更生迷不」：設問一句，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "憨山引句回對 X12n0279_j04_p0047「迷方一喻，使知昔本不迷，今亦無悟。」；交光引句回對 X12n0275_j04_p0167「縱迷者，縱使先迷，或久述也。」；交光引句回對 X12n0275_j04_p0169「答：此言悟者，亦須於指示之後，久久觀省，忽於一朝四方朗然轉正，始為悟也。」。三處引句皆為完整判釋句，憨山一句、交光兩句，方向一致。",
+    "q4_landing": "落點止於更生迷不的設問，不預演不也。",
+    "q5_terms": "專名清單：此人縱迷→已釋；更生迷不→已釋。",
+    "q6_redundancy": "本句為設問，與上句指示令悟層次不同。"
+   }
+  },
+  {
+   "sentence_id": "T19n0945_004_p0016_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiaoguang_zhengmai"
+   ],
+   "content": {
+    "literal_translation": "不是的。",
+    "colloquial_translation": "不會的。",
+    "dharma_analysis": "此句是富樓那對佛設問的回答：不是的，即悟後不會再生迷。交光說悟後豈得復迷指示，論證方向與這個否定的回答一致；此處只依經文直述答語，不預演下句呼世尊。",
+    "terms": [
+     {
+      "term": "不也",
+      "explanation": "不是的。答語，否定上問。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0169",
+     "quote": "此等悟後，豈得復迷指示？",
+     "supports": "此等悟後豈得復迷指示。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「不也」：兩字答語，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "交光引句回對 X12n0275_j04_p0169「此等悟後，豈得復迷指示？」。交光一句為完整判釋句，只支持方向一致；憨山此處無可引句。",
+    "q4_landing": "承接落點只寫答語位置，不預演呼世尊。",
+    "q5_terms": "專名清單：不也→已釋。",
+    "q6_redundancy": "本句只答不也，與上句設問不重複。"
+   }
+  },
+  {
+   "sentence_id": "T19n0945_004_p0016_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "世尊啊！」",
+    "colloquial_translation": "世尊！」",
+    "dharma_analysis": "這是呼告句，只呼世尊之名，位置在不也的答語之後、佛再開口之前。依經文直述，這句只點呼名與次第，不寫任何義理，也不預演下句的內容。",
+    "terms": [
+     {
+      "term": "世尊",
+      "explanation": "對佛的尊稱。這句是答語之後的呼名。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「世尊」：單純呼名，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "X12n0279_j04_p0047 與 X12n0275_j04_p0166 只是談迷方之喻的段落，沒有一句說這個呼名轉折，故不立引據，法義只依經文直述。",
+    "q4_landing": "裸呼告落點省略，只寫次第位置。",
+    "q5_terms": "專名清單：世尊→已釋。",
+    "q6_redundancy": "只點呼名與次第，不預演下句，無雷同。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T19n0945_004_p0017_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "富樓那啊！",
+    "colloquial_translation": "富樓那！",
+    "dharma_analysis": "這是呼告句，只呼富樓那之名，位置在富樓那答語之後、佛合喻之前。依經文直述，這句只點呼名與次第，不寫任何義理，也不預演下句的內容。",
+    "terms": [
+     {
+      "term": "富樓那",
+      "explanation": "佛弟子，是被呼喚的聽法者。這句是答語之後的呼名，標示轉入合喻。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「富樓那」：單純呼名，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "X12n0279_j04_p0047 與 X12n0275_j04_p0166 只是談迷方之喻的段落，沒有一句說這個呼名轉折，故不立引據，法義只依經文直述。",
+    "q4_landing": "裸呼告落點省略，只寫次第位置。",
+    "q5_terms": "專名清單：富樓那→已釋。",
+    "q6_redundancy": "只點呼名與次第，不預演下句，無雷同。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T19n0945_004_p0017_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_tongyi",
+    "jiaoguang_zhengmai"
+   ],
+   "content": {
+    "literal_translation": "十方如來，也同樣是這樣。",
+    "colloquial_translation": "十方諸佛如來，也是同樣的道理。",
+    "dharma_analysis": "此句說十方如來也同樣如此，即把迷方之喻合到如來身上。交光說這是言如來亦同悟者，後不再更迷；憨山說迷方一喻使知昔本不迷，今亦無悟，論證方向一致，兩家對如來的細說不同。",
+    "terms": [
+     {
+      "term": "十方如來",
+      "explanation": "十方的如來。交光說如來亦同悟者。"
+     },
+     {
+      "term": "亦復如是",
+      "explanation": "也同樣如此。交光說是後不復更迷。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_tongyi",
+     "paragraph_ref": "X12n0279_j04_p0047",
+     "quote": "迷方一喻，使知昔本不迷，今亦無悟。",
+     "supports": "迷方一喻使知昔本不迷，今亦無悟。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0172",
+     "quote": "言如來亦同悟，後不復更迷也。",
+     "supports": "如來亦同悟，後不復更迷。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「十方如來，亦復如是」：合喻短句，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "憨山引句回對 X12n0279_j04_p0047「迷方一喻，使知昔本不迷，今亦無悟。」；交光引句回對 X12n0275_j04_p0172「言如來亦同悟，後不復更迷也。」。憨山一句、交光一句皆為完整判釋句，方向一致。",
+    "q4_landing": "落點止於亦復如是，不預演此迷無本。",
+    "q5_terms": "專名清單：十方如來→已釋；亦復如是→已釋。",
+    "q6_redundancy": "本句把喻合到如來，與上句呼名層次不同。"
+   }
+  },
+  {
+   "sentence_id": "T19n0945_004_p0017_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_tongyi",
+    "jiaoguang_zhengmai"
+   ],
+   "content": {
+    "literal_translation": "這個迷沒有根本，其性終究是空。",
+    "colloquial_translation": "這個迷沒有本源，它的本性終歸是空的。",
+    "dharma_analysis": "此句說這個迷沒有根本，性終究是空。交光說這個無明既不以自體為本，也不以覺性為本，無所從來，徹底元空，如同迷方者的迷心更無所因；憨山說迷方一喻使知昔本不迷，論證方向一致。",
+    "terms": [
+     {
+      "term": "此迷無本",
+      "explanation": "這個迷沒有根本。交光說無明不以自體為本，也不以覺性為本。"
+     },
+     {
+      "term": "性畢竟空",
+      "explanation": "其性終究是空。交光說徹底元空。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_tongyi",
+     "paragraph_ref": "X12n0279_j04_p0047",
+     "quote": "迷方一喻，使知昔本不迷，今亦無悟。",
+     "supports": "迷方一喻使知昔本不迷。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0173",
+     "quote": "言此無明既不以自體為本，亦不以覺性為本，無所從來，徹底元空，亦如迷方之迷心，更無所因也。",
+     "supports": "無明不以自體、覺性為本，無所從來，徹底元空。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「此迷無本，性畢竟空」：兩分句，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "憨山引句回對 X12n0279_j04_p0047「迷方一喻，使知昔本不迷，今亦無悟。」；交光引句回對 X12n0275_j04_p0173「言此無明既不以自體為本，亦不以覺性為本，無所從來，徹底元空，亦如迷方之迷心，更無所因也。」。憨山一句、交光一句皆為完整判釋句，方向一致。",
+    "q4_landing": "落點止於性畢竟空，不預演昔本無迷。",
+    "q5_terms": "專名清單：此迷無本→已釋；性畢竟空→已釋。",
+    "q6_redundancy": "本句講迷無本，與上句如來亦同的合喻不重複。"
+   }
+  },
+  {
+   "sentence_id": "T19n0945_004_p0017_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_tongyi",
+    "jiaoguang_zhengmai"
+   ],
+   "content": {
+    "literal_translation": "從前本來沒有迷，好像有迷與覺，覺了迷就滅，覺不再生迷。",
+    "colloquial_translation": "過去本來並沒有迷，只是好像有迷和覺；覺悟時迷就消滅，覺悟不會再生出迷。",
+    "dharma_analysis": "此句說昔本來沒有迷，似有迷覺，覺了迷滅，覺不生迷。交光說昔本無迷不可解作眾生未妄以前，否則墮有始之過；迷覺是當迷時似有能迷之妄心與所迷之妄覺，上二句迷時似有，下二句悟後永無。憨山說空華一喻使知悟不生迷。",
+    "terms": [
+     {
+      "term": "昔本無迷",
+      "explanation": "從前本來沒有迷。交光說不可作眾生未妄以前解。"
+     },
+     {
+      "term": "似有迷覺",
+      "explanation": "好像有迷與覺。交光說是當迷時似有能迷之妄心與所迷之妄覺。"
+     },
+     {
+      "term": "覺迷迷滅",
+      "explanation": "覺了迷就滅。交光說是悟後永無。"
+     },
+     {
+      "term": "覺不生迷",
+      "explanation": "覺不再生迷。憨山說悟不生迷。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_tongyi",
+     "paragraph_ref": "X12n0279_j04_p0047",
+     "quote": "空華一喻，使知真元無妄，悟不生迷。",
+     "supports": "空華一喻使知悟不生迷。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0175",
+     "quote": "昔本無迷，不可作眾生未妄以前解之，即墮有始之過，而順成佛果有終之難。",
+     "supports": "昔本無迷不可作眾生未妄以前解。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0175",
+     "quote": "迷覺者，言當彼迷時，似有能迷之妄心，及所迷之妄覺。",
+     "supports": "迷覺是當迷時似有能迷之妄心與所迷之妄覺。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0175",
+     "quote": "上二句，迷時似有。",
+     "supports": "上二句是迷時似有。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0175",
+     "quote": "下二句，悟後永無也。",
+     "supports": "下二句是悟後永無。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「昔本無迷，似有迷覺，覺迷迷滅，覺不生迷」：四分句遞進，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "憨山引句回對 X12n0279_j04_p0047「空華一喻，使知真元無妄，悟不生迷。」；交光引句回對 X12n0275_j04_p0175「昔本無迷，不可作眾生未妄以前解之，即墮有始之過，而順成佛果有終之難。」；交光引句回對 X12n0275_j04_p0175「迷覺者，言當彼迷時，似有能迷之妄心，及所迷之妄覺。」；交光引句回對 X12n0275_j04_p0175「上二句，迷時似有。」；交光引句回對 X12n0275_j04_p0175「下二句，悟後永無也。」。五處引句皆為完整判釋句，憨山一句、交光四句，方向一致。",
+    "q4_landing": "落點止於覺不生迷，不預演空花之喻。",
+    "q5_terms": "專名清單：昔本無迷→已釋；似有迷覺→已釋；覺迷迷滅→已釋；覺不生迷→已釋。",
+    "q6_redundancy": "本句講迷覺的有無，與上句迷無本的總斷層次不同。"
+   }
+  },
+  {
+   "sentence_id": "T19n0945_004_p0017_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_tongyi",
+    "jiaoguang_zhengmai"
+   ],
+   "content": {
+    "literal_translation": "也像病眼的人見到空中的花，眼病若除去，花在空中消滅。",
+    "colloquial_translation": "又像眼睛有病的人看見空中有花，眼病一消除，空中的花也跟著消失。",
+    "dharma_analysis": "此句說也像眼有病的人見空中花，病若除去，花在空中滅。憨山說空華一喻使知真元無妄、悟不生迷；交光說此科更以喻明所問萬法現今即無，非先無今有，亦非今有後無，又說空華單喻萬法，圓覺中則是翳比無明、華比萬法。",
+    "terms": [
+     {
+      "term": "瞖人見空中花",
+      "explanation": "眼有病的人見空中花。交光說是以空華單喻萬法。"
+     },
+     {
+      "term": "瞖病若除",
+      "explanation": "眼病若除去。經文直述。"
+     },
+     {
+      "term": "花於空滅",
+      "explanation": "花在空中消滅。交光說萬法現今即無。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_tongyi",
+     "paragraph_ref": "X12n0279_j04_p0047",
+     "quote": "空華一喻，使知真元無妄，悟不生迷。",
+     "supports": "空華一喻使知悟不生迷。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0176",
+     "quote": "而此科更以喻明所問萬法現今即無，非先無今有，亦非今有後無。",
+     "supports": "此科以喻明萬法現今即無。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0176",
+     "quote": "《圓覺》答難處亦有此喻，却是翳比無明，華比萬法，空比真體。",
+     "supports": "圓覺中翳比無明，華比萬法。"
+    },
+    {
+     "master_id": "jiaoguang_zhengmai",
+     "paragraph_ref": "X12n0275_j04_p0176",
+     "quote": "彼文三節平渾，今經前有迷方喻無明，彼有木金喻真體，故此空華單喻萬法耳。",
+     "supports": "此經空華單喻萬法。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「亦如瞖人見空中花，瞖病若除，花於空滅」：喻中三分句，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "憨山引句回對 X12n0279_j04_p0047「空華一喻，使知真元無妄，悟不生迷。」；交光引句回對 X12n0275_j04_p0176「而此科更以喻明所問萬法現今即無，非先無今有，亦非今有後無。」；交光引句回對 X12n0275_j04_p0176「《圓覺》答難處亦有此喻，却是翳比無明，華比萬法，空比真體。」；交光引句回對 X12n0275_j04_p0176「彼文三節平渾，今經前有迷方喻無明，彼有木金喻真體，故此空華單喻萬法耳。」。四處引句皆為完整判釋句，憨山一句、交光三句，方向一致。",
+    "q4_landing": "落點止於花於空滅，不預演愚人待花。",
+    "q5_terms": "專名清單：瞖人見空中花→已釋；瞖病若除→已釋；花於空滅→已釋。",
+    "q6_redundancy": "本句講空花的滅，與上句迷覺的有無不重複。"
+   }
+  }
+ ]
+}
