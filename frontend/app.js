@@ -1,6 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.32";
+const APP_VERSION = "Ver2.33";
+// Ver2.33：V3 止血標示（使用者 2026-12-19 裁示路線1：V3 標「舊版・修訂中」、V4 標「修訂版」、V2 標「舊版」；未全量修訂的經在版本區加修訂提示；有 v4 的句子預設顯示 v4）
 // Ver2.32：楞嚴 C2 段 300 句 v4_claude_1 組裝（Claude Code 接手第二段，三層門驗收過149/輕微151/不過0）
 // Ver2.28：心經 v4（v4_claude_1）16 句組裝上線（Claude Code 重譯、三層門驗收通過；前端接線認 v4_claude_，SQA T90 擴守衛）
 // Ver2.27：楞嚴經 v4（v4_gemini_1）第 2 段 450 句組裝上線（Neon 重譯、三層門驗收通過；同分定性重做 1 句）
@@ -7275,9 +7276,7 @@ function localDataVersionLabel(g) {
   const modelTag = compactModelFamilyTag({ model: g.model, provider: g.provider });
   if (g.kind === "empty") return "空紀錄（無譯文內容）";
   if (g.kind === "legacy_entry") return `舊格式譯文（單版）${modelTag}`;
-  const pv = String(g.prompt_version || "").toLowerCase();
-  const vid = String(g.version_id || "").toLowerCase();
-  const vTag = pv.startsWith("v4") || vid.startsWith("v4") ? "V4" : pv.startsWith("v3") || vid.startsWith("v3") ? "V3" : pv.startsWith("v2") || vid.startsWith("v2") ? "V2" : "V1";
+  const vTag = versionStatusLabel({ prompt_version: g.prompt_version, version_id: g.version_id }) || "V1";
   if (g.kind === "legacy_version") return `舊格式·${vTag}${modelTag}`;
   if (g.is_builtin) return `${vTag}${modelTag}`;
   return `自譯${modelTag || (g.provider ? `(${g.provider})` : "")}`;
@@ -12387,16 +12386,38 @@ function mergePreloadedAndLocalEntry(preEntry, localEntry) {
   };
 }
 
+// 版本狀態標籤（Ver2.33 V3 止血標示，使用者 2026-12-19 裁示）：
+// V4＝已按現行標準（逐句參照古註、引據三門）修訂的版本；V3＝待修舊版；V2＝更舊版本。
+function versionStatusLabel(ver) {
+  if (!ver || typeof ver !== "object") return "";
+  const pv = String(ver.prompt_version || "").toLowerCase();
+  const vid = String(ver.version_id || "").toLowerCase();
+  if (pv.startsWith("v4") || vid.startsWith("v4")) return "V4 修訂版";
+  if (pv.startsWith("v3") || vid.startsWith("v3")) return "V3 舊版・修訂中";
+  if (pv.startsWith("v2") || vid.startsWith("v2")) return "V2 舊版";
+  if (pv.startsWith("v1") || vid.startsWith("v_muse_") || vid.startsWith("v1")) return "V1";
+  return "";
+}
+
+// 各經譯文修訂狀態（Ver2.33）：done＝全量修訂完成（不顯示提示）；
+// revising＝修訂進行中；其餘未列者＝待修訂。revising 與待修訂顯示同一提示文案。
+// 修訂順序（使用者 2026-12-19）：華嚴先，次法華、無量壽、觀無量壽（未上站）、阿彌陀、藥師、勝鬘。
+const SUTRA_REVISION_DONE = new Set(["T08n0251"]); // 心經：16 句 v4_claude_1＋3 句 v4_muse_1 全量修訂完成
+const SUTRA_REVISION_ACTIVE = new Set(["T10n0279", "T19n0945", "T08n0235"]); // 華嚴、楞嚴、金剛修訂中
+function sutraRevisionStatus(sutraId) {
+  if (SUTRA_REVISION_DONE.has(sutraId)) return "done";
+  if (SUTRA_REVISION_ACTIVE.has(sutraId)) return "revising";
+  return "pending";
+}
+function buildRevisionNoticeHtml() {
+  if (sutraRevisionStatus(state.currentSutraId) === "done") return "";
+  return `<div class="ai-revision-note">本經譯文修訂中，V3 為舊版，內容以修訂版為準</div>`;
+}
+
 function getVersionShortTag(ver, idx, allVersions) {
   if (!ver || typeof ver !== "object") return `版${idx + 1}`;
   if (isBuiltinVersion(ver)) {
-    const pv = String(ver.prompt_version || "").toLowerCase();
-    const vid = String(ver.version_id || "").toLowerCase();
-    if (pv.startsWith("v4") || vid.startsWith("v4")) return "V4";
-    if (pv.startsWith("v3") || vid.startsWith("v3")) return "V3";
-    if (pv.startsWith("v2") || vid.startsWith("v2")) return "V2";
-    if (pv.startsWith("v1") || vid.startsWith("v_muse_") || vid.startsWith("v1")) return "V1";
-    return `內建${idx + 1}`;
+    return versionStatusLabel(ver) || `內建${idx + 1}`;
   }
   const userVers = (allVersions || []).filter((v) => !isBuiltinVersion(v));
   const uIdx = userVers.indexOf(ver);
@@ -12452,9 +12473,7 @@ function buildTranslationSourceBarHtml(entry, activeVer) {
   if (isFresh) {
     metaText = `✨ 剛剛新譯${modelTag || "(AI)"}${refPart}`;
   } else if (isBuiltin) {
-    const pv = String(activeVer?.prompt_version || "").toLowerCase();
-    const vid = String(activeVer?.version_id || "").toLowerCase();
-    const vTag = pv.startsWith("v4") || vid.startsWith("v4") ? "V4" : pv.startsWith("v3") || vid.startsWith("v3") ? "V3" : pv.startsWith("v2") || vid.startsWith("v2") ? "V2" : "V1";
+    const vTag = versionStatusLabel(activeVer) || "V1";
     metaText = `📘 內建預譯 · ${vTag}${modelTag}${refPart}`;
   } else {
     const ymd = formatVerDateYmd(activeVer?.created_at);
@@ -12475,7 +12494,7 @@ function buildTranslationSourceBarHtml(entry, activeVer) {
     switcherHtml = `<div class="ai-ver-switcher" role="group" aria-label="切換譯文版本">${btns}</div>`;
   }
 
-  return `<div class="ai-source-bar"><span class="ai-source-meta" title="${escapeHtml(metaText)}">${escapeHtml(metaText)}</span>${switcherHtml}</div>`;
+  return `<div class="ai-source-bar"><span class="ai-source-meta" title="${escapeHtml(metaText)}">${escapeHtml(metaText)}</span>${switcherHtml}</div>${buildRevisionNoticeHtml()}`;
 }
 
 function getEntryStoragePathLabel(activeVer) {
