@@ -1,0 +1,1316 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T08n0235",
+ "batch_no": 5,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T08n0235_001_p0034_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "世尊啊！",
+    "colloquial_translation": "世尊哪！",
+    "dharma_analysis": "佛問燃燈佛所的得失之後，須菩提再次稱世尊，是向佛直接回話的呼名。這一句只有稱呼，不另立法義；世尊 Bhagavat 是對佛的總號，表恭敬。",
+    "terms": [
+     {
+      "term": "世尊",
+      "explanation": "佛的通號，梵名 Bhagavat，意為世間所尊者。與如來、佛的稱法不同，世尊是眾德總號，稱呼時用。"
+     },
+     {
+      "term": "呼告",
+      "explanation": "呼喚對方。與敘事不同，呼告只是稱呼。"
+     },
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「世尊」：單一稱呼，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句為單純呼告，窗格內為燃燈佛事與莊嚴佛土的說明，不直釋此呼名；法義只寫呼名的作用，不預演下文，不引據，標記 insufficient_excerpt。已查本句摘錄段落：B07n0023_j03_p0033、B07n0023_j03_p0034、B07n0023_j03_p0035、B07n0023_j03_p0036、X25n0474_j01_p0052、X25n0474_j01_p0053、X25n0474_j01_p0054、X25n0474_j01_p0055。",
+    "q4_landing": "落點止於呼世尊以示恭敬。",
+    "q5_terms": "專名清單：世尊→已釋；呼告→已釋；須菩提→已釋。",
+    "q6_redundancy": "與前一問不同，這句為須菩提稱世尊作答之始。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0034_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiang_weinong_jiangyi",
+    "hanshan_jueyi"
+   ],
+   "content": {
+    "literal_translation": "如來在燃燈佛那裡，對於法實在沒有什麼所得。」",
+    "colloquial_translation": "如來在燃燈佛那裡，對法確實無所得。」",
+    "dharma_analysis": "長老答如來在燃燈佛所於法實無所得，這一答要與斷滅分開。江味農說聞法住相則心中生滅未息；既是證得無生法，豈能存有所得，若有一所得之無生法在，仍是生滅心。憨山說燃燈佛雖云授記，但印契此心而已，實無所得；若有所得，燃燈必不與我授記。依此義，實無所得是不取著，並不是什麼也沒有。",
+    "terms": [
+     {
+      "term": "於法實無所得",
+      "explanation": "對法確實沒有所得。與一無所有不同，江味農說是證得無生法而不存有所得。"
+     },
+     {
+      "term": "無生法",
+      "explanation": "證入不生不滅之理。與有一個無生法可得不同，江味農說若有一所得之無生法在，仍是生滅心。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "起與滅的相續。與無生不同，江味農說聞法住相則心中生滅未息。"
+     },
+     {
+      "term": "授記",
+      "explanation": "預告將來成佛。與傳授一法不同，憨山說燃燈佛雖云授記，但印契此心而已。"
+     },
+     {
+      "term": "燃燈佛",
+      "explanation": "梵名 Dīpaṃkara，錠光佛。與釋迦佛不同，是為釋迦授記的往昔之佛。"
+     },
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0036",
+     "quote": "以聞法住相，則心中生滅未息，何能便證無生。",
+     "supports": "江味農說，以聞法住相，則心中生滅未息，何能便證無生。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0036",
+     "quote": "既是證得無生法，豈能存有所得。",
+     "supports": "江味農說，既是證得無生法，豈能存有所得。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0036",
+     "quote": "若有一所得之無生法在，仍然是生滅心。",
+     "supports": "江味農說，若有一所得之無生法在，仍然是生滅心。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0036",
+     "quote": "故知雖得無生法，而於此法實無其所得也。",
+     "supports": "江味農說，故知雖得無生法，而於此法實無其所得也。"
+    },
+    {
+     "master_id": "hanshan_jueyi",
+     "paragraph_ref": "X25n0474_j01_p0053",
+     "quote": "若有所得，則燃燈必不與我授記。",
+     "supports": "憨山說，若有所得，則燃燈必不與我授記。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「如來在然燈佛所，於法實無所得」：誰、何處、於法實無所得，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "江味農引句回對 B07n0023_j03_p0036「以聞法住相，則心中生滅未息，何能便證無生。」；江味農引句回對 B07n0023_j03_p0036「既是證得無生法，豈能存有所得。」；江味農引句回對 B07n0023_j03_p0036「若有一所得之無生法在，仍然是生滅心。」；江味農引句回對 B07n0023_j03_p0036「故知雖得無生法，而於此法實無其所得也。」；憨山引句回對 X25n0474_j01_p0053「若有所得，則燃燈必不與我授記。」。五條引句皆為完整判釋句，取自本句窗格；p0036 與 p0035 以圈記起句不引；實無所得不寫成斷滅；說話者是須菩提。",
+    "q4_landing": "落點止於於法實無所得，即不存有所得，不取著。",
+    "q5_terms": "專名清單：於法實無所得→已釋；無生法→已釋；生滅→已釋；授記→已釋；燃燈佛→已釋；須菩提→已釋。",
+    "q6_redundancy": "與前一句呼名不同，這句為須菩提的決定答語。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0035_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "須菩提啊！",
+    "colloquial_translation": "須菩提，注意！",
+    "dharma_analysis": "佛在燃燈佛事之後，再次呼喚須菩提之名，轉入新的設問。這一句只有稱呼，不另立法義；須菩提 Subhūti 是被呼名的長老，也是這場問答的對象。",
+    "terms": [
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     },
+     {
+      "term": "呼告",
+      "explanation": "呼喚對方。與敘事不同，呼告只是稱呼。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「須菩提」：呼名一句，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句為單純呼告，窗格內為燃燈佛事與莊嚴佛土的說明，不直釋此呼名；法義只寫呼名的作用，不預演下文，不引據，標記 insufficient_excerpt。已查本句摘錄段落：B07n0023_j03_p0033、B07n0023_j03_p0034、B07n0023_j03_p0035、B07n0023_j03_p0036、X25n0474_j01_p0053、X25n0474_j01_p0054、X25n0474_j01_p0055、X25n0474_j01_p0056。",
+    "q4_landing": "落點止於呼名。",
+    "q5_terms": "專名清單：須菩提→已釋；呼告→已釋。",
+    "q6_redundancy": "與前一句答語不同，這句為佛再呼其名。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0035_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_jueyi"
+   ],
+   "content": {
+    "literal_translation": "你的意思怎麼樣？",
+    "colloquial_translation": "你覺得如何？",
+    "dharma_analysis": "空生之疑，憨山說是佛既無成、涅槃無住，又何須莊嚴佛土；執此疑者，謂度生之行實要莊嚴佛土，如修寺一般，這是執相之愚；故世尊疑問空生：菩薩果有莊嚴佛土不。依此義，於意云何是順著這個疑所起的徵問，要長老說出看法。",
+    "terms": [
+     {
+      "term": "於意云何",
+      "explanation": "你心裡怎麼想。與直接宣講不同，這是先請對方說出見解的問法。"
+     },
+     {
+      "term": "莊嚴佛土",
+      "explanation": "以功德莊飾淨土，梵名 buddha-kṣetra-vyūha。與修建寺院不同，憨山說執此疑者謂如修寺一般，這是執相之愚。"
+     },
+     {
+      "term": "執相",
+      "explanation": "執著形相。與離相不同，憨山說這是執相之愚。"
+     },
+     {
+      "term": "涅槃",
+      "explanation": "梵名 nirvāṇa，寂滅。與生死不同，憨山說空生疑涅槃無住，何須莊嚴佛土。"
+     },
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_jueyi",
+     "paragraph_ref": "X25n0474_j01_p0056",
+     "quote": "執此疑者，謂度生之行，實要莊嚴佛土，如修寺一般。",
+     "supports": "憨山說，執此疑者，謂度生之行，實要莊嚴佛土，如修寺一般。"
+    },
+    {
+     "master_id": "hanshan_jueyi",
+     "paragraph_ref": "X25n0474_j01_p0056",
+     "quote": "此執相之愚也。",
+     "supports": "憨山說，此執相之愚也。"
+    },
+    {
+     "master_id": "hanshan_jueyi",
+     "paragraph_ref": "X25n0474_j01_p0056",
+     "quote": "故世尊疑問空生：菩薩果有莊嚴佛土不？",
+     "supports": "憨山說，故世尊疑問空生：菩薩果有莊嚴佛土不？"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「於意云何」：徵問見解的固定問語，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "憨山引句回對 X25n0474_j01_p0056「執此疑者，謂度生之行，實要莊嚴佛土，如修寺一般。」；憨山引句回對 X25n0474_j01_p0056「此執相之愚也。」；憨山引句回對 X25n0474_j01_p0056「故世尊疑問空生：菩薩果有莊嚴佛土不？」。三條引句皆為完整判釋句；說話者是佛；問語只寫順疑而問之意，不預演所問的莊嚴佛土。",
+    "q4_landing": "落點止於順著莊嚴佛土之疑，徵問長老看法。",
+    "q5_terms": "專名清單：於意云何→已釋；莊嚴佛土→已釋；執相→已釋；涅槃→已釋；須菩提→已釋。",
+    "q6_redundancy": "與前一句呼名不同，這句為徵問見解。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0035_s003",
+   "status": "skipped_existing_v4"
+  },
+  {
+   "sentence_id": "T08n0235_001_p0036_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiang_weinong_jiangyi"
+   ],
+   "content": {
+    "literal_translation": "不是的，世尊！",
+    "colloquial_translation": "不是啊，世尊！",
+    "dharma_analysis": "回答不也，這一應是活句。江味農說不也是活句，猶言非有所莊嚴，非不莊嚴。依此義，這一應並不是單純否定菩薩莊嚴佛土，而是留下後文說明；先答非有所莊嚴，也非不莊嚴，所以不是斷滅。",
+    "terms": [
+     {
+      "term": "不也",
+      "explanation": "不是這樣。與一概否決不同，江味農說不也是活句，猶言非有所莊嚴，非不莊嚴。"
+     },
+     {
+      "term": "世尊",
+      "explanation": "佛的通號，梵名 Bhagavat，意為世間所尊者。與如來、佛的稱法不同，世尊是眾德總號，稱呼時用。"
+     },
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0044",
+     "quote": "不也，活句。",
+     "supports": "江味農說，不也，活句。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0044",
+     "quote": "猶言非有所莊嚴，非不莊嚴。",
+     "supports": "江味農說，猶言非有所莊嚴，非不莊嚴。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「不也，世尊」：活句加呼名，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "江味農引句回對 B07n0023_j03_p0044「不也，活句。」；江味農引句回對 B07n0023_j03_p0044「猶言非有所莊嚴，非不莊嚴。」。兩條引句皆為完整判釋句；說話者是須菩提；p0044 開首以圈記起句不引；呼告只釋本句詞。",
+    "q4_landing": "落點止於不也是活句：非有所莊嚴，非不莊嚴。",
+    "q5_terms": "專名清單：不也→已釋；世尊→已釋；須菩提→已釋。",
+    "q6_redundancy": "與前一問不同，這句為須菩提的活句答。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0036_s002",
+   "status": "skipped_existing_v4"
+  },
+  {
+   "sentence_id": "T08n0235_001_p0036_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiang_weinong_jiangyi",
+    "hanshan_jueyi"
+   ],
+   "content": {
+    "literal_translation": "莊嚴佛土的，就非莊嚴，這才叫做莊嚴。」",
+    "colloquial_translation": "所謂莊嚴佛土，就不是莊嚴，才叫莊嚴。」",
+    "dharma_analysis": "莊嚴佛土者，則非莊嚴，是名莊嚴：則非是不著有，是名是不著空。江味農說則非句，明其不著有，即是不應取法；是名句，明其不著空，即是不應取非法；約心性言性體空寂，豈有所謂莊嚴，故曰非也；約事相言明明具足莊嚴，故曰是也；則非者不取著相，是名者非斷滅相。憨山說佛土是淨土，以清淨心為莊嚴，即非莊嚴，是名莊嚴；心淨則土自淨。依此義，兩家並陳：江味農從兩邊不取說，憨山從淨心說。",
+    "terms": [
+     {
+      "term": "莊嚴佛土",
+      "explanation": "以功德莊飾淨土。與七寶累砌不同，憨山說是以清淨心而為莊嚴。"
+     },
+     {
+      "term": "則非莊嚴",
+      "explanation": "就非莊嚴。與是名不同，江味農說明其不著有，即是不應取法。"
+     },
+     {
+      "term": "是名莊嚴",
+      "explanation": "才叫做莊嚴。與則非不同，江味農說明其不著空，即是不應取非法。"
+     },
+     {
+      "term": "性體空寂",
+      "explanation": "本性空寂。與事相不同，江味農說約心性言，豈有所謂莊嚴。"
+     },
+     {
+      "term": "事相",
+      "explanation": "可聞可見的事相。與性體不同，江味農說明明具足莊嚴，故曰是也。"
+     },
+     {
+      "term": "清淨心",
+      "explanation": "清淨的覺心。與七寶不同，憨山說以清淨覺心淨彼諸染，是以清淨心為莊嚴。"
+     },
+     {
+      "term": "淨土",
+      "explanation": "清淨的佛土。與穢土不同，憨山說眾生所見穢土乃惡業莊嚴。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0044",
+     "quote": "則非句，明其不著有，即是不應取法。",
+     "supports": "江味農說，則非句，明其不著有，即是不應取法。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0044",
+     "quote": "是名句，明其不著空也，即是不應取非法。",
+     "supports": "江味農說，是名句，明其不著空也，即是不應取非法。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0044",
+     "quote": "則非者，明其不取著相也。",
+     "supports": "江味農說，則非者，明其不取著相也。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0044",
+     "quote": "是名者，明其非斷滅相也。",
+     "supports": "江味農說，是名者，明其非斷滅相也。"
+    },
+    {
+     "master_id": "hanshan_jueyi",
+     "paragraph_ref": "X25n0474_j01_p0056",
+     "quote": "是以清淨心而為莊嚴。",
+     "supports": "憨山說，是以清淨心而為莊嚴。"
+    },
+    {
+     "master_id": "hanshan_jueyi",
+     "paragraph_ref": "X25n0474_j01_p0056",
+     "quote": "故曰：即非莊嚴，是名莊嚴。",
+     "supports": "憨山說，故曰：即非莊嚴，是名莊嚴。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「莊嚴佛土者，則非莊嚴，是名莊嚴」：標舉、則非、是名三節，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "江味農引句回對 B07n0023_j03_p0044「則非句，明其不著有，即是不應取法。」；江味農引句回對 B07n0023_j03_p0044「是名句，明其不著空也，即是不應取非法。」；江味農引句回對 B07n0023_j03_p0044「則非者，明其不取著相也。」；江味農引句回對 B07n0023_j03_p0044「是名者，明其非斷滅相也。」；憨山引句回對 X25n0474_j01_p0056「是以清淨心而為莊嚴。」；憨山引句回對 X25n0474_j01_p0056「故曰：即非莊嚴，是名莊嚴。」。六條引句皆為完整判釋句；p0044 開首以圈記起句不引；江味農與憨山並陳，不併；則非不寫成否定莊嚴，是名不寫成實有。",
+    "q4_landing": "落點止於則非是不著有，是名是不著空，心淨則土淨。",
+    "q5_terms": "專名清單：莊嚴佛土→已釋；則非莊嚴→已釋；是名莊嚴→已釋；性體空寂→已釋；事相→已釋；清淨心→已釋；淨土→已釋。",
+    "q6_redundancy": "與前一句活句答不同，這句為釋答：則非與是名。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0037_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiang_weinong_jiangyi",
+    "hanshan_jueyi"
+   ],
+   "content": {
+    "literal_translation": "因此，須菩提，諸菩薩摩訶薩應當這樣生起清淨心：不應住於色而生心，不應住於聲、香、味、觸、法而生心，應當無所住而生起他的心。",
+    "colloquial_translation": "所以須菩提，諸位菩薩摩訶薩要這樣生起清淨心：不要住在色上生心，不要住在聲、香、味、觸、法上生心，要沒有所住而生起這顆心。",
+    "dharma_analysis": "這是承上起下的結論，列出應生清淨心、不應住色生心、不應住聲香味觸法生心、應無所住而生其心四項。江味農說是故承上起下，上來所說皆是為生心無住、無住生心作張本；又說不應住色兩句是應無所住句之前提，三句皆是應生清淨心句之注腳，如是則淨，不如是則不淨。憨山說但不當生六塵染心而已，非有清淨可住而生心也。依此義，清淨心是不住六塵的結果，不是另有一個清淨可住。",
+    "terms": [
+     {
+      "term": "是故",
+      "explanation": "因此。與另起新題不同，江味農說是故承上起下，通貫前來諸說。"
+     },
+     {
+      "term": "諸菩薩摩訶薩",
+      "explanation": "發大心的菩薩。梵名 bodhisattva-mahāsattva，菩薩與大菩薩並稱，與一般善男子善女人不同，是已發無上心者。"
+     },
+     {
+      "term": "應生清淨心",
+      "explanation": "應當生起清淨之心。與另有一個清淨可住不同，憨山說非有清淨可住而生心也。"
+     },
+     {
+      "term": "不應住色生心",
+      "explanation": "不應住於色而生心。與斷滅不同，江味農說此兩句乃應無所住句之前提。"
+     },
+     {
+      "term": "不應住聲香味觸法生心",
+      "explanation": "不應住於聲、香、味、觸、法而生心。與住於一塵不同，是不住其餘五塵。"
+     },
+     {
+      "term": "應無所住而生其心",
+      "explanation": "應當無所住而生起其心。與斷滅不同，而字在江味農之說有而又與而後兩義，並不是不生心。"
+     },
+     {
+      "term": "六塵",
+      "explanation": "色、聲、香、味、觸、法六種境界。與六根不同，六塵是所緣之境，塵有染污義。"
+     },
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0049",
+     "quote": "因即以是故二字，承上起下。",
+     "supports": "江味農說，因即以是故二字，承上起下。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0049",
+     "quote": "以明上來所說，皆是為生心無住，無住生心作張本。",
+     "supports": "江味農說，以明上來所說，皆是為生心無住，無住生心作張本。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0050",
+     "quote": "須知不應住色兩句，乃應無所住句之前提。",
+     "supports": "江味農說，須知不應住色兩句，乃應無所住句之前提。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0050",
+     "quote": "總之，不應住色乃至而生其心三句，皆是應生清淨心句之注脚。",
+     "supports": "江味農說，總之，不應住色乃至而生其心三句，皆是應生清淨心句之注脚。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0050",
+     "quote": "如是則淨，不如是則不淨。",
+     "supports": "江味農說，如是則淨，不如是則不淨。"
+    },
+    {
+     "master_id": "hanshan_jueyi",
+     "paragraph_ref": "X25n0474_j01_p0056",
+     "quote": "但不當生六塵染心而已，非有清淨可住而生心也。",
+     "supports": "憨山說，但不當生六塵染心而已，非有清淨可住而生心也。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「是故須菩提，諸菩薩摩訶薩應如是生清淨心，不應住色生心，不應住聲、香、味、觸、法生心，應無所住而生其心」：結論先立，兩個不應為前提，應無所住為歸結，無歧義。",
+    "q2_enumeration": "列舉：應生清淨心、不應住色生心、不應住聲香味觸法生心、應無所住而生其心四項，逐項入 terms。",
+    "q3_attribution": "江味農引句回對 B07n0023_j03_p0049「因即以是故二字，承上起下。」；江味農引句回對 B07n0023_j03_p0049「以明上來所說，皆是為生心無住，無住生心作張本。」；江味農引句回對 B07n0023_j03_p0050「須知不應住色兩句，乃應無所住句之前提。」；江味農引句回對 B07n0023_j03_p0050「總之，不應住色乃至而生其心三句，皆是應生清淨心句之注脚。」；江味農引句回對 B07n0023_j03_p0050「如是則淨，不如是則不淨。」；憨山引句回對 X25n0474_j01_p0056「但不當生六塵染心而已，非有清淨可住而生心也。」。六條引句皆為完整判釋句；列舉句，四項逐項入 terms；p0048 與 p0049 開首以圈記起句不引；說話者是佛；不寫成斷滅生心。",
+    "q4_landing": "落點止於應生清淨心，不應住六塵生心，應無所住而生其心。",
+    "q5_terms": "專名清單：是故→已釋；諸菩薩摩訶薩→已釋；應生清淨心→已釋；不應住色生心→已釋；不應住聲香味觸法生心→已釋；應無所住而生其心→已釋；六塵→已釋；須菩提→已釋。",
+    "q6_redundancy": "與前一段莊嚴佛土不同，這句為結論式的生清淨心。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0038_s001",
+   "status": "skipped_existing_v4"
+  },
+  {
+   "sentence_id": "T08n0235_001_p0038_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiang_weinong_jiangyi",
+    "hanshan_jueyi"
+   ],
+   "content": {
+    "literal_translation": "譬如有人，身像須彌山王一樣大，你的意思怎麼樣？",
+    "colloquial_translation": "比方有一個人，身體像須彌山王那麼大，你覺得如何？",
+    "dharma_analysis": "佛以身如須彌山王設喻。江味農說譬如是比喻，凡是喻說皆以證明法說；有人暗指發大道心之人，大心為因，大身為果；須彌山王喻勝妙報身；若疑勝妙果報身相不同凡相，此若不取則修六度萬行何為，殊不知無論果位因地，相與非相皆不可取，這是佛舉問的微意。憨山說因聞佛土非可莊嚴，遂疑報身必居實土。依此義，設喻的用意在破報身有實土可居之疑。",
+    "terms": [
+     {
+      "term": "譬如",
+      "explanation": "比方。與直說法義不同，江味農說凡是喻說皆以證明法說。"
+     },
+     {
+      "term": "須彌山王",
+      "explanation": "梵名 Sumeru，意譯妙高山，山中之王。與普通大山不同，江味農說喻勝妙報身。"
+     },
+     {
+      "term": "報身",
+      "explanation": "梵名 saṃbhogakāya，修因所感的勝妙果報之身。與法身不同，報身有高大相好，約相而說。"
+     },
+     {
+      "term": "法身",
+      "explanation": "梵名 dharmakāya，佛的真身，與色身相對。與肉身不同，法身無形相，周含沙界。"
+     },
+     {
+      "term": "大身",
+      "explanation": "高大的身。與無形相的法身不同，江味農說約相言故說甚大。"
+     },
+     {
+      "term": "於意云何",
+      "explanation": "你心裡怎麼想。與直接宣講不同，這是先請對方說出見解的問法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0070",
+     "quote": "譬如者，比喻也。",
+     "supports": "江味農說，譬如者，比喻也。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0070",
+     "quote": "有人，暗指發大道心之人。",
+     "supports": "江味農說，有人，暗指發大道心之人。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0070",
+     "quote": "須彌山王，喻勝妙報身。",
+     "supports": "江味農說，須彌山王，喻勝妙報身。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0070",
+     "quote": "殊不知無論果位因地，相與非相，皆不可取。",
+     "supports": "江味農說，殊不知無論果位因地，相與非相，皆不可取。"
+    },
+    {
+     "master_id": "hanshan_jueyi",
+     "paragraph_ref": "X25n0474_j01_p0059",
+     "quote": "因聞佛土非可莊嚴，遂疑報身必居實土，若不莊嚴，向何居住？",
+     "supports": "憨山說，因聞佛土非可莊嚴，遂疑報身必居實土，若不莊嚴，向何居住？"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「譬如有人，身如須彌山王，於意云何」：設喻加問，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "江味農引句回對 B07n0023_j03_p0070「譬如者，比喻也。」；江味農引句回對 B07n0023_j03_p0070「有人，暗指發大道心之人。」；江味農引句回對 B07n0023_j03_p0070「須彌山王，喻勝妙報身。」；江味農引句回對 B07n0023_j03_p0070「殊不知無論果位因地，相與非相，皆不可取。」；憨山引句回對 X25n0474_j01_p0059「因聞佛土非可莊嚴，遂疑報身必居實土，若不莊嚴，向何居住？」。五條引句皆為完整判釋句；說話者是佛；喻中之身指報身，不與法身混；問句不預演答意。",
+    "q4_landing": "落點止於以須彌山王喻勝妙報身，相與非相皆不可取。",
+    "q5_terms": "專名清單：譬如→已釋；須彌山王→已釋；報身→已釋；法身→已釋；大身→已釋；於意云何→已釋。",
+    "q6_redundancy": "與前一段生清淨心不同，這句為設身大之喻。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0038_s003",
+   "status": "skipped_existing_v4"
+  },
+  {
+   "sentence_id": "T08n0235_001_p0039_s001",
+   "status": "skipped_existing_v4"
+  },
+  {
+   "sentence_id": "T08n0235_001_p0039_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiang_weinong_jiangyi",
+    "hanshan_jueyi"
+   ],
+   "content": {
+    "literal_translation": "為什麼呢？",
+    "colloquial_translation": "這是什麼道理？",
+    "dharma_analysis": "何以故一問，問的是須菩提為什麼答身甚大。江味農說須菩提深領佛旨，故開口即答甚大，言甚大者，明其此身不無；又說非身有兩意：一約證果，所證乃清淨法身之體，非此報身之相，則非身指報身言；二約體言，法身周含沙界、無形相，則非身指法身言；是名大身指報身。憨山說佛以法身非身破之，非身之身乃法身也。依此義，兩種讀法並陳，各有所指。",
+    "terms": [
+     {
+      "term": "何以故",
+      "explanation": "為什麼。與一般發問不同，這是自問自答的徵釋。"
+     },
+     {
+      "term": "非身",
+      "explanation": "不是身。與否定一切身不同，江味農說有兩意：一指報身，一指法身。"
+     },
+     {
+      "term": "是名大身",
+      "explanation": "才叫做大身。與法身不同，江味農說是名大身指報身，約相言故說甚大。"
+     },
+     {
+      "term": "報身",
+      "explanation": "梵名 saṃbhogakāya，修因所感的勝妙果報之身。與法身不同，報身有高大相好，約相而說。"
+     },
+     {
+      "term": "法身",
+      "explanation": "梵名 dharmakāya，佛的真身，與色身相對。與肉身不同，法身無形相，周含沙界。"
+     },
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0070",
+     "quote": "須菩提深領佛旨，故開口即答甚大。",
+     "supports": "江味農說，須菩提深領佛旨，故開口即答甚大。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0070",
+     "quote": "非身有兩意：（一）約證果說，所證乃清淨法身之體，非此報身之相也。",
+     "supports": "江味農說，非身有兩意：（一）約證果說，所證乃清淨法身之體，非此報身之相也。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0070",
+     "quote": "意若曰：約證法身說，實為無形相之非身，豈有大小可說。",
+     "supports": "江味農說，意若曰：約證法身說，實為無形相之非身，豈有大小可說。"
+    },
+    {
+     "master_id": "hanshan_jueyi",
+     "paragraph_ref": "X25n0474_j01_p0059",
+     "quote": "非身之身，乃法身也。",
+     "supports": "憨山說，非身之身，乃法身也。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「何以故」：自問，後接答，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "江味農引句回對 B07n0023_j03_p0070「須菩提深領佛旨，故開口即答甚大。」；江味農引句回對 B07n0023_j03_p0070「非身有兩意：（一）約證果說，所證乃清淨法身之體，非此報身之相也。」；江味農引句回對 B07n0023_j03_p0070「意若曰：約證法身說，實為無形相之非身，豈有大小可說。」；憨山引句回對 X25n0474_j01_p0059「非身之身，乃法身也。」。四條引句皆為完整判釋句；非身兩意並陳；p0069 為經文重引，不當判釋；答在後句，此處只寫所問與答的方向。",
+    "q4_landing": "落點止於為何答甚大，答在非身是名大身：報身約相，法身約體。",
+    "q5_terms": "專名清單：何以故→已釋；非身→已釋；是名大身→已釋；報身→已釋；法身→已釋；須菩提→已釋。",
+    "q6_redundancy": "與前一句甚大不同，這句為徵問其所以然。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0039_s003",
+   "status": "skipped_existing_v4"
+  },
+  {
+   "sentence_id": "T08n0235_001_p0040_s001",
+   "status": "skipped_existing_v4"
+  },
+  {
+   "sentence_id": "T08n0235_001_p0040_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiang_weinong_jiangyi"
+   ],
+   "content": {
+    "literal_translation": "就像恒河中所有的沙數，像這樣沙數一樣多的恒河，你的意思怎麼樣？",
+    "colloquial_translation": "像恒河裡所有的沙，有跟這些沙一樣多的恒河，你覺得如何？",
+    "dharma_analysis": "佛以恒河沙數設喻，並把一粒沙化成一條河。江味農說佛經中凡言極多不可計算者，則以恆河沙喻之，因為天竺人人知有此河，是大眾所共曉；沙等恆河者，是將恆河中所有之沙，一沙化成一新河，原來之沙數無量，新恆河與之相等，其數亦無量。依此義，這個設問是要被問的人先想像出無量條河，再去問其中之沙。",
+    "terms": [
+     {
+      "term": "恒河",
+      "explanation": "梵名 Gaṅgā，印度的大河。與普通河流不同，江味農說天竺人人知有此河，故舉為喻。"
+     },
+     {
+      "term": "恒河沙數",
+      "explanation": "恒河中沙粒的數目。與可計的數不同，江味農說凡言極多之數不可計算者，以恆河沙喻之。"
+     },
+     {
+      "term": "沙等恒河",
+      "explanation": "與沙數相等的恒河。與單一恒河不同，江味農說是一沙化成一新河。"
+     },
+     {
+      "term": "於意云何",
+      "explanation": "你心裡怎麼想。與直接宣講不同，這是先請對方說出見解的問法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0074",
+     "quote": "故佛經中凡言極多之數不可計算者，則以恆河沙喻之。",
+     "supports": "江味農說，故佛經中凡言極多之數不可計算者，則以恆河沙喻之。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0074",
+     "quote": "舉河沙為喻者，以其為大眾所共曉也。",
+     "supports": "江味農說，舉河沙為喻者，以其為大眾所共曉也。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0074",
+     "quote": "沙等恆河者，將現在恆河中所有之沙，一沙化成一新河。",
+     "supports": "江味農說，沙等恆河者，將現在恆河中所有之沙，一沙化成一新河。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0074",
+     "quote": "原來之沙數無量，則新恆河與之相等，其數亦復如是無量。",
+     "supports": "江味農說，原來之沙數無量，則新恆河與之相等，其數亦復如是無量。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「如恒河中所有沙數，如是沙等恒河，於意云何」：先設恒河沙，再設等沙之河，後接問，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "江味農引句回對 B07n0023_j03_p0074「故佛經中凡言極多之數不可計算者，則以恆河沙喻之。」；江味農引句回對 B07n0023_j03_p0074「舉河沙為喻者，以其為大眾所共曉也。」；江味農引句回對 B07n0023_j03_p0074「沙等恆河者，將現在恆河中所有之沙，一沙化成一新河。」；江味農引句回對 B07n0023_j03_p0074「原來之沙數無量，則新恆河與之相等，其數亦復如是無量。」。四條引句皆為完整判釋句；p0074 開首以圈記起句不引；說話者是佛；問句不預演答意。",
+    "q4_landing": "落點止於一沙化一河，所設之數極多不可計。",
+    "q5_terms": "專名清單：恒河→已釋；恒河沙數→已釋；沙等恒河→已釋；於意云何→已釋。",
+    "q6_redundancy": "與前一段身大之喻不同，這句為恒河沙之喻的設問。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0040_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "那些恒河中的沙，算是多嗎？」",
+    "colloquial_translation": "這些沙，算多嗎？」",
+    "dharma_analysis": "這句是前一句設問的收尾，問被化成的無量條恒河之中的沙，算不算多。這一句只是追問數量，本身沒有判釋，答案留給須菩提在後句回應；窗格內只有經文重引，沒有可引的判釋句，所以只寫問句所問的對象與範圍。",
+    "terms": [
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     },
+     {
+      "term": "寧為多不",
+      "explanation": "算不算多。與已定論不同，這是問句，答案在後句。"
+     },
+     {
+      "term": "恒河沙",
+      "explanation": "恒河中的沙。與恒河不同，這裡指恒河內的沙粒。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「是諸恒河沙寧為多不」：所問為諸恒河沙，問多不多，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句窗格僅有經文重引，無判釋句可引，標記 insufficient_excerpt；法義只寫問句所問，不預演答意。已查本句摘錄段落：B07n0023_j03_p0071、B07n0023_j03_p0072、B07n0023_j03_p0073、B07n0023_j03_p0074、X25n0474_j01_p0060、X25n0474_j01_p0061、X25n0474_j01_p0062、X25n0474_j01_p0063。",
+    "q4_landing": "落點止於追問恒河沙的多少。",
+    "q5_terms": "專名清單：須菩提→已釋；寧為多不→已釋；恒河沙→已釋。",
+    "q6_redundancy": "與前一句設喻不同，這句為追問數量。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0041_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiang_weinong_jiangyi"
+   ],
+   "content": {
+    "literal_translation": "須菩提說：「很多，世尊！",
+    "colloquial_translation": "須菩提說：「很多啊，世尊！",
+    "dharma_analysis": "甚多二字是須菩提的回答，不加別語。江味農說須菩提深領佛旨，知上來所說無非借有為法的極大福德作一比例，以顯持說之無為法福德更大，意不在此，故但答甚多；又說爾所恆河沙數猶言無量無邊。依此義，這個甚多只是順應所設之喻，用意在顯後面持說之福。",
+    "terms": [
+     {
+      "term": "甚多",
+      "explanation": "很多。與計較數量不同，江味農說須菩提知意不在此，故但答甚多。"
+     },
+     {
+      "term": "爾所",
+      "explanation": "如此許多。與具體數字不同，江味農說爾所恆河沙數，猶言無量無邊。"
+     },
+     {
+      "term": "世尊",
+      "explanation": "佛的通號，梵名 Bhagavat，意為世間所尊者。與如來、佛的稱法不同，世尊是眾德總號，稱呼時用。"
+     },
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0078",
+     "quote": "須菩提深領佛旨，知上來所說，無非借有為法之極大福德，作一比例。",
+     "supports": "江味農說，須菩提深領佛旨，知上來所說，無非借有為法之極大福德，作一比例。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0078",
+     "quote": "以顯持說之無為法，福德更大於此。",
+     "supports": "江味農說，以顯持說之無為法，福德更大於此。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0078",
+     "quote": "故但答曰甚多，不加別語。",
+     "supports": "江味農說，故但答曰甚多，不加別語。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「須菩提言：甚多，世尊」：誰說、答什麼，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "江味農引句回對 B07n0023_j03_p0078「須菩提深領佛旨，知上來所說，無非借有為法之極大福德，作一比例。」；江味農引句回對 B07n0023_j03_p0078「以顯持說之無為法，福德更大於此。」；江味農引句回對 B07n0023_j03_p0078「故但答曰甚多，不加別語。」。三條引句皆為完整判釋句；p0078 開首以圈記起句不引；說話者是須菩提。",
+    "q4_landing": "落點止於甚多只是順應設喻，意在顯持說之福更大。",
+    "q5_terms": "專名清單：甚多→已釋；爾所→已釋；世尊→已釋；須菩提→已釋。",
+    "q6_redundancy": "與前一問不同，這句為須菩提的答語。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0041_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "但是這些恒河尚且多到無數，何況其中的沙。」",
+    "colloquial_translation": "可是這些恒河就多得算不清，何況它們的沙。」",
+    "dharma_analysis": "這句是須菩提補充說明為何答甚多：單是新化出的恒河已多到數不盡，何況其中的沙粒。這一句本身沒有判釋，是須菩提順著佛所設的喻進一步說明河與沙的遞進；窗格內只有經文重引，沒有可引的判釋句，所以只寫語意的層次，不寫註疏未給的內容。",
+    "terms": [
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     },
+     {
+      "term": "尚多無數",
+      "explanation": "尚且多到無法計數。與可數不同，這是遞進之辭。"
+     },
+     {
+      "term": "何況其沙",
+      "explanation": "更何況其中的沙。與只說河不同，沙比河更多。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「但諸恒河尚多無數，何況其沙」：先說河多，再說沙更多，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句窗格僅有經文重引，無判釋句可引，標記 insufficient_excerpt；法義只寫語意的遞進，不預演下文。已查本句摘錄段落：B07n0023_j03_p0071、B07n0023_j03_p0072、B07n0023_j03_p0073、B07n0023_j03_p0074、X25n0474_j01_p0060、X25n0474_j01_p0061、X25n0474_j01_p0062、X25n0474_j01_p0063。",
+    "q4_landing": "落點止於河尚多無數，沙更多。",
+    "q5_terms": "專名清單：須菩提→已釋；尚多無數→已釋；何況其沙→已釋。",
+    "q6_redundancy": "與前一句甚多不同，這句為補充遞進。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0042_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "須菩提啊！",
+    "colloquial_translation": "須菩提，聽著！",
+    "dharma_analysis": "佛在恒河沙之喻說完後，再次呼喚須菩提之名，轉入新的設問。這一句只有稱呼，不另立法義；須菩提 Subhūti 是被呼名的長老，也是這場問答的對象。",
+    "terms": [
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     },
+     {
+      "term": "呼告",
+      "explanation": "呼喚對方。與敘事不同，呼告只是稱呼。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「須菩提」：呼名一句，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句為單純呼告，窗格內僅有科判標題，不直釋此呼名；法義只寫呼名的作用，不預演下文，不引據，標記 insufficient_excerpt。已查本句摘錄段落：B07n0023_j03_p0073、B07n0023_j03_p0074、B07n0023_j03_p0075、B07n0023_j03_p0076、X25n0474_j01_p0060、X25n0474_j01_p0061、X25n0474_j01_p0062、X25n0474_j01_p0063。",
+    "q4_landing": "落點止於呼名。",
+    "q5_terms": "專名清單：須菩提→已釋；呼告→已釋。",
+    "q6_redundancy": "與前一句補充不同，這句為佛再呼其名。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0042_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "我現在以真實的話告訴你，如果有善男子、善女人，用七寶裝滿這麼多恒河沙數的三千大千世界來布施，得到的福多嗎？」",
+    "colloquial_translation": "我現在實話告訴你，若有善男子、善女人，把七寶裝滿那麼多恒河沙數的三千大千世界去布施，得福多嗎？」",
+    "dharma_analysis": "佛以我今實言告汝起頭，再設七寶滿恒河沙數三千大千世界布施，問得福多不。這一句是設問，答案在後句；窗格內只有經文重引，沒有可引的判釋句，所以只寫經文義層面：實言是強調所說真實，七寶布施是以財施為比較基準。",
+    "terms": [
+     {
+      "term": "實言告汝",
+      "explanation": "以真實的話告訴你。與隨口一說不同，是強調下面所說真實。"
+     },
+     {
+      "term": "七寶",
+      "explanation": "七種珍貴的寶物。與普通財物不同，滿世界七寶是極大的財施。"
+     },
+     {
+      "term": "爾所恒河沙數",
+      "explanation": "如此許多恒河沙數。與具體數字不同，是無量之數。"
+     },
+     {
+      "term": "三千大千世界",
+      "explanation": "梵名 trisāhasra-mahāsāhasra-lokadhātu，一位佛所化度的範圍。與單一世界不同，是極廣大的世界。"
+     },
+     {
+      "term": "得福多不",
+      "explanation": "得到的福多不多。與已定論不同，這是問句。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「我今實言告汝，若有善男子、善女人，以七寶滿爾所恒河沙數三千大千世界以用布施，得福多不」：實言、設布施、問福多，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句窗格僅有經文重引，無判釋句可引，標記 insufficient_excerpt；只寫經文義層面，不補註疏未給的內容。已查本句摘錄段落：B07n0023_j03_p0076、B07n0023_j03_p0077、B07n0023_j03_p0078、B07n0023_j03_p0079、X25n0474_j01_p0060、X25n0474_j01_p0061、X25n0474_j01_p0062、X25n0474_j01_p0063。",
+    "q4_landing": "落點止於以無量世界七寶布施為比較基準，問得福多不。",
+    "q5_terms": "專名清單：實言告汝→已釋；七寶→已釋；爾所恒河沙數→已釋；三千大千世界→已釋；得福多不→已釋。",
+    "q6_redundancy": "與前一段恒河沙之喻不同，這句為寶施福多的設問。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0043_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "須菩提說：「很多，世尊！」",
+    "colloquial_translation": "須菩提說：「很多啊，世尊！」",
+    "dharma_analysis": "須菩提再答甚多，順應所設之問。這一句是答語，窗格內沒有可引的判釋句，所以只寫經文義層面：甚多是對寶施福德的回答，稱世尊以示恭敬。",
+    "terms": [
+     {
+      "term": "甚多",
+      "explanation": "很多。與不多相對，是對福德的回答。"
+     },
+     {
+      "term": "世尊",
+      "explanation": "佛的通號，梵名 Bhagavat，意為世間所尊者。與如來、佛的稱法不同，世尊是眾德總號，稱呼時用。"
+     },
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「須菩提言：甚多，世尊」：誰說、答什麼，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句窗格內無任何判釋句，標記 insufficient_excerpt；只寫經文義層面，不補註疏未給的內容。已查本句摘錄段落：B07n0023_j03_p0076、B07n0023_j03_p0077、B07n0023_j03_p0078、B07n0023_j03_p0079、X25n0474_j01_p0060、X25n0474_j01_p0061、X25n0474_j01_p0062、X25n0474_j01_p0063。",
+    "q4_landing": "落點止於須菩提答甚多。",
+    "q5_terms": "專名清單：甚多→已釋；世尊→已釋；須菩提→已釋。",
+    "q6_redundancy": "與前一問不同，這句為須菩提的答語。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0044_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiang_weinong_jiangyi"
+   ],
+   "content": {
+    "literal_translation": "佛告訴須菩提：「如果有善男子、善女人，在這部經中，乃至受持四句偈等，為他人宣說，這個福德勝過前面的福德。",
+    "colloquial_translation": "佛對須菩提說：「若有善男子、善女人，在這部經裡，哪怕只受持四句偈等，還為別人說，這個福德勝過前面那份福德。",
+    "dharma_analysis": "佛說持說此經，即使只有四句偈，福德也勝過前面的寶施。江味農說四句偈等極言持說極少之經，尚且福德勝前，則持說全經其福更勝；受持能自度，為他人說能度他，自度度他是菩薩行；布施若不知離相福德大至極處亦不過生天，名為有漏功德；財施與法施有多義之別。依此義，勝在法施與離相，不在寶多。",
+    "terms": [
+     {
+      "term": "乃至受持四句偈等",
+      "explanation": "從多到少，最少只受持四句偈。與必須全部不同，江味農說極言持說極少之經，尚且福德勝前。"
+     },
+     {
+      "term": "為他人說",
+      "explanation": "對他人宣說。與自利不同，江味農說為他人說則能度他。"
+     },
+     {
+      "term": "自度度他",
+      "explanation": "自己得度並度別人。與只自利不同，江味農說是菩薩行。"
+     },
+     {
+      "term": "有漏功德",
+      "explanation": "仍漏落在生死輪迴中的功德。與離相的福德不同，江味農說布施若不知離相，福德大至極處亦不過生天。"
+     },
+     {
+      "term": "財施",
+      "explanation": "以財物布施。與法施不同，江味農說財施但益人生命。"
+     },
+     {
+      "term": "法施",
+      "explanation": "以佛法布施。與財施不同，江味農說法施則益人慧命。"
+     },
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0081",
+     "quote": "四句偈等，極言持說極少之經，尚且福德勝前。",
+     "supports": "江味農說，四句偈等，極言持說極少之經，尚且福德勝前。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0081",
+     "quote": "自度度他，是菩薩行。",
+     "supports": "江味農說，自度度他，是菩薩行。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0082",
+     "quote": "約自度言，布施若不知離相，福德大至極處，亦不過生天而已。",
+     "supports": "江味農說，約自度言，布施若不知離相，福德大至極處，亦不過生天而已。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0082",
+     "quote": "故名為有漏功德。",
+     "supports": "江味農說，故名為有漏功德。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0083",
+     "quote": "（三）財施但益人生命，法施則益人慧命。",
+     "supports": "江味農說，（三）財施但益人生命，法施則益人慧命。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0083",
+     "quote": "但宗旨在行法施，不以財施為究竟耳。",
+     "supports": "江味農說，但宗旨在行法施，不以財施為究竟耳。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「佛告須菩提：若善男子、善女人於此經中，乃至受持四句偈等，為他人說，而此福德勝前福德」：條件加結果，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "江味農引句回對 B07n0023_j03_p0081「四句偈等，極言持說極少之經，尚且福德勝前。」；江味農引句回對 B07n0023_j03_p0081「自度度他，是菩薩行。」；江味農引句回對 B07n0023_j03_p0082「約自度言，布施若不知離相，福德大至極處，亦不過生天而已。」；江味農引句回對 B07n0023_j03_p0082「故名為有漏功德。」；江味農引句回對 B07n0023_j03_p0083「（三）財施但益人生命，法施則益人慧命。」；江味農引句回對 B07n0023_j03_p0083「但宗旨在行法施，不以財施為究竟耳。」。六條引句皆為完整判釋句；p0081 與 p0082 與 p0083 取其通義之句；說話者是佛；福德不量化，只寫勝在受持加為他人說。",
+    "q4_landing": "落點止於持說此經的福德勝前寶施，勝在法施與離相。",
+    "q5_terms": "專名清單：乃至受持四句偈等→已釋；為他人說→已釋；自度度他→已釋；有漏功德→已釋；財施→已釋；法施→已釋；須菩提→已釋。",
+    "q6_redundancy": "與前一段寶施福多不同，這句為持說福德勝前。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0045_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiang_weinong_jiangyi"
+   ],
+   "content": {
+    "literal_translation": "再者，須菩提！",
+    "colloquial_translation": "再說，須菩提啊！",
+    "dharma_analysis": "復次是接續上文再說。江味農說凡言復次，雖是別舉他義，實以成就前義，前已詳言之矣。依此義，這一聲連著上文，並呼須菩提 Subhūti 留意。",
+    "terms": [
+     {
+      "term": "復次",
+      "explanation": "又、再接著說。與另起一題不同，江味農說實以成就前義。"
+     },
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0086",
+     "quote": "凡言復次，雖是別舉他義，實以成就前義，前已詳言之矣。",
+     "supports": "江味農說，凡言復次，雖是別舉他義，實以成就前義，前已詳言之矣。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「復次，須菩提」：承接加呼名，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "江味農引句回對 B07n0023_j03_p0086「凡言復次，雖是別舉他義，實以成就前義，前已詳言之矣。」。一條引句為完整判釋句；說話者是佛；呼告名相只釋本句詞。",
+    "q4_landing": "落點止於復次是別舉他義而實成就前義。",
+    "q5_terms": "專名清單：復次→已釋；須菩提→已釋。",
+    "q6_redundancy": "與前一句福德勝前不同，這句為復次起首並呼名。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0045_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "隨處宣說這部經，乃至只有四句偈等，應當知道這個地方，一切世間的天、人、阿修羅都應該供養，如同佛的塔廟，何況有人完全能受持讀誦呢？",
+    "colloquial_translation": "在任何地方講說這部經，哪怕只有四句偈，這個地方，一切世間的天、人、阿修羅都該供養，就像佛的塔廟，何況有人能完全受持讀誦？",
+    "dharma_analysis": "佛說隨處宣說此經乃至四句偈，所在之處一切世間天、人、阿修羅皆應供養，如佛塔廟，更何況有人盡能受持讀誦。窗格內只有經文重引或科判，沒有可引的判釋句，所以只寫經文義層面：先說所在之處的尊重，再用何況推到有人受持讀誦。",
+    "terms": [
+     {
+      "term": "隨說",
+      "explanation": "隨處隨時地宣說。與固定場所不同，說的地方不限。"
+     },
+     {
+      "term": "一切世間",
+      "explanation": "一切世界。與一方不同，是普遍的世間。"
+     },
+     {
+      "term": "天人阿修羅",
+      "explanation": "天道、人道、阿修羅道的眾生。與單一類眾生不同，是三類的並舉。"
+     },
+     {
+      "term": "供養",
+      "explanation": "以香花等供奉。與一般禮敬不同，是奉獻供品之敬。"
+     },
+     {
+      "term": "佛塔廟",
+      "explanation": "供奉佛的塔與廟。與一般建築不同，是佛的象徵。"
+     },
+     {
+      "term": "何況",
+      "explanation": "更何況。與平列不同，是遞進。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「隨說是經，乃至四句偈等，當知此處，一切世間天、人、阿修羅皆應供養，如佛塔廟，何況有人盡能受持讀誦」：先說處，再遞進到人，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句窗格僅有經文重引或科判，無判釋句可引，標記 insufficient_excerpt；只寫經文義層面，不補註疏未給的內容。已查本句摘錄段落：B07n0023_j03_p0085、B07n0023_j03_p0086、B07n0023_j03_p0087、B07n0023_j03_p0088、X25n0474_j01_p0060、X25n0474_j01_p0061、X25n0474_j01_p0062、X25n0474_j01_p0063。",
+    "q4_landing": "落點止於說經之處應受供養，如佛塔廟。",
+    "q5_terms": "專名清單：隨說→已釋；一切世間→已釋；天人阿修羅→已釋；供養→已釋；佛塔廟→已釋；何況→已釋。",
+    "q6_redundancy": "與前一聲復次不同，這句為隨說之處應供養。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0045_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "須菩提啊！",
+    "colloquial_translation": "須菩提，聽著！",
+    "dharma_analysis": "佛在說經之處應供養之後，再次呼喚須菩提之名。這一句只有稱呼，不另立法義；須菩提 Subhūti 是被呼名的長老，也是這場問答的對象。",
+    "terms": [
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     },
+     {
+      "term": "呼告",
+      "explanation": "呼喚對方。與敘事不同，呼告只是稱呼。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「須菩提」：呼名一句，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句為單純呼告，窗格內為下一句的判釋，不直釋此呼名；法義只寫呼名的作用，不預演下文，不引據，標記 insufficient_excerpt。已查本句摘錄段落：B07n0023_j03_p0097、B07n0023_j03_p0098、B07n0023_j03_p0099、B07n0023_j03_p0100、X25n0474_j01_p0060、X25n0474_j01_p0061、X25n0474_j01_p0062、X25n0474_j01_p0063。",
+    "q4_landing": "落點止於呼名。",
+    "q5_terms": "專名清單：須菩提→已釋；呼告→已釋。",
+    "q6_redundancy": "與前一句供養不同，這句為佛再呼其名。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0045_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiang_weinong_jiangyi",
+    "hanshan_jueyi"
+   ],
+   "content": {
+    "literal_translation": "應當知道這個人成就最上、第一、希有之法；如果是這部經典所在的地方，就好像有佛，或者像有受尊重的弟子。」",
+    "colloquial_translation": "要知道這個人成就最上、第一、希有的法；這部經典在的地方，就等於有佛，或有受尊重的弟子。」",
+    "dharma_analysis": "當知是人成就最上、第一、希有之法，是一層；經典所在之處則為有佛，或有尊重弟子，是另一層。以下先看前者：是人成就最上、第一、希有之法；經典所在之處則為有佛，或有尊重弟子。江味農說此經專明實相、直指本心，受持者果能直下承當、依經起觀，則生福滅罪、徑證菩提，功德何可稱量；前半部五次校顯，經功之有大小，實因持誦者功行淺深，並非經功有差別。憨山說這是以此四偈即法身全體，如佛住世與弟子宣說無二故也。依此義，經典所在如佛，是因經直指實相。",
+    "terms": [
+     {
+      "term": "成就",
+      "explanation": "達成、具有。與只是聽聞不同，是已具有這個法的成就。"
+     },
+     {
+      "term": "最上第一希有之法",
+      "explanation": "最高、第一、少有的法。與一般善法不同，三個並列，各說一面。"
+     },
+     {
+      "term": "經典所在之處",
+      "explanation": "這部經所在的地方。與只有人在不同，憨山說如佛住世與弟子宣說無二。"
+     },
+     {
+      "term": "則為有佛",
+      "explanation": "就等於有佛。與真有佛身不同，憨山說以此四偈即法身全體。"
+     },
+     {
+      "term": "若尊重弟子",
+      "explanation": "或有受尊重的弟子。與佛不同，是以弟子之尊對照。"
+     },
+     {
+      "term": "法身",
+      "explanation": "梵名 dharmakāya，佛的真身，與色身相對。與肉身不同，法身無形相，周含沙界。"
+     },
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0108",
+     "quote": "須知此經專明實相，直指本心。",
+     "supports": "江味農說，須知此經專明實相，直指本心。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0108",
+     "quote": "受持之者，果能直下承當，依經起觀，則生福滅罪，徑證菩提，功德何可稱量！",
+     "supports": "江味農說，受持之者，果能直下承當，依經起觀，則生福滅罪，徑證菩提，功德何可稱量！"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0108",
+     "quote": "而前半部五次校顯，若經功有大小者，實因持誦者功行之淺深，成此差別，非經功有差別也。",
+     "supports": "江味農說，而前半部五次校顯，若經功有大小者，實因持誦者功行之淺深，成此差別，非經功有差別也。"
+    },
+    {
+     "master_id": "hanshan_jueyi",
+     "paragraph_ref": "X25n0474_j01_p0061",
+     "quote": "以此四偈，即法身全體故。",
+     "supports": "憨山說，以此四偈，即法身全體故。"
+    },
+    {
+     "master_id": "hanshan_jueyi",
+     "paragraph_ref": "X25n0474_j01_p0061",
+     "quote": "如佛住世，與弟子宣說無二故也。",
+     "supports": "憨山說，如佛住世，與弟子宣說無二故也。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「當知是人成就最上、第一、希有之法，若是經典所在之處，則為有佛，若尊重弟子」：成就三項、所在處為佛、弟子，無歧義。",
+    "q2_enumeration": "列舉：最上、第一、希有三項並列，逐項入 terms。",
+    "q3_attribution": "江味農引句回對 B07n0023_j03_p0108「須知此經專明實相，直指本心。」；江味農引句回對 B07n0023_j03_p0108「受持之者，果能直下承當，依經起觀，則生福滅罪，徑證菩提，功德何可稱量！」；江味農引句回對 B07n0023_j03_p0108「而前半部五次校顯，若經功有大小者，實因持誦者功行之淺深，成此差別，非經功有差別也。」；憨山引句回對 X25n0474_j01_p0061「以此四偈，即法身全體故。」；憨山引句回對 X25n0474_j01_p0061「如佛住世，與弟子宣說無二故也。」。五條引句皆為完整判釋句；列舉句，三項並列逐項入 terms；p0107 與 p0108 開首以圈記起句不引；說話者是佛；兩家並陳。",
+    "q4_landing": "落點止於是人成就最上第一希有之法，經典所在如佛住世。",
+    "q5_terms": "專名清單：成就→已釋；最上第一希有之法→已釋；經典所在之處→已釋；則為有佛→已釋；若尊重弟子→已釋；法身→已釋；須菩提→已釋。",
+    "q6_redundancy": "與前一句供養不同，這句為是人成就與經典所在如佛。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0046_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiang_weinong_jiangyi"
+   ],
+   "content": {
+    "literal_translation": "那時，須菩提對佛說：「世尊！",
+    "colloquial_translation": "那時，須菩提向佛陳述：「世尊！",
+    "dharma_analysis": "爾時是說前面所說已完的時刻，長老再度開口請問，起首稱世尊。江味農說爾時者，前言已竟之時，意顯領會得綱要時便當行持，不容稍懈，所謂解時即是行時，結經家特標爾時意在於斯。依此義，這個起首表明聽懂之後要立刻接著問怎麼奉持。",
+    "terms": [
+     {
+      "term": "爾時",
+      "explanation": "那時。與籠統的某時不同，江味農說是前言已竟之時。"
+     },
+     {
+      "term": "白佛言",
+      "explanation": "對佛陳述、請問。與一般談話不同，是下對上的恭敬陳述。"
+     },
+     {
+      "term": "世尊",
+      "explanation": "佛的通號，梵名 Bhagavat，意為世間所尊者。與如來、佛的稱法不同，世尊是眾德總號，稱呼時用。"
+     },
+     {
+      "term": "須菩提",
+      "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0112",
+     "quote": "意顯領會得綱要時，便當行持，不容稍懈。",
+     "supports": "江味農說，意顯領會得綱要時，便當行持，不容稍懈。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0112",
+     "quote": "所謂解時即是行時，是也。",
+     "supports": "江味農說，所謂解時即是行時，是也。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0112",
+     "quote": "結經家特標爾時，意在於斯。",
+     "supports": "江味農說，結經家特標爾時，意在於斯。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「爾時，須菩提白佛言：世尊」：誰、何時、對誰，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "江味農引句回對 B07n0023_j03_p0112「意顯領會得綱要時，便當行持，不容稍懈。」；江味農引句回對 B07n0023_j03_p0112「所謂解時即是行時，是也。」；江味農引句回對 B07n0023_j03_p0112「結經家特標爾時，意在於斯。」。三條引句皆為完整判釋句；p0112 開首以圈記起句不引；說話者是須菩提；不預演所請問的內容。",
+    "q4_landing": "落點止於爾時：領會得綱要即當行持。",
+    "q5_terms": "專名清單：爾時→已釋；白佛言→已釋；世尊→已釋；須菩提→已釋。",
+    "q6_redundancy": "與前一段佛的開示不同，這句為須菩提再度請問的起首。"
+   }
+  },
+  {
+   "sentence_id": "T08n0235_001_p0046_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jiang_weinong_jiangyi"
+   ],
+   "content": {
+    "literal_translation": "應當叫做什麼名字呢？這部經。",
+    "colloquial_translation": "這部經，應當叫什麼名字？",
+    "dharma_analysis": "長老問這部經當何名。江味農說向下文義皆細、應當諦聽，又說上來屢顯此經福德殊勝，乃至經所在處佛與賢聖同在，殊勝如此，不知其名可乎；屢言受持此經，即一四句偈等皆有極大福德，然則應云何持。依此義，問名與後句問奉持相連，是在知道福德之後想知道如何稱呼並持守這部經。",
+    "terms": [
+     {
+      "term": "當何名此經",
+      "explanation": "這部經應當叫什麼名字。與隨意取名不同，江味農說殊勝如此，不知其名可乎。"
+     },
+     {
+      "term": "經名",
+      "explanation": "經的名稱。與經文內容不同，是受持時的稱呼。"
+     },
+     {
+      "term": "奉持",
+      "explanation": "奉行並持守。與只是聽聞不同，江味農說是學人所急當知者。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0113",
+     "quote": "因上來屢顯此經福德殊勝。",
+     "supports": "江味農說，因上來屢顯此經福德殊勝。"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0113",
+     "quote": "不知其名可乎？",
+     "supports": "江味農說，不知其名可乎？"
+    },
+    {
+     "master_id": "jiang_weinong_jiangyi",
+     "paragraph_ref": "B07n0023_j03_p0113",
+     "quote": "屢言受持此經，即一四句偈等，皆有極大福德。",
+     "supports": "江味農說，屢言受持此經，即一四句偈等，皆有極大福德。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「當何名此經」：問經名，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "江味農引句回對 B07n0023_j03_p0113「因上來屢顯此經福德殊勝。」；江味農引句回對 B07n0023_j03_p0113「不知其名可乎？」；江味農引句回對 B07n0023_j03_p0113「屢言受持此經，即一四句偈等，皆有極大福德。」。三條引句皆為完整判釋句；p0113 開首以圈記起句不引；說話者是須菩提；問句不預演答意。",
+    "q4_landing": "落點止於福德殊勝如此，故問經名。",
+    "q5_terms": "專名清單：當何名此經→已釋；經名→已釋；奉持→已釋。",
+    "q6_redundancy": "與前一句起首不同，這句為問經名。"
+   }
+  }
+ ]
+}
