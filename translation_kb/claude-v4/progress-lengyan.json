@@ -3,7 +3,7 @@
   "sutra_name": "楞嚴經",
   "version_id": "v4_claude_1",
   "state": "awaiting_checkpoint",
-  "current_segment": "C6",
+  "current_segment": "C7",
   "neon_completed": {
     "segments": [
       1,
@@ -118,7 +118,7 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "checkpoint",
+      "status": "passed",
       "checkpoint": {
         "state": "CHECKPOINT",
         "sutra": "lengyan",
@@ -137,7 +137,16 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "pending"
+      "status": "checkpoint",
+      "checkpoint": {
+        "state": "CHECKPOINT",
+        "sutra": "lengyan",
+        "segment": "C7",
+        "batches": "L-121-L-140",
+        "done": 20,
+        "failed": [],
+        "awaiting": "Muse 三層門驗收"
+      }
     },
     {
       "segment": "C8",
@@ -1251,122 +1260,182 @@
     "L-121": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 2,
+      "output_file": "output/lengyan/out-batch-L-121.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次；記號句末引據返工1次"
     },
     "L-122": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-122.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次"
     },
     "L-123": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-123.json",
+      "self_check": "pass",
+      "note": "字數帶與名相修正1次"
     },
     "L-124": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-124.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次"
     },
     "L-125": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-125.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次"
     },
     "L-126": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-126.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次"
     },
     "L-127": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-127.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次"
     },
     "L-128": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-128.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次"
     },
     "L-129": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-129.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次"
     },
     "L-130": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-130.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次"
     },
     "L-131": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-131.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次"
     },
     "L-132": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-132.json",
+      "self_check": "pass",
+      "note": "一次通過"
     },
     "L-133": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-133.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次"
     },
     "L-134": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-134.json",
+      "self_check": "pass",
+      "note": "字數帶與名相修正1次"
     },
     "L-135": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-135.json",
+      "self_check": "pass",
+      "note": "一次通過"
     },
     "L-136": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-136.json",
+      "self_check": "pass",
+      "note": "名相與簡體字修正1次"
     },
     "L-137": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-137.json",
+      "self_check": "pass",
+      "note": "三欄與呼告長度修正1次"
     },
     "L-138": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-138.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次"
     },
     "L-139": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-139.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次"
     },
     "L-140": {
       "segment": "C7",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-140.json",
+      "self_check": "pass",
+      "note": "字數帶修正1次"
     },
     "L-141": {
       "segment": "C8",
