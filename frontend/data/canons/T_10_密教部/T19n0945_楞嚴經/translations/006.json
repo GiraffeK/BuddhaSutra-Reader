@@ -7,7 +7,7 @@
       "sentence_id": "T19n0945_006_p0001_s001",
       "source_text": "大佛頂如來密因修證了義諸菩薩萬行首楞嚴經卷第六",
       "source_hash": "sha256:de9cfbd69040",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -67,6 +67,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "這是《大佛頂如來密因修證了義諸菩薩萬行首楞嚴經》的第六卷。",
+            "colloquial_translation": "這裡是《大佛頂如來密因修證了義諸菩薩萬行首楞嚴經》第六卷的開頭。",
+            "dharma_analysis": "這是第六卷的卷首題名，標出經的全名與卷次。經名點出此經為大佛頂如來所說、密因修證而了義、為諸菩薩萬行之首；卷次標明由此進入第六卷。句中只有題名與卷次，沒有義理的陳述，所以只依字面說明此處是卷的開頭。",
+            "terms": [
+              {
+                "term": "大佛頂如來密因修證了義諸菩薩萬行首楞嚴經",
+                "explanation": "本經的全名。"
+              },
+              {
+                "term": "卷第六",
+                "explanation": "本經的第六卷。"
+              },
+              {
+                "term": "了義",
+                "explanation": "究竟明白的義理。"
+              },
+              {
+                "term": "萬行首",
+                "explanation": "一切修行之首。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -74,7 +105,7 @@
       "sentence_id": "T19n0945_006_p0002_s001",
       "source_text": "唐天竺沙門般剌蜜帝譯",
       "source_hash": "sha256:7802b8e8060f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -130,6 +161,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "唐朝的天竺沙門般剌蜜帝所翻譯。",
+            "colloquial_translation": "唐代天竺來的沙門般剌蜜帝翻譯。",
+            "dharma_analysis": "這是譯者署名：唐代時，天竺出身的沙門般剌蜜帝翻譯此經。句中只標明朝代、出身、身分與譯者之名，不涉及經的義理，所以法義只依字面交代譯者資訊，不添加任何與經文義理有關的說明。",
+            "terms": [
+              {
+                "term": "唐",
+                "explanation": "朝代名。"
+              },
+              {
+                "term": "天竺",
+                "explanation": "古代對印度的稱呼。"
+              },
+              {
+                "term": "沙門",
+                "explanation": "出家修道的人。"
+              },
+              {
+                "term": "般剌蜜帝",
+                "explanation": "音譯名，梵名 Paramiti，意譯極量；本卷譯者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -137,7 +199,7 @@
       "sentence_id": "T19n0945_006_p0003_s001",
       "source_text": "爾時，觀世音菩薩即從座起，頂禮佛足而白佛言：「世尊！",
       "source_hash": "sha256:de2da0fb93d3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -190,6 +252,59 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "那時，觀世音菩薩隨即從座位起身，頂禮佛足，向佛稟白說：「世尊！",
+            "colloquial_translation": "那時候，觀世音菩薩馬上從座位站起來，向佛足行禮，對佛說：「世尊！",
+            "dharma_analysis": "觀世音菩薩起身稟白，開啟耳根圓通一段。按交光，這個名稱同時彰顯自利與利他二利之德：以《法華》所說，所觀的是世間音聲，屬果門而顯利他；以本經自釋，所觀的是聽音的根性，屬因門而彰自利。又以納聲為聞、遠理為觀，故不說聞而說觀。",
+            "terms": [
+              {
+                "term": "觀世音菩薩",
+                "explanation": "二十五聖之一；名號兼顯自利與利他。"
+              },
+              {
+                "term": "二利",
+                "explanation": "自利與利他。"
+              },
+              {
+                "term": "自利",
+                "explanation": "自己得到利益。"
+              },
+              {
+                "term": "利他",
+                "explanation": "果位上觀世間音聲，令稱名眾生得脫苦惱的德用。"
+              },
+              {
+                "term": "聞性",
+                "explanation": "耳根中能聽音聲的根性，是因門自利的深源。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號；此處為呼告。"
+              },
+              {
+                "term": "耳根圓通",
+                "explanation": "由耳根修入圓通（圓滿通達）。"
+              },
+              {
+                "term": "因門",
+                "explanation": "從修因一邊來看，彰顯自利深源的進路。"
+              },
+              {
+                "term": "果門",
+                "explanation": "從證果一邊來看，顯出救度眾生的盛德。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -197,7 +312,7 @@
       "sentence_id": "T19n0945_006_p0003_s002",
       "source_text": "憶念我昔無數恒河沙劫，於時有佛出現於世，名觀世音。",
       "source_hash": "sha256:6bba31f03703",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -250,6 +365,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "憶念我往昔無數恆河沙劫，在那時有佛出現於世，名叫觀世音。",
+            "colloquial_translation": "我想起從前很久很久，多到數不盡的恆河沙劫以前，有一位佛出世，名號就叫觀世音。",
+            "dharma_analysis": "說明往昔值遇的佛名。按交光，那位佛在因地時或許也由此門證入，所以名號以因彰果；也可能那位佛鑒知時機，應當由此入手，所以名號與逗機的教法相應。依此義，佛名與所教之法互相呼應，而不是偶然相同。",
+            "terms": [
+              {
+                "term": "無數恒河沙劫",
+                "explanation": "多到數不盡的恆河沙劫。"
+              },
+              {
+                "term": "觀世音佛",
+                "explanation": "往昔佛名；與菩薩同名。"
+              },
+              {
+                "term": "以因彰果",
+                "explanation": "以因地的修行彰顯果位的名號。"
+              },
+              {
+                "term": "逗機之教",
+                "explanation": "契合眾生根機的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -257,7 +405,7 @@
       "sentence_id": "T19n0945_006_p0003_s003",
       "source_text": "我於彼佛發菩提心，彼佛教我從聞思修入三摩地。",
       "source_hash": "sha256:14fd3139489f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -314,6 +462,64 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我在那位佛處發起菩提心，那位佛教我從聞、思、修進入三摩地。",
+            "colloquial_translation": "我在那位佛那裡發了菩提心，佛就教我循著聞、思、修的次第進入三摩地。",
+            "dharma_analysis": "此處交代發心與受教。交光說，不發此心，所修諸行盡為魔所攝持，所以修耳根圓通須先發大道心；既發大心須秉聖教，彼佛即指觀世音佛；聞慧不同常途，思即不著空有、一味反聞，修是達於萬行。憨山說，從聞思修，是從聞中思而修之。",
+            "terms": [
+              {
+                "term": "菩提心",
+                "explanation": "求證覺悟之心；大道心。"
+              },
+              {
+                "term": "聞思修",
+                "explanation": "聞慧、思慧、修慧三慧。"
+              },
+              {
+                "term": "聞慧",
+                "explanation": "由聽聞而生的智慧；此處不同常途，指耳根中聞性。"
+              },
+              {
+                "term": "思慧",
+                "explanation": "思量所生的智慧。"
+              },
+              {
+                "term": "修慧",
+                "explanation": "修行所生的智慧。"
+              },
+              {
+                "term": "三摩地",
+                "explanation": "正定。"
+              },
+              {
+                "term": "觀世音佛",
+                "explanation": "往昔佛名。"
+              },
+              {
+                "term": "聞性",
+                "explanation": "耳根能聽的根性，聞慧由此反照而不循常途。"
+              },
+              {
+                "term": "反聞",
+                "explanation": "把聽聞轉回自性。"
+              },
+              {
+                "term": "耳根圓通",
+                "explanation": "由耳根修入圓通（圓滿通達）。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -321,7 +527,7 @@
       "sentence_id": "T19n0945_006_p0003_s004",
       "source_text": "初於聞中入流亡所；",
       "source_hash": "sha256:e4525788a479",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -382,6 +588,63 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "最初於聞中逆流而入，亡失所聞之境。",
+            "colloquial_translation": "起初在聽聞之中逆流而入，把所聞的對象忘掉。",
+            "dharma_analysis": "此句為三摩地的第一個層次。憨山說，入流是返流，也就是逆著業流；返觀聞性，不由前塵所起的知見，聞性現前，塵境就空，所以說亡所。又說，六根順流奔境，故隨情造業，如今在耳根思修，就不緣外境。",
+            "terms": [
+              {
+                "term": "聞中",
+                "explanation": "聽聞之中；耳根的聞。"
+              },
+              {
+                "term": "入流",
+                "explanation": "返流；逆著業流。"
+              },
+              {
+                "term": "亡所",
+                "explanation": "亡失所聞的聲塵境界。"
+              },
+              {
+                "term": "業流",
+                "explanation": "隨情造業的流轉。"
+              },
+              {
+                "term": "聞性",
+                "explanation": "返觀時現前的能聽根性，不依前塵知見而顯。"
+              },
+              {
+                "term": "前塵",
+                "explanation": "面前的聲色等塵境。"
+              },
+              {
+                "term": "人空",
+                "explanation": "證知我人無實。"
+              },
+              {
+                "term": "六根",
+                "explanation": "眼耳鼻舌身意六種感官。"
+              },
+              {
+                "term": "三摩地",
+                "explanation": "正定。"
+              },
+              {
+                "term": "耳根",
+                "explanation": "能聽聞的根。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -389,7 +652,7 @@
       "sentence_id": "T19n0945_006_p0003_s005",
       "source_text": "所入既寂，動靜二相了然不生。",
       "source_hash": "sha256:352a012d43e1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -446,6 +709,64 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "所入既然寂靜，動與靜兩種相狀明明白白不再生起。",
+            "colloquial_translation": "進入的對象也安靜下來了，動和靜這兩種相，清清楚楚地不再冒出來。",
+            "dharma_analysis": "進一步亡去動靜二相。交光說，上科離動結，此科動靜二結兼除；所入既寂，是亡所入流二俱成靜；了然不生，是在既寂之後加功進力，以至寂靜也亡，二塵俱不可得。又說，次二句才是動靜雙除，雖兼言動，其實單遣既寂，只除靜塵。憨山說，觀聞性寂然，境無動靜之相，所以說了然不生。",
+            "terms": [
+              {
+                "term": "所入既寂",
+                "explanation": "亡所入流，二者都成靜。"
+              },
+              {
+                "term": "動靜二相",
+                "explanation": "動的相與靜的相。"
+              },
+              {
+                "term": "動結",
+                "explanation": "被動相纏住的結縛，上一層已先行離去。"
+              },
+              {
+                "term": "靜結",
+                "explanation": "被靜相纏住的結縛，本層連同動結一併除去。"
+              },
+              {
+                "term": "靜塵",
+                "explanation": "所入成靜後剩下的靜相塵境，進力後亦亡。"
+              },
+              {
+                "term": "二塵",
+                "explanation": "動塵與靜塵。"
+              },
+              {
+                "term": "了然不生",
+                "explanation": "清楚明白而不再生起。"
+              },
+              {
+                "term": "亡所",
+                "explanation": "亡失所聞的聲塵境界。"
+              },
+              {
+                "term": "入流",
+                "explanation": "返流；逆著業流。"
+              },
+              {
+                "term": "聞性",
+                "explanation": "聽聞的本性；觀聞性寂然。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -453,7 +774,7 @@
       "sentence_id": "T19n0945_006_p0003_s006",
       "source_text": "如是漸增，聞所聞盡；",
       "source_hash": "sha256:af2da0b64ff0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -506,6 +827,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "像這樣逐漸增進，聞與所聞都盡；",
+            "colloquial_translation": "照這樣一步步加深，能聽的和被聽的全都滅盡；",
+            "dharma_analysis": "接著由亡塵進到盡根。交光說，上科全以亡塵，此科才以盡根；如是是承上之辭，漸增是加功進行；塵相既盡，外無所對，根也不存，能聞的聞機與所聞的聞性二者都除滅，所以說聞所聞盡。憨山說，這是盡內根。",
+            "terms": [
+              {
+                "term": "如是漸增",
+                "explanation": "承上而逐步加功。"
+              },
+              {
+                "term": "聞所聞盡",
+                "explanation": "塵相滅盡後，能聽的機用與被聽的根性一併除滅。"
+              },
+              {
+                "term": "聞機",
+                "explanation": "能聞的聞根作用。"
+              },
+              {
+                "term": "聞性",
+                "explanation": "被聽一邊的根性，與能聽機用相對而同滅。"
+              },
+              {
+                "term": "亡塵",
+                "explanation": "滅盡塵相。"
+              },
+              {
+                "term": "盡根",
+                "explanation": "滅盡根的執著。"
+              },
+              {
+                "term": "內根",
+                "explanation": "向內的耳根作用，塵相既盡便無所對而滅。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -513,7 +880,7 @@
       "sentence_id": "T19n0945_006_p0003_s007",
       "source_text": "盡聞不住，覺所覺空；",
       "source_hash": "sha256:d87ed0bd2699",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -570,6 +937,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "盡聞也不停住，覺與所覺皆空；",
+            "colloquial_translation": "連盡聞也不停留，能覺和所覺都成了空；",
+            "dharma_analysis": "再進一層，連盡聞之覺也不住。憨山說，盡聞不住是此空性圓明成法解脫；根塵雙泯為盡聞處，而亦不住盡聞之覺，更增觀行，根塵既泯而此觀智也亡，所以覺所之覺亦空，這是空觀智。",
+            "terms": [
+              {
+                "term": "盡聞不住",
+                "explanation": "不住於盡聞之覺。"
+              },
+              {
+                "term": "覺所覺空",
+                "explanation": "根塵泯後連觀智也亡，能覺被覺一併成空。"
+              },
+              {
+                "term": "法解脫",
+                "explanation": "空性圓明時，連對法的執取也脫落的境界。"
+              },
+              {
+                "term": "空觀智",
+                "explanation": "空去根塵之後的觀照智慧。"
+              },
+              {
+                "term": "觀智",
+                "explanation": "照見根塵的智慧，本層連同所照一併亡去。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -577,7 +981,7 @@
       "sentence_id": "T19n0945_006_p0003_s008",
       "source_text": "空覺極圓，空所空滅。",
       "source_hash": "sha256:d004d33b0fe8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -630,6 +1034,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "空覺極為圓滿，空與所空也滅去。",
+            "colloquial_translation": "空的覺悟圓滿到極點，連空和被空的對象都消滅了。",
+            "dharma_analysis": "再進一層，連空也遣去。憨山說，空覺極圓，是空觀智的空到了極圓之處，則空所空的空也任運而滅，所以說空所空滅；這是泯諦理而遣重空。依此義，這一句是上一句的繼續：上句空去根塵與觀智，此句連空本身也遣去。",
+            "terms": [
+              {
+                "term": "空覺極圓",
+                "explanation": "空觀智的空到達極圓。"
+              },
+              {
+                "term": "空所空滅",
+                "explanation": "智空圓極之時，連施空的空也隨之消滅。"
+              },
+              {
+                "term": "泯諦理",
+                "explanation": "連空諦之理也不住著，隨重空一併遣去。"
+              },
+              {
+                "term": "重空",
+                "explanation": "空去之後又空的層層空相，本句一併遣除。"
+              },
+              {
+                "term": "空觀智",
+                "explanation": "空去根塵之後的觀照智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -637,7 +1078,7 @@
       "sentence_id": "T19n0945_006_p0003_s009",
       "source_text": "生滅既滅，寂滅現前，忽然超越世出世間，十方圓明，獲二殊勝：一者、上合十方諸佛本妙覺心，與佛如來同一慈力。",
       "source_hash": "sha256:bcf69b26a075",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -702,6 +1143,68 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "生滅既已滅去，寂滅現前，忽然超越世間與出世間，十方圓滿明亮，獲得兩種殊勝：第一、向上合於十方諸佛的本妙覺心，與佛如來同一慈力。",
+            "colloquial_translation": "生滅都滅掉了，寂滅便顯現在眼前，一下子超出世間和出世間，十方圓明，得到兩個殊勝：第一個，往上與十方諸佛的本妙覺心相合，跟佛如來有同樣的慈力。",
+            "dharma_analysis": "這是三摩地的收尾與二殊勝之一。憨山說，生滅既滅是俱空不生，重重遮遣至於無遣，所以寂滅現前。忽然是一念頓證，超越是十界依正皆寂滅一心所現影像，圓明是圓滿十方洞然無礙。上合是因為明相精純，皆合涅槃清淨妙德，同一慈力是圓照自心而眾生無不願度。交光說，先合本妙覺心是與諸佛同體，同佛慈力是同用。",
+            "terms": [
+              {
+                "term": "生滅既滅",
+                "explanation": "生滅俱空不生。"
+              },
+              {
+                "term": "寂滅現前",
+                "explanation": "層層遣除到無可遣時，止息的境界當下顯現。"
+              },
+              {
+                "term": "忽然超越",
+                "explanation": "一念頓證，超出十界依正。"
+              },
+              {
+                "term": "十方圓明",
+                "explanation": "圓滿十方而洞然無礙。"
+              },
+              {
+                "term": "二殊勝",
+                "explanation": "上合諸佛與下合眾生的兩種殊勝。"
+              },
+              {
+                "term": "本妙覺心",
+                "explanation": "諸佛與眾生同具的本心，菩薩證時與佛同體。"
+              },
+              {
+                "term": "慈力",
+                "explanation": "與樂的慈悲力量。"
+              },
+              {
+                "term": "涅槃清淨妙德",
+                "explanation": "明相精純不被煩惱染時，所合的究竟清淨德相。"
+              },
+              {
+                "term": "同體",
+                "explanation": "與諸佛同一本體。"
+              },
+              {
+                "term": "同用",
+                "explanation": "與諸佛同一作用。"
+              },
+              {
+                "term": "三摩地",
+                "explanation": "正定。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -709,7 +1212,7 @@
       "sentence_id": "T19n0945_006_p0003_s010",
       "source_text": "二者、下合十方一切六道眾生，與諸眾生同一悲仰。",
       "source_hash": "sha256:e99a40cbb4c2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -766,6 +1269,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "第二、向下合於十方一切六道眾生，與眾生同一悲仰。",
+            "colloquial_translation": "第二個，往下與十方所有六道眾生相合，跟眾生有同樣的悲心與仰望。",
+            "dharma_analysis": "二殊勝的第二項。交光說，六道眾生下也應有本妙覺心四字，譯文略去；佛與眾生同具本心，菩薩證此心時上下俱合，先同其體，然後能同其慈力悲仰二用；悲是哀求拔苦，仰是希望與樂。憨山說，下與六道眾生共一法身，眾生心中的悲仰就是諸佛拔苦的覺地。依此義，下合眾生並非另立一心，而是同一本心之下，悲與仰成為彼此相應的兩端，所以先同其體再同其用。",
+            "terms": [
+              {
+                "term": "六道眾生",
+                "explanation": "天人阿修羅畜生餓鬼地獄的眾生。"
+              },
+              {
+                "term": "同一悲仰",
+                "explanation": "與眾生共同的悲求與仰望。"
+              },
+              {
+                "term": "本妙覺心",
+                "explanation": "佛與六道眾生同具的本心，下合時共一法身。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛的真身；自性清淨之身。"
+              },
+              {
+                "term": "同體",
+                "explanation": "與諸佛眾生同一本體。"
+              },
+              {
+                "term": "悲",
+                "explanation": "哀求拔苦。"
+              },
+              {
+                "term": "仰",
+                "explanation": "希望與樂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -773,7 +1322,7 @@
       "sentence_id": "T19n0945_006_p0004_s001",
       "source_text": "「世尊！",
       "source_hash": "sha256:79860f4c7fc2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -821,6 +1370,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "世之所尊者！",
+            "colloquial_translation": "世尊！",
+            "dharma_analysis": "觀世音在二殊勝之後，再度呼喚世尊，引出下面對所得三昧的述說。交光科判說以下各科皆有承上子科，與此處承上啟下的轉折方向一致；呼告本身只點出對象與轉折，不另加經文所無的內容。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號；為世間所尊重。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -828,7 +1398,7 @@
       "sentence_id": "T19n0945_006_p0004_s002",
       "source_text": "由我供養觀音如來，蒙彼如來授我如幻聞薰聞修金剛三昧。",
       "source_hash": "sha256:029c3c122561",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -889,6 +1459,80 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "由於我供養觀音如來，蒙那位如來授給我如幻的聞熏聞修金剛三昧，",
+            "colloquial_translation": "因為我曾供養觀音如來，那位如來就傳了我如幻聞熏、聞修的金剛三昧，",
+            "dharma_analysis": "這句交代三昧的來歷與名目。交光說，聞熏的上聞字指聞性本覺之體，聞熏就是本覺內熏。下聞字指旋倒聞機的始覺之智，聞修是以此反聞進修圓通。初稱如幻是始覺權假、暫用隨銷，終結金剛是本覺究顯、永無銷壞而仍具摧堅之能。憨山說，以此三昧力一念頓證妙覺。",
+            "terms": [
+              {
+                "term": "供養",
+                "explanation": "以資具恭敬奉獻。"
+              },
+              {
+                "term": "觀音如來",
+                "explanation": "往昔佛名。"
+              },
+              {
+                "term": "如幻",
+                "explanation": "始覺的權巧假設，暫用之後隨即銷去無存。"
+              },
+              {
+                "term": "聞熏",
+                "explanation": "本覺內熏。"
+              },
+              {
+                "term": "聞修",
+                "explanation": "以反聞進修圓通。"
+              },
+              {
+                "term": "金剛三昧",
+                "explanation": "堅固不壞的三昧。"
+              },
+              {
+                "term": "本覺",
+                "explanation": "聞性本具的覺體，究竟顯現而永不銷壞。"
+              },
+              {
+                "term": "始覺",
+                "explanation": "由修行而漸顯的覺。"
+              },
+              {
+                "term": "聞性",
+                "explanation": "本覺之體所在的能聽根性，內熏由此而起。"
+              },
+              {
+                "term": "聞機",
+                "explanation": "能聞的聞根作用。"
+              },
+              {
+                "term": "權乘",
+                "explanation": "權巧方便之乘。"
+              },
+              {
+                "term": "妙覺",
+                "explanation": "究竟覺悟之位。"
+              },
+              {
+                "term": "反聞",
+                "explanation": "把聽聞轉回自性。"
+              },
+              {
+                "term": "圓通",
+                "explanation": "反聞進修所證的圓滿境界，一念頓證妙覺。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -896,7 +1540,7 @@
       "sentence_id": "T19n0945_006_p0004_s003",
       "source_text": "與佛如來同慈力故，令我身成三十二應入諸國土。",
       "source_hash": "sha256:a93ed8ad0ce4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -953,6 +1597,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "與佛如來同一慈力的緣故，使我的身成就三十二種應化，進入各國土。",
+            "colloquial_translation": "因為跟佛如來有同樣的慈力，我的身就能變成三十二種應化，進入各個國土。",
+            "dharma_analysis": "此句由體轉到用。交光說，上面方明得體，與佛二句才明同用，體用兼具，才能成就末三句的妙應。菩薩隨機赴感，遊諸國土是無剎不現身。三十二應開之有三十二，合起來只有四聖六凡，攝盡群類。憨山說，觀音所證由無緣慈，上等佛心，所以能三十二應，顯妙用無方。",
+            "terms": [
+              {
+                "term": "同慈力",
+                "explanation": "與佛如來同一慈悲之力。"
+              },
+              {
+                "term": "三十二應",
+                "explanation": "現十法界身，圓應群機。"
+              },
+              {
+                "term": "國土",
+                "explanation": "佛所化的世界。"
+              },
+              {
+                "term": "無緣慈",
+                "explanation": "不依對象而生的慈悲。"
+              },
+              {
+                "term": "體用",
+                "explanation": "先得本體再顯作用，兩者兼具才成妙應。"
+              },
+              {
+                "term": "四聖六凡",
+                "explanation": "合起來攝盡四類聖者與六道凡夫的群機。"
+              },
+              {
+                "term": "妙應",
+                "explanation": "體用兼具後隨機赴感、無剎不現身的應化。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -960,7 +1650,7 @@
       "sentence_id": "T19n0945_006_p0004_s004",
       "source_text": "世尊！",
       "source_hash": "sha256:fd4b778ef6bf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1008,6 +1698,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "世之所尊者！",
+            "colloquial_translation": "世尊！",
+            "dharma_analysis": "觀世音在述說三昧來歷之後，再度呼喚世尊，引出下面分別述說三十二應的各種對象。交光科判以出世間四聖乘起分，與此處轉入分類述說的方向一致；呼告本身只點出對象與轉折，不另加經文所無的內容。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號；為世間所尊重。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1015,7 +1726,7 @@
       "sentence_id": "T19n0945_006_p0004_s005",
       "source_text": "若諸菩薩入三摩地，進修無漏勝解現圓；",
       "source_hash": "sha256:04776b3a95a7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1072,6 +1783,64 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位菩薩入於三摩地，進一步修行，無漏的勝解將要現出圓滿，",
+            "colloquial_translation": "假如各位菩薩進入三摩地，繼續修習，無漏的殊勝理解快要顯現圓滿，",
+            "dharma_analysis": "菩薩入定後修到智慧將圓之時。憨山說，十地菩薩坐寶華王座、垂成正覺，仍須別佛說教聞熏，斷最後的生相無明；勝解現圓，是指最極根本的智快要圓滿，是等覺位觀行所證的智。交光說，諸菩薩各教皆有，不局於別圓；現圓的圓是滿，指智證將滿之時。",
+            "terms": [
+              {
+                "term": "諸菩薩",
+                "explanation": "各教的菩薩。"
+              },
+              {
+                "term": "三摩地",
+                "explanation": "正定。"
+              },
+              {
+                "term": "無漏",
+                "explanation": "沒有煩惱漏洩。"
+              },
+              {
+                "term": "勝解",
+                "explanation": "殊勝的理解；由所修法門生起的證悟之智。"
+              },
+              {
+                "term": "現圓",
+                "explanation": "智證將要圓滿顯現。"
+              },
+              {
+                "term": "生相無明",
+                "explanation": "最後尚存的一分根本無明。"
+              },
+              {
+                "term": "無明",
+                "explanation": "不明真理的癡暗。"
+              },
+              {
+                "term": "十地",
+                "explanation": "菩薩修行十個階位。"
+              },
+              {
+                "term": "寶華王座",
+                "explanation": "菩薩將成正覺時所坐的寶華座。"
+              },
+              {
+                "term": "等覺",
+                "explanation": "菩薩的最後一位。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1079,7 +1848,7 @@
       "sentence_id": "T19n0945_006_p0004_s006",
       "source_text": "我現佛身而為說法，令其解脫。",
       "source_hash": "sha256:5da9d3cd0737",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1132,6 +1901,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就現佛身，為他們說法，使他們得到解脫。",
+            "colloquial_translation": "我便顯現成佛的身相，替他們說法，讓他們得解脫。",
+            "dharma_analysis": "觀音對這類菩薩的應化是現佛身說法。交光說，凡菩薩無不希求成佛身，所以現佛身以應其機；又問等覺菩薩何須假初住現佛說法，答案是聞法得解何必求人，又借殊勝之身更增內慧，等覺雖尊誰敢不仰。憨山說，因為離開因位，所以稱解脫。",
+            "terms": [
+              {
+                "term": "佛身",
+                "explanation": "佛的應化之身。"
+              },
+              {
+                "term": "說法",
+                "explanation": "現佛身後開示教法，令聽聞者離因位得解脫。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "離開因位的束縛。"
+              },
+              {
+                "term": "初住",
+                "explanation": "圓教十住的第一位。"
+              },
+              {
+                "term": "等覺",
+                "explanation": "菩薩的最後一位。"
+              },
+              {
+                "term": "勝身",
+                "explanation": "借佛的殊勝身相示現，使聽法者更增內慧。"
+              },
+              {
+                "term": "內慧",
+                "explanation": "借勝身聽法之後，內心增長起來的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1139,7 +1954,7 @@
       "sentence_id": "T19n0945_006_p0004_s007",
       "source_text": "若諸有學寂靜妙明，勝妙現圓；",
       "source_hash": "sha256:a6bf43ecc9b1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1196,6 +2011,60 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位有學者，寂靜妙明，殊勝微妙將要現出圓滿，",
+            "colloquial_translation": "假如各位還在學習階段的人，寂靜而妙明，殊勝微妙的境界快要圓滿顯現，",
+            "dharma_analysis": "轉到有學的對象。交光說，此下三科都稱有學，是因為各門在修習位的人，功夫到極都將證入無學之時；諸字只指一類多人。憨山說，獨覺出無佛世、觀緣悟道、又名麟喻；中乘各有資加二行，名為有學，此後斷惑便證無學；約自乘理智將證未證，所以叫寂靜妙明。",
+            "terms": [
+              {
+                "term": "有學",
+                "explanation": "尚須修學、未到無學的人。"
+              },
+              {
+                "term": "無學",
+                "explanation": "學道圓滿、無需再學。"
+              },
+              {
+                "term": "寂靜妙明",
+                "explanation": "自乘理智將證未證之相。"
+              },
+              {
+                "term": "妙明",
+                "explanation": "自乘理智將證未證時，寂靜中透出的明澈。"
+              },
+              {
+                "term": "勝妙現圓",
+                "explanation": "功夫到極、將入無學時，圓滿境界將要顯現。"
+              },
+              {
+                "term": "獨覺",
+                "explanation": "出無佛世而觀緣悟道者。"
+              },
+              {
+                "term": "麟喻",
+                "explanation": "以獨角麒麟比喻獨覺。"
+              },
+              {
+                "term": "資加二行",
+                "explanation": "資糧位與加行位二種修行。"
+              },
+              {
+                "term": "中乘",
+                "explanation": "聲聞緣覺之乘。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1203,7 +2072,7 @@
       "sentence_id": "T19n0945_006_p0004_s008",
       "source_text": "我於彼前，現獨覺身而為說法，令其解脫。",
       "source_hash": "sha256:814da1d3b250",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1256,6 +2125,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現獨覺身，為他們說法，使他們得到解脫。",
+            "colloquial_translation": "我在他們面前顯現獨覺的身相，替他們說法，讓他們解脫。",
+            "dharma_analysis": "對有學者現的是獨覺之身。憨山說，這是現獨覺身說法；獨覺出無佛世，觀緣悟道，亦名麟喻，是言其獨；菩薩現同類身為他們說法，令其證入，所以稱解脫。依此義，現同類身是應化的方式，說法使對方由將證未證走向證入。",
+            "terms": [
+              {
+                "term": "獨覺身",
+                "explanation": "出無佛世觀緣悟道者的同類示現，說法令證入。"
+              },
+              {
+                "term": "同類身",
+                "explanation": "與對方相同類別的身相。"
+              },
+              {
+                "term": "說法",
+                "explanation": "以同類身開示教法，令將證者走入證入。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "離開束縛而證入。"
+              },
+              {
+                "term": "麟喻",
+                "explanation": "以獨角麒麟比喻獨覺。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1263,7 +2169,7 @@
       "sentence_id": "T19n0945_006_p0004_s009",
       "source_text": "若諸有學斷十二緣，緣斷勝性，勝妙現圓；",
       "source_hash": "sha256:e8417ea79548",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1320,6 +2226,64 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位有學者，斷除十二緣，緣斷而殊勝本性，殊勝微妙將要現出圓滿，",
+            "colloquial_translation": "假如各位有學的人，把十二緣斷了，緣斷之後殊勝的本性顯出來，殊勝微妙快要圓滿，",
+            "dharma_analysis": "接著是緣覺一類。憨山說，緣覺依教觀十二因緣，作流轉、還滅二種觀門，未發真前名為有學，用七十七智推因審因，理智將圓，所以叫勝妙現圓。交光引溫陵說，知迷勝性由十二緣，於是斷之，自無明滅至憂悲苦惱滅，則緣斷而勝性現；性因緣斷而顯，所以叫緣斷勝性。",
+            "terms": [
+              {
+                "term": "有學",
+                "explanation": "尚須修學、未到無學的人。"
+              },
+              {
+                "term": "十二緣",
+                "explanation": "由無明到憂悲苦惱的十二支緣起鏈條。"
+              },
+              {
+                "term": "十二因緣",
+                "explanation": "由無明到老死的十二支因緣。"
+              },
+              {
+                "term": "緣斷勝性",
+                "explanation": "鏈條斷後，本具的殊勝性質因此顯現出來。"
+              },
+              {
+                "term": "勝性",
+                "explanation": "被十二緣遮迷的本性，緣斷時重新顯現。"
+              },
+              {
+                "term": "勝妙現圓",
+                "explanation": "推因審因後理智將圓，圓滿境界將要顯現。"
+              },
+              {
+                "term": "流轉還滅",
+                "explanation": "十二因緣的流轉與還滅二種觀門。"
+              },
+              {
+                "term": "七十七智",
+                "explanation": "推究因緣時所用的七十七種審因智慧。"
+              },
+              {
+                "term": "無明",
+                "explanation": "不明真理的癡暗。"
+              },
+              {
+                "term": "緣覺",
+                "explanation": "依教觀十二因緣而悟道者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1327,7 +2291,7 @@
       "sentence_id": "T19n0945_006_p0004_s010",
       "source_text": "我於彼前，現緣覺身而為說法，令其解脫。",
       "source_hash": "sha256:9fedbddff59f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1380,6 +2344,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現緣覺身，為他們說法，使他們得到解脫。",
+            "colloquial_translation": "我在他們面前顯現緣覺的身相，替他們說法，讓他們解脫。",
+            "dharma_analysis": "對斷十二緣的有學者現緣覺身。憨山說，緣覺依教觀十二因緣，作流轉、還滅二種觀門，未發真前名為有學；菩薩現同類身而為說法，令其解脫。依此義，現緣覺身的用意，是讓觀緣的人看到同樣觀緣而悟的榜樣，使其走完最後一步。",
+            "terms": [
+              {
+                "term": "緣覺身",
+                "explanation": "觀十二因緣流轉還滅者的同類示現，令其解脫。"
+              },
+              {
+                "term": "同類身",
+                "explanation": "與對方相同類別的身相。"
+              },
+              {
+                "term": "十二因緣",
+                "explanation": "由無明到老死的十二支因緣。"
+              },
+              {
+                "term": "流轉還滅",
+                "explanation": "十二因緣的流轉與還滅二種觀門。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "離開束縛而證入。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1387,7 +2388,7 @@
       "sentence_id": "T19n0945_006_p0004_s011",
       "source_text": "若諸有學得四諦空，修道入滅，勝性現圓；",
       "source_hash": "sha256:baf578b531ba",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1444,6 +2445,80 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位有學者，證得四諦空，修道而入於滅，殊勝本性將要現出圓滿，",
+            "colloquial_translation": "假如各位有學的人，悟得四諦的空，修道而入滅，殊勝的本性快要圓滿顯現，",
+            "dharma_analysis": "進入聲聞一類。憨山說，四果中前三名有學，第四阿羅漢果名為無學；將證生空，所以叫勝性現圓。擕李說，初果後進，斷三界八十一品俱生，品品皆證一分擇滅無為，所以叫修道入滅。依此義，這一類人由見道入修道，功夫積到將證阿羅漢。",
+            "terms": [
+              {
+                "term": "有學",
+                "explanation": "尚須修學、未到無學的人。"
+              },
+              {
+                "term": "無學",
+                "explanation": "學道圓滿、無需再學。"
+              },
+              {
+                "term": "阿羅漢果",
+                "explanation": "聲聞四果的最高位。"
+              },
+              {
+                "term": "四諦空",
+                "explanation": "苦集滅道四諦所顯的空。"
+              },
+              {
+                "term": "修道入滅",
+                "explanation": "見道後進修斷惑，品品證入擇滅無為的歷程。"
+              },
+              {
+                "term": "勝性現圓",
+                "explanation": "將證生空之際，殊勝本性將要圓滿顯現。"
+              },
+              {
+                "term": "生空",
+                "explanation": "證知我空。"
+              },
+              {
+                "term": "擇滅無為",
+                "explanation": "以智慧簡擇所得的滅。"
+              },
+              {
+                "term": "八十一品",
+                "explanation": "三界俱生惑逐品斷除時所分的八十一品。"
+              },
+              {
+                "term": "俱生",
+                "explanation": "與生俱來。"
+              },
+              {
+                "term": "聲聞",
+                "explanation": "聽聞佛說四諦而證果者。"
+              },
+              {
+                "term": "四果",
+                "explanation": "聲聞修證的四種果位。"
+              },
+              {
+                "term": "見道",
+                "explanation": "初見四諦真理之位。"
+              },
+              {
+                "term": "修道",
+                "explanation": "見道後進修斷惑之位。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1451,7 +2526,7 @@
       "sentence_id": "T19n0945_006_p0004_s012",
       "source_text": "我於彼前，現聲聞身而為說法，令其解脫。",
       "source_hash": "sha256:6ff15d016d40",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1504,6 +2579,51 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現聲聞身，為他們說法，使他們得到解脫。",
+            "colloquial_translation": "我在他們面前顯現聲聞的身相，替他們說法，讓他們解脫。",
+            "dharma_analysis": "對將證阿羅漢的有學者現聲聞身。憨山說，這是現聲聞乘人；菩薩現身說法，令其速證。依此義，這一類人距離果位最近，現同乘之身是為幫助他們快速成就，與前面緣覺的現身是同一模式。",
+            "terms": [
+              {
+                "term": "聲聞身",
+                "explanation": "聽佛說四諦而證果者的同乘示現，助其速證。"
+              },
+              {
+                "term": "聲聞乘",
+                "explanation": "聽聞佛說而證果的乘。"
+              },
+              {
+                "term": "速證",
+                "explanation": "距阿羅漢果最近時，借同乘示現快速成就。"
+              },
+              {
+                "term": "說法",
+                "explanation": "以聲聞同乘身開示，令近果者快速證果。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "離開束縛而證入。"
+              },
+              {
+                "term": "阿羅漢",
+                "explanation": "聲聞四果的最高位，學道圓滿。"
+              },
+              {
+                "term": "緣覺",
+                "explanation": "依教觀十二因緣而悟道者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1511,7 +2631,7 @@
       "sentence_id": "T19n0945_006_p0004_s013",
       "source_text": "若諸眾生欲心明悟，不犯欲塵，欲身清淨；",
       "source_hash": "sha256:e471d26b87b4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1568,6 +2688,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位眾生，欲心明白覺悟，不犯欲塵，欲身清淨，",
+            "colloquial_translation": "假如各位眾生，對欲念看得明白，不去觸犯欲界的塵境，欲身也乾淨了，",
+            "dharma_analysis": "轉入欲界天的第一類。憨山說，這是現修梵天行，厭欲界是苦是麤是障，欣禪天是靜是妙是離，所以欲身清淨。交光說，欲心明悟是深達婬欲為招苦之本；欲雖通於三五，婬為上首。依此義，不犯欲塵的人，是看清欲的苦本而轉向清淨的修行。",
+            "terms": [
+              {
+                "term": "欲心明悟",
+                "explanation": "深深明白婬欲是招苦的根本。"
+              },
+              {
+                "term": "欲塵",
+                "explanation": "欲界中招苦的塵境，以婬欲為最重一項。"
+              },
+              {
+                "term": "欲身清淨",
+                "explanation": "身離欲染。"
+              },
+              {
+                "term": "欲界",
+                "explanation": "有欲念的世界。"
+              },
+              {
+                "term": "禪天",
+                "explanation": "色界的禪定天。"
+              },
+              {
+                "term": "梵天行",
+                "explanation": "厭離欲界苦麤障、欣向禪天靜妙離的修行。"
+              },
+              {
+                "term": "婬欲",
+                "explanation": "男女之欲。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1575,7 +2741,7 @@
       "sentence_id": "T19n0945_006_p0004_s014",
       "source_text": "我於彼前，現梵王身而為說法，令其解脫。",
       "source_hash": "sha256:9866a2972e43",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1628,6 +2794,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現梵王身，為他們說法，使他們得到解脫。",
+            "colloquial_translation": "我在他們面前顯現梵王的身相，替他們說法，讓他們解脫。",
+            "dharma_analysis": "對欲身清淨者現梵王身。憨山說，菩薩現身為說四禪出入定法，令其離欲生於梵世，這是現色界天身。交光說，此解脫是成就其決定捨欲生梵之事，雖捨與求皆具而更重希求，且所修背捨也名解脫。",
+            "terms": [
+              {
+                "term": "梵王身",
+                "explanation": "梵天王的應化之身。"
+              },
+              {
+                "term": "四禪",
+                "explanation": "色界的四種禪定。"
+              },
+              {
+                "term": "梵世",
+                "explanation": "色界梵天。"
+              },
+              {
+                "term": "色界天身",
+                "explanation": "說四禪出入定法時，色界天人的示現身相。"
+              },
+              {
+                "term": "背捨",
+                "explanation": "背離並捨去欲染的禪觀。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "離欲而生梵天的成就。"
+              },
+              {
+                "term": "欲界",
+                "explanation": "有欲念的世界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1635,7 +2847,7 @@
       "sentence_id": "T19n0945_006_p0004_s015",
       "source_text": "若諸眾生欲為天主，統領諸天；",
       "source_hash": "sha256:b0fd2d5fbb95",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1692,6 +2904,51 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位眾生，想要作天主，統領諸天，",
+            "colloquial_translation": "假如各位眾生，想當天上的主人，統率眾天，",
+            "dharma_analysis": "接著是欲界地居天的一類。憨山說，這是現修地居天行；愛統諸天，是指帝釋居忉利天，統三十三天。依此義，想做天主統領諸天的人，目標是地居天中的天主之位，與前一類離欲生梵天的人所求不同。",
+            "terms": [
+              {
+                "term": "天主",
+                "explanation": "居忉利天統率三十三天的帝釋天主之位。"
+              },
+              {
+                "term": "統領諸天",
+                "explanation": "統率眾天。"
+              },
+              {
+                "term": "地居天",
+                "explanation": "居住在地上或須彌山的天。"
+              },
+              {
+                "term": "帝釋",
+                "explanation": "忉利天之主。"
+              },
+              {
+                "term": "忉利天",
+                "explanation": "欲界第二天。"
+              },
+              {
+                "term": "三十三天",
+                "explanation": "帝釋所統的忉利天諸處，合稱三十三天。"
+              },
+              {
+                "term": "欲界",
+                "explanation": "有欲念的世界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1699,7 +2956,7 @@
       "sentence_id": "T19n0945_006_p0004_s016",
       "source_text": "我於彼前，現帝釋身而為說法，令其成就。",
       "source_hash": "sha256:324524399261",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1752,6 +3009,51 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現帝釋身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現帝釋的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對想當天主者現帝釋身。憨山說，這是現修地居天行，為他們說上品十善法，令其成就；帝釋居忉利天，統三十三天。依此義，成就的內容不是解脫而是圓滿所求的天主之位，與前面各類以解脫為結不同，這裡經文改用成就。",
+            "terms": [
+              {
+                "term": "帝釋身",
+                "explanation": "忉利天主的示現，說上品十善令成天主位。"
+              },
+              {
+                "term": "上品十善",
+                "explanation": "修到上品的十種善行，是生天主位的因。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              },
+              {
+                "term": "忉利天",
+                "explanation": "欲界第二天。"
+              },
+              {
+                "term": "三十三天",
+                "explanation": "現帝釋身之時所指的忉利天各處總稱。"
+              },
+              {
+                "term": "地居天",
+                "explanation": "居住在地上或須彌山的天。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "離開繫縛而證入。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1759,7 +3061,7 @@
       "sentence_id": "T19n0945_006_p0004_s017",
       "source_text": "若諸眾生欲身自在，遊行十方；",
       "source_hash": "sha256:71f7284f279e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1812,6 +3114,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位眾生，想要欲身自在，遊行十方，",
+            "colloquial_translation": "假如各位眾生，希望身體隨欲自由，到處遊歷十方，",
+            "dharma_analysis": "再進欲界的更高一層。憨山說，這是現欲界第三、四天；引慈恩，得異熟果，隨意所念，勝過下二天，今隨欲得，所以名自在。依此義，欲身自在是由業果所得，念起即得，與下二天依樹得果相比，更為隨意。",
+            "terms": [
+              {
+                "term": "欲身自在",
+                "explanation": "身隨欲念而自由。"
+              },
+              {
+                "term": "遊行十方",
+                "explanation": "往來十方。"
+              },
+              {
+                "term": "欲界第三四天",
+                "explanation": "得異熟果後隨意所念、勝過下二天的欲界第三第四天。"
+              },
+              {
+                "term": "異熟果",
+                "explanation": "由前世業所感的果報。"
+              },
+              {
+                "term": "自在",
+                "explanation": "隨意而得，無所拘束。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1819,7 +3158,7 @@
       "sentence_id": "T19n0945_006_p0004_s018",
       "source_text": "我於彼前，現自在天身而為說法，令其成就。",
       "source_hash": "sha256:5c8feeeb321d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1872,6 +3211,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現自在天身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現自在天的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對欲身自在者現自在天身。憨山說，這是現欲界第三、四天。交光引孤山說，或說自六天以上別有魔王居處，也屬自在天所攝。位階兩說並存：憨山作欲界第三、四天，交光引孤山或云六天上別有魔王居處亦自在天攝。依此義，現自在天身是對欲身自在者說法，令其成就。",
+            "terms": [
+              {
+                "term": "自在天身",
+                "explanation": "欲界第三、四天之身，隨欲而得故名自在；孤山或云魔王居處亦自在天攝。"
+              },
+              {
+                "term": "欲界第三四天",
+                "explanation": "菩薩現自在天身說法時，所對應的欲界第三第四天之位。"
+              },
+              {
+                "term": "魔王",
+                "explanation": "欲界最高處的魔主。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1879,7 +3252,7 @@
       "sentence_id": "T19n0945_006_p0004_s019",
       "source_text": "若諸眾生欲身自在，飛行虛空；",
       "source_hash": "sha256:89fa3587cfdb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1932,6 +3305,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位眾生，欲身自在，飛行於虛空，",
+            "colloquial_translation": "假如各位眾生，身隨欲念自由，能在虛空中飛行，",
+            "dharma_analysis": "進入欲界之上的大自在天一類。憨山說，這是現大自在天；樂變化天、他化自在，樂自也樂他，變出樂具而受用，叫大自在。交光引孤山作色頂摩醯首羅天，與憨山樂變化、他化自在之說並存。依此義，想要欲身自在又能飛行虛空的人，所求的是比前面欲身自在更高一層的、能變現樂具的自在。",
+            "terms": [
+              {
+                "term": "欲身自在",
+                "explanation": "身隨欲念而自由。"
+              },
+              {
+                "term": "飛行虛空",
+                "explanation": "在虛空中飛行。"
+              },
+              {
+                "term": "大自在天",
+                "explanation": "欲界頂以上的天主；樂變化、他化自在的天。"
+              },
+              {
+                "term": "樂變化天",
+                "explanation": "欲界第五天，以變化為樂。"
+              },
+              {
+                "term": "他化自在",
+                "explanation": "欲界第六天，借他所化而自在。"
+              },
+              {
+                "term": "樂具",
+                "explanation": "變現出來供自他受用的享樂器具用品。"
+              },
+              {
+                "term": "欲界",
+                "explanation": "有欲念的世界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1939,7 +3358,7 @@
       "sentence_id": "T19n0945_006_p0004_s020",
       "source_text": "我於彼前，現大自在天身而為說法，令其成就。",
       "source_hash": "sha256:b6ad265dddc4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1992,6 +3411,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現大自在天的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現大自在天的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對欲身自在而飛行的人現大自在天身。憨山說，這是現大自在天，樂自樂他，變為樂具而受用。交光引孤山與《大論》說，大自在天形相是三目八臂、騎白牛、執白拂。依此義，現此天身是以對方熟悉的形相接近，進而說法令其成就。",
+            "terms": [
+              {
+                "term": "大自在天身",
+                "explanation": "三目八臂騎白牛執白拂的示現，變現樂具受用。"
+              },
+              {
+                "term": "三目八臂",
+                "explanation": "三隻眼、八隻手臂的形相。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              },
+              {
+                "term": "說法",
+                "explanation": "以熟悉的天身形相接近，開示令其成就。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1999,7 +3452,7 @@
       "sentence_id": "T19n0945_006_p0004_s021",
       "source_text": "若諸眾生愛統鬼神，救護國土；",
       "source_hash": "sha256:4d395b7b8451",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2052,6 +3505,56 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位眾生，喜愛統領鬼神，救護國土，",
+            "colloquial_translation": "假如各位眾生，喜歡統領鬼神，守護國家疆土，",
+            "dharma_analysis": "接著進入天上的將帥一類。憨山說，天大將軍是帝釋所管之將，分住三十二天，各領鬼神鎮護四方。交光說，此似四王主帥各有八將，而韋䭾為上首；各統所部鬼神，即八部之屬；救護國土是指人間國土，目的是摧魔護生。",
+            "terms": [
+              {
+                "term": "愛統鬼神",
+                "explanation": "樂於帶領所部鬼神，鎮護四方人間國土。"
+              },
+              {
+                "term": "救護國土",
+                "explanation": "守護人間疆土，目的在摧魔而護持眾生。"
+              },
+              {
+                "term": "天大將軍",
+                "explanation": "帝釋所管的將領。"
+              },
+              {
+                "term": "帝釋",
+                "explanation": "忉利天之主。"
+              },
+              {
+                "term": "三十二天",
+                "explanation": "天大將軍分住鎮護的忉利天三十二處。"
+              },
+              {
+                "term": "八部",
+                "explanation": "天龍八部等鬼神之屬。"
+              },
+              {
+                "term": "韋䭾",
+                "explanation": "四天王下的八將之首。"
+              },
+              {
+                "term": "摧魔護生",
+                "explanation": "摧伏魔障來護持眾生，是救護國土的目的。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2059,7 +3562,7 @@
       "sentence_id": "T19n0945_006_p0004_s022",
       "source_text": "我於彼前，現天大將軍身而為說法，令其成就。",
       "source_hash": "sha256:7832e0b7b0cd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2112,6 +3615,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現天大將軍的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現天大將軍的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對愛統鬼神的人現天大將軍身。憨山說，天大將軍是帝釋所管之將，分住三十二天領鬼神鎮護四方；菩薩現同類身，先令成就，後令出離。依此義，現同類身的次第是先讓對方成就所求，再引導其出離。",
+            "terms": [
+              {
+                "term": "天大將軍身",
+                "explanation": "帝釋所管將領的同類示現，領鬼神鎮護四方。"
+              },
+              {
+                "term": "同類身",
+                "explanation": "與對方相同類別的身相。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              },
+              {
+                "term": "出離",
+                "explanation": "成就所求之後，再引導其離開生死流轉。"
+              },
+              {
+                "term": "帝釋",
+                "explanation": "忉利天之主。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2119,7 +3659,7 @@
       "sentence_id": "T19n0945_006_p0004_s023",
       "source_text": "若諸眾生愛統世界，保護眾生；",
       "source_hash": "sha256:b680b809ca0b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2172,6 +3712,56 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位眾生，喜愛統領世界，保護眾生，",
+            "colloquial_translation": "假如各位眾生，喜歡統管世界，守護眾生，",
+            "dharma_analysis": "進入四天王一類。交光說，四王似乎應當歸入天主一科，今文排在將之後，所以屬臣類；四王自來屬帝釋大臣，分統四洲；世界，就是須彌山各面的一切國土。憨山說，四天王是下界的初天，在須彌山腰各居一埵，統領鬼神，每王二部，共八部神，救護國界。",
+            "terms": [
+              {
+                "term": "愛統世界",
+                "explanation": "樂於分統須彌各面國土，護持世間眾生。"
+              },
+              {
+                "term": "保護眾生",
+                "explanation": "帶領八部神救護國界，使世間眾生得安穩。"
+              },
+              {
+                "term": "四天王",
+                "explanation": "居須彌山腰分統四洲、帶八部神護國界的四王。"
+              },
+              {
+                "term": "須彌",
+                "explanation": "四王分居山腰、各面國土環繞的高山之名。"
+              },
+              {
+                "term": "四洲",
+                "explanation": "須彌四面由四王分統的四方國土範圍。"
+              },
+              {
+                "term": "臣類",
+                "explanation": "帝釋大臣一類。"
+              },
+              {
+                "term": "八部神",
+                "explanation": "四天王所統的八部鬼神。"
+              },
+              {
+                "term": "帝釋大臣",
+                "explanation": "四王在天庭中的臣屬身分，分統四方國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2179,7 +3769,7 @@
       "sentence_id": "T19n0945_006_p0004_s024",
       "source_text": "我於彼前，現四天王身而為說法，令其成就。",
       "source_hash": "sha256:35e2f143cec4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2232,6 +3822,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現四天王的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現四天王的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對愛統世界者現四天王身。交光說，四王自來屬帝釋大臣，分統四洲，與天主一科有別。憨山說，四天王居須彌山腰，統領鬼神，共八部神，救護國界。依此義，現四天王身是對應想護世安眾的人，以護世的職分示範其所求。",
+            "terms": [
+              {
+                "term": "四天王身",
+                "explanation": "分統四洲護國界的四王示現，對應護世願求。"
+              },
+              {
+                "term": "護世",
+                "explanation": "救護國界使世間安穩，是四天王的職分。"
+              },
+              {
+                "term": "四洲",
+                "explanation": "四天王分統的須彌四面國土，各守一方。"
+              },
+              {
+                "term": "八部神",
+                "explanation": "四天王所統的八部鬼神。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2239,7 +3867,7 @@
       "sentence_id": "T19n0945_006_p0004_s025",
       "source_text": "若諸眾生愛生天宮，驅使鬼神；",
       "source_hash": "sha256:24f4a40b00e4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2292,6 +3920,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位眾生，喜愛生於天宮，驅使鬼神，",
+            "colloquial_translation": "假如各位眾生，喜歡生到天上的宮殿，指使鬼神，",
+            "dharma_analysis": "進入四天王國太子一類。交光引溫陵說，四天太子就是那吒之類，能驅使鬼神。憨山說，天王太子即那吒之類，輔佐政事、統攝護世利益眾人。依此義，愛生天宮與驅使鬼神，對應的是天王之子輔政護世的位置。",
+            "terms": [
+              {
+                "term": "愛生天宮",
+                "explanation": "樂於生在天王宮中，輔佐政事護世益人。"
+              },
+              {
+                "term": "驅使鬼神",
+                "explanation": "能差遣鬼神聽命行事，如那吒一類太子。"
+              },
+              {
+                "term": "四天王國太子",
+                "explanation": "天王之子如那吒，輔政統攝而護世益人。"
+              },
+              {
+                "term": "那吒",
+                "explanation": "天王太子之類。"
+              },
+              {
+                "term": "護世益人",
+                "explanation": "輔佐政事統攝鬼神，使世間與眾人受益。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2299,7 +3965,7 @@
       "sentence_id": "T19n0945_006_p0004_s026",
       "source_text": "我於彼前，現四天王國太子身而為說法，令其成就。",
       "source_hash": "sha256:6fd6708bdd09",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2352,6 +4018,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現四天王國太子的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現四天王國太子的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對愛生天宮者現四天王國太子身。憨山說，天王太子即那吒之類，輔政統攝護世益人；菩薩現同類身，先令成就，後令出離。交光引溫陵說，四天太子能驅鬼神。依此義，這個身相正好對應想驅使鬼神者的願求。",
+            "terms": [
+              {
+                "term": "四天王國太子身",
+                "explanation": "天王太子那吒一類的示現，能驅鬼神護世。"
+              },
+              {
+                "term": "那吒",
+                "explanation": "天王太子之類。"
+              },
+              {
+                "term": "同類身",
+                "explanation": "與對方相同類別的身相。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              },
+              {
+                "term": "出離",
+                "explanation": "先成全其願求，之後再引導其脫離流轉。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2359,7 +4063,7 @@
       "sentence_id": "T19n0945_006_p0004_s027",
       "source_text": "若諸眾生樂為人主；",
       "source_hash": "sha256:91ac86fae697",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2412,6 +4116,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位眾生，樂於作人間的君主，",
+            "colloquial_translation": "假如各位眾生，喜歡當人間的君王，",
+            "dharma_analysis": "由天上轉到人間的君主。憨山說，王是往的意思，人皆歸往；四輪王與粟散王都是人之主，以上化下，物無不從。交光引溫陵說，粟散就是國小的王，散在天下，如粟之多。依此義，樂為人主的人，所求的是被眾人歸往、居上化下的地位。",
+            "terms": [
+              {
+                "term": "樂為人主",
+                "explanation": "喜歡當人間的君王。"
+              },
+              {
+                "term": "王",
+                "explanation": "往；人皆歸往。"
+              },
+              {
+                "term": "四輪",
+                "explanation": "金銀銅鐵四種輪王。"
+              },
+              {
+                "term": "粟散",
+                "explanation": "國土小的王，散在天下如粟之多。"
+              },
+              {
+                "term": "人王",
+                "explanation": "眾人歸往、居上化下的人間君主之地位。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2419,7 +4161,7 @@
       "sentence_id": "T19n0945_006_p0004_s028",
       "source_text": "我於彼前，現人王身而為說法，令其成就。",
       "source_hash": "sha256:ac44b00cb769",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2472,6 +4214,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現人王的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現人間君王的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對樂為人王者現人王身。憨山說，這是現人王身；王是往，人皆歸往；四輪粟散皆人之主，以上化下，物無不從。交光引溫陵說，粟散就是國小王，散於天下，如粟之多。依此義，現人王身的範圍從大的輪王一直到小的粟散王。",
+            "terms": [
+              {
+                "term": "人王身",
+                "explanation": "人間君王的應化之身。"
+              },
+              {
+                "term": "四輪",
+                "explanation": "金銀銅鐵四種輪王。"
+              },
+              {
+                "term": "粟散",
+                "explanation": "國土小的王，散在天下如粟之多。"
+              },
+              {
+                "term": "以上化下",
+                "explanation": "在上位的人化導在下位的人。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2479,7 +4259,7 @@
       "sentence_id": "T19n0945_006_p0004_s029",
       "source_text": "若諸眾生愛主族姓，世間推讓；",
       "source_hash": "sha256:f15e97a75517",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2536,6 +4316,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位眾生，喜愛作族姓之主，世間推讓，",
+            "colloquial_translation": "假如各位眾生，喜歡當家族的領頭人，受世間推舉禮讓，",
+            "dharma_analysis": "轉到長者一類。憨山說，這是現長者身，長者具有十德：姓貴、位高、大富、威猛、智深、年耆、行淨、禮備、上歎、下歸，十德全備名大長者。交光引溫陵說，具十德為長者，所以是族姓之主，世間推讓。依此義，愛主族姓的人所求的，是十德所成的威望。",
+            "terms": [
+              {
+                "term": "愛主族姓",
+                "explanation": "喜愛作族姓之主。"
+              },
+              {
+                "term": "世間推讓",
+                "explanation": "世人推舉並禮讓。"
+              },
+              {
+                "term": "長者",
+                "explanation": "具十德的人。"
+              },
+              {
+                "term": "十德",
+                "explanation": "姓貴、位高、大富、威猛、智深、年耆、行淨、禮備、上歎、下歸。"
+              },
+              {
+                "term": "族姓",
+                "explanation": "有名望的家族。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2543,7 +4361,7 @@
       "sentence_id": "T19n0945_006_p0004_s030",
       "source_text": "我於彼前，現長者身而為說法，令其成就。",
       "source_hash": "sha256:3e88ae0867b7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2596,6 +4414,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現長者的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現長者的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對愛主族姓者現長者身。憨山說，這是現長者身；十德全備才叫大長者。交光引溫陵說，具十德為長者，所以為族姓之主。依此義，現長者身是以具十德的樣子示現，說法使這類人所求的族姓之主得以成就。",
+            "terms": [
+              {
+                "term": "長者身",
+                "explanation": "具足十德、為族姓之主的大長者之示現。"
+              },
+              {
+                "term": "十德",
+                "explanation": "姓貴、位高、大富、威猛、智深、年耆、行淨、禮備、上歎、下歸。"
+              },
+              {
+                "term": "大長者",
+                "explanation": "十德全備的長者。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2603,7 +4455,7 @@
       "sentence_id": "T19n0945_006_p0004_s031",
       "source_text": "若諸眾生愛談名言，清淨自居；",
       "source_hash": "sha256:be104431fdbb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2660,6 +4512,56 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位眾生，喜愛談論名言，清淨自處，",
+            "colloquial_translation": "假如各位眾生，喜歡談論名理言說，自己保持清淨，",
+            "dharma_analysis": "轉到居士一類。憨山說，居士博聞強識，不求仕宦，隱居求志。交光說，這是有德無位，或談道論德為人師範，或著書立言垂教後世，名言典章；如此方的王通、邵雍之類，是隱淪不仕的人。依此義，愛談名言與清淨自居，所指的是不做官而以言教留世的人。",
+            "terms": [
+              {
+                "term": "愛談名言",
+                "explanation": "樂於談道論德為人師範、著書立言垂教後世。"
+              },
+              {
+                "term": "清淨自居",
+                "explanation": "保持清淨而自處。"
+              },
+              {
+                "term": "居士",
+                "explanation": "有德而不求仕宦的人。"
+              },
+              {
+                "term": "有德無位",
+                "explanation": "德行足可為人師範，卻不居官位的隱者。"
+              },
+              {
+                "term": "名言典章",
+                "explanation": "談道論德、著書立言的名言與典章。"
+              },
+              {
+                "term": "隱淪不仕",
+                "explanation": "如王通邵雍一類人物，隱居而不求仕宦。"
+              },
+              {
+                "term": "王通",
+                "explanation": "隋代儒者。"
+              },
+              {
+                "term": "邵雍",
+                "explanation": "宋代理學家。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2667,7 +4569,7 @@
       "sentence_id": "T19n0945_006_p0004_s032",
       "source_text": "我於彼前，現居士身而為說法，令其成就。",
       "source_hash": "sha256:18e521c67060",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2720,6 +4622,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現居士的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現居士的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對愛談名言者現居士身。憨山說，這是現居士身，居士博聞強識，不求仕宦，隱居求志。交光說，這類人如此方的王通、邵雍之類，是隱淪不仕的人。依此義，現居士身是以同樣的隱居有德者樣貌說法，使這類人所求的清淨自居得以成就。",
+            "terms": [
+              {
+                "term": "居士身",
+                "explanation": "博聞強識、隱居求志而不求仕宦的示現。"
+              },
+              {
+                "term": "隱居求志",
+                "explanation": "退隱安居，專心追求自己所守持的志向。"
+              },
+              {
+                "term": "隱淪不仕",
+                "explanation": "退隱不仕的賢者，如王通邵雍一類人物。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2727,7 +4663,7 @@
       "sentence_id": "T19n0945_006_p0004_s033",
       "source_text": "若諸眾生愛治國土，剖斷邦邑；",
       "source_hash": "sha256:5880676fc726",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2784,6 +4720,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位眾生，喜愛治理國土，剖判決斷邦邑，",
+            "colloquial_translation": "假如各位眾生，喜歡治理疆土，判斷處理城邦與縣邑的事務，",
+            "dharma_analysis": "轉到宰官一類。憨山說，這是現宰官身；國是疆域，邑是縣邑；各有所典，所以叫宰官，是治理家國、移易風俗、判決民之枉直。交光引溫陵說，以上三科似屬此方儒教所攝。依此義，愛治國土的人所求的是治理與裁斷的職分。",
+            "terms": [
+              {
+                "term": "愛治國土",
+                "explanation": "樂於治理疆域，處理邦邑政事與民間情事。"
+              },
+              {
+                "term": "剖斷邦邑",
+                "explanation": "分辨判決邦邑政事，斷定百姓冤曲與公直。"
+              },
+              {
+                "term": "宰官",
+                "explanation": "主管政務的官員。"
+              },
+              {
+                "term": "國",
+                "explanation": "疆域。"
+              },
+              {
+                "term": "邑",
+                "explanation": "縣一級的地方單位，與大疆域相對而稱。"
+              },
+              {
+                "term": "三台",
+                "explanation": "輔相、州牧、縣長等官。"
+              },
+              {
+                "term": "儒教",
+                "explanation": "此方儒家的教化。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2791,7 +4773,7 @@
       "sentence_id": "T19n0945_006_p0004_s034",
       "source_text": "我於彼前，現宰官身而為說法，令其成就。",
       "source_hash": "sha256:90a5e0848197",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2844,6 +4826,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現宰官的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現宰官的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對愛治國土者現宰官身。憨山說，這是現宰官身；宰官是各有所典的治理者，職務是葺治家國、移易風俗、剖判決斷民之枉直。依此義，現宰官身是以同樣管事裁斷者的身分說法，使他們所求的治理之位得以成就。",
+            "terms": [
+              {
+                "term": "宰官身",
+                "explanation": "各有專典的官員示現，治理家國判決枉直。"
+              },
+              {
+                "term": "宰官",
+                "explanation": "各有所典的治理官員。"
+              },
+              {
+                "term": "移訓風俗",
+                "explanation": "葺治家國之時，移易並教化民間的風俗。"
+              },
+              {
+                "term": "枉直",
+                "explanation": "冤曲與公直。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2851,7 +4870,7 @@
       "sentence_id": "T19n0945_006_p0004_s035",
       "source_text": "若諸眾生愛諸數術，攝衛自居；",
       "source_hash": "sha256:6073fd0f3135",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2908,6 +4927,60 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位眾生，喜愛各種數術，以攝護防衛來自處，",
+            "colloquial_translation": "假如各位眾生，喜歡各類數術，靠保護與防衛來安身，",
+            "dharma_analysis": "轉到婆羅門一類。憨山說，這是現婆羅門身；婆羅門意譯淨行；呪禁、算藝、調養的方法，都屬數術。交光引溫陵說，愛諸數術就是和合占相、推算盈虛。依此義，愛數術的人，所持的是占算與養護之術，攝衛自居則經文直述，所附判釋未另解。",
+            "terms": [
+              {
+                "term": "愛諸數術",
+                "explanation": "樂於占相推算與調養方法的各類術數。"
+              },
+              {
+                "term": "攝衛自居",
+                "explanation": "以攝護防衛自處。"
+              },
+              {
+                "term": "婆羅門",
+                "explanation": "梵名 brāhmaṇa，意譯淨行；四姓之一。"
+              },
+              {
+                "term": "淨行",
+                "explanation": "梵名意譯，指婆羅門所守持的清淨行持。"
+              },
+              {
+                "term": "呪禁",
+                "explanation": "以咒語禁制。"
+              },
+              {
+                "term": "算藝",
+                "explanation": "推算盈虛消長的技藝，是數術中的一類。"
+              },
+              {
+                "term": "調養",
+                "explanation": "調理養護的方法。"
+              },
+              {
+                "term": "和合占相",
+                "explanation": "配合占卜與看相。"
+              },
+              {
+                "term": "推步盈虛",
+                "explanation": "推算盈虧消長。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2915,7 +4988,7 @@
       "sentence_id": "T19n0945_006_p0004_s036",
       "source_text": "我於彼前，現婆羅門身而為說法，令其成就。",
       "source_hash": "sha256:519c23eeaad8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2968,6 +5041,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現婆羅門的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現婆羅門的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對愛數術者現婆羅門身。憨山說，這是現婆羅門身，婆羅門意譯淨行；菩薩乘機現相，獎勵並成就他們，什麼事物不能化導呢。依此義，現婆羅門身是借他們熟悉的淨行身分，把數術的愛好引向說法與成就。",
+            "terms": [
+              {
+                "term": "婆羅門身",
+                "explanation": "婆羅門（brāhmaṇa，意譯淨行）的應化之身。"
+              },
+              {
+                "term": "淨行",
+                "explanation": "婆羅門名義的意譯，清淨行持者的身分。"
+              },
+              {
+                "term": "乘機現相",
+                "explanation": "順應機緣示現身相。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2975,7 +5081,7 @@
       "sentence_id": "T19n0945_006_p0004_s037",
       "source_text": "若有男子好學出家，持諸戒律；",
       "source_hash": "sha256:e77f11528fd5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3032,6 +5138,56 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若有男子，好學出家，持守各種戒律，",
+            "colloquial_translation": "假如有男子，喜歡學習而出了家，守持各種戒律，",
+            "dharma_analysis": "轉到比丘一類。憨山說，尸羅意譯戒，毗尼意譯律；依律法防非止惡，所以名為戒，也就是二百五十戒。交光說，諸律是自十戒以至進具的二百五十戒。依此義，持諸戒律是從十戒到具足戒的整套戒律。",
+            "terms": [
+              {
+                "term": "好學出家",
+                "explanation": "喜愛學習而出家。"
+              },
+              {
+                "term": "戒律",
+                "explanation": "尸羅與毗尼所指的規矩，從十戒到二百五十戒。"
+              },
+              {
+                "term": "尸羅",
+                "explanation": "梵語，意譯戒。"
+              },
+              {
+                "term": "毗尼",
+                "explanation": "梵語，意譯律。"
+              },
+              {
+                "term": "二百五十戒",
+                "explanation": "比丘所守持的具足戒。"
+              },
+              {
+                "term": "十戒",
+                "explanation": "沙彌所守的十條戒。"
+              },
+              {
+                "term": "進具",
+                "explanation": "由十戒進而受持二百五十條具足戒律。"
+              },
+              {
+                "term": "比丘",
+                "explanation": "梵名 bhikṣu，意譯乞士；出家持具足戒的男子。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3039,7 +5195,7 @@
       "sentence_id": "T19n0945_006_p0004_s038",
       "source_text": "我於彼前，現比丘身而為說法，令其成就。",
       "source_hash": "sha256:6278e8be041a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3092,6 +5248,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現比丘的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現比丘的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對出家持戒的男子現比丘身。憨山說，這是現比丘身；依律法防非止惡所以名為戒，也就是二百五十戒。交光說，諸律是自十戒到進具二百五十。依此義，現比丘身是以持二百五十戒的同類身相示現，幫助對方在持戒上成就。",
+            "terms": [
+              {
+                "term": "比丘身",
+                "explanation": "比丘（bhikṣu）的應化之身。"
+              },
+              {
+                "term": "二百五十戒",
+                "explanation": "比丘所守持的具足戒。"
+              },
+              {
+                "term": "防非止惡",
+                "explanation": "依律法防止過失、止息惡行以成就戒體。"
+              },
+              {
+                "term": "進具",
+                "explanation": "從十戒進受二百五十戒，成比丘具足戒。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              },
+              {
+                "term": "比丘",
+                "explanation": "梵名 bhikṣu，意譯乞士；出家持具足戒的男子。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3099,7 +5297,7 @@
       "sentence_id": "T19n0945_006_p0004_s039",
       "source_text": "若有女子好學出家，持諸禁戒；",
       "source_hash": "sha256:605b8fefa348",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3156,6 +5354,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若有女子，好學出家，持守各種禁戒，",
+            "colloquial_translation": "假如有女子，喜歡學習而出了家，守持各種禁戒，",
+            "dharma_analysis": "對應女性出家一類。憨山說，尼是女聲，也就是女比丘，持五百戒；既然戒德自己嚴整，足以軌範物類化成，進行就更快，遠出三界。交光說，諸戒也是自十戒進具到五百。依此義，女子出家持禁戒的人，所持的戒條比男子更多。",
+            "terms": [
+              {
+                "term": "好學出家",
+                "explanation": "喜愛學習而出家。"
+              },
+              {
+                "term": "禁戒",
+                "explanation": "禁止過非的戒。"
+              },
+              {
+                "term": "比丘尼",
+                "explanation": "梵名 bhikṣuṇī，女比丘，持五百戒。"
+              },
+              {
+                "term": "五百戒",
+                "explanation": "比丘尼所守持的戒。"
+              },
+              {
+                "term": "戒德",
+                "explanation": "持戒所成的德行。"
+              },
+              {
+                "term": "三界",
+                "explanation": "欲界、色界、無色界。"
+              },
+              {
+                "term": "十戒",
+                "explanation": "沙彌尼所守的十條戒。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3163,7 +5407,7 @@
       "sentence_id": "T19n0945_006_p0004_s040",
       "source_text": "我於彼前，現比丘尼身而為說法，令其成就。",
       "source_hash": "sha256:87ea897bd0d4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3216,6 +5460,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現比丘尼的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現比丘尼的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對出家持禁戒的女子現比丘尼身。憨山說，這是現比丘尼身；尼是女聲，即女比丘，持五百戒。交光說，諸戒自十戒進具到五百。依此義，現比丘尼身是以女比丘的同類身相出現，使對方在戒德自嚴的路上得到成就。",
+            "terms": [
+              {
+                "term": "比丘尼身",
+                "explanation": "比丘尼（bhikṣuṇī）的應化之身。"
+              },
+              {
+                "term": "五百戒",
+                "explanation": "比丘尼所守持的戒。"
+              },
+              {
+                "term": "女比丘",
+                "explanation": "受持五百戒的出家女子，與男眾比丘相對。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3223,7 +5501,7 @@
       "sentence_id": "T19n0945_006_p0004_s041",
       "source_text": "若有男子樂持五戒；",
       "source_hash": "sha256:09fc7a12d0a6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3280,6 +5558,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若有男子，樂於守持五戒，",
+            "colloquial_translation": "假如有男子，願意守持五戒，",
+            "dharma_analysis": "轉到在家男眾。憨山說，樂持五戒是志慕清淨，菩薩現身說法令其成就；五戒是不殺、不盜、不邪婬、不妄語、不飲酒；若五戒不持，人天路絕。交光引孤山說，優婆塞意譯近侍男，以五戒自守，堪任近侍出家比丘。依此義，樂持五戒的男子是以五戒守身、可近侍僧眾的在家人。",
+            "terms": [
+              {
+                "term": "樂持五戒",
+                "explanation": "志慕清淨，願守不殺不盜不邪婬不妄語不飲酒。"
+              },
+              {
+                "term": "五戒",
+                "explanation": "不殺、不盜、不邪婬、不妄語、不飲酒。"
+              },
+              {
+                "term": "優婆塞",
+                "explanation": "梵名 upāsaka，意譯近事男（孤山作近侍男）；在家持五戒的男眾。"
+              },
+              {
+                "term": "近事男",
+                "explanation": "親近侍奉三寶的男子。"
+              },
+              {
+                "term": "人天",
+                "explanation": "五戒守護所通往的人道與天道兩條路。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3287,7 +5603,7 @@
       "sentence_id": "T19n0945_006_p0004_s042",
       "source_text": "我於彼前，現優婆塞身而為說法，令其成就。",
       "source_hash": "sha256:9d62d5965ad9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3340,6 +5656,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現優婆塞的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現優婆塞的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對樂持五戒的男子現優婆塞身。憨山說，這是現男女二身；優婆塞意譯近事男；樂持五戒志慕清淨，菩薩現身說法令其成就。依此義，優婆塞是在家持五戒的男眾，現此身是以同為在家持戒者的樣貌為他們說法。",
+            "terms": [
+              {
+                "term": "優婆塞身",
+                "explanation": "優婆塞（upāsaka）的應化之身。"
+              },
+              {
+                "term": "近事男",
+                "explanation": "親近侍奉三寶的男子。"
+              },
+              {
+                "term": "五戒",
+                "explanation": "不殺、不盜、不邪婬、不妄語、不飲酒。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3347,7 +5697,7 @@
       "sentence_id": "T19n0945_006_p0004_s043",
       "source_text": "若復女子五戒自居；",
       "source_hash": "sha256:a4d37b263290",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3400,6 +5750,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是女子，以五戒自處，",
+            "colloquial_translation": "假如是女子，用五戒來要求自己，",
+            "dharma_analysis": "與前句男子對應的在家女眾。憨山說，五戒是不殺、不盜、不邪婬、不妄語、不飲酒；若五戒不持，人天路絕。交光引孤山說，優婆夷意譯近侍女，亦奉五戒，堪任近侍比丘尼。依此義，女子以五戒自居，與男子樂持五戒同為在家守戒者，只是對象換成女眾。",
+            "terms": [
+              {
+                "term": "五戒自居",
+                "explanation": "女子奉行不殺不盜不邪婬不妄語不飲酒自守。"
+              },
+              {
+                "term": "五戒",
+                "explanation": "不殺、不盜、不邪婬、不妄語、不飲酒。"
+              },
+              {
+                "term": "優婆夷",
+                "explanation": "梵名 upāsikā，意譯近事女（孤山作近侍女）；在家持五戒的女眾。"
+              },
+              {
+                "term": "人天",
+                "explanation": "守持五戒才不會斷絕的人道與天道路途。"
+              },
+              {
+                "term": "近侍女",
+                "explanation": "親近侍奉三寶的女子。"
+              },
+              {
+                "term": "比丘尼",
+                "explanation": "梵名 bhikṣuṇī，女比丘。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3407,7 +5799,7 @@
       "sentence_id": "T19n0945_006_p0004_s044",
       "source_text": "我於彼前，現優婆夷身而為說法，令其成就。",
       "source_hash": "sha256:17ddd7345ab6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3460,6 +5852,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現優婆夷的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現優婆夷的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對以五戒自居的女子現優婆夷身。憨山說，優婆夷意譯近事女。交光引孤山說，優婆夷意譯近侍女，亦奉五戒，堪任近侍比丘尼，並以此作為奉教男女的結束。依此義，到此為止，從出家男女到在家男女四眾都已逐一說完。",
+            "terms": [
+              {
+                "term": "優婆夷身",
+                "explanation": "優婆夷（upāsikā）的應化之身。"
+              },
+              {
+                "term": "近事女",
+                "explanation": "親近侍奉三寶的女子。"
+              },
+              {
+                "term": "近侍女",
+                "explanation": "親近侍奉三寶的女子。"
+              },
+              {
+                "term": "五戒",
+                "explanation": "不殺、不盜、不邪婬、不妄語、不飲酒。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              },
+              {
+                "term": "比丘尼",
+                "explanation": "梵名 bhikṣuṇī，女比丘。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3467,7 +5901,7 @@
       "sentence_id": "T19n0945_006_p0004_s045",
       "source_text": "若有女人內政立身，以修家國；",
       "source_hash": "sha256:d45e26c44995",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3524,6 +5958,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若有女人，以內政立身，用來修治家國，",
+            "colloquial_translation": "假如有女人，靠內政安身立命，用來整治家與國，",
+            "dharma_analysis": "轉到女主與命婦一類。交光說，內政泛指一切婦道；儒書說有閨門的修行而無境外之志，所以叫內政；閨門是萬化之源，關係家國治亂，家通大夫以下，國通諸侯以上。憨山說，現女主等身，是為修家國而益群生，是菩薩的能事。",
+            "terms": [
+              {
+                "term": "內政",
+                "explanation": "泛指一切婦道。"
+              },
+              {
+                "term": "立身",
+                "explanation": "安身立命。"
+              },
+              {
+                "term": "修家國",
+                "explanation": "整治家與國。"
+              },
+              {
+                "term": "婦道",
+                "explanation": "女子的行為規範。"
+              },
+              {
+                "term": "閨門",
+                "explanation": "內室；指家內。"
+              },
+              {
+                "term": "大夫",
+                "explanation": "古代官位名。"
+              },
+              {
+                "term": "諸侯",
+                "explanation": "古代封國之君。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3531,7 +6011,7 @@
       "sentence_id": "T19n0945_006_p0004_s046",
       "source_text": "我於彼前，現女主身及國夫人、命婦、大家而為說法，令其成就。",
       "source_hash": "sha256:f54610172878",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3588,6 +6068,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現女主的身以及國夫人、命婦、大家，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現女主，還有國夫人、命婦、大家的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對內政立身的女人現女主等身。交光引孤山說，女主即天子之后；國夫人如論語所說君之妻稱君夫人；命婦是妻因夫榮者；大家如後漢班昭受皇后貴人師事而號曰大家。憨山說，現女主等身是為修家國而益群生。",
+            "terms": [
+              {
+                "term": "女主身",
+                "explanation": "天子之后（女主）的應化之身。"
+              },
+              {
+                "term": "國夫人",
+                "explanation": "諸侯之妻，稱君夫人。"
+              },
+              {
+                "term": "命婦",
+                "explanation": "妻因夫榮而受封者。"
+              },
+              {
+                "term": "大家",
+                "explanation": "受皇后貴人師事的女性，如班昭號曰大家。"
+              },
+              {
+                "term": "君夫人",
+                "explanation": "論語中對君之妻的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3595,7 +6113,7 @@
       "sentence_id": "T19n0945_006_p0004_s047",
       "source_text": "若有眾生不壞男根；",
       "source_hash": "sha256:5524aa93cbd7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3652,6 +6170,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若有眾生，沒有毀壞男根，",
+            "colloquial_translation": "假如有眾生，男根完好沒有損壞，",
+            "dharma_analysis": "轉到童男、童女一類。交光說，不壞男根，就是有志一生不犯女色的人。憨山說，若童男、童女都志慕貞潔，以上各類都是依他們所願慕的而令其成就。依此義，不壞男根的人，所守的是身體完整與終身不近女色的志向。",
+            "terms": [
+              {
+                "term": "不壞男根",
+                "explanation": "沒有毀壞男根；不犯女色。"
+              },
+              {
+                "term": "不犯女色",
+                "explanation": "終身不接近女色。"
+              },
+              {
+                "term": "童男",
+                "explanation": "保持貞潔的男子。"
+              },
+              {
+                "term": "童女",
+                "explanation": "保持貞潔的女子。"
+              },
+              {
+                "term": "貞潔",
+                "explanation": "貞操與清白。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3659,7 +6215,7 @@
       "sentence_id": "T19n0945_006_p0004_s048",
       "source_text": "我於彼前，現童男身而為說法，令其成就。",
       "source_hash": "sha256:5dc356b4bdbe",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3712,6 +6268,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現童男的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現童男的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對不壞男根者現童男身。憨山說，童男、童女都志慕貞潔，以上各類都是依其所願慕而令其成就。交光說，這類人是有志一生不犯女色者。依此義，現童男身是以同樣守貞者的樣貌示現，順著他們所願慕的貞潔使其成就。",
+            "terms": [
+              {
+                "term": "童男身",
+                "explanation": "有志一生不犯女色、志慕貞潔的男子示現。"
+              },
+              {
+                "term": "貞潔",
+                "explanation": "貞操與清白。"
+              },
+              {
+                "term": "不犯女色",
+                "explanation": "終身不接近女色。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3719,7 +6309,7 @@
       "sentence_id": "T19n0945_006_p0004_s049",
       "source_text": "若有處女愛樂處身，不求侵暴；",
       "source_hash": "sha256:83ab08897029",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3776,6 +6366,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若有處女，愛樂保持處身，不求受人侵犯暴力，",
+            "colloquial_translation": "假如有未嫁的女子，喜歡一直保持處女之身，不願受人強暴侵犯，",
+            "dharma_analysis": "女性守貞的一類。交光說，處女亦名處子，是未出嫁之女；愛樂處身是願常為處女、終不出嫁；不求是不願隨從，堅貞自守，縱有強施侵暴，也誓所不從。憨山在前面說，童男童女皆志慕貞潔。依此義，這類人所愛樂的是終身守貞，而非暫時的未嫁。",
+            "terms": [
+              {
+                "term": "處女",
+                "explanation": "未出嫁的女子；亦名處子。"
+              },
+              {
+                "term": "愛樂處身",
+                "explanation": "願意常為處女，終不出嫁。"
+              },
+              {
+                "term": "不求侵暴",
+                "explanation": "不願隨從強暴侵犯。"
+              },
+              {
+                "term": "堅貞自守",
+                "explanation": "縱遇強暴侵犯也誓不隨從，守住自身貞潔。"
+              },
+              {
+                "term": "童女",
+                "explanation": "保持貞潔的女子。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3783,7 +6411,7 @@
       "sentence_id": "T19n0945_006_p0004_s050",
       "source_text": "我於彼前，現童女身而為說法，令其成就。",
       "source_hash": "sha256:4ce8ccf9311e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3836,6 +6464,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現童女的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現童女的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對愛樂處身的處女現童女身。憨山說，童男童女都志慕貞潔，以上各類都是依其所願慕而令其成就。交光說，愛樂處身是願常為處女，不求是堅貞自守，縱有強暴也誓所不從。依此義，現童女身是順應她們守貞的願望，使這一願望得以成就。",
+            "terms": [
+              {
+                "term": "童女身",
+                "explanation": "願常守處女之身、終不出嫁的女子示現。"
+              },
+              {
+                "term": "貞潔",
+                "explanation": "貞操與清白。"
+              },
+              {
+                "term": "愛樂處身",
+                "explanation": "願意常為處女。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3843,7 +6505,7 @@
       "sentence_id": "T19n0945_006_p0004_s051",
       "source_text": "若有諸天樂出天倫；",
       "source_hash": "sha256:91430a5d42ce",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3900,6 +6562,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若有諸天，樂於脫出天的同類，",
+            "colloquial_translation": "假如有天眾，願意離開天這一類，",
+            "dharma_analysis": "進入八部一類，由天眾開始。憨山說，這是現八部之形令其出類；天厭樂，龍怖苦；這些眾生雖在佛會為八部之眾，但因宿因毀戒惡緣才墮此類，現在願慕出倫，菩薩因此現身一一說法令其成就。交光說，出與脫同；成就是遂其脫離之願。",
+            "terms": [
+              {
+                "term": "樂出天倫",
+                "explanation": "願意脫出天這一類。"
+              },
+              {
+                "term": "八部",
+                "explanation": "天龍等八部眾。"
+              },
+              {
+                "term": "出類",
+                "explanation": "離開所屬的類別。"
+              },
+              {
+                "term": "厭樂",
+                "explanation": "天眾對享樂生厭。"
+              },
+              {
+                "term": "宿因",
+                "explanation": "過去的因緣。"
+              },
+              {
+                "term": "毀戒惡緣",
+                "explanation": "過去毀犯戒律所結的惡緣，令墮八部類。"
+              },
+              {
+                "term": "脫離之願",
+                "explanation": "想離開所屬類別的願望。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3907,7 +6615,7 @@
       "sentence_id": "T19n0945_006_p0004_s052",
       "source_text": "我現天身而為說法，令其成就。",
       "source_hash": "sha256:2d14a88fc926",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3960,6 +6668,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我現天的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我顯現天眾的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對想出天倫者現天身。憨山說，天厭樂，也就是對享樂生厭；菩薩現身一一說法，令其成就。交光說，成就是遂其脫離之願。依此義，現天身是以同類之身接近，目的是成全對方脫離本類的願望，而非讓其繼續停留在天這一類。",
+            "terms": [
+              {
+                "term": "天身",
+                "explanation": "天眾的應化之身。"
+              },
+              {
+                "term": "天厭樂",
+                "explanation": "天眾對享樂生厭。"
+              },
+              {
+                "term": "脫離之願",
+                "explanation": "想離開所屬類別的願望。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3967,7 +6709,7 @@
       "sentence_id": "T19n0945_006_p0004_s053",
       "source_text": "若有諸龍樂出龍倫；",
       "source_hash": "sha256:085d7e428b2e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4020,6 +6762,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若有諸龍，樂於脫出龍的同類，",
+            "colloquial_translation": "假如有龍眾，願意離開龍這一類，",
+            "dharma_analysis": "接著是龍眾。交光說，自此以下七趣，雖都具神通福德威權，但均名惡趣，各有苦惱，所以多欲脫去為人，以希望修進；若求三乘聖果，自歸前面希求之中，應列於求聖乘科，不在此科之中。憨山說，龍怖苦。依此義，龍這一類所求的，是離開怖苦的處境。",
+            "terms": [
+              {
+                "term": "樂出龍倫",
+                "explanation": "願意脫出龍這一類。"
+              },
+              {
+                "term": "七趣",
+                "explanation": "此後的七種八部之類。"
+              },
+              {
+                "term": "惡趣",
+                "explanation": "受苦惱的趣向。"
+              },
+              {
+                "term": "神通福德威權",
+                "explanation": "七趣雖有神變福報與威勢，仍屬惡趣受苦。"
+              },
+              {
+                "term": "三乘聖果",
+                "explanation": "聲聞緣覺菩薩三乘的聖果。"
+              },
+              {
+                "term": "希求",
+                "explanation": "盼望脫離惡趣為人修進，或求三乘聖果。"
+              },
+              {
+                "term": "龍怖苦",
+                "explanation": "畏懼苦惱是龍眾樂於脫離龍類的主要緣由。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4027,7 +6815,7 @@
       "sentence_id": "T19n0945_006_p0004_s054",
       "source_text": "我現龍身而為說法，令其成就。",
       "source_hash": "sha256:c28d279107a1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4080,6 +6868,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我現龍的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我顯現龍眾的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對想出龍倫者現龍身。憨山說，龍怖苦；這些眾生宿因毀戒惡緣才墮此類，今願慕出倫，菩薩現身一一說法令其成就。交光說，這七趣雖具神通福德，但各有苦惱，是故多欲脫去為人。依此義，現龍身是對治怖苦的方便，使其脫離龍這一類的苦惱。",
+            "terms": [
+              {
+                "term": "龍身",
+                "explanation": "龍眾的應化之身。"
+              },
+              {
+                "term": "龍怖苦",
+                "explanation": "現龍身所對治的畏苦，令其脫龍類苦惱。"
+              },
+              {
+                "term": "宿因",
+                "explanation": "過去的因緣。"
+              },
+              {
+                "term": "惡趣",
+                "explanation": "受苦惱的趣向。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              },
+              {
+                "term": "神通",
+                "explanation": "神變通達之力。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4087,7 +6917,7 @@
       "sentence_id": "T19n0945_006_p0004_s055",
       "source_text": "若有藥叉樂度本倫；",
       "source_hash": "sha256:740b3da0f5b2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4144,6 +6974,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jiaoguang_zhengmai",
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若有藥叉，樂於度出本來的同類，",
+            "colloquial_translation": "假如有藥叉，願意脫離自己原本這一類，",
+            "dharma_analysis": "輪到藥叉。交光說，度也是脫的意思；並引孤山說，藥叉意譯輕捷。憨山說，這是八部之眾因宿因毀戒惡緣才墮此類，現在願慕出倫。依此義，藥叉所樂的度本倫，是脫離輕捷勇健所屬的這一類。",
+            "terms": [
+              {
+                "term": "藥叉",
+                "explanation": "梵名 yakṣa，意譯輕捷；八部之一。"
+              },
+              {
+                "term": "輕捷",
+                "explanation": "藥叉 yakṣa 的意譯，形容身手輕靈敏捷。"
+              },
+              {
+                "term": "度",
+                "explanation": "脫離。"
+              },
+              {
+                "term": "本倫",
+                "explanation": "自己原本所屬的類別。"
+              },
+              {
+                "term": "宿因",
+                "explanation": "過去的因緣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4151,7 +7019,7 @@
       "sentence_id": "T19n0945_006_p0004_s056",
       "source_text": "我於彼前，現藥叉身而為說法，令其成就。",
       "source_hash": "sha256:bd6ceb65e77f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4204,6 +7072,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我在他們面前，現藥叉的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現藥叉的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對想度本倫的藥叉現藥叉身。憨山說，藥叉勇健。交光說，度也是脫，並引孤山說藥叉意譯輕捷。依此義，現藥叉身是以同樣勇健輕捷的樣貌示現而為說法，其目的是令其脫離本類、成就所願。",
+            "terms": [
+              {
+                "term": "藥叉身",
+                "explanation": "藥叉（yakṣa）的應化之身。"
+              },
+              {
+                "term": "勇健",
+                "explanation": "藥叉性情勇猛、體格強健的顯著特徵表現。"
+              },
+              {
+                "term": "輕捷",
+                "explanation": "藥叉 yakṣa 名義所指的輕靈敏捷。"
+              },
+              {
+                "term": "度",
+                "explanation": "脫離。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4211,7 +7117,7 @@
       "sentence_id": "T19n0945_006_p0004_s057",
       "source_text": "若乾闥婆樂脫其倫；",
       "source_hash": "sha256:dccec363cb6b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4264,6 +7170,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是乾闥婆，樂於脫離他的同類，",
+            "colloquial_translation": "假如是乾闥婆，願意離開自己這一類，",
+            "dharma_analysis": "接著是乾闥婆。憨山說，乾闥婆是帝釋的樂神，性蕩逸。交光引孤山說，乾闥婆意譯香陰，新譯尋香行，也是帝釋的樂神。依此義，乾闥婆所脫離的，是以音樂供天、性情蕩逸的這一類，所求是從放逸之性中出離。",
+            "terms": [
+              {
+                "term": "乾闥婆",
+                "explanation": "梵名 gandharva，意譯香陰、新譯尋香行；帝釋的樂神。"
+              },
+              {
+                "term": "香陰",
+                "explanation": "乾闥婆的舊譯。"
+              },
+              {
+                "term": "尋香行",
+                "explanation": "乾闥婆的新譯。"
+              },
+              {
+                "term": "樂神",
+                "explanation": "乾闥婆 gandharva 在帝釋處奏樂供天的職分。"
+              },
+              {
+                "term": "蕩逸",
+                "explanation": "乾闥婆性情放逸、沉溺逸樂的顯著傾向。"
+              },
+              {
+                "term": "脫其倫",
+                "explanation": "脫離所屬的類別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4271,7 +7219,7 @@
       "sentence_id": "T19n0945_006_p0004_s058",
       "source_text": "我於彼前，現乾闥婆身而為說法，令其成就。",
       "source_hash": "sha256:db5ddb2d3207",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4324,6 +7272,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我在他們面前，現乾闥婆的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現乾闥婆的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對想脫離本類的乾闥婆現乾闥婆身。憨山說，乾闥婆是帝釋的樂神，性蕩逸。交光引孤山說，乾闥婆意譯香陰，新譯尋香行。依此義，現乾闥婆身是以同為樂神的樣貌示現，從其性情逸樂處說法，使其脫離本類。",
+            "terms": [
+              {
+                "term": "乾闥婆身",
+                "explanation": "乾闥婆（gandharva）的應化之身。"
+              },
+              {
+                "term": "樂神",
+                "explanation": "為帝釋奏樂的乾闥婆職分，性情多蕩逸。"
+              },
+              {
+                "term": "蕩逸",
+                "explanation": "性情逸樂放縱，是說法所要轉化的習氣。"
+              },
+              {
+                "term": "香陰",
+                "explanation": "乾闥婆的舊譯。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4331,7 +7317,7 @@
       "sentence_id": "T19n0945_006_p0004_s059",
       "source_text": "若阿修羅樂脫其倫；",
       "source_hash": "sha256:8eb310c2fe2b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4383,6 +7369,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是阿修羅，樂於脫離他的同類，",
+            "colloquial_translation": "假如是阿修羅，願意離開自己這一類，",
+            "dharma_analysis": "再來是阿修羅。憨山說，脩羅似天而無天德，性多慢。交光引孤山說，阿修羅名無端正，因為女美而男醜，從男彰名；新譯非天，因諂詐而沒有天行。依此義，阿修羅所樂脫離的，是慢而諂詐、似天而無天德的處境。",
+            "terms": [
+              {
+                "term": "阿修羅",
+                "explanation": "梵名 asura，意譯無端正、非天；八部之一。"
+              },
+              {
+                "term": "無端正",
+                "explanation": "女美而男醜；阿修羅舊譯之義。"
+              },
+              {
+                "term": "非天",
+                "explanation": "似天而無天行。"
+              },
+              {
+                "term": "諂詐",
+                "explanation": "阿修羅諂媚詭詐、缺乏天行的性情特徵。"
+              },
+              {
+                "term": "慢",
+                "explanation": "阿修羅自高自大、似天而無天德的習氣。"
+              },
+              {
+                "term": "脫其倫",
+                "explanation": "脫離所屬的類別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4390,7 +7418,7 @@
       "sentence_id": "T19n0945_006_p0004_s060",
       "source_text": "我於彼前，現阿修羅身而為說法，令其成就。",
       "source_hash": "sha256:6d577d95352e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4443,6 +7471,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我在他們面前，現阿修羅的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現阿修羅的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對想脫離本類的阿修羅現阿修羅身。憨山說，脩羅似天而無天德，性多慢。交光引孤山說，新譯非天，是因為諂詐而沒有天行。依此義，現阿修羅身是以同為非天的身相示現，針對其慢與諂詐說法，使其脫離這一類。",
+            "terms": [
+              {
+                "term": "阿修羅身",
+                "explanation": "阿修羅（asura）的應化之身。"
+              },
+              {
+                "term": "非天",
+                "explanation": "似天而無天行。"
+              },
+              {
+                "term": "諂詐",
+                "explanation": "說法所針對的諂媚詭詐習氣，令脫非天類。"
+              },
+              {
+                "term": "慢",
+                "explanation": "說法所針對的自高習氣，似天而無天德。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4450,7 +7516,7 @@
       "sentence_id": "T19n0945_006_p0004_s061",
       "source_text": "若緊陀羅樂脫其倫；",
       "source_hash": "sha256:ec08a6eecb79",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4502,6 +7568,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是緊陀羅，樂於脫離他的同類，",
+            "colloquial_translation": "假如是緊陀羅，願意離開自己這一類，",
+            "dharma_analysis": "接著是緊陀羅。憨山說，緊那羅意譯疑神，似人而頭上有角。依此義，緊陀羅與緊那羅是同一類的不同譯寫，這一類的特徵是似人而非人；所樂脫離的，就是這種疑似人又非人的處境。",
+            "terms": [
+              {
+                "term": "緊陀羅",
+                "explanation": "梵名 kiṃnara，意譯疑神；八部之一，與緊那羅為同類的不同譯寫。"
+              },
+              {
+                "term": "緊那羅",
+                "explanation": "意譯疑神；似人而頭有角。"
+              },
+              {
+                "term": "疑神",
+                "explanation": "似人非人而令人疑惑的神。"
+              },
+              {
+                "term": "脫其倫",
+                "explanation": "脫離所屬的類別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4509,7 +7608,7 @@
       "sentence_id": "T19n0945_006_p0004_s062",
       "source_text": "我於彼前，現緊陀羅身而為說法，令其成就。",
       "source_hash": "sha256:b6797e3a5d65",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4561,6 +7660,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我在他們面前，現緊陀羅的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現緊陀羅的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "緊陀羅一類願脫本類，所以現緊陀羅身。憨山說，緊那羅意譯疑神，似人而頭有角；八部之眾因宿因毀戒惡緣才墮斯類，今願慕出倫，菩薩現身一一說法令其成就。依此義，現緊陀羅身是以他們熟悉的疑神樣貌說法，使其成就脫離似人非人處境的願望。",
+            "terms": [
+              {
+                "term": "緊陀羅身",
+                "explanation": "緊陀羅（kiṃnara）的應化之身。"
+              },
+              {
+                "term": "緊那羅",
+                "explanation": "意譯疑神；似人而頭有角。"
+              },
+              {
+                "term": "疑神",
+                "explanation": "似人非人而令人疑惑的神。"
+              },
+              {
+                "term": "宿因",
+                "explanation": "過去的因緣。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4568,7 +7704,7 @@
       "sentence_id": "T19n0945_006_p0004_s063",
       "source_text": "若摩呼羅伽樂脫其倫；",
       "source_hash": "sha256:d1b5d552e606",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4621,6 +7757,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是摩呼羅伽，樂於脫離他的同類，",
+            "colloquial_translation": "假如是摩呼羅伽，願意離開自己這一類，",
+            "dharma_analysis": "八部的最後一類是摩呼羅伽。憨山說，摩呼羅是蟒形而腹行。交光引孤山，又引什師說是地龍，肇公說是大蟒腹行者。依此義，摩呼羅伽的特徵是蟒形腹行的地龍，所樂脫離的，就是這種腹行爬行的畜類形態。",
+            "terms": [
+              {
+                "term": "摩呼羅伽",
+                "explanation": "梵名 mahoraga，八部之一；蟒形腹行的地龍。"
+              },
+              {
+                "term": "地龍",
+                "explanation": "大蟒腹行者。"
+              },
+              {
+                "term": "蟒形腹行",
+                "explanation": "摩呼羅伽 mahoraga 如大蟒貼地爬行的形相。"
+              },
+              {
+                "term": "什師",
+                "explanation": "鳩摩羅什。"
+              },
+              {
+                "term": "肇公",
+                "explanation": "僧肇。"
+              },
+              {
+                "term": "脫其倫",
+                "explanation": "脫離所屬的類別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4628,7 +7806,7 @@
       "sentence_id": "T19n0945_006_p0004_s064",
       "source_text": "我於彼前，現摩呼羅伽身而為說法，令其成就。",
       "source_hash": "sha256:cbe23354dbe1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4681,6 +7859,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，現摩呼羅伽的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前顯現摩呼羅伽的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "八部的最後一類，也在這一句收尾。憨山說，這是現八部之形令其出類；摩呼羅是蟒形而腹行；八部眾雖在佛會中，但因宿因毀戒惡緣才墮此類，今願慕出倫，菩薩現身一一說法令其成就。交光引什師說，摩呼羅伽是地龍。",
+            "terms": [
+              {
+                "term": "摩呼羅伽身",
+                "explanation": "摩呼羅伽（mahoraga）的應化之身。"
+              },
+              {
+                "term": "八部",
+                "explanation": "天龍等八部眾。"
+              },
+              {
+                "term": "蟒形腹行",
+                "explanation": "摩呼羅伽 mahoraga 貼地爬行的蟒蛇形相。"
+              },
+              {
+                "term": "地龍",
+                "explanation": "大蟒腹行者。"
+              },
+              {
+                "term": "宿因",
+                "explanation": "過去的因緣。"
+              },
+              {
+                "term": "毀戒惡緣",
+                "explanation": "宿世毀戒所結惡緣，令墮此類而願出倫。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4688,7 +7912,7 @@
       "sentence_id": "T19n0945_006_p0004_s065",
       "source_text": "若諸眾生樂人修人；",
       "source_hash": "sha256:31f97cbfb2a5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4745,6 +7969,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸位眾生，樂於作人，修於人道，",
+            "colloquial_translation": "假如各位眾生，喜歡當人，也願在人道裡修行，",
+            "dharma_analysis": "由八部轉到人道。憨山說，六道之中唯有人身難得，鬼神沉幽愁之苦、鳥獸懷驚懼之悲、脩羅方瞋、諸天耽樂，可以整心慮、趣菩提的，唯有人道；所以樂人修人，是可以親近三寶、見佛聞法。交光說，這是現在人中，而求捨身之後復得人身，求不失人身、世世修進。",
+            "terms": [
+              {
+                "term": "樂人修人",
+                "explanation": "喜愛作人並在人道修行。"
+              },
+              {
+                "term": "人身難得",
+                "explanation": "六道之中唯有人身能整心慮、趣向菩提。"
+              },
+              {
+                "term": "六道",
+                "explanation": "天人阿修羅畜生餓鬼地獄六種去處。"
+              },
+              {
+                "term": "三寶",
+                "explanation": "佛、法、僧。"
+              },
+              {
+                "term": "整心慮",
+                "explanation": "收攝散亂的心思，趣向菩提的修行能力。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "覺悟之道。"
+              },
+              {
+                "term": "人道",
+                "explanation": "能親近三寶見佛聞法、世世修進的趣向。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4752,7 +8022,7 @@
       "sentence_id": "T19n0945_006_p0004_s066",
       "source_text": "我現人身而為說法，令其成就。",
       "source_hash": "sha256:651a54daed51",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4805,6 +8075,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我現人的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我顯現人的身相，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對樂人修人者現人身。憨山說，這是現人、非人身；樂人修人是為了親近三寶見佛聞法。交光說，這是求不失人身、世世修進。依此義，現人身是用最貼近的同類身相，成全他們世世在人道中修行的願望。",
+            "terms": [
+              {
+                "term": "人身",
+                "explanation": "人的應化之身。"
+              },
+              {
+                "term": "樂人修人",
+                "explanation": "喜愛作人並在人道修行。"
+              },
+              {
+                "term": "三寶",
+                "explanation": "佛、法、僧。"
+              },
+              {
+                "term": "見佛聞法",
+                "explanation": "親近三寶之時，瞻仰佛顏並聽受教法修進。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4812,7 +8120,7 @@
       "sentence_id": "T19n0945_006_p0004_s067",
       "source_text": "若諸非人——有形無形、有想無想樂度其倫；",
       "source_hash": "sha256:c26fd9ef6aec",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4869,6 +8177,55 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "若是諸非人，有形、無形，有想、無想，樂於脫度其同類，",
+            "colloquial_translation": "假如是各類非人，不論有形無形、有想無想，願意脫離自己這一類，",
+            "dharma_analysis": "由人道轉到非人。憨山說，有形是有色蘊，如休咎精明等；無形是無色蘊，如空散消沉等；有想是有四蘊，如鬼神精靈等；無想是無四蘊，精神化為土木金石等；這些都是非人類。依此義，樂度其倫的非人，涵蓋從有色有想到無色無想的各種不同存在。",
+            "terms": [
+              {
+                "term": "非人",
+                "explanation": "人以外的各類存在。"
+              },
+              {
+                "term": "有形",
+                "explanation": "有色蘊的存在。"
+              },
+              {
+                "term": "無形",
+                "explanation": "無色蘊的存在。"
+              },
+              {
+                "term": "有想",
+                "explanation": "有四蘊的存在。"
+              },
+              {
+                "term": "無想",
+                "explanation": "無四蘊的存在。"
+              },
+              {
+                "term": "色蘊",
+                "explanation": "色這一蘊；形體。"
+              },
+              {
+                "term": "四蘊",
+                "explanation": "受想行識四蘊。"
+              },
+              {
+                "term": "樂度其倫",
+                "explanation": "願意脫離自己所屬的類別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4876,7 +8233,7 @@
       "sentence_id": "T19n0945_006_p0004_s068",
       "source_text": "我於彼前，皆現其身而為說法，令其成就。",
       "source_hash": "sha256:d8ef7290b070",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4929,6 +8286,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我就在他們面前，全都現出他們的身，為他們說法，使他們得到成就。",
+            "colloquial_translation": "我在他們面前把他們各自的身相都顯現出來，替他們說法，讓他們得成就。",
+            "dharma_analysis": "對各類非人，皆現其身。憨山說，這是現人、非人身；有形、無形、有想、無想都是非人類，其中有想是有四蘊的鬼神精靈，無想是精神化為土木金石。依此義，皆現其身是針對四種不同的存在，各別示現與其相應的樣貌，一一令其成就。",
+            "terms": [
+              {
+                "term": "皆現其身",
+                "explanation": "對各類非人逐一示現其身。"
+              },
+              {
+                "term": "非人",
+                "explanation": "人以外的各類存在。"
+              },
+              {
+                "term": "有想",
+                "explanation": "有四蘊的存在。"
+              },
+              {
+                "term": "無想",
+                "explanation": "無四蘊的存在。"
+              },
+              {
+                "term": "令其成就",
+                "explanation": "使他們達成所求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4936,7 +8330,7 @@
       "sentence_id": "T19n0945_006_p0004_s069",
       "source_text": "是名妙淨三十二應入國土身，皆以三昧聞薰聞修無作妙力自在成就。",
       "source_hash": "sha256:7036fe0c28bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4997,6 +8391,68 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "這叫做妙淨三十二應進入國土之身，全都是以三昧、聞熏聞修、無作妙力自在成就。",
+            "colloquial_translation": "這就叫做微妙清淨的三十二種應化、進入各國土的身，全是靠三昧、聞熏聞修的無作妙力自在成就的。",
+            "dharma_analysis": "這是三十二應的總結。憨山說，這是結歸觀心，盡法界身本無出沒，九界眾生都是妙淨明心的影像，菩薩圓證此心，一切影現於寂滅心中，隨其所欲一一成就，實顯自性圓明。交光說，是名是結名，皆以是出其由；心如海而諸身如海之印紋，緣至而現、緣盡而沒，無礙無滯故稱妙淨之應；無作妙力是大寂照海湛然不動，緣對自現而初無作為。",
+            "terms": [
+              {
+                "term": "妙淨三十二應",
+                "explanation": "心海印現諸身、緣至現緣盡沒而無礙的應化。"
+              },
+              {
+                "term": "入國土身",
+                "explanation": "影現寂滅心而隨欲成就、無所不可現的身。"
+              },
+              {
+                "term": "三昧",
+                "explanation": "正定。"
+              },
+              {
+                "term": "聞熏聞修",
+                "explanation": "本覺內熏與反聞進修，是三昧成就的由來。"
+              },
+              {
+                "term": "無作妙力",
+                "explanation": "不費造作的微妙力量。"
+              },
+              {
+                "term": "自在成就",
+                "explanation": "無所不可現。"
+              },
+              {
+                "term": "結歸觀心",
+                "explanation": "三十二應總結回歸到圓證一心的觀照。"
+              },
+              {
+                "term": "大寂照海",
+                "explanation": "湛然不動、緣對自現的心海究竟之境界。"
+              },
+              {
+                "term": "湛然",
+                "explanation": "清澈寂靜的樣子。"
+              },
+              {
+                "term": "二乘作意之通",
+                "explanation": "須起作意才現的神通，二乘所有而菩薩不取。"
+              },
+              {
+                "term": "無記之通",
+                "explanation": "不涉善惡造作的神通。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5004,7 +8460,7 @@
       "sentence_id": "T19n0945_006_p0005_s001",
       "source_text": "「世尊！",
       "source_hash": "sha256:79860f4c7fc2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5052,6 +8508,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "「世之所尊者！",
+            "colloquial_translation": "「世尊！",
+            "dharma_analysis": "三十二應總結完畢，觀世音再度呼喚世尊，引出下一大段。憨山所標的科判說，後面證的是同體悲，能成十四無畏，與此處承上啟下的轉折方向一致；呼告本身只點出對象與轉折，不另加經文所無的內容。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號；為世間所尊重。"
+              },
+              {
+                "term": "同體悲",
+                "explanation": "與眾生同體的悲心。"
+              },
+              {
+                "term": "十四無畏",
+                "explanation": "同體悲所成的十四項令眾生脫怖功德。"
+              },
+              {
+                "term": "科判",
+                "explanation": "分科判釋段落位置與次第。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5059,7 +8548,7 @@
       "sentence_id": "T19n0945_006_p0005_s002",
       "source_text": "我復以此聞薰聞修金剛三昧無作妙力，與諸十方三世六道一切眾生同悲仰故，令諸眾生於我身心獲十四種無畏功德：一者、由我不自觀音以觀觀者，令彼十方苦惱眾生觀其音聲即得解脫。",
       "source_hash": "sha256:5828f9e3f971",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5124,6 +8613,88 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "我再憑這聞熏聞修金剛三昧的無作妙力，因與十方三世六道一切眾生同悲仰，讓眾生在我的身心之中獲得十四種無畏功德：一者，因我不向外觀音聲，而觀照能觀的聞性，使十方苦惱眾生觀其音聲即得解脫。",
+            "colloquial_translation": "我再用這聞熏聞修的金剛三昧、不費造作的妙力，因為跟十方三世六道所有眾生同悲仰，讓眾生在我的身心裡得到十四種無畏的功德：一者，因為我不向外追逐音聲，而是回觀能觀的聞性，讓十方受苦的眾生觀其音聲就得解脫。",
+            "dharma_analysis": "十四無畏由同悲仰而得：菩薩身心與眾生無有二相，故於菩薩身心中令眾生獲無畏。一者先出其由：交光引溫陵說，不自觀音是不隨聲塵所起知見，以觀觀者是旋轉聞機、反照自性；憨山說菩薩但觀聞性，根塵頓脫。此一者為八難之總。此處須分清能所：菩薩聞熏是聞性不聞聲，眾生則聞聲不聞性，兩者相反；眾生一心稱名，菩薩即時觀其稱名之聲而令脫苦，稱名之聲稱性而發，如疾苦呼父母而苦即易忍。苦惱眾生觀其音聲即得解脫，是蒙菩薩悲仰攝受，非眾生自修聞熏。",
+            "terms": [
+              {
+                "term": "聞熏聞修金剛三昧",
+                "explanation": "本覺內熏反聞所成的堅固三昧，與眾生無二相。"
+              },
+              {
+                "term": "無作妙力",
+                "explanation": "不費造作的微妙力量。"
+              },
+              {
+                "term": "同悲仰",
+                "explanation": "菩薩的悲與眾生的仰同一不二。"
+              },
+              {
+                "term": "十四種無畏功德",
+                "explanation": "眾生遭難蒙救脫怖，菩薩救生脫怖的功德。"
+              },
+              {
+                "term": "不自觀音以觀觀者",
+                "explanation": "不隨聲塵起知見，而旋轉聞機、反照自性，但觀聞性。"
+              },
+              {
+                "term": "觀者",
+                "explanation": "能觀的聞性，非觀音之人。"
+              },
+              {
+                "term": "聞性",
+                "explanation": "耳根能聞的自性。"
+              },
+              {
+                "term": "聲塵",
+                "explanation": "耳根所對的音聲外境。"
+              },
+              {
+                "term": "知見",
+                "explanation": "隨境而起的分別見解。"
+              },
+              {
+                "term": "根塵",
+                "explanation": "六根與六塵相對的妄境。"
+              },
+              {
+                "term": "八難",
+                "explanation": "八種災難，此一者為其總。"
+              },
+              {
+                "term": "稱名",
+                "explanation": "稱念菩薩名號。"
+              },
+              {
+                "term": "苦惱眾生",
+                "explanation": "眾苦逼急時一心稱名、蒙菩薩觀聲得脫者。"
+              },
+              {
+                "term": "觀其音聲即得解脫",
+                "explanation": "菩薩觀稱名之聲令脫苦，八難中此為總綱。"
+              },
+              {
+                "term": "無畏",
+                "explanation": "眾生蒙救得脫而不再怖畏。"
+              },
+              {
+                "term": "功德",
+                "explanation": "菩薩救生脫怖的妙功德。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5131,7 +8702,7 @@
       "sentence_id": "T19n0945_006_p0005_s003",
       "source_text": "二者、知見旋復，令諸眾生設入大火火不能燒。",
       "source_hash": "sha256:acf8cd2f9ec7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5180,6 +8751,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "第二、知見旋轉回復，使眾生縱然進入大火，火不能燒。",
+            "colloquial_translation": "第二，把知見轉回自性，讓眾生就算走進大火裡，火也燒不了他們。",
+            "dharma_analysis": "第二項對治火難。憨山說，知見像火一樣耀動，如今自己既旋復一元，就沒有塵相，所以眾生水、火都不能傷害。交光引溫陵說，今知見旋復，則無見業，所以火不能燒。依此義，火難的解除不是外力撲滅，而是見業不再生成猛火的緣由，這也是第二項所以從知見入手的道理。",
+            "terms": [
+              {
+                "term": "知見旋復",
+                "explanation": "把知見轉回自性。"
+              },
+              {
+                "term": "火不能燒",
+                "explanation": "火燒不到。"
+              },
+              {
+                "term": "見業",
+                "explanation": "由見所造的業。"
+              },
+              {
+                "term": "旋復一元",
+                "explanation": "旋轉回復到唯一本源。"
+              },
+              {
+                "term": "塵相",
+                "explanation": "知見旋復後消失的塵境相狀，火難由此不起。"
+              },
+              {
+                "term": "四大",
+                "explanation": "地水火風。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5187,7 +8800,7 @@
       "sentence_id": "T19n0945_006_p0005_s004",
       "source_text": "三者、觀聽旋復，令諸眾生大水所漂水不能溺。",
       "source_hash": "sha256:6c078d3f4486",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5236,6 +8849,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "第三、觀聽旋轉回復，使眾生被大水漂流，水不能淹溺。",
+            "colloquial_translation": "第三，把觀與聽轉回自性，讓眾生被大水沖走，水也淹不了他們。",
+            "dharma_analysis": "第三項對治水難。憨山說，自己既旋復一元，就沒有塵相，所以眾生水、火都不能傷害，這句話正好把水難也包含在內。依此義，水難與上一項的火難共用同一個道理，都是因為轉回自性而塵相消除，只是這一項以觀聽的旋復對應水，上一項以知見的旋復對應火，兩項合起來說明水火二難同出一理。",
+            "terms": [
+              {
+                "term": "觀聽旋復",
+                "explanation": "把觀與聽轉回自性。"
+              },
+              {
+                "term": "大水所漂",
+                "explanation": "被大水沖走。"
+              },
+              {
+                "term": "水不能溺",
+                "explanation": "水淹不了。"
+              },
+              {
+                "term": "旋復一元",
+                "explanation": "旋轉回復到唯一本源。"
+              },
+              {
+                "term": "塵相",
+                "explanation": "觀聽旋復後消失的塵境相狀，水難由此不起。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5243,7 +8893,7 @@
       "sentence_id": "T19n0945_006_p0005_s005",
       "source_text": "四者、斷滅妄想心無殺害，令諸眾生入諸鬼國鬼不能害。",
       "source_hash": "sha256:a21e67a4bc62",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5300,6 +8950,64 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "第四、斷滅妄想，心中沒有殺害，使眾生進入各鬼國，鬼不能害。",
+            "colloquial_translation": "第四，把妄想斷掉，心裡不起殺害，讓眾生走進鬼的地方，鬼也傷不了他們。",
+            "dharma_analysis": "第四項對治鬼難。憨山說，妄想如同鬼物，戕害法身、傷害慧命，如今自己斷除，所以眾生鬼不能害。交光說，鬼神以陰隱為想因，以殺害為墮緣，菩薩在反聞時內滅妄想、外除殺業，全超鬼神的心行，以此威力能使稱名者免於鬼害。可見鬼難的化解，關鍵在妄想與殺心兩端同時斷除。",
+            "terms": [
+              {
+                "term": "斷滅妄想",
+                "explanation": "內滅如鬼物戕害法身慧命的虛妄念頭。"
+              },
+              {
+                "term": "心無殺害",
+                "explanation": "心中沒有殺害之念。"
+              },
+              {
+                "term": "鬼國",
+                "explanation": "鬼所居之處。"
+              },
+              {
+                "term": "鬼不能害",
+                "explanation": "鬼傷害不了。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛的真身；自性清淨之身。"
+              },
+              {
+                "term": "慧命",
+                "explanation": "以智慧為生命。"
+              },
+              {
+                "term": "想因",
+                "explanation": "鬼神以陰隱為想的因。"
+              },
+              {
+                "term": "墮緣",
+                "explanation": "鬼神以殺害為墮落的緣。"
+              },
+              {
+                "term": "反聞",
+                "explanation": "把聽聞轉回自性。"
+              },
+              {
+                "term": "殺業",
+                "explanation": "菩薩外除殺害之業，斷鬼神墮落的緣由。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5307,7 +9015,7 @@
       "sentence_id": "T19n0945_006_p0005_s006",
       "source_text": "五者、薰聞成聞，六根銷復同於聲聽，能令眾生臨當被害刀段段壞，使其兵戈猶如割水，亦如吹光，性無搖動。",
       "source_hash": "sha256:959649603e51",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5368,6 +9076,72 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "第五、熏聞成為真聞，六根銷除回復，與聲、聽同為無形，能令眾生臨到被殺害時，刀一段一段壞掉，使兵戈如同割水，也像吹光，本性沒有搖動。",
+            "colloquial_translation": "第五，用熏習把聞變成真聞，六根消解、回復後就像聲音和聽聞一樣，讓快被殺害的人，刀一截一截斷裂，兵器像割水、吹光，本性紋絲不動。",
+            "dharma_analysis": "第五項對治刀兵之難。憨山說，以三昧力熏妄聞以成真聞，則六根銷復而無形礙；殺害是因為有身，如今銷形同聲，無塵可對，所以刀兵如割水、吹光。交光說，熏聞是本覺真聞內熏妄聞；成聞是成純真的聞性；六根銷復是一根反源、六根解脫；同於聲聽是聲與聞性皆無形法；能度兵戈是三昧威力使然。",
+            "terms": [
+              {
+                "term": "熏聞成聞",
+                "explanation": "以本覺真聞熏妄聞而成真聞。"
+              },
+              {
+                "term": "六根銷復",
+                "explanation": "一根反源，六根解脫。"
+              },
+              {
+                "term": "同於聲聽",
+                "explanation": "聲與聞性都是無形之法。"
+              },
+              {
+                "term": "刀段段壞",
+                "explanation": "六根銷復無形礙時，刀刃觸身自段段斷裂。"
+              },
+              {
+                "term": "割水吹光",
+                "explanation": "心水湛淵慧光圓滿，兵戈觸之如水光不受損。"
+              },
+              {
+                "term": "本覺真聞",
+                "explanation": "本具覺體的真實聞性，內熏妄聞使成真。"
+              },
+              {
+                "term": "妄聞",
+                "explanation": "被本覺真聞內熏、待成真聞的虛妄聽聞。"
+              },
+              {
+                "term": "聞性",
+                "explanation": "成純真後的能聽根性，與聲同屬無形之法。"
+              },
+              {
+                "term": "六根",
+                "explanation": "眼耳鼻舌身意六種感官。"
+              },
+              {
+                "term": "心水湛淵",
+                "explanation": "心如水般澄湛深靜。"
+              },
+              {
+                "term": "三昧",
+                "explanation": "正定。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "離開繫縛。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5375,7 +9149,7 @@
       "sentence_id": "T19n0945_006_p0005_s007",
       "source_text": "六者、聞薰精明明遍法界，則諸幽暗性不能全，能令眾生藥叉、羅剎、鳩槃茶鬼及毘舍遮、富單那等，雖近其傍目不能視。",
       "source_hash": "sha256:2e2605498713",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5432,6 +9206,60 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "第六、聞熏精明，明亮遍及法界，使各種幽暗的性質不能保全，能令眾生，藥叉、羅剎、鳩槃茶鬼，以及毗舍遮、富單那等，即使靠近身旁，眼睛也不能看見。",
+            "colloquial_translation": "第六，聞熏精明，光明遍滿法界，那些幽暗的特性就維持不了，讓眾生遇到藥叉、羅剎、鳩槃茶鬼、毗舍遮、富單那這些鬼，就算近在身旁，他們也看不見。",
+            "dharma_analysis": "第六項對治鬼類。憨山說，聞熏精明則慧性發光，各種暗相永不能昏；鬼魅生於幽暗，如今既圓明，所以鬼眾受幽氣，像羅剎不能見太陽，所以目不能視。交光引溫陵說，聞熏精明，爍彼幽暗，所以不能視；又解說羅剎意為可畏，鳩槃茶是厭魅鬼，毗舍遮是噉精氣鬼，富單那是熱病鬼。",
+            "terms": [
+              {
+                "term": "聞熏精明",
+                "explanation": "慧性發光爍破幽暗，使諸暗相不能昏覆。"
+              },
+              {
+                "term": "明遍法界",
+                "explanation": "慧光圓滿遍照一切處，幽暗性不能保全。"
+              },
+              {
+                "term": "幽暗性",
+                "explanation": "鬼魅所生的暗昧性質，遇圓明便不能視。"
+              },
+              {
+                "term": "藥叉",
+                "explanation": "梵名 yakṣa，八部之一，輕捷的鬼神。"
+              },
+              {
+                "term": "羅剎",
+                "explanation": "意譯可畏的鬼。"
+              },
+              {
+                "term": "鳩槃茶鬼",
+                "explanation": "厭魅鬼。"
+              },
+              {
+                "term": "毗舍遮",
+                "explanation": "噉精氣鬼。"
+              },
+              {
+                "term": "富單那",
+                "explanation": "熱病鬼。"
+              },
+              {
+                "term": "鬼魅",
+                "explanation": "生於幽暗的鬼怪。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5439,7 +9267,7 @@
       "sentence_id": "T19n0945_006_p0005_s008",
       "source_text": "七者、音性圓銷，觀聽返入離諸塵妄，能令眾生禁繫枷鎖所不能著。",
       "source_hash": "sha256:f8e48348ad10",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5496,6 +9324,64 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "第七、音性圓滿銷除，觀與聽返回進入，離開各種塵的虛妄，能令眾生被禁錮拘繫的枷鎖所不能附著。",
+            "colloquial_translation": "第七，把聽聞的本性圓圓滿滿消融，觀與聽反轉回去，離開所有塵的虛妄，讓眾生被關起來、被枷鎖綁住都套不上。",
+            "dharma_analysis": "第七項對治枷鎖之難。憨山說，如今既觀聽返入，離諸塵妄，所以禁繫枷鎖所不能著；繫縛生於貪著，既離塵，就不再執著；塵泯與根泯都做到，繫縛便無從附著。交光說，首句是塵泯，次句是根泯，三句是雙承普收，離繫無羈；能令以下，與前面各項同一格式，所以不再另加解說。依此義，禁繫枷鎖是身體的拘束，根源仍在六根的塵累。",
+            "terms": [
+              {
+                "term": "音性圓銷",
+                "explanation": "聽聞的本性圓滿銷融。"
+              },
+              {
+                "term": "觀聽返入",
+                "explanation": "轉回自性的觀與聽，塵泯根泯而離繫縛。"
+              },
+              {
+                "term": "塵妄",
+                "explanation": "諸塵繫累六根的虛妄，返入後一併離去。"
+              },
+              {
+                "term": "禁繫枷鎖",
+                "explanation": "拘禁身體的刑具，離塵不著時便套不上。"
+              },
+              {
+                "term": "塵泯",
+                "explanation": "音性圓銷的第一步，塵境先行泯除消融。"
+              },
+              {
+                "term": "根泯",
+                "explanation": "觀聽返入的第二步，根性隨之泯除消融。"
+              },
+              {
+                "term": "離繫無羈",
+                "explanation": "離開繫縛、沒有羈絆。"
+              },
+              {
+                "term": "貪著",
+                "explanation": "繫縛所生的貪愛執取，離塵後自然不著。"
+              },
+              {
+                "term": "普門",
+                "explanation": "普遍救度眾生脫難的門徑，此項救枷鎖難。"
+              },
+              {
+                "term": "六根",
+                "explanation": "眼耳鼻舌身意六種感官。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5503,7 +9389,7 @@
       "sentence_id": "T19n0945_006_p0005_s009",
       "source_text": "八者、滅音圓聞遍生慈力，能令眾生經過嶮路賊不能劫。",
       "source_hash": "sha256:47d5cc0d1b49",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5557,6 +9443,56 @@
               {
                 "term": "遍生慈力",
                 "explanation": "慈心力量遍及一切處。與敵對心相對，慈力遍生則了無自他，劫奪無從生起。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_tongyi",
+            "jiaoguang_zhengmai"
+          ],
+          "created_at": "2026-12-19T14:13:35+08:00",
+          "content": {
+            "literal_translation": "第八、滅除音聲，圓滿聽聞，普遍生出慈力，能令眾生經過險峻之路，賊不能劫奪。",
+            "colloquial_translation": "第八，把音聲滅掉、聽聞圓滿，處處生出慈悲的力量，讓眾生走過險路，盜賊也搶不了。",
+            "dharma_analysis": "第八項對治賊難。憨山說，如今既滅音圓聞，六塵頓空，平等一照，了無自他，所以雖涉險而賊不能劫。交光說，滅音是脫聲塵，圓聞是證極根性，遍融一切。滅塵則無復外敵，圓性則咸使內融。遍生慈力，能令磣心毒人，悉化慈悲眷屬。可見賊難的化解，是外敵不立與內心融通二面並行。",
+            "terms": [
+              {
+                "term": "滅音圓聞",
+                "explanation": "脫聲塵而證極根性，六塵頓空了無自他。"
+              },
+              {
+                "term": "徧生慈力",
+                "explanation": "普遍生出慈悲的力量。"
+              },
+              {
+                "term": "賊不能劫",
+                "explanation": "盜賊劫不了。"
+              },
+              {
+                "term": "六塵",
+                "explanation": "色聲香味觸法六種塵境。"
+              },
+              {
+                "term": "聲塵",
+                "explanation": "耳根所對的音聲外境，滅音時一併脫離。"
+              },
+              {
+                "term": "極根性",
+                "explanation": "根性的究竟處。"
+              },
+              {
+                "term": "慈悲眷屬",
+                "explanation": "磣心毒人被慈力感化，轉成親近的眷屬。"
+              },
+              {
+                "term": "險路",
+                "explanation": "涉險而行之時，賊不能劫奪的危險路段。"
               }
             ]
           }
