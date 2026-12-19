@@ -1,6 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.28";
+const APP_VERSION = "Ver2.29";
+// Ver2.29：楞嚴第 2 段訂正 47 句（空花見空誤譯、無非見雙遣、同分定性下游統一；監視複核發現）
 // Ver2.28：心經 v4（v4_claude_1）16 句組裝上線（Claude Code 重譯、三層門驗收通過；前端接線認 v4_claude_，SQA T90 擴守衛）
 // Ver2.27：楞嚴經 v4（v4_gemini_1）第 2 段 450 句組裝上線（Neon 重譯、三層門驗收通過；同分定性重做 1 句）
 // Ver2.25：前端 v4 版本接線修復（builtinVersionRank v4→4、V4 標籤×3、isBuiltinVersion 認 v4_muse_/v4_gemini_），回訪使用者可見 v4；Neon 匯入機械門 T90/T91＋scripts/neon_import 隨附（不進站）
