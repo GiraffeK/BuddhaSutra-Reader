@@ -6,7 +6,7 @@
  "state": "awaiting_checkpoint",
  "current": {
   "sutra": "jingang",
-  "segment": 1
+  "segment": 2
  },
  "order": [
   "xinjing",
@@ -65,7 +65,7 @@
       1,
       15
      ],
-     "status": "checkpoint"
+     "status": "passed"
     },
     {
      "segment": 2,
@@ -73,7 +73,7 @@
       16,
       16
      ],
-     "status": "pending"
+     "status": "checkpoint"
     }
    ],
    "batches": {
@@ -288,7 +288,7 @@
      "note": ""
     },
     "016": {
-     "status": "pending",
+     "status": "done",
      "segment": 2,
      "sentences": 10,
      "translatable": 10,
@@ -296,8 +296,8 @@
       "T08n0235_001_p0123_s001",
       "T08n0235_001_p0127_s001"
      ],
-     "output_file": "",
-     "self_check": "",
+     "output_file": "output/jingang/out-batch-016.json",
+     "self_check": "pass",
      "retries": 0,
      "note": ""
     }
@@ -380,11 +380,11 @@
  "checkpoint": {
   "state": "CHECKPOINT",
   "sutra": "jingang",
-  "segment": 1,
-  "batches": "001-015",
-  "done": 15,
+  "segment": 2,
+  "batches": "016-016",
+  "done": 1,
   "failed": [],
-  "awaiting": "Muse 段末驗收 msg-010"
+  "awaiting": "Muse 段末驗收 msg-011"
  },
- "last_msg_read": 9
+ "last_msg_read": 10
 }
