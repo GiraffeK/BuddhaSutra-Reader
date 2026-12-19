@@ -15,3 +15,4 @@
 - 引據逐字取完整判釋句；異說並陳；承載詞逐句立條；能所定性詞不得讀成所觀對象；魔說句明示說話者；雙遣保留否定式。
 - 法義禁流程自述；呼告不預演下文；句首逐句換構。
 - 上傳只推 claude-v4 分支白名單檔案，不 merge、不動 main。
+- 上傳前先 fetch；push 被拒（遠端有 Muse 訊息 commit）時，未推送 commit 只動白名單路徑者允許 `git rebase origin/claude-v4` 後 push；衝突停下回報，禁止 force-push。讀 messages 用 git show 或 restore --worktree，不入暫存區。

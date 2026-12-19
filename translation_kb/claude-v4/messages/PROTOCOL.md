@@ -22,3 +22,8 @@
 1. 分支監視偵測段上傳 → 自動驗收（機械門＋語意全查，口徑照歷段）。
 2. 驗收後寫入裁決訊息（通過含續跑＋回饋；不過含返工清單）並推送至 claude-v4 分支。
 3. 通過後組裝推送 main（核准卡仍由使用者點按），結果通知使用者。
+
+## 修訂（2026-12-19，msg-005）
+
+- **push 被拒（non-fast-forward）固定做法**：Muse 的訊息 commit 會使遠端領先。Claude Code 上傳前先 `git fetch origin claude-v4`；本地未推送 commit 只動白名單路徑時，允許 `git rebase origin/claude-v4` 後 push（只動自己的未推送 commit，不改遠端歷史、不碰 messages/）。rebase 衝突 → 停下回報，禁止 force-push、禁止自行解衝突。
+- **讀 messages**：用 `git show origin/claude-v4:<路徑>` 讀，或 `git restore --source=origin/claude-v4 --worktree -- translation_kb/claude-v4/messages` 只同步工作區；不要用會入暫存區的 checkout 方式。
