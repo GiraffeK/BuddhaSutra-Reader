@@ -1,1892 +1,1892 @@
 {
-  "sutra_id": "T19n0945",
-  "sutra_name": "楞嚴經",
-  "version_id": "v4_claude_1",
-  "state": "awaiting_checkpoint",
-  "current_segment": "C10",
-  "neon_completed": {
-    "segments": [
-      1,
-      2
-    ],
-    "batches": "002-031",
-    "sentences": 876,
-    "status": "passed",
-    "note": "Neon 完成，Muse 組裝 Ver2.26/2.27；Claude 自第 3 段（原 batch-032）接手"
-  },
+ "sutra_id": "T19n0945",
+ "sutra_name": "楞嚴經",
+ "version_id": "v4_claude_1",
+ "state": "awaiting_checkpoint",
+ "current_segment": "C10",
+ "neon_completed": {
   "segments": [
-    {
-      "segment": "C1",
-      "batches": [
-        "L-001",
-        "L-020"
-      ],
-      "batch_count": 20,
-      "sentence_count": 300,
-      "status": "passed",
-      "checkpoint": {
-        "state": "CHECKPOINT",
-        "sutra": "lengyan",
-        "segment": "C1",
-        "batches": "L-001-L-020",
-        "done": 20,
-        "failed": [],
-        "awaiting": "Muse 三層門驗收"
-      }
-    },
-    {
-      "segment": "C2",
-      "batches": [
-        "L-021",
-        "L-040"
-      ],
-      "batch_count": 20,
-      "sentence_count": 300,
-      "status": "passed",
-      "checkpoint": {
-        "state": "CHECKPOINT",
-        "sutra": "lengyan",
-        "segment": "C2",
-        "batches": "L-021-L-040",
-        "done": 20,
-        "failed": [],
-        "awaiting": "Muse 三層門驗收"
-      }
-    },
-    {
-      "segment": "C3",
-      "batches": [
-        "L-041",
-        "L-060"
-      ],
-      "batch_count": 20,
-      "sentence_count": 300,
-      "status": "passed",
-      "checkpoint": {
-        "state": "CHECKPOINT",
-        "sutra": "lengyan",
-        "segment": "C3",
-        "batches": "L-041-L-060",
-        "done": 20,
-        "failed": [],
-        "awaiting": "Muse 三層門驗收"
-      }
-    },
-    {
-      "segment": "C4",
-      "batches": [
-        "L-061",
-        "L-080"
-      ],
-      "batch_count": 20,
-      "sentence_count": 300,
-      "status": "passed",
-      "checkpoint": {
-        "state": "CHECKPOINT",
-        "sutra": "lengyan",
-        "segment": "C4",
-        "batches": "L-061-L-080",
-        "done": 20,
-        "failed": [],
-        "awaiting": "Muse 三層門驗收"
-      }
-    },
-    {
-      "segment": "C5",
-      "batches": [
-        "L-081",
-        "L-100"
-      ],
-      "batch_count": 20,
-      "sentence_count": 300,
-      "status": "passed",
-      "checkpoint": {
-        "state": "CHECKPOINT",
-        "sutra": "lengyan",
-        "segment": "C5",
-        "batches": "L-081-L-100",
-        "done": 20,
-        "failed": [],
-        "awaiting": "Muse 三層門驗收"
-      }
-    },
-    {
-      "segment": "C6",
-      "batches": [
-        "L-101",
-        "L-120"
-      ],
-      "batch_count": 20,
-      "sentence_count": 300,
-      "status": "passed",
-      "checkpoint": {
-        "state": "CHECKPOINT",
-        "sutra": "lengyan",
-        "segment": "C6",
-        "batches": "L-101-L-120",
-        "done": 20,
-        "failed": [],
-        "awaiting": "Muse 三層門驗收"
-      }
-    },
-    {
-      "segment": "C7",
-      "batches": [
-        "L-121",
-        "L-140"
-      ],
-      "batch_count": 20,
-      "sentence_count": 300,
-      "status": "passed",
-      "checkpoint": {
-        "state": "CHECKPOINT",
-        "sutra": "lengyan",
-        "segment": "C7",
-        "batches": "L-121-L-140",
-        "done": 20,
-        "failed": [],
-        "awaiting": "Muse 三層門驗收"
-      }
-    },
-    {
-      "segment": "C8",
-      "batches": [
-        "L-141",
-        "L-160"
-      ],
-      "batch_count": 20,
-      "sentence_count": 300,
-      "status": "passed",
-      "checkpoint": {
-        "state": "CHECKPOINT",
-        "sutra": "lengyan",
-        "segment": "C8",
-        "batches": "L-141-L-160",
-        "done": 20,
-        "failed": [],
-        "awaiting": "Muse 三層門驗收"
-      }
-    },
-    {
-      "segment": "C9",
-      "batches": [
-        "L-161",
-        "L-180"
-      ],
-      "batch_count": 20,
-      "sentence_count": 300,
-      "status": "passed",
-      "checkpoint": {
-        "state": "CHECKPOINT",
-        "sutra": "lengyan",
-        "segment": "C9",
-        "batches": "L-161-L-180",
-        "done": 20,
-        "failed": [],
-        "awaiting": "Muse 三層門驗收"
-      }
-    },
-    {
-      "segment": "C10",
-      "batches": [
-        "L-181",
-        "L-187"
-      ],
-      "batch_count": 7,
-      "sentence_count": 97,
-      "status": "checkpoint",
-      "checkpoint": {
-        "state": "CHECKPOINT",
-        "sutra": "lengyan",
-        "segment": "C10",
-        "batches": "L-181-L-187",
-        "done": 7,
-        "failed": [],
-        "awaiting": "Muse 三層門驗收"
-      }
-    }
+   1,
+   2
   ],
-  "batches": {
-    "L-001": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-001.json",
-      "self_check": "pass",
-      "note": "段首批停點：待使用者回「續跑」；insufficient_excerpt 2 句"
-    },
-    "L-002": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-002.json",
-      "self_check": "pass"
-    },
-    "L-003": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-003.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 3 句（憨山判釋句以驚歎號收尾不可引）"
-    },
-    "L-004": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-004.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 3 句；首驗流程詞「同前」與 s009 字數不足，重試 1 次後通過"
-    },
-    "L-005": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-005.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 1 句；首驗 s010 口語長於直譯，重試 1 次後通過"
-    },
-    "L-006": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-006.json",
-      "self_check": "pass"
-    },
-    "L-007": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-007.json",
-      "self_check": "pass"
-    },
-    "L-008": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-008.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 1 句"
-    },
-    "L-009": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-009.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 0 句"
-    },
-    "L-010": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-010.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 2 句"
-    },
-    "L-011": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-011.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 0 句"
-    },
-    "L-012": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-012.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 2 句"
-    },
-    "L-013": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-013.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 0 句"
-    },
-    "L-014": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-014.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 3 句；同批內修正 2 次（超出 1 次重試，據實揭露）"
-    },
-    "L-015": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-015.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 3 句；同批內修正 2 次（超出 1 次重試，據實揭露）"
-    },
-    "L-016": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-016.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 3 句"
-    },
-    "L-017": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-017.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 7 句"
-    },
-    "L-018": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-018.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 11 句"
-    },
-    "L-019": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-019.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 1 句"
-    },
-    "L-020": {
-      "segment": "C1",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-020.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 5 句"
-    },
-    "L-021": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-021.json",
-      "self_check": "pass",
-      "note": "名相/呼告字數修正1次；引據6條"
-    },
-    "L-022": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-022.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 1 句（p0039_s001 裸呼告）"
-    },
-    "L-023": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-023.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 1 句（p0039_s025 裸呼告）"
-    },
-    "L-024": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-024.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 1 句（p0040_s001 裸呼告）"
-    },
-    "L-025": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-025.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-026": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-026.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 1 句（p0040_s025 裸呼告）"
-    },
-    "L-027": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-027.json",
-      "self_check": "pass",
-      "note": "直譯與經文同形修正1次；insufficient_excerpt 4 句（大雄呼稱、希更審除、卷三卷末題記，另1句見名相）"
-    },
-    "L-028": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-028.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 1 句（譯者署名）"
-    },
-    "L-029": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-029.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 0 句"
-    },
-    "L-030": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-030.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 0 句；s017/s018 僅科段型引據，法義降格為方向一致"
-    },
-    "L-031": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-031.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 1 句（p0011_s001 裸呼告）；首次驗證 q3 缺 ref，已修正重驗通過"
-    },
-    "L-032": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-032.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 1 句（p0011_s012 裸呼告）；s019 僅方向一致引據"
-    },
-    "L-033": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-033.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 5 句（何以故、富樓那×2、於意云何、世尊，皆裸呼告或徵問語）"
-    },
-    "L-034": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-034.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 5 句（裸呼告/徵問語：p0020_s001,s005,s006,s008；另 p0020_s001 呼名）"
-    },
-    "L-035": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-035.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 2 句（p0020_s021 徵問語、s022 裸呼告）；s010/s011 僅方向一致引據"
-    },
-    "L-036": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-036.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 1 句（p0021_s001 裸呼告）"
-    },
-    "L-037": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-037.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 8 句（s014、s015–s021：該段註疏無逐句判釋，其中 s015–s021 為無判釋段的即句系列）"
-    },
-    "L-038": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-038.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 1 句（p0023_s003 徵問語）"
-    },
-    "L-039": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-039.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 1 句（p0025_s014 裸呼告）"
-    },
-    "L-040": {
-      "segment": "C2",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-040.json",
-      "self_check": "pass",
-      "note": "insufficient_excerpt 2 句（p0027_s005、p0028_s003 裸呼告）"
-    },
-    "L-041": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-041.json",
-      "self_check": "pass",
-      "note": "段首批停點；敘事句 14、判釋句 1；全句有判釋引據，無 insufficient_excerpt；s008、s017 異說並陳"
-    },
-    "L-042": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-042.json",
-      "self_check": "pass",
-      "note": "p0028_s020-p0029_s009；無 insufficient_excerpt；s003 重復悲淚判釋不在本句摘錄，不引不歸屬"
-    },
-    "L-043": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-043.json",
-      "self_check": "pass",
-      "note": "p0029_s010-p0032_s010；insufficient_excerpt 6 句（0031_s001、0032_s001/s003/s006/s009 裸呼告與設問，查鄰句無可引）"
-    },
-    "L-044": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-044.json",
-      "self_check": "pass",
-      "note": "p0032_s011-p0033_s007；insufficient_excerpt 4 句（0032_s013/s014 設問與呼告、0033_s002 判釋在鄰句摘錄不得跨句引用）"
-    },
-    "L-045": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-045.json",
-      "self_check": "pass",
-      "note": "p0033_s008-p0035_s004；insufficient_excerpt 1 句（0035_s003 裸呼告）"
-    },
-    "L-046": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-046.json",
-      "self_check": "pass",
-      "note": "p0035_s005-p0036_s007；insufficient_excerpt 3 句（0035_s008、0035_s009、0036_s005）；0035_s011 並陳舊註賊喻塵與交光識心為賊、0036_s004 並陳假借與就實二說"
-    },
-    "L-047": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-047.json",
-      "self_check": "pass",
-      "note": "p0036_s008-p0038_s001；insufficient_excerpt 1 句（0037_s002 無摘錄）；眼鼻身三根八百、耳舌意三根千二百"
-    },
-    "L-048": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-048.json",
-      "self_check": "pass",
-      "note": "p0038_s002-p0039_s002；insufficient_excerpt 1 句（0039_s001 敘事開端）；0038_s011 並陳後偈一路涅槃門與統論十方"
-    },
-    "L-049": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-049.json",
-      "self_check": "pass",
-      "note": "p0040_s001-p0043_s005；insufficient_excerpt 2 句（0040_s003、0041_s001）；0042_s001、0043_s001 引用科判型降格；憨山此段無判釋，僅引交光"
-    },
-    "L-050": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-050.json",
-      "self_check": "pass",
-      "note": "p0043_s006-p0043_s020；insufficient_excerpt 2 句（0043_s015 鼻體、0043_s017 舌體，摘錄無釋此句）"
-    },
-    "L-051": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-051.json",
-      "self_check": "pass",
-      "note": "p0043_s021-p0045_s008；insufficient_excerpt 2 句（0044_s001、0045_s001 裸呼告）"
-    },
-    "L-052": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-052.json",
-      "self_check": "pass",
-      "note": "p0045_s009-p0046_s006；無 insufficient_excerpt；0046_s003 七名已逐項立條"
-    },
-    "L-053": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-053.json",
-      "self_check": "pass",
-      "note": "p0046_s007-p0054_s001；無 insufficient_excerpt；0048-0054 憨山僅牒經文故僅引交光"
-    },
-    "L-054": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-054.json",
-      "self_check": "pass",
-      "note": "p0054_s002-p0065_s001；無 insufficient_excerpt；憨山僅牒經文故僅引交光；聲聞=聲與聞已校正"
-    },
-    "L-055": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-055.json",
-      "self_check": "pass",
-      "note": "p0066_s001-s015；han 僅牒經文故僅引交光；s010起 han 無判釋"
-    },
-    "L-056": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-056.json",
-      "self_check": "pass",
-      "note": "p0066_s016-0003_s002；insufficient 3（0067_s001 卷末題、0001_s001 卷首題、0002_s001 譯者署名）"
-    },
-    "L-057": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-057.json",
-      "self_check": "pass",
-      "note": "p0003_s003-0005_s001；無 insufficient_excerpt；0003_s004 無交光判釋故僅引憨山"
-    },
-    "L-058": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-058.json",
-      "self_check": "pass",
-      "note": "p0006_s001-0008_s008；無 insufficient_excerpt；已套用法義開頭不重複與直譯換句構新規"
-    },
-    "L-059": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-059.json",
-      "self_check": "pass",
-      "note": "p0008_s009-p0011_s001；insufficient 1（0008_s010 六解一亦亡，判釋在鄰句 s011 摘錄不得跨句引）；已套用新規"
-    },
-    "L-060": {
-      "segment": "C3",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-060.json",
-      "self_check": "pass",
-      "note": "p0012_s001-p0017_s002；無 insufficient_excerpt；0016_s001/s002 交光本句摘錄僅經文故僅引憨山；已套用新規"
-    },
-    "L-061": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-061.json",
-      "self_check": "pass",
-      "note": "段首批停點；p0017_s003-p0026_s001；無 insufficient_excerpt；0021_s002 引後句 s003 摘錄 p0136（牒文涵蓋本句）；首試驗證 core 詞無條與字數不足，修正 1 次"
-    },
-    "L-062": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-062.json",
-      "self_check": "pass",
-      "note": "p0027_s001-p0030_s002；無 insufficient；0027–0029_s002 憨山引後句 s007 摘錄 p0045（議曰段重述本句）；0029_s003/s006/s009、0030_s001 鄰句旁證；試跑修正 1 次"
-    },
-    "L-063": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-063.json",
-      "self_check": "pass",
-      "note": "p0030_s003-p0033_s003；無 insufficient；0031_s002/s003 引鄰句 p0168/p0169/p0054（該段逐字重述本句）；試跑修正 1 次"
-    },
-    "L-064": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-064.json",
-      "self_check": "pass",
-      "note": "p0034_s001-p0036_s004；無 insufficient；引句皆本句自有摘錄；試跑修正 1 次（字數帶、和合立條）"
-    },
-    "L-065": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-065.json",
-      "self_check": "pass",
-      "note": "p0037_s001-p0039_s002；insufficient 1（0037_s003 冷熱毒：交光牒涵蓋但判釋只釋和合俱生變異，憨山無涉，已查鄰句）；引孤山句帶完整引號（驗證器允許 。」收尾）；試跑修正 1 次"
-    },
-    "L-066": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-066.json",
-      "self_check": "pass",
-      "note": "p0039_s003-p0042_s001；無 insufficient；0039_s004 交光引鄰句 p0263（牒涵蓋前半，後半僅經文義）；試跑修正 1 次（字數帶、引號起首）"
-    },
-    "L-067": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-067.json",
-      "self_check": "pass",
-      "note": "p0042_s002-p0044_s005；insufficient 1（0043_s005 三七日漏盡：本句與鄰句 p0320/憨山 p0079 皆不直釋，已查鄰句）；試跑修正 1 次（字數帶、菩提/聞性核心詞立條、開頭重複）"
-    },
-    "L-068": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-068.json",
-      "self_check": "pass",
-      "note": "p0044_s006-p0047_s004；無 insufficient；試跑修正 1 次（字數帶、須菩提核心詞立條）"
-    },
-    "L-069": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-069.json",
-      "self_check": "pass",
-      "note": "p0047_s005-p0050_s003；無 insufficient；試跑修正 1 次（字數帶、開頭重複）"
-    },
-    "L-070": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-070.json",
-      "self_check": "pass",
-      "note": "p0050_s004–p0052_s003，無 insufficient；試跑修正字數帶與開頭重複"
-    },
-    "L-071": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-071.json",
-      "self_check": "pass",
-      "note": "p0052_s004–p0053_s007；insufficient：0052_s004、0053_s007；鄰句引據：0053_s001（p0470/p0472）、0053_s006（p0485）；試跑修正開頭重複"
-    },
-    "L-072": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-072.json",
-      "self_check": "pass",
-      "note": "p0053_s008–p0054_s006；insufficient：0053_s010、0053_s011、0054_s005；鄰句引據：0054_s001（p0503）；首次即通過"
-    },
-    "L-073": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-073.json",
-      "self_check": "pass",
-      "note": "p0054_s007–p0056_s005；無 insufficient；鄰句引據：0055_s003（p0534）、0055_s005（p0539）、0056_s001（p0547）；試跑修正引句與名相"
-    },
-    "L-074": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-074.json",
-      "self_check": "pass",
-      "note": "p0056_s006–p0058_s001；insufficient：0056_s007（呼告）、0058_s001（卷末題）；無鄰句引據；試跑修正字數帶與直譯"
-    },
-    "L-075": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-075.json",
-      "self_check": "pass",
-      "note": "p0001_s001–p0004_s003（卷六首）；insufficient：0001_s001、0002_s001、0004_s001；鄰句引據：0003_s003/004/006/007/008/010 引憨山 p0007 議曰、0003_s006 引交光 p0056（皆直釋本句經文）；試跑修正名相與字數帶"
-    },
-    "L-076": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-076.json",
-      "self_check": "pass",
-      "note": "p0004_s004–p0004_s018；insufficient：0004_s004（呼告）；無鄰句引據；試跑修正名相"
-    },
-    "L-077": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-077.json",
-      "self_check": "pass",
-      "note": "p0004_s019–p0004_s033；無 insufficient；鄰句引據：0004_s027（引鄰句 0004_s028 所附 p0030/p0119）；試跑修正（驗證首次即過，retries 計草稿試跑）"
-    },
-    "L-078": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-078.json",
-      "self_check": "pass",
-      "note": "p0004_s034–p0004_s048；無 insufficient；鄰句引據：0004_s043（引鄰句 0004_s044 所附 p0139）；試跑修正簡體字檢查（皇后之后）"
-    },
-    "L-079": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-079.json",
-      "self_check": "pass",
-      "note": "p0004_s049–p0004_s063；無 insufficient；無鄰句引據；試跑修正開頭重複（對想脫離）"
-    },
-    "L-080": {
-      "segment": "C4",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-080.json",
-      "self_check": "pass",
-      "note": "p0004_s064–p0005_s009；無 insufficient；無鄰句引據；試跑修正字數帶、直譯、簡體檢查、名相、法義開頭重複"
-    },
-    "L-081": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-081.json",
-      "self_check": "pass",
-      "note": "段首批；草稿試跑修正 1 次（引文括號處理、呼告句字數帶）"
-    },
-    "L-082": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-082.json",
-      "self_check": "pass",
-      "note": "試跑字數帶修正 1 次"
-    },
-    "L-083": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-083.json",
-      "self_check": "pass",
-      "note": "試跑字數帶修正 1 次"
-    },
-    "L-084": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-084.json",
-      "self_check": "pass",
-      "note": "試跑字數帶修正 1 次"
-    },
-    "L-085": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-085.json",
-      "self_check": "pass",
-      "note": "試跑字數帶與核心詞修正 1 次"
-    },
-    "L-086": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-086.json",
-      "self_check": "pass",
-      "note": "試跑字數帶、流程詞修正 1 次"
-    },
-    "L-087": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-087.json",
-      "self_check": "pass",
-      "note": "試跑字數帶修正 1 次"
-    },
-    "L-088": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-088.json",
-      "self_check": "pass",
-      "note": "試跑核心詞與字數帶修正 1 次"
-    },
-    "L-089": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-089.json",
-      "self_check": "pass",
-      "note": "試跑字數帶、q3 頁碼、核心詞修正 1 次"
-    },
-    "L-090": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-090.json",
-      "self_check": "pass",
-      "note": "試跑字數帶與 q3 頁碼修正 1 次"
-    },
-    "L-091": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-091.json",
-      "self_check": "pass",
-      "note": "試跑字數帶與核心詞修正 1 次"
-    },
-    "L-092": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-092.json",
-      "self_check": "pass",
-      "note": "試跑字數帶、q3 頁碼與引號跨句修正 1 次"
-    },
-    "L-093": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-093.json",
-      "self_check": "pass",
-      "note": "試跑字數帶修正 1 次"
-    },
-    "L-094": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-094.json",
-      "self_check": "pass",
-      "note": "試跑字數帶與譯文欄位修正 1 次"
-    },
-    "L-095": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-095.json",
-      "self_check": "pass",
-      "note": "試跑 q3 頁碼與引號跨句修正 1 次"
-    },
-    "L-096": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-096.json",
-      "self_check": "pass",
-      "note": "試跑字數帶、譯文欄位與核心詞修正 1 次"
-    },
-    "L-097": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-097.json",
-      "self_check": "pass",
-      "note": "試跑字數帶修正 1 次"
-    },
-    "L-098": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-098.json",
-      "self_check": "pass",
-      "note": "試跑核心詞修正 1 次"
-    },
-    "L-099": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-099.json",
-      "self_check": "pass",
-      "note": "試跑字數帶與核心詞修正 1 次"
-    },
-    "L-100": {
-      "segment": "C5",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-100.json",
-      "self_check": "pass",
-      "note": "首次寫檔即通過驗證"
-    },
-    "L-101": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-101.json",
-      "self_check": "pass",
-      "note": "字數帶與核心詞修正 1 次；段首批停點：待使用者回「續跑」"
-    },
-    "L-102": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-102.json",
-      "self_check": "pass",
-      "note": "字數帶與零字修正 1 次"
-    },
-    "L-103": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-103.json",
-      "self_check": "pass",
-      "note": "字數帶與呼告寫法修正 1 次"
-    },
-    "L-104": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-104.json",
-      "self_check": "pass",
-      "note": "字數帶修正 2 次"
-    },
-    "L-105": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-105.json",
-      "self_check": "pass",
-      "note": "字數帶修正 1 次"
-    },
-    "L-106": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-106.json",
-      "self_check": "pass",
-      "note": "字數帶與核心詞修正 1 次"
-    },
-    "L-107": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-107.json",
-      "self_check": "pass",
-      "note": "字數帶與核心詞修正 1 次"
-    },
-    "L-108": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-108.json",
-      "self_check": "pass",
-      "note": "字數帶與核心詞修正 1 次"
-    },
-    "L-109": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-109.json",
-      "self_check": "pass",
-      "note": "字數帶修正 1 次"
-    },
-    "L-110": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-110.json",
-      "self_check": "pass",
-      "note": "字數帶與呼告寫法修正 1 次"
-    },
-    "L-111": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-111.json",
-      "self_check": "pass",
-      "note": "字數帶與呼告寫法修正 1 次"
-    },
-    "L-112": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-112.json",
-      "self_check": "pass",
-      "note": "字數帶修正"
-    },
-    "L-113": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-113.json",
-      "self_check": "pass",
-      "note": "字數帶修正"
-    },
-    "L-114": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-114.json",
-      "self_check": "pass",
-      "note": "字數帶修正"
-    },
-    "L-115": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-115.json",
-      "self_check": "pass",
-      "note": "字數帶修正"
-    },
-    "L-116": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-116.json",
-      "self_check": "pass",
-      "note": "名相補條"
-    },
-    "L-117": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-117.json",
-      "self_check": "pass",
-      "note": "字數帶修正"
-    },
-    "L-118": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-118.json",
-      "self_check": "pass",
-      "note": "字數帶修正"
-    },
-    "L-119": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-119.json",
-      "self_check": "pass",
-      "note": "字數帶修正"
-    },
-    "L-120": {
-      "segment": "C6",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-120.json",
-      "self_check": "pass",
-      "note": "字數帶修正"
-    },
-    "L-121": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-121.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次；記號句末引據返工1次"
-    },
-    "L-122": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-122.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次"
-    },
-    "L-123": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-123.json",
-      "self_check": "pass",
-      "note": "字數帶與名相修正1次"
-    },
-    "L-124": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-124.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次"
-    },
-    "L-125": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-125.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次"
-    },
-    "L-126": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-126.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次"
-    },
-    "L-127": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-127.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次"
-    },
-    "L-128": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-128.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次"
-    },
-    "L-129": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-129.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次"
-    },
-    "L-130": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-130.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次"
-    },
-    "L-131": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-131.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次"
-    },
-    "L-132": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-132.json",
-      "self_check": "pass",
-      "note": "一次通過"
-    },
-    "L-133": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-133.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次"
-    },
-    "L-134": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-134.json",
-      "self_check": "pass",
-      "note": "字數帶與名相修正1次"
-    },
-    "L-135": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-135.json",
-      "self_check": "pass",
-      "note": "一次通過"
-    },
-    "L-136": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-136.json",
-      "self_check": "pass",
-      "note": "名相與簡體字修正1次"
-    },
-    "L-137": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-137.json",
-      "self_check": "pass",
-      "note": "三欄與呼告長度修正1次"
-    },
-    "L-138": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-138.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次"
-    },
-    "L-139": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-139.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次"
-    },
-    "L-140": {
-      "segment": "C7",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-140.json",
-      "self_check": "pass",
-      "note": "字數帶修正1次"
-    },
-    "L-141": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-141.json",
-      "self_check": "pass",
-      "note": "C8 連續批；insufficient_excerpt 4 句；鄰句判釋引據 4 處已註明；試跑修正 2 次（呼告字數帶）"
-    },
-    "L-142": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-142.json",
-      "self_check": "pass",
-      "note": "C8 連續批；insufficient_excerpt 2 句；鄰句判釋引據 3 處已註明；試跑修正 1 次"
-    },
-    "L-143": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-143.json",
-      "self_check": "pass",
-      "note": "C8 連續批；insufficient_excerpt 4 句；鄰句判釋引據 4 處已註明；試跑修正 1 次"
-    },
-    "L-144": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-144.json",
-      "self_check": "pass",
-      "note": "C8 連續批；insufficient_excerpt 1 句；鄰句判釋引據 5 處已註明；試跑修正 1 次"
-    },
-    "L-145": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-145.json",
-      "self_check": "pass",
-      "note": "C8 連續批；insufficient_excerpt 1 句；試跑修正 1 次（引句取句字串）"
-    },
-    "L-146": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-146.json",
-      "self_check": "pass",
-      "note": "C8 連續批；insufficient_excerpt 0 句；鄰句判釋引據多處已註明；試跑修正 1 次"
-    },
-    "L-147": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-147.json",
-      "self_check": "pass",
-      "note": "C8 連續批；色陰區宇／陰盡／所由／境一逐境對位；insufficient_excerpt 1 句；鄰句判釋引據已註明；試跑修正 2 次"
-    },
-    "L-148": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-148.json",
-      "self_check": "pass",
-      "note": "C8 連續批；色陰境二至境五逐境對位；insufficient_excerpt 0 句；鄰句判釋引據已註明；試跑修正 1 次"
-    },
-    "L-149": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-149.json",
-      "self_check": "pass",
-      "note": "C8 連續批；色陰境六至境八逐境對位；insufficient_excerpt 0 句；試跑修正 1 次"
-    },
-    "L-150": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-150.json",
-      "self_check": "pass",
-      "note": "band與重複開頭修正"
-    },
-    "L-151": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-151.json",
-      "self_check": "pass",
-      "note": "引句起首修正"
-    },
-    "L-152": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 2,
-      "output_file": "output/lengyan/out-batch-L-152.json",
-      "self_check": "pass",
-      "note": "引句起首與重複開頭修正"
-    },
-    "L-153": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-153.json",
-      "self_check": "pass",
-      "note": "核心名相補條"
-    },
-    "L-154": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-154.json",
-      "self_check": "pass",
-      "note": "一次通過"
-    },
-    "L-155": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-155.json",
-      "self_check": "pass",
-      "note": "核心名相補條"
-    },
-    "L-156": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-156.json",
-      "self_check": "pass",
-      "note": "一次通過"
-    },
-    "L-157": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-157.json",
-      "self_check": "pass",
-      "note": "重複開頭修正"
-    },
-    "L-158": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-158.json",
-      "self_check": "pass",
-      "note": "重複開頭修正"
-    },
-    "L-159": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-159.json",
-      "self_check": "pass",
-      "note": "重複開頭修正"
-    },
-    "L-160": {
-      "segment": "C8",
-      "sentences": 15,
-      "status": "done",
-      "retries": 1,
-      "output_file": "output/lengyan/out-batch-L-160.json",
-      "self_check": "pass",
-      "note": "名相補條與重複開頭修正"
-    },
-    "L-161": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-161.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-162": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-162.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-163": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-163.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-164": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-164.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-165": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-165.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-166": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-166.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-167": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-167.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-168": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-168.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-169": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-169.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-170": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-170.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-171": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-171.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-172": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-172.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-173": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-173.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-174": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-174.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-175": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-175.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-176": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-176.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-177": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-177.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-178": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-178.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-179": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-179.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-180": {
-      "segment": "C9",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-180.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-181": {
-      "segment": "C10",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-181.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-182": {
-      "segment": "C10",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-182.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-183": {
-      "segment": "C10",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-183.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-184": {
-      "segment": "C10",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-184.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-185": {
-      "segment": "C10",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-185.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-186": {
-      "segment": "C10",
-      "sentences": 15,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-186.json",
-      "self_check": "pass",
-      "note": ""
-    },
-    "L-187": {
-      "segment": "C10",
-      "sentences": 7,
-      "status": "done",
-      "retries": 0,
-      "output_file": "output/lengyan/out-batch-L-187.json",
-      "self_check": "pass",
-      "note": ""
-    }
+  "batches": "002-031",
+  "sentences": 876,
+  "status": "passed",
+  "note": "Neon 完成，Muse 組裝 Ver2.26/2.27；Claude 自第 3 段（原 batch-032）接手"
+ },
+ "segments": [
+  {
+   "segment": "C1",
+   "batches": [
+    "L-001",
+    "L-020"
+   ],
+   "batch_count": 20,
+   "sentence_count": 300,
+   "status": "passed",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "sutra": "lengyan",
+    "segment": "C1",
+    "batches": "L-001-L-020",
+    "done": 20,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
   },
-  "last_msg_read": 7
+  {
+   "segment": "C2",
+   "batches": [
+    "L-021",
+    "L-040"
+   ],
+   "batch_count": 20,
+   "sentence_count": 300,
+   "status": "passed",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "sutra": "lengyan",
+    "segment": "C2",
+    "batches": "L-021-L-040",
+    "done": 20,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
+  },
+  {
+   "segment": "C3",
+   "batches": [
+    "L-041",
+    "L-060"
+   ],
+   "batch_count": 20,
+   "sentence_count": 300,
+   "status": "passed",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "sutra": "lengyan",
+    "segment": "C3",
+    "batches": "L-041-L-060",
+    "done": 20,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
+  },
+  {
+   "segment": "C4",
+   "batches": [
+    "L-061",
+    "L-080"
+   ],
+   "batch_count": 20,
+   "sentence_count": 300,
+   "status": "passed",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "sutra": "lengyan",
+    "segment": "C4",
+    "batches": "L-061-L-080",
+    "done": 20,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
+  },
+  {
+   "segment": "C5",
+   "batches": [
+    "L-081",
+    "L-100"
+   ],
+   "batch_count": 20,
+   "sentence_count": 300,
+   "status": "passed",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "sutra": "lengyan",
+    "segment": "C5",
+    "batches": "L-081-L-100",
+    "done": 20,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
+  },
+  {
+   "segment": "C6",
+   "batches": [
+    "L-101",
+    "L-120"
+   ],
+   "batch_count": 20,
+   "sentence_count": 300,
+   "status": "passed",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "sutra": "lengyan",
+    "segment": "C6",
+    "batches": "L-101-L-120",
+    "done": 20,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
+  },
+  {
+   "segment": "C7",
+   "batches": [
+    "L-121",
+    "L-140"
+   ],
+   "batch_count": 20,
+   "sentence_count": 300,
+   "status": "passed",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "sutra": "lengyan",
+    "segment": "C7",
+    "batches": "L-121-L-140",
+    "done": 20,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
+  },
+  {
+   "segment": "C8",
+   "batches": [
+    "L-141",
+    "L-160"
+   ],
+   "batch_count": 20,
+   "sentence_count": 300,
+   "status": "passed",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "sutra": "lengyan",
+    "segment": "C8",
+    "batches": "L-141-L-160",
+    "done": 20,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
+  },
+  {
+   "segment": "C9",
+   "batches": [
+    "L-161",
+    "L-180"
+   ],
+   "batch_count": 20,
+   "sentence_count": 300,
+   "status": "passed",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "sutra": "lengyan",
+    "segment": "C9",
+    "batches": "L-161-L-180",
+    "done": 20,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
+  },
+  {
+   "segment": "C10",
+   "batches": [
+    "L-181",
+    "L-187"
+   ],
+   "batch_count": 7,
+   "sentence_count": 97,
+   "status": "checkpoint",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "sutra": "lengyan",
+    "segment": "C10",
+    "batches": "L-181-L-187",
+    "done": 7,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
+  }
+ ],
+ "batches": {
+  "L-001": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-001.json",
+   "self_check": "pass",
+   "note": "段首批停點：待使用者回「續跑」；insufficient_excerpt 2 句"
+  },
+  "L-002": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-002.json",
+   "self_check": "pass"
+  },
+  "L-003": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-003.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 3 句（憨山判釋句以驚歎號收尾不可引）"
+  },
+  "L-004": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-004.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 3 句；首驗流程詞「同前」與 s009 字數不足，重試 1 次後通過"
+  },
+  "L-005": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-005.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 1 句；首驗 s010 口語長於直譯，重試 1 次後通過"
+  },
+  "L-006": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-006.json",
+   "self_check": "pass"
+  },
+  "L-007": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-007.json",
+   "self_check": "pass"
+  },
+  "L-008": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-008.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 1 句"
+  },
+  "L-009": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-009.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 0 句"
+  },
+  "L-010": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-010.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 2 句"
+  },
+  "L-011": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-011.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 0 句"
+  },
+  "L-012": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-012.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 2 句"
+  },
+  "L-013": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-013.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 0 句"
+  },
+  "L-014": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-014.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 3 句；同批內修正 2 次（超出 1 次重試，據實揭露）"
+  },
+  "L-015": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-015.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 3 句；同批內修正 2 次（超出 1 次重試，據實揭露）"
+  },
+  "L-016": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-016.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 3 句"
+  },
+  "L-017": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-017.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 7 句"
+  },
+  "L-018": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-018.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 11 句"
+  },
+  "L-019": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-019.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 1 句"
+  },
+  "L-020": {
+   "segment": "C1",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-020.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 5 句"
+  },
+  "L-021": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-021.json",
+   "self_check": "pass",
+   "note": "名相/呼告字數修正1次；引據6條"
+  },
+  "L-022": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-022.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 1 句（p0039_s001 裸呼告）"
+  },
+  "L-023": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-023.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 1 句（p0039_s025 裸呼告）"
+  },
+  "L-024": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-024.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 1 句（p0040_s001 裸呼告）"
+  },
+  "L-025": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-025.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-026": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-026.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 1 句（p0040_s025 裸呼告）"
+  },
+  "L-027": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-027.json",
+   "self_check": "pass",
+   "note": "直譯與經文同形修正1次；insufficient_excerpt 4 句（大雄呼稱、希更審除、卷三卷末題記，另1句見名相）"
+  },
+  "L-028": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-028.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 1 句（譯者署名）"
+  },
+  "L-029": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-029.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 0 句"
+  },
+  "L-030": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-030.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 0 句；s017/s018 僅科段型引據，法義降格為方向一致"
+  },
+  "L-031": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-031.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 1 句（p0011_s001 裸呼告）；首次驗證 q3 缺 ref，已修正重驗通過"
+  },
+  "L-032": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-032.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 1 句（p0011_s012 裸呼告）；s019 僅方向一致引據"
+  },
+  "L-033": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-033.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 5 句（何以故、富樓那×2、於意云何、世尊，皆裸呼告或徵問語）"
+  },
+  "L-034": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-034.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 5 句（裸呼告/徵問語：p0020_s001,s005,s006,s008；另 p0020_s001 呼名）"
+  },
+  "L-035": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-035.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 2 句（p0020_s021 徵問語、s022 裸呼告）；s010/s011 僅方向一致引據"
+  },
+  "L-036": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-036.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 1 句（p0021_s001 裸呼告）"
+  },
+  "L-037": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-037.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 8 句（s014、s015–s021：該段註疏無逐句判釋，其中 s015–s021 為無判釋段的即句系列）"
+  },
+  "L-038": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-038.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 1 句（p0023_s003 徵問語）"
+  },
+  "L-039": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-039.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 1 句（p0025_s014 裸呼告）"
+  },
+  "L-040": {
+   "segment": "C2",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-040.json",
+   "self_check": "pass",
+   "note": "insufficient_excerpt 2 句（p0027_s005、p0028_s003 裸呼告）"
+  },
+  "L-041": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-041.json",
+   "self_check": "pass",
+   "note": "段首批停點；敘事句 14、判釋句 1；全句有判釋引據，無 insufficient_excerpt；s008、s017 異說並陳"
+  },
+  "L-042": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-042.json",
+   "self_check": "pass",
+   "note": "p0028_s020-p0029_s009；無 insufficient_excerpt；s003 重復悲淚判釋不在本句摘錄，不引不歸屬"
+  },
+  "L-043": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-043.json",
+   "self_check": "pass",
+   "note": "p0029_s010-p0032_s010；insufficient_excerpt 6 句（0031_s001、0032_s001/s003/s006/s009 裸呼告與設問，查鄰句無可引）"
+  },
+  "L-044": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-044.json",
+   "self_check": "pass",
+   "note": "p0032_s011-p0033_s007；insufficient_excerpt 4 句（0032_s013/s014 設問與呼告、0033_s002 判釋在鄰句摘錄不得跨句引用）"
+  },
+  "L-045": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-045.json",
+   "self_check": "pass",
+   "note": "p0033_s008-p0035_s004；insufficient_excerpt 1 句（0035_s003 裸呼告）"
+  },
+  "L-046": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-046.json",
+   "self_check": "pass",
+   "note": "p0035_s005-p0036_s007；insufficient_excerpt 3 句（0035_s008、0035_s009、0036_s005）；0035_s011 並陳舊註賊喻塵與交光識心為賊、0036_s004 並陳假借與就實二說"
+  },
+  "L-047": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-047.json",
+   "self_check": "pass",
+   "note": "p0036_s008-p0038_s001；insufficient_excerpt 1 句（0037_s002 無摘錄）；眼鼻身三根八百、耳舌意三根千二百"
+  },
+  "L-048": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-048.json",
+   "self_check": "pass",
+   "note": "p0038_s002-p0039_s002；insufficient_excerpt 1 句（0039_s001 敘事開端）；0038_s011 並陳後偈一路涅槃門與統論十方"
+  },
+  "L-049": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-049.json",
+   "self_check": "pass",
+   "note": "p0040_s001-p0043_s005；insufficient_excerpt 2 句（0040_s003、0041_s001）；0042_s001、0043_s001 引用科判型降格；憨山此段無判釋，僅引交光"
+  },
+  "L-050": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-050.json",
+   "self_check": "pass",
+   "note": "p0043_s006-p0043_s020；insufficient_excerpt 2 句（0043_s015 鼻體、0043_s017 舌體，摘錄無釋此句）"
+  },
+  "L-051": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-051.json",
+   "self_check": "pass",
+   "note": "p0043_s021-p0045_s008；insufficient_excerpt 2 句（0044_s001、0045_s001 裸呼告）"
+  },
+  "L-052": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-052.json",
+   "self_check": "pass",
+   "note": "p0045_s009-p0046_s006；無 insufficient_excerpt；0046_s003 七名已逐項立條"
+  },
+  "L-053": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-053.json",
+   "self_check": "pass",
+   "note": "p0046_s007-p0054_s001；無 insufficient_excerpt；0048-0054 憨山僅牒經文故僅引交光"
+  },
+  "L-054": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-054.json",
+   "self_check": "pass",
+   "note": "p0054_s002-p0065_s001；無 insufficient_excerpt；憨山僅牒經文故僅引交光；聲聞=聲與聞已校正"
+  },
+  "L-055": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-055.json",
+   "self_check": "pass",
+   "note": "p0066_s001-s015；han 僅牒經文故僅引交光；s010起 han 無判釋"
+  },
+  "L-056": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-056.json",
+   "self_check": "pass",
+   "note": "p0066_s016-0003_s002；insufficient 3（0067_s001 卷末題、0001_s001 卷首題、0002_s001 譯者署名）"
+  },
+  "L-057": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-057.json",
+   "self_check": "pass",
+   "note": "p0003_s003-0005_s001；無 insufficient_excerpt；0003_s004 無交光判釋故僅引憨山"
+  },
+  "L-058": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-058.json",
+   "self_check": "pass",
+   "note": "p0006_s001-0008_s008；無 insufficient_excerpt；已套用法義開頭不重複與直譯換句構新規"
+  },
+  "L-059": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-059.json",
+   "self_check": "pass",
+   "note": "p0008_s009-p0011_s001；insufficient 1（0008_s010 六解一亦亡，判釋在鄰句 s011 摘錄不得跨句引）；已套用新規"
+  },
+  "L-060": {
+   "segment": "C3",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-060.json",
+   "self_check": "pass",
+   "note": "p0012_s001-p0017_s002；無 insufficient_excerpt；0016_s001/s002 交光本句摘錄僅經文故僅引憨山；已套用新規"
+  },
+  "L-061": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-061.json",
+   "self_check": "pass",
+   "note": "段首批停點；p0017_s003-p0026_s001；無 insufficient_excerpt；0021_s002 引後句 s003 摘錄 p0136（牒文涵蓋本句）；首試驗證 core 詞無條與字數不足，修正 1 次"
+  },
+  "L-062": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-062.json",
+   "self_check": "pass",
+   "note": "p0027_s001-p0030_s002；無 insufficient；0027–0029_s002 憨山引後句 s007 摘錄 p0045（議曰段重述本句）；0029_s003/s006/s009、0030_s001 鄰句旁證；試跑修正 1 次"
+  },
+  "L-063": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-063.json",
+   "self_check": "pass",
+   "note": "p0030_s003-p0033_s003；無 insufficient；0031_s002/s003 引鄰句 p0168/p0169/p0054（該段逐字重述本句）；試跑修正 1 次"
+  },
+  "L-064": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-064.json",
+   "self_check": "pass",
+   "note": "p0034_s001-p0036_s004；無 insufficient；引句皆本句自有摘錄；試跑修正 1 次（字數帶、和合立條）"
+  },
+  "L-065": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-065.json",
+   "self_check": "pass",
+   "note": "p0037_s001-p0039_s002；insufficient 1（0037_s003 冷熱毒：交光牒涵蓋但判釋只釋和合俱生變異，憨山無涉，已查鄰句）；引孤山句帶完整引號（驗證器允許 。」收尾）；試跑修正 1 次"
+  },
+  "L-066": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-066.json",
+   "self_check": "pass",
+   "note": "p0039_s003-p0042_s001；無 insufficient；0039_s004 交光引鄰句 p0263（牒涵蓋前半，後半僅經文義）；試跑修正 1 次（字數帶、引號起首）"
+  },
+  "L-067": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-067.json",
+   "self_check": "pass",
+   "note": "p0042_s002-p0044_s005；insufficient 1（0043_s005 三七日漏盡：本句與鄰句 p0320/憨山 p0079 皆不直釋，已查鄰句）；試跑修正 1 次（字數帶、菩提/聞性核心詞立條、開頭重複）"
+  },
+  "L-068": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-068.json",
+   "self_check": "pass",
+   "note": "p0044_s006-p0047_s004；無 insufficient；試跑修正 1 次（字數帶、須菩提核心詞立條）"
+  },
+  "L-069": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-069.json",
+   "self_check": "pass",
+   "note": "p0047_s005-p0050_s003；無 insufficient；試跑修正 1 次（字數帶、開頭重複）"
+  },
+  "L-070": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-070.json",
+   "self_check": "pass",
+   "note": "p0050_s004–p0052_s003，無 insufficient；試跑修正字數帶與開頭重複"
+  },
+  "L-071": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-071.json",
+   "self_check": "pass",
+   "note": "p0052_s004–p0053_s007；insufficient：0052_s004、0053_s007；鄰句引據：0053_s001（p0470/p0472）、0053_s006（p0485）；試跑修正開頭重複"
+  },
+  "L-072": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-072.json",
+   "self_check": "pass",
+   "note": "p0053_s008–p0054_s006；insufficient：0053_s010、0053_s011、0054_s005；鄰句引據：0054_s001（p0503）；首次即通過"
+  },
+  "L-073": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-073.json",
+   "self_check": "pass",
+   "note": "p0054_s007–p0056_s005；無 insufficient；鄰句引據：0055_s003（p0534）、0055_s005（p0539）、0056_s001（p0547）；試跑修正引句與名相"
+  },
+  "L-074": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-074.json",
+   "self_check": "pass",
+   "note": "p0056_s006–p0058_s001；insufficient：0056_s007（呼告）、0058_s001（卷末題）；無鄰句引據；試跑修正字數帶與直譯"
+  },
+  "L-075": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-075.json",
+   "self_check": "pass",
+   "note": "p0001_s001–p0004_s003（卷六首）；insufficient：0001_s001、0002_s001、0004_s001；鄰句引據：0003_s003/004/006/007/008/010 引憨山 p0007 議曰、0003_s006 引交光 p0056（皆直釋本句經文）；試跑修正名相與字數帶"
+  },
+  "L-076": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-076.json",
+   "self_check": "pass",
+   "note": "p0004_s004–p0004_s018；insufficient：0004_s004（呼告）；無鄰句引據；試跑修正名相"
+  },
+  "L-077": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-077.json",
+   "self_check": "pass",
+   "note": "p0004_s019–p0004_s033；無 insufficient；鄰句引據：0004_s027（引鄰句 0004_s028 所附 p0030/p0119）；試跑修正（驗證首次即過，retries 計草稿試跑）"
+  },
+  "L-078": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-078.json",
+   "self_check": "pass",
+   "note": "p0004_s034–p0004_s048；無 insufficient；鄰句引據：0004_s043（引鄰句 0004_s044 所附 p0139）；試跑修正簡體字檢查（皇后之后）"
+  },
+  "L-079": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-079.json",
+   "self_check": "pass",
+   "note": "p0004_s049–p0004_s063；無 insufficient；無鄰句引據；試跑修正開頭重複（對想脫離）"
+  },
+  "L-080": {
+   "segment": "C4",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-080.json",
+   "self_check": "pass",
+   "note": "p0004_s064–p0005_s009；無 insufficient；無鄰句引據；試跑修正字數帶、直譯、簡體檢查、名相、法義開頭重複"
+  },
+  "L-081": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-081.json",
+   "self_check": "pass",
+   "note": "段首批；草稿試跑修正 1 次（引文括號處理、呼告句字數帶）"
+  },
+  "L-082": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-082.json",
+   "self_check": "pass",
+   "note": "試跑字數帶修正 1 次"
+  },
+  "L-083": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-083.json",
+   "self_check": "pass",
+   "note": "試跑字數帶修正 1 次"
+  },
+  "L-084": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-084.json",
+   "self_check": "pass",
+   "note": "試跑字數帶修正 1 次"
+  },
+  "L-085": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-085.json",
+   "self_check": "pass",
+   "note": "試跑字數帶與核心詞修正 1 次"
+  },
+  "L-086": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-086.json",
+   "self_check": "pass",
+   "note": "試跑字數帶、流程詞修正 1 次"
+  },
+  "L-087": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-087.json",
+   "self_check": "pass",
+   "note": "試跑字數帶修正 1 次"
+  },
+  "L-088": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-088.json",
+   "self_check": "pass",
+   "note": "試跑核心詞與字數帶修正 1 次"
+  },
+  "L-089": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-089.json",
+   "self_check": "pass",
+   "note": "試跑字數帶、q3 頁碼、核心詞修正 1 次"
+  },
+  "L-090": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-090.json",
+   "self_check": "pass",
+   "note": "試跑字數帶與 q3 頁碼修正 1 次"
+  },
+  "L-091": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-091.json",
+   "self_check": "pass",
+   "note": "試跑字數帶與核心詞修正 1 次"
+  },
+  "L-092": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-092.json",
+   "self_check": "pass",
+   "note": "試跑字數帶、q3 頁碼與引號跨句修正 1 次"
+  },
+  "L-093": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-093.json",
+   "self_check": "pass",
+   "note": "試跑字數帶修正 1 次"
+  },
+  "L-094": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-094.json",
+   "self_check": "pass",
+   "note": "試跑字數帶與譯文欄位修正 1 次"
+  },
+  "L-095": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-095.json",
+   "self_check": "pass",
+   "note": "試跑 q3 頁碼與引號跨句修正 1 次"
+  },
+  "L-096": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-096.json",
+   "self_check": "pass",
+   "note": "試跑字數帶、譯文欄位與核心詞修正 1 次"
+  },
+  "L-097": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-097.json",
+   "self_check": "pass",
+   "note": "試跑字數帶修正 1 次"
+  },
+  "L-098": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-098.json",
+   "self_check": "pass",
+   "note": "試跑核心詞修正 1 次"
+  },
+  "L-099": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-099.json",
+   "self_check": "pass",
+   "note": "試跑字數帶與核心詞修正 1 次"
+  },
+  "L-100": {
+   "segment": "C5",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-100.json",
+   "self_check": "pass",
+   "note": "首次寫檔即通過驗證"
+  },
+  "L-101": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-101.json",
+   "self_check": "pass",
+   "note": "字數帶與核心詞修正 1 次；段首批停點：待使用者回「續跑」"
+  },
+  "L-102": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-102.json",
+   "self_check": "pass",
+   "note": "字數帶與零字修正 1 次"
+  },
+  "L-103": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-103.json",
+   "self_check": "pass",
+   "note": "字數帶與呼告寫法修正 1 次"
+  },
+  "L-104": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-104.json",
+   "self_check": "pass",
+   "note": "字數帶修正 2 次"
+  },
+  "L-105": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-105.json",
+   "self_check": "pass",
+   "note": "字數帶修正 1 次"
+  },
+  "L-106": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-106.json",
+   "self_check": "pass",
+   "note": "字數帶與核心詞修正 1 次"
+  },
+  "L-107": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-107.json",
+   "self_check": "pass",
+   "note": "字數帶與核心詞修正 1 次"
+  },
+  "L-108": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-108.json",
+   "self_check": "pass",
+   "note": "字數帶與核心詞修正 1 次"
+  },
+  "L-109": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-109.json",
+   "self_check": "pass",
+   "note": "字數帶修正 1 次"
+  },
+  "L-110": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-110.json",
+   "self_check": "pass",
+   "note": "字數帶與呼告寫法修正 1 次"
+  },
+  "L-111": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-111.json",
+   "self_check": "pass",
+   "note": "字數帶與呼告寫法修正 1 次"
+  },
+  "L-112": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-112.json",
+   "self_check": "pass",
+   "note": "字數帶修正"
+  },
+  "L-113": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-113.json",
+   "self_check": "pass",
+   "note": "字數帶修正"
+  },
+  "L-114": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-114.json",
+   "self_check": "pass",
+   "note": "字數帶修正"
+  },
+  "L-115": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-115.json",
+   "self_check": "pass",
+   "note": "字數帶修正"
+  },
+  "L-116": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-116.json",
+   "self_check": "pass",
+   "note": "名相補條"
+  },
+  "L-117": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-117.json",
+   "self_check": "pass",
+   "note": "字數帶修正"
+  },
+  "L-118": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-118.json",
+   "self_check": "pass",
+   "note": "字數帶修正"
+  },
+  "L-119": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-119.json",
+   "self_check": "pass",
+   "note": "字數帶修正"
+  },
+  "L-120": {
+   "segment": "C6",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-120.json",
+   "self_check": "pass",
+   "note": "字數帶修正"
+  },
+  "L-121": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-121.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次；記號句末引據返工1次"
+  },
+  "L-122": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-122.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次"
+  },
+  "L-123": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-123.json",
+   "self_check": "pass",
+   "note": "字數帶與名相修正1次"
+  },
+  "L-124": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-124.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次"
+  },
+  "L-125": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-125.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次"
+  },
+  "L-126": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-126.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次"
+  },
+  "L-127": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-127.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次"
+  },
+  "L-128": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-128.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次"
+  },
+  "L-129": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-129.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次"
+  },
+  "L-130": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-130.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次"
+  },
+  "L-131": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-131.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次"
+  },
+  "L-132": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-132.json",
+   "self_check": "pass",
+   "note": "一次通過"
+  },
+  "L-133": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-133.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次"
+  },
+  "L-134": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-134.json",
+   "self_check": "pass",
+   "note": "字數帶與名相修正1次"
+  },
+  "L-135": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-135.json",
+   "self_check": "pass",
+   "note": "一次通過"
+  },
+  "L-136": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-136.json",
+   "self_check": "pass",
+   "note": "名相與簡體字修正1次"
+  },
+  "L-137": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-137.json",
+   "self_check": "pass",
+   "note": "三欄與呼告長度修正1次"
+  },
+  "L-138": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-138.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次"
+  },
+  "L-139": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-139.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次"
+  },
+  "L-140": {
+   "segment": "C7",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-140.json",
+   "self_check": "pass",
+   "note": "字數帶修正1次"
+  },
+  "L-141": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-141.json",
+   "self_check": "pass",
+   "note": "C8 連續批；insufficient_excerpt 4 句；鄰句判釋引據 4 處已註明；試跑修正 2 次（呼告字數帶）"
+  },
+  "L-142": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-142.json",
+   "self_check": "pass",
+   "note": "C8 連續批；insufficient_excerpt 2 句；鄰句判釋引據 3 處已註明；試跑修正 1 次"
+  },
+  "L-143": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-143.json",
+   "self_check": "pass",
+   "note": "C8 連續批；insufficient_excerpt 4 句；鄰句判釋引據 4 處已註明；試跑修正 1 次"
+  },
+  "L-144": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-144.json",
+   "self_check": "pass",
+   "note": "C8 連續批；insufficient_excerpt 1 句；鄰句判釋引據 5 處已註明；試跑修正 1 次"
+  },
+  "L-145": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-145.json",
+   "self_check": "pass",
+   "note": "C8 連續批；insufficient_excerpt 1 句；試跑修正 1 次（引句取句字串）"
+  },
+  "L-146": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-146.json",
+   "self_check": "pass",
+   "note": "C8 連續批；insufficient_excerpt 0 句；鄰句判釋引據多處已註明；試跑修正 1 次"
+  },
+  "L-147": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-147.json",
+   "self_check": "pass",
+   "note": "C8 連續批；色陰區宇／陰盡／所由／境一逐境對位；insufficient_excerpt 1 句；鄰句判釋引據已註明；試跑修正 2 次"
+  },
+  "L-148": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-148.json",
+   "self_check": "pass",
+   "note": "C8 連續批；色陰境二至境五逐境對位；insufficient_excerpt 0 句；鄰句判釋引據已註明；試跑修正 1 次"
+  },
+  "L-149": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-149.json",
+   "self_check": "pass",
+   "note": "C8 連續批；色陰境六至境八逐境對位；insufficient_excerpt 0 句；試跑修正 1 次"
+  },
+  "L-150": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-150.json",
+   "self_check": "pass",
+   "note": "band與重複開頭修正"
+  },
+  "L-151": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-151.json",
+   "self_check": "pass",
+   "note": "引句起首修正"
+  },
+  "L-152": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 2,
+   "output_file": "output/lengyan/out-batch-L-152.json",
+   "self_check": "pass",
+   "note": "引句起首與重複開頭修正"
+  },
+  "L-153": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-153.json",
+   "self_check": "pass",
+   "note": "核心名相補條"
+  },
+  "L-154": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-154.json",
+   "self_check": "pass",
+   "note": "一次通過"
+  },
+  "L-155": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-155.json",
+   "self_check": "pass",
+   "note": "核心名相補條"
+  },
+  "L-156": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-156.json",
+   "self_check": "pass",
+   "note": "一次通過"
+  },
+  "L-157": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-157.json",
+   "self_check": "pass",
+   "note": "重複開頭修正"
+  },
+  "L-158": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-158.json",
+   "self_check": "pass",
+   "note": "重複開頭修正"
+  },
+  "L-159": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-159.json",
+   "self_check": "pass",
+   "note": "重複開頭修正"
+  },
+  "L-160": {
+   "segment": "C8",
+   "sentences": 15,
+   "status": "done",
+   "retries": 1,
+   "output_file": "output/lengyan/out-batch-L-160.json",
+   "self_check": "pass",
+   "note": "名相補條與重複開頭修正"
+  },
+  "L-161": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-161.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-162": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-162.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-163": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-163.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-164": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-164.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-165": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-165.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-166": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-166.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-167": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-167.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-168": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-168.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-169": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-169.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-170": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-170.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-171": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-171.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-172": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-172.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-173": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-173.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-174": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-174.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-175": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-175.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-176": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-176.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-177": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-177.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-178": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-178.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-179": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-179.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-180": {
+   "segment": "C9",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-180.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-181": {
+   "segment": "C10",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-181.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-182": {
+   "segment": "C10",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-182.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-183": {
+   "segment": "C10",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-183.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-184": {
+   "segment": "C10",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-184.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-185": {
+   "segment": "C10",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-185.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-186": {
+   "segment": "C10",
+   "sentences": 15,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-186.json",
+   "self_check": "pass",
+   "note": ""
+  },
+  "L-187": {
+   "segment": "C10",
+   "sentences": 7,
+   "status": "done",
+   "retries": 0,
+   "output_file": "output/lengyan/out-batch-L-187.json",
+   "self_check": "pass",
+   "note": ""
+  }
+ },
+ "last_msg_read": 8
 }

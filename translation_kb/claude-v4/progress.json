@@ -5,7 +5,7 @@
  "branch": "claude-v4",
  "state": "awaiting_checkpoint",
  "current": {
-  "sutra": "xinjing",
+  "sutra": "jingang",
   "segment": 1
  },
  "order": [
@@ -17,7 +17,7 @@
   "xinjing": {
    "sutra_id": "T08n0251",
    "sutra_name": "般若波羅蜜多心經",
-   "status": "checkpoint",
+   "status": "passed",
    "segments": [
     {
      "segment": 1,
@@ -25,7 +25,7 @@
       1,
       1
      ],
-     "status": "checkpoint"
+     "status": "passed"
     }
    ],
    "batches": {
@@ -57,7 +57,7 @@
   "jingang": {
    "sutra_id": "T08n0235",
    "sutra_name": "金剛般若波羅蜜經",
-   "status": "pending",
+   "status": "checkpoint",
    "segments": [
     {
      "segment": 1,
@@ -65,7 +65,7 @@
       1,
       15
      ],
-     "status": "pending"
+     "status": "checkpoint"
     },
     {
      "segment": 2,
@@ -78,7 +78,7 @@
    ],
    "batches": {
     "001": {
-     "status": "pending",
+     "status": "done",
      "segment": 1,
      "sentences": 30,
      "translatable": 24,
@@ -86,8 +86,8 @@
       "T08n0235_001_p0001_s001",
       "T08n0235_001_p0008_s001"
      ],
-     "output_file": "",
-     "self_check": "",
+     "output_file": "output/jingang/out-batch-001.json",
+     "self_check": "pass",
      "retries": 0,
      "note": ""
     },
@@ -376,5 +376,15 @@
     }
    }
   }
- }
+ },
+ "checkpoint": {
+  "state": "CHECKPOINT",
+  "sutra": "jingang",
+  "segment": 1,
+  "batches": "001",
+  "done": 1,
+  "failed": [],
+  "awaiting": "Muse 段首裁決 msg-009"
+ },
+ "last_msg_read": 8
 }
