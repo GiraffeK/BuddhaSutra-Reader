@@ -1,7 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.35";
-// Ver2.35：楞嚴 C4 段 300 句 v4_claude_1 組裝（Claude Code 第四段，三層門驗收過147/輕微152/不過1，觀者句 Muse 重寫；楞嚴 v4 累計 2,076 句）
+const APP_VERSION = "Ver2.36";
+// Ver2.36：楞嚴 V3 修訂第1批（73句誤譯級重寫＋B類2,068句v4修訂文覆寫v3槽，乙案就地修訂；SQA全綠）
 // Ver2.34：華嚴 V3 修訂第 0 批（26 句誤譯級就地修訂，乙案；使用者 2026-12-19 核准）
 // Ver2.32：楞嚴 C2 段 300 句 v4_claude_1 組裝（Claude Code 接手第二段，三層門驗收過149/輕微151/不過0）
 // Ver2.28：心經 v4（v4_claude_1）16 句組裝上線（Claude Code 重譯、三層門驗收通過；前端接線認 v4_claude_，SQA T90 擴守衛）
