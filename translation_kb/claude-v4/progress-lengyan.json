@@ -3,7 +3,7 @@
   "sutra_name": "楞嚴經",
   "version_id": "v4_claude_1",
   "state": "awaiting_checkpoint",
-  "current_segment": "C8",
+  "current_segment": "C9",
   "neon_completed": {
     "segments": [
       1,
@@ -156,7 +156,7 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "checkpoint",
+      "status": "passed",
       "checkpoint": {
         "state": "CHECKPOINT",
         "sutra": "lengyan",
@@ -175,7 +175,16 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "pending"
+      "status": "checkpoint",
+      "checkpoint": {
+        "state": "CHECKPOINT",
+        "sutra": "lengyan",
+        "segment": "C9",
+        "batches": "L-161-L-180",
+        "done": 20,
+        "failed": [],
+        "awaiting": "Muse 三層門驗收"
+      }
     },
     {
       "segment": "C10",
@@ -1629,122 +1638,182 @@
     "L-161": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-161.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-162": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-162.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-163": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-163.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-164": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-164.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-165": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-165.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-166": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-166.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-167": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-167.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-168": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-168.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-169": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-169.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-170": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-170.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-171": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-171.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-172": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-172.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-173": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-173.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-174": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-174.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-175": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-175.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-176": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-176.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-177": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-177.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-178": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-178.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-179": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-179.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-180": {
       "segment": "C9",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-180.json",
+      "self_check": "pass",
+      "note": ""
     },
     "L-181": {
       "segment": "C10",
@@ -1789,5 +1858,5 @@
       "retries": 0
     }
   },
-  "last_msg_read": 3
+  "last_msg_read": 6
 }
