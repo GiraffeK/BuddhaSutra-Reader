@@ -3,7 +3,7 @@
   "sutra_name": "楞嚴經",
   "version_id": "v4_claude_1",
   "state": "awaiting_checkpoint",
-  "current_segment": "C7",
+  "current_segment": "C8",
   "neon_completed": {
     "segments": [
       1,
@@ -137,7 +137,7 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "checkpoint",
+      "status": "passed",
       "checkpoint": {
         "state": "CHECKPOINT",
         "sutra": "lengyan",
@@ -156,7 +156,16 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "pending"
+      "status": "checkpoint",
+      "checkpoint": {
+        "state": "CHECKPOINT",
+        "sutra": "lengyan",
+        "segment": "C8",
+        "batches": "L-141-L-160",
+        "done": 20,
+        "failed": [],
+        "awaiting": "Muse 三層門驗收"
+      }
     },
     {
       "segment": "C9",
@@ -1440,122 +1449,182 @@
     "L-141": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 2,
+      "output_file": "output/lengyan/out-batch-L-141.json",
+      "self_check": "pass",
+      "note": "C8 連續批；insufficient_excerpt 4 句；鄰句判釋引據 4 處已註明；試跑修正 2 次（呼告字數帶）"
     },
     "L-142": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-142.json",
+      "self_check": "pass",
+      "note": "C8 連續批；insufficient_excerpt 2 句；鄰句判釋引據 3 處已註明；試跑修正 1 次"
     },
     "L-143": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-143.json",
+      "self_check": "pass",
+      "note": "C8 連續批；insufficient_excerpt 4 句；鄰句判釋引據 4 處已註明；試跑修正 1 次"
     },
     "L-144": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-144.json",
+      "self_check": "pass",
+      "note": "C8 連續批；insufficient_excerpt 1 句；鄰句判釋引據 5 處已註明；試跑修正 1 次"
     },
     "L-145": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-145.json",
+      "self_check": "pass",
+      "note": "C8 連續批；insufficient_excerpt 1 句；試跑修正 1 次（引句取句字串）"
     },
     "L-146": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-146.json",
+      "self_check": "pass",
+      "note": "C8 連續批；insufficient_excerpt 0 句；鄰句判釋引據多處已註明；試跑修正 1 次"
     },
     "L-147": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 2,
+      "output_file": "output/lengyan/out-batch-L-147.json",
+      "self_check": "pass",
+      "note": "C8 連續批；色陰區宇／陰盡／所由／境一逐境對位；insufficient_excerpt 1 句；鄰句判釋引據已註明；試跑修正 2 次"
     },
     "L-148": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-148.json",
+      "self_check": "pass",
+      "note": "C8 連續批；色陰境二至境五逐境對位；insufficient_excerpt 0 句；鄰句判釋引據已註明；試跑修正 1 次"
     },
     "L-149": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-149.json",
+      "self_check": "pass",
+      "note": "C8 連續批；色陰境六至境八逐境對位；insufficient_excerpt 0 句；試跑修正 1 次"
     },
     "L-150": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-150.json",
+      "self_check": "pass",
+      "note": "band與重複開頭修正"
     },
     "L-151": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-151.json",
+      "self_check": "pass",
+      "note": "引句起首修正"
     },
     "L-152": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 2,
+      "output_file": "output/lengyan/out-batch-L-152.json",
+      "self_check": "pass",
+      "note": "引句起首與重複開頭修正"
     },
     "L-153": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-153.json",
+      "self_check": "pass",
+      "note": "核心名相補條"
     },
     "L-154": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-154.json",
+      "self_check": "pass",
+      "note": "一次通過"
     },
     "L-155": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-155.json",
+      "self_check": "pass",
+      "note": "核心名相補條"
     },
     "L-156": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-156.json",
+      "self_check": "pass",
+      "note": "一次通過"
     },
     "L-157": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-157.json",
+      "self_check": "pass",
+      "note": "重複開頭修正"
     },
     "L-158": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-158.json",
+      "self_check": "pass",
+      "note": "重複開頭修正"
     },
     "L-159": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-159.json",
+      "self_check": "pass",
+      "note": "重複開頭修正"
     },
     "L-160": {
       "segment": "C8",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-160.json",
+      "self_check": "pass",
+      "note": "名相補條與重複開頭修正"
     },
     "L-161": {
       "segment": "C9",
@@ -1719,5 +1788,6 @@
       "status": "pending",
       "retries": 0
     }
-  }
+  },
+  "last_msg_read": 3
 }
