@@ -3,7 +3,7 @@
   "sutra_name": "楞嚴經",
   "version_id": "v4_claude_1",
   "state": "awaiting_checkpoint",
-  "current_segment": "C2",
+  "current_segment": "C3",
   "neon_completed": {
     "segments": [
       1,
@@ -42,7 +42,7 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "checkpoint",
+      "status": "passed",
       "checkpoint": {
         "state": "CHECKPOINT",
         "sutra": "lengyan",
@@ -61,7 +61,16 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "pending"
+      "status": "checkpoint",
+      "checkpoint": {
+        "state": "CHECKPOINT",
+        "sutra": "lengyan",
+        "segment": "C3",
+        "batches": "L-041-L-060",
+        "done": 20,
+        "failed": [],
+        "awaiting": "Muse 三層門驗收"
+      }
     },
     {
       "segment": "C4",
@@ -495,122 +504,182 @@
     "L-041": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-041.json",
+      "self_check": "pass",
+      "note": "段首批停點；敘事句 14、判釋句 1；全句有判釋引據，無 insufficient_excerpt；s008、s017 異說並陳"
     },
     "L-042": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-042.json",
+      "self_check": "pass",
+      "note": "p0028_s020-p0029_s009；無 insufficient_excerpt；s003 重復悲淚判釋不在本句摘錄，不引不歸屬"
     },
     "L-043": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-043.json",
+      "self_check": "pass",
+      "note": "p0029_s010-p0032_s010；insufficient_excerpt 6 句（0031_s001、0032_s001/s003/s006/s009 裸呼告與設問，查鄰句無可引）"
     },
     "L-044": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-044.json",
+      "self_check": "pass",
+      "note": "p0032_s011-p0033_s007；insufficient_excerpt 4 句（0032_s013/s014 設問與呼告、0033_s002 判釋在鄰句摘錄不得跨句引用）"
     },
     "L-045": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-045.json",
+      "self_check": "pass",
+      "note": "p0033_s008-p0035_s004；insufficient_excerpt 1 句（0035_s003 裸呼告）"
     },
     "L-046": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-046.json",
+      "self_check": "pass",
+      "note": "p0035_s005-p0036_s007；insufficient_excerpt 3 句（0035_s008、0035_s009、0036_s005）；0035_s011 並陳舊註賊喻塵與交光識心為賊、0036_s004 並陳假借與就實二說"
     },
     "L-047": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-047.json",
+      "self_check": "pass",
+      "note": "p0036_s008-p0038_s001；insufficient_excerpt 1 句（0037_s002 無摘錄）；眼鼻身三根八百、耳舌意三根千二百"
     },
     "L-048": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-048.json",
+      "self_check": "pass",
+      "note": "p0038_s002-p0039_s002；insufficient_excerpt 1 句（0039_s001 敘事開端）；0038_s011 並陳後偈一路涅槃門與統論十方"
     },
     "L-049": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-049.json",
+      "self_check": "pass",
+      "note": "p0040_s001-p0043_s005；insufficient_excerpt 2 句（0040_s003、0041_s001）；0042_s001、0043_s001 引用科判型降格；憨山此段無判釋，僅引交光"
     },
     "L-050": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-050.json",
+      "self_check": "pass",
+      "note": "p0043_s006-p0043_s020；insufficient_excerpt 2 句（0043_s015 鼻體、0043_s017 舌體，摘錄無釋此句）"
     },
     "L-051": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-051.json",
+      "self_check": "pass",
+      "note": "p0043_s021-p0045_s008；insufficient_excerpt 2 句（0044_s001、0045_s001 裸呼告）"
     },
     "L-052": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-052.json",
+      "self_check": "pass",
+      "note": "p0045_s009-p0046_s006；無 insufficient_excerpt；0046_s003 七名已逐項立條"
     },
     "L-053": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-053.json",
+      "self_check": "pass",
+      "note": "p0046_s007-p0054_s001；無 insufficient_excerpt；0048-0054 憨山僅牒經文故僅引交光"
     },
     "L-054": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-054.json",
+      "self_check": "pass",
+      "note": "p0054_s002-p0065_s001；無 insufficient_excerpt；憨山僅牒經文故僅引交光；聲聞=聲與聞已校正"
     },
     "L-055": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-055.json",
+      "self_check": "pass",
+      "note": "p0066_s001-s015；han 僅牒經文故僅引交光；s010起 han 無判釋"
     },
     "L-056": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-056.json",
+      "self_check": "pass",
+      "note": "p0066_s016-0003_s002；insufficient 3（0067_s001 卷末題、0001_s001 卷首題、0002_s001 譯者署名）"
     },
     "L-057": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-057.json",
+      "self_check": "pass",
+      "note": "p0003_s003-0005_s001；無 insufficient_excerpt；0003_s004 無交光判釋故僅引憨山"
     },
     "L-058": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-058.json",
+      "self_check": "pass",
+      "note": "p0006_s001-0008_s008；無 insufficient_excerpt；已套用法義開頭不重複與直譯換句構新規"
     },
     "L-059": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-059.json",
+      "self_check": "pass",
+      "note": "p0008_s009-p0011_s001；insufficient 1（0008_s010 六解一亦亡，判釋在鄰句 s011 摘錄不得跨句引）；已套用新規"
     },
     "L-060": {
       "segment": "C3",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-060.json",
+      "self_check": "pass",
+      "note": "p0012_s001-p0017_s002；無 insufficient_excerpt；0016_s001/s002 交光本句摘錄僅經文故僅引憨山；已套用新規"
     },
     "L-061": {
       "segment": "C4",
