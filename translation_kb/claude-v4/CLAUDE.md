@@ -16,3 +16,4 @@
 - 法義禁流程自述；呼告不預演下文；句首逐句換構。
 - 上傳只推 claude-v4 分支白名單檔案，不 merge、不動 main。
 - 上傳前先 fetch；push 被拒（遠端有 Muse 訊息 commit）時，未推送 commit 只動白名單路徑者允許 `git rebase origin/claude-v4` 後 push；衝突停下回報，禁止 force-push。讀 messages 用 git show 或 restore --worktree，不入暫存區。
+- 等待裁決期間：每 2 分鐘 fetch 檢查 messages 新序號，有新訊息即執行，不要被動等使用者喊話。
