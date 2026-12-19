@@ -1,0 +1,1309 @@
+{
+  "sutra_id": "T19n0945",
+  "sutra_name": "楞嚴經",
+  "version_id": "v4_claude_1",
+  "state": "awaiting_checkpoint",
+  "current_segment": "C1",
+  "neon_completed": {
+    "segments": [
+      1,
+      2
+    ],
+    "batches": "002-031",
+    "sentences": 876,
+    "status": "passed",
+    "note": "Neon 完成，Muse 組裝 Ver2.26/2.27；Claude 自第 3 段（原 batch-032）接手"
+  },
+  "segments": [
+    {
+      "segment": "C1",
+      "batches": [
+        "L-001",
+        "L-020"
+      ],
+      "batch_count": 20,
+      "sentence_count": 300,
+      "status": "checkpoint",
+      "checkpoint": {
+        "state": "CHECKPOINT",
+        "sutra": "lengyan",
+        "segment": "C1",
+        "batches": "L-001-L-020",
+        "done": 20,
+        "failed": [],
+        "awaiting": "Muse 三層門驗收"
+      }
+    },
+    {
+      "segment": "C2",
+      "batches": [
+        "L-021",
+        "L-040"
+      ],
+      "batch_count": 20,
+      "sentence_count": 300,
+      "status": "pending"
+    },
+    {
+      "segment": "C3",
+      "batches": [
+        "L-041",
+        "L-060"
+      ],
+      "batch_count": 20,
+      "sentence_count": 300,
+      "status": "pending"
+    },
+    {
+      "segment": "C4",
+      "batches": [
+        "L-061",
+        "L-080"
+      ],
+      "batch_count": 20,
+      "sentence_count": 300,
+      "status": "pending"
+    },
+    {
+      "segment": "C5",
+      "batches": [
+        "L-081",
+        "L-100"
+      ],
+      "batch_count": 20,
+      "sentence_count": 300,
+      "status": "pending"
+    },
+    {
+      "segment": "C6",
+      "batches": [
+        "L-101",
+        "L-120"
+      ],
+      "batch_count": 20,
+      "sentence_count": 300,
+      "status": "pending"
+    },
+    {
+      "segment": "C7",
+      "batches": [
+        "L-121",
+        "L-140"
+      ],
+      "batch_count": 20,
+      "sentence_count": 300,
+      "status": "pending"
+    },
+    {
+      "segment": "C8",
+      "batches": [
+        "L-141",
+        "L-160"
+      ],
+      "batch_count": 20,
+      "sentence_count": 300,
+      "status": "pending"
+    },
+    {
+      "segment": "C9",
+      "batches": [
+        "L-161",
+        "L-180"
+      ],
+      "batch_count": 20,
+      "sentence_count": 300,
+      "status": "pending"
+    },
+    {
+      "segment": "C10",
+      "batches": [
+        "L-181",
+        "L-187"
+      ],
+      "batch_count": 7,
+      "sentence_count": 97,
+      "status": "pending"
+    }
+  ],
+  "batches": {
+    "L-001": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-001.json",
+      "self_check": "pass",
+      "note": "段首批停點：待使用者回「續跑」；insufficient_excerpt 2 句"
+    },
+    "L-002": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-002.json",
+      "self_check": "pass"
+    },
+    "L-003": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-003.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 3 句（憨山判釋句以驚歎號收尾不可引）"
+    },
+    "L-004": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-004.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 3 句；首驗流程詞「同前」與 s009 字數不足，重試 1 次後通過"
+    },
+    "L-005": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-005.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 1 句；首驗 s010 口語長於直譯，重試 1 次後通過"
+    },
+    "L-006": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-006.json",
+      "self_check": "pass"
+    },
+    "L-007": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-007.json",
+      "self_check": "pass"
+    },
+    "L-008": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-008.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 1 句"
+    },
+    "L-009": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-009.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 0 句"
+    },
+    "L-010": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-010.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 2 句"
+    },
+    "L-011": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-011.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 0 句"
+    },
+    "L-012": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-012.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 2 句"
+    },
+    "L-013": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-013.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 0 句"
+    },
+    "L-014": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 2,
+      "output_file": "output/lengyan/out-batch-L-014.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 3 句；同批內修正 2 次（超出 1 次重試，據實揭露）"
+    },
+    "L-015": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 2,
+      "output_file": "output/lengyan/out-batch-L-015.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 3 句；同批內修正 2 次（超出 1 次重試，據實揭露）"
+    },
+    "L-016": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-016.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 3 句"
+    },
+    "L-017": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-017.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 7 句"
+    },
+    "L-018": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-018.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 11 句"
+    },
+    "L-019": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-019.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 1 句"
+    },
+    "L-020": {
+      "segment": "C1",
+      "sentences": 15,
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-020.json",
+      "self_check": "pass",
+      "note": "insufficient_excerpt 5 句"
+    },
+    "L-021": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-022": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-023": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-024": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-025": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-026": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-027": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-028": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-029": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-030": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-031": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-032": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-033": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-034": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-035": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-036": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-037": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-038": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-039": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-040": {
+      "segment": "C2",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-041": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-042": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-043": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-044": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-045": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-046": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-047": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-048": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-049": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-050": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-051": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-052": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-053": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-054": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-055": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-056": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-057": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-058": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-059": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-060": {
+      "segment": "C3",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-061": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-062": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-063": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-064": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-065": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-066": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-067": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-068": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-069": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-070": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-071": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-072": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-073": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-074": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-075": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-076": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-077": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-078": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-079": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-080": {
+      "segment": "C4",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-081": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-082": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-083": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-084": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-085": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-086": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-087": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-088": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-089": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-090": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-091": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-092": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-093": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-094": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-095": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-096": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-097": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-098": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-099": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-100": {
+      "segment": "C5",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-101": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-102": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-103": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-104": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-105": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-106": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-107": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-108": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-109": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-110": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-111": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-112": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-113": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-114": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-115": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-116": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-117": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-118": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-119": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-120": {
+      "segment": "C6",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-121": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-122": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-123": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-124": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-125": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-126": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-127": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-128": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-129": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-130": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-131": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-132": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-133": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-134": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-135": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-136": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-137": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-138": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-139": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-140": {
+      "segment": "C7",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-141": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-142": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-143": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-144": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-145": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-146": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-147": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-148": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-149": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-150": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-151": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-152": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-153": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-154": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-155": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-156": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-157": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-158": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-159": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-160": {
+      "segment": "C8",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-161": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-162": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-163": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-164": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-165": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-166": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-167": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-168": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-169": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-170": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-171": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-172": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-173": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-174": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-175": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-176": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-177": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-178": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-179": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-180": {
+      "segment": "C9",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-181": {
+      "segment": "C10",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-182": {
+      "segment": "C10",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-183": {
+      "segment": "C10",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-184": {
+      "segment": "C10",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-185": {
+      "segment": "C10",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-186": {
+      "segment": "C10",
+      "sentences": 15,
+      "status": "pending",
+      "retries": 0
+    },
+    "L-187": {
+      "segment": "C10",
+      "sentences": 7,
+      "status": "pending",
+      "retries": 0
+    }
+  }
+}
