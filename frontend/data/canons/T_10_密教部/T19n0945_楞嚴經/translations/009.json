@@ -7,7 +7,7 @@
    "sentence_id": "T19n0945_009_p0001_s001",
    "source_text": "大佛頂如來密因修證了義諸菩薩萬行首楞嚴經卷第九",
    "source_hash": "sha256:74f968672321",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -44,26 +44,67 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "憨山《楞嚴經通議》"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "這是《大佛頂如來密因修證了義諸菩薩萬行首楞嚴經》第九卷",
-      "colloquial_translation": "這是《楞嚴經》的第九卷，經名長長一串，說的是佛頂最勝的法門、如來成佛的秘密正因、一切菩薩的修行，核心就是「首楞嚴」大定。",
-      "dharma_analysis": "卷九的題名先把全卷的路標立好：上半判明色界諸天的來歷，下半辨認修定中冒出來的魔事。憨山《楞嚴經通議》在此處分出色界四禪十八天，提醒讀者這些天再清淨，也只是離欲伏惑的結果，還不是真修。讀這一卷，心要先放穩：看清高下次第，不羨慕天福，也不輕視修定者的迷路處，後面的陰魔辨析才讀得下去。",
+      "literal_translation": "《大佛頂首楞嚴經》第九卷，全名《大佛頂如來密因修證了義諸菩薩萬行首楞嚴經》。",
+      "colloquial_translation": "《大佛頂如來密因修證了義諸菩薩萬行首楞嚴經》卷九開始。",
+      "dharma_analysis": "大佛頂如來密因修證了義諸菩薩萬行首楞嚴經卷第九，是第九卷的卷首題。經名完整列出：大佛頂、如來密因、修證了義、諸菩薩萬行、首楞嚴，五層合成經名；卷第九標明所在的卷次。這一句是一卷開始的標記，本身沒有另說教義。",
       "terms": [
        {
-        "term": "首楞嚴",
-        "explanation": "一切事究竟堅固的定慧，能摧破魔障。與世間禪定只求安靜不同，它是佛所證、能了生死的究竟力量。"
+        "term": "大佛頂",
+        "explanation": "如來頂上無見頂相之德，此經以之為名。"
        },
        {
         "term": "如來密因",
-        "explanation": "成佛的秘密正因，即人人本具的妙覺明心。與向外求來的法門不同，它本來就在自心，只是迷時未顯。"
+        "explanation": "經名五層之一，密是深密、因是修證所依的因地。"
        },
        {
         "term": "修證了義",
-        "explanation": "依真修而證得究竟義理。與只懂道理不同，了義必須落在實修實證上，魔事不識，修證便成空話。"
+        "explanation": "經名五層之一，修證指依教修行證果，了義指究竟之義。"
+       },
+       {
+        "term": "諸菩薩萬行",
+        "explanation": "眾菩薩的種種修行。"
+       },
+       {
+        "term": "首楞嚴",
+        "explanation": "健行，一切事究竟堅固。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "《大佛頂首楞嚴經》第九卷，全名《大佛頂如來密因修證了義諸菩薩萬行首楞嚴經》。",
+      "colloquial_translation": "《大佛頂如來密因修證了義諸菩薩萬行首楞嚴經》卷九開始。",
+      "dharma_analysis": "大佛頂如來密因修證了義諸菩薩萬行首楞嚴經卷第九，是第九卷的卷首題。經名完整列出：大佛頂、如來密因、修證了義、諸菩薩萬行、首楞嚴，五層合成經名；卷第九標明所在的卷次。這一句是一卷開始的標記，本身沒有另說教義。",
+      "terms": [
+       {
+        "term": "大佛頂",
+        "explanation": "如來頂上無見頂相之德，此經以之為名。"
+       },
+       {
+        "term": "如來密因",
+        "explanation": "經名五層之一，密是深密、因是修證所依的因地。"
+       },
+       {
+        "term": "修證了義",
+        "explanation": "經名五層之一，修證指依教修行證果，了義指究竟之義。"
+       },
+       {
+        "term": "諸菩薩萬行",
+        "explanation": "眾菩薩的種種修行。"
+       },
+       {
+        "term": "首楞嚴",
+        "explanation": "健行，一切事究竟堅固。"
        }
       ]
      }
@@ -74,7 +115,7 @@
    "sentence_id": "T19n0945_009_p0002_s001",
    "source_text": "唐天竺沙門般剌蜜帝譯",
    "source_hash": "sha256:7802b8e8060f",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -107,22 +148,35 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "憨山《楞嚴經通議》"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "唐朝天竺沙門般剌蜜帝翻譯。",
-      "colloquial_translation": "這部經是唐朝時從天竺（印度）來的出家人般剌蜜帝翻譯的。",
-      "dharma_analysis": "譯者名號出現在卷首，是把經的來歷交代清楚：唐代天竺來的僧人般剌蜜帝譯出此經，文字自西土傳到中土。憨山《楞嚴經通議》此段議曰：此下色界四禪十八梵天，諸天不知真修無漏但修欣厭禪，未得真修，故不假禪那無有智慧。傳譯有據，讀者先知道來源可考，心便安定：下文辨天判魔的話，是佛親口所說的修證法門，不是無名之作。日常讀經先正其源，信心立住了，後面的辨析才聽得進去。",
+      "literal_translation": "唐代天竺沙門般剌蜜帝翻譯。",
+      "colloquial_translation": "唐朝，天竺的出家人般剌蜜帝所譯。",
+      "dharma_analysis": "唐天竺沙門般剌蜜帝譯，是譯者的署名：朝代為唐，籍貫為天竺，身分為沙門，姓名為般剌蜜帝，所做的事是翻譯。沙門是出家修道者。譯者署名使讀者知此經由唐時天竺沙門譯出漢文，卷九自此接續卷八的七趣之說。",
       "terms": [
        {
         "term": "沙門",
-        "explanation": "出家修道、勤息煩惱的人。與在家居士不同，沙門捨俗出家，專以斷惑證真為事。"
-       },
+        "explanation": "出家修道者。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "唐代天竺沙門般剌蜜帝翻譯。",
+      "colloquial_translation": "唐朝，天竺的出家人般剌蜜帝所譯。",
+      "dharma_analysis": "唐天竺沙門般剌蜜帝譯，是譯者的署名：朝代為唐，籍貫為天竺，身分為沙門，姓名為般剌蜜帝，所做的事是翻譯。沙門是出家修道者。譯者署名使讀者知此經由唐時天竺沙門譯出漢文，卷九自此接續卷八的七趣之說。",
+      "terms": [
        {
-        "term": "般剌蜜帝",
-        "explanation": "唐代來華譯經的天竺僧人，本經譯者。題名標出譯者，是讓讀者知道經文來源可考，不是無名之作。"
+        "term": "沙門",
+        "explanation": "出家修道者。"
        }
       ]
      }
@@ -133,7 +187,7 @@
    "sentence_id": "T19n0945_009_p0003_s001",
    "source_text": "「阿難！",
    "source_hash": "sha256:38216f041121",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -166,18 +220,35 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "憨山《楞嚴經通議》"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
       "literal_translation": "「阿難啊！",
-      "colloquial_translation": "佛陀呼喚阿難，開始說色界諸天的事。",
-      "dharma_analysis": "佛開口先喚阿難，話題隨即落到修心的人身上。憨山《楞嚴經通議》此段議曰：此下色界四禪十八梵天，梵者淨也，諸天不知真修無漏但修欣厭禪，厭下苦粗障欣上淨妙離，未得真修，故不假禪那無有智慧。喚聲把聽者的心從卷八七趣收回來，準備聽一段清淨不等於解脫的辨析：先分清伏惑與斷惑，後面看十八天才不會只看見高貴。修行人聽法先收心，喚名一聲，正是收心之處。",
+      "colloquial_translation": "「阿難，聽！",
+      "dharma_analysis": "新一卷開頭，佛另起一段，呼侍者阿難；呼的仍是阿難。新卷開頭呼阿難，是把聽者的注意由欲界轉到色界：此下說四禪十八天，皆以離欲的深淺分次第。",
       "terms": [
        {
-        "term": "色界",
-        "explanation": "欲界之上、無色界之下的一層生存境界，眾生有清淨色身而無欲染。與欲界不同，此界已離男女之欲，但仍有形體之累。"
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "「阿難啊！",
+      "colloquial_translation": "「阿難，聽！",
+      "dharma_analysis": "新一卷開頭，佛另起一段，呼侍者阿難；呼的仍是阿難。新卷開頭呼阿難，是把聽者的注意由欲界轉到色界：此下說四禪十八天，皆以離欲的深淺分次第。",
+      "terms": [
+       {
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
        }
       ]
      }
@@ -188,7 +259,7 @@
    "sentence_id": "T19n0945_009_p0003_s002",
    "source_text": "世間一切所修心人，不假禪那，無有智慧。",
    "source_hash": "sha256:7e12925c3307",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -222,22 +293,104 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》",
-      "交光《楞嚴經正脈疏》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "世間一切修心的人，不假借禪那，沒有智慧。",
-      "colloquial_translation": "世上所有修心的人，如果不靠禪定的功夫，就不會有真正的智慧。",
-      "dharma_analysis": "這句先給梵天人定性：他們修心，卻沒有藉真正的禪那生起智慧。憨山《楞嚴經通議》說這批人修的是欣厭禪——厭下地苦、粗、障，欣上地淨、妙、離——用厭欣伏住煩惱，並未真修無漏。交光《楞嚴經正脈疏》也提醒，經文先說「世間」，正是要人別把世間修心誤作入聖。落到實修上很直白：能讓心安靜，不等於心已明了。前因在厭下苦粗障欣上淨妙離，境上應念身為梵侶；行人把離欲守身認作已證解脫，伏欲界惑而未斷，壽盡還墮，截住此念是關鍵。",
+      "literal_translation": "世間一切修心的人，不借助禪那，沒有智慧。",
+      "colloquial_translation": "世間所有修心的人，沒憑藉禪那，也沒有智慧。",
+      "dharma_analysis": "世間一切所修心人，不假禪那，無有智慧，是說此類修心者缺禪那與智慧。憨山說這些天不知真修無漏，但修欣厭禪，名欣厭定；交光說首言世間顯非出世；靜即是定，深於六欲；慮即是慧，揀於四空。交光說不假禪那、無正智慧，顯彼惟有漏靜慮伏欲六行，非無漏真三摩地妙圓通。依此義，不假禪那、無智慧，指未達無漏真修，只停在欣厭或有漏層面。",
       "terms": [
        {
-        "term": "禪那",
-        "explanation": "靜靜思慮、深入觀照的定慧修法。與只求心安靜不同，禪那要進一步照見法義，止與觀相資才生智慧。"
+        "term": "世間",
+        "explanation": "非出世的世間。"
        },
        {
-        "term": "欣厭禪",
-        "explanation": "厭下地苦粗障、欣上地淨妙離的世間禪。與真修無漏不同，它只是用厭欣壓住煩惱，煩惱根子還在。"
+        "term": "所修心人",
+        "explanation": "世間一切修習心性的人，尚未達無漏真修者。"
+       },
+       {
+        "term": "不假禪那",
+        "explanation": "不依真禪那正定，只靠有漏靜慮伏欲而修。"
+       },
+       {
+        "term": "禪那",
+        "explanation": "禪定，靜慮。"
+       },
+       {
+        "term": "無有智慧",
+        "explanation": "缺乏無漏正智慧，只停在欣厭有漏的層面。"
+       },
+       {
+        "term": "欣厭定",
+        "explanation": "欣求上界、厭棄下界而成的有漏定，非真三昧。"
+       },
+       {
+        "term": "無漏",
+        "explanation": "不再流入煩惱的清淨。"
+       },
+       {
+        "term": "靜慮",
+        "explanation": "靜為定，慮為慧。"
+       },
+       {
+        "term": "三摩地",
+        "explanation": "正定。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "世間一切修心的人，不借助禪那，沒有智慧。",
+      "colloquial_translation": "世間所有修心的人，沒憑藉禪那，也沒有智慧。",
+      "dharma_analysis": "世間一切所修心人，不假禪那，無有智慧，是說此類修心者缺禪那與智慧。憨山說這些天不知真修無漏，但修欣厭禪，名欣厭定；交光說首言世間顯非出世；靜即是定，深於六欲；慮即是慧，揀於四空。交光說不假禪那、無正智慧，顯彼惟有漏靜慮伏欲六行，非無漏真三摩地妙圓通。依此義，不假禪那、無智慧，指未達無漏真修，只停在欣厭或有漏層面。",
+      "terms": [
+       {
+        "term": "世間",
+        "explanation": "非出世的世間。"
+       },
+       {
+        "term": "所修心人",
+        "explanation": "世間一切修習心性的人，尚未達無漏真修者。"
+       },
+       {
+        "term": "不假禪那",
+        "explanation": "不依真禪那正定，只靠有漏靜慮伏欲而修。"
+       },
+       {
+        "term": "禪那",
+        "explanation": "禪定，靜慮。"
+       },
+       {
+        "term": "無有智慧",
+        "explanation": "缺乏無漏正智慧，只停在欣厭有漏的層面。"
+       },
+       {
+        "term": "欣厭定",
+        "explanation": "欣求上界、厭棄下界而成的有漏定，非真三昧。"
+       },
+       {
+        "term": "無漏",
+        "explanation": "不再流入煩惱的清淨。"
+       },
+       {
+        "term": "靜慮",
+        "explanation": "靜為定，慮為慧。"
+       },
+       {
+        "term": "三摩地",
+        "explanation": "正定。"
        }
       ]
      }
@@ -248,7 +401,7 @@
    "sentence_id": "T19n0945_009_p0003_s003",
    "source_text": "但能執身不行婬慾，若行、若坐想念俱無，愛染不生無留欲界；",
    "source_hash": "sha256:58a8d8ae706c",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -282,26 +435,86 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》",
-      "交光《楞嚴經正脈疏》"
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "但能執持身心不行婬慾，無論行走、坐下，想念都沒有，愛染不生，不再留戀欲界；",
-      "colloquial_translation": "他們只是能管住自己不犯婬慾，不管走路還是坐著，心裡都不起雜念，愛染的心不生起，也就不再留戀欲界了；",
-      "dharma_analysis": "梵眾天的因，只在「守身」二字：身體不犯婬欲，行住坐臥想念不起，愛染不生，欲界便留不住他。憨山《楞嚴經通議》指出，這是婬心不動、已伏欲界惑的相貌，還談不上定慧成就。交光《楞嚴經正脈疏》看重先說執身：強忘其情的人身仍會犯，先把身守住，梵行才立得起來。對修行人說，這是照破「心裡沒想就好」——身行不謹，心念終會被拖回去。把次第連起來：執身不行婬欲想念俱無愛染不生，欣厭定伏惑未斷化為初入梵世如梵民；若把離欲守身認作已證解脫。",
+      "literal_translation": "只能執持身體不行婬欲，無論行走或坐著，想念都沒有，愛染不生，無所停留在欲界；",
+      "colloquial_translation": "只能守住身體不行淫，走著坐著念頭都沒有，愛染不起，不留在欲界；",
+      "dharma_analysis": "但能執身不行婬慾，若行若坐想念俱無，愛染不生無留欲界，是說執身遠婬，念與愛染皆不起，所以不留欲界。交光說先言執身者，表異六欲，縱強忘情不免身犯，此身全遠梵行方成；若行以下表非不攝心，身心俱潔，故下無卜居而上界同侶。依此義，執身為外，想念俱無為內，內外都淨才能離開欲界。",
       "terms": [
        {
-        "term": "婬慾",
-        "explanation": "男女愛欲之念與行。與一般貪愛不同，婬欲牽纏最深，本經以斷婬為出欲界的第一步。"
+        "term": "執身",
+        "explanation": "守住身體。"
        },
        {
-        "term": "愛染",
-        "explanation": "心被愛著沾染、黏住不放。與清淨的慈悲不同，愛染是攀緣佔有，生起便把人留在欲界。"
+        "term": "不行婬慾",
+        "explanation": "持守身軀完全遠離婬事，身犯的可能也斷絕。"
        },
        {
-        "term": "梵侶",
-        "explanation": "清淨修行者的同伴。梵是清淨之意；與欲界眷屬不同，梵侶是離欲修定者彼此為伴。"
+        "term": "若行若坐",
+        "explanation": "無論行走或坐著。"
+       },
+       {
+        "term": "想念俱無",
+        "explanation": "想與念都沒有。"
+       },
+       {
+        "term": "愛染不生",
+        "explanation": "愛欲染著的心念不起，行住坐臥想念俱無。"
+       },
+       {
+        "term": "無留欲界",
+        "explanation": "不再停留於欲界之中，身心俱潔而生上界。"
+       },
+       {
+        "term": "梵行",
+        "explanation": "清淨之行。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "只能執持身體不行婬欲，無論行走或坐著，想念都沒有，愛染不生，無所停留在欲界；",
+      "colloquial_translation": "只能守住身體不行淫，走著坐著念頭都沒有，愛染不起，不留在欲界；",
+      "dharma_analysis": "但能執身不行婬慾，若行若坐想念俱無，愛染不生無留欲界，是說執身遠婬，念與愛染皆不起，所以不留欲界。交光說先言執身者，表異六欲，縱強忘情不免身犯，此身全遠梵行方成；若行以下表非不攝心，身心俱潔，故下無卜居而上界同侶。依此義，執身為外，想念俱無為內，內外都淨才能離開欲界。",
+      "terms": [
+       {
+        "term": "執身",
+        "explanation": "守住身體。"
+       },
+       {
+        "term": "不行婬慾",
+        "explanation": "持守身軀完全遠離婬事，身犯的可能也斷絕。"
+       },
+       {
+        "term": "若行若坐",
+        "explanation": "無論行走或坐著。"
+       },
+       {
+        "term": "想念俱無",
+        "explanation": "想與念都沒有。"
+       },
+       {
+        "term": "愛染不生",
+        "explanation": "愛欲染著的心念不起，行住坐臥想念俱無。"
+       },
+       {
+        "term": "無留欲界",
+        "explanation": "不再停留於欲界之中，身心俱潔而生上界。"
+       },
+       {
+        "term": "梵行",
+        "explanation": "清淨之行。"
        }
       ]
      }
@@ -312,7 +525,7 @@
    "sentence_id": "T19n0945_009_p0003_s004",
    "source_text": "是人應念身為梵侶，如是一類名梵眾天。",
    "source_hash": "sha256:eff9add8cfc6",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -346,17 +559,80 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "這個人應念之間身為梵天眷屬，如此一類名為梵眾天。",
-      "colloquial_translation": "這樣的人，一念之間就成了梵天的眷屬，這一類就叫做梵眾天。",
-      "dharma_analysis": "應念身為梵侶，是說這類人一念之間便與清淨修行者同類，名為梵眾天。憨山《楞嚴經通議》稱他們是梵民——初入梵世的庶民，戒德初成，定慧未彰。這一格這一層要拆穿的，是「離欲即是到家」：離欲只是進門，門內還有深淺。修行人要守住的，是認清自己的位次：身已守住，還要往心清淨、慧明了處走，不可停在初離欲的安慰裡。前因在不知真修無漏但修欣厭禪，境上應念身為梵侶；行人把離欲守身認作已證解脫，伏欲界惑而未斷，壽盡還墮，截住此念是關鍵。",
+      "literal_translation": "這種人應念身為梵天的伴侶，這樣的一類名叫梵眾天。",
+      "colloquial_translation": "這樣的人隨念成了梵天的同伴，這一類叫梵眾天。",
+      "dharma_analysis": "是人應念身為梵侶，如是一類名梵眾天，是初禪最初一天。憨山說身為梵侶，名梵眾天，此梵民也。交光說眾即梵世之庶民，身心俱潔，故下無卜居，而上界同侶。依此義，梵眾取的是梵世庶民之意，所以經言身為梵侶，而不是梵王。",
       "terms": [
        {
+        "term": "應念",
+        "explanation": "隨念而應。"
+       },
+       {
+        "term": "身為梵侶",
+        "explanation": "身成為梵天的同伴。"
+       },
+       {
         "term": "梵眾天",
-        "explanation": "初禪三天之一，離欲守身者所生之天。與梵輔、大梵不同，此天只顯戒德初成，如梵世庶民。"
+        "explanation": "初禪天，梵世庶民。"
+       },
+       {
+        "term": "梵民",
+        "explanation": "梵世的普通庶民，身為梵侶而非梵王之位。"
+       },
+       {
+        "term": "梵世",
+        "explanation": "清淨梵行者所居的世界，初禪天人即其民眾。"
+       },
+       {
+        "term": "庶民",
+        "explanation": "眾民。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "這種人應念身為梵天的伴侶，這樣的一類名叫梵眾天。",
+      "colloquial_translation": "這樣的人隨念成了梵天的同伴，這一類叫梵眾天。",
+      "dharma_analysis": "是人應念身為梵侶，如是一類名梵眾天，是初禪最初一天。憨山說身為梵侶，名梵眾天，此梵民也。交光說眾即梵世之庶民，身心俱潔，故下無卜居，而上界同侶。依此義，梵眾取的是梵世庶民之意，所以經言身為梵侶，而不是梵王。",
+      "terms": [
+       {
+        "term": "應念",
+        "explanation": "隨念而應。"
+       },
+       {
+        "term": "身為梵侶",
+        "explanation": "身成為梵天的同伴。"
+       },
+       {
+        "term": "梵眾天",
+        "explanation": "初禪天，梵世庶民。"
+       },
+       {
+        "term": "梵民",
+        "explanation": "梵世的普通庶民，身為梵侶而非梵王之位。"
+       },
+       {
+        "term": "梵世",
+        "explanation": "清淨梵行者所居的世界，初禪天人即其民眾。"
+       },
+       {
+        "term": "庶民",
+        "explanation": "眾民。"
        }
       ]
      }
@@ -367,7 +643,7 @@
    "sentence_id": "T19n0945_009_p0003_s005",
    "source_text": "欲習既除，離欲心現，於諸律儀愛樂隨順，是人應時能行梵德，如是一類名梵輔天。",
    "source_hash": "sha256:99b9834c5b89",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -401,26 +677,112 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》",
-      "交光《楞嚴經正脈疏》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "欲的習氣既已除去，離欲的心顯現，對於諸種律儀愛樂隨順，這個人應時能行梵德，如此一類名為梵輔天。",
-      "colloquial_translation": "慾望的習氣除掉了，離欲的清淨心現出來，對戒律心生愛樂、隨順奉行，這樣的人就能行梵天之德，這一類叫做梵輔天。",
-      "dharma_analysis": "梵輔天比前一格深一層：欲的習氣已除，離欲的心現前，對種種律儀生起愛樂、隨順而行，能行梵德。憨山《楞嚴經通議》說這是定與戒相共——戒不待勉強，防護不失，能輔助梵主，如梵臣。交光《楞嚴經正脈疏》以病初愈與康強光澤作比：前天是初愈，此天已顯發著明。落到實修上，要守的是：戒守到成為愛樂，行持才不靠硬撐，定力也才站得穩。落到日常，愛樂律儀，尚有尋伺，境便只是境。",
+      "literal_translation": "欲習既已除去，離欲的心顯現，對於諸律儀愛樂隨順，這人應時能行梵德，這樣的一類名叫梵輔天。",
+      "colloquial_translation": "欲的習氣已經除了，離欲心現出來，對各種戒律愛好隨順，這人當下能行梵德，這一類叫梵輔天。",
+      "dharma_analysis": "欲習既除，離欲心現，於諸律儀愛樂隨順，是人應時能行梵德，如是一類名梵輔天，是初禪第二天。憨山說初禪定心顯現故云離欲心現，於定共戒愛樂隨順，淨戒成就，能輔梵主，名梵輔天，此梵臣；此上二天修禪尚有尋伺。交光說此離欲清淨心相顯發著明，愛樂則悅豫，隨順則輕安，即與定共之相。依此義，兩家都以戒與定相應說顯現。",
       "terms": [
        {
-        "term": "欲習",
-        "explanation": "欲望的習氣、餘勢。與現行的欲念不同，習氣是欲念雖停、慣性未除，遇緣還會再起。"
+        "term": "欲習既除",
+        "explanation": "欲的習氣已經除去。"
+       },
+       {
+        "term": "離欲心現",
+        "explanation": "欲習除盡後，離欲的清淨定心顯發著明現前。"
        },
        {
         "term": "律儀",
-        "explanation": "防非止惡的戒行威儀。與外在規矩不同，律儀是身口意受持清淨、自然不犯的持守。"
+        "explanation": "與定相應的戒律威儀，持守者愛樂隨順不違。"
+       },
+       {
+        "term": "愛樂隨順",
+        "explanation": "心生悅豫而輕安隨順戒律，與定相應的狀態。"
        },
        {
         "term": "梵德",
-        "explanation": "清淨修行者的德行。與只守身不同，梵德還包括弘揚德化、以清淨行止感化他人。"
+        "explanation": "清淨梵行的德行成就，能輔助梵主治理梵眾。"
+       },
+       {
+        "term": "梵輔天",
+        "explanation": "初禪第二天。"
+       },
+       {
+        "term": "初禪",
+        "explanation": "色界第一禪。"
+       },
+       {
+        "term": "定共戒",
+        "explanation": "與定相應的戒。"
+       },
+       {
+        "term": "尋伺",
+        "explanation": "粗細的尋求與觀察。"
+       },
+       {
+        "term": "梵臣",
+        "explanation": "輔佐梵王的臣屬之位，梵輔天人所居身分。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "欲習既已除去，離欲的心顯現，對於諸律儀愛樂隨順，這人應時能行梵德，這樣的一類名叫梵輔天。",
+      "colloquial_translation": "欲的習氣已經除了，離欲心現出來，對各種戒律愛好隨順，這人當下能行梵德，這一類叫梵輔天。",
+      "dharma_analysis": "欲習既除，離欲心現，於諸律儀愛樂隨順，是人應時能行梵德，如是一類名梵輔天，是初禪第二天。憨山說初禪定心顯現故云離欲心現，於定共戒愛樂隨順，淨戒成就，能輔梵主，名梵輔天，此梵臣；此上二天修禪尚有尋伺。交光說此離欲清淨心相顯發著明，愛樂則悅豫，隨順則輕安，即與定共之相。依此義，兩家都以戒與定相應說顯現。",
+      "terms": [
+       {
+        "term": "欲習既除",
+        "explanation": "欲的習氣已經除去。"
+       },
+       {
+        "term": "離欲心現",
+        "explanation": "欲習除盡後，離欲的清淨定心顯發著明現前。"
+       },
+       {
+        "term": "律儀",
+        "explanation": "與定相應的戒律威儀，持守者愛樂隨順不違。"
+       },
+       {
+        "term": "愛樂隨順",
+        "explanation": "心生悅豫而輕安隨順戒律，與定相應的狀態。"
+       },
+       {
+        "term": "梵德",
+        "explanation": "清淨梵行的德行成就，能輔助梵主治理梵眾。"
+       },
+       {
+        "term": "梵輔天",
+        "explanation": "初禪第二天。"
+       },
+       {
+        "term": "初禪",
+        "explanation": "色界第一禪。"
+       },
+       {
+        "term": "定共戒",
+        "explanation": "與定相應的戒。"
+       },
+       {
+        "term": "尋伺",
+        "explanation": "粗細的尋求與觀察。"
+       },
+       {
+        "term": "梵臣",
+        "explanation": "輔佐梵王的臣屬之位，梵輔天人所居身分。"
        }
       ]
      }
@@ -431,7 +793,7 @@
    "sentence_id": "T19n0945_009_p0003_s006",
    "source_text": "身心妙圓，威儀不缺，清淨禁戒加以明悟，是人應時能統梵眾為大梵王，如是一類名大梵天。",
    "source_hash": "sha256:15fa6037b7cf",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -465,26 +827,120 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》",
-      "交光《楞嚴經正脈疏》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "身心微妙圓滿，威儀不缺，清淨禁戒再加上明悟，這個人應時能統攝梵眾、為大梵王，如此一類名為大梵天。",
-      "colloquial_translation": "身心微妙圓滿，威儀一點不缺，清淨的戒行再加上明白的悟解，這樣的人就能統率梵天大眾、做大梵王，這一類叫做大梵天。",
-      "dharma_analysis": "大梵天是初禪的頂格：身心微妙圓滿，威儀不缺，清淨禁戒之外又加明悟，能統攝梵眾為大梵王。憨山《楞嚴經通議》說這是戒與慧俱——定能發慧，慧解超勝，故能統眾；並引《俱舍》提醒，外道不知此天壽盡還墮，誤執為常、為世間主。交光《楞嚴經正脈疏》也指出，此天身心雙攝，如君道長人。照破的正是「位高即是真」：能統眾、被尊為主，仍在生滅之中，修行人不可把聲望地位當作證量。",
+      "literal_translation": "身心妙圓，威儀不缺，清淨禁戒再加上明悟，這種人應時能統領梵眾，成為大梵王，這樣的一類名叫大梵天。",
+      "colloquial_translation": "身心都妙又圓，威儀沒有缺，清淨戒再加上明白覺悟，這人當下能統領梵眾做大梵王，這一類叫大梵天。",
+      "dharma_analysis": "身心妙圓，威儀不缺，清淨禁戒加以明悟，是人應時能統梵眾為大梵王，如是一類名大梵天，是初禪第三天。憨山說禪觀轉勝，受生微妙，故云妙圓；定能發慧，故云加以明悟，慧解超勝故能統眾為梵王。交光說此天乃顯戒與慧俱，初天執身、次天心現，此天雙攝故言妙圓；前天之德能輔王化，臣道也，此天之德能統梵眾，君道也。依此義，兩家說妙圓的緣由不同，一說禪觀轉勝，一說身心雙攝，並陳。",
       "terms": [
        {
-        "term": "大梵天",
-        "explanation": "初禪三天之首，戒慧俱勝、能統梵眾之天。與梵眾、梵輔不同，此天如梵世之王，威德最勝。"
+        "term": "身心妙圓",
+        "explanation": "身與心雙雙攝受圓滿，禪觀轉勝而受生微妙。"
        },
        {
-        "term": "威儀",
-        "explanation": "行住坐臥的端正行止。與裝出來的莊嚴不同，威儀是戒德成就後身心自然流露的端正。"
+        "term": "威儀不缺",
+        "explanation": "舉止威儀完整無缺，戒行表現在外而無虧損。"
+       },
+       {
+        "term": "清淨禁戒",
+        "explanation": "清淨持守的禁戒，與明悟之慧並具相應。"
        },
        {
         "term": "明悟",
-        "explanation": "清楚明白的領悟。與定中安靜不同，明悟是定中生起的智慧，能照見事理。"
+        "explanation": "由定發起的慧解明了通達，超勝前天而能統眾。"
+       },
+       {
+        "term": "統梵眾",
+        "explanation": "以君道統攝治理梵眾天人，居大梵王之位。"
+       },
+       {
+        "term": "大梵王",
+        "explanation": "初禪第三天的統治者，慧解超勝而統領梵眾。"
+       },
+       {
+        "term": "大梵天",
+        "explanation": "初禪第三天。"
+       },
+       {
+        "term": "初禪",
+        "explanation": "色界第一禪。"
+       },
+       {
+        "term": "戒與慧俱",
+        "explanation": "禁戒與明悟之慧同時具備，身心雙攝的狀態。"
+       },
+       {
+        "term": "臣道",
+        "explanation": "輔佐之道。"
+       },
+       {
+        "term": "君道",
+        "explanation": "統領之道。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "身心妙圓，威儀不缺，清淨禁戒再加上明悟，這種人應時能統領梵眾，成為大梵王，這樣的一類名叫大梵天。",
+      "colloquial_translation": "身心都妙又圓，威儀沒有缺，清淨戒再加上明白覺悟，這人當下能統領梵眾做大梵王，這一類叫大梵天。",
+      "dharma_analysis": "身心妙圓，威儀不缺，清淨禁戒加以明悟，是人應時能統梵眾為大梵王，如是一類名大梵天，是初禪第三天。憨山說禪觀轉勝，受生微妙，故云妙圓；定能發慧，故云加以明悟，慧解超勝故能統眾為梵王。交光說此天乃顯戒與慧俱，初天執身、次天心現，此天雙攝故言妙圓；前天之德能輔王化，臣道也，此天之德能統梵眾，君道也。依此義，兩家說妙圓的緣由不同，一說禪觀轉勝，一說身心雙攝，並陳。",
+      "terms": [
+       {
+        "term": "身心妙圓",
+        "explanation": "身與心雙雙攝受圓滿，禪觀轉勝而受生微妙。"
+       },
+       {
+        "term": "威儀不缺",
+        "explanation": "舉止威儀完整無缺，戒行表現在外而無虧損。"
+       },
+       {
+        "term": "清淨禁戒",
+        "explanation": "清淨持守的禁戒，與明悟之慧並具相應。"
+       },
+       {
+        "term": "明悟",
+        "explanation": "由定發起的慧解明了通達，超勝前天而能統眾。"
+       },
+       {
+        "term": "統梵眾",
+        "explanation": "以君道統攝治理梵眾天人，居大梵王之位。"
+       },
+       {
+        "term": "大梵王",
+        "explanation": "初禪第三天的統治者，慧解超勝而統領梵眾。"
+       },
+       {
+        "term": "大梵天",
+        "explanation": "初禪第三天。"
+       },
+       {
+        "term": "初禪",
+        "explanation": "色界第一禪。"
+       },
+       {
+        "term": "戒與慧俱",
+        "explanation": "禁戒與明悟之慧同時具備，身心雙攝的狀態。"
+       },
+       {
+        "term": "臣道",
+        "explanation": "輔佐之道。"
+       },
+       {
+        "term": "君道",
+        "explanation": "統領之道。"
        }
       ]
      }
@@ -495,7 +951,7 @@
    "sentence_id": "T19n0945_009_p0003_s007",
    "source_text": "阿難！",
    "source_hash": "sha256:f4aab294e48a",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -528,18 +984,35 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "憨山《楞嚴經通議》"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
       "literal_translation": "阿難啊！",
-      "colloquial_translation": "阿難啊！",
-      "dharma_analysis": "落到自己身上看：「阿難！」時，此一誤認最易發生；壓得住與斷得掉是兩回事，境便只是境。憨山《楞嚴經通議》此段議曰，此經專依斷婬而為次第，未得真修，所以經文稱不假禪那無有智慧，但能執身不行婬欲而已。「阿難！」的關鍵不在境相多殊勝，而在行人如何接它。喚名之後，佛要把初禪的底細說破：以欣厭伏惑離欲界八苦離欲散粗動，如何現出離生喜樂地具覺觀喜樂一心五支，行人何以把諸漏不動認作諸漏已盡，都在下文。",
+      "colloquial_translation": "阿難，聽！",
+      "dharma_analysis": "初禪三天說完再喚阿難，所呼仍是侍者阿難。呼名把三天的列名收束起來，轉到初禪的總判：此三勝流，苦惱不能逼。呼名標出列名已畢、總判將起的轉折，聽者仍是阿難。",
       "terms": [
        {
-        "term": "勝流",
-        "explanation": "勝過下地、向上流類的人。與聖者不同，勝流只是勝過欲界諸趣，仍是有漏凡夫。"
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "阿難啊！",
+      "colloquial_translation": "阿難，聽！",
+      "dharma_analysis": "初禪三天說完再喚阿難，所呼仍是侍者阿難。呼名把三天的列名收束起來，轉到初禪的總判：此三勝流，苦惱不能逼。呼名標出列名已畢、總判將起的轉折，聽者仍是阿難。",
+      "terms": [
+       {
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
        }
       ]
      }
@@ -550,7 +1023,7 @@
    "sentence_id": "T19n0945_009_p0003_s008",
    "source_text": "此三勝流，一切苦惱所不能逼。",
    "source_hash": "sha256:fe5dad0601ea",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -584,22 +1057,78 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》",
-      "交光《楞嚴經正脈疏》"
+      "hanshan_tongyi"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
       "literal_translation": "這三種勝流，一切苦惱都不能逼迫。",
-      "colloquial_translation": "這三類天人，一切苦惱都逼迫不了他們。",
-      "dharma_analysis": "「苦惱所不能逼」說的是初禪的受用：已離欲界八苦，苦境逼迫不到身心。憨山《楞嚴經通議》解釋，離了欲界雜惡，心得輕安，這是初禪的行相。交光《楞嚴經正脈疏》引溫陵之語，苦不逼是離八苦，漏不動是離散動欲心。這句照破「不受苦就是解脫」：苦逼不到，只是伏惑的果報，惑根未斷，福盡仍要回頭。實修的著力處，在珍惜安穩而不住著安穩。行人自照：打坐得離欲喜樂，欣厭定伏惑未斷是否作主？漏不動不等於漏已盡。",
+      "colloquial_translation": "這三種勝流，所有苦惱都逼不到他們。",
+      "dharma_analysis": "此三勝流，一切苦惱所不能逼，是說梵眾、梵輔、大梵三天，一切苦惱不能逼。憨山說這是結德立初禪名；又說初禪論名離生喜樂地，有覺、觀、喜、樂、一心五支。依此義，苦惱不能逼是初禪三天的共同之德，也是初禪得名的依據。",
       "terms": [
        {
-        "term": "苦惱",
-        "explanation": "逼迫身心的苦受與煩惱。與一般的辛苦不同，苦惱指欲界八苦等逼身惱心的果報。"
+        "term": "三勝流",
+        "explanation": "梵眾、梵輔、大梵三天。"
        },
        {
-        "term": "八苦",
-        "explanation": "生老病死等八種苦。與一時的痛楚不同，八苦是欲界眾生普遍受逼的根本苦相。"
+        "term": "一切苦惱",
+        "explanation": "種種苦與惱的逼迫，初禪三天皆不受其侵擾。"
+       },
+       {
+        "term": "不能逼",
+        "explanation": "苦惱無法逼迫侵擾，是初禪三天共同的德相。"
+       },
+       {
+        "term": "初禪",
+        "explanation": "色界第一禪。"
+       },
+       {
+        "term": "離生喜樂地",
+        "explanation": "初禪之名，離欲界而生喜樂。"
+       },
+       {
+        "term": "五支",
+        "explanation": "覺、觀、喜、樂、一心。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "這三種勝流，一切苦惱都不能逼迫。",
+      "colloquial_translation": "這三種勝流，所有苦惱都逼不到他們。",
+      "dharma_analysis": "此三勝流，一切苦惱所不能逼，是說梵眾、梵輔、大梵三天，一切苦惱不能逼。憨山說這是結德立初禪名；又說初禪論名離生喜樂地，有覺、觀、喜、樂、一心五支。依此義，苦惱不能逼是初禪三天的共同之德，也是初禪得名的依據。",
+      "terms": [
+       {
+        "term": "三勝流",
+        "explanation": "梵眾、梵輔、大梵三天。"
+       },
+       {
+        "term": "一切苦惱",
+        "explanation": "種種苦與惱的逼迫，初禪三天皆不受其侵擾。"
+       },
+       {
+        "term": "不能逼",
+        "explanation": "苦惱無法逼迫侵擾，是初禪三天共同的德相。"
+       },
+       {
+        "term": "初禪",
+        "explanation": "色界第一禪。"
+       },
+       {
+        "term": "離生喜樂地",
+        "explanation": "初禪之名，離欲界而生喜樂。"
+       },
+       {
+        "term": "五支",
+        "explanation": "覺、觀、喜、樂、一心。"
        }
       ]
      }
@@ -610,7 +1139,7 @@
    "sentence_id": "T19n0945_009_p0003_s009",
    "source_text": "雖非正修真三摩地，清淨心中諸漏不動，名為初禪。",
    "source_hash": "sha256:9aaf74f3cd7b",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -644,26 +1173,120 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》",
-      "交光《楞嚴經正脈疏》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "雖然不是正修的真三摩地，清淨心中諸漏不動，名為初禪。",
-      "colloquial_translation": "雖然這不是正修的真三摩地，但在清淨心中種種煩惱漏都不動搖，這就叫做初禪。",
-      "dharma_analysis": "初禪定名落在「雖非」二字：不是正修的真三摩地，只是清淨心中諸漏不動。憨山《楞嚴經通議》說，以欣厭伏惑，故非真三昧；初禪名離生喜樂地，有覺、觀、喜、樂、一心五支。交光《楞嚴經正脈疏》引孤山分禪為四類，指出此是有漏禪，與首楞嚴王的究竟定不同。這句最要緊的啟發是：漏「不動」不等於漏「已盡」，壓得住與斷得掉是兩回事，修行人須在此分清。落到日常，便以為煩惱已斷盡，漏不動不等於漏已盡，境便只是境。",
+      "literal_translation": "雖然不是正修真三摩地，清淨心中諸漏不動，名叫初禪。",
+      "colloquial_translation": "雖然不是正確修成的真三摩地，清淨心裡各種漏不動，叫作初禪。",
+      "dharma_analysis": "雖非正修真三摩地，清淨心中諸漏不動，名為初禪，是以初禪為有漏欣厭之定。憨山說以欣厭伏惑，故云非真三昧。交光引孤山說禪有四類：有漏禪即今四禪，無漏禪謂九想、八背捨，非有漏非無漏禪即首楞嚴王中道理定；今云雖非正修真三摩地，此以第一簡非第四。依此義，兩家說非真的緣由不同：一說欣厭伏惑，一說簡別四類之第一，並陳。",
       "terms": [
        {
-        "term": "三摩地",
-        "explanation": "心專注一境、不散亂的定。與世間禪定不同，真三摩地與智慧相應，能斷惑證真。"
+        "term": "正修",
+        "explanation": "依無漏真三摩地而修，初禪欣厭定並非此修。"
        },
        {
-        "term": "諸漏",
-        "explanation": "種種煩惱如漏水般不斷流出造業。與一念煩惱不同，漏指煩惱相續流注、牽人入生死的勢力。"
+        "term": "真三摩地",
+        "explanation": "真實的正定。"
+       },
+       {
+        "term": "清淨心",
+        "explanation": "諸漏不動的清淨心境，仍屬有漏欣厭之定。"
+       },
+       {
+        "term": "諸漏不動",
+        "explanation": "各種煩惱漏暫不起動，尚未被伏住斷除。"
        },
        {
         "term": "初禪",
-        "explanation": "色界四禪之第一重，離生喜樂地。與二禪不同，初禪尚有覺觀分別，離欲界苦而生喜樂。"
+        "explanation": "色界第一禪。"
+       },
+       {
+        "term": "欣厭",
+        "explanation": "欣求上界、厭棄下界的心行，用以伏住惑業。"
+       },
+       {
+        "term": "有漏禪",
+        "explanation": "仍帶煩惱漏的禪定，世間四禪即屬此類。"
+       },
+       {
+        "term": "無漏禪",
+        "explanation": "無漏的禪，如九想八背。"
+       },
+       {
+        "term": "首楞嚴王",
+        "explanation": "首楞嚴大定的尊稱，屬非有漏非無漏的中道定。"
+       },
+       {
+        "term": "中道",
+        "explanation": "不落有漏無漏兩邊之理。"
+       },
+       {
+        "term": "伏惑",
+        "explanation": "伏住欲界之惑。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "雖然不是正修真三摩地，清淨心中諸漏不動，名叫初禪。",
+      "colloquial_translation": "雖然不是正確修成的真三摩地，清淨心裡各種漏不動，叫作初禪。",
+      "dharma_analysis": "雖非正修真三摩地，清淨心中諸漏不動，名為初禪，是以初禪為有漏欣厭之定。憨山說以欣厭伏惑，故云非真三昧。交光引孤山說禪有四類：有漏禪即今四禪，無漏禪謂九想、八背捨，非有漏非無漏禪即首楞嚴王中道理定；今云雖非正修真三摩地，此以第一簡非第四。依此義，兩家說非真的緣由不同：一說欣厭伏惑，一說簡別四類之第一，並陳。",
+      "terms": [
+       {
+        "term": "正修",
+        "explanation": "依無漏真三摩地而修，初禪欣厭定並非此修。"
+       },
+       {
+        "term": "真三摩地",
+        "explanation": "真實的正定。"
+       },
+       {
+        "term": "清淨心",
+        "explanation": "諸漏不動的清淨心境，仍屬有漏欣厭之定。"
+       },
+       {
+        "term": "諸漏不動",
+        "explanation": "各種煩惱漏暫不起動，尚未被伏住斷除。"
+       },
+       {
+        "term": "初禪",
+        "explanation": "色界第一禪。"
+       },
+       {
+        "term": "欣厭",
+        "explanation": "欣求上界、厭棄下界的心行，用以伏住惑業。"
+       },
+       {
+        "term": "有漏禪",
+        "explanation": "仍帶煩惱漏的禪定，世間四禪即屬此類。"
+       },
+       {
+        "term": "無漏禪",
+        "explanation": "無漏的禪，如九想八背。"
+       },
+       {
+        "term": "首楞嚴王",
+        "explanation": "首楞嚴大定的尊稱，屬非有漏非無漏的中道定。"
+       },
+       {
+        "term": "中道",
+        "explanation": "不落有漏無漏兩邊之理。"
+       },
+       {
+        "term": "伏惑",
+        "explanation": "伏住欲界之惑。"
        }
       ]
      }
@@ -674,7 +1297,7 @@
    "sentence_id": "T19n0945_009_p0004_s001",
    "source_text": "「阿難！",
    "source_hash": "sha256:38216f041121",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -707,18 +1330,35 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "憨山《楞嚴經通議》"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
       "literal_translation": "「阿難啊！",
-      "colloquial_translation": "佛陀又呼喚阿難，開始說二禪諸天。",
-      "dharma_analysis": "憨山《楞嚴經通議》此段議曰，愛染已斷，所以經文稱欲習既除。這一境在日常修行中常以這樣的面貌出現：心中澄明。慧光初發只是少光，是行人當下的出路。「阿難！」這一句，要放在少光天的次第裡讀。喚名之後，佛要把少光天的底細說破：具戒定慧圓滿梵行，如何現出離覺觀無有語言但以定心發光，行人何以把定光初發認作智慧已圓，都在下文。",
+      "colloquial_translation": "「阿難，聽！",
+      "dharma_analysis": "再呼阿難名，是在初禪的總結說完之後，另起一段而呼侍者阿難；呼的仍是阿難。初禪總結說完再呼阿難，是把聽者的注意由初禪轉到二禪：其次梵天，寂湛生光。",
       "terms": [
        {
-        "term": "二禪",
-        "explanation": "色界四禪之第二重，定生喜樂地。與初禪不同，二禪已離覺觀，喜樂全由定力而生。"
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "「阿難啊！",
+      "colloquial_translation": "「阿難，聽！",
+      "dharma_analysis": "再呼阿難名，是在初禪的總結說完之後，另起一段而呼侍者阿難；呼的仍是阿難。初禪總結說完再呼阿難，是把聽者的注意由初禪轉到二禪：其次梵天，寂湛生光。",
+      "terms": [
+       {
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
        }
       ]
      }
@@ -729,7 +1369,7 @@
    "sentence_id": "T19n0945_009_p0004_s002",
    "source_text": "其次梵天，統攝梵人圓滿梵行，澄心不動寂湛生光，如是一類名少光天。",
    "source_hash": "sha256:123cfec65851",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -767,25 +1407,96 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "再往上是梵天：統攝梵天眾人，圓滿梵行，澄心不動，寂湛中生出光明——這一類，稱為少光天。",
-      "colloquial_translation": "接著的梵天，統攝梵天眾人、圓滿梵行，心澄靜不動、寂靜湛然中生出光明，這一類叫做少光天。",
-      "dharma_analysis": "「其次梵天」的關鍵不在境相多殊勝，而在行人如何接它。憨山《楞嚴經通議》說得透徹，定心增明故澄心不動，具戒定慧故圓滿梵行。境從定心增明澄心不動，具戒定慧圓滿梵行而起，現為寂湛生光；行人把定光初發認作智慧已圓，惑便伏而不斷，以光勝劣分位次，仍是有漏。把這一句放回座上驗：便以為智慧已大開，須辨定光與慧照之別，慧光初發只是少光，當下便有著落。",
+      "literal_translation": "其次的梵天，統攝梵人，圓滿梵行，澄心不動，寂湛生光，這樣的一類名叫少光天。",
+      "colloquial_translation": "再往上的梵天，統攝梵人，把梵行做圓滿，澄心不動，寂靜湛然生出光，這一類叫少光天。",
+      "dharma_analysis": "少光天是次於大梵天而起的二禪初天：統攝梵人，圓滿梵行，澄心不動，寂湛生光，如是一類名少光天。憨山說此天主梵，故云統攝；定光發越，故云寂湛生光；喜相初生，慧光初發，故名少光。交光說統攝二句元似大梵所為，故此天疑從彼天中修來；澄湛生光，如水澄成映，靜極發照用。依此義，統攝一事兩家說法不同，並陳。",
       "terms": [
        {
+        "term": "其次梵天",
+        "explanation": "次於大梵的梵天。"
+       },
+       {
+        "term": "統攝梵人",
+        "explanation": "居主梵之位統攝梵天眾人，圓滿其梵行。"
+       },
+       {
+        "term": "圓滿梵行",
+        "explanation": "梵行圓滿。"
+       },
+       {
+        "term": "澄心不動",
+        "explanation": "心如澄水般寂然不動，靜極而發起照用。"
+       },
+       {
+        "term": "寂湛生光",
+        "explanation": "寂靜湛然中定光發越，喜相初生、慧光初發。"
+       },
+       {
         "term": "少光天",
-        "explanation": "二禪三天之一，定中慧光初發之天。與無量光天不同，此天光明初生、尚少，故名少光。"
+        "explanation": "二禪第一天。"
        },
        {
-        "term": "寂湛",
-        "explanation": "寂靜澄湛、深沉不動。與昏沉不同，寂湛是定心澄明、清淨深穩的狀態。"
+        "term": "二禪",
+        "explanation": "色界第二層禪定，少光天為其最初一天。"
        },
        {
-        "term": "不動",
-        "explanation": "安住不搖動、不隨外境遷流的定境。與呆滯不動不同，不動是心不散亂、寂湛中自生光明；身心圓明者安住不動道場，修定者由此趨向解脫。"
+        "term": "定光",
+        "explanation": "由定發出的光。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "其次的梵天，統攝梵人，圓滿梵行，澄心不動，寂湛生光，這樣的一類名叫少光天。",
+      "colloquial_translation": "再往上的梵天，統攝梵人，把梵行做圓滿，澄心不動，寂靜湛然生出光，這一類叫少光天。",
+      "dharma_analysis": "少光天是次於大梵天而起的二禪初天：統攝梵人，圓滿梵行，澄心不動，寂湛生光，如是一類名少光天。憨山說此天主梵，故云統攝；定光發越，故云寂湛生光；喜相初生，慧光初發，故名少光。交光說統攝二句元似大梵所為，故此天疑從彼天中修來；澄湛生光，如水澄成映，靜極發照用。依此義，統攝一事兩家說法不同，並陳。",
+      "terms": [
+       {
+        "term": "其次梵天",
+        "explanation": "次於大梵的梵天。"
+       },
+       {
+        "term": "統攝梵人",
+        "explanation": "居主梵之位統攝梵天眾人，圓滿其梵行。"
+       },
+       {
+        "term": "圓滿梵行",
+        "explanation": "梵行圓滿。"
+       },
+       {
+        "term": "澄心不動",
+        "explanation": "心如澄水般寂然不動，靜極而發起照用。"
+       },
+       {
+        "term": "寂湛生光",
+        "explanation": "寂靜湛然中定光發越，喜相初生、慧光初發。"
+       },
+       {
+        "term": "少光天",
+        "explanation": "二禪第一天。"
+       },
+       {
+        "term": "二禪",
+        "explanation": "色界第二層禪定，少光天為其最初一天。"
+       },
+       {
+        "term": "定光",
+        "explanation": "由定發出的光。"
        }
       ]
      }
@@ -796,7 +1507,7 @@
    "sentence_id": "T19n0945_009_p0004_s003",
    "source_text": "光光相然，照耀無盡，映十方界遍成瑠璃，如是一類名無量光天。",
    "source_hash": "sha256:11587f1380d5",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -830,21 +1541,80 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "光光相續燃起，照耀無盡，映照十方世界遍成瑠璃，如此一類名為無量光天。",
-      "colloquial_translation": "光明接連不斷地燃起，照耀沒有窮盡，映照十方世界到處都成了瑠璃一樣清淨，這一類叫做無量光天。",
-      "dharma_analysis": "無量光天是光的開展：光光相燃，照耀無盡，映照十方世界遍成琉璃。憨山《楞嚴經通議》說境隨光淨，光隨定遍，故名無量光。境界愈大，愈容易讓人誤認自己已遍照十方、證量無邊。這句真正要看破的，是以境界大小量證量：光遍十方仍是定中所現的境，境再廣，心若著境，仍在境中打轉。落到實修上，要守的是光愈盛愈要回照自心，不被光景領走。前因在從少光心光漸勝，境上光光相然照耀無盡，境隨光淨遍成瑠璃；行人把光照無盡認作遍照法界的佛光，光隨定遍，定盡光息。",
+      "literal_translation": "光光互相燃起，照耀無盡，映照十方界，普遍成為琉璃，這樣的一類名叫無量光天。",
+      "colloquial_translation": "光與光互相點亮，照耀沒有窮盡，映到十方界，全都成了琉璃，這一類叫無量光天。",
+      "dharma_analysis": "光光相然，照耀無盡，映十方界遍成瑠璃，如是一類名無量光天，是二禪第二天。憨山說從前少光心光漸勝，故云光光相然；境隨光淨遍成瑠璃，光隨定遍，名無量光。交光引真際說映十方界者，約其定光隨所受用，東西南北四方而言，非遍十方世界。依此義，遍成瑠璃的範圍兩家說法不同：憨山說隨定遍，真際說非遍十方世界，並陳。",
       "terms": [
        {
-        "term": "無量光天",
-        "explanation": "二禪三天之一，定光遍照十方之天。與少光天不同，此天光明無量、映界如琉璃。"
+        "term": "光光相然",
+        "explanation": "光與光互相燃起。"
        },
        {
-        "term": "瑠璃",
-        "explanation": "青色寶石，喻清淨透明。與普通玻璃不同，經中以琉璃喻定光所照、世界清淨無垢的相貌。"
+        "term": "照耀無盡",
+        "explanation": "光光相續照耀不盡，光輝隨定力遍及所映之境。"
+       },
+       {
+        "term": "十方界",
+        "explanation": "東西南北四方乃至十方世界，光映所及的境域。"
+       },
+       {
+        "term": "遍成瑠璃",
+        "explanation": "所映境域隨光清淨，遍處明徹如瑠璃一般。"
+       },
+       {
+        "term": "無量光天",
+        "explanation": "二禪第二天。"
+       },
+       {
+        "term": "定光",
+        "explanation": "由定發出的光。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "光光互相燃起，照耀無盡，映照十方界，普遍成為琉璃，這樣的一類名叫無量光天。",
+      "colloquial_translation": "光與光互相點亮，照耀沒有窮盡，映到十方界，全都成了琉璃，這一類叫無量光天。",
+      "dharma_analysis": "光光相然，照耀無盡，映十方界遍成瑠璃，如是一類名無量光天，是二禪第二天。憨山說從前少光心光漸勝，故云光光相然；境隨光淨遍成瑠璃，光隨定遍，名無量光。交光引真際說映十方界者，約其定光隨所受用，東西南北四方而言，非遍十方世界。依此義，遍成瑠璃的範圍兩家說法不同：憨山說隨定遍，真際說非遍十方世界，並陳。",
+      "terms": [
+       {
+        "term": "光光相然",
+        "explanation": "光與光互相燃起。"
+       },
+       {
+        "term": "照耀無盡",
+        "explanation": "光光相續照耀不盡，光輝隨定力遍及所映之境。"
+       },
+       {
+        "term": "十方界",
+        "explanation": "東西南北四方乃至十方世界，光映所及的境域。"
+       },
+       {
+        "term": "遍成瑠璃",
+        "explanation": "所映境域隨光清淨，遍處明徹如瑠璃一般。"
+       },
+       {
+        "term": "無量光天",
+        "explanation": "二禪第二天。"
+       },
+       {
+        "term": "定光",
+        "explanation": "由定發出的光。"
        }
       ]
      }
@@ -855,7 +1625,7 @@
    "sentence_id": "T19n0945_009_p0004_s004",
    "source_text": "吸持圓光，成就教體，發化清淨，應用無盡，如是一類名光音天。",
    "source_hash": "sha256:1aa58bdb230e",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -889,21 +1659,96 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "吸持圓光，成就教體，發化清淨，應用無盡，像這樣一類叫做光音天。",
-      "colloquial_translation": "含持圓滿的光明，以光明成就教化的體相，發出清淨的化導，應用沒有窮盡，這一類叫做光音天。",
-      "dharma_analysis": "日常打坐讀經之際，心中宣流，正是此境的縮影；了悟須落到斷惑，光能表詮只是教體，心便穩得住。憨山《楞嚴經通議》說得透徹，但見光明心即了悟宣流淨行故發化清淨，已離語言光能說法故吸持圓光以為教體。「吸持圓光」這一句，要放在光音天的次第裡讀。把因果連起來看：吸持圓光以為教體，現出宣流淨行隨機開演應用無盡；若把見光了悟認作聞法開悟，無前五識但用光明表詮，仍在二禪。",
+      "literal_translation": "吸持圓光，成就教體，發化清淨，應用無盡，這樣的一類名叫光音天。",
+      "colloquial_translation": "吸住圓光，成了教的體，發出教化清淨，應用沒有窮盡，這一類叫光音天。",
+      "dharma_analysis": "吸持圓光，成就教體，發化清淨，應用無盡，如是一類名光音天，是二禪第三天。憨山說但見光明心即了悟，宣流淨行，故云發化清淨；隨機開演，故云應用無盡；二禪無前五識，但用光明為表詮，以光為音，名光音天。交光說此以光明代其言音，以宣梵行教化；沇師謂二禪以上俱無語言，恐未必然。依此義，光音天以光代言，交光不取沇師的全無語言說。",
       "terms": [
        {
-        "term": "光音天",
-        "explanation": "二禪三天之首，以光明代語言說法之天。與有聲說法不同，此天眾生見光即悟，不用言語。"
+        "term": "吸持圓光",
+        "explanation": "收攝持住圓滿光輝，以光明代替言音表詮教義。"
        },
        {
         "term": "教體",
-        "explanation": "教化的根本、所依之體。與說法技巧不同，教體指能真正令人生起清淨行的根本力量。"
+        "explanation": "教化的本體，此天以光明宣示梵行而行教化。"
+       },
+       {
+        "term": "發化清淨",
+        "explanation": "發起清淨的教化。"
+       },
+       {
+        "term": "應用無盡",
+        "explanation": "隨順根機開演教化，應用變化無有窮盡。"
+       },
+       {
+        "term": "光音天",
+        "explanation": "二禪第三天。"
+       },
+       {
+        "term": "二禪",
+        "explanation": "色界第二層禪定，光音天為其第三天，以光為音。"
+       },
+       {
+        "term": "前五識",
+        "explanation": "眼耳鼻舌身五識。"
+       },
+       {
+        "term": "表詮",
+        "explanation": "以相表達。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "吸持圓光，成就教體，發化清淨，應用無盡，這樣的一類名叫光音天。",
+      "colloquial_translation": "吸住圓光，成了教的體，發出教化清淨，應用沒有窮盡，這一類叫光音天。",
+      "dharma_analysis": "吸持圓光，成就教體，發化清淨，應用無盡，如是一類名光音天，是二禪第三天。憨山說但見光明心即了悟，宣流淨行，故云發化清淨；隨機開演，故云應用無盡；二禪無前五識，但用光明為表詮，以光為音，名光音天。交光說此以光明代其言音，以宣梵行教化；沇師謂二禪以上俱無語言，恐未必然。依此義，光音天以光代言，交光不取沇師的全無語言說。",
+      "terms": [
+       {
+        "term": "吸持圓光",
+        "explanation": "收攝持住圓滿光輝，以光明代替言音表詮教義。"
+       },
+       {
+        "term": "教體",
+        "explanation": "教化的本體，此天以光明宣示梵行而行教化。"
+       },
+       {
+        "term": "發化清淨",
+        "explanation": "發起清淨的教化。"
+       },
+       {
+        "term": "應用無盡",
+        "explanation": "隨順根機開演教化，應用變化無有窮盡。"
+       },
+       {
+        "term": "光音天",
+        "explanation": "二禪第三天。"
+       },
+       {
+        "term": "二禪",
+        "explanation": "色界第二層禪定，光音天為其第三天，以光為音。"
+       },
+       {
+        "term": "前五識",
+        "explanation": "眼耳鼻舌身五識。"
+       },
+       {
+        "term": "表詮",
+        "explanation": "以相表達。"
        }
       ]
      }
@@ -914,7 +1759,7 @@
    "sentence_id": "T19n0945_009_p0004_s005",
    "source_text": "阿難！",
    "source_hash": "sha256:f4aab294e48a",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -947,18 +1792,35 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "憨山《楞嚴經通議》"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
       "literal_translation": "阿難啊！",
-      "colloquial_translation": "阿難啊！",
-      "dharma_analysis": "喚名之後，佛要把二禪的底細說破：已超欲界極喜調適，如何現出一切憂懸所不能逼，行人何以把憂懸不逼認作已出三界，都在下文。「阿難！」的關鍵不在境相多殊勝，而在行人如何接它。憨山《楞嚴經通議》此段議曰，已離欲界八苦，所以經文稱苦不能逼。落到自己身上看：「阿難！」時，此一誤認最易發生；喜樂調適是定生之樂，境便只是境。",
+      "colloquial_translation": "阿難，聽！",
+      "dharma_analysis": "二禪三天說完再喚阿難，所呼仍是侍者阿難。呼名把三天的列名收束起來，轉到二禪的總判：此三勝流，憂懸不能逼。呼名標出列名已畢、總判將起的轉折，聽者仍是阿難。",
       "terms": [
        {
-        "term": "憂懸",
-        "explanation": "憂愁懸掛心頭、放不下。與苦逼身不同，憂懸是心上的牽掛憂慮，二禪定力能使之不逼。"
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "阿難啊！",
+      "colloquial_translation": "阿難，聽！",
+      "dharma_analysis": "二禪三天說完再喚阿難，所呼仍是侍者阿難。呼名把三天的列名收束起來，轉到二禪的總判：此三勝流，憂懸不能逼。呼名標出列名已畢、總判將起的轉折，聽者仍是阿難。",
+      "terms": [
+       {
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
        }
       ]
      }
@@ -969,7 +1831,7 @@
    "sentence_id": "T19n0945_009_p0004_s006",
    "source_text": "此三勝流，一切憂懸所不能逼。",
    "source_hash": "sha256:273ea6e3135c",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1003,18 +1865,80 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》",
-      "交光《楞嚴經正脈疏》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
       "literal_translation": "這三種勝流，一切憂懸都不能逼迫。",
-      "colloquial_translation": "這三類天人，一切憂慮懸念都逼迫不了他們。",
-      "dharma_analysis": "二禪的受用是「憂懸所不能逼」：極喜調適，心上沒有牽掛憂慮。憨山《楞嚴經通議》說此天名定生喜樂地，喜樂由定而生，故憂懸不逼。交光《楞嚴經正脈疏》引溫陵之語，離欲界故稱勝流。這句照破「心無憂慮即是解脫」：憂不逼只是定力伏住粗惑，心一出定，憂慮的種子還在。當下要截住的，是借安穩修慧，不把安穩當終點。把次第連起來：離欲心中欲染粗漏已伏，欣厭定伏惑未斷化為一切憂懸所不能逼；若把憂懸不逼認作已出三界，雖非真修，粗漏已伏未斷。",
+      "colloquial_translation": "這三種勝流，所有憂愁懸心都逼不到。",
+      "dharma_analysis": "此三勝流，一切憂懸所不能逼，是說少光、無量光、光音三天，憂懸不能逼。憨山說極喜調適名定生喜樂地，故一切憂懸所不能逼；此天有四支，內淨、喜、樂、一心。交光說懸是不安；交光引溫陵說二禪離憂，得極喜樂，故云憂懸不逼。依此義，憂懸是心上的不安，被二禪的喜樂所化。",
       "terms": [
        {
-        "term": "定生喜樂",
-        "explanation": "由定力生起的喜樂。與離生喜樂不同，離生喜樂是離欲而生，定生喜樂全靠定力滋養。"
+        "term": "三勝流",
+        "explanation": "少光、無量光、光音三天。"
+       },
+       {
+        "term": "憂懸",
+        "explanation": "憂愁與心中懸宕不安。"
+       },
+       {
+        "term": "不能逼",
+        "explanation": "憂慮不安無法逼迫侵擾，因二禪喜樂已化除。"
+       },
+       {
+        "term": "二禪",
+        "explanation": "色界第二層禪定，具內淨喜樂一心四支而離憂。"
+       },
+       {
+        "term": "定生喜樂地",
+        "explanation": "由定生起極喜調適的禪地，二禪的論名所指。"
+       },
+       {
+        "term": "四支",
+        "explanation": "內淨、喜、樂、一心。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "這三種勝流，一切憂懸都不能逼迫。",
+      "colloquial_translation": "這三種勝流，所有憂愁懸心都逼不到。",
+      "dharma_analysis": "此三勝流，一切憂懸所不能逼，是說少光、無量光、光音三天，憂懸不能逼。憨山說極喜調適名定生喜樂地，故一切憂懸所不能逼；此天有四支，內淨、喜、樂、一心。交光說懸是不安；交光引溫陵說二禪離憂，得極喜樂，故云憂懸不逼。依此義，憂懸是心上的不安，被二禪的喜樂所化。",
+      "terms": [
+       {
+        "term": "三勝流",
+        "explanation": "少光、無量光、光音三天。"
+       },
+       {
+        "term": "憂懸",
+        "explanation": "憂愁與心中懸宕不安。"
+       },
+       {
+        "term": "不能逼",
+        "explanation": "憂慮不安無法逼迫侵擾，因二禪喜樂已化除。"
+       },
+       {
+        "term": "二禪",
+        "explanation": "色界第二層禪定，具內淨喜樂一心四支而離憂。"
+       },
+       {
+        "term": "定生喜樂地",
+        "explanation": "由定生起極喜調適的禪地，二禪的論名所指。"
+       },
+       {
+        "term": "四支",
+        "explanation": "內淨、喜、樂、一心。"
        }
       ]
      }
@@ -1025,7 +1949,7 @@
    "sentence_id": "T19n0945_009_p0004_s007",
    "source_text": "雖非正修真三摩地，清淨心中麁漏已伏，名為二禪。",
    "source_hash": "sha256:c0a767d73e6c",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1059,21 +1983,72 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "雖然不是正修的真三摩地，清淨心中麁漏已伏，名為二禪。",
-      "colloquial_translation": "雖然這不是正修的真三摩地，但在清淨心中粗重的煩惱漏已經伏住，這就叫做二禪。",
-      "dharma_analysis": "憨山《楞嚴經通議》說得透徹，雖非真修離欲心中欲染粗漏已伏名為二禪。把這一句放回座上驗：憂慮不侵，心中極喜調適，喜樂調適是定生之樂，當下便有著落。「雖非正修真三摩地」這一句，要放在二禪的次第裡讀。把因果連起來看：離欲心中欲染粗漏已伏，現出一切憂懸所不能逼；若把憂懸不逼認作已出三界，雖非真修，粗漏已伏未斷。",
+      "literal_translation": "雖然不是正修真三摩地，清淨心中粗漏已伏，名叫二禪。",
+      "colloquial_translation": "雖然不是正確修成的真三摩地，清淨心裡粗的漏已被降伏，叫作二禪。",
+      "dharma_analysis": "雖非正修真三摩地，清淨心中麁漏已伏，名為二禪，是二禪的總結語。憨山說雖非真修，離欲心中欲染麁漏至此已伏，名為二禪。交光引溫陵說，初禪方得漏心不動，而未能伏，此天已伏麁漏。依此義，初禪只是諸漏不動而未能伏，二禪則麁漏已伏，程度深一層。",
       "terms": [
        {
-        "term": "麁漏",
-        "explanation": "粗重的煩惱流注。與細漏不同，粗漏是明顯的欲染煩惱，二禪定力能將之伏住未斷。"
+        "term": "正修",
+        "explanation": "依真三摩地而修，二禪麁漏已伏仍非此修。"
        },
        {
-        "term": "內淨",
-        "explanation": "內心清淨無渾濁。與外在清淨不同，內淨是心離覺觀紛擾、澄明安定的狀態。"
+        "term": "真三摩地",
+        "explanation": "真實的正定。"
+       },
+       {
+        "term": "清淨心",
+        "explanation": "離欲的清淨心境，欲染麁漏至此已被伏住。"
+       },
+       {
+        "term": "麁漏已伏",
+        "explanation": "粗的漏已被降伏。"
+       },
+       {
+        "term": "二禪",
+        "explanation": "色界第二層禪定，以麁漏已伏為其成立標誌。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "雖然不是正修真三摩地，清淨心中粗漏已伏，名叫二禪。",
+      "colloquial_translation": "雖然不是正確修成的真三摩地，清淨心裡粗的漏已被降伏，叫作二禪。",
+      "dharma_analysis": "雖非正修真三摩地，清淨心中麁漏已伏，名為二禪，是二禪的總結語。憨山說雖非真修，離欲心中欲染麁漏至此已伏，名為二禪。交光引溫陵說，初禪方得漏心不動，而未能伏，此天已伏麁漏。依此義，初禪只是諸漏不動而未能伏，二禪則麁漏已伏，程度深一層。",
+      "terms": [
+       {
+        "term": "正修",
+        "explanation": "依真三摩地而修，二禪麁漏已伏仍非此修。"
+       },
+       {
+        "term": "真三摩地",
+        "explanation": "真實的正定。"
+       },
+       {
+        "term": "清淨心",
+        "explanation": "離欲的清淨心境，欲染麁漏至此已被伏住。"
+       },
+       {
+        "term": "麁漏已伏",
+        "explanation": "粗的漏已被降伏。"
+       },
+       {
+        "term": "二禪",
+        "explanation": "色界第二層禪定，以麁漏已伏為其成立標誌。"
        }
       ]
      }
@@ -1084,7 +2059,7 @@
    "sentence_id": "T19n0945_009_p0005_s001",
    "source_text": "「阿難！",
    "source_hash": "sha256:38216f041121",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1117,18 +2092,35 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "憨山《楞嚴經通議》"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
       "literal_translation": "「阿難啊！",
-      "colloquial_translation": "佛陀又呼喚阿難，開始說三禪諸天。",
-      "dharma_analysis": "「阿難！」的關鍵不在境相多殊勝，而在行人如何接它。憨山《楞嚴經通議》此段議曰，初入此定故名通始得此樂故名少淨。喚名之後，佛要把少淨天的底細說破：滅前喜相而生妙樂，如何現出初入此定始得此樂，行人何以把初得寂滅樂認作已證寂滅，都在下文。日常打坐讀經之際，便以為已入涅槃寂滅，正是此境的縮影；始得之樂須不著，心便穩得住。",
+      "colloquial_translation": "「阿難，聽！",
+      "dharma_analysis": "二禪總結之後再呼阿難，所呼仍是侍者阿難。呼名把聽者的注意由二禪轉到三禪：如是天人，圓光成音。呼名標出二禪已畢、三禪將起的轉折，聽者仍是阿難。",
       "terms": [
        {
-        "term": "三禪",
-        "explanation": "色界四禪之第三重，離喜妙樂地。與二禪不同，三禪捨去喜動，只剩純一妙樂。"
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "「阿難啊！",
+      "colloquial_translation": "「阿難，聽！",
+      "dharma_analysis": "二禪總結之後再呼阿難，所呼仍是侍者阿難。呼名把聽者的注意由二禪轉到三禪：如是天人，圓光成音。呼名標出二禪已畢、三禪將起的轉折，聽者仍是阿難。",
+      "terms": [
+       {
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
        }
       ]
      }
@@ -1139,7 +2131,7 @@
    "sentence_id": "T19n0945_009_p0005_s002",
    "source_text": "如是天人，圓光成音，披音露妙，發成精行，通寂滅樂，如是一類名少淨天。",
    "source_hash": "sha256:b555acb71a65",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1173,21 +2165,88 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "如此的天人，圓光成音，披音露妙，發成精行，通達寂滅之樂，如此一類名為少淨天。",
-      "colloquial_translation": "這樣的天人，圓滿的光明成為音聲，展開音聲顯露微妙之理，發起精妙的行持，通達寂滅的快樂，這一類叫做少淨天。",
-      "dharma_analysis": "憨山《楞嚴經通議》把來歷說破，滅前喜相而生妙樂故通寂滅樂，圓光成音乃前天行相。「如是天人」擺在這裡，是給修定的人一面鏡子：照見自己的心往哪裡偏。這一句的次第是：圓光成音披光音顯發微妙，果上發成精行通寂滅樂；把初得寂滅樂認作已證寂滅，便是通是初入，少是始得，未為究竟的門。落到自己身上看：「如是天人」時，此一誤認最易發生；樂是通向寂滅的門，不是寂滅本身，境便只是境。",
+      "literal_translation": "像這樣的天人，圓光成為音，披開音聲顯露妙理，發成精行，通達寂滅樂，這樣的一類名叫少淨天。",
+      "colloquial_translation": "這樣的天人，圓光成了音，披開音聲露出妙理，發成精行，通了寂滅樂，這一類叫少淨天。",
+      "dharma_analysis": "如是天人，圓光成音，披音露妙，發成精行，通寂滅樂，如是一類名少淨天，是三禪初天。憨山說圓光成音乃前天行相，今披光音顯發微妙，故云露妙。憨山說滅前喜相而生妙樂，故云通寂滅樂；始得此樂，故名少淨。交光引溫陵說，離前喜動而生淨樂，恬泊寂靜名寂滅樂；能通而已，尚未能成，以猶劣故，名少淨。依此義，兩家都把少淨落在初得寂滅樂。",
       "terms": [
        {
+        "term": "圓光成音",
+        "explanation": "圓滿光輝化成教音，是前一天傳下的行相。"
+       },
+       {
+        "term": "披音露妙",
+        "explanation": "披開光音而顯發微妙義理，露其精妙之處。"
+       },
+       {
+        "term": "發成精行",
+        "explanation": "發起精妙的修行，滅除前天喜相而生妙樂。"
+       },
+       {
+        "term": "通寂滅樂",
+        "explanation": "初通寂滅之樂而尚未成就，恬泊寂靜的淨樂。"
+       },
+       {
         "term": "少淨天",
-        "explanation": "三禪三天之一，初得寂滅樂之天。與遍淨天不同，此天清淨初現、未遍，故名少淨。"
+        "explanation": "三禪第一天。"
+       },
+       {
+        "term": "三禪",
+        "explanation": "色界第三層禪定，少淨天為其最初一天。"
        },
        {
         "term": "寂滅樂",
-        "explanation": "寂靜滅除動擾的安樂。與喜樂不同，寂滅樂無喜動翻騰，是定中純一的安樂。"
+        "explanation": "恬靜寂滅所生之樂。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "像這樣的天人，圓光成為音，披開音聲顯露妙理，發成精行，通達寂滅樂，這樣的一類名叫少淨天。",
+      "colloquial_translation": "這樣的天人，圓光成了音，披開音聲露出妙理，發成精行，通了寂滅樂，這一類叫少淨天。",
+      "dharma_analysis": "如是天人，圓光成音，披音露妙，發成精行，通寂滅樂，如是一類名少淨天，是三禪初天。憨山說圓光成音乃前天行相，今披光音顯發微妙，故云露妙。憨山說滅前喜相而生妙樂，故云通寂滅樂；始得此樂，故名少淨。交光引溫陵說，離前喜動而生淨樂，恬泊寂靜名寂滅樂；能通而已，尚未能成，以猶劣故，名少淨。依此義，兩家都把少淨落在初得寂滅樂。",
+      "terms": [
+       {
+        "term": "圓光成音",
+        "explanation": "圓滿光輝化成教音，是前一天傳下的行相。"
+       },
+       {
+        "term": "披音露妙",
+        "explanation": "披開光音而顯發微妙義理，露其精妙之處。"
+       },
+       {
+        "term": "發成精行",
+        "explanation": "發起精妙的修行，滅除前天喜相而生妙樂。"
+       },
+       {
+        "term": "通寂滅樂",
+        "explanation": "初通寂滅之樂而尚未成就，恬泊寂靜的淨樂。"
+       },
+       {
+        "term": "少淨天",
+        "explanation": "三禪第一天。"
+       },
+       {
+        "term": "三禪",
+        "explanation": "色界第三層禪定，少淨天為其最初一天。"
+       },
+       {
+        "term": "寂滅樂",
+        "explanation": "恬靜寂滅所生之樂。"
        }
       ]
      }
@@ -1198,7 +2257,7 @@
    "sentence_id": "T19n0945_009_p0005_s003",
    "source_text": "淨空現前，引發無際，身心輕安，成寂滅樂，如是一類名無量淨天。",
    "source_hash": "sha256:6a6c8ac7bc89",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1232,21 +2291,80 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "淨空現前，引發無際，身心輕安，成就寂滅之樂，如此一類名為無量淨天。",
-      "colloquial_translation": "清淨的空境現前，引發無邊無際的樂，身心輕快安適，成就寂滅的快樂，這一類叫做無量淨天。",
-      "dharma_analysis": "這一境在日常修行中常以這樣的面貌出現：淨空現前，身心輕安無際。輕安是定相，享輕安而不住輕安，是行人當下的出路。憨山《楞嚴經通議》把來歷說破，徹意地樂故成寂滅樂名無量淨天，離諸喜動不著樂相故淨空現前。「淨空現前」這一句，要放在無量淨天的次第裡讀。把因果連起來看：樂隨定遍徹意地樂，現出淨空現前而引發無際身心輕安成寂滅樂；若把輕安無際認作已入涅槃，樂隨定遍，定盡樂息。",
+      "literal_translation": "淨空現前，引發沒有邊際，身心輕安，成就寂滅樂，這樣的一類名叫無量淨天。",
+      "colloquial_translation": "淨與空現在眼前，引發出去沒有邊，身心輕鬆安穩，成了寂滅樂，這一類叫無量淨天。",
+      "dharma_analysis": "淨空現前，引發無際，身心輕安，成寂滅樂，如是一類名無量淨天，是三禪第二天。憨山說離諸喜動，不著樂相，故云淨空現前；樂隨定遍，故云引發無際；徹意地樂，故云成寂滅樂。交光說前但得淨，此更發空，漸以虛豁至無邊際；前通寂滅但樂內心，此加身心內外安樂，故稱無量淨。依此義，兩家都說比前一天更廣更遍。",
       "terms": [
        {
-        "term": "無量淨天",
-        "explanation": "三禪三天之一，清淨無際之天。與少淨天不同，此天淨樂遍滿身心，無有邊際。"
+        "term": "淨空現前",
+        "explanation": "清淨虛空之境現前，離喜動而不著樂相。"
        },
        {
-        "term": "輕安",
-        "explanation": "身心輕快安適。與懈怠的放鬆不同，輕安是定力調適身心、粗重消除的清爽狀態。"
+        "term": "引發無際",
+        "explanation": "樂隨定力引發遍及，虛豁開展至無邊際處。"
+       },
+       {
+        "term": "身心輕安",
+        "explanation": "身體與內心輕鬆安穩，內外皆得安樂受用。"
+       },
+       {
+        "term": "成寂滅樂",
+        "explanation": "寂滅之樂至此成就，徹達意地的安樂境界。"
+       },
+       {
+        "term": "無量淨天",
+        "explanation": "三禪第二天。"
+       },
+       {
+        "term": "三禪",
+        "explanation": "色界第三層禪定，無量淨天為其第二天。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "淨空現前，引發沒有邊際，身心輕安，成就寂滅樂，這樣的一類名叫無量淨天。",
+      "colloquial_translation": "淨與空現在眼前，引發出去沒有邊，身心輕鬆安穩，成了寂滅樂，這一類叫無量淨天。",
+      "dharma_analysis": "淨空現前，引發無際，身心輕安，成寂滅樂，如是一類名無量淨天，是三禪第二天。憨山說離諸喜動，不著樂相，故云淨空現前；樂隨定遍，故云引發無際；徹意地樂，故云成寂滅樂。交光說前但得淨，此更發空，漸以虛豁至無邊際；前通寂滅但樂內心，此加身心內外安樂，故稱無量淨。依此義，兩家都說比前一天更廣更遍。",
+      "terms": [
+       {
+        "term": "淨空現前",
+        "explanation": "清淨虛空之境現前，離喜動而不著樂相。"
+       },
+       {
+        "term": "引發無際",
+        "explanation": "樂隨定力引發遍及，虛豁開展至無邊際處。"
+       },
+       {
+        "term": "身心輕安",
+        "explanation": "身體與內心輕鬆安穩，內外皆得安樂受用。"
+       },
+       {
+        "term": "成寂滅樂",
+        "explanation": "寂滅之樂至此成就，徹達意地的安樂境界。"
+       },
+       {
+        "term": "無量淨天",
+        "explanation": "三禪第二天。"
+       },
+       {
+        "term": "三禪",
+        "explanation": "色界第三層禪定，無量淨天為其第二天。"
        }
       ]
      }
@@ -1257,7 +2375,7 @@
    "sentence_id": "T19n0945_009_p0005_s004",
    "source_text": "世界身心一切圓淨，淨德成就，勝託現前，歸寂滅樂，如是一類名遍淨天。",
    "source_hash": "sha256:e9f517e0bdae",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1299,29 +2417,88 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "世界連同身心，一切圓滿清淨，淨德成就，殊勝所託現前，心歸向寂滅之樂——這一類，稱為遍淨天。",
-      "colloquial_translation": "世界和身心一切都圓滿清淨，清淨的德行成就，殊勝的所託現前，歸向寂滅的快樂，這一類叫做遍淨天。",
-      "dharma_analysis": "遍淨天是三禪的頂格：世界身心一切圓淨，淨德成就，而勝託現前，歸於寂滅樂。憨山《楞嚴經通議》說前天樂只在身心，此天遍於依正——所居世界與身心無處不遍淨。這一格把「淨」推到極致，正照破「環境與身心全淨即是究竟」：依正再淨，仍是定力所感的果報，定報有盡。修行人當知，真正的淨不在境淨，而在心不染境。把次第連起來：殊勝妙樂以成淨德，欣厭定伏惑未斷化為世界身心一切圓淨遍於依正，淨德成就歸寂滅樂；若把圓淨歸樂認作究竟歸宿。",
+      "literal_translation": "世界、身心一切圓淨，淨德成就，勝託現前，歸於寂滅樂，這樣的一類名叫遍淨天。",
+      "colloquial_translation": "世界和身心全都圓滿清淨，淨德成就，殊勝的寄託現前，歸到寂滅樂，這一類叫遍淨天。",
+      "dharma_analysis": "世界身心一切圓淨，淨德成就，勝託現前，歸寂滅樂，如是一類名遍淨天，是三禪第三天。憨山說前雖徹意地樂止在身心，今則遍於依正，世界身心無處不遍，故云一切圓淨；殊勝妙樂以成淨德。交光說前但身心，此加世界，通成虛寂，故曰圓淨；勝託二句，將謂真實安身立命、清淨極樂之家鄉。依此義，遍淨的遍在於加上世界。",
       "terms": [
        {
+        "term": "世界身心",
+        "explanation": "外在世界與自身身心，兩者皆遍於清淨之境。"
+       },
+       {
+        "term": "圓淨",
+        "explanation": "圓滿遍滿的清淨，世界身心無處不遍而虛寂。"
+       },
+       {
+        "term": "淨德成就",
+        "explanation": "清淨之德至此成就，由殊勝妙樂所成全。"
+       },
+       {
+        "term": "勝託現前",
+        "explanation": "殊勝的安身寄託現前，如清淨極樂的家鄉歸處。"
+       },
+       {
+        "term": "歸寂滅樂",
+        "explanation": "最終歸向寂滅之樂，遍淨天人的受用歸處。"
+       },
+       {
         "term": "遍淨天",
-        "explanation": "三禪三天之首，依正一切圓淨之天。與無量淨天不同，此天清淨遍及世界與身心。"
+        "explanation": "三禪第三天。"
        },
        {
         "term": "依正",
-        "explanation": "依報與正報，所居環境與自身身心。與單指身心不同，依正合指眾生受報的環境與身體。"
+        "explanation": "依報的世界與正報的身心，兩者合稱的範圍。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "世界、身心一切圓淨，淨德成就，勝託現前，歸於寂滅樂，這樣的一類名叫遍淨天。",
+      "colloquial_translation": "世界和身心全都圓滿清淨，淨德成就，殊勝的寄託現前，歸到寂滅樂，這一類叫遍淨天。",
+      "dharma_analysis": "世界身心一切圓淨，淨德成就，勝託現前，歸寂滅樂，如是一類名遍淨天，是三禪第三天。憨山說前雖徹意地樂止在身心，今則遍於依正，世界身心無處不遍，故云一切圓淨；殊勝妙樂以成淨德。交光說前但身心，此加世界，通成虛寂，故曰圓淨；勝託二句，將謂真實安身立命、清淨極樂之家鄉。依此義，遍淨的遍在於加上世界。",
+      "terms": [
+       {
+        "term": "世界身心",
+        "explanation": "外在世界與自身身心，兩者皆遍於清淨之境。"
        },
        {
-        "term": "寂滅",
-        "explanation": "煩惱滅盡、諸法寂然的境界，即涅槃寂滅樂。歸寂滅樂謂遍淨天眾心歸寂靜安樂；與死寂不同，寂滅是惑盡性顯的究竟安樂。"
+        "term": "圓淨",
+        "explanation": "圓滿遍滿的清淨，世界身心無處不遍而虛寂。"
        },
        {
-        "term": "身心",
-        "explanation": "身體與心念的合稱，指修行者依正二報的整體。身是四大所成的色身，心是能覺能知的識心；身心圓淨謂身無煩惱相續、心無妄想攀緣。"
+        "term": "淨德成就",
+        "explanation": "清淨之德至此成就，由殊勝妙樂所成全。"
+       },
+       {
+        "term": "勝託現前",
+        "explanation": "殊勝的安身寄託現前，如清淨極樂的家鄉歸處。"
+       },
+       {
+        "term": "歸寂滅樂",
+        "explanation": "最終歸向寂滅之樂，遍淨天人的受用歸處。"
+       },
+       {
+        "term": "遍淨天",
+        "explanation": "三禪第三天。"
+       },
+       {
+        "term": "依正",
+        "explanation": "依報的世界與正報的身心，兩者合稱的範圍。"
        }
       ]
      }
@@ -1332,7 +2509,7 @@
    "sentence_id": "T19n0945_009_p0005_s005",
    "source_text": "阿難！",
    "source_hash": "sha256:f4aab294e48a",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1365,18 +2542,35 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "憨山《楞嚴經通議》"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
       "literal_translation": "阿難啊！",
-      "colloquial_translation": "阿難啊！",
-      "dharma_analysis": "「阿難！」擺在這裡，是給修定的人一面鏡子：照見自己的心往哪裡偏。喚名之後，佛要把三禪的底細說破：捨二禪之喜愛念三禪，如何現出具大隨順身心安隱得無量樂，行人何以把無量樂認作解脫之樂，都在下文。憨山《楞嚴經通議》此段議曰，已離憂喜，隨順勝定，所以經文稱具大隨順。行人須在此處照見自己：便以為解脫之樂已得，欣厭定伏惑未斷是否正在作主？隨順勝定須進到捨樂。",
+      "colloquial_translation": "阿難，聽！",
+      "dharma_analysis": "三禪三天說完再呼阿難，所呼仍是侍者阿難。呼名把三天的列名收束起來，轉到三禪的總判：此三勝流，具大隨順。呼名標出列名已畢、總判將起的轉折，聽者仍是阿難。",
       "terms": [
        {
-        "term": "隨順",
-        "explanation": "順從定力、不違逆。與隨波逐流不同，隨順指心與定相應、安穩不散的狀態。"
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "阿難啊！",
+      "colloquial_translation": "阿難，聽！",
+      "dharma_analysis": "三禪三天說完再呼阿難，所呼仍是侍者阿難。呼名把三天的列名收束起來，轉到三禪的總判：此三勝流，具大隨順。呼名標出列名已畢、總判將起的轉折，聽者仍是阿難。",
+      "terms": [
+       {
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
        }
       ]
      }
@@ -1387,7 +2581,7 @@
    "sentence_id": "T19n0945_009_p0005_s006",
    "source_text": "此三勝流，具大隨順，身心安隱得無量樂。",
    "source_hash": "sha256:bdad160711c4",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1421,21 +2615,96 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "這三種勝流，具大隨順，身心安隱得無量樂。",
-      "colloquial_translation": "這三類天人，具有極大的隨順，身心安穩隱靜，得到無量的快樂。",
-      "dharma_analysis": "憨山《楞嚴經通議》把來歷說破，已離憂喜隨順勝定故具大隨順，得無量樂隨順自在樂極純一無雜故名畢具。日常打坐讀經之際，得無量樂隨順自在，正是此境的縮影；隨順勝定須進到捨樂，心便穩得住。「此三勝流」這一句，要放在三禪的次第裡讀。把因果連起來看：已離憂喜隨順勝定，現出具大隨順身心安隱得無量樂；若把無量樂認作解脫之樂，樂極於此仍是定中受用。",
+      "literal_translation": "這三種勝流，具有大隨順，身心安隱，得到無量的樂。",
+      "colloquial_translation": "這三種勝流，有極大的隨順，身心安穩，得了沒有限量的樂。",
+      "dharma_analysis": "少淨、無量淨、遍淨三天，具大隨順，身心安隱得無量樂，是三禪三天共有的德。憨山說這是結德三禪名，得無量樂隨順自在，此名離喜妙樂地，有捨、念、慧、樂、一心五支。交光說具大隨順者異初禪隨順律儀，此隨順淨樂至無量周遍；安隱即自在受用；無量樂即樂之至極，故界內以三禪為極樂處。依此義，大隨順是隨順淨樂而至無量。",
       "terms": [
        {
-        "term": "安隱",
-        "explanation": "安穩隱靜、不動擾。與安逸放縱不同，安隱是定中身心安住、不受擾動的狀態。"
+        "term": "三勝流",
+        "explanation": "少淨、無量淨、遍淨三天。"
+       },
+       {
+        "term": "具大隨順",
+        "explanation": "具備廣大的隨順，隨順淨樂至無量周遍之境。"
+       },
+       {
+        "term": "身心安隱",
+        "explanation": "身體與內心安穩隱靜，自在受用無量之樂。"
        },
        {
         "term": "無量樂",
-        "explanation": "無有邊際的安樂。與世間享樂不同，無量樂是三禪定中遍滿身心的寂滅之樂。"
+        "explanation": "沒有限量之樂。"
+       },
+       {
+        "term": "三禪",
+        "explanation": "色界第三層禪定，具捨念慧樂一心五支。"
+       },
+       {
+        "term": "離喜妙樂地",
+        "explanation": "三禪之名，離喜而得妙樂。"
+       },
+       {
+        "term": "五支",
+        "explanation": "捨、念、慧、樂、一心。"
+       },
+       {
+        "term": "自在受用",
+        "explanation": "安穩自在地受用淨樂，無量樂至極的狀態。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "這三種勝流，具有大隨順，身心安隱，得到無量的樂。",
+      "colloquial_translation": "這三種勝流，有極大的隨順，身心安穩，得了沒有限量的樂。",
+      "dharma_analysis": "少淨、無量淨、遍淨三天，具大隨順，身心安隱得無量樂，是三禪三天共有的德。憨山說這是結德三禪名，得無量樂隨順自在，此名離喜妙樂地，有捨、念、慧、樂、一心五支。交光說具大隨順者異初禪隨順律儀，此隨順淨樂至無量周遍；安隱即自在受用；無量樂即樂之至極，故界內以三禪為極樂處。依此義，大隨順是隨順淨樂而至無量。",
+      "terms": [
+       {
+        "term": "三勝流",
+        "explanation": "少淨、無量淨、遍淨三天。"
+       },
+       {
+        "term": "具大隨順",
+        "explanation": "具備廣大的隨順，隨順淨樂至無量周遍之境。"
+       },
+       {
+        "term": "身心安隱",
+        "explanation": "身體與內心安穩隱靜，自在受用無量之樂。"
+       },
+       {
+        "term": "無量樂",
+        "explanation": "沒有限量之樂。"
+       },
+       {
+        "term": "三禪",
+        "explanation": "色界第三層禪定，具捨念慧樂一心五支。"
+       },
+       {
+        "term": "離喜妙樂地",
+        "explanation": "三禪之名，離喜而得妙樂。"
+       },
+       {
+        "term": "五支",
+        "explanation": "捨、念、慧、樂、一心。"
+       },
+       {
+        "term": "自在受用",
+        "explanation": "安穩自在地受用淨樂，無量樂至極的狀態。"
        }
       ]
      }
@@ -1446,7 +2715,7 @@
    "sentence_id": "T19n0945_009_p0005_s007",
    "source_text": "雖非正得真三摩地，安隱心中歡喜畢具，名為三禪。",
    "source_hash": "sha256:eb6619ba3a0b",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1480,17 +2749,104 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "雖然不是正得的真三摩地，安隱心中歡喜畢具，名為三禪。",
-      "colloquial_translation": "雖然這不是正得的真三摩地，但在安穩的心中歡喜圓滿具足，這就叫做三禪。",
-      "dharma_analysis": "「雖非正得真三摩地」的關鍵不在境相多殊勝，而在行人如何接它。憨山《楞嚴經通議》把來歷說破，已離憂喜隨順勝定故具大隨順，得無量樂隨順自在樂極純一無雜故名畢具。境從已離憂喜隨順勝定，捨二禪之喜愛念三禪而起，現為樂極純一無雜，具大隨順身心安隱得無量樂；行人把無量樂認作解脫之樂，惑便伏而不斷，樂極於此仍是定中受用。落到自己身上看：「雖非正得真三摩地」時，此一誤認最易發生；隨順勝定須進到捨樂，境便只是境。",
+      "literal_translation": "雖然不是正得真三摩地，在安隱心中歡喜完全具備，名叫三禪。",
+      "colloquial_translation": "雖然不是正確得到的真三摩地，安穩心裡歡喜樣樣具備，叫作三禪。",
+      "dharma_analysis": "雖非正得真三摩地，安隱心中歡喜畢具，名為三禪，是以三禪為有漏之定。憨山說得無量樂隨順自在，樂極於此純一無雜，故名畢具；此三禪名離喜妙樂地。交光說此地名離喜妙樂，而仍言歡喜畢具者，以有安隱心中四字揀之；喜是動心所發，樂是靜心所融；岳師謂名同體異，是矣。依此義，畢具的歡喜是安隱心中之喜，已屬樂支。",
       "terms": [
        {
+        "term": "正得",
+        "explanation": "真正證得無漏真三摩地，三禪有漏定並非此得。"
+       },
+       {
+        "term": "真三摩地",
+        "explanation": "真實的正定。"
+       },
+       {
+        "term": "安隱心中",
+        "explanation": "安穩隱靜的心中，歡喜已屬樂支而非動心之喜。"
+       },
+       {
         "term": "歡喜畢具",
-        "explanation": "歡喜完全具足、無缺。與一時高興不同，畢具指三禪樂受圓滿具足、純一無雜。"
+        "explanation": "歡喜完全具備圓滿，樂至極處純一而無雜。"
+       },
+       {
+        "term": "三禪",
+        "explanation": "色界第三層禪定，以歡喜畢具為其成立標誌。"
+       },
+       {
+        "term": "離喜妙樂",
+        "explanation": "離去喜的動相而得妙樂，靜心所融的淨樂。"
+       },
+       {
+        "term": "喜支",
+        "explanation": "禪支中的喜支，屬動心所發，三禪已離此支。"
+       },
+       {
+        "term": "樂支",
+        "explanation": "禪支中的樂支，屬靜心所融，三禪歡喜即此。"
+       },
+       {
+        "term": "名同體異",
+        "explanation": "名稱相同而本體不同。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "雖然不是正得真三摩地，在安隱心中歡喜完全具備，名叫三禪。",
+      "colloquial_translation": "雖然不是正確得到的真三摩地，安穩心裡歡喜樣樣具備，叫作三禪。",
+      "dharma_analysis": "雖非正得真三摩地，安隱心中歡喜畢具，名為三禪，是以三禪為有漏之定。憨山說得無量樂隨順自在，樂極於此純一無雜，故名畢具；此三禪名離喜妙樂地。交光說此地名離喜妙樂，而仍言歡喜畢具者，以有安隱心中四字揀之；喜是動心所發，樂是靜心所融；岳師謂名同體異，是矣。依此義，畢具的歡喜是安隱心中之喜，已屬樂支。",
+      "terms": [
+       {
+        "term": "正得",
+        "explanation": "真正證得無漏真三摩地，三禪有漏定並非此得。"
+       },
+       {
+        "term": "真三摩地",
+        "explanation": "真實的正定。"
+       },
+       {
+        "term": "安隱心中",
+        "explanation": "安穩隱靜的心中，歡喜已屬樂支而非動心之喜。"
+       },
+       {
+        "term": "歡喜畢具",
+        "explanation": "歡喜完全具備圓滿，樂至極處純一而無雜。"
+       },
+       {
+        "term": "三禪",
+        "explanation": "色界第三層禪定，以歡喜畢具為其成立標誌。"
+       },
+       {
+        "term": "離喜妙樂",
+        "explanation": "離去喜的動相而得妙樂，靜心所融的淨樂。"
+       },
+       {
+        "term": "喜支",
+        "explanation": "禪支中的喜支，屬動心所發，三禪已離此支。"
+       },
+       {
+        "term": "樂支",
+        "explanation": "禪支中的樂支，屬靜心所融，三禪歡喜即此。"
+       },
+       {
+        "term": "名同體異",
+        "explanation": "名稱相同而本體不同。"
        }
       ]
      }
@@ -1501,7 +2857,7 @@
    "sentence_id": "T19n0945_009_p0006_s001",
    "source_text": "「阿難！",
    "source_hash": "sha256:38216f041121",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1534,22 +2890,35 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "憨山《楞嚴經通議》"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
       "literal_translation": "「阿難啊！",
-      "colloquial_translation": "佛陀又呼喚阿難，開始說四禪諸天。",
-      "dharma_analysis": "憨山《楞嚴經通議》此段議曰，四禪離八災患尋伺苦樂憂喜及出入息。「阿難！」擺在這裡，是給修定的人一面鏡子：照見自己的心往哪裡偏。喚名之後，佛要把福生天的底細說破：離尋伺苦樂憂喜出入息八患，如何現出天人不逼身心苦因已盡，行人何以把苦樂俱捨認作已證無為，都在下文。把這一句放回座上驗：苦樂俱捨，捨苦樂是功用，當下便有著落。",
+      "colloquial_translation": "「阿難，聽！",
+      "dharma_analysis": "三禪總結之後再呼阿難，所呼仍是侍者阿難。呼名把聽者的注意由三禪轉到四禪：復次，天人不逼身心。呼名標出三禪已畢、四禪將起的轉折，聽者仍是阿難。",
       "terms": [
        {
-        "term": "四禪",
-        "explanation": "色界四禪之第四重，捨念清淨地。與三禪不同，四禪捨苦捨樂，定慧均等，不動如地。"
-       },
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "「阿難啊！",
+      "colloquial_translation": "「阿難，聽！",
+      "dharma_analysis": "三禪總結之後再呼阿難，所呼仍是侍者阿難。呼名把聽者的注意由三禪轉到四禪：復次，天人不逼身心。呼名標出三禪已畢、四禪將起的轉折，聽者仍是阿難。",
+      "terms": [
        {
-        "term": "捨念清淨",
-        "explanation": "捨苦樂、念清淨的境界。與無念昏沉不同，捨念清淨是捨心圓明、念念清淨的四禪行相。"
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
        }
       ]
      }
@@ -1560,7 +2929,7 @@
    "sentence_id": "T19n0945_009_p0006_s002",
    "source_text": "復次，天人不逼身心，苦因已盡；",
    "source_hash": "sha256:f72c876b2543",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1594,21 +2963,96 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "其次，天人不逼身心，苦因已經盡；",
-      "colloquial_translation": "再說，天人不逼迫身心，苦的因已經盡了；",
-      "dharma_analysis": "行人須在此處照見自己：淨福性生，欣厭定伏惑未斷是否正在作主？淨福是福報。憨山《楞嚴經通議》提醒行人，四禪離八災患尋伺苦樂憂喜及出入息，不逼即離前位苦。「復次」這一句，要放在福生天的次第裡讀。把因果連起來看：厭下苦樂欣上妙定，現出天人不逼身心苦因已盡；若把苦樂俱捨認作已證無為，樂必有壞壞即成苦，淨福仍是福報。",
+      "literal_translation": "再者，天人不逼迫身心，苦因已盡；",
+      "colloquial_translation": "再說，天人的身心不被逼迫，苦的因已經盡了；",
+      "dharma_analysis": "復次，天人不逼身心，苦因已盡，是四禪初天離苦的起點。憨山說這是四禪九天的初天；復次下五句別前生後；今云不逼，即離前位苦；苦因是尋、伺、憂、喜等，今既離之故無逼迫。交光說初禪苦惱離、二禪憂懸盡皆不逼；欲是苦因，諸欲杜絕故苦因盡。依此義，兩家對苦因的內容說法有別，並陳。",
       "terms": [
        {
-        "term": "苦因",
-        "explanation": "生苦的原因。與苦果不同，苦因指尋伺憂喜等心行，是逼迫身心的源頭。"
+        "term": "復次",
+        "explanation": "再說下去的轉語。"
        },
        {
-        "term": "八災患",
-        "explanation": "尋伺苦樂憂喜及出入息八種禪患。與外災不同，八患是定中擾動身心的八種心行。"
+        "term": "天人",
+        "explanation": "天上的眾生。"
+       },
+       {
+        "term": "不逼身心",
+        "explanation": "苦不再逼迫身心，已離前一位的苦受境界。"
+       },
+       {
+        "term": "苦因已盡",
+        "explanation": "尋伺憂喜等苦因已離，諸欲杜絕故不再生苦。"
+       },
+       {
+        "term": "四禪",
+        "explanation": "色界第四層禪定，此處為其九天的離苦起點。"
+       },
+       {
+        "term": "九天",
+        "explanation": "四禪所攝的九層天，從福生天至無想天等。"
+       },
+       {
+        "term": "尋伺憂喜",
+        "explanation": "尋伺的散動與憂喜的情緒，皆為生苦的因緣。"
+       },
+       {
+        "term": "欲",
+        "explanation": "貪求欲事的心念，此處指苦因，杜絕後苦因方盡。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "再者，天人不逼迫身心，苦因已盡；",
+      "colloquial_translation": "再說，天人的身心不被逼迫，苦的因已經盡了；",
+      "dharma_analysis": "復次，天人不逼身心，苦因已盡，是四禪初天離苦的起點。憨山說這是四禪九天的初天；復次下五句別前生後；今云不逼，即離前位苦；苦因是尋、伺、憂、喜等，今既離之故無逼迫。交光說初禪苦惱離、二禪憂懸盡皆不逼；欲是苦因，諸欲杜絕故苦因盡。依此義，兩家對苦因的內容說法有別，並陳。",
+      "terms": [
+       {
+        "term": "復次",
+        "explanation": "再說下去的轉語。"
+       },
+       {
+        "term": "天人",
+        "explanation": "天上的眾生。"
+       },
+       {
+        "term": "不逼身心",
+        "explanation": "苦不再逼迫身心，已離前一位的苦受境界。"
+       },
+       {
+        "term": "苦因已盡",
+        "explanation": "尋伺憂喜等苦因已離，諸欲杜絕故不再生苦。"
+       },
+       {
+        "term": "四禪",
+        "explanation": "色界第四層禪定，此處為其九天的離苦起點。"
+       },
+       {
+        "term": "九天",
+        "explanation": "四禪所攝的九層天，從福生天至無想天等。"
+       },
+       {
+        "term": "尋伺憂喜",
+        "explanation": "尋伺的散動與憂喜的情緒，皆為生苦的因緣。"
+       },
+       {
+        "term": "欲",
+        "explanation": "貪求欲事的心念，此處指苦因，杜絕後苦因方盡。"
        }
       ]
      }
@@ -1619,7 +3063,7 @@
    "sentence_id": "T19n0945_009_p0006_s003",
    "source_text": "樂非常住，久必壞生，苦樂二心俱時頓捨。",
    "source_hash": "sha256:3f461e4f844d",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1653,21 +3097,80 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "樂不是常住，久必壞生，苦樂二心都時頓捨。",
-      "colloquial_translation": "快樂不是常住的，久了必定壞滅生起，苦和樂兩種心同時頓然捨離。",
-      "dharma_analysis": "境從離尋伺苦樂憂喜出入息八患，厭下苦樂欣上妙定而起，現為樂非常住久必壞而生苦樂二心俱時頓捨；行人把苦樂俱捨認作已證無為，惑便伏而不斷，樂必有壞壞即成苦，淨福仍是福報。「樂非常住」的關鍵不在境相多殊勝，而在行人如何接它。憨山《楞嚴經通議》提醒行人，樂非常住樂必有壞壞即成苦，苦樂俱捨厭下苦樂故粗重相滅欣上妙定故淨福性生。日常打坐讀經之際，便以為已入無為，苦樂俱捨，正是此境的縮影；福報盡仍還墮，捨苦樂是功用，心便穩得住。",
+      "literal_translation": "樂不是常住的，久了必定壞而生苦，苦與樂二種心同時頓然捨去。",
+      "colloquial_translation": "樂不會一直在，久了必然壞掉生出苦，苦樂兩種心同一時間一下子捨掉。",
+      "dharma_analysis": "樂非常住，久必壞生，苦樂二心俱時頓捨，是說連樂也不當受而雙捨。憨山說樂非常住是別明樂支，前第三禪雖得徹意地樂，樂必有壞，壞即成苦；苦樂以下正明此天苦樂俱捨。交光說樂非二句結後一天，明樂亦不當受；苦樂下乃躡此樂之有壞，故起雙捨之心，正是本天功行。依此義，雙捨出自樂有壞的見地。",
       "terms": [
        {
-        "term": "頓捨",
-        "explanation": "一下子同時捨棄。與慢慢放下不同，頓捨指苦樂二心同時放下、不留一邊。"
+        "term": "樂非常住",
+        "explanation": "樂受並非恆常久住，樂必有壞、壞即轉成苦。"
        },
        {
-        "term": "壞生",
-        "explanation": "樂壞而苦生。與苦自外來不同，壞生指樂受敗壞時苦隨之生起的相續。"
+        "term": "久必壞生",
+        "explanation": "久受之後必然壞滅而生起苦受，樂壞的結果。"
+       },
+       {
+        "term": "苦樂二心",
+        "explanation": "受苦之心與受樂之心兩者，皆被一併捨去。"
+       },
+       {
+        "term": "俱時頓捨",
+        "explanation": "在同一時刻頓然雙捨苦樂，不分先後次第。"
+       },
+       {
+        "term": "雙捨",
+        "explanation": "苦與樂兩者同捨。"
+       },
+       {
+        "term": "樂支",
+        "explanation": "禪支中的樂支，此處別明樂亦不當受取。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "樂不是常住的，久了必定壞而生苦，苦與樂二種心同時頓然捨去。",
+      "colloquial_translation": "樂不會一直在，久了必然壞掉生出苦，苦樂兩種心同一時間一下子捨掉。",
+      "dharma_analysis": "樂非常住，久必壞生，苦樂二心俱時頓捨，是說連樂也不當受而雙捨。憨山說樂非常住是別明樂支，前第三禪雖得徹意地樂，樂必有壞，壞即成苦；苦樂以下正明此天苦樂俱捨。交光說樂非二句結後一天，明樂亦不當受；苦樂下乃躡此樂之有壞，故起雙捨之心，正是本天功行。依此義，雙捨出自樂有壞的見地。",
+      "terms": [
+       {
+        "term": "樂非常住",
+        "explanation": "樂受並非恆常久住，樂必有壞、壞即轉成苦。"
+       },
+       {
+        "term": "久必壞生",
+        "explanation": "久受之後必然壞滅而生起苦受，樂壞的結果。"
+       },
+       {
+        "term": "苦樂二心",
+        "explanation": "受苦之心與受樂之心兩者，皆被一併捨去。"
+       },
+       {
+        "term": "俱時頓捨",
+        "explanation": "在同一時刻頓然雙捨苦樂，不分先後次第。"
+       },
+       {
+        "term": "雙捨",
+        "explanation": "苦與樂兩者同捨。"
+       },
+       {
+        "term": "樂支",
+        "explanation": "禪支中的樂支，此處別明樂亦不當受取。"
        }
       ]
      }
@@ -1678,7 +3181,7 @@
    "sentence_id": "T19n0945_009_p0006_s004",
    "source_text": "麁重相滅，淨福性生，如是一類名福生天。",
    "source_hash": "sha256:14edc22cfe26",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1712,25 +3215,80 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "麁重相滅，淨福性生，如此一類名為福生天。",
-      "colloquial_translation": "粗重的相滅除了，清淨的福性生起來，這一類叫做福生天。",
-      "dharma_analysis": "「麁重相滅」擺在這裡，是給修定的人一面鏡子：照見自己的心往哪裡偏。這一句的次第是：厭下苦樂欣上妙定，果上粗重相滅淨福性生；把苦樂俱捨認作已證無為，便是樂必有壞壞即成苦，淨福仍是福報的門。憨山《楞嚴經通議》提醒行人，苦樂俱捨厭下苦樂故粗重相滅欣上妙定故淨福性生。落到自己身上看：「麁重相滅」時，此一誤認最易發生；淨福是福報，境便只是境。",
+      "literal_translation": "粗重相互消滅，清淨福性生起，這樣的一類名叫福生天。",
+      "colloquial_translation": "粗重的相都滅了，淨福的性生出來，這一類叫福生天。",
+      "dharma_analysis": "麁重相滅，淨福性生，如是一類名福生天，是四禪第一天。憨山說厭下苦樂，故云麤重相滅；欣上妙定，故云淨福性生；以離下染，故云淨福。交光說麤重相滅者，苦壞雙超；淨福性生者，有樂不受福，自積漸生。依此義，淨福性生兩家說法不同：憨山說欣上妙定，交光說有樂不受福而漸生，並陳。",
       "terms": [
        {
-        "term": "福生天",
-        "explanation": "四禪九天之一，淨福初生之天。與福愛天不同，此天粗重初滅、淨福初生。"
+        "term": "麁重相滅",
+        "explanation": "粗重的苦樂相狀消滅，厭下苦樂而雙超其壞。"
        },
        {
-        "term": "麁重",
-        "explanation": "粗重煩惱與身心重濁。與細惑不同，粗重是明顯擾動身心的煩惱相，四禪能滅之。"
+        "term": "淨福性生",
+        "explanation": "清淨福性生起，欣上妙定、有樂不受而福漸生。"
+       },
+       {
+        "term": "福生天",
+        "explanation": "四禪第一天。"
+       },
+       {
+        "term": "四禪",
+        "explanation": "色界第四層禪定，福生天為其第一天。"
+       },
+       {
+        "term": "苦壞雙超",
+        "explanation": "苦與壞兩者都超越。"
        },
        {
         "term": "淨福",
-        "explanation": "清淨的福德。與有染之福不同，淨福離欲染而生，能資助修道不引生死。"
+        "explanation": "離染的清淨之福。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "粗重相互消滅，清淨福性生起，這樣的一類名叫福生天。",
+      "colloquial_translation": "粗重的相都滅了，淨福的性生出來，這一類叫福生天。",
+      "dharma_analysis": "麁重相滅，淨福性生，如是一類名福生天，是四禪第一天。憨山說厭下苦樂，故云麤重相滅；欣上妙定，故云淨福性生；以離下染，故云淨福。交光說麤重相滅者，苦壞雙超；淨福性生者，有樂不受福，自積漸生。依此義，淨福性生兩家說法不同：憨山說欣上妙定，交光說有樂不受福而漸生，並陳。",
+      "terms": [
+       {
+        "term": "麁重相滅",
+        "explanation": "粗重的苦樂相狀消滅，厭下苦樂而雙超其壞。"
+       },
+       {
+        "term": "淨福性生",
+        "explanation": "清淨福性生起，欣上妙定、有樂不受而福漸生。"
+       },
+       {
+        "term": "福生天",
+        "explanation": "四禪第一天。"
+       },
+       {
+        "term": "四禪",
+        "explanation": "色界第四層禪定，福生天為其第一天。"
+       },
+       {
+        "term": "苦壞雙超",
+        "explanation": "苦與壞兩者都超越。"
+       },
+       {
+        "term": "淨福",
+        "explanation": "離染的清淨之福。"
        }
       ]
      }
@@ -1741,7 +3299,7 @@
    "sentence_id": "T19n0945_009_p0006_s005",
    "source_text": "捨心圓融，勝解清淨，福無遮中得妙隨順，窮未來際，如是一類名福愛天。",
    "source_hash": "sha256:307e372032cd",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1779,25 +3337,96 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "捨心圓融，勝解清淨，福沒有遮當中得到妙隨順，窮盡未來際，像這樣一類叫做福愛天。",
-      "colloquial_translation": "捨心圓融無礙，勝解清淨，在福報無遮礙中得到微妙的隨順，窮盡未來際，這一類叫做福愛天。",
-      "dharma_analysis": "福愛天深一層：捨心圓融，勝解清淨，福無遮中而得妙隨順，窮未來際。憨山《楞嚴經通議》說唯一捨心與定心圓融，決定忍可不為異緣引轉，故受用無窮；又自問自答：有漏禪壽命有限，窮未來際只是壽報長遠、動經劫數，非真無盡。這句照破「福報長久即是常住」：劫數再長，福盡還墮，修行人不可把長壽當解脫。行人自照：勝解清淨，便以為已得無盡未來，欣厭定伏惑未斷是否作主？隨順受用不是究竟。",
+      "literal_translation": "捨心圓融，勝解清淨，在福無遮障中得妙隨順，窮盡未來際，這樣的一類名叫福愛天。",
+      "colloquial_translation": "捨心圓融，殊勝的了解清淨，在沒有福遮的狀態中得到妙隨順，直到未來邊際，這一類叫福愛天。",
+      "dharma_analysis": "捨心圓融，勝解清淨，福無遮中得妙隨順，窮未來際，如是一類名福愛天，是四禪第二天。憨山說捨心與定心圓融，於捨心中決定忍可，故云勝解清淨；窮未來際是壽報長遠，非真無盡未來。交光說圓融是純熟而不礙有，妙隨順是大自在。交光說窮未來際是望上二天受報無窮，非真常住；名福愛者，此天福德於有為界中亦可愛樂。依此義，兩家都說非真無盡。",
       "terms": [
        {
+        "term": "捨心圓融",
+        "explanation": "捨心與定心圓融，純熟而不礙有。"
+       },
+       {
+        "term": "勝解清淨",
+        "explanation": "在捨心中決定忍可的殊勝理解，清淨無疑。"
+       },
+       {
+        "term": "福無遮",
+        "explanation": "福沒有遮障。"
+       },
+       {
+        "term": "妙隨順",
+        "explanation": "微妙自在的隨順，福無遮障中得大自在。"
+       },
+       {
+        "term": "窮未來際",
+        "explanation": "受報綿延至未來邊際，壽報長遠而非真常住。"
+       },
+       {
         "term": "福愛天",
-        "explanation": "四禪九天之一，愛樂淨福之天。與福生天不同，此天捨心圓融、福報受用無遮。"
+        "explanation": "四禪第二天。"
        },
        {
-        "term": "勝解",
-        "explanation": "決定忍可、不為異緣引轉的理解。與一般了解不同，勝解是心已決斷、堅定不移的清淨解。"
+        "term": "四禪",
+        "explanation": "色界第四層禪定，福愛天為其第二天。"
        },
        {
-        "term": "捨心",
-        "explanation": "捨棄苦樂二邊的心。與冷漠無情不同，捨心是苦樂俱捨、平等不動的清淨心。"
+        "term": "有為界",
+        "explanation": "有造作的世界。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "捨心圓融，勝解清淨，在福無遮障中得妙隨順，窮盡未來際，這樣的一類名叫福愛天。",
+      "colloquial_translation": "捨心圓融，殊勝的了解清淨，在沒有福遮的狀態中得到妙隨順，直到未來邊際，這一類叫福愛天。",
+      "dharma_analysis": "捨心圓融，勝解清淨，福無遮中得妙隨順，窮未來際，如是一類名福愛天，是四禪第二天。憨山說捨心與定心圓融，於捨心中決定忍可，故云勝解清淨；窮未來際是壽報長遠，非真無盡未來。交光說圓融是純熟而不礙有，妙隨順是大自在。交光說窮未來際是望上二天受報無窮，非真常住；名福愛者，此天福德於有為界中亦可愛樂。依此義，兩家都說非真無盡。",
+      "terms": [
+       {
+        "term": "捨心圓融",
+        "explanation": "捨心與定心圓融，純熟而不礙有。"
+       },
+       {
+        "term": "勝解清淨",
+        "explanation": "在捨心中決定忍可的殊勝理解，清淨無疑。"
+       },
+       {
+        "term": "福無遮",
+        "explanation": "福沒有遮障。"
+       },
+       {
+        "term": "妙隨順",
+        "explanation": "微妙自在的隨順，福無遮障中得大自在。"
+       },
+       {
+        "term": "窮未來際",
+        "explanation": "受報綿延至未來邊際，壽報長遠而非真常住。"
+       },
+       {
+        "term": "福愛天",
+        "explanation": "四禪第二天。"
+       },
+       {
+        "term": "四禪",
+        "explanation": "色界第四層禪定，福愛天為其第二天。"
+       },
+       {
+        "term": "有為界",
+        "explanation": "有造作的世界。"
        }
       ]
      }
@@ -1808,7 +3437,7 @@
    "sentence_id": "T19n0945_009_p0006_s006",
    "source_text": "阿難！",
    "source_hash": "sha256:f4aab294e48a",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1841,18 +3470,35 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "憨山《楞嚴經通議》"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
       "literal_translation": "阿難啊！",
-      "colloquial_translation": "阿難啊！",
-      "dharma_analysis": "「阿難！」的關鍵不在境相多殊勝，而在行人如何接它。憨山《楞嚴經通議》此段議曰，由前欣厭不已，所以經文稱精研捨心相續不斷。喚名之後，佛要把廣果天的底細說破：離前地染備歷四位，如何現出廣德所感，行人何以把福德圓明認作究竟果，都在下文。把這一句放回座上驗：便以為已得究竟果，須進到斷惑，當下便有著落。",
+      "colloquial_translation": "阿難，聽！",
+      "dharma_analysis": "福愛天說完再喚阿難，所呼仍是侍者阿難。呼名把聽者的注意收束到二歧路的分判上：從是天中，有二歧路。呼名標出福愛天已畢、二歧路分判將起的轉折，聽者仍是阿難。",
       "terms": [
        {
-        "term": "歧路",
-        "explanation": "分岔的道路、不同的去向。與正道不同，歧路指同一修法因一念之差而分出的不同結果。"
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "阿難啊！",
+      "colloquial_translation": "阿難，聽！",
+      "dharma_analysis": "福愛天說完再喚阿難，所呼仍是侍者阿難。呼名把聽者的注意收束到二歧路的分判上：從是天中，有二歧路。呼名標出福愛天已畢、二歧路分判將起的轉折，聽者仍是阿難。",
+      "terms": [
+       {
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
        }
       ]
      }
@@ -1863,7 +3509,7 @@
    "sentence_id": "T19n0945_009_p0006_s007",
    "source_text": "從是天中有二歧路：若於先心，無量淨光福德圓明修證而住，如是一類名廣果天。",
    "source_hash": "sha256:f5b8c24434f9",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1905,29 +3551,104 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "從這天中分出兩條歧路：若對於先前的心，以無量淨光、福德圓明修證而安住——這一類便稱為廣果天。",
-      "colloquial_translation": "從這天中分出兩條路：如果對於先前的心，以無量淨光、福德圓明來修證而安住，這一類叫做廣果天。",
-      "dharma_analysis": "憨山《楞嚴經通議》提醒行人，若從發心以來不帶異計直修根本四禪離前地染故無量淨光，備歷四位至此福愛更增勝定故福德圓明。「從是天中有二歧路」擺在這裡，是給修定的人一面鏡子：照見自己的心往哪裡偏。這一句的次第是：從發心以來不帶異計直修根本四禪，果上無量淨光福德圓明修證而住；把福德圓明認作究竟果，便是實報凡夫所感，報盡還墮的門。行人須在此處照見自己：修定福德圓明，淨光無量，欣厭定伏惑未斷是否正在作主？廣果仍是凡夫實報。",
+      "literal_translation": "從這天中有兩條歧路：如果在先心，無量淨光福德圓明，修證而住，這樣的一類名叫廣果天。",
+      "colloquial_translation": "從這個天起有兩條岔路：要是在原先的心上，無量的淨光、福德圓明，修證而住，這一類叫廣果天。",
+      "dharma_analysis": "從是天中有二歧路，若於先心，無量淨光福德圓明修證而住，如是一類名廣果天。憨山說於福愛天中分二岐路，一直往道即至廣果，二迂曲道即至無想；直修根本四禪，離前地染，故云無量淨光。交光說先心即福愛天中妙隨順心，無量淨光即捨俱禪定深而發光，於此光中滋令福德增盛圓明。依此義，無量淨光的來由兩家說法不同，並陳。",
       "terms": [
        {
+        "term": "二歧路",
+        "explanation": "兩條岔路。"
+       },
+       {
+        "term": "先心",
+        "explanation": "原先的心，福愛天中妙隨順心。"
+       },
+       {
+        "term": "無量淨光",
+        "explanation": "沒有限量的清淨光。"
+       },
+       {
+        "term": "福德圓明",
+        "explanation": "福德增盛至圓滿明亮，在無量淨光中滋長成就。"
+       },
+       {
+        "term": "修證而住",
+        "explanation": "依根本四禪修行證得而安住，直往廣果天。"
+       },
+       {
         "term": "廣果天",
-        "explanation": "四禪九天之一，凡夫實報之頂。與無想天不同，此天直修根本禪、福德圓明而感。"
+        "explanation": "四禪第三天。"
        },
        {
-        "term": "異計",
-        "explanation": "錯誤的計較執著。與正見不同，異計指修定中夾帶「我常、我證」等邪執。"
+        "term": "福愛天",
+        "explanation": "四禪第二天。"
        },
        {
-        "term": "淨光",
-        "explanation": "清淨的光明，定中所發的清淨光德。無量淨光福德圓明謂定光與福德圓滿顯明；與世間光亮不同，淨光是心清淨所發的智慧光明。"
+        "term": "直往道",
+        "explanation": "直接前往廣果的道。"
        },
        {
-        "term": "福德",
-        "explanation": "修善修定所感的福報資糧。廣果天以無量淨光福德圓明修證而住，謂其定福圓滿；與般若功德不同，天福雖廣仍屬有漏，未離生死。"
+        "term": "迂曲道",
+        "explanation": "繞彎前往無想的道。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "從這天中有兩條歧路：如果在先心，無量淨光福德圓明，修證而住，這樣的一類名叫廣果天。",
+      "colloquial_translation": "從這個天起有兩條岔路：要是在原先的心上，無量的淨光、福德圓明，修證而住，這一類叫廣果天。",
+      "dharma_analysis": "從是天中有二歧路，若於先心，無量淨光福德圓明修證而住，如是一類名廣果天。憨山說於福愛天中分二岐路，一直往道即至廣果，二迂曲道即至無想；直修根本四禪，離前地染，故云無量淨光。交光說先心即福愛天中妙隨順心，無量淨光即捨俱禪定深而發光，於此光中滋令福德增盛圓明。依此義，無量淨光的來由兩家說法不同，並陳。",
+      "terms": [
+       {
+        "term": "二歧路",
+        "explanation": "兩條岔路。"
+       },
+       {
+        "term": "先心",
+        "explanation": "原先的心，福愛天中妙隨順心。"
+       },
+       {
+        "term": "無量淨光",
+        "explanation": "沒有限量的清淨光。"
+       },
+       {
+        "term": "福德圓明",
+        "explanation": "福德增盛至圓滿明亮，在無量淨光中滋長成就。"
+       },
+       {
+        "term": "修證而住",
+        "explanation": "依根本四禪修行證得而安住，直往廣果天。"
+       },
+       {
+        "term": "廣果天",
+        "explanation": "四禪第三天。"
+       },
+       {
+        "term": "福愛天",
+        "explanation": "四禪第二天。"
+       },
+       {
+        "term": "直往道",
+        "explanation": "直接前往廣果的道。"
+       },
+       {
+        "term": "迂曲道",
+        "explanation": "繞彎前往無想的道。"
        }
       ]
      }
@@ -1938,7 +3659,7 @@
    "sentence_id": "T19n0945_009_p0006_s008",
    "source_text": "若於先心，雙厭苦樂，精研捨心相續不斷，圓窮捨道身心俱滅，心慮灰凝經五百劫；",
    "source_hash": "sha256:0a3f2af74e58",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -1976,29 +3697,112 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "倘若對於先前的心，他把苦與樂雙雙厭離，精研捨心、相續不斷，圓滿窮盡捨道，弄得身心俱滅，心慮如灰凝滯，歷經五百劫之久；",
-      "colloquial_translation": "如果對於先前的心，雙雙厭離苦和樂，精研捨心相續不斷，圓滿窮盡捨道、身心都滅了，心慮如灰凝滯，經過五百劫；",
-      "dharma_analysis": "日常打坐讀經之際，壓住想念，心如灰凝，正是此境的縮影；想心不行如冰夾魚，灰凝不是寂滅，心便穩得住。憨山《楞嚴經通議》提醒行人，精研捨心相續不斷至福愛遍窮捨道，捨心既亡身心亦泯計此無想為涅槃。「若於先心」這一句，要放在無想天的次第裡讀。把因果連起來看：雙厭苦樂精研捨心相續不斷而圓窮捨道，現出身心俱滅心慮灰凝經五百劫；若把六識暫不行認作涅槃，以生滅為因不能發明不生滅性，報盡還墮。",
+      "literal_translation": "若在前心已能雙厭苦與樂，精研捨心、相續不斷，圓滿窮究捨道，身心俱滅、心慮灰凝，歷經五百劫，",
+      "colloquial_translation": "若在原先的心上，苦和樂都厭，精細研究捨心接續不斷，捨道窮到底，身心都滅，心思像灰一樣凝住，過五百劫；",
+      "dharma_analysis": "若於先心，雙厭苦樂，精研捨心相續不斷，圓窮捨道身心俱滅，心慮灰凝經五百劫，是歧路中另一條。憨山說從福愛分出乃外道天，以修四禪帶有異計。至福愛天遍窮捨道故云圓窮。憨山說捨心既亡身心亦泯故云俱滅，計此無想為涅槃。交光說圓窮者必求究竟，在定中渾成晦昧冥然一空，正彼妄取為涅槃果。依此義，涅槃是此一路的妄取。",
       "terms": [
        {
+        "term": "雙厭苦樂",
+        "explanation": "對苦與樂兩者都厭。"
+       },
+       {
+        "term": "精研捨心",
+        "explanation": "精細研求捨心至究竟，帶異計而分出外道一路。"
+       },
+       {
+        "term": "相續不斷",
+        "explanation": "捨心的研求接續不斷，中間不曾間斷停歇。"
+       },
+       {
+        "term": "圓窮捨道",
+        "explanation": "圓滿窮盡捨的道路，必求究竟而渾成晦昧空境。"
+       },
+       {
+        "term": "身心俱滅",
+        "explanation": "捨心既亡、身心亦泯，妄計此無想為涅槃。"
+       },
+       {
+        "term": "心慮灰凝",
+        "explanation": "心思慮如灰燼般凝住，晦昧冥然成一空境。"
+       },
+       {
+        "term": "五百劫",
+        "explanation": "長達五百大劫的時長，心慮灰凝所經歷者。"
+       },
+       {
+        "term": "涅槃",
+        "explanation": "寂滅解脫，此處為妄取之果。"
+       },
+       {
         "term": "無想天",
-        "explanation": "四禪九天之一，外道修無想定所生之天。與廣果天不同，此天計無想為涅槃，壽五百劫。"
+        "explanation": "四禪第四天，外道天。"
        },
        {
-        "term": "灰凝",
-        "explanation": "如灰燼凝結不動。與寂滅不同，灰凝指想心不行、心慮凝止的枯定相貌。"
+        "term": "外道",
+        "explanation": "異計的修行者。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "若在前心已能雙厭苦與樂，精研捨心、相續不斷，圓滿窮究捨道，身心俱滅、心慮灰凝，歷經五百劫，",
+      "colloquial_translation": "若在原先的心上，苦和樂都厭，精細研究捨心接續不斷，捨道窮到底，身心都滅，心思像灰一樣凝住，過五百劫；",
+      "dharma_analysis": "若於先心，雙厭苦樂，精研捨心相續不斷，圓窮捨道身心俱滅，心慮灰凝經五百劫，是歧路中另一條。憨山說從福愛分出乃外道天，以修四禪帶有異計。至福愛天遍窮捨道故云圓窮。憨山說捨心既亡身心亦泯故云俱滅，計此無想為涅槃。交光說圓窮者必求究竟，在定中渾成晦昧冥然一空，正彼妄取為涅槃果。依此義，涅槃是此一路的妄取。",
+      "terms": [
+       {
+        "term": "雙厭苦樂",
+        "explanation": "對苦與樂兩者都厭。"
        },
        {
-        "term": "捨心",
-        "explanation": "捨離苦樂、平等放捨的心，第四禪捨受所攝。精研捨心是專修捨離二邊的定行；與冷漠不同，捨心是離苦樂二受、心平等安住。"
+        "term": "精研捨心",
+        "explanation": "精細研求捨心至究竟，帶異計而分出外道一路。"
        },
        {
-        "term": "身心",
-        "explanation": "身體與心念的合稱，指修行者依正二報的整體。身是四大所成的色身，心是能覺能知的識心；身心圓淨謂身無煩惱相續、心無妄想攀緣。"
+        "term": "相續不斷",
+        "explanation": "捨心的研求接續不斷，中間不曾間斷停歇。"
+       },
+       {
+        "term": "圓窮捨道",
+        "explanation": "圓滿窮盡捨的道路，必求究竟而渾成晦昧空境。"
+       },
+       {
+        "term": "身心俱滅",
+        "explanation": "捨心既亡、身心亦泯，妄計此無想為涅槃。"
+       },
+       {
+        "term": "心慮灰凝",
+        "explanation": "心思慮如灰燼般凝住，晦昧冥然成一空境。"
+       },
+       {
+        "term": "五百劫",
+        "explanation": "長達五百大劫的時長，心慮灰凝所經歷者。"
+       },
+       {
+        "term": "涅槃",
+        "explanation": "寂滅解脫，此處為妄取之果。"
+       },
+       {
+        "term": "無想天",
+        "explanation": "四禪第四天，外道天。"
+       },
+       {
+        "term": "外道",
+        "explanation": "異計的修行者。"
        }
       ]
      }
@@ -2009,7 +3813,7 @@
    "sentence_id": "T19n0945_009_p0006_s009",
    "source_text": "是人既以生滅為因，不能發明不生滅性，初半劫滅，後半劫生，如是一類名無想天。",
    "source_hash": "sha256:3e666f1fb133",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -2047,21 +3851,120 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "這個人既然拿生滅作因，便發明不了不生滅的本性，初半劫想滅、後半劫想生——這一類，稱為無想天。",
-      "colloquial_translation": "這個人既然以生滅的心為因，不能發明不生滅的本性，初半劫想滅、後半劫想生，這一類叫做無想天。",
-      "dharma_analysis": "這句判明無想天的虛妄：以生滅為因，不能發明其不生滅性，初半劫滅、後半劫生。憨山《楞嚴經通議》說此天人只見六識暫不行，如冰夾魚，不知微細生滅，妄謂涅槃；生時半劫有想、滅時半劫復生，中間一向無想。啟發很深：用生滅的方法，證不到不生滅的理；實修的著力處，在回頭認取不生滅的真心，而非把心壓到不動。前因在修四禪帶有異計，境上初半劫滅後半劫生，中間一向無想；行人把六識暫不行認作涅槃，以生滅為因不能發明不生滅性，報盡還墮，截住此念是關鍵。",
+      "literal_translation": "這種人既以生滅為因，不能發明不生滅性，初半劫滅，後半劫生，這樣的一類名叫無想天。",
+      "colloquial_translation": "這人既把生滅當作因，沒法顯發不生滅的性，前半劫滅了想，後半劫又生想，這一類叫無想天。",
+      "dharma_analysis": "是人既以生滅為因，不能發明不生滅性，初半劫滅，後半劫生，如是一類名無想天。憨山說此天人初由不了不生滅心，唯以欣厭勞累，是以生滅為因；但見六識暫爾不行，不知微細生滅，妄謂涅槃。交光說是人下四句出其無常之故，初半劫滅者初生習定半劫始滅想，後半劫生者報盡定銷半劫復生想。依此義，無想並非真滅，而是初半劫滅、後半劫又生。",
       "terms": [
        {
-        "term": "不生滅性",
-        "explanation": "不生不滅的真心體性。與無想的凝止不同，不生滅性是本來常住、非修造而有的妙覺明心。"
+        "term": "生滅為因",
+        "explanation": "以欣厭勞累的生滅心為修因，不了不生滅心。"
        },
        {
-        "term": "半劫滅生",
-        "explanation": "無想天初半劫入滅、後半劫復生。與真涅槃不同，這是異熟果報的生滅相，證明無想非究竟。"
+        "term": "不生滅性",
+        "explanation": "本具不生不滅的心性，無想天人未能發明者。"
+       },
+       {
+        "term": "發明",
+        "explanation": "顯發了明本具的心性，此處指悟明不生滅心。"
+       },
+       {
+        "term": "初半劫滅",
+        "explanation": "初生此天習定，經半劫之後想心始滅。"
+       },
+       {
+        "term": "後半劫生",
+        "explanation": "報盡定銷之後，經半劫想心又重新生起。"
+       },
+       {
+        "term": "無想天",
+        "explanation": "四禪第四天。"
+       },
+       {
+        "term": "生滅",
+        "explanation": "心念的生起與滅去，微細生滅未斷而妄謂涅槃。"
+       },
+       {
+        "term": "六識",
+        "explanation": "眼耳鼻舌身意六識。"
+       },
+       {
+        "term": "涅槃",
+        "explanation": "寂滅解脫，此處為妄謂之果。"
+       },
+       {
+        "term": "無常",
+        "explanation": "不恆常。"
+       },
+       {
+        "term": "欣厭",
+        "explanation": "欣上厭下，厭下苦麤障、欣上淨妙離。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "這種人既以生滅為因，不能發明不生滅性，初半劫滅，後半劫生，這樣的一類名叫無想天。",
+      "colloquial_translation": "這人既把生滅當作因，沒法顯發不生滅的性，前半劫滅了想，後半劫又生想，這一類叫無想天。",
+      "dharma_analysis": "是人既以生滅為因，不能發明不生滅性，初半劫滅，後半劫生，如是一類名無想天。憨山說此天人初由不了不生滅心，唯以欣厭勞累，是以生滅為因；但見六識暫爾不行，不知微細生滅，妄謂涅槃。交光說是人下四句出其無常之故，初半劫滅者初生習定半劫始滅想，後半劫生者報盡定銷半劫復生想。依此義，無想並非真滅，而是初半劫滅、後半劫又生。",
+      "terms": [
+       {
+        "term": "生滅為因",
+        "explanation": "以欣厭勞累的生滅心為修因，不了不生滅心。"
+       },
+       {
+        "term": "不生滅性",
+        "explanation": "本具不生不滅的心性，無想天人未能發明者。"
+       },
+       {
+        "term": "發明",
+        "explanation": "顯發了明本具的心性，此處指悟明不生滅心。"
+       },
+       {
+        "term": "初半劫滅",
+        "explanation": "初生此天習定，經半劫之後想心始滅。"
+       },
+       {
+        "term": "後半劫生",
+        "explanation": "報盡定銷之後，經半劫想心又重新生起。"
+       },
+       {
+        "term": "無想天",
+        "explanation": "四禪第四天。"
+       },
+       {
+        "term": "生滅",
+        "explanation": "心念的生起與滅去，微細生滅未斷而妄謂涅槃。"
+       },
+       {
+        "term": "六識",
+        "explanation": "眼耳鼻舌身意六識。"
+       },
+       {
+        "term": "涅槃",
+        "explanation": "寂滅解脫，此處為妄謂之果。"
+       },
+       {
+        "term": "無常",
+        "explanation": "不恆常。"
+       },
+       {
+        "term": "欣厭",
+        "explanation": "欣上厭下，厭下苦麤障、欣上淨妙離。"
        }
       ]
      }
@@ -2072,7 +3975,7 @@
    "sentence_id": "T19n0945_009_p0006_s010",
    "source_text": "阿難！",
    "source_hash": "sha256:f4aab294e48a",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -2105,18 +4008,35 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "憨山《楞嚴經通議》"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
       "literal_translation": "阿難啊！",
-      "colloquial_translation": "阿難啊！",
-      "dharma_analysis": "讀到「阿難！」，心要先穩住：境再奇，先問它的來歷。這一喚是轉場：前境已判，四禪將現，它的來路與誤認之處，須逐句看清。憨山《楞嚴經通議》此段議曰，由前欣厭不已，所以經文稱精研捨心相續不斷。落到自己身上看：「阿難！」時，此一誤認最易發生；不動是功用純熟，境便只是境。這一句的要害，只在把苦樂不動認作真不動地一念，截住它，全境自解。",
+      "colloquial_translation": "阿難，聽！",
+      "dharma_analysis": "四禪四天說完再呼阿難，所呼仍是侍者阿難。呼名把四天的列名收束起來，轉到四禪的總判：此四勝流，苦樂境不能動。呼名標出列名已畢、總判將起的轉折，聽者仍是阿難。",
       "terms": [
        {
-        "term": "不動地",
-        "explanation": "不為苦樂境所動的境界。與真不動不同，四禪不動是功用修成，壽盡還捨，非無為真地。"
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "阿難啊！",
+      "colloquial_translation": "阿難，聽！",
+      "dharma_analysis": "四禪四天說完再呼阿難，所呼仍是侍者阿難。呼名把四天的列名收束起來，轉到四禪的總判：此四勝流，苦樂境不能動。呼名標出列名已畢、總判將起的轉折，聽者仍是阿難。",
+      "terms": [
+       {
+        "term": "阿難",
+        "explanation": "佛弟子，侍者，多聞第一。"
        }
       ]
      }
@@ -2127,7 +4047,7 @@
    "sentence_id": "T19n0945_009_p0006_s011",
    "source_text": "此四勝流，一切世間諸苦樂境所不能動。",
    "source_hash": "sha256:d0fb5ff8fe2a",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -2161,18 +4081,80 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》",
-      "交光《楞嚴經正脈疏》"
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "這四種勝流，一切世間諸苦樂境都不能動。",
-      "colloquial_translation": "這四類天人，一切世間的苦樂境界都動搖不了他們。",
-      "dharma_analysis": "四禪的受用是苦樂不能動：一切世間諸苦樂境所不能動。憨山《楞嚴經通議》說此天離八災患、不為三災所動，故名不動地。交光《楞嚴經正脈疏》指出定慧均等、能捨苦樂。這一層要拆穿的，是「境動不了我即是解脫」：境不動心，可能只是定力深厚，心體未明時，定退境還會動。修行人要守住的，是借不動修明：定中回觀能動不能動的自心，才是真功夫。境的來路是離八災患勝前地，定慧均等能捨苦樂功用純熟。",
+      "literal_translation": "這四種勝流，一切世間各種苦樂境都不能動搖。",
+      "colloquial_translation": "這四種勝流，世間所有苦和樂的境都動搖不了。",
+      "dharma_analysis": "此四勝流，一切世間諸苦樂境所不能動，是四禪四天的共同之德。憨山說這是結德四禪四天名，此天離八災患，勝前地故名不動地；以有劫數壽盡還捨，故云非真不動；前三乃實報凡夫，此名外道天。交光說同修雙捨，故二境莫動；又引溫陵說四禪不為三災所動，名不動地。依此義，不動地的緣由兩家說法不同：憨山說離八災患，溫陵說不為三災所動，並陳。",
       "terms": [
        {
+        "term": "四勝流",
+        "explanation": "福生、福愛、廣果、無想四天。"
+       },
+       {
         "term": "苦樂境",
-        "explanation": "苦與樂的外境。與內心苦樂不同，苦樂境指外在順逆境界，四禪定力能使之不動心。"
+        "explanation": "世間苦受與樂受的境界，雙捨者不為所動。"
+       },
+       {
+        "term": "不能動",
+        "explanation": "苦樂二境無法動搖其定心，三災亦不能動。"
+       },
+       {
+        "term": "不動地",
+        "explanation": "四禪之名。"
+       },
+       {
+        "term": "八災患",
+        "explanation": "尋、伺、苦、樂、憂、喜、出息、入息八患。"
+       },
+       {
+        "term": "四禪",
+        "explanation": "色界第四層禪定，四天共具不動之德。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi",
+      "jiaoguang_zhengmai"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "這四種勝流，一切世間各種苦樂境都不能動搖。",
+      "colloquial_translation": "這四種勝流，世間所有苦和樂的境都動搖不了。",
+      "dharma_analysis": "此四勝流，一切世間諸苦樂境所不能動，是四禪四天的共同之德。憨山說這是結德四禪四天名，此天離八災患，勝前地故名不動地；以有劫數壽盡還捨，故云非真不動；前三乃實報凡夫，此名外道天。交光說同修雙捨，故二境莫動；又引溫陵說四禪不為三災所動，名不動地。依此義，不動地的緣由兩家說法不同：憨山說離八災患，溫陵說不為三災所動，並陳。",
+      "terms": [
+       {
+        "term": "四勝流",
+        "explanation": "福生、福愛、廣果、無想四天。"
+       },
+       {
+        "term": "苦樂境",
+        "explanation": "世間苦受與樂受的境界，雙捨者不為所動。"
+       },
+       {
+        "term": "不能動",
+        "explanation": "苦樂二境無法動搖其定心，三災亦不能動。"
+       },
+       {
+        "term": "不動地",
+        "explanation": "四禪之名。"
+       },
+       {
+        "term": "八災患",
+        "explanation": "尋、伺、苦、樂、憂、喜、出息、入息八患。"
+       },
+       {
+        "term": "四禪",
+        "explanation": "色界第四層禪定，四天共具不動之德。"
        }
       ]
      }
@@ -2183,7 +4165,7 @@
    "sentence_id": "T19n0945_009_p0006_s012",
    "source_text": "雖非無為真不動地，有所得心功用純熟，名為四禪。",
    "source_hash": "sha256:6b876215a306",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -2217,25 +4199,78 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "憨山《楞嚴經通議》"
+      "hanshan_tongyi"
      ],
      "created_at": "2026-12-15T17:25:00+08:00",
      "content": {
-      "literal_translation": "雖然不是無為的真不動地，有所得心功用純熟，名為四禪。",
-      "colloquial_translation": "雖然這不是無為的真不動地，但有所得的心功用已經純熟，這就叫做四禪。",
-      "dharma_analysis": "四禪定名落在「雖非無為」：不是無為真不動地，只是有所得心功用純熟。憨山《楞嚴經通議》說凡夫修定味著受生名有所得，以定慧均等能捨苦樂名功用純熟；器非常、情俱生滅，故非真不動。「有所得」三字照破一切修定者的病根：心裡有個「我得」在，定再深也是有漏。落到實修上，要守的是得而無得：功用純熟了，更要放下得心。這一境的鏈條是：定慧均等能捨苦樂功用純熟，境現雖非無為真不動地，有所得之心功用純熟，誤認把苦樂不動認作真不動地。",
+      "literal_translation": "雖然不是無為真不動地，有所得心，功用純熟，名叫四禪。",
+      "colloquial_translation": "雖然不是無為的真不動地，是有所得的心，功用練到純熟，叫作四禪。",
+      "dharma_analysis": "雖非無為真不動地，有所得心功用純熟，名為四禪，是以四禪為有為之定。憨山說以有劫數壽盡還捨，故云非真不動；凡夫修定味著受生，名有所得；以定慧均等，能捨苦樂，名功用純熟。依此義，非無為、有所得、功用純熟三者相連：功用純熟而仍有所得，所以只是有為的不動，不是無為的真不動。",
       "terms": [
        {
         "term": "無為",
-        "explanation": "不生不滅、非造作而有的真理。與有為功用不同，無為不假修造，是心體本然的常住。"
+        "explanation": "不造作的真境。"
+       },
+       {
+        "term": "真不動地",
+        "explanation": "無為的真正不動境界，有為四禪所未達到者。"
        },
        {
         "term": "有所得心",
-        "explanation": "心裡有個「我已得」在。與無所得不同，有所得心是味著定境、執著證量的有漏心。"
+        "explanation": "執著有所得的心，修定味著受生而未捨。"
        },
        {
         "term": "功用純熟",
-        "explanation": "修定功夫純熟圓滿。與初學不同，純熟指定慧均等、捨苦樂自在的熟練功用。"
+        "explanation": "定慧均等、用功至純熟，能捨苦樂的功夫。"
+       },
+       {
+        "term": "四禪",
+        "explanation": "色界第四層禪定，功用純熟而仍屬有為之定。"
+       },
+       {
+        "term": "非真不動",
+        "explanation": "並非無為的真不動，劫數壽盡後仍須捨去。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_tongyi"
+     ],
+     "created_at": "2026-12-19T19:43:39+08:00",
+     "content": {
+      "literal_translation": "雖然不是無為真不動地，有所得心，功用純熟，名叫四禪。",
+      "colloquial_translation": "雖然不是無為的真不動地，是有所得的心，功用練到純熟，叫作四禪。",
+      "dharma_analysis": "雖非無為真不動地，有所得心功用純熟，名為四禪，是以四禪為有為之定。憨山說以有劫數壽盡還捨，故云非真不動；凡夫修定味著受生，名有所得；以定慧均等，能捨苦樂，名功用純熟。依此義，非無為、有所得、功用純熟三者相連：功用純熟而仍有所得，所以只是有為的不動，不是無為的真不動。",
+      "terms": [
+       {
+        "term": "無為",
+        "explanation": "不造作的真境。"
+       },
+       {
+        "term": "真不動地",
+        "explanation": "無為的真正不動境界，有為四禪所未達到者。"
+       },
+       {
+        "term": "有所得心",
+        "explanation": "執著有所得的心，修定味著受生而未捨。"
+       },
+       {
+        "term": "功用純熟",
+        "explanation": "定慧均等、用功至純熟，能捨苦樂的功夫。"
+       },
+       {
+        "term": "四禪",
+        "explanation": "色界第四層禪定，功用純熟而仍屬有為之定。"
+       },
+       {
+        "term": "非真不動",
+        "explanation": "並非無為的真不動，劫數壽盡後仍須捨去。"
        }
       ]
      }
