@@ -3,7 +3,7 @@
   "sutra_name": "楞嚴經",
   "version_id": "v4_claude_1",
   "state": "awaiting_checkpoint",
-  "current_segment": "C3",
+  "current_segment": "C4",
   "neon_completed": {
     "segments": [
       1,
@@ -61,7 +61,7 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "checkpoint",
+      "status": "passed",
       "checkpoint": {
         "state": "CHECKPOINT",
         "sutra": "lengyan",
@@ -80,7 +80,16 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "pending"
+      "status": "checkpoint",
+      "checkpoint": {
+        "state": "CHECKPOINT",
+        "sutra": "lengyan",
+        "segment": "C4",
+        "batches": "L-061-L-080",
+        "done": 20,
+        "failed": [],
+        "awaiting": "Muse 三層門驗收"
+      }
     },
     {
       "segment": "C5",
@@ -684,122 +693,182 @@
     "L-061": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-061.json",
+      "self_check": "pass",
+      "note": "段首批停點；p0017_s003-p0026_s001；無 insufficient_excerpt；0021_s002 引後句 s003 摘錄 p0136（牒文涵蓋本句）；首試驗證 core 詞無條與字數不足，修正 1 次"
     },
     "L-062": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-062.json",
+      "self_check": "pass",
+      "note": "p0027_s001-p0030_s002；無 insufficient；0027–0029_s002 憨山引後句 s007 摘錄 p0045（議曰段重述本句）；0029_s003/s006/s009、0030_s001 鄰句旁證；試跑修正 1 次"
     },
     "L-063": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-063.json",
+      "self_check": "pass",
+      "note": "p0030_s003-p0033_s003；無 insufficient；0031_s002/s003 引鄰句 p0168/p0169/p0054（該段逐字重述本句）；試跑修正 1 次"
     },
     "L-064": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-064.json",
+      "self_check": "pass",
+      "note": "p0034_s001-p0036_s004；無 insufficient；引句皆本句自有摘錄；試跑修正 1 次（字數帶、和合立條）"
     },
     "L-065": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-065.json",
+      "self_check": "pass",
+      "note": "p0037_s001-p0039_s002；insufficient 1（0037_s003 冷熱毒：交光牒涵蓋但判釋只釋和合俱生變異，憨山無涉，已查鄰句）；引孤山句帶完整引號（驗證器允許 。」收尾）；試跑修正 1 次"
     },
     "L-066": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-066.json",
+      "self_check": "pass",
+      "note": "p0039_s003-p0042_s001；無 insufficient；0039_s004 交光引鄰句 p0263（牒涵蓋前半，後半僅經文義）；試跑修正 1 次（字數帶、引號起首）"
     },
     "L-067": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-067.json",
+      "self_check": "pass",
+      "note": "p0042_s002-p0044_s005；insufficient 1（0043_s005 三七日漏盡：本句與鄰句 p0320/憨山 p0079 皆不直釋，已查鄰句）；試跑修正 1 次（字數帶、菩提/聞性核心詞立條、開頭重複）"
     },
     "L-068": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-068.json",
+      "self_check": "pass",
+      "note": "p0044_s006-p0047_s004；無 insufficient；試跑修正 1 次（字數帶、須菩提核心詞立條）"
     },
     "L-069": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-069.json",
+      "self_check": "pass",
+      "note": "p0047_s005-p0050_s003；無 insufficient；試跑修正 1 次（字數帶、開頭重複）"
     },
     "L-070": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-070.json",
+      "self_check": "pass",
+      "note": "p0050_s004–p0052_s003，無 insufficient；試跑修正字數帶與開頭重複"
     },
     "L-071": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-071.json",
+      "self_check": "pass",
+      "note": "p0052_s004–p0053_s007；insufficient：0052_s004、0053_s007；鄰句引據：0053_s001（p0470/p0472）、0053_s006（p0485）；試跑修正開頭重複"
     },
     "L-072": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 0,
+      "output_file": "output/lengyan/out-batch-L-072.json",
+      "self_check": "pass",
+      "note": "p0053_s008–p0054_s006；insufficient：0053_s010、0053_s011、0054_s005；鄰句引據：0054_s001（p0503）；首次即通過"
     },
     "L-073": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-073.json",
+      "self_check": "pass",
+      "note": "p0054_s007–p0056_s005；無 insufficient；鄰句引據：0055_s003（p0534）、0055_s005（p0539）、0056_s001（p0547）；試跑修正引句與名相"
     },
     "L-074": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-074.json",
+      "self_check": "pass",
+      "note": "p0056_s006–p0058_s001；insufficient：0056_s007（呼告）、0058_s001（卷末題）；無鄰句引據；試跑修正字數帶與直譯"
     },
     "L-075": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-075.json",
+      "self_check": "pass",
+      "note": "p0001_s001–p0004_s003（卷六首）；insufficient：0001_s001、0002_s001、0004_s001；鄰句引據：0003_s003/004/006/007/008/010 引憨山 p0007 議曰、0003_s006 引交光 p0056（皆直釋本句經文）；試跑修正名相與字數帶"
     },
     "L-076": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-076.json",
+      "self_check": "pass",
+      "note": "p0004_s004–p0004_s018；insufficient：0004_s004（呼告）；無鄰句引據；試跑修正名相"
     },
     "L-077": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-077.json",
+      "self_check": "pass",
+      "note": "p0004_s019–p0004_s033；無 insufficient；鄰句引據：0004_s027（引鄰句 0004_s028 所附 p0030/p0119）；試跑修正（驗證首次即過，retries 計草稿試跑）"
     },
     "L-078": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-078.json",
+      "self_check": "pass",
+      "note": "p0004_s034–p0004_s048；無 insufficient；鄰句引據：0004_s043（引鄰句 0004_s044 所附 p0139）；試跑修正簡體字檢查（皇后之后）"
     },
     "L-079": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-079.json",
+      "self_check": "pass",
+      "note": "p0004_s049–p0004_s063；無 insufficient；無鄰句引據；試跑修正開頭重複（對想脫離）"
     },
     "L-080": {
       "segment": "C4",
       "sentences": 15,
-      "status": "pending",
-      "retries": 0
+      "status": "done",
+      "retries": 1,
+      "output_file": "output/lengyan/out-batch-L-080.json",
+      "self_check": "pass",
+      "note": "p0004_s064–p0005_s009；無 insufficient；無鄰句引據；試跑修正字數帶、直譯、簡體檢查、名相、法義開頭重複"
     },
     "L-081": {
       "segment": "C5",
