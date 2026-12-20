@@ -1,0 +1,712 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T14n0475",
+ "batch_no": 5,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T14n0475_001_p0010_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "那時長者子寶積說完這首偈頌，稟白佛說：「世尊啊！",
+    "colloquial_translation": "那時長者子寶積講完偈頌，向佛稟告：「世間所尊的佛啊！",
+    "dharma_analysis": "寶積歎佛的偈頌說完，轉向佛陳請，開口先稱世尊。說話者是長者子寶積，被稱呼的是佛；這個呼告不另立義理判斷，義理落在稱佛為世間所尊，並以此作為請問的起點。",
+    "terms": [
+     {
+      "term": "寶積",
+      "explanation": "長者子之名，梵名 Ratnākara。與維摩詰不同，是請問佛國淨土的長者子。"
+     },
+     {
+      "term": "世尊",
+      "explanation": "佛的通號，梵名 Bhagavat，意為世間所尊者。與如來不同，是稱呼佛時表示世間所尊重。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「爾時長者子寶積說此偈已，白佛言：世尊」：寶積說完偈後稟白佛，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句無可引的直釋，依句本身的字義與前後語勢落筆，不引據。已查本句摘錄段落：T38n1775_j01_p0197、T38n1775_j01_p0199、X18n0338_j06_p0126、X18n0338_j07_p0001、X18n0338_j07_p0002、X18n0338_j07_p0003。",
+    "q4_landing": "落點止於世尊。",
+    "q5_terms": "專名清單：寶積→已釋；世尊→已釋。",
+    "q6_redundancy": "與前一句偈末讚佛不同，這句為寶積向世尊陳請的開端。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0010_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "sengzhao_weimo_zhu",
+    "zhiyi_weimo_wenshu"
+   ],
+   "content": {
+    "literal_translation": "這五百位長者的兒子，都已經發起阿耨多羅三藐三菩提之心，希望聽聞如何得到佛國土的清淨，只願世尊宣說諸菩薩淨土的修行！」",
+    "colloquial_translation": "這五百個長者之子，都已發了無上正遍知的心，願意聽聞怎樣得到清淨的佛國土，只求世尊為大家講說菩薩淨土的修行！」",
+    "dharma_analysis": "寶積陳請兩事：五百長者子已發無上正遍知心，願聞得佛國土清淨，並請佛說菩薩淨土之行。肇曰說，阿耨多羅秦言無上，三藐三菩提秦言正遍知，諸長者子久已發無上心而未修淨土，所以寶積俱詣，如來現蓋，皆啟其萌；智顗文疏說，前請說佛國果，後請說佛國因，先果後因，是因為聽者慕果而後行因。",
+    "terms": [
+     {
+      "term": "阿耨多羅三藐三菩提",
+      "explanation": "梵名 anuttara-samyak-sambodhi，秦言無上正遍知。與二乘菩提不同，肇曰說道莫之大，無上也。"
+     },
+     {
+      "term": "佛國土",
+      "explanation": "佛所化的國土。與一般國土不同，是長者子所願聞其清淨的果。"
+     },
+     {
+      "term": "淨土之行",
+      "explanation": "修成淨土的行法。與淨土之果不同，是請說佛國的因。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0199",
+     "quote": "肇曰：阿耨多羅，秦言無上。",
+     "supports": "肇曰：阿耨多羅，秦言無上"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0199",
+     "quote": "三藐三菩提，秦言正遍知。",
+     "supports": "三藐三菩提，秦言正遍知"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0199",
+     "quote": "諸長者子久已發無上心而未修淨土，所以寶積俱詣，如來現蓋，皆啟其萌也。",
+     "supports": "諸長者子久已發無上心而未修淨土"
+    },
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0021",
+     "quote": "二、明正請，有二意：一、「願聞得佛國土」是請說佛國果；",
+     "supports": "「願聞得佛國土」是請說佛國果"
+    },
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0021",
+     "quote": "次請說佛國因者，淨國之果必藉勝因，大眾若聞淨國之果，則慕果行因，故願請說因也。",
+     "supports": "次請說佛國因者"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「是五百長者子，皆已發阿耨多羅三藐三菩提心……唯願世尊說諸菩薩淨土之行」：五百長者子已發無上正遍知心，願聞佛國清淨並請說淨土之行，無歧義。",
+    "q2_enumeration": "逐項對位：五百長者子已發無上心（肇曰）；願聞佛國土清淨為請說佛國果（智顗）；唯願說菩薩淨土之行為請說佛國因（智顗）。",
+    "q3_attribution": "僧肇注引句回對 T38n1775_j01_p0199「肇曰：阿耨多羅，秦言無上。」；僧肇注引句回對 T38n1775_j01_p0199「三藐三菩提，秦言正遍知。」；僧肇注引句回對 T38n1775_j01_p0199「諸長者子久已發無上心而未修淨土，所以寶積俱詣，如來現蓋，皆啟其萌也。」；智顗文疏引句回對 X18n0338_j07_p0021「二、明正請，有二意：一、「願聞得佛國土」是請說佛國果；」；智顗文疏引句回對 X18n0338_j07_p0021「次請說佛國因者，淨國之果必藉勝因，大眾若聞淨國之果，則慕果行因，故願請說因也。」。五條引句為完整句；說話者是肇曰、智顗；取阿耨多羅三藐三菩提譯義、久已發心而未修淨土、請果在先請因在後之釋之釋。",
+    "q4_landing": "落點止於淨土之行。",
+    "q5_terms": "專名清單：阿耨多羅三藐三菩提→已釋；佛國土→已釋；淨土之行→已釋。",
+    "q6_redundancy": "與前一句稱呼世尊不同，這句為寶積陳請的內容。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0011_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zhiyi_weimo_wenshu"
+   ],
+   "content": {
+    "literal_translation": "佛說：「好啊！",
+    "colloquial_translation": "佛說：「問得好！",
+    "dharma_analysis": "佛開口先讚許寶積這一問。智顗文疏說，善哉寶積是初明讚許，佛讚許，是因為寶積發問深得現瑞所表之意，又能為同朋致請、諮稟得宜。說話者是佛，所許的是寶積的請問。",
+    "terms": [
+     {
+      "term": "善哉",
+      "explanation": "讚歎應許的話。與責備不同，智顗說是初明讚許。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0024",
+     "quote": "「善哉，寶積」者，即初明讚許。",
+     "supports": "「善哉，寶積」者，即初明讚許"
+    },
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0024",
+     "quote": "所以佛讚許者，寶積發問，深得現瑞所表之意，又能為同朋致請，諮稟得宜，故大聖讚許也。",
+     "supports": "所以佛讚許者"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「佛言：善哉」：佛先讚許寶積，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "智顗文疏引句回對 X18n0338_j07_p0024「「善哉，寶積」者，即初明讚許。」；智顗文疏引句回對 X18n0338_j07_p0024「所以佛讚許者，寶積發問，深得現瑞所表之意，又能為同朋致請，諮稟得宜，故大聖讚許也。」。二條引句為完整句；說話者是智顗；取善哉寶積為初明讚許、讚許因深得現瑞所表之意之釋。",
+    "q4_landing": "落點止於讚許。",
+    "q5_terms": "專名清單：善哉→已釋。",
+    "q6_redundancy": "與前一句寶積陳請不同，這句為佛讚許請問。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0011_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zhiyi_weimo_wenshu"
+   ],
+   "content": {
+    "literal_translation": "寶積啊！",
+    "colloquial_translation": "寶積長者子啊！",
+    "dharma_analysis": "佛直呼寶積之名，是以讚許作收：寶積發問深得現瑞所表之意，又替同朋致請。智顗文疏說，佛所以讚許，是因這兩點，所以這聲呼喚帶著認可；說話者是佛，所呼是長者子寶積。",
+    "terms": [
+     {
+      "term": "寶積",
+      "explanation": "長者子之名，梵名 Ratnākara。與維摩詰不同，是請問佛國淨土的長者子。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0024",
+     "quote": "所以佛讚許者，寶積發問，深得現瑞所表之意，又能為同朋致請，諮稟得宜，故大聖讚許也。",
+     "supports": "寶積發問"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「寶積」：佛呼寶積並讚許其發問，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "智顗文疏引句回對 X18n0338_j07_p0024「所以佛讚許者，寶積發問，深得現瑞所表之意，又能為同朋致請，諮稟得宜，故大聖讚許也。」。一條引句為完整句；說話者是智顗；取佛讚許因寶積發問深得現瑞所表之意又能為同朋致請之釋。",
+    "q4_landing": "落點止於寶積。",
+    "q5_terms": "專名清單：寶積→已釋。",
+    "q6_redundancy": "與前一句善哉不同，這句為點名所讚許的寶積。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0011_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "sengzhao_weimo_zhu",
+    "zhiyi_weimo_wenshu"
+   ],
+   "content": {
+    "literal_translation": "竟然能為諸位菩薩，向如來請問淨土的修行。",
+    "colloquial_translation": "居然能替各位菩薩，去問如來淨土的行法。",
+    "dharma_analysis": "讚許所問之事：能為諸菩薩問如來淨土之行。肇曰說，淨之必由行，所以請說行；智顗文疏說，前請說佛國果、後請說佛國因，若論次第應先因後果，如今為時眾慕果行因，所以先請果、後請因，聽者聞了淨國之果，必慕果行因。",
+    "terms": [
+     {
+      "term": "淨土之行",
+      "explanation": "修成淨土的行法。與淨土之果不同，肇曰說淨之必由行。"
+     },
+     {
+      "term": "佛國因果",
+      "explanation": "佛國的因與其果。與只說果不同，智顗說淨國之果必藉勝因。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0201",
+     "quote": "淨之必由行，故請說行也。",
+     "supports": "淨之必由行，故請說行也"
+    },
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0021",
+     "quote": "二、明正請，有二意：一、「願聞得佛國土」是請說佛國果；",
+     "supports": "「願聞得佛國土」是請說佛國果"
+    },
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0021",
+     "quote": "若論次第，應先因後果，今為時眾慕果行因，是以前請說果，後方請因也。",
+     "supports": "今為時眾慕果行因"
+    },
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0021",
+     "quote": "次請說佛國因者，淨國之果必藉勝因，大眾若聞淨國之果，則慕果行因，故願請說因也。",
+     "supports": "淨國之果必藉勝因"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「乃能為諸菩薩，問於如來淨土之行」：能為諸菩薩問如來淨土之行，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "僧肇注引句回對 T38n1775_j01_p0201「淨之必由行，故請說行也。」；智顗文疏引句回對 X18n0338_j07_p0021「二、明正請，有二意：一、「願聞得佛國土」是請說佛國果；」；智顗文疏引句回對 X18n0338_j07_p0021「若論次第，應先因後果，今為時眾慕果行因，是以前請說果，後方請因也。」；智顗文疏引句回對 X18n0338_j07_p0021「次請說佛國因者，淨國之果必藉勝因，大眾若聞淨國之果，則慕果行因，故願請說因也。」。四條引句為完整句；說話者是肇曰、智顗；取淨之必由行故請說行、請果與請因、次第應先因後果而時眾慕果行因之釋。",
+    "q4_landing": "落點止於淨土之行。",
+    "q5_terms": "專名清單：淨土之行→已釋；佛國因果→已釋。",
+    "q6_redundancy": "與前一句呼寶積不同，這句為讚許所問之事。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0011_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zhiyi_weimo_wenshu"
+   ],
+   "content": {
+    "literal_translation": "仔細聽，仔細聽！",
+    "colloquial_translation": "用心聽，專心聽！",
+    "dharma_analysis": "佛連呼諦聽，令聽者專心。智顗文疏說，這是誡聽，用意是要聽者生三慧之善；其中諦聽是生聞慧善，若聽而不能專心靜聽，心就沒有受潤之因。說話者是佛，所誡的是寶積與五百長者子。",
+    "terms": [
+     {
+      "term": "諦聽",
+      "explanation": "仔細專心地聽。與隨意聽聞不同，智顗說生聞慧善。"
+     },
+     {
+      "term": "聞慧",
+      "explanation": "由聽聞而生的智慧。與思慧不同，智顗說是諦聽所生。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0026",
+     "quote": "此之誡意，欲令聽者，生三慧之善也。",
+     "supports": "欲令聽者"
+    },
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0026",
+     "quote": "「諦聽」者，生聞慧善；",
+     "supports": "「諦聽」者，生聞慧善"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「諦聽，諦聽」：佛誡聽者仔細專心地聽，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "智顗文疏引句回對 X18n0338_j07_p0026「此之誡意，欲令聽者，生三慧之善也。」；智顗文疏引句回對 X18n0338_j07_p0026「「諦聽」者，生聞慧善；」。二條引句為完整句；說話者是智顗；取誡聽欲令聽者生三慧之善、諦聽生聞慧善之釋。",
+    "q4_landing": "落點止於諦聽。",
+    "q5_terms": "專名清單：諦聽→已釋；聞慧→已釋。",
+    "q6_redundancy": "與前一句讚許所問不同，這句為誡聽者專心。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0011_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zhiyi_weimo_wenshu"
+   ],
+   "content": {
+    "literal_translation": "好好思維憶念，我將為你們宣說！」",
+    "colloquial_translation": "好好想一想、記在心裡，我就為你們講！」",
+    "dharma_analysis": "佛續誡思念，並許為說。智顗文疏說，善思是生思慧善，念之是生修慧善；聞而不思，難得旨趣，思而不修，終不證理，三慧若備才入道。說話者是佛，所許的是為聽者說淨土之行。",
+    "terms": [
+     {
+      "term": "善思",
+      "explanation": "好好思維。與只聽不想不同，智顗說生思慧善。"
+     },
+     {
+      "term": "念之",
+      "explanation": "憶念而修。與思維不同，智顗說生修慧善。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0026",
+     "quote": "「諦聽」者，生聞慧善；",
+     "supports": "「善思」者，生思慧善"
+    },
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0026",
+     "quote": "若聞所說，不能專心靜聽，心無受潤之因。",
+     "supports": "若聞所說"
+    },
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0026",
+     "quote": "三慧若備，乃入道也。",
+     "supports": "三慧若備，乃入道也"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「善思念之，當為汝說」：佛誡好好思維憶念並許為說，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "智顗文疏引句回對 X18n0338_j07_p0026「「諦聽」者，生聞慧善；」；智顗文疏引句回對 X18n0338_j07_p0026「若聞所說，不能專心靜聽，心無受潤之因。」；智顗文疏引句回對 X18n0338_j07_p0026「三慧若備，乃入道也。」。三條引句為完整句；說話者是智顗；取善思生思慧善念之生修慧善、三慧若備乃入道之釋。",
+    "q4_landing": "落點止於當為汝說。",
+    "q5_terms": "專名清單：善思→已釋；念之→已釋。",
+    "q6_redundancy": "與前一句諦聽不同，這句為誡善思念之並許說。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0011_s006",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zhiyi_weimo_wenshu"
+   ],
+   "content": {
+    "literal_translation": "於是寶積和五百位長者的兒子接受教誨而聽。",
+    "colloquial_translation": "這時寶積和五百個長者之子接受了教導，聽佛開示。",
+    "dharma_analysis": "寶積與五百長者子受教而聽。智顗文疏說，這是三明受教而聽，就是奉受大師三慧之誡旨。說話者是記述的人，所述的是寶積與長者子遵從佛所誡的諦聽、善思、念之。",
+    "terms": [
+     {
+      "term": "受教",
+      "explanation": "接受教導。與自行其是不同，智顗說是奉受大師三慧之誡旨。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0028",
+     "quote": "此是三明受教而聽，即是奉受大師三慧之誡旨也。",
+     "supports": "此是三明受教而聽"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「於是寶積及五百長者子受教而聽」：寶積與長者子受教而聽，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "智顗文疏引句回對 X18n0338_j07_p0028「此是三明受教而聽，即是奉受大師三慧之誡旨也。」。一條引句為完整句；說話者是智顗；取三明受教而聽即奉受大師三慧之誡旨之釋。",
+    "q4_landing": "落點止於受教而聽。",
+    "q5_terms": "專名清單：受教→已釋。",
+    "q6_redundancy": "與前一句誡善思念不同，這句為寶積等受教而聽。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0012_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "佛說：「寶積啊！",
+    "colloquial_translation": "佛說：「寶積長者子啊！",
+    "dharma_analysis": "佛再次直呼寶積之名，把他請問的人作為受說的對象，以引起下面要宣示的義理。說話者是佛，所呼是寶積，這一聲呼喚只提醒對方，不預告所說的內容，義理落在受說之人。",
+    "terms": [
+     {
+      "term": "寶積",
+      "explanation": "長者子之名，梵名 Ratnākara。與維摩詰不同，是請問佛國淨土的長者子。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「佛言：寶積」：佛再次稱呼寶積，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句無可引的直釋，依句本身的字義與前後語勢落筆，不引據。已查本句摘錄段落：T38n1775_j01_p0201、T38n1775_j01_p0202、T38n1775_j01_p0203、T38n1775_j01_p0204、X18n0338_j28_p0132、X18n0338_j28_p0133、X18n0338_j28_p0134、X18n0338_j28_p0135。",
+    "q4_landing": "落點止於寶積。",
+    "q5_terms": "專名清單：寶積→已釋。",
+    "q6_redundancy": "與前一句寶積受教而聽不同，這句為佛再呼寶積而開說。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0012_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "sengzhao_weimo_zhu"
+   ],
+   "content": {
+    "literal_translation": "眾生這一類，就是菩薩的佛土。",
+    "colloquial_translation": "各類眾生，就是菩薩的佛國土。",
+    "dharma_analysis": "佛的正答：眾生之類是菩薩佛土。什曰說，淨相即淨土因緣，有菩薩功德、眾生、眾生功德三事，三因既淨則得淨土；肇曰說，土之淨穢繫於眾生，所以說眾生之類是菩薩佛土，淨土以無方為體，眾生同視而異見；生曰說，淨土行者是行致淨土而非造之，造土的是眾生類。三家著眼不同，以肇曰土之淨穢繫於眾生為主。",
+    "terms": [
+     {
+      "term": "佛土",
+      "explanation": "佛所化度的國土。與一般世界不同，肇曰說土之淨穢繫於眾生。"
+     },
+     {
+      "term": "淨土因緣",
+      "explanation": "成就淨土的三項因。與淨土之果不同，什曰說是菩薩功德、眾生、眾生功德。"
+     },
+     {
+      "term": "無方",
+      "explanation": "沒有固定方所。與固定國土不同，肇曰說佛土以無方為體。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0203",
+     "quote": "淨相即淨土因緣，淨土因緣有三事：一菩薩功德、二眾生、三眾生功德。",
+     "supports": "一菩薩功德"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0203",
+     "quote": "三因既淨，則得淨土。",
+     "supports": "三因既淨，則得淨土"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0203",
+     "quote": "夫如來所修淨土，以無方為體，故令雜行眾生同視異見。",
+     "supports": "故令雜行眾生同視異見"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0203",
+     "quote": "若夫取其淨穢，眾生之報也；",
+     "supports": "若夫取其淨穢，眾生之報也"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0203",
+     "quote": "生曰：淨土行者，行致淨土，非造之也。",
+     "supports": "淨土行者"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「眾生之類是菩薩佛土」：眾生這一類就是菩薩的佛土，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "僧肇注引句回對 T38n1775_j01_p0203「淨相即淨土因緣，淨土因緣有三事：一菩薩功德、二眾生、三眾生功德。」；僧肇注引句回對 T38n1775_j01_p0203「三因既淨，則得淨土。」；僧肇注引句回對 T38n1775_j01_p0203「夫如來所修淨土，以無方為體，故令雜行眾生同視異見。」；僧肇注引句回對 T38n1775_j01_p0203「若夫取其淨穢，眾生之報也；」；僧肇注引句回對 T38n1775_j01_p0203「生曰：淨土行者，行致淨土，非造之也。」。五條引句為完整句；說話者是什曰、肇曰、生曰；取淨土因緣有三事、土之淨穢繫於眾生、佛土以無方為體、行致淨土非造之之釋。",
+    "q4_landing": "落點止於菩薩佛土。",
+    "q5_terms": "專名清單：佛土→已釋；淨土因緣→已釋；無方→已釋。",
+    "q6_redundancy": "與前一句受教而聽不同，這句為佛的正答標章。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0012_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "所以是什麼緣故呢？",
+    "colloquial_translation": "為什麼這樣說呢？",
+    "dharma_analysis": "這是佛自問的承轉句：追問為何說眾生之類是菩薩佛土。所以者何是追問緣由的句式，所要追的是剛才那句主張的理由；理由由答話交代，不在這一句之內，這一句本身不另立義理判斷；也不必在此替所問的理由先作猜測，只需看出這是佛把自己所說的主張，主動推到需要說明的地步。",
+    "terms": [
+     {
+      "term": "所以者何",
+      "explanation": "追問緣由的句式。與直接斷言不同，是把主張推向其理由。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「所以者何」：追問為何這樣說，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句無可引的直釋，依句本身的字義與前後語勢落筆，不引據。已查本句摘錄段落：T38n1775_j01_p0201、T38n1775_j01_p0202、T38n1775_j01_p0203、X18n0338_j28_p0132、X18n0338_j28_p0133、X18n0338_j28_p0134、X18n0338_j28_p0135。",
+    "q4_landing": "落點止於所以者何。",
+    "q5_terms": "專名清單：所以者何→已釋。",
+    "q6_redundancy": "與前一句眾生是佛土不同，這句為追問所以然。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0012_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "sengzhao_weimo_zhu",
+    "zhiyi_weimo_wenshu"
+   ],
+   "content": {
+    "literal_translation": "菩薩依所教化的眾生而取佛土，依所調伏的眾生而取佛土，依眾生應當以什麼國土進入佛的智慧而取佛土，依眾生應當以什麼國土生起菩薩根而取佛土。",
+    "colloquial_translation": "菩薩隨著所化度的眾生來取佛土，隨著所調伏的眾生來取佛土，隨著眾生該靠哪種國土進入佛智慧來取佛土，隨著眾生該靠哪種國土生起菩薩根來取佛土。",
+    "dharma_analysis": "四句取土之隨：隨所化、隨所調伏、隨入佛智慧、隨起菩薩根。肇曰說，隨所調伏眾生之深淺而取佛土之好醜；什曰說，調伏的毘尼是善治眾生，令棄惡行善；生曰說，所化一句名在始、化雖已兼；肇曰又說，眾生有見淨而進修、有見穢而厭進修，所因雖異而入佛慧則一；智顗文疏說眾生入佛智慧根性不同，故土有異，並以六根偏利說菩薩根。",
+    "terms": [
+     {
+      "term": "調伏",
+      "explanation": "制伏煩惱、教導眾生。與教化不同，什曰說梵語毘尼，是善治眾生令棄惡行善。"
+     },
+     {
+      "term": "佛智慧",
+      "explanation": "佛的智慧。與菩薩根不同，肇曰說眾生所因雖異，入佛慧則一。"
+     },
+     {
+      "term": "菩薩根",
+      "explanation": "菩薩的根性。與佛慧不同，智顗說由眾生六根偏利而起。"
+     },
+     {
+      "term": "六根",
+      "explanation": "眼耳鼻舌身意六種根。與六塵不同，智顗說觀眾生何根偏利而定菩薩根。"
+     },
+     {
+      "term": "取佛土",
+      "explanation": "依眾生所宜取得相應國土。與自造國土不同，肇曰說隨所調伏眾生之深淺而取好醜。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0207",
+     "quote": "肇曰：隨所調伏眾生之深淺，而取佛土之好醜。",
+     "supports": "隨所調伏眾生之深淺"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0207",
+     "quote": "善治眾生，令棄惡行善也。",
+     "supports": "善治眾生，令棄惡行善也"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0207",
+     "quote": "生曰：化雖已兼，而名在始。",
+     "supports": "生曰：化雖已兼，而名在始"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0209",
+     "quote": "肇曰：眾生自有見淨好慕而進修者，亦有見穢惡厭而進修者。",
+     "supports": "眾生自有見淨好慕而進修者"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0209",
+     "quote": "所因雖異，然其入佛慧一也，故隨其所應而取佛土焉。",
+     "supports": "故隨其所應而取佛土焉"
+    },
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0049",
+     "quote": "自有眾生，應以淨國入佛智慧，則教化調伏，事理俱急，令於淨土，入佛智慧也；",
+     "supports": "應以淨國入佛智慧"
+    },
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0050",
+     "quote": "菩薩觀諸眾生眼等六根，何根偏利。",
+     "supports": "菩薩觀諸眾生眼等六根"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「菩薩隨所化眾生而取佛土……隨諸眾生應以何國起菩薩根而取佛土」：菩薩隨所化、所調伏、入佛慧、起菩薩根的眾生而取佛土，無歧義。",
+    "q2_enumeration": "逐項對位：隨所化（生曰，名在始）、隨所調伏（肇曰深淺、什曰善治）、隨入佛智慧（肇曰所因雖異入佛慧則一、智顗根性不同）、隨起菩薩根（智顗六根偏利）。",
+    "q3_attribution": "僧肇注引句回對 T38n1775_j01_p0207「肇曰：隨所調伏眾生之深淺，而取佛土之好醜。」；僧肇注引句回對 T38n1775_j01_p0207「善治眾生，令棄惡行善也。」；僧肇注引句回對 T38n1775_j01_p0207「生曰：化雖已兼，而名在始。」；僧肇注引句回對 T38n1775_j01_p0209「肇曰：眾生自有見淨好慕而進修者，亦有見穢惡厭而進修者。」；僧肇注引句回對 T38n1775_j01_p0209「所因雖異，然其入佛慧一也，故隨其所應而取佛土焉。」；智顗文疏引句回對 X18n0338_j07_p0049「自有眾生，應以淨國入佛智慧，則教化調伏，事理俱急，令於淨土，入佛智慧也；」；智顗文疏引句回對 X18n0338_j07_p0050「菩薩觀諸眾生眼等六根，何根偏利。」。七條引句為完整句；說話者是肇曰、什曰、生曰、智顗；取隨所調伏眾生深淺取好醜、毘尼善治眾生、所化一句名在始、見淨慕進修與見穢厭進修、六根偏利之釋之釋。",
+    "q4_landing": "落點止於起菩薩根而取佛土。",
+    "q5_terms": "專名清單：調伏→已釋；佛智慧→已釋；菩薩根→已釋；六根→已釋；取佛土→已釋。",
+    "q6_redundancy": "與前一句追問所以不同，這句為四種隨眾生而取佛土。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0012_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "這是什麼緣由呢？",
+    "colloquial_translation": "原因在哪裡呢？",
+    "dharma_analysis": "佛第二次追問緣由：上面所說四種隨眾生而取佛土，所以如此的原因何在。這一句仍是追問的句式，自己不給答案，也不立義理判斷；落點在把取佛土的原因，引向下面菩薩取淨國的用意；此句同樣不自己作答，只是把佛自問自答的結構再推進一步，使取佛土的緣故被明確地問出來。",
+    "terms": [
+     {
+      "term": "緣由",
+      "explanation": "事情所由來的原因。與結果不同，是此句追問的對象。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「所以者何」：再問取佛土的原因，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句無可引的直釋，依句本身的字義與前後語勢落筆，不引據。已查本句摘錄段落：T38n1775_j01_p0207、T38n1775_j01_p0209、X18n0338_j28_p0132、X18n0338_j28_p0133、X18n0338_j28_p0134、X18n0338_j28_p0135。",
+    "q4_landing": "落點止於所以者何。",
+    "q5_terms": "專名清單：緣由→已釋。",
+    "q6_redundancy": "與前一句四種取佛土不同，這句為再問取佛土的緣故。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0012_s006",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "sengzhao_weimo_zhu",
+    "zhiyi_weimo_wenshu"
+   ],
+   "content": {
+    "literal_translation": "菩薩取得清淨的國土，都是為了使眾生得到饒益的緣故。",
+    "colloquial_translation": "菩薩取得清淨國土，全是為了讓眾生得到利益。",
+    "dharma_analysis": "取淨國的用意：皆為饒益諸眾生。什曰說，若為自己取國，應任行之所成；今為饒益眾生，所以從物所宜而制國；肇曰說，法身無定，何國之有，取淨國者皆為彼眾生；生曰說，若自己沒有造國、也不在彼疆，然後能成就眾生；智顗文疏說，這是結成，四種取佛土皆為饒益眾生。",
+    "terms": [
+     {
+      "term": "法身",
+      "explanation": "梵名 dharmakāya，佛的真身。與色身不同，肇曰說法身無定相，沒有固定的國土。"
+     },
+     {
+      "term": "饒益",
+      "explanation": "使人得益。與只利己不同，什曰說今為饒益眾生故從物所宜制國。"
+     },
+     {
+      "term": "淨國",
+      "explanation": "清淨的國土。與穢土不同，肇曰說取淨國者皆為彼眾生。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0213",
+     "quote": "若為我取國者，應任行之所成；",
+     "supports": "若為我取國者，應任行之所成"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0213",
+     "quote": "肇曰：法身無定，何國之有？",
+     "supports": "肇曰：法身無定，何國之有"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0213",
+     "quote": "取淨國者皆為彼耳，故隨其所應而取焉。",
+     "supports": "取淨國者皆為彼耳"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0213",
+     "quote": "若自無造國，又不在彼疆，然後能成就眾生耳。",
+     "supports": "然後能成就眾生耳"
+    },
+    {
+     "master_id": "zhiyi_weimo_wenshu",
+     "paragraph_ref": "X18n0338_j07_p0073",
+     "quote": "此第三結成，重明此四種取佛土皆為饒益眾生，即是饒益有為緣集眾生之類，菩薩取同居土，安立饒益也；",
+     "supports": "重明此四種取佛土皆為饒益眾生"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「菩薩取於淨國，皆為饒益諸眾生故」：菩薩取淨國都是為了饒益眾生，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "僧肇注引句回對 T38n1775_j01_p0213「若為我取國者，應任行之所成；」；僧肇注引句回對 T38n1775_j01_p0213「肇曰：法身無定，何國之有？」；僧肇注引句回對 T38n1775_j01_p0213「取淨國者皆為彼耳，故隨其所應而取焉。」；僧肇注引句回對 T38n1775_j01_p0213「若自無造國，又不在彼疆，然後能成就眾生耳。」；智顗文疏引句回對 X18n0338_j07_p0073「此第三結成，重明此四種取佛土皆為饒益眾生，即是饒益有為緣集眾生之類，菩薩取同居土，安立饒益也；」。五條引句為完整句；說話者是什曰、肇曰、生曰、智顗；取為饒益眾生而制國、法身無定何國可言、取淨國皆為彼、四種取土皆為饒益之釋。",
+    "q4_landing": "落點止於饒益諸眾生故。",
+    "q5_terms": "專名清單：法身→已釋；饒益→已釋；淨國→已釋。",
+    "q6_redundancy": "與前一句再問緣由不同，這句為答取淨國皆為饒益。"
+   }
+  },
+  {
+   "sentence_id": "T14n0475_001_p0012_s007",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "sengzhao_weimo_zhu"
+   ],
+   "content": {
+    "literal_translation": "譬如有人，想在空曠的地面上建造宮室，隨意而沒有阻礙；",
+    "colloquial_translation": "好比有個人，要在空地上蓋宮殿房屋，隨他的意思，沒有阻擋；",
+    "dharma_analysis": "開譬喻：有人於空地造立宮室，隨意無礙。什曰說，梵胡本作空中造立宮室自在無礙；生曰說，造立宮室譬成就眾生，空地是無妨礙處，譬取無穢，穢則為礙。什曰與生曰所取不同，什曰側重譯本異文，生曰逐項配譬，以生曰所配為此句的譬義。",
+    "terms": [
+     {
+      "term": "空地",
+      "explanation": "沒有阻礙的空曠處。與虛空不同，生曰說譬取無穢，穢則礙也。"
+     },
+     {
+      "term": "宮室",
+      "explanation": "建造的宮殿房屋。與空地不同，生曰說造立宮室譬成就眾生。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0215",
+     "quote": "什曰：梵胡本云「空中造立宮室自在無礙」。",
+     "supports": "梵胡本云「空中造立宮室自在無礙"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0215",
+     "quote": "生曰：造立宮室，譬成就眾生也。",
+     "supports": "生曰：造立宮室，譬成就眾生也"
+    },
+    {
+     "master_id": "sengzhao_weimo_zhu",
+     "paragraph_ref": "T38n1775_j01_p0215",
+     "quote": "空地是無妨礙處，譬取無穢，穢則礙也。",
+     "supports": "空地是無妨礙處"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「譬如有人，欲於空地造立宮室，隨意無礙」：有人在空地造宮室隨意無礙，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "僧肇注引句回對 T38n1775_j01_p0215「什曰：梵胡本云「空中造立宮室自在無礙」。」；僧肇注引句回對 T38n1775_j01_p0215「生曰：造立宮室，譬成就眾生也。」；僧肇注引句回對 T38n1775_j01_p0215「空地是無妨礙處，譬取無穢，穢則礙也。」。三條引句為完整句；說話者是什曰、生曰；取梵胡本異文、造立宮室譬成就眾生、空地譬取無穢之釋。",
+    "q4_landing": "落點止於隨意無礙。",
+    "q5_terms": "專名清單：空地→已釋；宮室→已釋。",
+    "q6_redundancy": "與前一句取淨國皆為饒益不同，這句為開譬的前半。"
+   }
+  }
+ ]
+}
