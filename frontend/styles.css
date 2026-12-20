@@ -5057,15 +5057,17 @@ mark.comm-hit {
 }
 /* Ver2.68：受持經句效果改版（使用者 2026-12-20 18:43 定案）——撤下 Ver2.66 三重光暈（評「太沒高級感」），
    改「金字流光」：一道金光緩緩掃過出處行（《經名》・點句進該經閱讀）文字，其餘時間回素色；
-   經句本身不套效果。首頁淺底基色 #8c5a2b、祈請頁深底基色 #e8c98a，峰值金光淺底 #e9c46a、深底 #ffe3a1；
-   background-clip:text 只染字面，不改尺寸/行高，無版面位移；prefers-reduced-motion 停用流光回素色可讀 */
+   經句本身不套效果。首頁淺底基色 #8c5a2b、峰值金光 #e9c46a；
+   background-clip:text 只染字面，不改尺寸/行高，無版面位移；prefers-reduced-motion 停用流光回素色可讀。
+   Ver2.71 微調（使用者 2026-12-20 20:20 定案）：祈請頁出處行撤下流光回素色，僅首頁保留；週期維持 4.5 秒，
+   金光掃過區間由 18%→55% 拉長為 18%→64%（掃過時間約 1.67 秒→2.08 秒，移動速度放慢 20%），停留相應縮短 */
 @-webkit-keyframes prayerSheen {
   0%, 18% { background-position: 115% 0; }
-  55%, 100% { background-position: -15% 0; }
+  64%, 100% { background-position: -15% 0; }
 }
 @keyframes prayerSheen {
   0%, 18% { background-position: 115% 0; }
-  55%, 100% { background-position: -15% 0; }
+  64%, 100% { background-position: -15% 0; }
 }
 .prayer-sheen {
   background: linear-gradient(100deg, #8c5a2b 30%, #a8761f 47%, #e9c46a 50%, #a8761f 53%, #8c5a2b 70%);
@@ -5077,12 +5079,6 @@ mark.comm-hit {
   -webkit-animation: prayerSheen 4.5s ease-in-out infinite;
   animation: prayerSheen 4.5s ease-in-out infinite;
 }
-.prayer-view .prayer-sheen {
-  background: linear-gradient(100deg, #e8c98a 30%, #d9a94e 47%, #ffe3a1 50%, #d9a94e 53%, #e8c98a 70%);
-  background-size: 260% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-}
 @media (prefers-reduced-motion: reduce) {
   .prayer-chant-line, .prayer-card, .prayer-sheen {
     -webkit-animation: none;
@@ -5092,10 +5088,6 @@ mark.comm-hit {
     background: none;
     -webkit-text-fill-color: #8c5a2b;
     color: #8c5a2b;
-  }
-  .prayer-view .prayer-sheen {
-    -webkit-text-fill-color: #e8c98a;
-    color: #e8c98a;
   }
   .prayer-bg, .prayer-gloss, .prayer-ded {
     -webkit-transition: none;
