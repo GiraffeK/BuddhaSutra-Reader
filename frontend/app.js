@@ -1,6 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.57";
+const APP_VERSION = "Ver2.58";
+// Ver2.58：版本切換器標籤修復（槽位身分改以 version_id 世代為準 slotGeneration；v3 槽內容修訂至 v4 標準後 prompt_version 如實標 v4.1，舊邏輯誤標「V4 修訂版」致楞嚴 2,455 句雙 V4 按鈕；SQA 新增 T94 標籤唯一性守衛）
 // Ver2.57：圓覺經 S2 組裝（Claude v4 300 句：p0043_s001–p0109_s002；段末驗收 過20/輕微278/不過2 修訂套用；圓覺 v4 累計 600 句，S3 維持 v2 待續譯；自動化模式 2026-12-20）
 // Ver2.56：六祖壇經 T1 組裝（Neon Gemini v4 450 句：p0001_s001–p0055_s002；段末驗收 過219/輕微229/不過2 修訂套用；自動化模式 2026-12-20）
 // Ver2.54：金剛經 S2 組裝（Claude v4 10 句：p0123_s001–p0127_s001；驗收 過4/輕微6/不過0 修訂套用；金剛 v4 全經完成 397 句 v4_claude_1＋63 句 v4_muse_1 保留；自動化模式 2026-12-20）
@@ -12317,26 +12318,37 @@ function isBuiltinVersion(ver) {
 // 使用者自譯（gemini/nvidia 等時間戳 version_id）不算，必須保留。
 function isAiV1Version(ver) {
   if (!ver || typeof ver !== "object") return false;
-  const pv = String(ver.prompt_version || "").toLowerCase();
   const vid = String(ver.version_id || "").toLowerCase();
   const prov = String(ver.provider || "").toLowerCase();
   const model = String(ver.model || "").toLowerCase();
-  const v1Gen = pv.startsWith("v1") || vid.startsWith("v_muse_") || vid.startsWith("v1") || /(^|_)v1(_|$)/.test(vid);
+  const v1Gen = slotGeneration(ver) === 1 || /(^|_)v1(_|$)/.test(vid);
   const aiSrc =
     prov === "muse" || prov === "seed_kb" || model.includes("muse") || model.includes("initial_curated") ||
     vid.startsWith("v_muse_") || vid.startsWith("v1_muse") || vid.startsWith("v_seed");
   return v1Gen && aiSrc;
 }
 
-function builtinVersionRank(ver) {
+// 槽位世代（Ver2.58 修復版本切換器雙 V4 標籤）：槽位身分以 version_id 世代前綴為準
+// （v4_＝第 4 版槽、v3_＝第 3 版槽…），prompt_version 只是內容出處（v3 槽內容修訂至
+// v4 標準後如實標 v4.1），不得拿內容出處當槽位身分——否則 v3 槽按鈕會誤標「V4 修訂版」。
+// version_id 無世代前綴（舊格式無 version_id、自譯時間戳）時才退回 prompt_version 判世代。
+function slotGeneration(ver) {
   if (!ver || typeof ver !== "object") return 0;
-  const pv = String(ver.prompt_version || "").toLowerCase();
   const vid = String(ver.version_id || "").toLowerCase();
-  if (pv.startsWith("v4") || vid.startsWith("v4")) return 4;
-  if (pv.startsWith("v3") || vid.startsWith("v3")) return 3;
-  if (pv.startsWith("v2") || vid.startsWith("v2")) return 2;
-  if (pv.startsWith("v1") || vid.startsWith("v_muse_") || vid.startsWith("v1")) return 1;
+  if (vid.startsWith("v4")) return 4;
+  if (vid.startsWith("v3")) return 3;
+  if (vid.startsWith("v2")) return 2;
+  if (vid.startsWith("v_muse_") || vid.startsWith("v1")) return 1;
+  const pv = String(ver.prompt_version || "").toLowerCase();
+  if (pv.startsWith("v4")) return 4;
+  if (pv.startsWith("v3")) return 3;
+  if (pv.startsWith("v2")) return 2;
+  if (pv.startsWith("v1")) return 1;
   return 0;
+}
+
+function builtinVersionRank(ver) {
+  return slotGeneration(ver);
 }
 
 function mergePreloadedAndLocalEntry(preEntry, localEntry) {
@@ -12396,12 +12408,11 @@ function mergePreloadedAndLocalEntry(preEntry, localEntry) {
 // V4＝已按現行標準（逐句參照古註、引據三門）修訂的版本；V3＝待修舊版；V2＝更舊版本。
 function versionStatusLabel(ver) {
   if (!ver || typeof ver !== "object") return "";
-  const pv = String(ver.prompt_version || "").toLowerCase();
-  const vid = String(ver.version_id || "").toLowerCase();
-  if (pv.startsWith("v4") || vid.startsWith("v4")) return "V4 修訂版";
-  if (pv.startsWith("v3") || vid.startsWith("v3")) return "V3 舊版・修訂中";
-  if (pv.startsWith("v2") || vid.startsWith("v2")) return "V2 舊版";
-  if (pv.startsWith("v1") || vid.startsWith("v_muse_") || vid.startsWith("v1")) return "V1";
+  const gen = slotGeneration(ver);
+  if (gen === 4) return "V4 修訂版";
+  if (gen === 3) return "V3 舊版・修訂中";
+  if (gen === 2) return "V2 舊版";
+  if (gen === 1) return "V1";
   return "";
 }
 
