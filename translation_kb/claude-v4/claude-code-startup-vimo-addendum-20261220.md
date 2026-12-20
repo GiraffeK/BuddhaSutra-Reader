@@ -5,9 +5,9 @@
 ## 名詞先講清楚（之後才用短稱）
 
 - **增補指令**：在原指令後面追加的一段新條款，原指令不重貼。例：v3 已經交代過「只能寫 translation_kb/claude-v4/」，增補就不再重講，只講維摩詰所說經新增的輸入輸出位置。
-- **段首批停點**：每部經第 1 段的第一批翻完先停下回報，等 Muse 驗收、裁決訊息回「續跑」才翻該段其餘批。例：維摩詰所說經 S1 先翻 batch-001，品質定錨後才放行 002–020。
+- **段末驗收**：每段 20 批全部譯完、段末上傳後，Muse 才驗收整段。例：S1 的 batch-001–020 全譯完上傳，Muse 段末驗收 300 句（段首批 batch-001 於段末全查），通過才組裝並發續跑 msg。（段首停點已由使用者 2026-12-20 08:03 定案全面取消：直接跑流程、段末驗收。）
 - **白名單**：上傳草稿夾時允許帶的檔案清單，清單外一律不帶。例：維摩詰所說經段末上傳只准帶本段輸出檔＋兩份進度檔，暫存清單出現別的路徑就停下回報。
-- **裁決訊息（msg）**：Muse 寫入 `translation_kb/claude-v4/messages/` 的驗收裁決與續跑指令。例：圓覺經第 3 段組裝完成後，Muse 寫一則 msg 說「圓覺全經完成，開工維摩詰所說經 S1 段首批」，Claude fetch 後讀到才開工。
+- **裁決訊息（msg）**：Muse 寫入 `translation_kb/claude-v4/messages/` 的驗收裁決與續跑指令。例：圓覺經第 3 段組裝完成後，Muse 寫一則 msg 說「圓覺全經完成，開工維摩詰所說經 S1 整段」，Claude fetch 後讀到才開工。
 - **三家注文**：《注維摩詰經》實為僧肇編集鳩摩羅什、僧肇、道生三家注文（肇曰／什曰／生曰）。例：引文開頭是「什曰」者，歸屬是鳩摩羅什，不是僧肇。
 
 ## 一、佈局說明（包已合入分支，開工 msg 到達後照此執行）
@@ -16,7 +16,7 @@
 
 1. **不切分支**：工作資料夾繼續停在 claude-v4 分支（v3 規則不變）。input/ 未追蹤或已追蹤皆屬正常，不需處理。
 2. **佇列順序**：進行中的佇列是「圓覺經 → 維摩詰所說經 → 楞伽阿跋多羅寶經」。維摩詰所說經排在圓覺經之後、圓覺經第 3 段組裝完成且開工 msg 到達才開跑。
-3. **開工前置**：收到開工 msg 後，先讀本增補與 `execution-plan-vimo-20261220.md`，再依下方「增補指令全文」執行 S1 段首批（batch-001），上傳後停下等段首裁決 msg。
+3. **開工前置**：收到開工 msg 後，先讀本增補與 `execution-plan-vimo-20261220.md`，再依下方「增補指令全文」執行 S1 整段（batch-001–020），段末上傳後停下等段末裁決 msg。
 4. 之後每段驗收通過，Muse 以 msg 發續跑指令與回饋；返工時 Muse 以 msg 產返工清單，流程與楞嚴經、圓覺經相同。使用者不再轉貼續跑文字（訊息交換自動化，見 `messages/PROTOCOL.md`）。
 
 ## 二、增補指令全文（開工 msg 到達後整段生效）
@@ -38,13 +38,13 @@
 - 維摩詰 S5 段：batch-081–100（300 句）
 - 維摩詰 S6 段：batch-101–120（300 句）
 - 維摩詰 S7 段：batch-121–125（62 句）
-S1 第一批（batch-001）為段首批停點：譯完上傳後停下等段首裁決 msg，收到「續跑」才譯 S1 其餘批。每段段末為檢查點（強制暫停＋上傳），規則與 v3 相同；S2–S7 段首批不設停點，但段末驗收時段首批全查。
+不設段首停點（使用者 2026-12-20 08:03 定案全面取消，比照楞嚴經 C8 起口徑）：每段整段 20 批連續譯完，段末上傳後停下等段末裁決 msg；段首批於段末全查。每段段末為檢查點（強制暫停＋上傳），規則與 v3 相同。
 
 維摩詰每批執行（沿用 v3 每批執行步驟，維摩專屬欄位如下）：
 - 讀輸入：input/vimo/batch-NNN.json（NNN 三位數，如 batch-007.json）。
 - 寫輸出：output/vimo/out-batch-NNN.json；pack 填 "claude-retranslation-v4"，batch_no 填輸入檔的 batch_no 數字（如 7，不是字串、不是 "007"）；結構嚴格依規格檔第四節（pack/sutra_id/batch_no/prompt_version/entries），sutra_id 填 "T14n0475"。
 - 自我驗證清單與 logs 寫法沿用 v3（logs/vimo-batch-NNN-check.log）。驗證通過後更新 progress-vimo.json 該批（status=done、output_file=output/vimo/out-batch-NNN.json、self_check=pass、retries 填實際重試次數）；progress-tracker-vimo.csv 該批 status 改「已產出待驗收」、output_file 填路徑。
-- 額度友善規則沿用 v3：每批完成立刻寫 progress-vimo.json；中斷後自第一個 pending 批接續；段首批停點與段末檢查點不因中斷跳過。
+- 額度友善規則沿用 v3：每批完成立刻寫 progress-vimo.json；中斷後自第一個 pending 批接續；段末檢查點不因中斷跳過。
 
 維摩詰段末上傳（沿用 v3 上傳程序，白名單新增維摩條目）：
 - 段末在 progress-vimo.json 將該段 status 改 checkpoint、checkpoint 欄填 {"state":"CHECKPOINT","sutra":"vimo","segment":段號,"batches":"起-訖","done":完成批數,"failed":失敗批清單,"awaiting":"Muse 三層門驗收"}，state 改 awaiting_checkpoint。
@@ -104,7 +104,7 @@ S1 第一批（batch-001）為段首批停點：譯完上傳後停下等段首�
 - 音譯名補音譯義（維摩詰 Vimalakīrti、文殊師利 Mañjuśrī、舍利弗 Śāriputra、阿閦 Akṣobhya 等）。
 - 十四品歸屬配引本品判釋（品首批特別核對）。
 
-S1 段首批停點照舊：batch-001 完成後先停下回報，等 Muse 段首裁決 msg 回「續跑」才做 S1 其餘批。
+段末驗收照舊：本段整段譯完段末上傳，等 Muse 段末裁決 msg 回「續跑」才做下一段；段首批於段末全查。
 ```
 
 ## 四、Muse 這邊的收件程序（使用者確認用，與歷段相同）
