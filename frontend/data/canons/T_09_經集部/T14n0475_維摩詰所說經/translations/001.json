@@ -40587,7 +40587,7 @@
       "sentence_id": "T14n0475_001_p0058_s036",
       "source_text": "力、無畏、不共法是道場，無諸過故；",
       "source_hash": "sha256:d48605a07f45",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40620,6 +40620,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "力、無畏、不共法就是道場，因為沒有各種過失；",
+            "colloquial_translation": "力、無畏、不共法是道場，因為沒有過失；",
+            "dharma_analysis": "力、無畏、不共法之釋：維摩詰就佛果德說道場，由光嚴轉述。僧肇說，上以菩薩行為場，今果中以佛為道、眾事為場。僧肇又說，降魔兵不為所動，演無畏法音而無難，斯皆大道之所由生。智顗說，初心菩薩成就十種智力，觀一實諦破無明，得力、無畏、不共真法。力是十種智力，無畏是演法音無難，不共法是佛獨具之真法。三者自德化他無失，即是無諸過。",
+            "terms": [
+              {
+                "term": "力無畏不共法",
+                "explanation": "佛的十力、四無畏與十八不共法。與凡夫之力不同，智顗說初心菩薩成就十種智力，得力無畏不共真法即是道場義。"
+              },
+              {
+                "term": "道場",
+                "explanation": "佛菩薩證道行道之處。與世間場所不同，僧肇說果中以佛為道、眾事為場。"
+              },
+              {
+                "term": "不共法",
+                "explanation": "佛所獨具、不與二乘共之法。與共法不同，智顗說得力無畏不共真法即是道場義。"
+              },
+              {
+                "term": "無明",
+                "explanation": "障蔽真理之根本煩惱。與明智不同，智顗說觀一實諦破無明。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40627,7 +40661,7 @@
       "sentence_id": "T14n0475_001_p0058_s037",
       "source_text": "三明是道場，無餘礙故；",
       "source_hash": "sha256:86b01e5093f0",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40660,6 +40694,32 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "三明就是道場，因為沒有剩餘的障礙；",
+            "colloquial_translation": "三明是道場，因為沒有留下的障礙；",
+            "dharma_analysis": "三明之釋：維摩詰以三明說道場，由光嚴轉述。三明是宿命明、天眼明、漏盡明。宿命明知過去世事，天眼明見未來世事，漏盡明斷盡煩惱。智顗說，初心菩薩即得三明，達三世，事理無罣礙。僧肇說，三明通達而無閡，斯皆大道之所由生。三明通達三世而事理無礙，沒有餘留的阻隔，故是道場。",
+            "terms": [
+              {
+                "term": "三明",
+                "explanation": "宿命、天眼、漏盡三種明。與世間明見不同，智顗說初心菩薩即得三明，達三世事理無罣礙。"
+              },
+              {
+                "term": "道場",
+                "explanation": "佛菩薩證道行道之處。與世間場所不同，僧肇說三明通達而無閡，斯皆大道之所由生。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40667,7 +40727,7 @@
       "sentence_id": "T14n0475_001_p0058_s038",
       "source_text": "一念知一切法是道場，成就一切智故。",
       "source_hash": "sha256:009f857f878e",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40705,6 +40765,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "一念知道一切法就是道場，因為成就了一切智。",
+            "colloquial_translation": "一念間知道一切法是道場，因為成就一切智。",
+            "dharma_analysis": "一念知一切法之釋：維摩詰把這條放在道場列舉的最末，由光嚴轉述。鳩摩羅什說，二乘以三十四心成道，大乘唯以一念豁然大悟，具一切智。僧肇說，至人無心則智無涯，故能以一念一時畢知一切法。道生說，以直心為行初，義極一念知一切法，不亦是得佛之處。智顗說，初心菩薩見中道即能雙照二諦，真智顯現即是道場義。初心總相一切智成就，亦為佛。",
+            "terms": [
+              {
+                "term": "一念知一切法",
+                "explanation": "一念之間遍知一切法。與漸次累知不同，肇曰說至人無心則智無涯，故能以一念一時畢知一切法。"
+              },
+              {
+                "term": "一切智",
+                "explanation": "遍知一切法之智。與二乘分段智不同，鳩摩羅什說大乘唯以一念豁然大悟具一切智。"
+              },
+              {
+                "term": "道場",
+                "explanation": "證悟之處。與外在處所不同，智顗說初心菩薩所行即是道場義。"
+              },
+              {
+                "term": "中道",
+                "explanation": "不落二邊之真理。與偏空偏有不同，智顗說初心菩薩見中道即能雙照二諦。"
+              },
+              {
+                "term": "二諦",
+                "explanation": "真諦與俗諦。與單取一諦不同，智顗說見中道即能雙照二諦。"
+              },
+              {
+                "term": "二乘",
+                "explanation": "聲聞與緣覺二種修行者。與大乘菩薩不同，鳩摩羅什說二乘以三十四心成道。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "菩薩所修的廣大教法。與二乘法不同，鳩摩羅什說大乘唯以一念豁然大悟具一切智。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40712,7 +40818,7 @@
       "sentence_id": "T14n0475_001_p0058_s039",
       "source_text": "如是，善男子！",
       "source_hash": "sha256:3e908a63afca",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40745,6 +40851,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "就是這樣，善男子！",
+            "colloquial_translation": "如此啊，善男子！",
+            "dharma_analysis": "總結呼告：維摩詰對光嚴說如是善男子。這一聲稱呼收攏前面一長串道場之釋。善男子在此指光嚴童子，是對聽者的稱呼。如是二字承上文諸法，指向下文菩薩應諸波羅蜜教化眾生之結論。道場之義至此總收，行者當知諸行皆從道場來。",
+            "terms": [
+              {
+                "term": "光嚴童子",
+                "explanation": "在家菩薩，淨名寶積的法友。與弟子不同，智顗說光嚴自惟往昔迷真道場義。"
+              },
+              {
+                "term": "波羅蜜",
+                "explanation": "到彼岸之行，菩薩所修諸度。與世間善行不同，下文說菩薩若應諸波羅蜜教化眾生。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40752,7 +40881,7 @@
       "sentence_id": "T14n0475_001_p0058_s040",
       "source_text": "菩薩若應諸波羅蜜教化眾生，諸有所作，舉足下足，當知皆從道場來，住於佛法矣！』",
       "source_hash": "sha256:a5cce6cb9cf6",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40786,6 +40915,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "菩薩如果能與各種波羅蜜相應來教化眾生，所做的一切，舉足下足，都應當知道是從道場來，安住在佛法之中了！」",
+            "colloquial_translation": "菩薩若是用各種波羅蜜去教化眾生，所作所為，一舉一動，都該知道是從道場來，住在佛法裡！」",
+            "dharma_analysis": "結成道場之義：行行皆應波羅蜜，則動靜無不是道場。道生說，若行上諸行皆使應諸波羅蜜，無復生死往來。出若為應，豈非道場來。僧肇說，應上諸度以化天下者，行則遊道場，止則住佛法，舉動所之無非道場。道生又說，應悟群生為佛義，既從行來而理極於斯，故云住。智顗說，常修此觀心教化眾生不失念者，舉足下足皆是道場中來。",
+            "terms": [
+              {
+                "term": "舉足下足",
+                "explanation": "一舉一動。與偶然動作不同，肇曰說其人行則遊道場止則住佛法，舉動所之無非道場。"
+              },
+              {
+                "term": "諸波羅蜜",
+                "explanation": "到彼岸的諸種行法。與世間善行不同，生曰說若行上諸行皆使應諸波羅蜜，無復生死往來。"
+              },
+              {
+                "term": "道場",
+                "explanation": "佛菩薩證道行道之處。與世間場所不同，僧肇說舉動所之無非道場。"
+              },
+              {
+                "term": "波羅蜜",
+                "explanation": "到彼岸之行，菩薩所修諸度。與世間善行不同，道生說行上諸行皆使應諸波羅蜜。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40793,7 +40956,7 @@
       "sentence_id": "T14n0475_001_p0058_s041",
       "source_text": "說是法時，五百天、人皆發阿耨多羅三藐三菩提心。",
       "source_hash": "sha256:5c56548bdc62",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40826,6 +40989,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "說這個法的時候，有五百位天與人，都發起了無上正遍覺之心。",
+            "colloquial_translation": "講說這法時，五百位天人都發了無上正遍覺的心。",
+            "dharma_analysis": "聽法得益：說是法時，五百天、人皆發阿耨多羅三藐三菩提心。聽眾有天與人兩類，合計五百位。天一類，人一類，所發之心同是無上正遍覺，並非各發不同的心。此心由聞維摩詰道場之義而發，是聞法當下的得益。發心即是趣向佛果之始，天人聞法同入此門。五百之數是天人合計，不是天人各五百。",
+            "terms": [
+              {
+                "term": "五百天人",
+                "explanation": "五百位天與人。與個別一人不同，智顗說此處為聞法發心的一群聽眾。"
+              },
+              {
+                "term": "阿耨多羅三藐三菩提",
+                "explanation": "無上正遍覺，佛之覺悟。與二乘覺悟不同，五百天人皆發此心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40833,7 +41019,7 @@
       "sentence_id": "T14n0475_001_p0058_s042",
       "source_text": "故我不任詣彼問疾。」",
       "source_hash": "sha256:f1e3574f37ac",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40861,6 +41047,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "所以我不能勝任前往他那裡問疾。」",
+            "colloquial_translation": "因此我沒辦法去他那兒問病。」",
+            "dharma_analysis": "結語辭任：故我不任詣彼問疾。智顗說，此是第四結奉辭不堪。光嚴自惟，往昔迷真道場義，因淨名為說方解。既神智劣弱，豈堪傳如來旨往問疾。不堪任是自知智力不逮、傳旨必漏失，故向佛辭問疾。辭任之由正在往昔被彈而方解道場義。",
+            "terms": [
+              {
+                "term": "光嚴童子",
+                "explanation": "在家菩薩，淨名寶積的法友。與弟子不同，智顗說光嚴自惟往昔迷真道場義。"
+              },
+              {
+                "term": "不任詣彼問疾",
+                "explanation": "不能勝任前往問病。與承命不同，智顗說光嚴自惟往昔迷真道場義，神智劣弱，豈堪傳如來旨往問疾。"
+              },
+              {
+                "term": "道場",
+                "explanation": "佛菩薩證道行道之處。與世間場所不同，智顗說光嚴往昔迷真道場義，因淨名為說方解。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40868,7 +41083,7 @@
       "sentence_id": "T14n0475_001_p0059_s001",
       "source_text": "佛告持世菩薩：「汝行詣維摩詰問疾。」",
       "source_hash": "sha256:b5da6bbce91f",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40900,6 +41115,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "佛告訴持世菩薩：「你去維摩詰那裡問疾。」",
+            "colloquial_translation": "佛對持世菩薩說：「你去問候維摩詰的病。」",
+            "dharma_analysis": "佛轉命問疾：智顗說，此是第三命持世問疾，文有佛命問疾與奉辭不堪二分。受命者既是出家菩薩，亦是法身大士，紹尊位者。所言持世，領憶不忘，名之為持世。實相真心領憶諸法無有遺忘，故名持世。受命者往昔示受淨名呵折，為令眾生悟佛知見。",
+            "terms": [
+              {
+                "term": "持世菩薩",
+                "explanation": "領憶不忘的菩薩。與一般菩薩不同，智顗說持世者領憶不忘，實相真心領憶諸法無有遺忘。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛之真身，法性所成。與生身不同，智顗說受命者是法身大士紹尊位者。"
+              },
+              {
+                "term": "真心",
+                "explanation": "真實的心。與妄心不同，智顗說實相真心領憶諸法無有遺忘。"
+              },
+              {
+                "term": "實相",
+                "explanation": "諸法真實之相。與假名分析不同，智顗說實相真心領憶諸法無有遺忘。"
+              },
+              {
+                "term": "持世",
+                "explanation": "領憶諸法不忘之菩薩名。與世間憶持不同，智顗說實相真心領憶諸法無有遺忘，故名持世。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40907,7 +41159,7 @@
       "sentence_id": "T14n0475_001_p0060_s001",
       "source_text": "持世白佛言：「世尊！",
       "source_hash": "sha256:107474ab0a24",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40935,6 +41187,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "持世對佛說：「世尊！",
+            "colloquial_translation": "持世向佛稟告說：「世尊啊！",
+            "dharma_analysis": "持世向佛辭任的開端：持世白佛言世尊。先稱世尊，再陳不堪任之語，是對佛命的正式回覆。稱呼在此提起辭任，緣由隨下文憶念往事展開。受命而辭，是自知傳旨不逮，不是推託佛命。",
+            "terms": [
+              {
+                "term": "持世菩薩",
+                "explanation": "領憶不忘的菩薩。與一般菩薩不同，智顗說持世者領憶不忘，實相真心領憶諸法無有遺忘。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的十號之一，為世所尊。與凡夫不同，持世說稱佛為世尊並辭任問疾。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40942,7 +41217,7 @@
       "sentence_id": "T14n0475_001_p0060_s002",
       "source_text": "我不堪任詣彼問疾。",
       "source_hash": "sha256:8d41f82313af",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -40970,6 +41245,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "我不能勝任前往他那裡問疾。",
+            "colloquial_translation": "我沒辦法去他那兒問病。",
+            "dharma_analysis": "持世自認無法承命：我不堪任詣彼問疾。不堪任是自知智力不逮、傳如來旨必漏失。彼指維摩詰，問疾是傳佛旨前往參問。維摩之疾是方便示現，不是真病，問疾即是就示現而參問。此句先陳辭任結論，緣由由下句所以者何引出。",
+            "terms": [
+              {
+                "term": "持世菩薩",
+                "explanation": "領憶不忘的菩薩。與一般菩薩不同，智顗說持世者領憶不忘，實相真心領憶諸法無有遺忘。"
+              },
+              {
+                "term": "不堪任",
+                "explanation": "不能勝任。與承命不同，是持世向佛辭問疾的用語。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -40977,7 +41275,7 @@
       "sentence_id": "T14n0475_001_p0060_s003",
       "source_text": "所以者何？",
       "source_hash": "sha256:44e1f92edcc6",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41005,6 +41303,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "為什麼呢？",
+            "colloquial_translation": "這是什麼緣故？",
+            "dharma_analysis": "持世自問所以者何，所追問的是剛說的不堪任詣彼問疾。所以者何把辭任推向理由，下文憶念往事即是此問的答覆。此問是自問自答的轉折，不是向佛提問。辭任的理由由往昔被彈之事交代，問句在此提起全段往事。問句本身不先說理由，理由在往事中逐一顯明。",
+            "terms": [
+              {
+                "term": "所以者何",
+                "explanation": "問原因為何。與直接陳述不同，是從結論轉入說明緣由的固定問句。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41012,7 +41329,7 @@
       "sentence_id": "T14n0475_001_p0060_s004",
       "source_text": "憶念我昔，住於靜室，時魔波旬，從萬二千天女，狀如帝釋，鼓樂絃歌，來詣我所。",
       "source_hash": "sha256:15c6bfb3b822",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41049,6 +41366,56 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "我回想從前，住在靜室，當時魔波旬帶著一萬二千位天女，裝扮得像帝釋，奏樂歌唱，來到我所住的地方。",
+            "colloquial_translation": "我想起從前住在安靜的屋裡，當時魔王波旬帶著一萬二千位天女，裝成帝釋的樣子，奏樂唱歌來到我這裡。",
+            "dharma_analysis": "持世自述被擾之由：靜室獨修之際，魔波旬變作帝釋而來。智顗說，住靜室當是欲避喧，入諸禪定，修道進行。法身大士迹同方便菩薩，為物之軌，故住靜室示修禪定。鳩摩羅什說，波旬秦言殺者，常欲斷人慧命，故名殺者。僧肇說，波旬或名殺者、或名極惡，斷人善根因名殺者。來者是魔所示現的帝釋形，不是真帝釋所為。",
+            "terms": [
+              {
+                "term": "持世菩薩",
+                "explanation": "領憶不忘的菩薩。與一般菩薩不同，智顗說持世者領憶不忘，實相真心領憶諸法無有遺忘。"
+              },
+              {
+                "term": "靜室",
+                "explanation": "寂靜的屋室。與喧鬧處不同，智顗說持世住靜室當是欲避喧入諸禪定修道進行。"
+              },
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，什曰說波旬秦言殺者，常欲斷人慧命，故名殺者。"
+              },
+              {
+                "term": "帝釋",
+                "explanation": "天主釋提桓因。與魔王不同，什曰說釋是佛弟子，知其不疑，故作釋形來。"
+              },
+              {
+                "term": "天女",
+                "explanation": "天界女眾。與凡間女子不同，智顗說此為魔所帶來擾亂持世的眷屬，並非真正帝釋之眷。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛之真身，法性所成。與生身不同，智顗說法身大士迹同方便菩薩示修禪定。"
+              },
+              {
+                "term": "方便",
+                "explanation": "權智善巧的施設。與究竟實義不同，智顗說持世迹同方便菩薩示修禪定。"
+              },
+              {
+                "term": "波旬",
+                "explanation": "魔王名，秦言殺者。與佛弟子不同，鳩摩羅什說常欲斷人慧命，故名殺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41056,7 +41423,7 @@
       "sentence_id": "T14n0475_001_p0060_s005",
       "source_text": "與其眷屬，稽首我足，合掌恭敬，於一面立。",
       "source_hash": "sha256:244d84fbea0e",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41088,6 +41455,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "連同他的眷屬，向我稽首禮足，合掌恭敬，站在一旁。",
+            "colloquial_translation": "和眷屬一起向我頂禮，合掌恭敬地站在一邊。",
+            "dharma_analysis": "魔作恭敬之相：魔波旬以帝釋形貌向持世禮拜。僧肇說，魔以持世宴靜欲亂其心，若現本形恐不與言，故變為釋像。持世不以通觀，故謂是帝釋。鳩摩羅什說，釋是佛弟子，知其不疑，故作釋形來。道生說，而有其事者皆大權菩薩託以為化。道生又說，彼事是帝釋，持世據人言之，故可云爾。智顗說，法身大士示不知魔，是為令眾知魔界如佛界如。",
+            "terms": [
+              {
+                "term": "稽首",
+                "explanation": "以頭禮足。與合掌不同，肇曰說魔以持世宴靜欲亂其心，變為釋像而作恭敬相。"
+              },
+              {
+                "term": "帝釋",
+                "explanation": "天主釋提桓因。與魔王不同，什曰說釋是佛弟子，知其不疑，故作釋形來。"
+              },
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，什曰說波旬秦言殺者，常欲斷人慧命，故名殺者。"
+              },
+              {
+                "term": "波旬",
+                "explanation": "魔王名，秦言殺者。與佛弟子不同，道生說魔者害人智慧命之稱，惡中之惡謂之波旬。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛之真身，法性所成。與魔之化身不同，智顗說法身大士示不知魔。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41095,7 +41500,7 @@
       "sentence_id": "T14n0475_001_p0060_s006",
       "source_text": "我意謂是帝釋，而語之言：『善來憍尸迦！",
       "source_hash": "sha256:c3ae3bfcee9f",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41127,6 +41532,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "我心想他是帝釋，就對他說：『歡迎你，憍尸迦！",
+            "colloquial_translation": "我以為他是帝釋，就對他說：『你來得好，憍尸迦！",
+            "dharma_analysis": "持世開口招呼：持世嘆言善來，謂是帝釋以善心來求善法。智顗說，既不知是魔，謂是帝釋以善心來，為求善法，故嘆言善來。憍尸迦是帝釋本人中姓，從本姓為名。鳩摩羅什說，憍尸姓也，字摩迦陀。僧肇說，憍尸迦，帝釋姓也。所稱憍尸迦是帝釋的姓，所對其實是魔。持世迹上示不知，故以帝釋之姓相稱。",
+            "terms": [
+              {
+                "term": "憍尸迦",
+                "explanation": "帝釋之姓。與帝釋名號不同，智顗說是帝釋本人中姓，從本姓為名。"
+              },
+              {
+                "term": "說法對象",
+                "explanation": "持世誤認為帝釋而說法。與魔不同，智顗說持世自述往昔魔來不識而為說法。"
+              },
+              {
+                "term": "帝釋",
+                "explanation": "天主釋提桓因。與魔王不同，什曰說釋是佛弟子，知其不疑，故作釋形來。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41134,7 +41569,7 @@
       "sentence_id": "T14n0475_001_p0060_s007",
       "source_text": "雖福應有，不當自恣。",
       "source_hash": "sha256:109c1f510faa",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41167,6 +41602,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "雖然應該有福，也不該放縱自己。",
+            "colloquial_translation": "雖然福報本來就有，也不該放縱。",
+            "dharma_analysis": "持世對所謂帝釋的第一句勸誡：雖福應有，不當自恣。智顗說，宿福得為天主，果報富貴，不可自恣放逸，不修道也。福是宿世善業所感的天主果報，有福不是放逸的憑藉。勸誡對象是持世誤認的帝釋，實際聽者是魔。此話是向魔說的，不可當作向真帝釋的勸誡。",
+            "terms": [
+              {
+                "term": "福應有",
+                "explanation": "宿福所應得的福報。與自恣不同，智顗說宿福得為天主果報富貴不可自恣放逸不修道。"
+              },
+              {
+                "term": "說法對象",
+                "explanation": "持世誤認為帝釋而說法。與魔不同，智顗說持世自述往昔魔來不識而為說法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41174,7 +41634,7 @@
       "sentence_id": "T14n0475_001_p0060_s008",
       "source_text": "當觀五欲無常，以求善本，於身命財而修堅法。』",
       "source_hash": "sha256:2916f0892a88",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41212,6 +41672,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "你應當觀想五欲無常，以此求取善的根本，並在身、命、財上修習堅牢之法。」",
+            "colloquial_translation": "要觀察五欲都是無常的，藉此求善根，在身體、生命和財物上修堅固的法。」",
+            "dharma_analysis": "勸觀無常修堅法：此句說給誤以為帝釋的魔聽。智顗說，持世既謂是天主，故勸令觀無常離欲。僧肇說，堅法者三堅法，身、命、財寶也。天帝樂著五欲不慮無常，故勸修堅法。三項逐一交代：身既無常，便應運使為善。命既危脆，便應盡以行道。財有五家，便應用為施與。道生說，此皆無常所不能壞，謂之堅法。鳩摩羅什說，有命不能行道，無異禽獸之命。",
+            "terms": [
+              {
+                "term": "五欲無常",
+                "explanation": "五種欲樂都無常住。與永恆不同，什曰說天帝樂著五欲不慮無常，故勸修堅法。"
+              },
+              {
+                "term": "堅法",
+                "explanation": "身命財三堅之法。與危脆之身命財不同，道生說此皆無常所不能壞，謂之堅法。"
+              },
+              {
+                "term": "善本",
+                "explanation": "善行之根本。與惡根不同，生曰說以求善本事也，身既無常便應運使為善。"
+              },
+              {
+                "term": "持世菩薩",
+                "explanation": "領憶不忘的菩薩。與一般菩薩不同，智顗說持世自述往昔魔來不識而為說法。"
+              },
+              {
+                "term": "五欲",
+                "explanation": "色聲香味觸五種欲境。與善本不同，僧肇說天帝樂著五欲不慮無常，故勸修堅法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41219,7 +41717,7 @@
       "sentence_id": "T14n0475_001_p0060_s009",
       "source_text": "即語我言：『正士！",
       "source_hash": "sha256:5d552252a1a4",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41252,6 +41750,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "他隨即對我說：『正士！",
+            "colloquial_translation": "魔當下就對我說：『正士啊！",
+            "dharma_analysis": "魔所現帝釋形開口：即語我言正士。正士是對菩薩的敬稱，魔以此稱持世，延續前面的恭敬偽裝。稱呼出自魔口，施女之語隨之而來。持世轉述魔的開場，下一句即是魔以女相施的話。正士之稱是魔的軟賊手法，先以敬稱得入，再以女施相擾。",
+            "terms": [
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，什曰說波旬秦言殺者，常欲斷人慧命。"
+              },
+              {
+                "term": "正士",
+                "explanation": "對菩薩行者之敬稱。與世間稱謂不同，魔以正士稱持世而行施女之擾。"
+              },
+              {
+                "term": "持世菩薩",
+                "explanation": "領憶不忘的菩薩。與一般菩薩不同，智顗說持世自述往昔魔來不識而為說法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41259,7 +41784,7 @@
       "sentence_id": "T14n0475_001_p0060_s010",
       "source_text": "受是萬二千天女，可備掃灑。』",
       "source_hash": "sha256:66dbc730a1d5",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41292,6 +41817,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "請收下這一萬二千位天女，可以供你備辦灑掃之用。』",
+            "colloquial_translation": "請收下這一萬二千位天女，讓她們來打掃服侍你。』",
+            "dharma_analysis": "魔以女施持世：魔化作帝釋，要把天女送給持世，說可備掃灑。智顗說，此是魔更施女魔。變身為帝釋已廢持世禪坐，今更強以女施重妨亂。先現釋身軟賊得入，今以女施強賊又入。魔以強軟二賊妨擾令失定心，持世不覺即被魔所壞。施女之語出自魔口，是魔的妨亂，不是佛說，也不是真帝釋所說。",
+            "terms": [
+              {
+                "term": "萬二千天女",
+                "explanation": "魔所帶一萬二千位天女。與凡女不同，智顗說魔更施女，以強軟二賊妨擾持世。"
+              },
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，什曰說波旬秦言殺者，常欲斷人慧命。"
+              },
+              {
+                "term": "持世菩薩",
+                "explanation": "領憶不忘的菩薩。與一般菩薩不同，智顗說持世自述往昔魔來不識而為說法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41299,7 +41853,7 @@
       "sentence_id": "T14n0475_001_p0060_s011",
       "source_text": "我言：『憍尸迦！",
       "source_hash": "sha256:0b5491866bc2",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41331,6 +41885,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "我說：『憍尸迦！",
+            "colloquial_translation": "我就說：『憍尸迦啊！",
+            "dharma_analysis": "持世回答所謂帝釋：我言憍尸迦。持世稱帝釋之姓，迹上仍把魔當作帝釋。呼告之後即是拒絕天女的話，稱呼在此提起回絕。被稱憍尸迦的其實是魔，稱呼是示不知之迹。回絕的理由在下句沙門釋子之義。",
+            "terms": [
+              {
+                "term": "持世菩薩",
+                "explanation": "領憶不忘的菩薩。與一般菩薩不同，智顗說持世自述往昔魔來不識而為說法。"
+              },
+              {
+                "term": "憍尸迦",
+                "explanation": "帝釋之姓。與帝釋名號不同，持世以帝釋之姓稱魔。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41338,7 +41915,7 @@
       "sentence_id": "T14n0475_001_p0060_s012",
       "source_text": "無以此非法之物要我沙門釋子，此非我宜。』",
       "source_hash": "sha256:049f3fbed3be",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41372,6 +41949,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "不要拿這種不合法的東西來要約我這個沙門釋子，這不適合我。』",
+            "colloquial_translation": "別用這種不如法的東西要我這個沙門釋子接受，這不是我該收的。』",
+            "dharma_analysis": "持世回絕天女：女是非法之境，沙門不受。智顗說，此是持世自述不受其女。女是非法之境，何得強有此施。沙門是梵行清素之士，不應受此汙染之境，故言此非我宜。僧肇說，持世菩薩時為比丘。道生說，施者之懷唯欲人取，故言勿以向語其施要我使受。言沙門釋子者，明己理所不應，非苟逆人善。回絕是守梵行之理，不是逆施者之善意。",
+            "terms": [
+              {
+                "term": "非法之物",
+                "explanation": "不合出家身分的供養。與如法供養不同，智顗說女是非法之境，沙門不應受此汙染之境。"
+              },
+              {
+                "term": "沙門釋子",
+                "explanation": "出家的佛弟子。與白衣不同，肇曰說持世菩薩時為比丘，言沙門釋子者明己理所不應。"
+              },
+              {
+                "term": "持世菩薩",
+                "explanation": "領憶不忘的菩薩。與一般菩薩不同，智顗說持世自述往昔魔來不識而為說法。"
+              },
+              {
+                "term": "沙門",
+                "explanation": "出家修梵行之士。與在家俗人不同，智顗說沙門是梵行清素之士。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41379,7 +41990,7 @@
       "sentence_id": "T14n0475_001_p0060_s013",
       "source_text": "所言未訖，時維摩詰來謂我言：『非帝釋也，是為魔來嬈固汝耳！』",
       "source_hash": "sha256:af92aeb23056",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41413,6 +42024,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "話還沒說完，當時維摩詰來對我說：『這不是帝釋，是魔來擾亂你、使你受困罷了！』",
+            "colloquial_translation": "我話還沒講完，維摩詰就來對我說：『那不是帝釋，是魔來擾亂纏住你的！』",
+            "dharma_analysis": "維摩詰點破魔相：所言未訖，維摩詰來謂持世，非帝釋也，是魔來嬈固汝耳。智顗說，淨名正來覺悟持世。持世既被魔幻不能別覺，良以緣修不逮。大士悟佛知見，非但自悟亦以悟他。故能即到其前發魔幻偽，示持世是非。初示其非，非帝釋也。次示其魔來欲壞正道，故言嬈固汝耳。僧肇說，以持世未覺，故發其狀。點破是覺悟持世，不是呵責持世。",
+            "terms": [
+              {
+                "term": "維摩詰",
+                "explanation": "梵名 Vimalakīrti，意為無垢稱。與持世不同，智顗說大士悟佛知見非但自悟亦以悟他。"
+              },
+              {
+                "term": "嬈固",
+                "explanation": "擾亂固著。與安住不同，智顗說示其魔來欲壞正道，故言嬈固汝耳。"
+              },
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，什曰說波旬秦言殺者，常欲斷人慧命。"
+              },
+              {
+                "term": "持世菩薩",
+                "explanation": "領憶不忘的菩薩。與一般菩薩不同，智顗說持世自述往昔魔來不識而為說法。"
+              },
+              {
+                "term": "佛知見",
+                "explanation": "佛之知見，悟入實相之見。與緣修之見不同，智顗說大士悟佛知見非但自悟亦以悟他。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41420,7 +42069,7 @@
       "sentence_id": "T14n0475_001_p0060_s014",
       "source_text": "即語魔言：『是諸女等，可以與我，如我應受。』",
       "source_hash": "sha256:74d23104afc6",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41454,6 +42103,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "就對魔說：『這些天女，可以給我，我適合接受她們。』",
+            "colloquial_translation": "接著對魔說：『這些女子，可以給我，我應當接受。』",
+            "dharma_analysis": "維摩詰向魔索女：是諸女等可以與我，如我應受。此語對魔而說。僧肇說，將化諸女，故現從其索。我為白衣應受此女，曷為以與沙門釋子。道生說，施本唯欲捨物，不應擇主。智顗說，淨名所以自說如我應受，此有二意。一者淨名是俗人，納之非妨。二者圓教之行是非無礙，違順強軟無非正道。索女是為調伏魔心、利益諸女，不是貪受女色。",
+            "terms": [
+              {
+                "term": "維摩詰",
+                "explanation": "梵名 Vimalakīrti，意為無垢稱。與持世不同，智顗說大士悟佛知見非但自悟亦以悟他。"
+              },
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，什曰說波旬秦言殺者，常欲斷人慧命。"
+              },
+              {
+                "term": "諸女",
+                "explanation": "魔所帶來的一萬二千天女。與魔不同，智顗說為調伏魔心故受，利益諸女故須為說法。"
+              },
+              {
+                "term": "圓教",
+                "explanation": "圓滿通達實相的教法。與方便教不同，智顗說圓教之行是非無礙。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41461,7 +42144,7 @@
       "sentence_id": "T14n0475_001_p0060_s015",
       "source_text": "魔即驚懼，念：『維摩詰將無惱我？』",
       "source_hash": "sha256:4c83b28e79a8",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41493,6 +42176,32 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "魔隨即驚慌恐懼，心想：『維摩詰莫非要惱害我？』",
+            "colloquial_translation": "魔馬上嚇到，心想：『維摩詰該不會來害我吧？』",
+            "dharma_analysis": "魔見索女而生驚懼：魔念維摩詰將無惱我。此念是魔自己的念頭，魔驚懼於幻偽被發。道生說，既不能隱於維摩詰，知力必不如，復得發斯念。智顗說，此是魔驚懼欲去。魔所以驚懼，忽見淨名發其幻偽，又知神力非敵，必被挫辱，故大驚懼。驚懼之由在幻偽既發、神力非敵。",
+            "terms": [
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，什曰說波旬秦言殺者，常欲斷人慧命。"
+              },
+              {
+                "term": "維摩詰",
+                "explanation": "梵名 Vimalakīrti，意為無垢稱。與持世不同，智顗說大士悟佛知見非但自悟亦以悟他。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41500,7 +42209,7 @@
       "sentence_id": "T14n0475_001_p0060_s016",
       "source_text": "欲隱形去，而不能隱；",
       "source_hash": "sha256:4998dd6d3ca5",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41532,6 +42241,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "想要隱形離去，卻不能隱形；",
+            "colloquial_translation": "想隱身溜走，可是隱不起來；",
+            "dharma_analysis": "魔欲隱形而不能：欲隱形去而不能隱。僧肇說，淨名神力之所制。道生說，現盡魔之神力。智顗說，欲隱形而去既不得去，魔雖有神力，豈如法身大士所制，故不得去。隱不得是被維摩詰所制，不是魔不願去。魔力與法身大士之力相較，魔力不及，故隱形不成。",
+            "terms": [
+              {
+                "term": "神力",
+                "explanation": "由定而起的不可思議力。與凡力不同，肇曰說淨名神力之所制也。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛之真身，法性所成。與魔之化身不同，智顗說魔豈如法身大士所制。"
+              },
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，什曰說波旬秦言殺者，常欲斷人慧命。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41539,7 +42278,7 @@
       "sentence_id": "T14n0475_001_p0060_s017",
       "source_text": "盡其神力，亦不得去。",
       "source_hash": "sha256:0d43773c0e0d",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41572,6 +42311,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "用盡了他的神力，也不能離開。",
+            "colloquial_translation": "把神通都使盡了，也走不了。",
+            "dharma_analysis": "魔盡力而不得去：盡其神力亦不得去。僧肇說，淨名神力之所制。道生說，現盡魔之神力。智顗說，魔雖有神力，豈如法身大士所制，故盡力不能去。竭盡全力仍不能脫身，魔力之極限在此顯明。不得去是受制之故，不是魔自願留住。",
+            "terms": [
+              {
+                "term": "神力",
+                "explanation": "由定而起的不可思議力。與凡力不同，肇曰說淨名神力之所制也。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛之真身，法性所成。與魔之化身不同，智顗說魔豈如法身大士所制。"
+              },
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，什曰說波旬秦言殺者，常欲斷人慧命。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41579,7 +42348,7 @@
       "sentence_id": "T14n0475_001_p0060_s018",
       "source_text": "即聞空中聲曰：『波旬！",
       "source_hash": "sha256:00e19e762224",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41612,6 +42381,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "隨即聽到空中有聲音說：『波旬！",
+            "colloquial_translation": "馬上聽見空中有聲音說：『波旬！",
+            "dharma_analysis": "空中聲對魔而發：即聞空中聲曰波旬。智顗說，此是空中聲勸捨女。空中聲者，關河舊解云是化魔菩薩，因機助化。或是淨名空中作聲，為調伏魔。或釋迦法身毘盧遮那之聲，如《普賢經》所明。三說並陳，不併為一說。僧肇說，淨名以魔迷固故化導之。",
+            "terms": [
+              {
+                "term": "空中聲",
+                "explanation": "從虛空發出的聲音。與人語不同，智顗說空中聲勸捨女，其所屬有數說：是化魔菩薩、淨名空中作聲、毘盧遮那法身之聲。"
+              },
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，什曰說波旬秦言殺者，常欲斷人慧命。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛之真身，法性所成。與化身不同，智顗說或釋迦法身毘盧遮那之聲。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41619,7 +42418,7 @@
       "sentence_id": "T14n0475_001_p0060_s019",
       "source_text": "以女與之，乃可得去。』",
       "source_hash": "sha256:c1be8e21c61d",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41651,6 +42450,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "把天女交給他，才可以離去。』",
+            "colloquial_translation": "把這些女子給他，你才走得了。』",
+            "dharma_analysis": "空中聲勸魔捨女：以女與之，乃可得去。智顗說，汝向欲施持世，今淨名索，何得不與。與之不違本心，乃得去。道生說，權其輕重留女，故當勝自不得去。留女與不得去相權，交女是脫身之途。話出於空中聲，所勸的是魔，意在使魔交出天女才得離去。",
+            "terms": [
+              {
+                "term": "與女",
+                "explanation": "魔把天女交出。與自留不同，智顗說汝向欲施持世今淨名索何得不與，與之不違本心乃得去。"
+              },
+              {
+                "term": "空中聲",
+                "explanation": "從虛空發出的聲音。與人語不同，智顗說空中聲勸捨女，其所屬有數說：是化魔菩薩、淨名空中作聲、毘盧遮那法身之聲。"
+              },
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，什曰說波旬秦言殺者，常欲斷人慧命。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41658,7 +42487,7 @@
       "sentence_id": "T14n0475_001_p0060_s020",
       "source_text": "魔以畏故，俛仰而與。",
       "source_hash": "sha256:f8004dd11475",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41691,6 +42520,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "魔因為畏懼，勉強俯仰而把天女交出。",
+            "colloquial_translation": "魔因為害怕，只好勉強把女子給了。",
+            "dharma_analysis": "魔輸女：魔以畏故，俛仰而與。智顗說，此是魔輸女。魔神力既不能自隱，取去不得，空聲又勸。魔當自念，若不輸女將恐致諸挫辱，畏不獲已便輸女。交出天女是受制而畏，不是自願布施。俛仰而與是勉強交出之相。",
+            "terms": [
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，什曰說波旬秦言殺者，常欲斷人慧命。"
+              },
+              {
+                "term": "與女",
+                "explanation": "魔把天女交出。與自留不同，智顗說汝向欲施持世今淨名索何得不與，與之不違本心乃得去。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41698,7 +42552,7 @@
       "sentence_id": "T14n0475_001_p0061_s001",
       "source_text": "「爾時維摩詰語諸女言：『魔以汝等與我，今汝皆當發阿耨多羅三藐三菩提心。』",
       "source_hash": "sha256:3ec65f905eef",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41726,6 +42580,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "那時維摩詰對各位天女說：『魔把你們給了我，現在你們都應當發起無上正遍覺之心。』",
+            "colloquial_translation": "這時維摩詰對天女們說：『魔把你們送給我了，你們現在都該發無上正遍覺的心。』",
+            "dharma_analysis": "維摩詰受女後勸發心：魔以汝等與我，今汝皆當發阿耨多羅三藐三菩提心。智顗說，此是維摩受女為說法。為調伏魔心故受，利益諸女故須為說法。就此文有二，一勸發心，二勸修行。淨名先勸諸女發菩提心。受女是為調伏魔心與利益諸女，發心是入道之始。",
+            "terms": [
+              {
+                "term": "諸女",
+                "explanation": "魔所帶來的一萬二千天女。與魔不同，智顗說為調伏魔心故受，利益諸女故須為說法。"
+              },
+              {
+                "term": "阿耨多羅三藐三菩提",
+                "explanation": "無上正遍覺，佛之覺悟。與二乘覺悟不同，維摩詰勸諸女皆當發此心。"
+              },
+              {
+                "term": "維摩詰",
+                "explanation": "梵名 Vimalakīrti，意為無垢稱。與持世不同，智顗說大士悟佛知見非但自悟亦以悟他。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "梵名 nirvāṇa，寂滅。與生死不同，智顗說發心修行二事，得入涅槃清涼池。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41733,7 +42620,7 @@
       "sentence_id": "T14n0475_001_p0061_s002",
       "source_text": "即隨所應而為說法，令發道意。",
       "source_hash": "sha256:369ff273bee4",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41761,6 +42648,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "隨著各人所適應的方式為她們說法，使她們發起求道之心。",
+            "colloquial_translation": "依各人合適的方法為她們說法，讓她們生起求道的心意。",
+            "dharma_analysis": "維摩詰隨機說法：即隨所應而為說法，令發道意。鳩摩羅什說，女人從主為心，屬魔則受邪教，屬菩薩則從道化，故受而誨之。僧肇說，在魔故從欲教，在我宜從道教。道生說，既以與我便屬於我，不得不從我教。智顗說，如應說法者，四教明菩提心，隨其機緣，四悉檀赴機，令各發道心。隨所應是隨諸女機緣而說法，令發道意是說法之效。",
+            "terms": [
+              {
+                "term": "說法",
+                "explanation": "隨機而說法。與一概而論不同，智顗說四教明菩提心隨其機緣，四悉檀赴機令各發道心。"
+              },
+              {
+                "term": "發道意",
+                "explanation": "發起求道之心。與隨人不同，生曰說發道意不可苟從於人，故復為說法使其悟然後為發。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "梵語 bodhi，意為覺。與凡夫所求不同，智顗說如應說法者四教明菩提心隨其機緣。"
+              },
+              {
+                "term": "四悉檀",
+                "explanation": "佛隨機施教之四種方法。與一味說法不同，智顗說四悉檀赴機令各發道心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41768,7 +42689,7 @@
       "sentence_id": "T14n0475_001_p0061_s003",
       "source_text": "復言：『汝等已發道意，有法樂可以自娛，不應復樂五欲樂也。』",
       "source_hash": "sha256:d375c4ab7adc",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41796,6 +42717,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "又說：『你們已經發起了求道之心，有法樂可以用來自娛，不應再貪樂五欲之樂了。』",
+            "colloquial_translation": "接著又說：『你們既已發道意，就有法樂可以自己享受，不該再喜愛五欲的快樂。』",
+            "dharma_analysis": "以法樂換五欲樂：汝等已發道意，有法樂可以自娛，不應復樂五欲樂。鳩摩羅什說，女人之性唯樂是欲，積德既淳則欣樂彌深，令其以此自娛則厭天樂。僧肇說，以其初捨天樂，故示以法樂。道生說，入理未深不能無樂，若無有代必思舊樂而退，故說法樂以易其昔五欲樂。智顗說，此是勸修行，為對破魔宮欲樂說法樂。法樂是代五欲樂之樂，不是禁絕一切樂。",
+            "terms": [
+              {
+                "term": "法樂",
+                "explanation": "依法修行而生之樂。與五欲樂不同，道生說說法樂以易其昔五欲樂。"
+              },
+              {
+                "term": "五欲樂",
+                "explanation": "色聲香味觸五種欲樂。與法樂不同，生曰說入理未深不能無樂，故說法樂以易其昔五欲樂。"
+              },
+              {
+                "term": "道意",
+                "explanation": "求道之心。與隨人不同，生曰說發道意不可苟從於人。"
+              },
+              {
+                "term": "諸女",
+                "explanation": "魔所帶來的一萬二千天女。與魔不同，智顗說諸女在魔宮雖受五欲樂未曾聞法樂。"
+              },
+              {
+                "term": "五欲",
+                "explanation": "色聲香味觸五種欲境。與法樂不同，智顗說為對破魔宮欲樂說法樂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41803,7 +42762,7 @@
       "sentence_id": "T14n0475_001_p0061_s004",
       "source_text": "天女即問：『何謂法樂？』",
       "source_hash": "sha256:9abeaf0f4f6e",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41827,6 +42786,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "天女隨即問：『什麼叫做法樂？』",
+            "colloquial_translation": "天女馬上問道：『法樂是什麼？』",
+            "dharma_analysis": "諸女請問法樂：天女即問何謂法樂。智顗說，此是天女請說。諸女在魔宮雖受五欲樂，未曾聞法樂。今始得聞未能解，故致請。所問是維摩詰剛才提到的法樂，請說是欲知法樂之義。聞而未解故請，請後答法樂之列。",
+            "terms": [
+              {
+                "term": "諸女",
+                "explanation": "魔所帶來的一萬二千天女。與魔不同，智顗說諸女在魔宮雖受五欲樂未曾聞法樂。"
+              },
+              {
+                "term": "法樂",
+                "explanation": "依法修行而生之樂。與五欲樂不同，智顗說諸女未曾聞法樂，今始得聞未能解。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41834,7 +42818,7 @@
       "sentence_id": "T14n0475_001_p0061_s005",
       "source_text": "答言：『樂常信佛，樂欲聽法，樂供養眾，樂離五欲；",
       "source_hash": "sha256:4afc4547f725",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41863,6 +42847,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "回答說：『樂於常信佛，樂於願聽法，樂於供養僧眾，樂於遠離五欲；",
+            "colloquial_translation": "答道：『以常信佛為樂，以想聽法為樂，以供養僧眾為樂，以離開五欲為樂；",
+            "dharma_analysis": "法樂之首四項：信佛、聽法、供養眾是歸事三寶，離五欲是離集諦。智顗說，此是淨名答天女為說法樂。所言法樂者，一切善法欲為其本。信佛者天女生信愛樂，聽法者大乘之法隨心樂聞，供養僧者僧隨樂供養，皆是法樂。樂離五欲者，集應斷故說樂離五欲。鳩摩羅什說，三寶中生信。僧肇說，信而後悅莫若三寶。道生說，魔天以不信正為本，故令信佛。",
+            "terms": [
+              {
+                "term": "信佛",
+                "explanation": "對佛生起信心。與疑佛不同，智顗說天女生信愛樂，即是法樂。"
+              },
+              {
+                "term": "聽法",
+                "explanation": "樂於聽聞法教。與厭聞不同，智顗說大乘之法隨心樂聞，即是法樂。"
+              },
+              {
+                "term": "供養眾",
+                "explanation": "供養僧眾。與輕慢不同，智顗說四教明僧隨樂供養，即是法樂。"
+              },
+              {
+                "term": "離五欲",
+                "explanation": "離開五欲。與貪著不同，智顗說集應斷故，說樂離五欲。"
+              },
+              {
+                "term": "三寶",
+                "explanation": "佛法僧三寶。與世間所信不同，僧肇說信而後悅莫若三寶。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "菩薩所修的廣大教法。與聲聞法不同，智顗說四教明大乘之法隨心樂聞。"
+              },
+              {
+                "term": "五欲",
+                "explanation": "色聲香味觸五種欲境。與法樂不同，智顗說集應斷故說樂離五欲。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41870,7 +42900,7 @@
       "sentence_id": "T14n0475_001_p0061_s006",
       "source_text": "樂觀五陰如怨賊，樂觀四大如毒蛇，樂觀內入如空聚；",
       "source_hash": "sha256:fb00cb2cdf8c",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41903,6 +42933,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "樂於觀五陰如怨賊，樂於觀四大如毒蛇，樂於觀內入如空聚；",
+            "colloquial_translation": "以觀五陰像怨賊為樂，以觀四大像毒蛇為樂，以觀六內入像空聚落為樂；",
+            "dharma_analysis": "法樂的觀苦一組：樂觀五陰如怨賊，樂觀四大如毒蛇，樂觀內入如空聚。三項逐一交代：五陰如怨賊，觀之知其害命而生厭。四大如毒蛇，觀之知其毒害而不近。內入如空聚，觀之知其空無而無所取。智顗說，此是樂觀苦諦。若不樂觀為苦所苦，豈得法樂。故能觀苦者即不為所苦，免苦得觀智法樂。鳩摩羅什說，如方便品中說。僧肇說，善惡必察，何樂如之。",
+            "terms": [
+              {
+                "term": "五陰",
+                "explanation": "色受想行識五蘊。與常我之見不同，樂觀五陰如怨賊。"
+              },
+              {
+                "term": "四大",
+                "explanation": "地水火風四大。與堅實之見不同，樂觀四大如毒蛇。"
+              },
+              {
+                "term": "內入",
+                "explanation": "眼耳鼻舌身意六內入。與有實之見不同，樂觀內入如空聚。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "梵名 nirvāṇa，寂滅。與生死不同，智顗說樂斷煩惱病差，即是涅槃樂。"
+              },
+              {
+                "term": "方便",
+                "explanation": "權智善巧的施設。與究竟實義不同，什曰說如〈方便品〉中說，是指前文所說身喻之觀。"
+              },
+              {
+                "term": "苦諦",
+                "explanation": "生死皆苦之聖諦。與集諦不同，智顗說此是樂觀苦諦。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41910,7 +42982,7 @@
       "sentence_id": "T14n0475_001_p0061_s007",
       "source_text": "樂隨護道意，樂饒益眾生，樂敬養師；",
       "source_hash": "sha256:c836379a1c6d",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41939,6 +43011,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "樂於隨順守護道心，樂於饒益眾生，樂於敬養老師；",
+            "colloquial_translation": "以守護道心為樂，以利益眾生為樂，以恭敬供養師長為樂；",
+            "dharma_analysis": "法樂的修行本一組：三項逐一交代，隨護道意是將護道心，饒益眾生是化他之行，敬養師是敬師受教。智顗說，此是勸修道諦萬行法。樂隨護道意須將護道心，道心安隱不壞以道自娛。樂饒益眾生是勸修化他之法樂，如父母見子離苦得樂。樂敬養師者，捨父從師能成人勝德，敬師道法翫味娛神。鳩摩羅什說，羼提比丘雖割截身體心愈欣樂。",
+            "terms": [
+              {
+                "term": "道意守護",
+                "explanation": "將護道心令不忘失。與放逸不同，什曰說將御無上道心令不忘失不錯亂。"
+              },
+              {
+                "term": "饒益眾生",
+                "explanation": "利益眾生。與自利不同，智顗說勸修化他法樂如父母見子離苦得樂，父母亦歡樂。"
+              },
+              {
+                "term": "敬養師",
+                "explanation": "恭敬供養師長。與慢師不同，智顗說捨父從師，能成人勝德，敬師道法，即是法樂。"
+              },
+              {
+                "term": "道意",
+                "explanation": "求道之心，菩提心。與世間意願不同，智顗說將護道心以道自娛即是法樂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41946,7 +43052,7 @@
       "sentence_id": "T14n0475_001_p0061_s008",
       "source_text": "樂廣行施，樂堅持戒，樂忍辱柔和，樂勤集善根，樂禪定不亂，樂離垢明慧；",
       "source_hash": "sha256:1630da5cd60d",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -41974,6 +43080,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "樂於廣行布施，樂於堅持戒律，樂於忍辱柔和，樂於勤集善根，樂於禪定不亂，樂於離垢明慧；",
+            "colloquial_translation": "以廣行布施為樂，以堅守戒律為樂，以忍辱柔和為樂，以勤集善根為樂，以禪定不亂為樂，以離垢的明慧為樂；",
+            "dharma_analysis": "法樂的正行六度：六項逐一交代，布施捨慳、持戒清淨、忍辱柔和、精進集善、禪定不亂、智慧離垢，六者皆樂。智顗說，此是菩薩正行六度，總眾行之要，四教菩薩皆行此道以求菩提。教門不同，故有生滅、無生滅、無量、無作六度之殊。鳩摩羅什說，要得無漏慧離塵垢則至樂自生。",
+            "terms": [
+              {
+                "term": "六度",
+                "explanation": "布施持戒忍辱精進禪定智慧六波羅蜜。與世間善行不同，智顗說四教菩薩莫不皆行此道以求菩提。"
+              },
+              {
+                "term": "無漏慧",
+                "explanation": "離煩惱漏失的智慧。與世俗慧不同，什曰說世俗慧中不能生樂，要得無漏慧離塵垢則至樂自生。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "梵語 bodhi，意為覺。與凡夫所求不同，智顗說樂廣菩提心即是慈悲四弘誓願必令普遍。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41981,7 +43117,7 @@
       "sentence_id": "T14n0475_001_p0061_s009",
       "source_text": "樂廣菩提心，樂降伏眾魔，樂斷諸煩惱，樂淨佛國土，樂成就相好故，修諸功德；",
       "source_hash": "sha256:e90a20d249ce",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42010,6 +43146,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "樂於擴大菩提心，樂於降伏眾魔，樂於斷除諸煩惱，樂於淨化佛國土，樂於成就相好，所以修習各種功德；",
+            "colloquial_translation": "以廣大菩提心為樂，以降伏眾魔為樂，以斷煩惱為樂，以淨佛國土為樂，為成就相好而修功德為樂；",
+            "dharma_analysis": "法樂的遍行一組五項：廣菩提心是弘誓普遍，降魔是平怨得勝，斷煩惱是病差得樂，淨佛國土是家宅清淨，成就相好是形儀端正。智顗說，樂廣菩提心即是慈悲四弘誓願必令普遍。降魔如平怨得勝心則快樂，斷煩惱病差即是涅槃樂，淨佛國土如家宅清淨覩之歡娛，成就相好如自見形儀端正心即悅樂。鳩摩羅什說，令眾生同己故言廣。僧肇說，彼我兼得謂之廣。",
+            "terms": [
+              {
+                "term": "菩提",
+                "explanation": "梵語 bodhi，意為覺。與凡夫所求不同，智顗說樂廣菩提心即是慈悲四弘誓願必令普遍。"
+              },
+              {
+                "term": "降伏眾魔",
+                "explanation": "制伏諸魔。與受魔所制不同，智顗說如平怨得勝，心則快樂。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱止息、解脫的境界。與生死不同，智顗說樂斷諸煩惱病差即是涅槃樂。"
+              },
+              {
+                "term": "淨佛國土",
+                "explanation": "清淨佛的國土。與穢土不同，智顗說如世人家宅清淨賓主覩之歡娛悅樂。"
+              },
+              {
+                "term": "相好",
+                "explanation": "三十二相八十種好。與形貌之美不同，智顗說如人自見形儀端正，內有美德，心即悅樂。"
+              },
+              {
+                "term": "菩提心",
+                "explanation": "求佛果之心。與二乘心不同，智顗說樂廣菩提心即是慈悲四弘誓願。"
+              },
+              {
+                "term": "四弘誓願",
+                "explanation": "菩薩四種弘大誓願。與自利之願不同，智顗說必令普遍故名為廣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42017,7 +43199,7 @@
       "sentence_id": "T14n0475_001_p0061_s010",
       "source_text": "樂嚴道場；",
       "source_hash": "sha256:0a8b7c77ab78",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42041,6 +43223,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "樂於莊嚴道場；",
+            "colloquial_translation": "以莊嚴道場為樂；",
+            "dharma_analysis": "樂嚴道場：莊嚴證悟之處是法樂之一。智顗說，樂嚴道場者，四教道場義略，如釋光嚴中已辨。如此除偽顯真，偽滅得真則悅樂。莊嚴在此是除偽顯真，不是追求外在處所的莊飾。偽滅得真之悅，即是嚴道場之樂。此義承光嚴所問道場義而來。",
+            "terms": [
+              {
+                "term": "嚴道場",
+                "explanation": "莊嚴證悟之處。與偽處不同，智顗說如此除偽顯真，偽滅得真，則悅樂。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "梵語 bodhi，意為覺。與凡夫所求不同，智顗說樂廣菩提心即是慈悲四弘誓願必令普遍。"
+              },
+              {
+                "term": "道場",
+                "explanation": "佛菩薩證道行道之處。與世間場所不同，智顗說除偽顯真偽滅得真則悅樂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42048,7 +43259,7 @@
       "sentence_id": "T14n0475_001_p0061_s011",
       "source_text": "樂聞深法不畏；",
       "source_hash": "sha256:cb180b407904",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42072,6 +43283,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "樂於聽聞深法而不畏懼；",
+            "colloquial_translation": "以聽聞深奧的法而不害怕為樂；",
+            "dharma_analysis": "遍行的聞深法：樂聞深法不畏。鳩摩羅什說，心無近著心不邪疑，又能信諸佛有不思議法，故能聞深法心不生畏。僧肇說，樂法之情不深者，聞深法必生畏。智顗說，三藏教通教但明界內偏真之理，未足為深。別教圓教兩教明界外圓真，是深難到底。若聞而不畏愛樂讚求，即得真常之樂分。聞深法不畏是樂法情深之相，畏是情淺之相。",
+            "terms": [
+              {
+                "term": "深法",
+                "explanation": "深奧之法。與淺法不同，智顗說若聞而不畏，愛樂讚求，即得真常之樂分。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "梵語 bodhi，意為覺。與凡夫所求不同，智顗說樂廣菩提心即是慈悲四弘誓願必令普遍。"
+              },
+              {
+                "term": "不思議",
+                "explanation": "不可用心思口議。與可擬議不同，什曰說又能信諸佛有不思議法，故能聞深法心不生畏。"
+              },
+              {
+                "term": "別教",
+                "explanation": "別於二乘的菩薩教。與通教不同，智顗說別圓兩教明界外圓真。"
+              },
+              {
+                "term": "圓教",
+                "explanation": "圓滿通達實相的教法。與藏通二教不同，智顗說別圓兩教明界外圓真，是深難到底。"
+              },
+              {
+                "term": "三藏教",
+                "explanation": "依三藏立教的教法。與圓教不同，智顗說三藏教通教但明界內偏真之理。"
+              },
+              {
+                "term": "通教",
+                "explanation": "通於二乘菩薩的教法。與圓教不同，智顗說通教但明界內偏真之理未足為深。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42079,7 +43336,7 @@
       "sentence_id": "T14n0475_001_p0061_s012",
       "source_text": "樂三脫門，不樂非時；",
       "source_hash": "sha256:6b63842b66ab",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42107,6 +43364,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "樂於三解脫門，不樂於不合時的取證；",
+            "colloquial_translation": "以三脫門為樂，不以不到時機的取證為樂；",
+            "dharma_analysis": "遍行的三脫門與非時：僧肇說，三脫是空、無相、無作。縛以之解謂之脫，三乘所由謂之門。二乘入三脫門不盡其極而中路取證，謂之非時，此大士之所不樂。鳩摩羅什說，功行未滿則果不可得，未至而求得是非時行。智顗說，別圓觀中道實相修三脫門即是時。將別望圓復是非時，圓教乃是真時。若是時而求即得究竟真理，成真三脫即是真法樂。",
+            "terms": [
+              {
+                "term": "三脫門",
+                "explanation": "空無相無作三解脫門。與非時取證不同，僧肇說三乘所由謂之門。"
+              },
+              {
+                "term": "非時",
+                "explanation": "未到時機而取證。與適時不同，肇曰說二乘入三脫門不盡其極而中路取證，謂之非時。"
+              },
+              {
+                "term": "二乘",
+                "explanation": "聲聞與緣覺二種修行者。與大士不同，僧肇說二乘入三脫門不盡其極而中路取證。"
+              },
+              {
+                "term": "中道",
+                "explanation": "不落二邊之真理。與偏空偏有不同，智顗說別圓兩教觀中道實相修三脫門。"
+              },
+              {
+                "term": "實相",
+                "explanation": "諸法真實之相。與假名分析不同，智顗說別圓觀中道實相修三脫門。"
+              },
+              {
+                "term": "無相",
+                "explanation": "離一切相之門，三脫之一。與有相取證不同，僧肇說三脫是空無相無作。"
+              },
+              {
+                "term": "圓教",
+                "explanation": "圓滿通達實相的教法。與別教不同，智顗說將別望圓復是非時，圓教乃是真時。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42114,7 +43417,7 @@
       "sentence_id": "T14n0475_001_p0061_s013",
       "source_text": "樂近同學，樂於非同學中，心無恚礙；",
       "source_hash": "sha256:5940132395ae",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42142,6 +43445,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "樂於親近同學，對於不同學的人，心中沒有瞋恚障礙；",
+            "colloquial_translation": "以親近同學為樂，對不是同學的人，心裡也沒有怨恨阻礙；",
+            "dharma_analysis": "遍行的同修與異修：近同修者心樂，於異修者心無恚礙。鳩摩羅什說，我學大乘彼亦如是，是名同學。所習不同名不同學。處同則樂處異亦夷，其心平等無增減。僧肇說，異我自彼曷為生恚。智顗說，若於凡夫二乘及非同行菩薩心有恚礙者，壞真法樂。若心無恚礙能以隨喜過其上者，即還得隨喜之法樂。近同修而不生恚，平等心是此樂之體。",
+            "terms": [
+              {
+                "term": "同學",
+                "explanation": "同習大乘的人。與非同學不同，什曰說我學大乘彼亦如是是名同學，所習不同名不同學。"
+              },
+              {
+                "term": "恚礙",
+                "explanation": "瞋恚障礙。與平等不同，什曰說處同則樂處異亦夷，其心平等無增減。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "菩薩所修的廣大教法。與小乘法不同，鳩摩羅什說我學大乘彼亦如是是名同學。"
+              },
+              {
+                "term": "二乘",
+                "explanation": "聲聞與緣覺二種修行者。與菩薩不同，智顗說於二乘及非同行菩薩心有恚礙者壞真法樂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42149,7 +43486,7 @@
       "sentence_id": "T14n0475_001_p0061_s014",
       "source_text": "樂將護惡知識，樂親近善知識；",
       "source_hash": "sha256:2b91d55dd431",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42177,6 +43514,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "樂於將護惡知識，樂於親近善知識；",
+            "colloquial_translation": "以護持惡知識為樂，以親近善知識為樂；",
+            "dharma_analysis": "遍行的惡友與善友：樂將護惡知識，樂親近善知識。智顗說，樂將護惡知識者，若不將護彼即能壞法樂。能善將護彼則惡口不生，不致破損內善法樂，恒得安存。樂親近善知識者，能示教利喜，成人善法樂。兩者並立而不相妨：一面守護惡友使不生毀壞，一面親近善友增長善法。將護惡友是護自法樂，親近善友是增善法樂。",
+            "terms": [
+              {
+                "term": "惡知識",
+                "explanation": "引人向惡之友。與善知識不同，智顗說不將護彼即能壞法樂。"
+              },
+              {
+                "term": "善知識",
+                "explanation": "引人向善之友。與惡知識不同，智顗說能示教利喜成人善法樂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42184,7 +43546,7 @@
       "sentence_id": "T14n0475_001_p0061_s015",
       "source_text": "樂心喜清淨，樂修無量道品之法。",
       "source_hash": "sha256:81c9264e77bc",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42212,6 +43574,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "樂於心喜清淨，樂於修習無量道品之法。",
+            "colloquial_translation": "以心中歡喜清淨為樂，以修習無量的道品之法為樂。",
+            "dharma_analysis": "遍行的最後兩項：樂心喜清淨，樂修無量道品之法。智顗說，樂心喜清淨引大集經。如真實知大知即真法喜，心動至心名為清淨法樂。樂修無量道品者，四教有四種道品，若在菩薩心中修習為化眾生，皆名無量道品。法華經言無漏根力覺道便得無量安穩快樂，二乘尚爾況菩薩。鳩摩羅什說，此是上所說之餘一切善法。道品為餘一切善法之總收。",
+            "terms": [
+              {
+                "term": "心喜清淨",
+                "explanation": "心中歡喜而清淨。與動念不同，智顗說如真實知大知即真法喜，心動至心名為清淨法樂。"
+              },
+              {
+                "term": "道品",
+                "explanation": "三十七道品等修道之法。與世間法不同，智顗說四教有四種道品皆名無量道品。"
+              },
+              {
+                "term": "二乘",
+                "explanation": "聲聞與緣覺二種修行者。與菩薩不同，法華經言二乘尚爾況菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42219,7 +43611,7 @@
       "sentence_id": "T14n0475_001_p0061_s016",
       "source_text": "是為菩薩法樂。』",
       "source_hash": "sha256:66fff3b27523",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42243,6 +43635,32 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "這就是菩薩的法樂。』",
+            "colloquial_translation": "這就叫做菩薩的法樂。』",
+            "dharma_analysis": "收束法樂之列：是為菩薩法樂。智顗說，此是結成法樂。菩薩若有樂欲之心修如此道法皆是法樂。若心不樂強自逼制則生苦受。僧肇說，法樂無量，上略言之。道生說，始於信終於道品，隨魔所病而明義。前面所列諸項都歸於法樂，是略舉之列，不是窮盡之列。樂欲之心是法樂之本，逼制則成苦受。",
+            "terms": [
+              {
+                "term": "菩薩法樂",
+                "explanation": "菩薩所修之法樂。與五欲樂不同，智顗說菩薩有樂欲之心修此道法皆是法樂。"
+              },
+              {
+                "term": "法樂",
+                "explanation": "依法修行而生之樂。與逼制苦受不同，智顗說若有樂欲之心修如此道法皆是法樂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42250,7 +43668,7 @@
       "sentence_id": "T14n0475_001_p0062_s001",
       "source_text": "「於是波旬告諸女言：『我欲與汝俱還天宮。』",
       "source_hash": "sha256:fa69dd70ce82",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42278,6 +43696,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "這時波旬對各位天女說：『我想和你們一起回天宮去。』",
+            "colloquial_translation": "於是波旬對天女們說：『我要和你們一起回天宮。』",
+            "dharma_analysis": "魔欲誘女還宮：波旬告諸女，我欲與汝俱還天宮。僧肇說，先聞空聲畏而言與，非其真心，故欲俱還。道生說，本不實與故可得喚其還去，復恐其不去以天宮誘之。智顗說，此是魔欲誘女還天宮，文有誘還、不肯隨還、乞女三分。施女本非真心，故以天宮相誘。",
+            "terms": [
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，什曰說波旬秦言殺者，常欲斷人慧命。"
+              },
+              {
+                "term": "諸女",
+                "explanation": "魔所帶來的一萬二千天女。與魔不同，智顗說諸女在魔宮雖受五欲樂未曾聞法樂。"
+              },
+              {
+                "term": "天宮",
+                "explanation": "魔所居的天上宮殿。與人間不同，智顗說魔欲誘女還天宮。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42285,7 +43733,7 @@
       "sentence_id": "T14n0475_001_p0062_s002",
       "source_text": "諸女言：『以我等與此居士，有法樂我等甚樂，不復樂五欲樂也。』",
       "source_hash": "sha256:6a38c291f2ae",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42309,6 +43757,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "天女們說：『把我們給了這位居士，有法樂，我們很快樂，不再貪愛五欲之樂了。』",
+            "colloquial_translation": "天女們說：『我們既送給這位居士，有了法樂，非常快樂，不再喜歡五欲的快樂了。』",
+            "dharma_analysis": "諸女答魔：以我等與此居士，有法樂我等甚樂，不復樂五欲樂。僧肇說，已屬人矣兼有法樂，何由而反。道生說，明已自更有樂不復樂五欲樂，答其以天宮誘之之語。道生又說，既已屬人不得自在，若欲竊去彼自有力俱不得脫。智顗說，文有三，其二是女樂法樂不肯隨還。諸女不肯隨還，是已有法樂之故。",
+            "terms": [
+              {
+                "term": "諸女",
+                "explanation": "魔所帶來的一萬二千天女。與魔不同，生曰說女誠不樂天宮，故不去。"
+              },
+              {
+                "term": "法樂",
+                "explanation": "依法修行而生之樂。與五欲樂不同，道生說已自更有樂不復樂五欲樂。"
+              },
+              {
+                "term": "五欲樂",
+                "explanation": "色聲香味觸五種欲樂。與法樂不同，生曰說明己自更有樂，不復樂五欲樂。"
+              },
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，肇曰說淨名化導既訖魔知其不悋故從請。"
+              },
+              {
+                "term": "五欲",
+                "explanation": "色聲香味觸五種欲境。與法樂不同，諸女不復樂五欲樂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42316,7 +43802,7 @@
       "sentence_id": "T14n0475_001_p0062_s003",
       "source_text": "魔言：『居士可捨此女？",
       "source_hash": "sha256:e587d827bc13",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42340,6 +43826,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "魔說：『居士可以捨棄這些天女嗎？",
+            "colloquial_translation": "魔說：『居士能不能把這些女子捨給我？",
+            "dharma_analysis": "魔向維摩詰乞女：居士可捨此女。智顗說，文有三，其三是魔就淨名乞女。僧肇說，淨名化導既訖，魔知其不悋，故從請。乞女是魔知維摩詰化導已訖、必不悋惜，故開口請還。請還之語下句以菩薩之道為據。",
+            "terms": [
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，肇曰說淨名化導既訖魔知其不悋故從請。"
+              },
+              {
+                "term": "維摩詰",
+                "explanation": "梵名 Vimalakīrti，意為無垢稱。與魔不同，肇曰說菩薩之道一切無悋。"
+              },
+              {
+                "term": "施彼",
+                "explanation": "布施給對方。與吝惜不同，肇曰說菩薩之道一切無悋，想能見還。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42347,7 +43863,7 @@
       "sentence_id": "T14n0475_001_p0062_s004",
       "source_text": "一切所有施於彼者，是為菩薩。』",
       "source_hash": "sha256:832dc8d947a1",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42371,6 +43887,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "凡是所有的一切都施捨給他人，這就是菩薩。』",
+            "colloquial_translation": "把所有的一切都布施給別人，這才是菩薩。』",
+            "dharma_analysis": "魔拿菩薩之道責其捨女：一切所有施於彼者，是為菩薩。此話出自魔口，是魔藉菩薩無悋之理向維摩詰求還天女。僧肇說，菩薩之道一切無悋，想能見還。道生說，女誠不樂天宮故不去，苟主遣之亦不得自在，故還乞之。恐不必得是以說法。魔以菩薩道為據，是恐請不得而說法相責。",
+            "terms": [
+              {
+                "term": "施彼",
+                "explanation": "布施給對方。與吝惜不同，肇曰說菩薩之道一切無悋，想能見還。"
+              },
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，肇曰說淨名化導既訖魔知其不悋故從請。"
+              },
+              {
+                "term": "維摩詰",
+                "explanation": "梵名 Vimalakīrti，意為無垢稱。與魔不同，肇曰說菩薩之道一切無悋。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42378,7 +43923,7 @@
       "sentence_id": "T14n0475_001_p0062_s005",
       "source_text": "維摩詰言：『我已捨矣！",
       "source_hash": "sha256:42ac66ae7287",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42401,6 +43946,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "維摩詰說：『我已經捨出了！",
+            "colloquial_translation": "維摩詰說：『我已經捨了！",
+            "dharma_analysis": "維摩詰應允捨女：我已捨矣。此語答魔乞女之請，乾脆應允還女。鳩摩羅什說，居士以女還魔則魔願具足，故因發願令眾生得法願具足。此是維摩詰願。僧肇說，因事興願，菩薩常法。捨女不是被魔說動，是藉還女之事興起大願。",
+            "terms": [
+              {
+                "term": "維摩詰",
+                "explanation": "梵名 Vimalakīrti，意為無垢稱。與魔不同，肇曰說菩薩之道一切無悋。"
+              },
+              {
+                "term": "發願",
+                "explanation": "因事興起誓願。與隨意不同，肇曰說因事興願，菩薩常法。"
+              },
+              {
+                "term": "法願具足",
+                "explanation": "求法之願圓滿。與魔願不同，什曰說居士以女還魔則魔願具足，故因發願令眾生得法願具足。"
+              },
+              {
+                "term": "施彼",
+                "explanation": "布施給對方。與吝惜不同，肇曰說菩薩之道一切無悋，想能見還。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42408,7 +43986,7 @@
       "sentence_id": "T14n0475_001_p0062_s006",
       "source_text": "汝便將去，令一切眾生得法願具足。』",
       "source_hash": "sha256:622996f29223",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42436,6 +44014,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "你就把她們帶走，讓一切眾生法願具足。』",
+            "colloquial_translation": "你就帶走吧，讓所有眾生都能圓滿求法之願。』",
+            "dharma_analysis": "還女給魔而同時立願：汝便將去，令一切眾生得法願具足。智顗說，此是淨名還魔女。此有四：淨名還魔女、諸女請法辭還、淨名說無盡燈、諸女致敬還隨魔去。令一切眾生法願具足者，還魔即滿魔願，因此立願令一切求法者皆得法願具足。鳩摩羅什說，此是維摩詰願。還女滿魔之願，立願滿眾生求法之願。",
+            "terms": [
+              {
+                "term": "法願具足",
+                "explanation": "求法之願圓滿。與魔願不同，什曰說居士以女還魔則魔願具足，故因發願令眾生得法願具足。"
+              },
+              {
+                "term": "維摩詰",
+                "explanation": "梵名 Vimalakīrti，意為無垢稱。與魔不同，肇曰說菩薩之道一切無悋。"
+              },
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，肇曰說淨名化導既訖魔知其不悋故從請。"
+              },
+              {
+                "term": "發願",
+                "explanation": "因事興起誓願。與隨意不同，肇曰說因事興願，菩薩常法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42443,7 +44055,7 @@
       "sentence_id": "T14n0475_001_p0062_s007",
       "source_text": "於是諸女問維摩詰：『我等云何止於魔宮？』",
       "source_hash": "sha256:78133ee762fd",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42467,6 +44079,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "這時各位天女問維摩詰：『我們要怎樣住在魔宮裡？』",
+            "colloquial_translation": "於是天女們問維摩詰：『我們該怎麼待在魔宮？』",
+            "dharma_analysis": "諸女請法辭還：我等云何止於魔宮。僧肇說，昔在魔宮以五欲為樂，今在菩薩以法樂為樂，復還魔天當何所業。道生說，既不復樂於魔宮，當復有理使樂之不。智顗說，此是諸女欲還請法。弟子別師事須諮請誡勸所行之事。諸女將還魔宮而請所行之法，是別師諮請之禮。",
+            "terms": [
+              {
+                "term": "諸女",
+                "explanation": "魔所帶來的一萬二千天女。與魔不同，生曰說女誠不樂天宮，故不去。"
+              },
+              {
+                "term": "魔宮",
+                "explanation": "魔所居的宮殿。與菩薩法樂處不同，肇曰說昔在魔宮以五欲為樂，今在菩薩以法樂為樂。"
+              },
+              {
+                "term": "法樂",
+                "explanation": "依法修行而生之樂。與五欲樂不同，僧肇說今在菩薩以法樂為樂。"
+              },
+              {
+                "term": "五欲",
+                "explanation": "色聲香味觸五種欲境。與法樂不同，僧肇說昔在魔宮以五欲為樂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42474,7 +44120,7 @@
       "sentence_id": "T14n0475_001_p0062_s008",
       "source_text": "維摩詰言：『諸姊！",
       "source_hash": "sha256:383d19a0ad78",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42497,6 +44143,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "維摩詰說：『各位姊姊！",
+            "colloquial_translation": "維摩詰說：『諸位姊姊啊！",
+            "dharma_analysis": "維摩詰稱諸女為姊：諸姊。以姊相稱，是以親近之稱教化諸女。稱呼之後即說無盡燈法門，親稱使諸女安心受教。諸女已發道意又將還魔宮，稱姊是師弟相別之親稱。法門之名在下句點出。",
+            "terms": [
+              {
+                "term": "維摩詰",
+                "explanation": "梵名 Vimalakīrti，意為無垢稱。與魔不同，肇曰說菩薩之道一切無悋。"
+              },
+              {
+                "term": "諸姊",
+                "explanation": "對天女的稱呼。與弟子不同，智顗說維摩詰以姊相稱諸女而說無盡燈法門。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42504,7 +44173,7 @@
       "sentence_id": "T14n0475_001_p0062_s009",
       "source_text": "有法門名無盡燈，汝等當學。",
       "source_hash": "sha256:4856dca2b4fa",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42528,6 +44197,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "有一種法門名叫無盡燈，你們應當學習。",
+            "colloquial_translation": "有個法門叫做無盡燈，你們應當學。",
+            "dharma_analysis": "點出無盡燈之名：有法門名無盡燈，汝等當學。僧肇說，將遠流大法之明以照魔宮癡冥之室，故說此門。道生說，以此法門便得樂魔宮。智顗說，此是淨名為說無盡燈法門。四教菩薩皆有無盡燈法門，但有究竟不究竟。無盡燈是諸女還魔宮後所行之法，照魔宮癡冥之室。",
+            "terms": [
+              {
+                "term": "無盡燈",
+                "explanation": "一燈傳燈明終不盡之法門。與有盡之燈不同，智顗說四教菩薩皆有無盡燈法門。"
+              },
+              {
+                "term": "魔宮",
+                "explanation": "魔所居的宮殿。與菩薩法樂處不同，肇曰說昔在魔宮以五欲為樂，今在菩薩以法樂為樂。"
+              },
+              {
+                "term": "諸女",
+                "explanation": "魔所帶來的一萬二千天女。與魔不同，生曰說女誠不樂天宮，故不去。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42535,7 +44234,7 @@
       "sentence_id": "T14n0475_001_p0062_s010",
       "source_text": "無盡燈者，譬如一燈，燃百千燈，冥者皆明，明終不盡。",
       "source_hash": "sha256:b887243e6a25",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42559,6 +44258,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "所謂無盡燈，就像一盞燈點燃百千盞燈，黑暗的地方都亮了，光明始終不會窮盡。",
+            "colloquial_translation": "無盡燈就像一盞燈能點燃成百上千盞燈，暗處都亮了，這光明始終用不完。",
+            "dharma_analysis": "以燈作喻釋無盡燈：一燈燃百千燈，冥者皆明，明終不盡。僧肇說，自行化彼則功德彌增法光不絕，名無盡燈。智顗說，譬如二燈，油多炷大者本燈不盡，更傳餘燈亦不可盡。冥者皆明明終不絕，令一切眾生紹法王種，即是能報佛恩饒益一切眾生。一燈傳百千燈而本燈不損，是無盡燈之喻。",
+            "terms": [
+              {
+                "term": "無盡燈",
+                "explanation": "一燈傳燈明終不盡之法門。與有盡之燈不同，僧肇說自行化彼功德彌增法光不絕。"
+              },
+              {
+                "term": "燈",
+                "explanation": "照破冥暗的燈。與日光不同，肇曰說自行化彼則功德彌增、法光不絕，名無盡燈。"
+              },
+              {
+                "term": "法王種",
+                "explanation": "佛法之種。與凡種不同，智顗說令一切眾生紹法王種。"
+              },
+              {
+                "term": "報佛恩",
+                "explanation": "報答佛的恩德。與自利不同，智顗說令一切眾生紹法王種即是能報佛恩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42566,7 +44299,7 @@
       "sentence_id": "T14n0475_001_p0062_s011",
       "source_text": "如是，諸姊！",
       "source_hash": "sha256:e437d08cb03d",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42589,6 +44322,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "就是這樣，各位姊姊！",
+            "colloquial_translation": "如此啊，姊姊們！",
+            "dharma_analysis": "承上燈喻而呼諸姊：如是諸姊。如是二字承一燈燃百千燈之喻，把喻收回到菩薩開導眾生上。稱姊之後即釋一菩薩開導百千眾生之義。燈喻在此由物喻轉入法喻，諸女當學者即下句之義。",
+            "terms": [
+              {
+                "term": "維摩詰",
+                "explanation": "梵名 Vimalakīrti，意為無垢稱。與魔不同，肇曰說菩薩之道一切無悋。"
+              },
+              {
+                "term": "諸姊",
+                "explanation": "對天女的稱呼。與弟子不同，智顗說維摩詰以姊相稱諸女而說無盡燈法門。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42596,7 +44352,7 @@
       "sentence_id": "T14n0475_001_p0062_s012",
       "source_text": "夫一菩薩開導百千眾生，令發阿耨多羅三藐三菩提心，於其道意亦不滅盡，隨所說法而自增益一切善法，是名無盡燈也。",
       "source_hash": "sha256:c5221536f2dc",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42620,6 +44376,64 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "一位菩薩開導百千眾生，使他們發起無上正遍覺之心，這些人的道意也不會滅盡，隨著所說的法，自己又增長一切善法，這叫做無盡燈。",
+            "colloquial_translation": "一位菩薩引導百千眾生發無上正遍覺心，他們的道心不會滅，隨說法而自己更增添善法，這就是無盡燈。",
+            "dharma_analysis": "釋無盡燈之義：一菩薩開導百千眾生令發菩提心，於其道意亦不滅盡，隨所說法而自增益一切善法。智顗說，三藏教通教身滅智入涅槃不化他，果中是有盡燈。而因中傳化不絕至果，雖入涅槃轉次授記佛化不斷，此是有盡燈之無盡。別教圓教觀中道智慧，見一切法如虗空不可盡，智慧亦不可盡。此之法燈自不可盡，化他亦不可盡。僧肇說，自行化彼則功德彌增法光不絕，名無盡燈。四教燈義並陳不併，有盡之無盡與自不可盡不同。",
+            "terms": [
+              {
+                "term": "無盡燈",
+                "explanation": "一燈傳燃百千燈而不盡的法門。與有盡燈不同，智顗說四教菩薩皆有無盡燈法門，但有究竟、不究竟。"
+              },
+              {
+                "term": "有盡燈之無盡",
+                "explanation": "由有盡的燈傳化不絕。與真無盡不同，智顗說三藏教通教身滅智入涅槃是有盡燈，因中傳化不絕即有盡燈之無盡。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱止息、解脫的境界。與生死不同，智顗說藏通身滅智入涅槃不化他。"
+              },
+              {
+                "term": "阿耨多羅三藐三菩提",
+                "explanation": "梵語，意為無上正遍覺。與二乘之覺不同，智顗說夫一菩薩開導百千眾生令發此心。"
+              },
+              {
+                "term": "法身",
+                "explanation": "梵名 dharmakāya，佛的真身。與色身不同，智顗說別圓教明無盡燈見一切法如虗空不可盡。"
+              },
+              {
+                "term": "中道",
+                "explanation": "不落二邊之真理。與偏空偏有不同，智顗說別圓觀中道智慧見一切法如虗空不可盡。"
+              },
+              {
+                "term": "圓教",
+                "explanation": "圓滿通達實相的教法。與藏通二教不同，智顗說圓教法燈自不可盡化他亦不可盡。"
+              },
+              {
+                "term": "通教",
+                "explanation": "通於二乘菩薩的教法。與圓教不同，智顗說通教果中是有盡燈。"
+              },
+              {
+                "term": "三藏教",
+                "explanation": "依三藏立教的教法。與圓教不同，智顗說三藏教果中是有盡燈。"
+              },
+              {
+                "term": "別教",
+                "explanation": "別於二乘的菩薩教。與圓教不同，智顗說別圓觀中道智慧見一切法如虗空不可盡。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42627,7 +44441,7 @@
       "sentence_id": "T14n0475_001_p0062_s013",
       "source_text": "汝等雖住魔宮，以是無盡燈，令無數天子天女發阿耨多羅三藐三菩提心者，為報佛恩，亦大饒益一切眾生。』",
       "source_hash": "sha256:bb412d8296e0",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42651,6 +44465,47 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "你們雖然住在魔宮，用這無盡燈，使無數的天子天女發起無上正遍覺之心，這是報答佛恩，也大大饒益一切眾生。』",
+            "colloquial_translation": "你們雖住魔宮，用這無盡燈讓無數天子天女發無上正遍覺心，就是報佛恩，也大大利益一切眾生。』",
+            "dharma_analysis": "勸諸女在魔宮行無盡燈：汝等雖住魔宮，以無盡燈令無數天子天女發菩提心者，為報佛恩，亦大饒益一切眾生。智顗說，冥者皆明明終不絕，令一切眾生紹法王種，即是能報佛恩饒益一切眾生。住魔宮不是受困，是以無盡燈化魔宮眾生。報佛恩與饒益眾生，是諸女還宮後之行。",
+            "terms": [
+              {
+                "term": "報佛恩",
+                "explanation": "報答佛的恩德。與自利不同，智顗說令一切眾生紹法王種即是能報佛恩。"
+              },
+              {
+                "term": "法王種",
+                "explanation": "佛法之種。與凡種不同，智顗說令一切眾生紹法王種。"
+              },
+              {
+                "term": "無盡燈",
+                "explanation": "一燈傳燃百千燈而不盡的法門。與有盡燈不同，智顗說四教菩薩皆有無盡燈法門，但有究竟、不究竟。"
+              },
+              {
+                "term": "諸女",
+                "explanation": "魔所帶來的一萬二千天女。與魔不同，生曰說女誠不樂天宮，故不去。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "梵語 bodhi，意為覺。與凡夫所求不同，智顗說令一切眾生紹法王種，即能報佛恩。"
+              },
+              {
+                "term": "阿耨多羅三藐三菩提",
+                "explanation": "無上正遍覺，佛之覺悟。與二乘覺悟不同，無盡燈令無數天子天女發此心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42658,7 +44513,7 @@
       "sentence_id": "T14n0475_001_p0062_s014",
       "source_text": "爾時天女頭面禮維摩詰足，隨魔還宮，忽然不現。",
       "source_hash": "sha256:1d18012097a8",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42681,6 +44536,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "這時天女以頭面禮拜維摩詰的腳，隨著魔回到魔宮，忽然不見。",
+            "colloquial_translation": "當時天女們以頭面頂禮維摩詰的腳，跟著魔回宮，一下子不見了。",
+            "dharma_analysis": "諸女受教還宮：爾時天女頭面禮維摩詰足，隨魔還宮，忽然不現。智顗說，此是天女受教致敬還宮。頭面禮足是受教後致敬維摩詰，隨魔還宮是受教而還，不是被魔所迫。還宮行無盡燈，諸女之行在此落實。忽然不現是隨魔還宮而去。",
+            "terms": [
+              {
+                "term": "頭面禮足",
+                "explanation": "以頭面禮足。與合掌不同，智顗說此是四明天女受教，致敬還宮。"
+              },
+              {
+                "term": "諸女",
+                "explanation": "魔所帶來的一萬二千天女。與魔不同，生曰說女誠不樂天宮，故不去。"
+              },
+              {
+                "term": "魔波旬",
+                "explanation": "殺者，欲斷人慧命的魔王。與帝釋不同，肇曰說淨名化導既訖魔知其不悋故從請。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42688,7 +44572,7 @@
       "sentence_id": "T14n0475_001_p0062_s015",
       "source_text": "世尊！",
       "source_hash": "sha256:fd4b778ef6bf",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42711,6 +44595,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "世尊啊！",
+            "colloquial_translation": "世尊！",
+            "dharma_analysis": "持世回到對佛陳述：世尊。往事講完，持世再稱世尊提起辭任結語。稱呼在此由往事轉回當下辭任，下句即是結語。辭任之由已由往事交代，結語收束全段。",
+            "terms": [
+              {
+                "term": "持世菩薩",
+                "explanation": "領憶不忘的菩薩。與一般菩薩不同，智顗說持世自惟往昔有此不逮。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的十號之一，為世所尊。與凡夫不同，持世說持世向佛稱世尊而作結。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42718,7 +44625,7 @@
       "sentence_id": "T14n0475_001_p0062_s016",
       "source_text": "維摩詰有如是自在神力、智慧辯才，故我不任詣彼問疾。」",
       "source_hash": "sha256:5874deb54963",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42745,6 +44652,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "維摩詰有這樣自在的神力、智慧與辯才，所以我不能勝任前往他那裡問疾。」",
+            "colloquial_translation": "維摩詰有這樣自在的神通和智慧口才，因此我沒辦法去問他的病。」",
+            "dharma_analysis": "持世結束辭任：維摩詰有如是自在神力、智慧辯才，故我不任詣彼問疾。神力與智慧辯才兩項逐一交代：神力是調伏魔之力，智慧辯才是說法化女之才。智顗說，此是第四結辭不堪。維摩詰有此神力者，寂照知見自在調伏魔。智慧辯才者，為魔女說法樂無盡燈法門。持世自惟，往昔有此不逮，豈堪傳如來旨往問疾。辭任結語歸結於神力辯才不逮。",
+            "terms": [
+              {
+                "term": "自在神力",
+                "explanation": "不受障礙的神通力。與凡力不同，智顗說維摩詰有此神力者，寂照知見，自在調伏魔。"
+              },
+              {
+                "term": "智慧辯才",
+                "explanation": "能說法的智慧與辯才。與凡慧不同，智顗說智慧辯才者，為魔女說法，樂無盡燈法門。"
+              },
+              {
+                "term": "不任詣彼問疾",
+                "explanation": "不能勝任前往問病。與承命不同，智顗說持世自惟往昔有此不逮，豈堪傳如來旨往問疾。"
+              },
+              {
+                "term": "持世菩薩",
+                "explanation": "領憶不忘的菩薩。與一般菩薩不同，智顗說持世自惟往昔有此不逮。"
+              },
+              {
+                "term": "無盡燈",
+                "explanation": "一燈傳燈明終不盡之法門。與有盡之燈不同，智顗說智慧辯才者為魔女說無盡燈法門。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42752,7 +44696,7 @@
       "sentence_id": "T14n0475_001_p0063_s001",
       "source_text": "佛告長者子善德：「汝行詣維摩詰問疾。」",
       "source_hash": "sha256:75f7f1648152",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42775,6 +44719,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "佛告訴長者子善德：「你去維摩詰那裡問疾。」",
+            "colloquial_translation": "佛對長者子善德說：「你去探望維摩詰的病。」",
+            "dharma_analysis": "佛點名長者子善德，遣他前往維摩詰處問疾。所問之疾是維摩詰為化眾生而示現之疾，佛遣善德前往，是要引出善德自述往昔本緣。這一句只交代佛的遣問與受命者是善德，善德辭任的理由留待下文自述。",
+            "terms": [
+              {
+                "term": "善德",
+                "explanation": "長者子善德，維摩詰所彈呵的施主。與持世不同，智顗說善德自述往昔七日設大施會而被淨名所彈。"
+              },
+              {
+                "term": "長者子",
+                "explanation": "長者之子，此指善德。與出家人不同，智顗說善德是菩薩，教化其父回邪入正。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42782,7 +44749,7 @@
       "sentence_id": "T14n0475_001_p0064_s001",
       "source_text": "善德白佛言：「世尊！",
       "source_hash": "sha256:440d008ed723",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42805,6 +44772,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "善德稟告佛說：「世尊啊！",
+            "colloquial_translation": "善德對佛說：「世尊！",
+            "dharma_analysis": "善德回稟佛，開口稱世尊。世尊是善德對佛的敬稱，這一聲承接佛的遣問，引出下文的辭任。呼告本身只表明善德向佛陳述的立場，辭任的內容與理由在下文交代。",
+            "terms": [
+              {
+                "term": "善德",
+                "explanation": "長者子善德，維摩詰所彈呵的施主。與持世不同，智顗說善德自述往昔七日設大施會而被淨名所彈。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的十號之一，世間最尊者。與菩薩不同，此處善德以世尊稱佛而陳述辭任。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42812,7 +44802,7 @@
       "sentence_id": "T14n0475_001_p0064_s002",
       "source_text": "我不堪任詣彼問疾。",
       "source_hash": "sha256:8d41f82313af",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42836,6 +44826,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "我不能勝任前往他那裡問疾。",
+            "colloquial_translation": "我沒辦法去探望他的病。",
+            "dharma_analysis": "善德奉辭不堪：自稱不能勝任前往問疾。智顗說，良由往昔七日設大施會非法施之會，故不能令物得道，致為淨名所彈，豈堪傳如來旨往問疾。不堪是對傳佛旨而言，是自知曾被彈呵而無力擔當，不是推託。",
+            "terms": [
+              {
+                "term": "善德",
+                "explanation": "長者子善德，維摩詰所彈呵的施主。與持世不同，智顗說善德自述往昔七日設大施會而被淨名所彈。"
+              },
+              {
+                "term": "不堪任詣彼問疾",
+                "explanation": "不能勝任前往問病。與承命不同，智顗說良由往昔七日設大施會非法施之會，故不能令物得道，致為淨名所彈。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42843,7 +44858,7 @@
       "sentence_id": "T14n0475_001_p0064_s003",
       "source_text": "所以者何？",
       "source_hash": "sha256:44e1f92edcc6",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42866,6 +44881,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "為什麼呢？",
+            "colloquial_translation": "這是什麼緣故？",
+            "dharma_analysis": "善德自問辭任的緣故：所以者何，把奉辭推向它的理由。智顗判此下為第二述不堪之由：由於父舍設大施會供養一切、期滿七日，而不知法施之會。此問不預說答案，下文憶念往事即是此問的答覆，辭任之由由此展開，善德自述往事以明不堪。",
+            "terms": [
+              {
+                "term": "善德",
+                "explanation": "長者子善德，維摩詰所彈呵的施主。與持世不同，智顗說善德自述往昔七日設大施會而被淨名所彈。"
+              },
+              {
+                "term": "所以者何",
+                "explanation": "徵問原因之辭。與結論不同，智顗說此是第二述不堪之由。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42873,7 +44913,7 @@
       "sentence_id": "T14n0475_001_p0064_s004",
       "source_text": "憶念我昔自於父舍設大施會，供養一切沙門、婆羅門，及諸外道、貧窮、下賤、孤獨、乞人。",
       "source_hash": "sha256:48b92bf88e62",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42901,6 +44941,60 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "回憶我過去在父親的舊居設立大布施法會，供養一切沙門、婆羅門，以及各種外道、貧窮人、下賤人、孤獨人、乞人。",
+            "colloquial_translation": "我記得過去在父親的舊宅辦大布施會，供養所有沙門、婆羅門、外道，還有貧窮的、卑賤的、孤獨無依的、乞討的人。",
+            "dharma_analysis": "善德追述往日：設大施會的地點是父舍，僧肇說父舍是元嗣相承祖宗之宅。供養對象共七類。其一沙門，鳩摩羅什說佛法及外道凡出家者皆名沙門。其二婆羅門，是印度祭司種姓，道生說婆羅門法七日祀梵天、行大施。其三外道，鳩摩羅什說異學能大論議者名外道。其四貧窮，指缺乏財物之人。其五下賤，指身分卑下之人。其六孤獨，指無依無靠之人。其七乞人，鳩摩羅什說乞人有三種，一沙門、二貴人、三下賤，隨其所求皆名為乞人。鳩摩羅什又說大施會有二種，今善德用禮法施。智顗說供養一切出家、在家、內道、外道及諸貧賤來者，無隔供給所須。",
+            "terms": [
+              {
+                "term": "父舍",
+                "explanation": "父祖相承的舊居之處。與新宅不同，肇曰說元嗣相承祖宗之宅，名父舍。"
+              },
+              {
+                "term": "大施會",
+                "explanation": "七日傾家而施的大布施法會。與法施會不同，肇曰說天竺大施會法，於父舍開四門，立高幢告天下，於七日中傾家而施，以求梵福。"
+              },
+              {
+                "term": "沙門",
+                "explanation": "梵語 śramaṇa，出家修道者。與外道不同，什曰說佛法及外道，凡出家者皆名沙門。"
+              },
+              {
+                "term": "婆羅門",
+                "explanation": "梵語 brāhmaṇa，印度祭司種姓。與沙門不同，生曰說婆羅門法七日祀梵天、行大施。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修道者。與佛弟子不同，什曰說異學能大論議者名外道。"
+              },
+              {
+                "term": "貧窮",
+                "explanation": "缺乏財物的人。與富貴者不同，智顗說供養一切及諸貧賤來者，無隔供給所須。"
+              },
+              {
+                "term": "下賤",
+                "explanation": "身分卑下的人。與貴人不同，什曰說乞人有三種，一沙門、二貴人、三下賤。"
+              },
+              {
+                "term": "乞人",
+                "explanation": "向人乞求的人。與施主不同，什曰說乞人有三種，一沙門、二貴人、三下賤。"
+              },
+              {
+                "term": "孤獨",
+                "explanation": "無依無靠的人。與有眷屬者不同，智顗說供養一切及諸貧賤來者，無隔供給所須。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42908,7 +45002,7 @@
       "sentence_id": "T14n0475_001_p0064_s005",
       "source_text": "期滿七日，時維摩詰來入會中，謂我言：『長者子！",
       "source_hash": "sha256:b17ef560b793",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42932,6 +45026,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "期限七日圓滿時，維摩詰來到法會中，對我說：『長者子！",
+            "colloquial_translation": "七天期滿的時候，維摩詰走進法會，對我說：『長者子啊！",
+            "dharma_analysis": "期滿七日之時，維摩詰入會而呼善德。僧肇說天竺大施會法，於父舍開四門，立高幢告天下，於七日中傾家而施，以求梵福。僧肇又說時淨名以其俗施既滿，將進以法施，故先譏其所設。鳩摩羅什說乃至第七日方來譏者，欲令其功德滿、心淳熟。道生說本期七日而滿，須滿然後呵者，滿為功成必恃。智顗判此下為善德自述被彈之事。",
+            "terms": [
+              {
+                "term": "期滿七日",
+                "explanation": "七日的期限屆滿。與未滿不同，什曰說所以乃至第七日方來譏者，欲令其功德滿、心淳熟。"
+              },
+              {
+                "term": "大施會",
+                "explanation": "七日傾家而施的大布施法會。與法施會不同，肇曰說天竺大施會法，於父舍開四門，立高幢告天下，於七日中傾家而施，以求梵福。"
+              },
+              {
+                "term": "維摩詰",
+                "explanation": "梵名 Vimalakīrti，意為無垢稱。與善德不同，智顗說淨名以其俗施既滿，將進以法施。"
+              },
+              {
+                "term": "長者子",
+                "explanation": "長者之子，此指善德。與出家人不同，智顗說善德是菩薩，教化其父回邪入正。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42939,7 +45067,7 @@
       "sentence_id": "T14n0475_001_p0064_s006",
       "source_text": "夫大施會不當如汝所設，當為法施之會，何用是財施會為？』",
       "source_hash": "sha256:cc170cba47bb",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42967,6 +45095,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "大施會不應當像你所設的這樣，應當辦法施的法會，為何要用這財施會呢？』",
+            "colloquial_translation": "大布施會不該像你這樣辦，應當辦法施的法會，何必用這種財施的會呢？』",
+            "dharma_analysis": "維摩詰彈呵並勸修：大施會不當如善德所設，當為法施之會。智顗說淨名所呵，是善德雖有財施大會，不知財中有法，故非法施大會。前呵者，財施之會不名大會，以不見財中一切佛法，豈名為大。後勸者，勸修法施大會，若能知財中具足一切佛法，即是法施大會。道生說施從理出，為法施也；會謂辨具足之也。",
+            "terms": [
+              {
+                "term": "財施",
+                "explanation": "以財物布施。與法施不同，智顗說財施之會不名大會，以不見財中一切佛法。"
+              },
+              {
+                "term": "法施之會",
+                "explanation": "以法為施的法會。與財施會不同，智顗說淨名正彈呵善得，呵其雖有財施大會，不知財中有法，故非法施大會。"
+              },
+              {
+                "term": "大施會",
+                "explanation": "七日傾家而施的大布施法會。與法施會不同，肇曰說天竺大施會法，於父舍開四門，立高幢告天下，於七日中傾家而施，以求梵福。"
+              },
+              {
+                "term": "維摩詰",
+                "explanation": "梵名 Vimalakīrti，意為無垢稱。與善德不同，智顗說淨名以其俗施既滿，將進以法施。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -42974,7 +45136,7 @@
       "sentence_id": "T14n0475_001_p0064_s007",
       "source_text": "我言：『居士！",
       "source_hash": "sha256:3338e5f0ea5d",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -42997,6 +45159,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "我說：『居士！",
+            "colloquial_translation": "我說：『居士啊！",
+            "dharma_analysis": "善德以居士稱呼維摩詰並回話。居士是善德對維摩詰的敬稱，表明他受彈呵後轉而請問。呼告本身只承接彈呵，下面要請問法施之會是什麼，所問內容在下句交代。",
+            "terms": [
+              {
+                "term": "善德",
+                "explanation": "長者子善德，維摩詰所彈呵的施主。與持世不同，智顗說善德自述往昔七日設大施會而被淨名所彈。"
+              },
+              {
+                "term": "居士",
+                "explanation": "在家修道的人。與出家人不同，此處善德以居士稱維摩詰而請說法施之會。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43004,7 +45189,7 @@
       "sentence_id": "T14n0475_001_p0064_s008",
       "source_text": "何謂法施之會？』",
       "source_hash": "sha256:20849f85ee36",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43028,6 +45213,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "什麼叫做法施的法會？』",
+            "colloquial_translation": "怎樣才算法施的會？』",
+            "dharma_analysis": "善德請維摩詰說明法施之會的所指。智顗說此是二明善得請說法施之會。善德豈不知說法為法施，但揣度淨名意不在此，必別有深致，未知是何，故請說。所以這一問不是不懂說法即法施，而是請維摩詰開示更深的用意。",
+            "terms": [
+              {
+                "term": "法施之會",
+                "explanation": "以法為施的法會。與財施會不同，智顗說淨名正彈呵善得，呵其雖有財施大會，不知財中有法，故非法施大會。"
+              },
+              {
+                "term": "請說",
+                "explanation": "請求開示。與自說不同，智顗說善得豈不知說法為法施，但卜淨名意不在此，必別有深致，故請說。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43035,7 +45245,7 @@
       "sentence_id": "T14n0475_001_p0064_s009",
       "source_text": "答曰：『法施會者，無前無後，一時供養一切眾生，是名法施之會。』",
       "source_hash": "sha256:e81174aaa25f",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43063,6 +45273,47 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "維摩詰回答：『法施的法會，沒有前也沒有後，同時供養一切眾生，這叫做法施之會。』",
+            "colloquial_translation": "他答道：『法施會沒有前後之分，一下子平等供養所有眾生，這就是法施的會。』",
+            "dharma_analysis": "維摩詰略答法施之會。智顗說以此色法施他，即是施一切法，譬如用如意珠施他，即是施一切寶。無前無後者，前際即生死六道眾生，後際即涅槃四種聖人。菩薩觀三事一如無二如，皆是中道，非生死即無前際，非涅槃即無後際。一時供養一切眾生，是菩薩因施一色而令一切眾生皆得見中道，即是一大事因緣。是則非權非實，雙照二施，心心寂滅，自然流入薩婆若海，即是入佛知見，是名法施之會。",
+            "terms": [
+              {
+                "term": "法施之會",
+                "explanation": "以法為施的法會。與財施會不同，智顗說淨名正彈呵善得，呵其雖有財施大會，不知財中有法，故非法施大會。"
+              },
+              {
+                "term": "無前無後",
+                "explanation": "前際與後際皆無。與有始有終不同，智顗說前際即生死六道眾生，後際即涅槃四種聖人，菩薩觀三事一如無二如皆是中道。"
+              },
+              {
+                "term": "一時供養一切眾生",
+                "explanation": "同時平等供養一切眾生。與分別供養不同，智顗說菩薩因施一色，一切眾生皆得見中道，故言施一切。"
+              },
+              {
+                "term": "中道",
+                "explanation": "離二邊的不偏之道。與二邊不同，智顗說菩薩觀三事，一如無二如，皆是中道。"
+              },
+              {
+                "term": "一大事因緣",
+                "explanation": "令眾生開示悟入佛知見的大事因緣。與偶然不同，智顗說菩薩因施一色，一切眾生皆得見中道，即是一大事因緣。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "梵名 nirvāṇa，寂滅。與生死不同，智顗說後際即涅槃四種聖人，非涅槃即無後際。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43070,7 +45321,7 @@
       "sentence_id": "T14n0475_001_p0064_s010",
       "source_text": "曰：『何謂也？』",
       "source_hash": "sha256:0b6e1fc966b7",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43093,6 +45344,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "善德說：『這是什麼意思？』",
+            "colloquial_translation": "他又問：『這話怎麼講？』",
+            "dharma_analysis": "善德再請：何謂也。智顗說此是四明善得重請法施之會。淨名略答，言略而義深廣，雖復顯法施之會，其意宛然。迹中善德猶示未悟，重請為令時眾皆得開解，普得法施之益。善德示未悟是代眾請問，並非自己真不懂說法。",
+            "terms": [
+              {
+                "term": "法施之會",
+                "explanation": "以法為施的法會。與財施會不同，智顗說淨名正彈呵善得，呵其雖有財施大會，不知財中有法，故非法施大會。"
+              },
+              {
+                "term": "請說",
+                "explanation": "請求開示。與自說不同，智顗說善得豈不知說法為法施，但卜淨名意不在此，必別有深致，故請說。"
+              },
+              {
+                "term": "善德",
+                "explanation": "長者子善德，維摩詰所彈呵的施主。與持世不同，智顗說善德自述往昔七日設大施會而被淨名所彈。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43100,7 +45380,7 @@
       "sentence_id": "T14n0475_001_p0064_s011",
       "source_text": "『謂以菩提，起於慈心；",
       "source_hash": "sha256:d9d5eba237ea",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43128,6 +45408,51 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "『所謂以菩提，生起慈心；",
+            "colloquial_translation": "『以菩提為根本，生起慈心；",
+            "dharma_analysis": "維摩詰重答，先說法施的第一項：以菩提起慈心。智顗說此是五明淨名重答善得，廣為說法施之會，文分五：約四等、約六度、約三脫門、約雜眾行、結成法施之會。其第一約四等，是菩薩利物之懷。智顗說若觀一切法趣財，財畢竟寂滅，即是真菩提，即起無緣大慈，與大涅槃樂。慈為四等之首，是把真菩提作為施與眾生安樂的根本。",
+            "terms": [
+              {
+                "term": "四等",
+                "explanation": "慈悲喜捨四無量心。與六度不同，智顗說一、約四等者，此是菩薩利物之懷。"
+              },
+              {
+                "term": "慈心",
+                "explanation": "與眾生樂之心。與悲心不同，智顗說若觀一切法趣財，財畢竟寂滅，即是真菩提，即起無緣大慈。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "梵語 bodhi，意為覺。與凡夫所求不同，智顗說上文云寂滅是菩提，若觀一切法趣財，財畢竟寂滅，即是真菩提。"
+              },
+              {
+                "term": "法施之會",
+                "explanation": "以法為施的法會。與財施會不同，智顗說淨名正彈呵善得，呵其雖有財施大會，不知財中有法，故非法施大會。"
+              },
+              {
+                "term": "無緣大慈",
+                "explanation": "不依緣起分別、普遍與眾生樂的大慈。與有緣慈不同，智顗說即是真菩提，即起無緣大慈。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "梵名 nirvāṇa，寂滅。與生死不同，智顗說即起無緣大慈，與大涅槃樂。"
+              },
+              {
+                "term": "六度",
+                "explanation": "六波羅蜜，布施、持戒、忍辱、精進、禪定、般若。與四等不同，智顗說文分五，第二約六度。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43135,7 +45460,7 @@
       "sentence_id": "T14n0475_001_p0064_s012",
       "source_text": "以救眾生，起大悲心；",
       "source_hash": "sha256:cc80438555c1",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43159,6 +45484,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "用來救度眾生，生起大悲心；",
+            "colloquial_translation": "為了救度眾生，生起大悲心；",
+            "dharma_analysis": "四等的第二項是悲：以救眾生起大悲心。智顗說一切眾生皆為二邊惑沈淪苦海，若觀此財離二邊者，即起無緣大悲，拔眾生二邊生死苦。悲心是拔除眾生苦難之心，與前一項慈心與樂相對，慈悲合為菩薩利物的根本。",
+            "terms": [
+              {
+                "term": "大悲心",
+                "explanation": "拔眾生苦之心。與慈心不同，智顗說一切眾生皆為二邊惑沈淪苦海，若觀此財離二邊者，即起無緣大悲，拔眾生二邊生死苦。"
+              },
+              {
+                "term": "四等",
+                "explanation": "慈悲喜捨四無量心。與六度不同，智顗說一、約四等者，此是菩薩利物之懷。"
+              },
+              {
+                "term": "二邊",
+                "explanation": "生死與涅槃、有與無等相對的兩邊。與中道不同，智顗說若觀此財離二邊者，即起無緣大悲。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43166,7 +45520,7 @@
       "sentence_id": "T14n0475_001_p0064_s013",
       "source_text": "以持正法，起於喜心；",
       "source_hash": "sha256:0c74ce194730",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43194,6 +45548,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "用來持守正法，生起喜心；",
+            "colloquial_translation": "為了護持正法，生起歡喜之心；",
+            "dharma_analysis": "第三項是喜：以持正法起於喜心。智顗說，正法是一實諦理，若見此理，即具足一切正法；此法能令眾生離二邊苦，得大涅槃，成無緣大喜。喜心因見眾生離苦得樂而生，所以持正法便是起喜心的因。",
+            "terms": [
+              {
+                "term": "喜心",
+                "explanation": "見眾生離苦得樂而歡喜之心。與慈心不同，智顗說此法能令眾生離二邊苦，得大涅槃，成無緣大喜。"
+              },
+              {
+                "term": "正法",
+                "explanation": "一實諦理之法。與邪法不同，智顗說正法是一實諦理，若見此理即具足一切正法。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "梵名 nirvāṇa，寂滅。與生死不同，智顗說此法能令眾生離二邊苦，得大涅槃。"
+              },
+              {
+                "term": "四等",
+                "explanation": "慈悲喜捨四無量心。與六度不同，智顗說一、約四等者，此是菩薩利物之懷。"
+              },
+              {
+                "term": "二邊",
+                "explanation": "生死與涅槃相對的兩邊。與中道不同，智顗說此法能令眾生離二邊苦，得大涅槃。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43201,7 +45592,7 @@
       "sentence_id": "T14n0475_001_p0064_s014",
       "source_text": "以攝智慧，行於捨心；",
       "source_hash": "sha256:52524b760a72",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43228,6 +45619,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "用來攝取智慧，行於捨心；",
+            "colloquial_translation": "為了攝取智慧，行捨心；",
+            "dharma_analysis": "四等末項是捨：以攝智慧行於捨心。鳩摩羅什說今欲令其為平等智慧一切捨離以行捨心。僧肇說大捨捨於萬有，捨萬有者正智之性也。道生說捨以捨憎愛為懷，攝智慧無不攝，捨亦無不捨。智顗說見虗空佛性三諦之理，即攝三種智慧，無施無受，不存有恩於物，即是起於無緣大捨心。",
+            "terms": [
+              {
+                "term": "捨心",
+                "explanation": "平等無分別、不存有恩於物之心。與慈心不同，智顗說雖復拔苦與樂，心無分別，不存有恩於物，即是起於無緣大捨心。"
+              },
+              {
+                "term": "智慧",
+                "explanation": "照見三諦之理的智慧。與分別識不同，智顗說若觀三事，見虗空佛性三諦之理，即攝三種智慧。"
+              },
+              {
+                "term": "四等",
+                "explanation": "慈悲喜捨四無量心。與六度不同，智顗說一、約四等者，此是菩薩利物之懷。"
+              },
+              {
+                "term": "三諦",
+                "explanation": "空、假、中三諦之理。與單空不同，智顗說見虗空佛性三諦之理，即攝三種智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43235,7 +45660,7 @@
       "sentence_id": "T14n0475_001_p0064_s015",
       "source_text": "以攝慳貪，起檀波羅蜜；",
       "source_hash": "sha256:f38c2e651470",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43264,6 +45689,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "用來收攝慳貪，生起布施波羅蜜；",
+            "colloquial_translation": "為了收攝慳貪，生起布施到彼岸的修行；",
+            "dharma_analysis": "六度開頭是檀：以攝慳貪起檀波羅蜜。智顗說此是二約六度正行明法施之會。若觀三事見中道，即離於二邊，不慳不施，名為真檀。為攝五種眾生慳貪，起五種檀，四權一實，檀攝諸眾生。真檀離慳與施的二邊，所以六度由檀開頭，也是由破除對財物的執著開頭。",
+            "terms": [
+              {
+                "term": "六度",
+                "explanation": "六波羅蜜，布施、持戒、忍辱、精進、禪定、般若。與四等不同，智顗說二約六度正行明法施之會。"
+              },
+              {
+                "term": "檀波羅蜜",
+                "explanation": "梵語 dānapāramitā，布施到彼岸。與慳貪不同，智顗說若觀三事見中道，即離於二邊，不慳不施，名為真檀。"
+              },
+              {
+                "term": "慳貪",
+                "explanation": "吝惜財物而不肯施與的貪心。與布施不同，智顗說為攝五種眾生慳貪，起五種檀。"
+              },
+              {
+                "term": "真檀",
+                "explanation": "見中道離二邊、不慳不施的真布施。與世間財施不同，智顗說若觀三事見中道，即離於二邊，不慳不施，名為真檀。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43271,7 +45729,7 @@
       "sentence_id": "T14n0475_001_p0064_s016",
       "source_text": "以化犯戒，起尸羅波羅蜜；",
       "source_hash": "sha256:bef8d1465c81",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43295,6 +45753,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "用來化度犯戒的人，生起持戒波羅蜜；",
+            "colloquial_translation": "為了化度犯戒的人，生起持戒到彼岸的修行；",
+            "dharma_analysis": "六度第二項是尸羅：以化犯戒起尸羅波羅蜜。智顗說菩薩行施，若見一實諦，即忘持犯，是真尸羅。為化五種眾生犯禁，現持五種尸羅，四權一實。尸羅在此是為化導犯戒眾生而現持戒相，不是僅僅自己守戒。",
+            "terms": [
+              {
+                "term": "尸羅波羅蜜",
+                "explanation": "梵語 śīlapāramitā，持戒到彼岸。與犯戒不同，智顗說為化犯禁眾生，現持五種尸羅。"
+              },
+              {
+                "term": "六度",
+                "explanation": "六波羅蜜，布施、持戒、忍辱、精進、禪定、般若。與四等不同，智顗說二約六度正行明法施之會。"
+              },
+              {
+                "term": "犯戒",
+                "explanation": "違犯戒律的行為。與持戒不同，智顗說為化五種眾生犯禁，現持五種尸羅。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43302,7 +45789,7 @@
       "sentence_id": "T14n0475_001_p0064_s017",
       "source_text": "以無我法，起羼提波羅蜜；",
       "source_hash": "sha256:1656f9f155a0",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43330,6 +45817,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "用來行無我之法，生起忍辱波羅蜜；",
+            "colloquial_translation": "以無我的道理，生起忍辱到彼岸的修行；",
+            "dharma_analysis": "六度第三項是羼提：以無我法起忍。僧肇說忿生於我，無我無競。鳩摩羅什說初行忍時則為我求福，習行既深則忘我而忍。鳩摩羅什又說若能即我無我則無受苦者，無受苦者故能無事不忍，若以無我行忍則其福無盡，譬如水中生火無能滅盡者。智顗說菩薩觀施即見一實諦，於我、無我而不二，是真無我，若見真無我，則不恚不忍，是真羼提。",
+            "terms": [
+              {
+                "term": "羼提波羅蜜",
+                "explanation": "梵語 kṣāntipāramitā，忍辱到彼岸。與嗔恚不同，智顗說菩薩觀施即見一實諦，於我、無我而不二，是真無我，若見真無我則不恚不忍，是真羼提。"
+              },
+              {
+                "term": "無我法",
+                "explanation": "諸法無我之理。與有我見不同，肇曰說忿生於我，無我無競。"
+              },
+              {
+                "term": "六度",
+                "explanation": "六波羅蜜，布施、持戒、忍辱、精進、禪定、般若。與四等不同，智顗說二約六度正行明法施之會。"
+              },
+              {
+                "term": "不二",
+                "explanation": "我與無我即而不相對立。與二邊對立不同，智顗說於我、無我而不二，是真無我。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43337,7 +45858,7 @@
       "sentence_id": "T14n0475_001_p0064_s018",
       "source_text": "以離身心相，起毘梨耶波羅蜜；",
       "source_hash": "sha256:034d16feb516",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43365,6 +45886,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "用來遠離身心之相，生起精進波羅蜜；",
+            "colloquial_translation": "以遠離身與心的相，生起精進到彼岸的修行；",
+            "dharma_analysis": "六度第四項是毗棃耶：以離身心相起精進。鳩摩羅什說離身心有二種，身棲事表是身離，心無累想是心離，於身心不著。智顗說菩薩觀施三事，見一實諦，即不見身心若有相、若無相，即不進不怠，是真毗棃耶。為化五種懈怠眾生，起五精進，四權一實。真精進是不執身心相而精進，與一般勤奮不同。",
+            "terms": [
+              {
+                "term": "毘梨耶波羅蜜",
+                "explanation": "梵語 vīryapāramitā，精進到彼岸。與懈怠不同，智顗說菩薩觀施三事，見一實諦，即不見身心若有相、若無相，即不進不怠，是真毗棃耶。"
+              },
+              {
+                "term": "身心相",
+                "explanation": "身與心的相狀。與寂滅相不同，什曰說遠離有二種，身棲事表名身遠離，心無累想名心遠離。"
+              },
+              {
+                "term": "六度",
+                "explanation": "六波羅蜜，布施、持戒、忍辱、精進、禪定、般若。與四等不同，智顗說二約六度正行明法施之會。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43372,7 +45923,7 @@
       "sentence_id": "T14n0475_001_p0064_s019",
       "source_text": "以菩提相，起禪波羅蜜；",
       "source_hash": "sha256:ed840b3b630b",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43400,6 +45951,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "用來依菩提之相，生起禪定波羅蜜；",
+            "colloquial_translation": "以菩提的本相，生起禪定到彼岸的修行；",
+            "dharma_analysis": "第五項是禪：以菩提相起禪。鳩摩羅什說令其為佛道故以起禪，不為樂及受福。鳩摩羅什又說梵胡本中，菩提相亦名寂滅相，當為此相起禪。僧肇說菩提之相無定無亂，以此起禪，禪亦同相。智顗說菩薩觀施三事，若見一實諦即是寂滅，寂滅是菩提，即不見定亂相，是真禪定。",
+            "terms": [
+              {
+                "term": "禪波羅蜜",
+                "explanation": "梵語 dhyānapāramitā，禪定到彼岸。與散亂不同，肇曰說菩提之相無定無亂，以此起禪，禪亦同相。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "梵語 bodhi，意為覺。與凡夫所求不同，什曰說梵胡本中，菩提相亦名寂滅相。"
+              },
+              {
+                "term": "六度",
+                "explanation": "六波羅蜜，布施、持戒、忍辱、精進、禪定、般若。與四等不同，智顗說二約六度正行明法施之會。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43407,7 +45988,7 @@
       "sentence_id": "T14n0475_001_p0064_s020",
       "source_text": "以一切智，起般若波羅蜜。",
       "source_hash": "sha256:9ab3d990fddb",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43435,6 +46016,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "用來依一切智，生起般若波羅蜜。",
+            "colloquial_translation": "以一切智為依據，生起般若到彼岸的智慧。",
+            "dharma_analysis": "六度末項是般若：以一切智起般若。鳩摩羅什說欲令其標心大覺，不為名利。僧肇說在佛名一切智，在菩薩名般若，因果雖異名，其相不殊。僧肇又說一切智以無相為相，以此起般若，般若亦無相。智顗說菩薩觀施三事，若見正道即不見愚、智，是真一切智。六度至此收於智慧。",
+            "terms": [
+              {
+                "term": "般若波羅蜜",
+                "explanation": "梵語 prajñāpāramitā，智慧到彼岸。與愚癡不同，肇曰說在佛名一切智，在菩薩名般若，因果雖異名，其相不殊。"
+              },
+              {
+                "term": "一切智",
+                "explanation": "佛所具遍知一切法的智慧。與世間智不同，肇曰說一切智以無相為相，以此起般若，般若亦無相。"
+              },
+              {
+                "term": "六度",
+                "explanation": "六波羅蜜，布施、持戒、忍辱、精進、禪定、般若。與四等不同，智顗說二約六度正行明法施之會。"
+              },
+              {
+                "term": "無相",
+                "explanation": "一切法無自相、不可取相。與有相不同，僧肇說一切智以無相為相，以此起般若，般若亦無相。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43442,7 +46057,7 @@
       "sentence_id": "T14n0475_001_p0064_s021",
       "source_text": "教化眾生，而起於空；",
       "source_hash": "sha256:8eeac35b6839",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43466,6 +46081,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "教化眾生，而生起空；",
+            "colloquial_translation": "一邊教化眾生，一邊生起空的觀照；",
+            "dharma_analysis": "首項為空，屬三脫門：教化眾生而起於空。鳩摩羅什說棄眾生法不是起空之道，當為化眾生而起空。僧肇說存眾生則乖空義，存空義則捨眾生。僧肇又說善通法相者，終日化眾生，終日不乖空。智顗說此是三約三脫門明法施，菩薩觀施若見一實諦，即是真空三昧。空與教化眾生雙遣並行，不單取一邊。",
+            "terms": [
+              {
+                "term": "三脫門",
+                "explanation": "空、無相、無作三種解脫之門。與六度不同，智顗說三約三脫門明法施。"
+              },
+              {
+                "term": "空三昧",
+                "explanation": "觀諸法性空的禪定。與無相三昧不同，智顗說菩薩觀施，若見一實諦，即是真空三昧。"
+              },
+              {
+                "term": "空",
+                "explanation": "諸法性空而非斷滅。與斷滅不同，肇曰說存眾生則乖空義，存空義則捨眾生。"
+              },
+              {
+                "term": "真空",
+                "explanation": "見一實諦而知諸法性空的真空。與斷滅空不同，智顗說若見一實諦，即是真空三昧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43473,7 +46122,7 @@
       "sentence_id": "T14n0475_001_p0064_s022",
       "source_text": "不捨有為法，而起無相；",
       "source_hash": "sha256:d5711c5dd49f",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43501,6 +46150,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "不捨有為法，而生起無相；",
+            "colloquial_translation": "不丟開有為法，而生起無相的觀照；",
+            "dharma_analysis": "第二項無相：不捨有為法而起無相，是不離有為法而不取相。智顗說菩薩觀施二邊有為，即見正道，是真無相三昧。智顗又說為化眾生說四教，起四種無相三昧，三權一實。無相不是離開有為法，而是在有為之中不取其相，所以不捨有為法而起無相，並不相違。",
+            "terms": [
+              {
+                "term": "無相",
+                "explanation": "不執取一切相。與有相不同，智顗說菩薩觀施二邊有為，即見正道，是真無相三昧。"
+              },
+              {
+                "term": "有為法",
+                "explanation": "有造作生滅的諸法。與無為法不同，智顗說菩薩觀施二邊有為，即見正道。"
+              },
+              {
+                "term": "三脫門",
+                "explanation": "空、無相、無作三種解脫之門。與六度不同，智顗說三約三脫門明法施。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43508,7 +46186,7 @@
       "sentence_id": "T14n0475_001_p0064_s023",
       "source_text": "示現受生，而起無作；",
       "source_hash": "sha256:499d7d4b76f5",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43536,6 +46214,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "示現受生，而生起無作；",
+            "colloquial_translation": "示現受生，卻不起造作的念頭；",
+            "dharma_analysis": "末項無作：示現受生而起無作，是示現受生卻不起造作之心。智顗說二乘無業不受生，故名無作解脫。菩薩觀施見一道清淨，離二邊生死業，即真無作三昧，慈善根力示現受生，為眾生說四教無作，三權一實，即是而起無作。二乘無作是不受生，菩薩無作是示現受生而非業力牽引，兩者不同。",
+            "terms": [
+              {
+                "term": "無作",
+                "explanation": "不起造作、不求三界生。與有作不同，智顗說二乘無業不更受生，故名無作解脫；菩薩見一道清淨，離二邊生死業，示現受生。"
+              },
+              {
+                "term": "示現受生",
+                "explanation": "以悲願示現受生。與業力受生不同，智顗說慈善根力，示現受生，為眾生說四教無作。"
+              },
+              {
+                "term": "三脫門",
+                "explanation": "空、無相、無作三種解脫之門。與六度不同，智顗說三約三脫門明法施。"
+              },
+              {
+                "term": "二乘",
+                "explanation": "聲聞與緣覺二乘。與菩薩不同，智顗說二乘無業不受生，故名無作解脫。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43543,7 +46254,7 @@
       "sentence_id": "T14n0475_001_p0064_s024",
       "source_text": "護持正法，起方便力；",
       "source_hash": "sha256:1d7295187aa6",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43567,6 +46278,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "護持正法，生起方便力；",
+            "colloquial_translation": "為護持正法，生起方便的力量；",
+            "dharma_analysis": "眾行之首是方便力：護持正法而起方便。智顗說此是四約眾行明法施。菩薩觀施，若見正道，即是正法寶城。為護此正法故，起三乘方便，三輪不思議化，於四不可說用四悉檀說四教，即是起方便力。三輪不思議化是身口意三輪不可思議的化導。這裡的方便是權智善巧、隨機設教，並非權謀。",
+            "terms": [
+              {
+                "term": "方便力",
+                "explanation": "權智善巧、隨機設教之力。與權謀不同，智顗說為護此正法故，起三乘方便，三輪不思議化。"
+              },
+              {
+                "term": "不思議",
+                "explanation": "身口意三輪化導不可思議、非言思所及。與可思議不同，智顗說三輪不思議化。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43574,7 +46310,7 @@
       "sentence_id": "T14n0475_001_p0064_s025",
       "source_text": "以度眾生，起四攝法；",
       "source_hash": "sha256:7509237ceca2",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43599,6 +46335,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "為度化眾生，生起四攝法；",
+            "colloquial_translation": "為了度化眾生，生起四種攝化眾生的方法；",
+            "dharma_analysis": "四攝法共四項。布施以財法利人，愛語以柔和語言接引，利行以身口意行利益對方，同事與對方共事而攝化。智顗說菩薩觀施見理，欲以此理度眾生，因檀起四攝。僧肇說非方便無以護正法，非四攝無以濟群生。四者是以四種方式與眾生親近而攝受化導，度眾生由此四法而起，眾行由此展開。",
+            "terms": [
+              {
+                "term": "四攝法",
+                "explanation": "布施、愛語、利行、同事四種攝化眾生之法。與四等不同，智顗說菩薩觀施見理，欲以此理度眾生，因檀起四攝。"
+              },
+              {
+                "term": "方便力",
+                "explanation": "權智善巧、隨機設教之力。與權謀不同，智顗說為護此正法故，起三乘方便，三輪不思議化。"
+              },
+              {
+                "term": "愛語",
+                "explanation": "以柔和善言接引眾生。與粗惡語不同，四攝中以愛語攝化眾生。"
+              },
+              {
+                "term": "利行",
+                "explanation": "以身口意行利益眾生。與自利行不同，四攝中以利行攝化眾生。"
+              },
+              {
+                "term": "同事",
+                "explanation": "與眾生共事同行而攝化。與異事不同，四攝中以同事攝化眾生。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43606,7 +46380,7 @@
       "sentence_id": "T14n0475_001_p0064_s026",
       "source_text": "以敬事一切，起除慢法；",
       "source_hash": "sha256:a7f3f665290b",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43634,6 +46408,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "用來恭敬侍奉一切人，生起去除傲慢之法；",
+            "colloquial_translation": "為了恭敬對待所有人，生起去除傲慢的方法；",
+            "dharma_analysis": "眾行第三項是除慢：以敬事一切起除慢法。智顗說菩薩行施，觀受者皆如佛，起敬愛心施，不生輕慢，即是起除慢業。敬事一切是把受施者視為可敬者，慢是自高而輕視他人，敬事與除慢互為因果。",
+            "terms": [
+              {
+                "term": "除慢法",
+                "explanation": "去除傲慢之法。與生慢不同，智顗說菩薩行施，觀受者皆如佛，起敬愛心施，不生輕慢。"
+              },
+              {
+                "term": "慢",
+                "explanation": "自高而輕視他人的傲慢。與敬事不同，智顗說起敬愛心施，不生輕慢。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43641,7 +46440,7 @@
       "sentence_id": "T14n0475_001_p0064_s027",
       "source_text": "於身命財，起三堅法；",
       "source_hash": "sha256:14fa03079f2d",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43665,6 +46464,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "對於身、命、財，生起三種堅固之法；",
+            "colloquial_translation": "對身體、生命、財物，生起三種堅固的法；",
+            "dharma_analysis": "眾行第四項是三堅：於身命財起三堅法。智顗說菩薩若見施一實諦，即能起三堅法，如前所明。三堅所對是身、命、財三者，於此三者起堅固之法，不為其無常所動。見一實諦是起三堅的來由。",
+            "terms": [
+              {
+                "term": "三堅法",
+                "explanation": "於身、命、財三者起堅固之法，身堅、命堅、財堅。與執著身命財不同，智顗說菩薩若見施一實諦，即能起三堅法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43672,7 +46492,7 @@
       "sentence_id": "T14n0475_001_p0064_s028",
       "source_text": "於六念中，起思念法；",
       "source_hash": "sha256:1f9333401a69",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43697,6 +46517,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "在六念之中，生起思念之法；",
+            "colloquial_translation": "在六種憶念中，生起思念的方法；",
+            "dharma_analysis": "眾行第五項是思念：於六念中起思念法。僧肇說念佛、法、僧、施、戒、天為六念。六念逐項：念佛念覺檀一實，念法法性常恒無變，念僧念智慧與檀合，念戒念檀能斷惡生善，念捨念檀能捨一切法，念天念因檀得生天。智顗又說六念所緣，四教分別權實，有種種法，思念不濫，是名起思念法。六念逐項憶念而不混濫。",
+            "terms": [
+              {
+                "term": "六念",
+                "explanation": "念佛、念法、念僧、念戒、念施、念天。與六和敬不同，肇曰說念佛、法、僧、施、戒、天六念。"
+              },
+              {
+                "term": "思念法",
+                "explanation": "思念六念所緣之法。與妄念不同，智顗說六念所緣，四教分別權實，有種種法，思念不濫，是名起思念法。"
+              },
+              {
+                "term": "權實",
+                "explanation": "權教與實教、方便與真實。與單權不同，智顗說六念所緣，四教分別權實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43704,7 +46554,7 @@
       "sentence_id": "T14n0475_001_p0064_s029",
       "source_text": "於六和敬，起質直心；",
       "source_hash": "sha256:9a9186827f3a",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43732,6 +46582,32 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "對六和敬，生起質直之心；",
+            "colloquial_translation": "對六種和合恭敬，生起正直的心；",
+            "dharma_analysis": "眾行第六項是質直：於六和敬起質直心。鳩摩羅什說欲令眾和要由六法，一以慈心起身業，二起口業，三起意業，四減鉢中飯供養上座一人、下座二人，五持戒清淨，六漏盡智慧。僧肇說非直心無以具六法。智顗說四種六和謂身同慈、口同慈、意同慈、施同、見同、戒同，既知四不可說，則能起質直心。",
+            "terms": [
+              {
+                "term": "六和敬",
+                "explanation": "身慈、口慈、意慈等六種使僧眾和合恭敬之法。與六念不同，什曰說欲令眾和，要由六法。"
+              },
+              {
+                "term": "質直心",
+                "explanation": "正直不曲之心。與諂曲不同，智顗說既知四不可說，則能起質直心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43739,7 +46615,7 @@
       "sentence_id": "T14n0475_001_p0064_s030",
       "source_text": "正行善法，起於淨命；",
       "source_hash": "sha256:2f7cfec6a509",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43764,6 +46640,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "正行善法，生起淨命；",
+            "colloquial_translation": "行持正當的善法，生起清淨的生活；",
+            "dharma_analysis": "淨命列在眾行第七：正行善法而起淨命。智顗說菩薩行施，要住四教正善之法，起四種淨命，三權一實，皆為利物，不生邪命之心。淨命是清淨的謀生與生活，與靠邪曲手段謀生的邪命相反。正行善法是淨命的來由，行止端正，命自清淨。",
+            "terms": [
+              {
+                "term": "淨命",
+                "explanation": "清淨的謀生方式。與邪命不同，智顗說菩薩行施，要住四教正善之法，起四種淨命，不生邪命之心。"
+              },
+              {
+                "term": "邪命",
+                "explanation": "以邪曲手段謀生。與淨命不同，智顗說皆為利物，不生邪命之心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43771,7 +46672,7 @@
       "sentence_id": "T14n0475_001_p0064_s031",
       "source_text": "心淨歡喜，起近賢聖；",
       "source_hash": "sha256:5e7bcef84743",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43795,6 +46696,32 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "心清淨而歡喜，生起親近賢聖；",
+            "colloquial_translation": "內心清淨喜悅，生起親近賢聖的行為；",
+            "dharma_analysis": "近賢聖列在眾行第八：心淨歡喜而親近賢聖。僧肇說近聖生淨喜。智顗說菩薩行施，見一實諦本性清淨，得真法喜，而近諸方便教所明賢聖，同諸得道人，以利眾生。心淨歡喜是由內心的清淨轉到親近賢聖，親近是為與得道人同行利生，不是求庇護。",
+            "terms": [
+              {
+                "term": "近賢聖",
+                "explanation": "親近賢聖。與遠離賢聖不同，智顗說菩薩行施，見一實諦本性清淨，得真法喜，而近諸方便教所明賢聖。"
+              },
+              {
+                "term": "賢聖",
+                "explanation": "修行得道的賢人與聖人。與凡夫不同，智顗說近諸方便教所明賢聖，同諸得道人。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43802,7 +46729,7 @@
       "sentence_id": "T14n0475_001_p0064_s032",
       "source_text": "不憎惡人，起調伏心；",
       "source_hash": "sha256:a5c79d638a25",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43826,6 +46753,28 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "不憎恨惡人，生起調伏之心；",
+            "colloquial_translation": "不憎恨壞人，生起調伏自心的功夫；",
+            "dharma_analysis": "不憎惡人一項：面對惡人，智顗說菩薩行施，見惡人來乞，不生艱礙，調心入平等法界一切施。僧肇說見惡無憎心。這裡的不憎惡人，是面對惡人前來求取也不生阻礙之心，把自己的心調整到平等一切施的境界，並不是縱容惡人。",
+            "terms": [
+              {
+                "term": "調伏心",
+                "explanation": "調整降伏自己的心。與嗔恨不同，智顗說菩薩行施，見惡人來乞，不生艱礙，調心入平等法界一切施。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43833,7 +46782,7 @@
       "sentence_id": "T14n0475_001_p0064_s033",
       "source_text": "以出家法，起於深心；",
       "source_hash": "sha256:876b01afc193",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43861,6 +46810,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "以出家之法，生起深心；",
+            "colloquial_translation": "依出家之法，生起深入佛法的心；",
+            "dharma_analysis": "出家法所起的是深心。鳩摩羅什說出家則能深入佛法、具行淨戒。僧肇說出家之法，非淺心所能弘。智顗說菩薩行施，見一實諦，出二邊生死家，觀諸稟方便教，明出家法，知悉歸一大乘出家法，故起深心。出家要深入佛法，並非淺心可以擔當，所以由出家法才能起深心。",
+            "terms": [
+              {
+                "term": "出家法",
+                "explanation": "離俗出家修道之法。與在家法不同，什曰說出家則能深入佛法、具行淨戒。"
+              },
+              {
+                "term": "深心",
+                "explanation": "深入佛法之心。與淺心不同，肇曰說出家之法，非淺心所能弘。"
+              },
+              {
+                "term": "二邊",
+                "explanation": "生死與涅槃相對的兩邊。與中道不同，智顗說見一實諦，出二邊生死家。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "廣大救度眾生的菩薩乘。與二乘不同，智顗說知悉歸一大乘出家法，故起深心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43868,7 +46851,7 @@
       "sentence_id": "T14n0475_001_p0064_s034",
       "source_text": "以如說行，起於多聞；",
       "source_hash": "sha256:9d5e1103da47",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43897,6 +46880,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "以依所說而行，生起多聞；",
+            "colloquial_translation": "依照所聽聞的實行，生起廣聞佛法；",
+            "dharma_analysis": "多聞一項，依智顗說，菩薩布施，觀一實諦，即心調軟，能如說行，起於多聞，普欲聽聞四教之說，三權一實皆在所聞。這裡先有如說行，後有多聞，是行與聞互相增上，而不是只求博聞；所聞以一實為歸，所以多聞不離一實的方向。",
+            "terms": [
+              {
+                "term": "多聞",
+                "explanation": "廣聞佛法。與少聞不同，智顗說菩薩布施，觀一實諦，即心調軟，能如說行，起於多聞，普欲聞四教三權一實之說。"
+              },
+              {
+                "term": "如說行",
+                "explanation": "依所說之法實行。與空談不同，智顗說即心調軟，能如說行，起於多聞。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43904,7 +46912,7 @@
       "sentence_id": "T14n0475_001_p0064_s035",
       "source_text": "以無諍法，起空閑處；",
       "source_hash": "sha256:e9c63bd382d9",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43932,6 +46940,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "以無諍之法，生起空閑處；",
+            "colloquial_translation": "以不爭的方法，生起清靜的居處；",
+            "dharma_analysis": "至於空閑處，智顗說，菩薩行施，知四不可說，則無所諍，方便起諸空閑處，攝諸憒閙眾生。可知空閑處並非逃避，而是不諍之後，以方便設清靜處，用來攝受那些處在憒閙中的眾生，所以空閑處是為利他而設的清靜之處。",
+            "terms": [
+              {
+                "term": "空閑處",
+                "explanation": "遠離憒鬧的靜處。與憒鬧處不同，智顗說菩薩行施，知四不可說，則無所諍，方便起諸空閑處，攝諸憒閙眾生。"
+              },
+              {
+                "term": "方便",
+                "explanation": "權智善巧的施設。與究竟實義不同，智顗說方便起諸空閑處，攝諸憒閙眾生。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43939,7 +46972,7 @@
       "sentence_id": "T14n0475_001_p0064_s036",
       "source_text": "趣向佛慧，起於宴坐；",
       "source_hash": "sha256:eb282b3ee950",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43968,6 +47001,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "趣向佛的智慧，生起宴坐；",
+            "colloquial_translation": "朝向佛慧而前進，生起安然靜坐；",
+            "dharma_analysis": "宴坐一項，智顗說菩薩行施，見一實諦，即是趣向佛慧而起宴坐。智顗又說宴坐之義如舍利弗章已具釋。這裡把宴坐和趣向佛慧連在一起，宴坐不是枯坐，而是在見一實諦、趣向佛慧的方向中安住，因此宴坐是趣向佛慧的表現。",
+            "terms": [
+              {
+                "term": "宴坐",
+                "explanation": "安然靜坐。與散亂不同，智顗說趣向佛慧而起宴坐者，如身子章以具釋。"
+              },
+              {
+                "term": "佛慧",
+                "explanation": "佛的智慧。與二乘智不同，智顗說菩薩行施，見一實諦，即是趣向佛慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -43975,7 +47033,7 @@
       "sentence_id": "T14n0475_001_p0064_s037",
       "source_text": "解眾生縛，起修行地；",
       "source_hash": "sha256:c23575b0b429",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44004,6 +47062,28 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "解開眾生的束縛，生起修行之地；",
+            "colloquial_translation": "解開眾生的束縛，生起修行的階位；",
+            "dharma_analysis": "修行地一項：解眾生縛而起修行地。鳩摩羅什說修行地是修禪定道品法，當為兼解眾生縛起修行地，不應自為而修行。僧肇說己行不修，安能解彼。智顗說菩薩行施，觀一實諦，能以方便解眾生界內、界外縛，約諸教門，起修行地種種判賢實聖位。解縛是修行地的目的，自修與解彼相資。",
+            "terms": [
+              {
+                "term": "修行地",
+                "explanation": "修禪定道品法、判賢實聖位的修行階位。與自為修行不同，什曰說當為兼解眾生縛起修行地，不應自為而修行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44011,7 +47091,7 @@
       "sentence_id": "T14n0475_001_p0064_s038",
       "source_text": "以具相好，及淨佛土，起福德業；",
       "source_hash": "sha256:b66b698879e6",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44040,6 +47120,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "以具足相好與清淨佛土，生起福德之業；",
+            "colloquial_translation": "為了具足佛的相好、清淨佛國，生起福德的業；",
+            "dharma_analysis": "福德業一項：以具相好及淨佛土起福德業。鳩摩羅什說一切善法分為二業，謂福德、慧明業，二業具足必至佛道，譬如兩輪能有所至。鳩摩羅什又說福德業則致相好、淨土諸果報。智顗說菩薩行施起三十二相業，如《大智度論》明；因施起淨土業，如前釋〈佛國品〉已辯。相好與淨佛土屬福德業。",
+            "terms": [
+              {
+                "term": "福德業",
+                "explanation": "福德之業。與智慧業不同，什曰說一切善法分為二業，謂福德、慧明業也。"
+              },
+              {
+                "term": "相好",
+                "explanation": "佛的三十二相八十種好。與凡相不同，智顗說菩薩行施，起三十二相業，如大智度論明。"
+              },
+              {
+                "term": "淨佛土",
+                "explanation": "莊嚴清淨佛國。與穢土不同，智顗說因施起淨土業，如前釋佛國品。"
+              },
+              {
+                "term": "三十二相",
+                "explanation": "佛身三十二種莊嚴相。與凡相不同，智顗說菩薩行施，起三十二相業。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44047,7 +47161,7 @@
       "sentence_id": "T14n0475_001_p0064_s039",
       "source_text": "知一切眾生心念，如應說法，起於智業；",
       "source_hash": "sha256:4b2490e25227",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44075,6 +47189,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu",
+            "sengzhao_weimo_zhu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "知道一切眾生的心念，隨其所應而說法，生起智業；",
+            "colloquial_translation": "知道眾生的心念，順著所應而說法，生起智業；",
+            "dharma_analysis": "知眾生心念屬於智業：智顗說菩薩行施，若見一實諦，即知一切眾生心念，能赴機說法，起隨情權、實二智業。僧肇說大乘萬行分為二業，以智為行標，故別立智業。僧肇又說眾經修相淨土，繫以德業；知念說法，繫以智業。此蓋取其功用之所多耳，未始相無。智業與德業是取功用所多而分，不是彼此全不相涉。",
+            "terms": [
+              {
+                "term": "智業",
+                "explanation": "決定審理說法之業。與慧業不同，肇曰說決定審理謂之智，上決眾生、念定諸法相，然後說法，故繫之以智。"
+              },
+              {
+                "term": "福德業",
+                "explanation": "福德之業。與智慧業不同，什曰說一切善法分為二業，謂福德、慧明業也。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "廣大救度眾生的菩薩乘。與二乘不同，僧肇說大乘萬行分為二業。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44082,7 +47226,7 @@
       "sentence_id": "T14n0475_001_p0064_s040",
       "source_text": "知一切法不取不捨，入一相門，起於慧業；",
       "source_hash": "sha256:da119d61278f",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44110,6 +47254,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "知道一切法不取不捨，進入一相之門，生起慧業；",
+            "colloquial_translation": "知一切法無取無捨，入於一相之門，生起慧業；",
+            "dharma_analysis": "智與慧之別，僧肇說決定審理謂之智，造心分別謂之慧。上決眾生、念定諸法相，然後說法，故繫之以智。今造心分別法相令入一門，故繫之以慧。鳩摩羅什說二業中慧明勝，內自見法名為慧，外為眾生知其心相決定不疑而為說法名為智。智顗說而言起於慧業者，忘前權、實二智。慧業放在入一相門、不取不捨處。",
+            "terms": [
+              {
+                "term": "慧業",
+                "explanation": "造心分別法相令入一門之業。與智業不同，肇曰說造心分別謂之慧，今造心分別法相令入一門，故繫之以慧。"
+              },
+              {
+                "term": "一相門",
+                "explanation": "一切法歸於一相之門。與差別相不同，肇曰說今造心分別法相令入一門。"
+              },
+              {
+                "term": "智業",
+                "explanation": "決定審理說法之業。與慧業不同，肇曰說決定審理謂之智，上決眾生、念定諸法相，然後說法，故繫之以智。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44117,7 +47291,7 @@
       "sentence_id": "T14n0475_001_p0064_s041",
       "source_text": "斷一切煩惱、一切障礙、一切不善法，起一切善業；",
       "source_hash": "sha256:e5945fbf4e67",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44142,6 +47316,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "把一切煩惱、一切障礙、一切不善法都斷盡，一切善業由此生起；",
+            "colloquial_translation": "斷掉一切煩惱、一切障礙、一切不善之法，生起一切善業；",
+            "dharma_analysis": "斷惡與修善同為一事：所斷是煩惱、障礙、不善法三項，所生是善業。僧肇說無善不修，故無惡不斷。智顗說菩薩行施，若見一實諦，真修顯現，則能如是斷惡起善。三項惡法斷盡，善業自然生起。",
+            "terms": [
+              {
+                "term": "煩惱",
+                "explanation": "使身心惱亂的惑。與善根不同，智顗說隨所施財，如毒箭、熏藥之氣，若有著處，即諸煩惱滅，成一切善根。"
+              },
+              {
+                "term": "障礙",
+                "explanation": "阻礙修行、使善法不生的鄣礙。與善緣不同，智顗說菩薩行施若見一實諦，真修顯現，則能斷一切鄣礙。"
+              },
+              {
+                "term": "不善法",
+                "explanation": "與善法相對的不善諸法。與善法不同，智顗說真修顯現，則能斷一切不善法。"
+              },
+              {
+                "term": "善業",
+                "explanation": "一切善行之業。與惡業不同，肇曰說無善不修，故無惡不斷。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44149,7 +47357,7 @@
       "sentence_id": "T14n0475_001_p0064_s042",
       "source_text": "以得一切智慧、一切善法，起於一切助佛道法。",
       "source_hash": "sha256:6a068917f4fd",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44173,6 +47381,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "以得到一切智慧、一切善法，生起一切助成佛道之法。",
+            "colloquial_translation": "得到一切智慧與善法，生起一切幫助成佛的法。",
+            "dharma_analysis": "末項助佛道法：以得一切智慧、一切善法起助佛道法。鳩摩羅什說佛法有二種，一者世間、二者出世間，出世者名為助佛道法。僧肇說一切智慧即智業，一切善法即德業。僧肇又說助佛道法是大乘諸無漏法，智德二業非有漏之所成，成之者必由助佛道法。智顗說菩薩行施若見一實諦，真修顯現，則能得智慧善法而起助佛道法。",
+            "terms": [
+              {
+                "term": "智慧",
+                "explanation": "照見法相的智慧。與邪智不同，肇曰說一切智慧即智業也。"
+              },
+              {
+                "term": "助佛道法",
+                "explanation": "幫助成佛的無漏諸法。與有漏法不同，肇曰說助佛道法，大乘諸無漏法也。"
+              },
+              {
+                "term": "無漏",
+                "explanation": "無煩惱漏泄。與有漏不同，肇曰說助佛道法，大乘諸無漏法也。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "廣大救度眾生的菩薩乘。與二乘不同，僧肇說助佛道法，大乘諸無漏法也。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44180,7 +47422,7 @@
       "sentence_id": "T14n0475_001_p0064_s043",
       "source_text": "如是，善男子！",
       "source_hash": "sha256:3e908a63afca",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44203,6 +47445,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "如此，善男子啊！",
+            "colloquial_translation": "就是這樣，善德啊！",
+            "dharma_analysis": "維摩詰稱善德為善男子，收束前文所說的四等、六度、三脫門、眾行。善男子是維摩詰對善德的呼告，肯定善德為修菩薩行者。這一聲呼告把三十二番法施之相收回，帶入下句的結語，結成之意在下句交代。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "維摩詰對善德的稱呼，肯定其為修菩薩行者。與惡人不同，此處用來收束前文、帶出結語。"
+              },
+              {
+                "term": "善德",
+                "explanation": "長者子善德，維摩詰所彈呵的施主。與持世不同，智顗說善德自述往昔七日設大施會而被淨名所彈。"
+              },
+              {
+                "term": "六度",
+                "explanation": "六波羅蜜，布施、持戒、忍辱、精進、禪定、般若。與四等不同，智顗說二約六度正行明法施之會。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44210,7 +47479,7 @@
       "sentence_id": "T14n0475_001_p0064_s044",
       "source_text": "是為法施之會。",
       "source_hash": "sha256:0126d90e1940",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44233,6 +47502,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "這就是法施的法會。",
+            "colloquial_translation": "這就是法施之會。",
+            "dharma_analysis": "總收前文所說：智顗說此是第五結成法施之會，是住檀中，具一切佛法。這一句收束前面四等、六度、三脫門、眾行，總指為法施之會。法施之會不在另開新項，而在住檀中具足一切佛法，前面三十二番法施之相至此結成，法施之會由此總指。",
+            "terms": [
+              {
+                "term": "法施之會",
+                "explanation": "以法為施的法會。與財施會不同，智顗說此是第五結成法施之會，是住檀中，具一切佛法。"
+              },
+              {
+                "term": "大施主",
+                "explanation": "大布施者。與小施主不同，智顗說若菩薩住是法施會者，為大施主。"
+              },
+              {
+                "term": "六度",
+                "explanation": "六波羅蜜，布施、持戒、忍辱、精進、禪定、般若。與四等不同，智顗說二約六度正行明法施之會。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44240,7 +47538,7 @@
       "sentence_id": "T14n0475_001_p0064_s045",
       "source_text": "若菩薩住是法施會者，為大施主，亦為一切世間福田。』",
       "source_hash": "sha256:4912a5929a94",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44268,6 +47566,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "若有菩薩安住在這法施的法會中，就是大施主，也是一切世間的福田。』",
+            "colloquial_translation": "若菩薩安住在這法施會裡，就是大施主，也是所有世間的福田。』",
+            "dharma_analysis": "總結之辭，說住法施會者既是大施主，又是福田。僧肇說若能備上諸法，則冥潤無涯，斯可謂大施、可謂大會。鳩摩羅什說若行財施，但名施主，不名福田；若行法施，亦名施主又名福田。僧肇又說福田謂人種福於我，人獲無量之果報。道生說施主易，受施難，要當德必能福。智顗說若菩薩內心成就一切佛法，即能生長彼一切善根，是為真福田。",
+            "terms": [
+              {
+                "term": "大施主",
+                "explanation": "大布施者。與小施主不同，肇曰說若能備上諸法，則冥潤無涯，可謂大施、可謂大會。"
+              },
+              {
+                "term": "福田",
+                "explanation": "生長福德的田地。與惡田不同，什曰說若行財施，但名施主，不名福田；若行法施，亦名施主又名福田。"
+              },
+              {
+                "term": "法施會",
+                "explanation": "以法為施的法會。與財施會不同，智顗說此是第五結成法施之會，是住檀中，具一切佛法。"
+              },
+              {
+                "term": "善根",
+                "explanation": "能生善法的根本。與煩惱不同，智顗說若菩薩內心成就一切佛法，其有施者，即能生長彼一切善根，是為真福田。"
+              },
+              {
+                "term": "世間",
+                "explanation": "一切世間眾生所居的世界。與出世間不同，僧肇說福田謂人種福於我，人獲無量之果報。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44275,7 +47611,7 @@
       "sentence_id": "T14n0475_001_p0065_s001",
       "source_text": "「世尊！",
       "source_hash": "sha256:79860f4c7fc2",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44298,6 +47634,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "「世尊啊！",
+            "colloquial_translation": "「世尊！",
+            "dharma_analysis": "善德再向佛稱世尊，轉述維摩詰說法之後的情形。世尊是善德對佛的敬稱，這一聲把維摩詰所說的法施之會收束，帶出聽法的結果。呼告本身只表明善德向佛陳述的立場，聽法結果在下文交代。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的十號之一，為世所尊。與凡夫不同，善德說善德向佛稱世尊而說後事。"
+              },
+              {
+                "term": "善德",
+                "explanation": "長者子善德，維摩詰所彈呵的施主。與持世不同，智顗說善德自述往昔七日設大施會而被淨名所彈。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44305,7 +47664,7 @@
       "sentence_id": "T14n0475_001_p0065_s002",
       "source_text": "維摩詰說是法時，婆羅門眾中二百人，皆發阿耨多羅三藐三菩提心。",
       "source_hash": "sha256:9d2269eba896",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44329,6 +47688,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "維摩詰說這法的時候，婆羅門眾中有二百人，都發起無上正遍覺之心。",
+            "colloquial_translation": "維摩詰說這法時，婆羅門當中有兩百人，全都發了求無上覺悟的心。",
+            "dharma_analysis": "聽法的結果：婆羅門眾二百人發菩提心。智顗說婆羅門發菩提心者，聞說檀度具足一切佛法，即法施之會，心開意解，無上道心即發。這二百人原本在善德所設大施會中，聽到法施之會而心開意解，所以發的是無上道心。",
+            "terms": [
+              {
+                "term": "婆羅門",
+                "explanation": "梵語 brāhmaṇa，印度祭司種姓。與沙門不同，智顗說婆羅門發菩提心，聞說檀度具足一切佛法。"
+              },
+              {
+                "term": "菩提心",
+                "explanation": "求無上覺悟之心。與小乘心不同，智顗說聞說檀度具足一切佛法即法施之會，心開意解，無上道心即發。"
+              },
+              {
+                "term": "阿耨多羅三藐三菩提",
+                "explanation": "梵語，意為無上正遍覺。與二乘之覺不同，智顗說聞說檀度具足一切佛法，無上道心即發。"
+              },
+              {
+                "term": "法施會",
+                "explanation": "以法為施的法會。與財施會不同，智顗說此是第五結成法施之會，是住檀中，具一切佛法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44336,7 +47728,7 @@
       "sentence_id": "T14n0475_001_p0065_s003",
       "source_text": "我時心得清淨，歎未曾有！",
       "source_hash": "sha256:efe2a6631952",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44363,6 +47755,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "我當時內心得到清淨，讚歎前所未有！",
+            "colloquial_translation": "我當時心裡清淨了，讚歎這是從未有過的事！",
+            "dharma_analysis": "善德自述聞法反應：心得清淨而歎未曾有。僧肇說心累悉除，得清淨信。智顗說此是二明善得心得清淨，文即有四：一心得清淨致敬供養，二淨名謙讓不受，三善得重請，四淨名受瓔珞迴善。智顗又說昔所稟方便教未曾聞此教，故得未曾有，感德致敬，解瓔珞以報恩。",
+            "terms": [
+              {
+                "term": "心得清淨",
+                "explanation": "心中累惑盡除而清淨。與雜染心不同，肇曰說心累悉除，得清淨信。"
+              },
+              {
+                "term": "未曾有",
+                "explanation": "從未有過的稀有之事。與常事不同，智顗說昔所稟方便教未曾聞此教，故得未曾有。"
+              },
+              {
+                "term": "方便教",
+                "explanation": "依權智設立的施教。與圓教不同，智顗說昔所稟方便教未曾聞此教。"
+              },
+              {
+                "term": "報恩",
+                "explanation": "報答恩德。與自求不同，智顗說淨名利益事大，感德致敬，解瓔珞供養，以報恩。"
+              },
+              {
+                "term": "善德",
+                "explanation": "長者子善德，維摩詰所彈呵的施主。與持世不同，智顗說善德自述往昔七日設大施會而被淨名所彈。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44370,7 +47800,7 @@
       "sentence_id": "T14n0475_001_p0065_s004",
       "source_text": "稽首禮維摩詰足，即解瓔珞價直百千以上之，不肯取。",
       "source_hash": "sha256:7297c502cede",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44398,6 +47828,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "我俯身以頭禮維摩詰的腳，隨即解下價值百千以上的瓔珞獻上，他卻不肯接受。",
+            "colloquial_translation": "我頂禮維摩詰的腳，馬上解下價值百千以上的瓔珞獻給他，他不肯收。",
+            "dharma_analysis": "善德獻瓔珞，維摩詰不受。道生說七日施中而此物在者，最所重也，而以上維摩詰者，現崇法施情也。鳩摩羅什說本來意為說法故，亦為譏財施故，懷此二心，所以不受。智顗判此是二明淨名讓不受。智顗說本為法利，意不存物，忽即受者，容致譏嫌，亦是表菩薩內懷不受一切法。",
+            "terms": [
+              {
+                "term": "稽首",
+                "explanation": "頭至地的最敬禮。與合掌不同，智顗說善得心得清淨，致敬供養。"
+              },
+              {
+                "term": "瓔珞",
+                "explanation": "珠玉所穿的頸飾。與凡飾不同，智顗說解瓔珞供養，以報恩。"
+              },
+              {
+                "term": "不肯取",
+                "explanation": "不肯收受。與接受不同，什曰說本來意為說法故，亦為譏財施故，懷此二心，所以不受。"
+              },
+              {
+                "term": "不受",
+                "explanation": "不收取。與受取不同，智顗說本為法利，意不存物，忽即受者，容致譏嫌；亦是表菩薩內懷不受一切法。"
+              },
+              {
+                "term": "維摩詰",
+                "explanation": "梵名 Vimalakīrti，意為無垢稱。與善德不同，智顗說淨名謙讓不受。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44405,7 +47873,7 @@
       "sentence_id": "T14n0475_001_p0065_s005",
       "source_text": "我言：『居士！",
       "source_hash": "sha256:3338e5f0ea5d",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44429,6 +47897,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "我說：『居士啊！",
+            "colloquial_translation": "我說：『居士！",
+            "dharma_analysis": "善德再次稱呼維摩詰居士，準備請他受下瓔珞。居士是善德對維摩詰的敬稱，這一聲承接維摩詰的不受，帶出下文的重請。呼告本身只表明善德請受的立場，所請內容在下句交代。",
+            "terms": [
+              {
+                "term": "善德",
+                "explanation": "長者子善德，維摩詰所彈呵的施主。與持世不同，智顗說善德自述往昔七日設大施會而被淨名所彈。"
+              },
+              {
+                "term": "居士",
+                "explanation": "在家修道的人。與出家人不同，此處善德以居士稱維摩詰而請受瓔珞。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44436,7 +47927,7 @@
       "sentence_id": "T14n0475_001_p0065_s006",
       "source_text": "願必納受，隨意所與。』",
       "source_hash": "sha256:946cdd976a9d",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44460,6 +47951,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "希望您一定收下，隨您的意思如何處置。』",
+            "colloquial_translation": "但願您一定接受，隨您想怎麼用都可以。』",
+            "dharma_analysis": "善德重請維摩詰受下瓔珞，並任其處置。智顗判此為善得重請。智顗說敬重報恩，供養之懷不申，故重請受。若各非所須，受以迴施，亦暢丹誠，故重請受。隨意所與是把瓔珞的去處交給維摩詰，表示供養出於報恩，而不是要求回報。",
+            "terms": [
+              {
+                "term": "重請",
+                "explanation": "再度請求。與一請不同，智顗說敬重報恩，供養之懷不申，故重請受。"
+              },
+              {
+                "term": "納受",
+                "explanation": "接納收受。與拒絕不同，智顗說敬重報恩，供養之懷不申，故重請受。"
+              },
+              {
+                "term": "報恩",
+                "explanation": "報答恩德。與自求不同，智顗說淨名利益事大，感德致敬，解瓔珞供養，以報恩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44467,7 +47987,7 @@
       "sentence_id": "T14n0475_001_p0065_s007",
       "source_text": "維摩詰乃受瓔珞，分作二分，持一分施此會中一最下乞人，持一分奉彼難勝如來。",
       "source_hash": "sha256:04790d115575",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44495,6 +48015,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "維摩詰於是收下瓔珞，分成兩份，拿一份施給此法會中最低下的一位乞人，拿一份奉獻給難勝如來。",
+            "colloquial_translation": "維摩詰這才收下瓔珞，分成兩份，一份施給法會中最下等的乞人，一份獻給難勝如來。",
+            "dharma_analysis": "維摩詰受下瓔珞，迴施兩處：一份給最下乞人，一份供難勝如來。僧肇說上直進以法施，未等致施之心，故施極上窮下，明施心平等，以成善德為施之意。鳩摩羅什說施佛以地勝故心濃，施貧以地苦故悲深，是以福田同相、致報一者也。智顗說迴施悲敬兩田，表福田不二，即是法施之會。",
+            "terms": [
+              {
+                "term": "迴施",
+                "explanation": "把受得之物轉施他人。與自用不同，智顗說淨名受以迴施悲敬兩田。"
+              },
+              {
+                "term": "悲敬兩田",
+                "explanation": "悲田與敬田，二種福田。與一田不同，智顗說迴施悲敬兩田，表福田不二，即是法施之會。"
+              },
+              {
+                "term": "福田不二",
+                "explanation": "悲田敬田同相不二。與分別福田不同，智顗說表福田不二，即是法施之會。"
+              },
+              {
+                "term": "最下乞人",
+                "explanation": "身分最低微的乞丐。與貴人不同，什曰說施佛以地勝故心濃，施貧以地苦故悲深。"
+              },
+              {
+                "term": "難勝如來",
+                "explanation": "光明國土之佛，名難勝。與凡佛不同，什曰說以彼佛威德殊勝、國土清淨。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44502,7 +48060,7 @@
       "sentence_id": "T14n0475_001_p0065_s008",
       "source_text": "一切眾會皆見光明國土難勝如來，又見珠瓔在彼佛上變成四柱寶臺，四面嚴飾，不相障蔽。",
       "source_hash": "sha256:91168f6885cb",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44530,6 +48088,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "在座一切眾會都看見光明國土的難勝如來，又看見那串珠瓔在那尊佛的上方，變成四柱寶臺，四面莊嚴裝飾，互不遮蔽。",
+            "colloquial_translation": "全場大眾都看到光明國土的難勝如來，又見珠瓔在那尊佛上方變成四柱寶臺，四面裝飾莊嚴，互不妨礙。",
+            "dharma_analysis": "神變所見：眾會見難勝如來，瓔珞變成四柱寶臺。鳩摩羅什說以彼佛威德殊勝、國土清淨，將欲發起眾會令生勝求，故先奉施後使其見。智顗判此是二明眾會見。智顗說難勝如來受淨名瓔珞而變成四柱寶臺，將表淨名因此施未來得果上四德，無鄣礙大般涅槃。《注》說變成四柱寶臺，豈財施能為之乎，是法施會然也，故能無不周。",
+            "terms": [
+              {
+                "term": "難勝如來",
+                "explanation": "光明國土之佛，名難勝。與凡佛不同，什曰說以彼佛威德殊勝、國土清淨。"
+              },
+              {
+                "term": "光明國土",
+                "explanation": "難勝如來所住之國。與穢土不同，什曰說以彼佛威德殊勝、國土清淨。"
+              },
+              {
+                "term": "四柱寶臺",
+                "explanation": "四柱支撐的寶臺。與凡臺不同，智顗說難勝如來受淨名瓔珞，而變成四柱寶臺者，將表淨名因此施未來得果上四德。"
+              },
+              {
+                "term": "神變",
+                "explanation": "示現不可思議的變化。與凡事不同，智顗說難勝如來受淨名瓔珞而變成四柱寶臺。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "梵名 nirvāṇa，寂滅。與生死不同，智顗說未來得果上四德，無鄣礙大般涅槃。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44537,7 +48133,7 @@
       "sentence_id": "T14n0475_001_p0065_s009",
       "source_text": "時維摩詰現神變已，作是言：『若施主等心施一最下乞人，猶如如來福田之相，無所分別，等于大悲，不求果報，是則名曰具足法施。』",
       "source_hash": "sha256:de307186b269",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44565,6 +48161,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "當時維摩詰顯現神變之後，說了這些話：『如果施主以平等的心，施給一位最下等的乞人，如同如來福田的相狀，沒有分別，等同大悲，不求果報，這就叫做具足法施。』",
+            "colloquial_translation": "那時維摩詰顯現神變後，說：『施主若以平等心施給一位最下等的乞人，就像施給如來這種福田一樣，沒有分別，等同大悲，不求果報，這就叫具足法施。』",
+            "dharma_analysis": "神變之後維摩詰結成法施：等心是平等心，無所分別是福田同相，等于大悲是平等悲，不求果報是無所求。僧肇說若能齊尊卑、一行報，以平等悲而為施者，乃具足法施。道生說用心如此，非財之施也。鳩摩羅什說施佛以地勝故心濃，施貧以地苦故悲深，是以福田同相、致報一者也。智顗說今明不思議圓通之道，非但說法名為法施，財中具足一切佛法以施眾生者，財施即是法施。具足法施的關鍵在平等心與無所求。",
+            "terms": [
+              {
+                "term": "平等",
+                "explanation": "無高下之分別。與差別不同，肇曰說若能齊尊卑、一行報，以平等悲而為施者，乃具足法施。"
+              },
+              {
+                "term": "大悲",
+                "explanation": "拔眾生苦之心。與小慈不同，肇曰說若能齊尊卑、一行報，以平等悲而為施者。"
+              },
+              {
+                "term": "果報",
+                "explanation": "施因所感之果。與施因不同，此處具足法施不求果報，僧肇說以平等悲而為施者，乃具足法施。"
+              },
+              {
+                "term": "法施會",
+                "explanation": "以法為施的法會。與財施會不同，智顗說此是第五結成法施之會，是住檀中，具一切佛法。"
+              },
+              {
+                "term": "不思議",
+                "explanation": "不可思議，超越言思。與可思議不同，智顗說今明不思議圓通之道。"
+              },
+              {
+                "term": "圓教",
+                "explanation": "圓融無礙的教法。與方便教不同，智顗說今明不思議圓通之道，非但說法名為法施，財施即是法施。"
+              },
+              {
+                "term": "最下乞人",
+                "explanation": "身分最低微的乞丐。與貴人不同，什曰說施佛以地勝故心濃，施貧以地苦故悲深。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44572,7 +48214,7 @@
       "sentence_id": "T14n0475_001_p0065_s010",
       "source_text": "城中一最下乞人，見是神力，聞其所說，皆發阿耨多羅三藐三菩提心，故我不任詣彼問疾。」",
       "source_hash": "sha256:82493e7a78da",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44595,6 +48237,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "城中最下的一位乞人，見到這神力，聽到他所說，也發起無上正遍覺之心，所以我不能勝任前往他那裡問疾。」",
+            "colloquial_translation": "城裡那位最下等的乞人，看到這神力、聽到他的話，也都發了無上覺悟的心，所以我沒辦法去探望他的病。」",
+            "dharma_analysis": "神力所及：城中最下乞人發菩提心，善德由此辭任。智顗說迴施之後，其四是城中乞人發菩提心。智顗又說此是第四結成不堪，長者子善得自惟往昔父舍設會，不閑法施，遂為淨名彈呵，心即清淨，豈堪傳如來旨往問疾。善德辭任至此結成。",
+            "terms": [
+              {
+                "term": "菩提心",
+                "explanation": "求無上覺悟之心。與小乘心不同，智顗說聞說檀度具足一切佛法即法施之會，心開意解，無上道心即發。"
+              },
+              {
+                "term": "阿耨多羅三藐三菩提",
+                "explanation": "梵語，意為無上正遍覺。與二乘之覺不同，智顗說聞說檀度具足一切佛法，無上道心即發。"
+              },
+              {
+                "term": "不任詣彼問疾",
+                "explanation": "不能勝任前往問病。與承命不同，智顗說諸菩薩被命，皆辭不任之事。"
+              },
+              {
+                "term": "神變",
+                "explanation": "示現不可思議的變化。與凡事不同，智顗說難勝如來受淨名瓔珞而變成四柱寶臺。"
+              },
+              {
+                "term": "最下乞人",
+                "explanation": "身分最低微的乞丐。與貴人不同，什曰說施佛以地勝故心濃，施貧以地苦故悲深。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44602,7 +48281,7 @@
       "sentence_id": "T14n0475_001_p0066_s001",
       "source_text": "如是諸菩薩各各向佛說其本緣，稱述維摩詰所言，皆曰不任詣彼問疾。",
       "source_hash": "sha256:5abd14b9d5f6",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44626,6 +48305,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "sengzhao_weimo_zhu",
+            "zhiyi_weimo_wenshu"
+          ],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "這樣，諸位菩薩各自向佛述說自己的本來因緣，稱述維摩詰所說的話，都說不能勝任前往問疾。",
+            "colloquial_translation": "就這樣，各位菩薩一個個向佛說起自己的因緣，講到維摩詰的話，都表示沒辦法去問病。",
+            "dharma_analysis": "辭任總結：諸菩薩各向佛說本緣，皆曰不任詣彼問疾。僧肇說三萬二千菩薩皆說不任之緣，文不備載。智顗說此是品之大段第二，出經者存略不一一出，諸菩薩被命皆辭不任之事，若依歎德而明者即是三萬二千菩薩。諸菩薩辭任皆為顯維摩詰之德，文存略而不備載。",
+            "terms": [
+              {
+                "term": "三萬二千菩薩",
+                "explanation": "與會的三萬二千菩薩。與聲聞眾不同，智顗說若依歎德而明者，即是三萬二千菩薩。"
+              },
+              {
+                "term": "本緣",
+                "explanation": "往昔所經之事。與結果不同，肇曰說三萬二千菩薩皆說不任之緣，文不備載。"
+              },
+              {
+                "term": "不任詣彼問疾",
+                "explanation": "不能勝任前往問病。與承命不同，智顗說諸菩薩被命，皆辭不任之事。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -44633,7 +48342,7 @@
       "sentence_id": "T14n0475_001_p0067_s001",
       "source_text": "維摩詰經卷上",
       "source_hash": "sha256:ba856406f934",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -44653,6 +48362,29 @@
               {
                 "term": "卷",
                 "explanation": "經的裝幀分段。與品不同：卷是物理分段，品是義理分段，一品可跨卷。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-20T16:49:46+08:00",
+          "content": {
+            "literal_translation": "維摩詰經的上卷",
+            "colloquial_translation": "《維摩詰所說經》上卷到此結束",
+            "dharma_analysis": "卷末題記標示上卷至此結束，下接卷中。卷上以諸菩薩各說本緣、皆曰不任詣彼問疾作結，辭任的總結是上卷的收束。題記只標卷次，不另說法義，讀者由此知上卷已畢、中卷將起。",
+            "terms": [
+              {
+                "term": "卷上",
+                "explanation": "上卷，經文上中下三卷的第一卷。與卷中不同，卷上以諸菩薩辭任總結作結。"
+              },
+              {
+                "term": "維摩詰經",
+                "explanation": "維摩詰所說經的簡稱。與卷中題維摩詰所說經同指一經，卷上題作維摩詰經。"
               }
             ]
           }
