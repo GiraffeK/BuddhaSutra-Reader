@@ -50,6 +50,8 @@ PROCESS_WORDS = ["判釋段", "牒文", "excerpt", "paragraph_ref", "self_check"
                  "q1_", "q2_", "q3_", "q4_", "q5_", "q6_", "本批", "下批", "上一批", "前批"]
 SIMPLIFIED = set("国这来时过还进远运达选适遗邮邓郑郎郁学经义书长门问间关开闭闻阅队阶际陆陈险随隐难灵显风飞饭饮馆马驱验骤骨高鱼鸟鸡麦黄黑点党齐齿龙龟"
                  "个们么为于与万亿厂广庆应张当归录彦彻径征忆忧怀态总恋恒恳恶恼悦悬惧惨惩惫惬惭惮惯惰愧愤愿慑慷")
+# 繁簡同形字豁免（2026-12-20 壇經 T1 驗收）：高/骨/黑/愧/慷 繁簡同形，比照 Claude gate 不得判疑似簡體。
+SIMPLIFIED -= set("高骨黑愧慷")
 SC_KEYS = ["q1_read_aloud", "q2_enumeration", "q3_attribution", "q4_landing", "q5_terms", "q6_redundancy"]
 
 
