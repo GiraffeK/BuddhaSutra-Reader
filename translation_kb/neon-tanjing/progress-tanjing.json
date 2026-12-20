@@ -9,7 +9,7 @@
  "total_batches": 51,
  "total_sentences_to_translate": 1502,
  "state": "awaiting_checkpoint",
- "current_segment": 2,
+ "current_segment": 3,
  "segments": [
   {
    "segment": 1,
@@ -33,7 +33,7 @@
     16,
     30
    ],
-   "status": "checkpoint",
+   "status": "passed",
    "checkpoint": {
     "state": "CHECKPOINT",
     "segment": 2,
@@ -49,8 +49,15 @@
     31,
     45
    ],
-   "status": "pending",
-   "checkpoint": null
+   "status": "checkpoint",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "segment": 3,
+    "batches": "031-045",
+    "done": 15,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
   },
   {
    "segment": 4,
@@ -305,123 +312,123 @@
   },
   "031": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-031.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊術語/句長後通過T3嚴格自檢"
   },
   "032": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-032.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊術語/句長後通過T3嚴格自檢"
   },
   "033": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-033.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊術語/句長後通過T3嚴格自檢"
   },
   "034": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-034.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊術語/句長後通過T3嚴格自檢"
   },
   "035": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-035.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊術語/句長後通過T3嚴格自檢"
   },
   "036": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-036.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "首次通過T3嚴格自檢"
   },
   "037": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-037.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊術語/句長後通過T3嚴格自檢"
   },
   "038": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-038.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊術語/句長後通過T3嚴格自檢"
   },
   "039": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-039.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊術語/句長後通過T3嚴格自檢"
   },
   "040": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-040.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊術語/句長後通過T3嚴格自檢"
   },
   "041": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-041.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊術語/句長後通過T3嚴格自檢"
   },
   "042": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-042.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "首次通過T3嚴格自檢"
   },
   "043": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-043.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊術語/句長後通過T3嚴格自檢"
   },
   "044": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-044.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊術語/句長後通過T3嚴格自檢"
   },
   "045": {
    "segment": 3,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-045.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊術語/句長後通過T3嚴格自檢"
   },
   "046": {
    "segment": 4,
@@ -472,7 +479,7 @@
    "note": ""
   }
  },
- "last_msg_read": 1,
+ "last_msg_read": 2,
  "read_msgs": [
   "msg-001-polling-protocol.md"
  ]

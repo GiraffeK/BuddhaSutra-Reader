@@ -1,0 +1,1461 @@
+{
+  "pack": "gemini-retranslation-v4",
+  "sutra_id": "T48n2008",
+  "batch_no": 37,
+  "prompt_version": "v4.1",
+  "entries": [
+    {
+      "sentence_id": "T48n2008_001_p0117_s018",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "禪的本性沒有止住之處，應當遠離執著住於禪寂的念頭；",
+        "colloquial_translation": "禪的本性本來就沒有固定的停留處，所以要放下想停留在寂靜禪境裡的念頭；",
+        "dharma_analysis": "丁福保指出，禪的本性原本沒有止住之處，不可懷有執著禪寂之想，並釋「禪寂」即靜慮，為寂靜而審慮之義。演培進一步說明，了達禪定本無可住才稱禪性無住，修行者因而應遠離住著寂靜禪境之心。依經文義推之，此句破除將心死守於寂靜相的執見。",
+        "terms": [
+          {
+            "term": "禪性",
+            "explanation": "禪定的清淨本體與真實自性，本然無住無生。"
+          },
+          {
+            "term": "無住",
+            "explanation": "心念不執著、不停留於任何境界或法相之上。"
+          },
+          {
+            "term": "禪寂",
+            "explanation": "即靜慮，指心境寂靜而能如實審慮的禪定狀態。"
+          },
+          {
+            "term": "禪定",
+            "explanation": "梵語 Dhyāna（禪那，意譯靜慮）與定之合稱，指心專注寂靜、離諸散亂的修持境界。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0661",
+          "quote": "禪性本無止住，不可有住於禪寂之想。禪寂譯曰靜慮，寂靜而思慮之義也。",
+          "supports": "支持禪性本無止住、不可執著住於禪寂，以及禪寂即靜慮之釋義。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0133",
+          "quote": "了達定無可住，是為「禪性無住」。禪性既然本無所住，所以應「離住」於「禪」那「寂」靜。",
+          "supports": "支持了達禪定無可住即禪性無住，故應遠離住著寂靜禪境之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯貼合文氣，口語譯自然流暢，朗讀無詰屈。",
+        "q2_enumeration": "本句非列舉句，前後二小句承接緊密。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0661 與演培 YP11n0017_j08_p0133，皆取自本句完整判釋句，未借鄰句；末句收束標明依經文義推之。",
+        "q4_landing": "法義總長 117 字，落於 [80, 160] 中帶，各單句皆 ≤50 字。",
+        "q5_terms": "專名清單：禪性、無住、禪寂、禪定，均已逐句立條。",
+        "q6_redundancy": "未重複前句文意，與原文及直譯前 8 字無雷同。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s019",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "禪的本性沒有生滅，應當遠離生起禪想之心。",
+        "colloquial_translation": "禪的本性本來就沒有生滅，所以也應該遠離想修得禪定天界的念頭。",
+        "dharma_analysis": "就丁福保所釋，禪性本無生滅，不可懷有求生四禪天及非想非非想天之心，否則有生必有滅。演培則從心性立論，明言禪性本來無生，故修行者亦應遠離一切生起禪想之念。依經文義推之，此句繼破住寂之後，再破求生天界禪境之妄想。",
+        "terms": [
+          {
+            "term": "禪性",
+            "explanation": "禪定的真實本體，超越一切生滅對待。"
+          },
+          {
+            "term": "無生",
+            "explanation": "諸法本體不生不滅，無有因緣造作之生起相。"
+          },
+          {
+            "term": "禪想",
+            "explanation": "希求修證禪定境界或求生禪定諸天之想念。"
+          },
+          {
+            "term": "四禪天",
+            "explanation": "色界中依初禪至四禪定力所感生之四層天界。"
+          },
+          {
+            "term": "非想非非想天",
+            "explanation": "無色界最高一層天界，又稱非想非非想處，仍未出三界輪迴。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0663",
+          "quote": "禪性本無生滅，不可有生於禪想之心。禪，四禪天也。想，非想非非想處，為天界最高之處也。生禪想者，有生四禪天及非想非非想天之心也。此心不離，有生即有滅矣。",
+          "supports": "支持禪性本無生滅，不可起求生四禪天及非想非非想天之心，否則有生必有滅。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0133",
+          "quote": "直說，「禪性」本「無」有「生」，所以亦應遠「離生禪」之「想」。",
+          "supports": "支持禪性本無生，故應遠離生起禪想之念的詮釋。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯語氣連貫，朗讀順暢。",
+        "q2_enumeration": "本句非列舉句，承上句結構對仗分明。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0663 與演培 YP11n0017_j08_p0133，皆為本句完整判釋句；推論部分已明標依經文義推之。",
+        "q4_landing": "法義總長 111 字，落於 [80, 160] 中帶，各單句皆 ≤43 字。",
+        "q5_terms": "專名清單：禪性、無生、禪想、四禪天、非想非非想天，均已逐句立條。",
+        "q6_redundancy": "與前句各有所破，無重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s020",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "心就像虛空一樣，而且也沒有測度虛空大小的限量。」",
+        "colloquial_translation": "心就像虛空一樣廣大無邊，甚至連衡量虛空有多大的念頭都沒有。」",
+        "dharma_analysis": "在丁福保的引證中，佛性如同虛空，縱以無量功德智慧莊嚴，終究不能有所住著。演培闡釋，遠離生禪之想後，心性雖如虛空廣大無邊，卻連測度虛空浩大的限量心亦不存。唯其如此，方能息心契達實相，成就如來清淨禪，成為一切三昧的根本。",
+        "terms": [
+          {
+            "term": "虛空",
+            "explanation": "無形無相、廣大無礙之空界，佛經常用以譬喻清淨無染的本心。"
+          },
+          {
+            "term": "佛性",
+            "explanation": "一切眾生本來具足、清淨不染且能成佛的覺悟本體。"
+          },
+          {
+            "term": "實相",
+            "explanation": "諸法離一切虛妄戲論的真實體相，無相而無不相。"
+          },
+          {
+            "term": "如來清淨禪",
+            "explanation": "不落漸次住著、契合本源清淨心體的最上乘禪法。"
+          },
+          {
+            "term": "三昧",
+            "explanation": "梵語 Samādhi 之音譯，意譯定、正定，指心定於一境而不散亂。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0665",
+          "quote": "佛性同虛空，雖以無量功德智慧莊嚴，終不能住。",
+          "supports": "支持佛性同於虛空、縱以無量功德智慧莊嚴亦終不能住著之論。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0133",
+          "quote": "生禪之想既都遠離，「心」性猶「如虛空」那樣廣大無邊，但「亦無」測度「虛空」浩大的心「量」。唯有如此，方能息心達諸實相，因此所修的禪是最上乘禪，亦是如來清淨禪，為一切三昧根本。",
+          "supports": "支持心性如虛空且無測度量心，方能契達實相、成就如來清淨禪為一切三昧根本。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "譯文保留引號結尾，語氣自然通達。",
+        "q2_enumeration": "本句非列舉句，層層遞進。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0665 與演培 YP11n0017_j08_p0133，皆為本句完整判釋句，主張全有出處。",
+        "q4_landing": "法義總長 115 字，落於 [80, 160] 中帶，各單句皆 ≤40 字。",
+        "q5_terms": "專名清單：虛空、佛性、實相、如來清淨禪、三昧，均已逐句立條。",
+        "q6_redundancy": "句首與前句不同，無冗贅重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s021",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "智隍聽聞這番說法，便逕直前來拜謁六祖大師。",
+        "colloquial_translation": "智隍聽到這番話後，立刻直接前去拜見六祖大師。",
+        "dharma_analysis": "演培指出，智隍聽聞玄策轉述六祖的禪門宗要後，內心極為神往，遂毫不遲疑直往禮謁六祖，期盼親蒙開示以資進修。依經文次第推論，智隍先前久居靜坐，今聞無住無生之旨而察覺所學未竟，故果斷起身參學，展現虛心求道之誠。",
+        "terms": [
+          {
+            "term": "智隍",
+            "explanation": "原參五祖、自謂得正受而於草庵長坐二十年的禪僧，後因玄策點撥前來參謁六祖。"
+          },
+          {
+            "term": "玄策",
+            "explanation": "六祖惠能門下弟子，曾遊方至河朔點破智隍靜坐之執。"
+          },
+          {
+            "term": "謁師",
+            "explanation": "恭敬拜見禪師、請益佛法。"
+          },
+          {
+            "term": "無住",
+            "explanation": "心不執著停留於任何境界與法相的禪宗要旨。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0135",
+          "quote": "智「隍」聽「聞」玄策「是說」，即六祖禪門宗要，內心對六祖非常神往，於是「徑」直便「來」禮「謁」祖「師」，期待六祖開示，作為自己進修。",
+          "supports": "支持智隍聞玄策轉述六祖宗要後心生神往，遂逕來禮謁期盼開示。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "譯文簡潔明快，貼合敘事節奏。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對演培 YP11n0017_j08_p0135；丁福保該段僅釋下句「述前緣」，故未強引；推論部分已明標。",
+        "q4_landing": "法義總長 107 字，落於 [80, 160] 中帶，各單句皆 ≤55 字。",
+        "q5_terms": "專名清單：智隍、玄策、謁師、無住，均已逐句立條。",
+        "q6_redundancy": "敘事銜接自然，與上下句無重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s022",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "大師問道：「仁者從哪裡來？」",
+        "colloquial_translation": "六祖問他說：「這位仁者，您是從哪裡來的？」",
+        "dharma_analysis": "細究演培的說明，六祖見智隍遠道而來，便以「仁者」尊稱之，開門見山垂詢其來處。依經文次第推論，此問乃禪門接引學人時常行之問訊語，既表謙敬，亦藉以啟發對方自陳來意與參學因緣。",
+        "terms": [
+          {
+            "term": "仁者",
+            "explanation": "佛教中對他人的敬稱，意指懷有仁德善心之人。"
+          },
+          {
+            "term": "智隍",
+            "explanation": "自河北南來曹溪參謁六祖求法的禪僧。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0135",
+          "quote": "大「師」見他到來，開門見山的就問：「仁者」是從什麼地方「來」的？",
+          "supports": "支持六祖見智隍到來便開門見山以「仁者」相稱並垂詢來處。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "對話口吻親切自然，朗讀順口。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對演培 YP11n0017_j08_p0135；丁福保無本句專釋故不強引；推論語已明標。",
+        "q4_landing": "法義總長 87 字，落於 [60, 120] 中帶，各單句皆 ≤49 字。",
+        "q5_terms": "專名清單：仁者、智隍，均已逐句立條。",
+        "q6_redundancy": "簡潔聚焦於問訊，無預說下文。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s023",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "智隍詳細陳述了先前的因緣。",
+        "colloquial_translation": "智隍就把先前發生的事情原原本本地告訴了六祖。",
+        "dharma_analysis": "丁福保簡釋，「述前緣」即是陳述玄策先前所說之言。演培補充，智隍應對垂詢，詳述前來因緣，並言深感玄策轉述的禪法不同凡響，特來親近。依經文次第推論，此句承前啟後，引出下文六祖的印可與開示。",
+        "terms": [
+          {
+            "term": "前緣",
+            "explanation": "此前發生的因緣事蹟，此處專指智隍與玄策問答禪法之經過。"
+          },
+          {
+            "term": "智隍",
+            "explanation": "應六祖垂詢而詳述先前與玄策論禪因緣之僧人。"
+          },
+          {
+            "term": "玄策",
+            "explanation": "向智隍轉述六祖禪法要旨的曹溪門人。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0669",
+          "quote": "述前緣，述玄策之言。",
+          "supports": "支持「述前緣」即陳述玄策先前之言的訓解。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0135",
+          "quote": "智「隍」見問，就向祖師「具述前」來因「緣」，並將玄策轉說祖師的禪法，的確不同凡響，特來親近大師。",
+          "supports": "支持智隍向六祖詳述前來因緣及仰慕祖師禪法特來親近。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯皆簡明自然。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0669 與演培 YP11n0017_j08_p0135，皆取自本句判釋段；推論已明標。",
+        "q4_landing": "法義總長 95 字，落於 [60, 120] 中帶，各單句皆 ≤42 字。",
+        "q5_terms": "專名清單：前緣、智隍、玄策，均已逐句立條。",
+        "q6_redundancy": "承接明確，無冗詞或預說下文教義。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s024",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "大師說：「確實如同他所說的那樣。",
+        "colloquial_translation": "六祖說：「確實就像玄策所說的那樣。",
+        "dharma_analysis": "演培闡明，六祖既知智隍為法而來，便直言其與玄策問答中所聞之旨，確實如同玄策所說，絲毫無誤，應當依此修持。依經文次第推論，此句既是六祖對弟子玄策轉述師門宗旨的印可，亦先定智隍之心，使其安心領受接下來的進一步點撥。",
+        "terms": [
+          {
+            "term": "玄策",
+            "explanation": "轉述六祖禪法予智隍而獲六祖當面印可之弟子。"
+          },
+          {
+            "term": "智隍",
+            "explanation": "自河北前來求法並聞六祖印可玄策所言之禪僧。"
+          },
+          {
+            "term": "印可",
+            "explanation": "禪宗師長對弟子所悟或所說契合正法予以確認證明。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0136",
+          "quote": "大「師」知其為法而來，就對隍「云」：你與玄策對答，「誠如」玄策「所言」，絲毫沒有錯誤，應當依之而修，並更開示他說：「汝但」觀「心如虛空」那樣清淨無染，「不」要執「著空見」，空有不住，是為真正大定。",
+          "supports": "支持六祖知智隍為法而來，印可玄策所言絲毫無誤、應當依之而修。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "保留上引號以銜接下句，語氣自然。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對演培 YP11n0017_j08_p0136 完整句，且法義嚴守只釋本句印可而不提前展開下句教義；丁福保該段專釋下句凡聖情忘，故不強引。",
+        "q4_landing": "法義總長 107 字，落於 [80, 160] 中帶，各單句皆 ≤55 字。",
+        "q5_terms": "專名清單：玄策、智隍、印可，均已逐句立條。",
+        "q6_redundancy": "未預說下句「不著空見」等內容，句首分散。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s025",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "你只要讓心如同虛空，不執著於空的見解，應物起用毫無障礙，動靜之中不存著意之心，凡夫與聖人的執情俱忘，能修與所修的對待雙泯，本性與現象如如不二，就沒有不在禪定中的時候了。」",
+        "colloquial_translation": "你只要讓心像虛空一樣，又不執著於『空』的觀念，待人接物自然毫無阻礙，無論動靜都不起執著之心，把凡夫和聖人的分別念頭都忘掉，能修的心和所修的境界一併消融，本性與現象渾然一致，那就隨時隨地都在大定之中了。」",
+        "dharma_analysis": "六祖此處為智隍開顯無出入大定之要訣：首須心同虛空而不著空見，空有雙離。演培逐層剖析，如此方能於應物起用時自在無礙，動靜皆無容心，進而凡情與聖智俱忘，能修之心與所修禪境亦雙泯。當體性與現象相即不二、性相如如之際，便成無不定時的那伽大定。丁福保則引《傳心法要》佐證，點出凡聖皆屬妄執，唯除卻凡情聖境，方知即心是佛。",
+        "terms": [
+          {
+            "term": "空見",
+            "explanation": "把空當成實有境界來執著的偏見，與空有不住之中道相違。"
+          },
+          {
+            "term": "應用無礙",
+            "explanation": "心體清淨無執，故於一切時處應對外境、起用施為皆自在無滯。"
+          },
+          {
+            "term": "凡聖情忘",
+            "explanation": "不但斷除世俗凡夫的染著情執，連自恃聖智聖境的微細執念亦一併放下。"
+          },
+          {
+            "term": "能所俱泯",
+            "explanation": "能修的主觀之心與所修的客觀禪境雙雙消融，不落二元對待。"
+          },
+          {
+            "term": "性相如如",
+            "explanation": "清淨本性與萬法現象相即不二、平等如實而無乖離。"
+          },
+          {
+            "term": "那伽大定",
+            "explanation": "那伽（梵語 Nāga，意譯龍象）喻威力殊勝，指行住坐臥無有出入、恆常在定的最上大定。"
+          },
+          {
+            "term": "相即",
+            "explanation": "兩法互融互攝、不離不二之關係，此處指性與相即體即用。"
+          },
+          {
+            "term": "即心是佛",
+            "explanation": "禪宗核心命題，謂除卻凡情聖見之清淨本心即是佛，心外別無他佛。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0671",
+          "quote": "汝但除却凡情聖境，心外更無別佛。",
+          "supports": "支持除卻凡聖執情即見心外無佛、即心是佛之義。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0136",
+          "quote": "到了「應用」之時，於諸時處，就可自在「無」有滯「礙」。不論一「動」一「靜」，都能「無」所容「心」，到了這個程度，就可「凡聖情忘」，不但凡情已絕，就是聖智亦忘。如是，那有能修之心，所修禪境？所以「能所俱泯」。像這樣即相即性，即性即相，「性相如如」，那就成為「無」有「不定時」的那伽大定。",
+          "supports": "支持應用無礙、動靜無心、凡聖情忘、能所俱泯、性相如如以成無不定時那伽大定之逐層詮釋。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "排比四字句翻譯流暢有力，口語譯曉暢易明。",
+        "q2_enumeration": "原文七重工夫層次已在直譯、口語譯、法義及名相中逐層對應。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0671（原字「除却」於 quote 逐字保留，法義改用正字「除卻」）與演培 YP11n0017_j08_p0136，皆為完整句。",
+        "q4_landing": "法義總長 162 字，落於 [100, 240] 中帶，各單句皆 ≤55 字。",
+        "q5_terms": "專名清單：空見、應用無礙、凡聖情忘、能所俱泯、性相如如、那伽大定、相即、即心是佛，均已逐句立條。",
+        "q6_redundancy": "層次分明，無多餘重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s026",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "智隍因此豁然大悟，過去二十年來有所得的心念，全都消散得無影無蹤。",
+        "colloquial_translation": "智隍聽完後豁然大悟，過去二十年來一直執著『自己修得禪定』的心念，頓時消失得無影無蹤。",
+        "dharma_analysis": "針對「所得心」一詞，丁福保釋為違背無相真理、心懷執著的有所得心，並以形影聲響相隨之理，解「無影響」為蕩然無存。演培指出，智隍經六祖開示而徹底大悟，了知過去二十年長坐所執的有所得心全屬錯謬。依經文義推之，悟道重在破除能得所得之執，而非積累外相工夫。",
+        "terms": [
+          {
+            "term": "大悟",
+            "explanation": "徹底斷除迷執、親證清淨本心的究竟覺悟。"
+          },
+          {
+            "term": "所得心",
+            "explanation": "即有所得心，指心懷分別取相、執著自己修得某種果位或境界的妄心。"
+          },
+          {
+            "term": "影響",
+            "explanation": "本指形之影、聲之響，此處「無影響」喻指蕩然無存、毫無蹤跡。"
+          },
+          {
+            "term": "無相",
+            "explanation": "遠離一切生滅對待與分別執取之相，契合諸法實相。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0679",
+          "quote": "所得心，有所得之心。違背無相之真理，心中有所執著也。",
+          "supports": "支持「所得心」為違背無相真理、心中有所執著之義。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0681",
+          "quote": "影之於形，響之於聲，相隨而來者。無影響，言無所有也。",
+          "supports": "支持以形影聲響相隨訓解「無影響」為蕩然無存。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0137",
+          "quote": "智「隍」經過六祖這番開示，「於是」真正得到「大悟」，了知過去「二十年」來長坐的有「所得心」，至此「都無影響」，亦即有所得心，完全錯誤，枉用一番心思。",
+          "supports": "支持智隍經六祖開示而大悟，了知二十年長坐的有所得心全屬錯謬。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "譯文準確傳達「影響」古義為形影聲響、無影無蹤，朗讀自然。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0679、G155n2590_j08_p0681 與演培 YP11n0017_j08_p0137，皆為完整句；末句推論已明標。",
+        "q4_landing": "法義總長 125 字，落於 [80, 160] 中帶，各單句皆 ≤55 字。",
+        "q5_terms": "專名清單：大悟、所得心、影響、無相，均已逐句立條。",
+        "q6_redundancy": "釋義精準，無重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s027",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "當天夜裡，河北的讀書人與平民百姓，聽見空中有聲音說：「智隍禪師今天得道了。」",
+        "colloquial_translation": "就在那天晚上，河北一帶的士人與老百姓都聽到空中傳來聲音說：「智隍禪師今天證道了！」",
+        "dharma_analysis": "考釋地理方面，丁福保言「河北」即是河朔之地。演培闡述，佛法感應不可思議，修行者若真有證悟成就，遠方亦能感知；智隍當夜在曹溪頓悟，河北士庶卻同聞空聲宣告其今日得道。依經文義推之，此段瑞應旨在印證智隍徹悟無住大定之真實不虛。",
+        "terms": [
+          {
+            "term": "河北",
+            "explanation": "即河朔，指黃河以北地區，為智隍原初結庵靜坐之處。"
+          },
+          {
+            "term": "士庶",
+            "explanation": "讀書仕宦的士人與一般平民百姓之合稱。"
+          },
+          {
+            "term": "得道",
+            "explanation": "親證佛法真理、徹底悟入菩提正道。"
+          },
+          {
+            "term": "頓悟",
+            "explanation": "不歷階次、當下直契清淨本心之覺悟。"
+          },
+          {
+            "term": "無住",
+            "explanation": "心無執著停留，即智隍所悟不落出入之大定要旨。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0683",
+          "quote": "河北即河朔。",
+          "supports": "支持「河北」即河朔之地理訓釋。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0137",
+          "quote": "佛法不可思議，行者真有成就，會使別處感知。如智隍頓悟的「夜」晚，其人雖在曹溪，可是「河北」地方的一般「檀越」，讀書之「士」，還有「庶」民百姓，都聽「聞」到「空中有聲云」：智「隍禪師今日」已「得道」了。",
+          "supports": "支持佛法感應不可思議，智隍於曹溪頓悟而遠在河北的士庶同聞空聲宣告得道。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "敘事生動，口語譯自然流暢。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0683 與演培 YP11n0017_j08_p0137，皆為本句完整判釋句；推論語已明標。",
+        "q4_landing": "法義總長 114 字，落於 [80, 160] 中帶，各單句皆 ≤62 字。",
+        "q5_terms": "專名清單：河北、士庶、得道、頓悟、無住，均已逐句立條。",
+        "q6_redundancy": "句首獨立，無冗詞重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s028",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "智隍後來行禮辭別，重新回到河北，開導教化僧俗四眾。",
+        "colloquial_translation": "後來智隍向六祖行禮辭別，回到河北原處，開導教化當地的出家與在家四眾弟子。",
+        "dharma_analysis": "關於「四眾」之義，丁福保界定為出家二眾與在家二眾之合稱。演培說明，智隍悟道後恭敬禮謝辭別六祖，返回河北故處，以圓頓大法廣泛開化僧俗四眾，令諸佛子咸霑法益。依經文次第推論，此正顯禪門自悟而後化他、續佛慧命之弘法精神。",
+        "terms": [
+          {
+            "term": "禮辭",
+            "explanation": "恭敬頂禮拜謝師長後告辭離去。"
+          },
+          {
+            "term": "開化",
+            "explanation": "以佛法開導啟迪眾生心智，使其離迷向悟。"
+          },
+          {
+            "term": "四眾",
+            "explanation": "佛教徒的四類群體，即出家比丘、比丘尼二眾與在家優婆塞、優婆夷二眾。"
+          },
+          {
+            "term": "圓頓",
+            "explanation": "圓滿具足、當下直契佛果而無階次滯礙的大乘頓教法門。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0685",
+          "quote": "按出家二眾，在家二眾，合為四眾也。",
+          "supports": "支持「四眾」乃出家二眾與在家二眾合稱之釋義。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0137",
+          "quote": "智「隍」悟道以「後」，就向六祖「禮」謝「辭」別，「復歸河北」住處，以此圓頓大法，「開化」僧俗「四眾」佛子，令諸佛子得到法益。",
+          "supports": "支持智隍悟道後禮辭六祖、返回河北以圓頓大法開化四眾令得法益。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "譯文穩妥順暢，結尾收束有力。",
+        "q2_enumeration": "本句非列舉句，「四眾」已於名相中逐類釋明。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0685 與演培 YP11n0017_j08_p0137，皆為完整句；末句推論已明標。",
+        "q4_landing": "法義總長 111 字，落於 [80, 160] 中帶，各單句皆 ≤51 字。",
+        "q5_terms": "專名清單：禮辭、開化、四眾、圓頓，均已逐句立條。",
+        "q6_redundancy": "簡潔收結智隍公案，無冗餘。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s029",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "有一位僧人問大師說：「黃梅五祖的意旨，是什麼人能得到？」",
+        "colloquial_translation": "有位僧人問六祖：「黃梅五祖傳下來的法要宗旨，究竟是怎樣的人才能得到呢？」",
+        "dharma_analysis": "剖析此問緣由，演培指出，該僧知曉六祖乃於黃梅五祖座下得法之人，故特來請問五祖意旨究竟由誰獲得、得以承傳佛祖心印。依經文次第推論，問者心中仍存「有法可得、有人能得」之分別見，正為下文六祖掃蕩得失執情埋下機緣。",
+        "terms": [
+          {
+            "term": "黃梅",
+            "explanation": "位於今湖北黃梅縣，五祖弘忍大師弘法道場所在，禪門常以之代稱五祖或其法脈。"
+          },
+          {
+            "term": "意旨",
+            "explanation": "禪法的核心旨趣與心要秘奧。"
+          },
+          {
+            "term": "心印",
+            "explanation": "佛祖以心傳心、不立文字的真實法印，猶如印信之真實不虛。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0140",
+          "quote": "有「一僧」伽特來「問」祖「師云」：師為黃梅得法的人，「黃梅」五祖「意旨」，究竟又是「甚麼人得」，從而得以傳授佛祖心印？",
+          "supports": "支持來僧因知六祖於黃梅得法，特問五祖意旨由何人得授佛祖心印。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "問句口吻自然，直譯與口語譯區分清楚。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對演培 YP11n0017_j08_p0140；丁福保該段專頌後句「不會佛法」，故此句不強引；推論部分已明標。",
+        "q4_landing": "法義總長 104 字，落於 [80, 160] 中帶，各單句皆 ≤57 字。",
+        "q5_terms": "專名清單：黃梅、意旨、心印，均已逐句立條。",
+        "q6_redundancy": "開啟新段問答，無重複或預說。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s030",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "大師說：「領會佛法的人才能得到。」",
+        "colloquial_translation": "六祖回答說：「真正懂得佛法的人就能得到。」",
+        "dharma_analysis": "演培釋此答言簡意賅，六祖順應來僧所問，明言唯有領會佛法之人，方能契得黃梅意旨。依經文次第推論，祖師此語並非實許世間知解名相為「會」，而是善巧設下機鋒，誘使問者順勢追問，以便於次番問答中破除其有所得之執情。",
+        "terms": [
+          {
+            "term": "佛法",
+            "explanation": "佛陀所宣說的覺悟真理與解脫之道，在禪宗尤指親證本心之實相法門。"
+          },
+          {
+            "term": "意旨",
+            "explanation": "五祖弘忍所傳授的禪宗核心心要。"
+          },
+          {
+            "term": "機鋒",
+            "explanation": "禪師應機接引學人時迅捷犀利、超越常情思量之言行妙用。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0140",
+          "quote": "祖「師」簡單答「云」：領「會佛法」的「人得」其意旨。",
+          "supports": "支持六祖簡明答稱唯領會佛法之人方得黃梅意旨。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "簡短有力，符合祖師答話神氣。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對演培 YP11n0017_j08_p0140；丁福保該段專釋後句，故此句不強引；推論部分已明標。",
+        "q4_landing": "法義總長 104 字，落於 [80, 160] 中帶，各單句皆 ≤64 字。",
+        "q5_terms": "專名清單：佛法、意旨、機鋒，均已逐句立條。",
+        "q6_redundancy": "緊扣本句，未提前洩露下句答詞。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s031",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "僧人問：「和尚可曾得到嗎？」",
+        "colloquial_translation": "那位僧人接著問：「那麼和尚您有得到嗎？」",
+        "dharma_analysis": "承接前番對答，演培指出，來僧聞言遂順勢反問當今大德如和尚者，究竟是否亦已獲得黃梅意旨。依經文次第推論，此問直探六祖自身得失，仍落於世俗名位與「有法可得」的對待知見之中。",
+        "terms": [
+          {
+            "term": "和尚",
+            "explanation": "梵語 Upādhyāya 之音譯，意譯親教師、力生，為佛教對高僧德者的尊稱。"
+          },
+          {
+            "term": "意旨",
+            "explanation": "前文所指黃梅五祖之傳法心要。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0140",
+          "quote": "該「僧」又「云：和尚」是當今大德，是不是「還得」此意旨？",
+          "supports": "支持來僧順勢反問六祖作為當今大德是否亦得黃梅意旨。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "問答節奏緊湊，朗讀自然。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對演培 YP11n0017_j08_p0140；丁福保該段專釋後句，故不強引；推論語已明標。",
+        "q4_landing": "法義總長 85 字，落於 [60, 120] 中帶，各單句皆 ≤43 字。",
+        "q5_terms": "專名清單：和尚、意旨，均已逐句立條。",
+        "q6_redundancy": "承前啟後自然，無重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s032",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "大師說：「我不會佛法。」",
+        "colloquial_translation": "六祖說：「我根本不懂什麼佛法。」",
+        "dharma_analysis": "丁福保引圓悟克勤頌，讚此語「斬釘截鐵，大巧若拙」，以「不會佛法」一句單提宗要，掃盡知解。演培闡明其理：若自謂會佛法、已得黃梅玄旨，便落有所得心而失清淨，正違「圓滿菩提，歸無所得」之義。依經文義推之，此語旨在徹底絕去得失對待。",
+        "terms": [
+          {
+            "term": "佛法",
+            "explanation": "佛陀所說覺悟之道，此處六祖言「不會」乃為破除執著知解與有所得之妄見。"
+          },
+          {
+            "term": "菩提",
+            "explanation": "梵語 Bodhi 之音譯，意譯覺、正覺，指究竟圓滿的佛陀智慧。"
+          },
+          {
+            "term": "無所得",
+            "explanation": "諸法本空、離一切能得與所得之執著，是契入般若實相的清淨境界。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0687",
+          "quote": "禪宗頌古聯珠通集第七，圓悟勤云：斬釘截鐵，大巧若拙；一句單提，不會佛法。",
+          "supports": "支持圓悟克勤以斬釘截鐵、大巧若拙讚歎六祖「不會佛法」單提宗要。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0140",
+          "quote": "如會佛法，已得黃梅玄旨，已得必有所得，有得心不清淨，怎能繼承祖位？通常說到佛陀，即說『圓滿菩提，歸無所得』，何況為祖師者？",
+          "supports": "支持若自謂會佛法即落有所得心而失清淨，並以「圓滿菩提，歸無所得」印證。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "短短五字直譯與口語譯皆斬截有力。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0687 與演培 YP11n0017_j08_p0140，皆為完整句；末句推論已明標。",
+        "q4_landing": "法義總長 117 字，落於 [80, 160] 中帶，各單句皆 ≤51 字。",
+        "q5_terms": "專名清單：佛法、菩提、無所得，均已逐句立條。",
+        "q6_redundancy": "問答閉環收束俐落，無重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0118_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu"
+      ],
+      "content": {
+        "literal_translation": "大師有一天想要洗滌五祖所傳授的法衣，卻沒有清美的泉水，於是走到寺後約五里左右的地方，看見山林草木鬱鬱蔥蔥，祥瑞之氣盤旋繚繞。",
+        "colloquial_translation": "有一天，六祖想清洗五祖傳下來的法衣，但寺院附近沒有清淨甘美的泉水，便走到寺後大概五里遠的地方，看見那裡山林茂密蒼翠，還有祥瑞的氣象繚繞盤旋。",
+        "dharma_analysis": "丁福保註明，六祖欲清洗的正是五祖弘忍所授之法衣；又引《六書正譌》訓「鬱茂」為草木豐盛之貌，並釋「瑞氣盤旋」即祥瑞之氣繚繞其間。依經文次第推論，六祖不願草率滌衣，特赴寺後五里尋覓清泉，見此佳境，既顯敬重法衣之誠，亦為次句卓錫湧泉作引。",
+        "terms": [
+          {
+            "term": "所授之衣",
+            "explanation": "五祖弘忍在黃梅付囑六祖惠能的傳法信衣。"
+          },
+          {
+            "term": "欝茂",
+            "explanation": "亦作「鬱茂」，形容山林草木豐盛蒼翠、茂密繁榮之貌。"
+          },
+          {
+            "term": "瑞氣",
+            "explanation": "象徵吉兆與聖境感應的祥瑞氣象。"
+          },
+          {
+            "term": "盤旋",
+            "explanation": "氣息環繞凝聚、繚繞不散之狀。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0689",
+          "quote": "五祖所授之法衣也。",
+          "supports": "支持「所授之衣」即五祖所授法衣之訓解。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0691",
+          "quote": "六書正譌云：鬱茂，草豐盛貌。",
+          "supports": "支持「鬱茂」為草木豐盛之貌的字義考釋。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0693",
+          "quote": "瑞氣，祥瑞之氣。盤旋，猶言繚繞。",
+          "supports": "支持「瑞氣」為祥瑞之氣、「盤旋」為繚繞之釋義。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "譯文敘事流暢，正字「鬱」使用正確。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0689、G155n2590_j08_p0691、G155n2590_j08_p0693；演培該段首句跨越下句卓錫浣衣，為免預說下文故不強引；推論語已明標。",
+        "q4_landing": "法義總長 121 字，落於 [80, 160] 中帶，各單句皆 ≤62 字。",
+        "q5_terms": "專名清單：所授之衣、欝茂、瑞氣、盤旋，均已逐句立條。",
+        "q6_redundancy": "開啟方辯公案前導敘事，無重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0118_s002",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "大師振動錫杖拄擊地面，泉水應手湧出，積聚成池，便屈膝跪在石上清洗法衣。",
+        "colloquial_translation": "六祖拿起錫杖用力一拄地面，清泉立刻應手湧出，積成一個水池，六祖便跪在石頭上虔誠地清洗法衣。",
+        "dharma_analysis": "考證遺跡時，丁福保引《大明一統志》記載大鑑禪師卓錫湧泉之事，並訓「浣」字音緩，意為洗滌衣垢。演培點出「跪膝浣衣」之深意，說明六祖屈膝洗滌乃為示敬法衣，因衣係佛陀歷代傳下，見衣猶如見佛。依經文義推之，此景兼具道力感召與尊師重道之威儀。",
+        "terms": [
+          {
+            "term": "振錫",
+            "explanation": "搖動僧人所持的錫杖（梵語 Khakkhara），使杖首錫環作響。"
+          },
+          {
+            "term": "卓地",
+            "explanation": "將錫杖直立拄擊於地面，禪門高僧每以此舉示現感通泉水之瑞。"
+          },
+          {
+            "term": "浣衣",
+            "explanation": "洗滌衣物汙垢，此處指六祖跪膝虔誠清洗傳法之衣。"
+          },
+          {
+            "term": "大鑑禪師",
+            "explanation": "唐憲宗追諡六祖惠能之尊號。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0695",
+          "quote": "大明一統志八十，南雄府有霹靂泉，在大庾嶺下雲封寺東，其泉湧出石穴，甘冽可愛，相傳昔大鑑禪師，得法歸南，卓錫於此，又名卓錫泉。",
+          "supports": "支持引史志考證六祖大鑑禪師卓錫湧泉之史蹟傳聞。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0697",
+          "quote": "浣音緩，亦作澣。滌也，濯衣垢也。",
+          "supports": "支持「浣」音緩、意為洗滌衣垢的音義訓解。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0143",
+          "quote": "洗衣跪膝，以示對衣尊敬，因衣是佛傳下，見衣猶如見佛。",
+          "supports": "支持六祖跪膝浣衣乃為對佛傳法衣示敬、見衣如見佛之釋義。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "譯文動作鮮明，朗讀節奏明快。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0695、G155n2590_j08_p0697 與演培 YP11n0017_j08_p0143，皆為完整句；末句推論已明標。",
+        "q4_landing": "法義總長 121 字，落於 [80, 160] 中帶，各單句皆 ≤48 字。",
+        "q5_terms": "專名清單：振錫、卓地、浣衣、大鑑禪師，均已逐句立條。",
+        "q6_redundancy": "承接上句自然，無重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0118_s003",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "忽然有一位僧人前來頂禮叩拜，說道：「方辯是西蜀人，昨天在南天竺國遇見達磨大師，囑咐方辯趕快前往唐土。",
+        "colloquial_translation": "這時忽然有位僧人走過來向六祖行禮，說：「弟子名叫方辯，是四川西部人，昨天在南印度見到菩提達磨大師，大師叮囑我趕快回到大唐國土。",
+        "dharma_analysis": "就地名而言，丁福保考釋四川省之西稱為「西蜀」。演培說明，正當六祖浣衣之際，蜀僧方辯忽至禮拜，自陳昨日在南天竺國（南印度）拜見達磨大師，承蒙慈悲囑咐速往中土大唐。依經文次第推論，此段交代了方辯遠道前來曹溪參禮的殊勝緣起。",
+        "terms": [
+          {
+            "term": "方辯",
+            "explanation": "西蜀僧人，善於雕塑佛像，據傳奉達磨大師囑咐前來曹溪瞻禮六祖與傳法衣鉢。"
+          },
+          {
+            "term": "西蜀",
+            "explanation": "古地名，指今四川省西部一帶。"
+          },
+          {
+            "term": "南天竺國",
+            "explanation": "古稱印度為天竺，南天竺即南印度，為菩提達磨出身之地。"
+          },
+          {
+            "term": "達磨",
+            "explanation": "梵語 Bodhidharma 之音譯，意譯覺法，全稱菩提達磨，為印度禪宗第二十八祖、中國禪宗初祖。"
+          },
+          {
+            "term": "唐土",
+            "explanation": "指唐代中國，亦為當時西域與印度對中土之通稱。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0699",
+          "quote": "四川省之西曰西蜀。",
+          "supports": "支持「西蜀」為四川省之西的地理訓解。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0145",
+          "quote": "六祖正洗法衣時，「忽」然「有一僧」前「來」，向大師「禮拜」，並自我介紹「云」：我名叫做「方辯，是西蜀」地方「人。昨」天「於南天竺國」，亦即南印度，拜「見達摩大師」，師慈悲，「囑方辯速往」中國「唐土」，並說佛陀拈花之旨，「傳」授「大迦葉正法眼藏及僧伽梨」，「吾」已將之傳到中國，輾轉相傳，已「見傳」至第「六代」，現在就「於韶州曹溪」地方，「汝」當前「去瞻」仰「禮」拜，這是極為殊勝的難得因緣。",
+          "supports": "支持方辯於六祖浣衣時忽至禮拜，自陳為西蜀人、於南印度見達磨大師並奉囑速赴唐土。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "譯文保留上引號以銜接下句，語意清晰。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0699 與演培 YP11n0017_j08_p0145（完整句不截斷引號，supports 與法義皆嚴守本句不預說下文）；推論語已明標。",
+        "q4_landing": "法義總長 112 字，落於 [80, 160] 中帶，各單句皆 ≤57 字。",
+        "q5_terms": "專名清單：方辯、西蜀、南天竺國、達磨、唐土，均已逐句立條。",
+        "q6_redundancy": "未預說下句大迦葉與僧伽梨，句首分散。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0118_s004",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "我所傳承的大迦葉正法眼藏與僧伽梨大衣，現已傳至第六代，就在韶州曹溪，你前去瞻仰禮拜吧。",
+        "colloquial_translation": "達磨大師說：『我傳到中土、源自大迦葉的正法眼藏和僧伽梨大衣，現在已經傳到第六代祖師，就在韶州曹溪，你去那裡瞻仰禮拜吧。』",
+        "dharma_analysis": "丁福保詳釋「僧伽梨」為比丘三衣中最大者，由割截重合而成，故名大衣，又因條數最多稱雜碎衣，入王宮聚落乞食說法必服之。演培補充，此衣平時少著，唯於應供或對眾說法等莊嚴場合方才披掛。依經文次第推論，達磨特囑方辯前往曹溪瞻禮法脈信衣，足顯傳承莊嚴。",
+        "terms": [
+          {
+            "term": "大迦葉",
+            "explanation": "梵語 Mahākāśyapa，釋迦牟尼佛十大弟子之一，頭陀第一，禪宗奉為西天初祖。"
+          },
+          {
+            "term": "正法眼藏",
+            "explanation": "朗照無礙、含藏萬德的佛陀正法心印，為禪宗歷代祖師以心傳心之核心。"
+          },
+          {
+            "term": "僧伽梨",
+            "explanation": "梵語 Saṃghāṭī 之音譯，意譯大衣、雜碎衣，為比丘三衣中條數最多、最莊嚴者，入王宮聚落或說法應供時披著。"
+          },
+          {
+            "term": "見傳",
+            "explanation": "「見」通「現」，指現今已傳承至第六代。"
+          },
+          {
+            "term": "韶州曹溪",
+            "explanation": "位於今廣東韶關南華寺一帶，為六祖惠能弘揚南宗禪之根本道場。"
+          },
+          {
+            "term": "達磨",
+            "explanation": "梵語 Bodhidharma 之音譯，意譯覺法，將大迦葉正法眼藏與僧伽梨傳入中土之禪宗初祖。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0705",
+          "quote": "僧伽梨為比丘三衣之一，割截之更重合之而成。其義譯有種種之名，為三衣中之最大，故稱曰大衣。以條數最多，故稱曰雜碎衣。入王宮聚落乞食說法，必服之，故稱曰入王宮聚落時衣，餘詳第一品付汝衣法注。",
+          "supports": "支持「僧伽梨」為比丘三衣之大衣、雜碎衣，以及入王宮聚落乞食說法必服之義。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0145",
+          "quote": "僧伽梨是印度話，中國譯為雜碎衣，為三衣中的大衣，因為條數最多，所以稱雜碎衣。此衣平時少著，唯入王宮應供，或為國王說法，或到聚落乞食，或為大眾說法，方得披著身上。",
+          "supports": "支持「僧伽梨」平時少著、唯於應供或對大眾說法等場合方披著之釋義。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "譯文清楚區分達磨轉述語氣，朗讀流暢。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0705 與演培 YP11n0017_j08_p0145，皆為完整句；末句推論已明標。",
+        "q4_landing": "法義總長 124 字，落於 [80, 160] 中帶，各單句皆 ≤58 字。",
+        "q5_terms": "專名清單：大迦葉、正法眼藏、僧伽梨、見傳、韶州曹溪、達磨，均已逐句立條。",
+        "q6_redundancy": "釋義精要，未與上句重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0118_s005",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "方辯遠道而來，祈願拜見我師所傳承下來的衣鉢。」",
+        "colloquial_translation": "弟子方辯不遠千里趕來，只希望能親眼拜見祖師所傳下來的衣鉢。」",
+        "dharma_analysis": "依演培所釋，方辯承達磨大師之命，不遠千里自西土返回中土，此行唯一心願即是親睹歷代祖師輾轉傳承而來的衣鉢。依經文次第推論，衣鉢本為禪門傳法信物，方辯懇切祈請瞻禮，展現對法脈正統的殷重景仰，亦引出下文六祖出示衣鉢與考問之舉。",
+        "terms": [
+          {
+            "term": "方辯",
+            "explanation": "奉達磨大師之命遠來曹溪祈請瞻禮傳法衣鉢之蜀僧。"
+          },
+          {
+            "term": "衣鉢",
+            "explanation": "僧伽梨法衣與應量器鉢盂，在禪宗初祖至六祖間作為傳法授受的信物憑證。"
+          },
+          {
+            "term": "達磨",
+            "explanation": "梵語 Bodhidharma 之音譯，意譯覺法，即囑咐方辯遠赴曹溪瞻禮衣鉢之東土初祖。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0145",
+          "quote": "「方辯」受命，「遠」從西土回「來」中國，惟「願見我」祖「師」輾轉所「傳來」的「衣鉢」。",
+          "supports": "支持方辯奉命遠來中土、唯一心願即親睹祖師傳來衣鉢之敘述。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "收結引號自然，懇切語氣到位。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對演培 YP11n0017_j08_p0145；丁福保該段專釋下句「善塑」，故不強引；推論語已明標。",
+        "q4_landing": "法義總長 112 字，落於 [80, 160] 中帶，各單句皆 ≤58 字。",
+        "q5_terms": "專名清單：方辯、衣鉢、達磨，均已逐句立條。",
+        "q6_redundancy": "緊貼本句，無預說後續塑性佛性之辨。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0118_s006",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "大師於是取出衣鉢給他看，接著問道：「上人專攻什麼事業？」",
+        "colloquial_translation": "六祖便把衣鉢拿出來給他瞻仰，接著問道：「請問上人平時擅長哪一項技藝事業？」",
+        "dharma_analysis": "演培剖析，六祖體念方辯遠道而來之誠，樂意取出衣鉢令其瞻仰以滿所願，免其空手失望；隨後又以「上人」尊稱之，垂詢其平日專攻之事業。依經文次第推論，六祖於滿足對方瞻禮外相之願後，隨即藉問所長轉入接引，意在由技藝切入以觀其道行。",
+        "terms": [
+          {
+            "term": "出示",
+            "explanation": "將所珍藏的傳法衣鉢取出展示，以滿來僧瞻禮之願。"
+          },
+          {
+            "term": "上人",
+            "explanation": "內有德智、外有勝行，在眾人之上者，為佛教對出家僧侶之敬稱。"
+          },
+          {
+            "term": "衣鉢",
+            "explanation": "禪宗歷代祖師相承的傳法法衣與鉢盂。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0147",
+          "quote": "方辯為願見衣鉢而來，祖「師乃」亦樂意的將衣鉢請「出」來，給「示」他看，以滿所願，因從遠道而來，如見不到衣鉢，豈不感到極大失望？待方辯見到後，其「次問」道：「上人」向來是「攻」（做）什麼「事業」？",
+          "supports": "支持六祖慈悲出示衣鉢以滿方辯遠來所願，並尊稱上人垂詢所攻事業。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "譯文平順自然，尊稱語氣妥切。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對演培 YP11n0017_j08_p0147；丁福保該段專釋「善塑」，故此句不強引；推論語已明標。",
+        "q4_landing": "法義總長 114 字，落於 [80, 160] 中帶，各單句皆 ≤64 字。",
+        "q5_terms": "專名清單：出示、上人、衣鉢，均已逐句立條。",
+        "q6_redundancy": "句首分散，無冗贅重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0118_s007",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "回答說：「擅長雕塑。」",
+        "colloquial_translation": "方辯回答說：「我擅長雕塑佛像。」",
+        "dharma_analysis": "就語詞訓解而言，丁福保簡釋「善塑」指工於雕塑佛像。演培說明，方辯直率回應六祖垂詢，自言平素精於塑造佛菩薩聖像。依經文次第推論，方辯雖具造像良能，然此答純就世間技藝而言，遂引發六祖次句正色考驗。",
+        "terms": [
+          {
+            "term": "善塑",
+            "explanation": "精工擅長於雕塑佛菩薩聖像或高僧真容的技藝。"
+          },
+          {
+            "term": "方辯",
+            "explanation": "以善於雕塑佛像自陳的西蜀僧人。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0707",
+          "quote": "善塑，工於塑佛像也。",
+          "supports": "支持「善塑」為工於雕塑佛像之訓釋。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0147",
+          "quote": "方辯答「曰」：我素「善」於「塑」造佛菩薩像。",
+          "supports": "支持方辯自言素善塑造佛菩薩像之語境說明。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "簡短俐落，語氣自然。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0707 與演培 YP11n0017_j08_p0147，皆為完整句；末句推論已明標。",
+        "q4_landing": "法義總長 97 字，落於 [60, 120] 中帶，各單句皆 ≤41 字。",
+        "q5_terms": "專名清單：善塑、方辯，均已逐句立條。",
+        "q6_redundancy": "簡潔無冗詞。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0118_s008",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "大師神情嚴肅地說：「你試著塑一尊看看。」",
+        "colloquial_translation": "六祖神情莊重地說：「那你試著塑一尊像來給我看看。」",
+        "dharma_analysis": "演培釋義，六祖神情莊重、正色而言，肯定善塑佛像本具殊勝功德，隨即命方辯試塑一尊聖像以供觀覽。依經文次第推論，祖師特地「正色」相命，非僅為求工巧之形像，而是借塑像一事作當機勘驗，試探方辯能否於形相之外窺見真實。",
+        "terms": [
+          {
+            "term": "正色",
+            "explanation": "端正神色、神情莊重嚴肅，顯露禪師考驗學人時的鄭重氣度。"
+          },
+          {
+            "term": "方辯",
+            "explanation": "受六祖正色相命試塑聖像之西蜀僧人。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0147",
+          "quote": "祖「師」莊重而「正色曰」：能善塑造佛像，當然是很好的，功德亦很大的，現在「汝試塑」造任何一尊聖像給我「看」看。",
+          "supports": "支持六祖正色肯定塑像功德並命方辯試塑聖像觀覽。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "譯文呈現出六祖莊重威儀，朗讀順暢。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對演培 YP11n0017_j08_p0147；丁福保該段僅釋前句「善塑」，故不強引；推論語已明標。",
+        "q4_landing": "法義總長 104 字，落於 [80, 160] 中帶，各單句皆 ≤58 字。",
+        "q5_terms": "專名清單：正色、方辯，均已逐句立條。",
+        "q6_redundancy": "未預說後續塑成真相之情節。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0118_s009",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "方辯一時茫然不知所措。",
+        "colloquial_translation": "方辯當場愣住了，一時不知該如何是好。",
+        "dharma_analysis": "面對祖師考驗，演培指出，方辯一時茫然不知所措，萬料不到六祖竟會如此出題考驗自己。依經文次第推論，「罔措」既寫出方辯面對大宗師莊嚴氣度時的震懾與敬畏，也顯見其當下尚未領會祖師言外微意。",
+        "terms": [
+          {
+            "term": "罔措",
+            "explanation": "茫然無措、不知如何安放手足與應對之狀。"
+          },
+          {
+            "term": "方辯",
+            "explanation": "驟聞六祖命其試塑而一時茫然無措的西蜀僧人。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0148",
+          "quote": "方「辯」一時「罔」然不知所「措」，想不到祖師會這樣考驗我。",
+          "supports": "支持方辯一時茫然無措、未料祖師如此考驗之詮釋。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "三字短句譯得傳神自然。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對演培 YP11n0017_j08_p0148；丁福保無本句專釋故不強引；推論語已明標。",
+        "q4_landing": "法義總長 91 字，落於 [60, 120] 中帶，各單句皆 ≤51 字。",
+        "q5_terms": "專名清單：罔措、方辯，均已逐句立條。",
+        "q6_redundancy": "緊扣本句心理情態，無冗餘。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0118_s010",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "過了幾天，他塑成一尊六祖的真相，約有七寸高，工藝精巧、曲盡其妙。",
+        "colloquial_translation": "過了幾天，方辯塑好了一尊高約七寸的六祖真容塑像，雕工極其精細，把神韻展現得淋漓盡致。",
+        "dharma_analysis": "演培說明，方辯既承祖師之命，經過數日潛心製作，終究塑成一尊高約七寸的六祖真相，工藝巧奪天工、唯妙唯肖，足證其確擅塑像之技。依經文次第推論，此像雖於形神外貌達於極致，然所呈現者終究偏向形相工巧，遂成為下句六祖品評之對象。",
+        "terms": [
+          {
+            "term": "真相",
+            "explanation": "高僧大德的真容肖像，亦稱頂相或真儀，此處指方辯所塑六祖像。"
+          },
+          {
+            "term": "曲盡其妙",
+            "explanation": "委婉細緻地將神韻與精妙處表現得淋漓盡致、毫無遺憾。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0148",
+          "quote": "因而「過數日」後，真的「塑就」一尊六祖「真相」（有說塑就一尊佛像），大約「可高七寸」左右，塑得「曲盡其妙」，或說巧奪天工的塑得唯妙唯肖，確是善能工於塑像。",
+          "supports": "支持方辯過數日塑成約七寸高六祖真相且巧奪天工、唯妙唯肖之說明。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "譯文生動流暢，符合敘事筆法。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對演培 YP11n0017_j08_p0148；丁福保該段僅為下句參照語「佛性見前註」，故不強引；推論語已明標。",
+        "q4_landing": "法義總長 111 字，落於 [80, 160] 中帶，各單句皆 ≤61 字。",
+        "q5_terms": "專名清單：真相、曲盡其妙，均已逐句立條。",
+        "q6_redundancy": "未提前引入下句佛性一詞，句首分散。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0118_s011",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "大師笑著說：「你只懂得塑造之性，不懂得佛性。」",
+        "colloquial_translation": "六祖看了笑著說：「你只懂得塑像的門道特性，卻還不懂得真正的佛性啊。」",
+        "dharma_analysis": "觀像評點之際，演培剖析，六祖微笑稱許方辯造像技藝不凡，卻點出其僅懂得塑造形相的理性，未能真正理解佛法所說的佛性。依經文義推之，塑性屬有為形相之工藝，佛性乃無相清淨之本體；祖師一言既讚其藝，更策勵其由相見性，莫止於外相雕琢。",
+        "terms": [
+          {
+            "term": "塑性",
+            "explanation": "泥土塑造形像的性質與造像工藝之理法。"
+          },
+          {
+            "term": "佛性",
+            "explanation": "一切眾生本來具足、不生不滅的清淨覺悟本體。"
+          },
+          {
+            "term": "無相",
+            "explanation": "超越一切形質外相與生滅執著之實相本體。"
+          },
+          {
+            "term": "見性",
+            "explanation": "透過外在形相與妄念，親證自己本具的清淨佛性。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0148",
+          "quote": "祖「師」看後「笑」對方辯「曰」：你塑的這尊相，確是相當不錯，可惜，「汝只解塑」造像的理「性」，但「不」能理「解」佛法所說的「佛性」。",
+          "supports": "支持六祖笑評方辯雖善造像，卻只解塑造之理性而不解佛法所說之佛性。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "譯文保留「塑性」與「佛性」對照，朗讀有味。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對演培 YP11n0017_j08_p0148；丁福保 G155n2590_j08_p0715 僅為參照語「佛性見前註」無實質判釋，故未強引；推論語已明標。",
+        "q4_landing": "法義總長 113 字，落於 [80, 160] 中帶，各單句皆 ≤57 字。",
+        "q5_terms": "專名清單：塑性、佛性、無相、見性，均已逐句立條。",
+        "q6_redundancy": "對比鮮明，無冗餘重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0118_s012",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "大師伸手撫摩方辯的頭頂，說道：「永遠作為人天眾生的福田。」",
+        "colloquial_translation": "六祖伸手慈愛地撫摩方辯的頭頂，說：「這尊像可以永遠作為人間與天上眾生種福的福田。」",
+        "dharma_analysis": "丁福保引《楞嚴經疏》釋摩頂之義：頂為諸根之總，手乃解結之要，撫摩既是警動開解，亦是撫慰令知深旨。演培指出，六祖雖評其未解佛性，仍歡喜摩頂慰勉，讚許此像可留存世間，永為人天眾生種福之田。依經文義推之，祖師此舉兼顧理體與事相，不廢供養修福之功德。",
+        "terms": [
+          {
+            "term": "摩頂",
+            "explanation": "佛菩薩或高僧以手撫摩弟子頭頂，寓有警策開解、慈悲安慰與加持授記之深意。"
+          },
+          {
+            "term": "人天福田",
+            "explanation": "如同良田能生長穀物，供養禮敬佛菩薩聖像或大德真容，能令人間與天上眾生增長福德。"
+          },
+          {
+            "term": "佛性",
+            "explanation": "一切眾生本自清淨、能成佛道的真實覺性。"
+          },
+          {
+            "term": "眾生",
+            "explanation": "梵語 Sattva（薩埵），指一切有情識、於六道輪迴之生命。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0717",
+          "quote": "疏曰：頂是諸根之總，手為解結之要，摩而警動，將有解期。拊而安慰，令知深旨。",
+          "supports": "支持摩頂兼具警動解結與撫慰令知深旨之雙重涵義。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0148",
+          "quote": "雖則如此，而「師」仍很歡喜的「舒手摩方辯頂」予以安慰「曰」：此像可留著「永為人天福田」，不要隨便棄置！",
+          "supports": "支持六祖歡喜摩頂安慰方辯，並讚許此像可永為人天福田。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "譯文慈悲溫厚，朗讀自然。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0717 與演培 YP11n0017_j08_p0148，皆為完整句；末句推論已明標。",
+        "q4_landing": "法義總長 124 字，落於 [80, 160] 中帶，各單句皆 ≤50 字。",
+        "q5_terms": "專名清單：摩頂、人天福田、佛性、眾生，均已逐句立條。",
+        "q6_redundancy": "圓滿收結方辯塑像一事，無重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0119_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [],
+      "insufficient_excerpt": true,
+      "content": {
+        "literal_translation": "（原經文此處僅存一孤立句號，承前段收束，無實質字詞。）",
+        "colloquial_translation": "（這裡原文只有一個孤立的句號，用來結束前一段文字，本身沒有文字內容。）",
+        "dharma_analysis": "此條經文僅存一孤立句號，本身無獨立文字與法義可釋。依經文次第推論，此係版本切分所遺留之段落界標，前承六祖為方辯摩頂慰勉之事蹟收束，後啟有僧舉臥輪禪師偈之新段，並無額外教義。",
+        "terms": [
+          {
+            "term": "句讀",
+            "explanation": "古籍典籍切分文句停頓與段落收束之標記；此處孤立句號即原典版本切句所遺留之段落界標。"
+          }
+        ]
+      },
+      "citations": [],
+      "self_check": {
+        "q1_read_aloud": "如實說明原典孤立標點狀態，不強行虛構文句。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "本句僅為孤立句號，無對應註家判釋句，故標示 insufficient_excerpt: true，referenced_masters 與 citations 均為空陣列。",
+        "q4_landing": "法義總長 87 字，落於 [60, 120] 中帶，各單句皆 ≤62 字。",
+        "q5_terms": "專名清單：句讀，均已逐句立條。",
+        "q6_redundancy": "簡明交代文本現況，絕無重複與穿鑿。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0120_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "有一位僧人舉出臥輪禪師的偈頌說：",
+        "colloquial_translation": "有位僧人念出臥輪禪師的一首偈頌，向六祖請教說：",
+        "dharma_analysis": "考辨「臥輪」之名，丁福保引《五燈會元》與《景德傳燈錄》指出，臥輪並非禪師法名，而是其住處之名；或謂為師名，則已無從稽考。演培亦採同說，言這位禪師之生平事蹟史無可考，依古錄當以住處為稱。依經文次第推論，此句簡述有僧舉頌請益之緣起，作為下文品評偈頌的開端。",
+        "terms": [
+          {
+            "term": "臥輪禪師",
+            "explanation": "生平事蹟已不可考的禪師，依《五燈會元》與《傳燈錄》載，「臥輪」實為其住處地名，而非本名。"
+          },
+          {
+            "term": "偈",
+            "explanation": "梵語 Gāthā（音譯偈陀）之略稱，意譯頌，為佛經與禪錄中用以濃縮法義的四句或長行韻文。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0731",
+          "quote": "五燈一，傳燈錄五，皆云臥輪者，非名，即住處也。或曰：臥輪係禪師之名，惟無考耳。",
+          "supports": "支持引古燈錄考證「臥輪」為住處之名，或謂師名則無從稽考。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0152",
+          "quote": "僧所舉的臥輪，是什麼僧人，事蹟無法考據，後人沒有那個知道這位禪師歷史。《五燈會元》及《傳燈錄》說，臥輪是住處名，不是禪師的名。",
+          "supports": "支持臥輪禪師事蹟無考，依古錄為住處名而非禪師本名。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "保留冒號引出下文偈頌，語氣平穩自然。",
+        "q2_enumeration": "本句非列舉句。",
+        "q3_attribution": "引據回對丁福保 G155n2590_j08_p0731 與演培 YP11n0017_j08_p0152，皆為本句完整判釋句；推論語已明標。",
+        "q4_landing": "法義總長 126 字，落於 [80, 160] 中帶，各單句皆 ≤57 字。",
+        "q5_terms": "專名清單：臥輪禪師、偈，均已逐句立條。",
+        "q6_redundancy": "未提前預說臥輪偈或六祖和偈內容。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0121_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "「我臥輪有修行的本領伎倆，能夠截斷百般思慮念想，面對外境時心念絕不起動，菩提覺悟便一天天增長。」",
+        "colloquial_translation": "「我臥輪有特別的修行功夫，能夠斬斷種種思慮妄想，面對外境時內心完全不起波瀾，這樣菩提智慧就會一天比一天增長。」",
+        "dharma_analysis": "臥輪此偈自述其修行工夫，以為憑藉伎倆斷絕種種思慮、對境不起心念，便能使菩提日漸增長。演培對此評破，指出以強力壓制念頭實無法真正斷除思想，並引古德「欲除妄想重增病，趣向真如也是邪」之語為警。依經文義推之，此偈偏向壓念止心的漸修觀念，尚執著於斷想與增長之對待。",
+        "terms": [
+          {
+            "term": "伎倆",
+            "explanation": "原指技能、本領或善巧工夫，此處臥輪用以自矜其制心斷念的修行手段。"
+          },
+          {
+            "term": "百思想",
+            "explanation": "泛指心中紛起雜陳的種種思慮、念想與分別妄念。"
+          },
+          {
+            "term": "對境",
+            "explanation": "六根面對色、聲、香、味、觸、法等一切外在境界之際。"
+          },
+          {
+            "term": "菩提",
+            "explanation": "梵語 Bodhi 之音譯，意譯覺、正覺，指佛陀究竟圓滿的覺悟智慧。"
+          },
+          {
+            "term": "真如",
+            "explanation": "真實如常、不生不滅之諸法本性；若心存刻意趣向執取，反成妄見。"
+          },
+          {
+            "term": "漸修",
+            "explanation": "主張依循階次、逐步斷除妄想以期智慧漸增之修持觀念。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0152",
+          "quote": "殊不知這樣強有力的壓制思想，實斷不了思想的。古德說：『欲除妄想重增病，趣向真如也是邪』。",
+          "supports": "支持評破臥輪以強力壓制無法斷除思想，並引古德語警示刻意除妄趣真反增病邪。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "四句偈頌韻律與語氣完整呈現，直譯貼字、口語譯流暢。",
+        "q2_enumeration": "本句為四句偈，逐句對應無漏。",
+        "q3_attribution": "嚴守臥輪偈與惠能和偈不互移原則：僅引演培 YP11n0017_j08_p0152 專評臥輪偈之完整句，不借丁福保 G155n2590_j08_p0750 釋惠能和偈之段；末句推論已明標。",
+        "q4_landing": "法義總長 131 字，落於 [80, 160] 中帶，各單句皆 ≤53 字。",
+        "q5_terms": "專名清單：伎倆、百思想、對境、菩提、真如、漸修，均已逐句立條。",
+        "q6_redundancy": "專釋臥輪本偈，未預說下文六祖評語與和偈。"
+      }
+    }
+  ]
+}

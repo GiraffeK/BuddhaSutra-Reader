@@ -1,0 +1,1414 @@
+{
+  "pack": "gemini-retranslation-v4",
+  "sutra_id": "T48n2008",
+  "batch_no": 36,
+  "prompt_version": "v4.1",
+  "entries": [
+    {
+      "sentence_id": "T48n2008_001_p0116_s020",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "玄覺這才具足威儀向六祖禮拜，片刻之後便告辭。",
+        "colloquial_translation": "玄覺這才依足出家人的威儀向六祖行禮參拜，沒過多久就向六祖告辭。",
+        "dharma_analysis": "獲祖印可後，玄覺始行大禮並旋即告辭。丁福保居士指出，生死事大不可盲拜師尊，此刻既獲印可方才禮拜，正顯先時並非傲慢。演培法師則言，玄覺已明生死大事，為感謝善知識教示，故虔誠具足威儀禮敬六祖，拜謝不久便告辭歸返本地。",
+        "terms": [
+          {
+            "term": "玄覺",
+            "explanation": "永嘉玄覺禪師（665–713），溫州永嘉人，原習天台止觀，讀《維摩經》有悟，經玄策引介往曹溪參見六祖惠能並獲印可。"
+          },
+          {
+            "term": "威儀",
+            "explanation": "出家人行、住、坐、臥等日常舉止所當遵循的端莊禮法與儀則。"
+          },
+          {
+            "term": "禮拜",
+            "explanation": "佛教向佛菩薩或尊長致敬的儀節，此處指玄覺獲六祖印可後依禮頂拜致敬。"
+          },
+          {
+            "term": "須臾",
+            "explanation": "極短的時間，意謂片刻、不久。"
+          },
+          {
+            "term": "印可",
+            "explanation": "禪宗師長審定學人所悟契合正法，予以印證認可。"
+          },
+          {
+            "term": "善知識",
+            "explanation": "能以正法開導指引學人、令其趣向覺悟的良師益友，此處指六祖惠能。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0613",
+          "quote": "生死事大，豈可盲拜師尊。今為印可，所以拜之，示以非慢。",
+          "supports": "支持生死事大不可盲拜，既獲印可方才禮拜正顯非慢之說。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0123",
+          "quote": "到這時，「玄覺」對生死大事已經明白，為感謝善知識的教示，「方」很虔誠的「具」諸「威儀禮拜」六祖。禮敬後，「須臾」又向祖師「告辭」，回自己本地去。",
+          "supports": "支持玄覺已明生死大事，故虔具威儀拜謝教示並於禮畢不久告辭歸返本地之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯語氣自然流暢，朗讀通順無詰屈。",
+        "q2_enumeration": "非列舉句，敘事兩動作（具威儀禮拜、須臾告辭）均完整呈現。",
+        "q3_attribution": "已核對 G155n2590_j08_p0613 與 YP11n0017_j08_p0123，引文均自句首起至句號止，主張皆有出處。",
+        "q4_landing": "法義解析共 107 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：玄覺、威儀、禮拜、須臾、印可、善知識，均已逐句立條。",
+        "q6_redundancy": "無流程詞與冗語，繁體正字合規。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0116_s021",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "六祖說：「回去得太快了吧？」",
+        "colloquial_translation": "六祖問他：「你這麼快就要回去嗎？」",
+        "dharma_analysis": "見客甫拜即辭，六祖遂出言相詢。演培法師釋此句為六祖見玄覺告辭欲去，便問其如此便歸返是否過於迅速。依經文義推之，此問既承前文須臾告辭之舉，亦藉來去遲速之相再探其悟境深淺。",
+        "terms": [
+          {
+            "term": "師",
+            "explanation": "指六祖惠能大師。"
+          },
+          {
+            "term": "返太速",
+            "explanation": "歸返過於迅速。此處為六祖見玄覺禮拜畢旋即告辭所發之問。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0123",
+          "quote": "祖「師」見他告辭要走，對他「曰」：你就這樣「返」回，豈不太迅「速」嗎？",
+          "supports": "支持六祖見玄覺告辭欲去，乃問其如此歸返是否過於迅速之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "問句語氣生動自然，直譯與口語譯皆易朗讀。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 YP11n0017_j08_p0123，自句首起至問號止；丁福保本句所附段專釋下句故不強引，推論語已標「依經文義推之」。",
+        "q4_landing": "法義解析共 84 字落於 [60, 120] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：師、返太速，均已逐句立條。",
+        "q6_redundancy": "簡潔凝練，與前句無重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0116_s022",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "玄覺說：「本來就不是動，哪裡有快慢呢？」",
+        "colloquial_translation": "玄覺回答：「真性本來就不曾動過，哪有什麼快不快可說呢？」",
+        "dharma_analysis": "面對去速之問，玄覺逕從本體作答。丁福保居士釋「本」為本來，點明有動方有遲速，既本來非動，自然無遲速可言。演培法師則指出，此指常住清淨自性本來不動，故無遲速之相可說。",
+        "terms": [
+          {
+            "term": "本自非動",
+            "explanation": "指清淨常住的自性本來不生不動，不隨外在去來遷流而有動靜遲速之相。"
+          },
+          {
+            "term": "自性",
+            "explanation": "眾生本具之清淨覺性與真如本體，不生不滅、本來不動。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0615",
+          "quote": "本，本來也。有動即有遲速。本自非動，豈有遲速之可言。",
+          "supports": "支持「本」為本來，有動方有遲速，本來非動則無遲速可言之說。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0123",
+          "quote": "玄覺「曰」：常住清淨自性，「本」來是不「動」的，那有遲「速」可說？",
+          "supports": "支持玄覺乃就常住清淨自性本來不動而言無遲速可說之義。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "反問語氣明快有力，口語自然。",
+        "q2_enumeration": "非列舉句，因果反詰完整傳達。",
+        "q3_attribution": "已核對 G155n2590_j08_p0615 與 YP11n0017_j08_p0123，引文均完整起訖，與法義一一對應。",
+        "q4_landing": "法義解析共 83 字落於 [60, 120] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：本自非動、自性，均已逐句立條。",
+        "q6_redundancy": "兩註分句陳述，無贅詞。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0116_s023",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "六祖說：「是誰知道非動？」",
+        "colloquial_translation": "六祖追問：「那究竟是誰知道它沒有動呢？」",
+        "dharma_analysis": "順著非動之語，六祖反身追詰能知者為誰。丁福保居士簡言此為「還詰之，逼入一層」，意在進一步勘驗其見地。演培法師則直解為祖師進問究竟是何人知曉非動，依經文義推之，正欲檢視其是否猶存能知所知之對立。",
+        "terms": [
+          {
+            "term": "誰知非動",
+            "explanation": "六祖順玄覺「本自非動」一語反詰能知「非動」之主體為何，用以進一步勘驗其是否落入能所對立。"
+          },
+          {
+            "term": "還詰",
+            "explanation": "反過來追問詰難。禪門師長常以還詰逼進一層，檢驗學人悟境是否徹底。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0617",
+          "quote": "還詰之，逼入一層。",
+          "supports": "支持六祖此問乃反詰追問、逼入一層以勘驗見地之說。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0123",
+          "quote": "祖「師」進而對他「曰」：什麼人「知」道是「非動」的？",
+          "supports": "支持六祖進問究為何人知曉非動之句解。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "簡短有力，問答機鋒節奏分明。",
+        "q2_enumeration": "非列舉句，無漏項。",
+        "q3_attribution": "已核對 G155n2590_j08_p0617 與 YP11n0017_j08_p0123，引文逐字完整，延伸推論已標「依經文義推之」。",
+        "q4_landing": "法義解析共 97 字落於 [60, 120] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：誰知非動、還詰，均已逐句立條。",
+        "q6_redundancy": "無重複片段，用字精煉。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0116_s024",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "玄覺說：「是仁者自己生起分別。」",
+        "colloquial_translation": "玄覺回答：「這是仁者您自己心裡生起分別了。」",
+        "dharma_analysis": "承接祖師反詰，玄覺反指此乃問者自起分別。丁福保居士引《唯識述記》與《慈恩寺傳》，說明妄分別乃有漏煩惱之本，唯本經無分別慧方能斷除。演培法師指出，動與不動皆因自心生起分別而立，若心不起分別，連靜亦不可說，何況有動。",
+        "terms": [
+          {
+            "term": "仁者",
+            "explanation": "佛教對他人之尊稱，義近「具仁德者」，此處為玄覺對六祖的敬稱。"
+          },
+          {
+            "term": "分別",
+            "explanation": "心識對境界起計度、區別之作用；落於執著者為妄分別，屬有漏煩惱之源。"
+          },
+          {
+            "term": "煩惱",
+            "explanation": "擾亂身心、障蔽清淨覺性的種種妄念與執著，菩薩視妄分別為煩惱。"
+          },
+          {
+            "term": "無分別慧",
+            "explanation": "離於能取所取妄執、直契諸法實相的清淨智慧，能斷除堅固之分別惑障。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0619",
+          "quote": "言六祖不可自生分別心。唯識述記七末，言分別者，有漏三界，心，心所，法。以妄分別為自體故。慈恩寺傳七，菩薩以分別為煩惱。而分別之惑，堅類金剛。惟此經所詮無分別慧，乃能斷除。",
+          "supports": "支持引《唯識述記》與《慈恩寺傳》說明妄分別為有漏煩惱之本，唯無分別慧方能斷除之說。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0123",
+          "quote": "玄覺答「曰」：這是「仁者自」心「生」起「分別」，才能有動不動，若心不起分別，靜尚不可說，還有什麼動？",
+          "supports": "支持動與不動皆因自心生起分別，若不起分別連靜亦不可說之義。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "語氣乾脆俐落，朗讀順口。",
+        "q2_enumeration": "非列舉句，無遺漏。",
+        "q3_attribution": "已核對 G155n2590_j08_p0619 與 YP11n0017_j08_p0123，引文均自句首起至句號或問號止。",
+        "q4_landing": "法義解析共 108 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：仁者、分別、煩惱、無分別慧，均已逐句立條。",
+        "q6_redundancy": "兩家所詮各有側重，不相重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0116_s025",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "六祖說：「你很懂得無生的意旨。」",
+        "colloquial_translation": "六祖讚歎道：「你真是深得無生的真意啊！」",
+        "dharma_analysis": "聽罷反指分別，六祖遂出言讚許玄覺深契無生之旨。演培法師點出，此乃六祖嘉許玄覺已甚深悟得無生之意，實屬難得。依經文義推之，六祖既肯認其破除動靜分別之見地，同時句中「意」字亦為下文進一步機鋒勘驗埋下伏筆。",
+        "terms": [
+          {
+            "term": "無生",
+            "explanation": "諸法實相本來不生不滅，離於生滅去來等二邊分別的真如法性。"
+          },
+          {
+            "term": "機鋒",
+            "explanation": "禪宗師徒之間應機觸發、犀利迅捷且不落言詮窠臼的問答勘驗。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0124",
+          "quote": "六祖大「師」更「曰：汝」已「甚」深悟「得無生之意」，極為難得！",
+          "supports": "支持六祖嘉許玄覺已甚深悟得無生之意、極為難得之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "讚許語氣貼合文脈，口語自然。",
+        "q2_enumeration": "非列舉句，無遺漏。",
+        "q3_attribution": "已核對 YP11n0017_j08_p0124，自句首起至歎號止；丁福保所附段專論下二句故未引，推論語已標「依經文義推之」。",
+        "q4_landing": "法義解析共 100 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：無生、機鋒，均已逐句立條。",
+        "q6_redundancy": "無冗詞，繁體正字合規。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0116_s026",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "玄覺說：「無生哪裡會有意呢？」",
+        "colloquial_translation": "玄覺反問：「既然是無生，哪裡還有什麼意念可言呢？」",
+        "dharma_analysis": "不落讚語窠臼，玄覺當即就「意」字反問。演培法師釋稱，無生之理超越言語思慮，本非意識分別所能觸及，故玄覺直問無生豈會有意。依經文義推之，此答顯其不著任何概念情見。",
+        "terms": [
+          {
+            "term": "無生",
+            "explanation": "諸法本來不生不滅之真如法性，超越一切言語與意識思慮。"
+          },
+          {
+            "term": "意",
+            "explanation": "意念、意識分別或思量計度。無生既絕言思，故不可執為有意。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0124",
+          "quote": "玄覺復「曰：無生」那裡「有意」。無生超過言思慮絕，怎會落於意識分別？",
+          "supports": "支持無生超越言語思慮、不落意識分別，故反問無生豈有意之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "反問俐落，朗讀順暢。",
+        "q2_enumeration": "非列舉句，無遺漏。",
+        "q3_attribution": "已核對 YP11n0017_j08_p0124，自句首起至問號止；丁福保所附段專釋下句故未引，末句已標「依經文義推之」。",
+        "q4_landing": "法義解析共 81 字落於 [60, 120] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：無生、意，均已逐句立條。",
+        "q6_redundancy": "無冗長重複，句首獨立。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0116_s027",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "六祖說：「沒有意，誰來分別？」",
+        "colloquial_translation": "六祖又問：「如果真的沒有意念，那是誰在作分別呢？」",
+        "dharma_analysis": "捉住無意二字，六祖再探分別之所由。丁福保居士析出分別有二：一為當斷之心、心所妄分別，一為《維摩經》「善能分別諸法相，於第一義而不動」之智，六祖藉此雙義勘驗玄覺高下。演培法師亦釋為祖師進問若真無意，究由誰來分別。",
+        "terms": [
+          {
+            "term": "無意",
+            "explanation": "不起意識計度與妄想執著，承前句玄覺「無生豈有意耶」而來。"
+          },
+          {
+            "term": "分別",
+            "explanation": "兼具二義：一為有漏心、心所之妄分別，乃修行所當斷；一為契合第一義而善能辨別諸法相之妙智。"
+          },
+          {
+            "term": "第一義",
+            "explanation": "超越言說思慮、究竟真實之勝義諦，即諸法真如實相。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0621",
+          "quote": "分別有二種：一為心，心所，之分別。此吾人所不可有者。一為維摩經善能分別諸法相，於第一義而不動。此吾人所不可無者。六祖謂果無意誰能分別。因此分別二字含有二種之意。聞玄覺如何答法，即可以證其學問之高下也。",
+          "supports": "支持分別有妄分別與善能分別諸法相二義，六祖藉此雙義勘驗玄覺高下之說。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0124",
+          "quote": "祖「師」又「曰」：如真「無意」又「誰當」來「分別」？",
+          "supports": "支持六祖進問若真無意究由誰來分別之句解。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "層層追問語勢清晰，朗讀流暢。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 G155n2590_j08_p0621 與 YP11n0017_j08_p0124，均為完整判釋句。",
+        "q4_landing": "法義解析共 106 字落於 [60, 120] 區間內，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：無意、分別、第一義，均已逐句立條。",
+        "q6_redundancy": "兩家闡釋互補，無重複字句。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0116_s028",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "玄覺說：「分別也不是意。」",
+        "colloquial_translation": "玄覺乾脆地回答：「能作分別的本身，也不是意念啊！」",
+        "dharma_analysis": "直截回應勘驗，玄覺點破分別本身亦非妄意。丁福保居士指出，此處分別即「善能分別諸法相，於第一義而不動」，既於第一義不動，故非意念分別。演培法師亦言，玄覺明快作答，縱是善能分別諸法相之妙用，同樣不落於意識計度。",
+        "terms": [
+          {
+            "term": "分別",
+            "explanation": "此處指菩薩「善能分別諸法相，於第一義而不動」的無礙智用，非凡夫妄情計度。"
+          },
+          {
+            "term": "非意",
+            "explanation": "不落於意識思量與私意執著，於第一義不動而起分別之用。"
+          },
+          {
+            "term": "第一義",
+            "explanation": "究竟真實之勝義諦，即諸法本來不動的真如實相。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0623",
+          "quote": "分別者，即善能分別諸法相，於第一義而不動也。第一義不動，即非意也。",
+          "supports": "支持此處分別即善能分別諸法相、於第一義不動，故非意念之說。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0124",
+          "quote": "玄覺直截了當答「曰」：就算一個『善能分別諸法相』者，「亦非」是「意」。",
+          "supports": "支持玄覺直截答以縱是善能分別諸法相者亦非意識計度之義。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "答語斬釘截鐵，口語自然。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 G155n2590_j08_p0623 與 YP11n0017_j08_p0124，均自句首起至句號止。",
+        "q4_landing": "法義解析共 103 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：分別、非意、第一義，均已逐句立條。",
+        "q6_redundancy": "與前句各守本位，無長段重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0116_s029",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "六祖說：「好極了！",
+        "colloquial_translation": "六祖讚歎說：「說得太好了！",
+        "dharma_analysis": "聞此圓融妙答，六祖由衷發出讚歎。演培法師指出，對答至此，祖師以「善哉」稱美其言，讚歎真是太好。依經文義推之，此聲讚許正是對玄覺歷經層層勘驗而毫無滯礙的印可。",
+        "terms": [
+          {
+            "term": "善哉",
+            "explanation": "佛教讚美之詞，意為好極了、妙極了，常用於師長印可或讚歎契理之言。"
+          },
+          {
+            "term": "印可",
+            "explanation": "禪宗師長審核學人見地契合正法後給予的肯認與印證。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0124",
+          "quote": "到此，祖「師」又「曰：善哉」！真太好了！",
+          "supports": "支持對答至此六祖以「善哉」稱美讚歎之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "感歎語氣飽滿自然，朗讀順暢。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 YP11n0017_j08_p0124，自句首起至歎號止；丁福保所附段專釋上句故未引，末句已標「依經文義推之」。",
+        "q4_landing": "法義解析共 78 字落於 [60, 120] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：善哉、印可，均已逐句立條。",
+        "q6_redundancy": "精簡恰當，不預說下文。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0116_s030",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "姑且留住一晚吧。」",
+        "colloquial_translation": "就在這裡稍微留宿一晚再走吧。」",
+        "dharma_analysis": "讚許之餘，六祖挽留玄覺暫住一夜。演培法師釋稱，此乃六祖勸其何妨在此稍留一宿，過一晚再啟程不遲。依經文義推之，既承前文告辭返鄉之議，亦見師資相契、留宿敘法之情。",
+        "terms": [
+          {
+            "term": "少留一宿",
+            "explanation": "稍微停留住宿一夜。六祖印可玄覺後挽留其於曹溪過夜，遂成「一宿覺」美談之緣起。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0124",
+          "quote": "何妨在此「少留一宿」？亦即過一晚再去不遲！",
+          "supports": "支持六祖勸其稍留一宿、過一晚再啟程不遲之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "挽留語氣溫和自然，貼合上下文。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 YP11n0017_j08_p0124，自句首起至歎號止；丁福保所附段未論及此句故未引，推論語已標「依經文義推之」。",
+        "q4_landing": "法義解析共 80 字落於 [60, 120] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：少留一宿，均已逐句立條。",
+        "q6_redundancy": "緊扣本句，無冗贅。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0116_s031",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "當時的人稱他為「一宿覺」。",
+        "colloquial_translation": "當時世人因此稱他為「一宿覺」。",
+        "dharma_analysis": "因緣留宿一夜，遂成禪門千古美號。丁福保居士引《宋高僧傳》，指出玄覺既決心中所疑，又蒙六祖挽留一宿，故世稱一宿覺。演培法師則補充，當時眾人即稱其為一宿覺，此名號一時廣為流傳。",
+        "terms": [
+          {
+            "term": "一宿覺",
+            "explanation": "時人對永嘉玄覺禪師之尊稱。因其參見六祖即獲印可、決斷所疑，僅於曹溪留宿一晚便辭去，故得此名。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0625",
+          "quote": "宋高僧傳，既決所疑，能留一宿，故曰一宿覺。",
+          "supports": "支持引《宋高僧傳》說明玄覺既決所疑、留宿一晚故稱一宿覺之由來。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0124",
+          "quote": "祖師留住一宿，「時」就有人稱他「一宿覺」，且一宿覺之稱，流行盛極一時。",
+          "supports": "支持當時人稱其為一宿覺且此名號一時廣為流傳之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "簡明平實，朗讀順暢。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 G155n2590_j08_p0625 與 YP11n0017_j08_p0124，均自句首起至句號止。",
+        "q4_landing": "法義解析共 86 字落於 [60, 120] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：一宿覺，均已逐句立條。",
+        "q6_redundancy": "史料與文義相輔，無贅詞。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0116_s032",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "後來著有《證道歌》，在世間廣泛流傳。",
+        "colloquial_translation": "玄覺後來寫了一篇《證道歌》，在世間廣為流傳。",
+        "dharma_analysis": "交代玄覺後事，本句標舉其傳世名作。丁福保居士引《傳燈錄》，記載永嘉大師著《證道歌》與《禪宗悟修圓旨》，後經魏靖編序為《永嘉集》並行於世。演培法師亦述其示寂諡號無相大師，所著《證道歌》等流傳甚廣，深為後世學者推重。",
+        "terms": [
+          {
+            "term": "證道歌",
+            "explanation": "永嘉玄覺禪師所著七言歌行體禪詩，暢演頓悟見性與禪宗悟修要旨，歷代廣為傳誦。"
+          },
+          {
+            "term": "永嘉大師",
+            "explanation": "即玄覺禪師，因出身溫州永嘉而得稱，唐代著名禪宗大德。"
+          },
+          {
+            "term": "無相大師",
+            "explanation": "唐代敕賜永嘉玄覺禪師之諡號，另時人亦尊稱為真覺禪師。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0627",
+          "quote": "傳燈錄，永嘉大師著證道歌一首，及禪宗悟修圓旨，慶州刺史魏靖緝而序之。成十篇。目為永嘉集，並行於世。",
+          "supports": "支持引《傳燈錄》記載永嘉大師著《證道歌》與《禪宗悟修圓旨》並輯為《永嘉集》並行於世之說。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0125",
+          "quote": "永嘉於先天二年（七一二）安坐示寂，塔於西山之陽。謚為無相大師，塔曰淨光，時人尊為真覺禪師，著有「證道歌」一卷，《禪宗悟修圓旨》自淺至深一書，兩者流傳於世，頗為學者所重！",
+          "supports": "支持永嘉示寂諡號無相大師，所著《證道歌》等流傳甚廣且為學者推重之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "敘事流暢自然，句讀合宜。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 G155n2590_j08_p0627 與 YP11n0017_j08_p0125，引文逐字完整；內文「諡」已用繁體正字。",
+        "q4_landing": "法義解析共 107 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：證道歌、永嘉大師、無相大師，均已逐句立條。",
+        "q6_redundancy": "無流程詞與冗語。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "修禪者智隍，起初參學五祖，自認為已經證得正受。",
+        "colloquial_translation": "有位名叫智隍的禪師，早年曾去參學五祖弘忍，自己認為已經修得正定境界。",
+        "dharma_analysis": "轉入智隍公案，先敘其早年參學與自許境界。丁福保居士引《五燈會元》，說明河北智隍初參五祖弘忍，雖曾請益咨決，實乃循漸行而修。演培法師釋「正受」為梵語禪那之譯，指不受諸受、妄想止息而與三昧相應，智隍遂自認已臻此境。",
+        "terms": [
+          {
+            "term": "智隍",
+            "explanation": "唐代禪僧，早年曾參五祖弘忍，後於河北結庵長坐二十年，經玄策激勵而往參六祖惠能大悟。"
+          },
+          {
+            "term": "五祖",
+            "explanation": "禪宗五祖弘忍大師（601–674），住持蘄州黃梅東山寺，為六祖惠能之師。"
+          },
+          {
+            "term": "正受",
+            "explanation": "禪定之異譯，義為「不受諸受」，即止息一切妄想緣慮、心境相應於正定。"
+          },
+          {
+            "term": "公案",
+            "explanation": "禪宗歷代祖師與學人問答悟道之機緣紀錄，作為後人參究法義之典範。"
+          },
+          {
+            "term": "禪那",
+            "explanation": "梵語 Dhyāna 之音譯，意譯靜慮、思惟修，演培法師於此以「正受」對釋之。"
+          },
+          {
+            "term": "三昧",
+            "explanation": "梵語 Samādhi 之音譯，意譯定、正定、等持，指心注一境、寂靜不散之狀態。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0633",
+          "quote": "會元三，河北智隍禪師，始參五祖，雖嘗咨決，而修乎漸行。",
+          "supports": "支持引《五燈會元》說明河北智隍初參五祖雖曾咨決而實修漸行之說。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0128",
+          "quote": "正受是華語，梵語叫禪那。不受諸受，名為正受。得到正受，一般妄想都息，一切緣慮皆無，與三昧相應。",
+          "supports": "支持「正受」對譯梵語禪那，指不受諸受、妄想止息而與三昧相應之釋義。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "敘事自然，人物背景清楚。",
+        "q2_enumeration": "非列舉句，三層敘事皆完整翻譯。",
+        "q3_attribution": "已核對 G155n2590_j08_p0633 與 YP11n0017_j08_p0128，均自句首起至句號止。",
+        "q4_landing": "法義解析共 106 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：智隍、五祖、正受、公案、禪那、三昧，均已逐句立條。",
+        "q6_redundancy": "三昧已補梵名與意譯，無贅詞。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s002",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "在茅庵中居住並長年靜坐，累積達二十年。",
+        "colloquial_translation": "他蓋了間小庵堂，長年待在裡面打坐，一坐就是二十年。",
+        "dharma_analysis": "承前自許正受，經文續寫智隍長坐苦修之歷程。丁福保居士引史傳補述，智隍住河北繼菴長坐逾二十載，從無怠惰之容。演培法師則評析，其結庵靜坐攝念不散，定力誠然深厚，然因偏重修定而乏智慧滋潤，終未能照見本心，殊為可惜。",
+        "terms": [
+          {
+            "term": "菴居",
+            "explanation": "結茅屋或小庵獨居修行。「菴」同「庵」，指奉佛修道的小舍。"
+          },
+          {
+            "term": "長坐",
+            "explanation": "長時期端坐修定、不倒單或罕離坐席的苦修方式。"
+          },
+          {
+            "term": "本心",
+            "explanation": "眾生本來清淨具足的真心覺性，須以定慧雙運方能照見。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0633",
+          "quote": "乃住河北繼菴。長坐積二十四載，不見惰容。",
+          "supports": "支持智隍住河北繼菴長坐逾二十載、不見怠惰之容的史傳補述。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0128",
+          "quote": "從五祖學習短時期後，到河北地方結庵，在「庵」堂內「長」時期的安然靜「坐」，前後「積二十年」之久，正心攝念決不馳散，如此刻苦用功，定力可說已相當深，惜因重在修定，沒有慧水滋潤，無法照見本心，道業未能成辦，就修道者說，相當的可惜。",
+          "supports": "支持智隍結庵靜坐定力深厚，然因偏重修定乏慧滋潤、未能照見本心而可惜之評析。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "語氣流暢自然，交代修持年資清楚。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 G155n2590_j08_p0633 與 YP11n0017_j08_p0128，均自句首起至句號止。",
+        "q4_landing": "法義解析共 104 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：菴居、長坐、本心，均已逐句立條。",
+        "q6_redundancy": "無重複片段，立場與人物精確。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s003",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "六祖的弟子玄策，遊方行腳到河朔一帶，聽聞智隍的名聲，前去庵堂拜訪並問道：「你在這裡做什麼？」",
+        "colloquial_translation": "六祖的弟子玄策四處遊方弘法，來到黃河北岸一帶，聽說了智隍的名聲，便特地到他的庵堂拜訪，問道：「你在這裡做什麼呢？」",
+        "dharma_analysis": "藉著同門行腳，引出勘驗智隍之因緣。丁福保居士箋注地名與語詞，明言黃河北岸稱為河朔，「什麼」猶言何事。演培法師指出，六祖弟子玄策遊方行化至河北朔方，耳聞智隍盛名而專程造訪庵堂，遂開口詢問其在此究竟從事何種修持。",
+        "terms": [
+          {
+            "term": "玄策",
+            "explanation": "六祖惠能之弟子，遊方行化至河北，曾引介永嘉玄覺參禮六祖，亦於此處激勵智隍往參曹溪。"
+          },
+          {
+            "term": "游方",
+            "explanation": "亦作「遊方」，指僧人行腳各地、參訪善知識或隨緣弘化。"
+          },
+          {
+            "term": "河朔",
+            "explanation": "古地名，泛指黃河北岸一帶，即今河北、山西南部及河南北部地區。"
+          },
+          {
+            "term": "造菴",
+            "explanation": "前往庵堂拜訪。「造」為詣、往訪之意，「菴」為奉佛修行之小舍。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0639",
+          "quote": "黃河之北岸曰河朔。",
+          "supports": "支持「河朔」即黃河北岸之地理箋注。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0641",
+          "quote": "什麼猶言何事也。",
+          "supports": "支持「什麼」猶言何事之語詞訓釋。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0129",
+          "quote": "時有六祖大「師弟子」，名叫「玄策，遊方」行化，到達「河」北「朔」方，聽「聞」智「隍」大「名」，特到他所住的「庵」堂「造」訪，並請「問」說：「汝在此」究竟「作什麼」？",
+          "supports": "支持玄策遊方行化至河北聞名造訪庵堂並詢問其所作何事之敘事解析。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "敘事與問句銜接自然，朗讀順口。",
+        "q2_enumeration": "非列舉句，人物、行跡、問語均完整譯出。",
+        "q3_attribution": "已核對 G155n2590_j08_p0639、G155n2590_j08_p0641 與 YP11n0017_j08_p0129，均自句首起至句號或問號止。",
+        "q4_landing": "法義解析共 104 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：玄策、游方、河朔、造菴，均已逐句立條。",
+        "q6_redundancy": "內文「遊方」採繁體正字，詞頭「游方」「造菴」依本句經文字。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s004",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "智隍說：「入定。」",
+        "colloquial_translation": "智隍回答：「我在入定。」",
+        "dharma_analysis": "針對玄策發問，智隍簡答「入定」二字。丁福保居士釋此為入於禪定，即定心一處、止息身口意三業。演培法師則說明，智隍意謂正在修習入定工夫，以期止息妄想，這也顯出其偏重靜坐息妄的立場。",
+        "terms": [
+          {
+            "term": "入定",
+            "explanation": "進入禪定狀態，即收攝身心於一處、止息外緣妄想。"
+          },
+          {
+            "term": "禪定",
+            "explanation": "定心於一處、止息身口意三業散亂的修持法門，亦即靜慮專一之境。"
+          },
+          {
+            "term": "三業",
+            "explanation": "身業、口業、意業之合稱，指眾生身體行為、語言表達與心意活動所造作之一切業行。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0643",
+          "quote": "入於禪定也。定心於一處，止息身口意之三業，謂之禪定。",
+          "supports": "支持入定即入於禪定，定心一處、止息身口意三業之說。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0129",
+          "quote": "智「隍」答以「入定」兩字，易言之，是做入定的工夫，以期止息妄想。",
+          "supports": "支持智隍答「入定」乃指做入定工夫以期止息妄想之義。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "簡明直截，符合智隍語境。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 G155n2590_j08_p0643 與 YP11n0017_j08_p0129，均自句首起至句號止。",
+        "q4_landing": "法義解析共 88 字落於 [60, 120] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：入定、禪定、三業，均已逐句立條。",
+        "q6_redundancy": "簡潔明確，無冗語。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s005",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "玄策說：「你說入定，是有心而入呢？",
+        "colloquial_translation": "玄策接著問：「你說你在入定，那你是有心進去入定的呢？",
+        "dharma_analysis": "緊扣入定一詞，玄策隨即設問勘驗。演培法師指出，玄策先肯認其修定難得，旋即追問此入定究竟是有心而入抑或無心而入，藉以檢驗智隍的定功是否如法。依經文義推之，此問正欲破其執定之心。",
+        "terms": [
+          {
+            "term": "入定",
+            "explanation": "進入禪定狀態。此處為玄策用以檢驗智隍修定是否如法的核心發問對象。"
+          },
+          {
+            "term": "有心入",
+            "explanation": "懷著有為之心念、意圖去進入禪定，為玄策雙關勘驗之一端。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0129",
+          "quote": "玄「策」聽後又說：「汝」在此既是做「入定」工夫，當然很是難得，但我要請問的，你所說的入定，「為」是「有心入耶」？為是「無心入耶」？以此考驗智隍入定是否如法。",
+          "supports": "支持玄策先肯認修定難得，再問有心入抑無心入以考驗是否如法之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "設問語氣自然流暢，朗讀順口。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 YP11n0017_j08_p0129，自句首起至句號止；丁福保所附段專釋有情含識故未引，末句已標「依經文義推之」。",
+        "q4_landing": "法義解析共 86 字落於 [60, 120] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：入定、有心入，均已逐句立條。",
+        "q6_redundancy": "無冗詞，句首不重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s006",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "還是無心而入呢？",
+        "colloquial_translation": "還是無心進去入定的呢？",
+        "dharma_analysis": "與前句成對，玄策再舉無心之問逼問對方。演培法師將「有心入耶」與「無心入耶」合觀，說明玄策藉此雙問考驗智隍入定是否合乎佛法正理。依經文義推之，此處已將問題推向有無二邊的抉擇。",
+        "terms": [
+          {
+            "term": "無心入",
+            "explanation": "全無心識覺知而進入禪定，為玄策雙關勘驗之另一端。"
+          },
+          {
+            "term": "二邊",
+            "explanation": "對立的兩端見解，如常與斷、有與無等；此處指有心入定與無心入定兩端。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0129",
+          "quote": "玄「策」聽後又說：「汝」在此既是做「入定」工夫，當然很是難得，但我要請問的，你所說的入定，「為」是「有心入耶」？為是「無心入耶」？以此考驗智隍入定是否如法。",
+          "supports": "支持玄策以有心入、無心入雙問考驗智隍入定是否如法之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "承接上句成對問句，朗讀自然。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 YP11n0017_j08_p0129，自句首起至句號止；丁福保所附段專釋有情含識故未引，推論語已標「依經文義推之」。",
+        "q4_landing": "法義解析共 85 字落於 [60, 120] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：無心入、二邊，均已逐句立條。",
+        "q6_redundancy": "核心術語「二邊」已立條，與前句無 ≥9 字重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s007",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "若是無心而入定，那麼一切無情的草木瓦石，也都應當得定；",
+        "colloquial_translation": "如果是無心就能入定，那世上所有沒有心識的草木瓦石，不也都應該得定了嗎？",
+        "dharma_analysis": "先破無心入定，玄策以歸謬法顯其過失。演培法師釋稱，倘若無心便可入定，則世間一切無心識的草木瓦石、荊棘沙粒皆應得定，行者豈非等同死物。依經文義推之，此句意在破除枯木死灰般的頑空定見，點明禪定絕非泯滅靈知。",
+        "terms": [
+          {
+            "term": "無心入",
+            "explanation": "主張毫無心識覺知即可入定之偏見，若依此說則無情草木瓦石亦當得定。"
+          },
+          {
+            "term": "無情",
+            "explanation": "不具備情識與知覺的器世間物質，如草木、瓦石等，與「有情」相對。"
+          },
+          {
+            "term": "禪定",
+            "explanation": "止觀相應、明覺不散之定境，非如草木瓦石般無知無覺的死定。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0129",
+          "quote": "「若」說是「無心」而「入」定「者」，外在「一切無情」，諸如無心的「草木瓦石」，荊棘沙粒，「應」皆「合得」禪「定」，那你豈不是如草木瓦石一樣了嗎？",
+          "supports": "支持若無心可入定則一切無情草木瓦石皆應得定、行者豈非等同死物之破斥。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "歸謬語氣生動有力，口語自然。",
+        "q2_enumeration": "非列舉句，無情草木瓦石完整譯出。",
+        "q3_attribution": "已核對 YP11n0017_j08_p0129，自句首起至問號止；丁福保所附段專釋下句有情含識故未引，末句已標「依經文義推之」。",
+        "q4_landing": "法義解析共 101 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：無心入、無情、禪定，均已逐句立條。",
+        "q6_redundancy": "語意明晰，未誤用「直指」。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s008",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "若是有心而入定，那麼一切有情含識之類，也應當得定。」",
+        "colloquial_translation": "如果是有心就能入定，那世間一切具有情識的生命，豈不也都應該自然得定了嗎？」",
+        "dharma_analysis": "繼破有心入定，玄策再以反推堵絕執著。丁福保居士釋「有情」為梵語薩埵之譯，指具情識愛染之眾生，「含識」即含有心識者。演培法師指出，若凡有心便能得定，則一切具情識活動者皆已得定，行者又何須另行修定。",
+        "terms": [
+          {
+            "term": "有心入",
+            "explanation": "主張凡有心識即可入定之偏見，若依此說則一切有情眾生皆應自然得定。"
+          },
+          {
+            "term": "有情",
+            "explanation": "梵語薩埵（Sattva）之意譯，指具有情識與愛染的六道生命，即一切動物與眾生。"
+          },
+          {
+            "term": "含識",
+            "explanation": "含有心識者，即有情眾生之異稱，總攝六道有情之類。"
+          },
+          {
+            "term": "眾生",
+            "explanation": "眾緣和合而生、具有情識的六道有情生命。"
+          },
+          {
+            "term": "薩埵",
+            "explanation": "梵語 Sattva 之音譯，意譯有情，指具有情識與生命活動之存有。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0645",
+          "quote": "有情，動物之總名。唯識述記一本，梵言薩埵，此言有情，有情識故。又情者愛也，能有愛生故。含識，含有心識者，即有情。",
+          "supports": "支持「有情」為梵語薩埵之譯、具情識愛染，「含識」即含有心識者之名相訓釋。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0129",
+          "quote": "「若」說是「有心」而「入」定「者」，那麼世間「一切有情含識之流」，豈不「亦應」同你一樣「得定」？一切具有情識活動的有情，既都得定，是則佛法行者還要修定做什麼？",
+          "supports": "支持若有心便可入定則一切有情皆已得定、行者無須修定之反詰義。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "與上句對仗工整，朗讀鏗鏘有力。",
+        "q2_enumeration": "非列舉句，有情含識均完整翻譯。",
+        "q3_attribution": "已核對 G155n2590_j08_p0645 與 YP11n0017_j08_p0129，均自句首起至句號或問號止。",
+        "q4_landing": "法義解析共 98 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：有心入、有情、含識、眾生、薩埵，均已逐句立條。",
+        "q6_redundancy": "名相立條自足，與上句無長段重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s009",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "智隍說：「我正處在入定時，不見有『有心』或『無心』的念頭。」",
+        "colloquial_translation": "智隍回答：「我正入定的時候，根本看不到什麼有心或無心的念頭啊。」",
+        "dharma_analysis": "遭逢雙關詰難，智隍據實陳述自身定境。演培法師指出，智隍老實答以自己正入定時，並不見有心或無心之念，故無所謂有心入或無心入，然此答仍未獲玄策首肯。依經文義推之，智隍猶執「正入定時」，尚未脫出出入對待。",
+        "terms": [
+          {
+            "term": "入定",
+            "explanation": "進入禪定之狀態。智隍言「正入定時」，暗含尚有出定與入定之區隔。"
+          },
+          {
+            "term": "有無之心",
+            "explanation": "指「有心」與「無心」兩種相對的意念。智隍自陳正入定時不見此二念。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0130",
+          "quote": "智「隍」聽玄策追問，雖老實的回答，但沒有得到玄策的首肯。如說：當「我正」在「入定時」，實未「見有」一個「有」心，或見一個「無」心的意念，還談什麼有心入無心入？",
+          "supports": "支持智隍老實答以正入定時不見有心或無心之念、然仍未獲玄策首肯之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "語氣平實真誠，貼合智隍口吻。",
+        "q2_enumeration": "非列舉句，雙重「有無」精準譯出。",
+        "q3_attribution": "已核對 YP11n0017_j08_p0130，自句首起至問號止；丁福保所附段專釋下句「常定」故未引，末句已標「依經文義推之」。",
+        "q4_landing": "法義解析共 99 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：入定、有無之心，均已逐句立條。",
+        "q6_redundancy": "無贅詞，說話者立場分明。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s010",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "玄策說：「不見有『有心』或『無心』的念頭，那就是常定。",
+        "colloquial_translation": "玄策接著說：「既然不見有心或無心的念頭，那就是恆常在定中了。",
+        "dharma_analysis": "就其答語順推，玄策點出「常定」之義。丁福保居士釋常定為尋常之禪定。演培法師則指出，玄策緊追不捨，依智隍所言不見有心亦不見無心推論，則當恆常在定、無有不定之時，顯見兩家對「常定」一詞各取其義。",
+        "terms": [
+          {
+            "term": "有無之心",
+            "explanation": "有心與無心之分別念。若心不見此二念，則無動靜對待。"
+          },
+          {
+            "term": "常定",
+            "explanation": "恆常安住於定中、無有不定之時；丁福保居士另作「尋常之禪定」解。"
+          },
+          {
+            "term": "禪定",
+            "explanation": "心性寂定不亂之境。此處並陳兩註對「常定」與尋常禪定之不同詮釋。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0647",
+          "quote": "常定謂尋常之禪定也。",
+          "supports": "支持丁福保居士釋「常定」為尋常之禪定之說。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0130",
+          "quote": "玄「策」不捨的再問：如你這樣說，「不見有有」心，不見有「無」心，那應「常定」，常在定中，自是無不定時，「何有」什麼「出」定「入」定？",
+          "supports": "支持演培法師釋玄策順智隍之語推論其當恆常在定、無不定時之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "承接智隍答語順勢推進，朗讀流暢。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 G155n2590_j08_p0647 與 YP11n0017_j08_p0130，均自句首起至句號或問號止。",
+        "q4_landing": "法義解析共 95 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：有無之心、常定、禪定，均已逐句立條。",
+        "q6_redundancy": "兩家異解清楚分述，用字「恆」守繁體正字。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s011",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "哪裡還有出定與入定？",
+        "colloquial_translation": "哪裡還分什麼出定、入定呢？",
+        "dharma_analysis": "承接常定一語，玄策反詰出入之相。丁福保居士認為，既屬尋常之禪定，便無出定、入定可言。演培法師則指出，既恆常在定而無不定之時，自然不應再有出定與入定之別。",
+        "terms": [
+          {
+            "term": "出入",
+            "explanation": "指「出定」與「入定」的起止差別。真定恆常，本無出入可言。"
+          },
+          {
+            "term": "禪定",
+            "explanation": "心體寂靜專一之境，真常之定不落出定入定之對待相。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0647",
+          "quote": "既是尋常之禪定，有何出定入定之可言。",
+          "supports": "支持既屬尋常之禪定便無出定入定可言之說。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0130",
+          "quote": "玄「策」不捨的再問：如你這樣說，「不見有有」心，不見有「無」心，那應「常定」，常在定中，自是無不定時，「何有」什麼「出」定「入」定？",
+          "supports": "支持恆常在定、無不定時便不應再有出定入定之別的義理。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "短促反問，語勢犀利。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 G155n2590_j08_p0647 與 YP11n0017_j08_p0130，均自句首起至句號或問號止。",
+        "q4_landing": "法義解析共 76 字落於 [60, 120] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：出入、禪定，均已逐句立條。",
+        "q6_redundancy": "與前句無 ≥9 字重複，簡明切要。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s012",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "若有出定與入定，就不是大定。」",
+        "colloquial_translation": "如果還有出定和入定的分別，那就不是真正的大定了。」",
+        "dharma_analysis": "總結定境高下，玄策以大定之準判別真偽。丁福保居士釋大定與大智、大悲並稱佛之三德，能斷一切妄惑，屬斷德。演培法師指出，倘若猶有出定入定之相，其心便隨境界異緣而轉，自非恆在定中的那伽大定。",
+        "terms": [
+          {
+            "term": "出入",
+            "explanation": "出定與入定之起滅變遷，顯示心猶隨外緣境相轉換。"
+          },
+          {
+            "term": "大定",
+            "explanation": "佛果究竟圓滿之定境，無出無入，與大智、大悲並稱佛之三德，能斷盡一切妄惑。"
+          },
+          {
+            "term": "斷德",
+            "explanation": "佛三德之一，指以究竟大定斷除一切煩惱妄惑之功德。"
+          },
+          {
+            "term": "那伽大定",
+            "explanation": "「那伽」（Nāga）意為龍、象，喻佛行住坐臥無不在定，恆常寂靜而無出入之究竟大定。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0649",
+          "quote": "大定大智大悲，為佛之三德。佛心證明，謂之大定。以大定能斷一切之妄惑，是為斷德。",
+          "supports": "支持大定與大智、大悲並稱佛之三德，能斷一切妄惑而為斷德之說。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0130",
+          "quote": "「若有出」定「入」定情形，其心就有異緣，或緣這個境界，或緣那個境界，當「即非」是那伽「大定」！",
+          "supports": "支持若有出入則心隨境界異緣而轉、非那伽大定之義。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "結語鏗鏘有力，口語自然。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 G155n2590_j08_p0649 與 YP11n0017_j08_p0130，均自句首起至句號或歎號止。",
+        "q4_landing": "法義解析共 93 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：出入、大定、斷德、那伽大定，均已逐句立條。",
+        "q6_redundancy": "無冗詞，用字精當。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s013",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "智隍無話可答，過了很久，問道：「法師您嗣承哪一位的法？」",
+        "colloquial_translation": "智隍一時答不上話，沉默了好一會兒，才問道：「請問法師，您是繼承哪位大師的法脈呢？」",
+        "dharma_analysis": "聞大定之破斥，智隍一時語塞而心生敬佩。演培法師指出，智隍對有出入非大定之說無詞以對，同時深感玄策於禪道確有真實工夫，沉思良久後遂問其師承法脈。依經文義推之，此問標誌智隍已放下自滿，轉向求法。",
+        "terms": [
+          {
+            "term": "良久",
+            "explanation": "經過相當長的一段時間，表現智隍受震動後深思沉吟之神態。"
+          },
+          {
+            "term": "師嗣",
+            "explanation": "「師」為智隍對玄策之尊稱，「嗣」為繼承法脈之意，即問其法統師承為何人。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0132",
+          "quote": "玄策說有出入的不是大定，智「隍」對此「無」以為「對」，同時感到玄策對禪，確也有他相當工夫，經過一段時間（良久），忽然「問曰」：你有這樣禪的境界，不知「師」是「嗣」承什麼人法？",
+          "supports": "支持智隍無詞以對並深感玄策於禪道確有工夫，沉思良久後乃問其師承法脈之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "敘事與問話轉折自然，情態生動。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 YP11n0017_j08_p0132，自句首起至問號止；丁福保所附段專釋下段「妙湛圓寂」故未引，末句已標「依經文義推之」。",
+        "q4_landing": "法義解析共 96 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：良久、師嗣，均已逐句立條。",
+        "q6_redundancy": "無贅詞，繁體正字合規。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s014",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "玄策說：「我的師父是曹溪六祖。」",
+        "colloquial_translation": "玄策回答：「我的師父是曹溪的六祖大師。」",
+        "dharma_analysis": "答以宗門法脈，玄策直報曹溪六祖之名。演培法師直解此句為玄策答覆智隍，明言己師即為曹溪六祖。依經文義推之，前文智隍初參五祖而偏守長坐，此刻聽聞同門六祖之名，遂引出下文探問六祖禪定宗旨之契機。",
+        "terms": [
+          {
+            "term": "曹溪",
+            "explanation": "位於廣東韶州曲江縣，六祖惠能住持寶林寺弘法之道場，後世常以曹溪代稱六祖及其禪門。"
+          },
+          {
+            "term": "六祖",
+            "explanation": "禪宗六祖惠能大師（638–713），得五祖弘忍傳授衣法，開創南宗頓教禪風。"
+          },
+          {
+            "term": "禪定",
+            "explanation": "禪修定境之通稱，下文將由智隍探問六祖以何為禪定而展開宗旨闡發。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0132",
+          "quote": "玄策對智隍說：「我師」是「曹溪六祖」。",
+          "supports": "支持玄策答覆智隍明言己師即為曹溪六祖之句解。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "簡明篤定，朗讀自然。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 YP11n0017_j08_p0132，自句首起至句號止；丁福保所附段專釋下段「妙湛圓寂」故未引，推論語已標「依經文義推之」。",
+        "q4_landing": "法義解析共 95 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：曹溪、六祖、禪定，均已逐句立條。",
+        "q6_redundancy": "無贅詞，結構簡淨。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s015",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "智隍說：「六祖把什麼當作禪定？」",
+        "colloquial_translation": "智隍接著問：「那麼六祖大師是以什麼為禪定呢？」",
+        "dharma_analysis": "既悉玄策師承，智隍隨即探問六祖禪定法門。演培法師釋此為智隍既知玄策出自明師座下，便問六祖究竟以何為禪定來教導門人。依經文義推之，此問正顯示智隍欲以六祖宗風對照己修。",
+        "terms": [
+          {
+            "term": "六祖",
+            "explanation": "禪宗六祖惠能大師，住持曹溪寶林寺，宏揚頓悟自性禪法。"
+          },
+          {
+            "term": "禪定",
+            "explanation": "修心證道之定境。智隍二十年執於長坐入定，故特問六祖所說禪定究竟為何。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0132",
+          "quote": "智「隍」又「云」：你有這樣明師，是則「六祖以何為禪定」教導你？",
+          "supports": "支持智隍既悉明師師承便探問六祖以何為禪定教導門人之說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "求法問語誠懇自然，朗讀流暢。",
+        "q2_enumeration": "非列舉句，無漏譯。",
+        "q3_attribution": "已核對 YP11n0017_j08_p0132，自句首起至問號止；丁福保所附段專釋下句故未引，末句已標「依經文義推之」。",
+        "q4_landing": "法義解析共 82 字落於 [60, 120] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：六祖、禪定，均已逐句立條。",
+        "q6_redundancy": "簡潔凝練，不預說下文答語。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s016",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "玄策說：「我師父所說的禪定，微妙澄湛、圓滿寂靜，本體與作用皆如如不動。",
+        "colloquial_translation": "玄策回答：「我師父所講的禪定，是心體微妙澄澈、圓滿寂靜，本體與妙用渾然一如、恆常不變。",
+        "dharma_analysis": "轉述六祖宗旨，玄策先從心體與體用立言。丁福保居士引《長水疏》與黃檗語錄，明言妙湛乃無相常寂之法身，如如之體則內不動搖、外無塞礙而絕能所。演培法師指出，清淨心體微妙遍周法界是為妙湛圓寂，且即體即用、體用如如。",
+        "terms": [
+          {
+            "term": "妙湛圓寂",
+            "explanation": "形容清淨法身與心體微妙澄湛、圓滿常寂、周遍法界而不生不滅。"
+          },
+          {
+            "term": "體用",
+            "explanation": "「體」指清淨本然之心性本體，「用」指隨緣應物之妙用；禪宗強調即體即用、體用不二。"
+          },
+          {
+            "term": "如如",
+            "explanation": "真如法性恆常不變、彼此皆如，內不動搖、外無塞礙而絕能所對待。"
+          },
+          {
+            "term": "法身",
+            "explanation": "佛三身之一，指無相常寂、無作無為、周遍一切處而不生不滅之真如本體。"
+          },
+          {
+            "term": "無相",
+            "explanation": "於諸境相而離於執著之相，法身本來無相而湛然常寂。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0651",
+          "quote": "首楞嚴經三，妙湛總持不動尊。長水疏云：妙湛，法身也。法身無相，湛然常寂，無作無為，徧一切處，不生滅故。",
+          "supports": "支持引《長水疏》明言妙湛即無相常寂之法身之說。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0653",
+          "quote": "黃檗傳心法要，如如之體，內如木石，不動不搖，外如虛空，不塞不礙，無能所，無方所，無相貌，無得失。",
+          "supports": "支持引黃檗語錄說明如如之體內不動搖、外無塞礙而絕能所之義。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0132",
+          "quote": "意說心體清淨本然，微妙不可思議，周徧法界，含裹十方，所以說為『妙湛圓寂』。如是清淨本心，即體即用，即用即體，『體用如如』。",
+          "supports": "支持清淨心體微妙遍周法界為妙湛圓寂、且即體即用為體用如如之釋義。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "語勢莊重清澈，口語易懂。",
+        "q2_enumeration": "非列舉句，妙湛圓寂與體用如如皆準確譯出。",
+        "q3_attribution": "已核對 G155n2590_j08_p0651、G155n2590_j08_p0653 與 YP11n0017_j08_p0132，引文逐字完整；內文「遍」用繁體正字。",
+        "q4_landing": "法義解析共 103 字落於 [80, 160] 中帶，每句皆 ≤80 字。",
+        "q5_terms": "專名清單：妙湛圓寂、體用、如如、法身、無相，均已逐句立條。",
+        "q6_redundancy": "核心術語全部自足立條，無贅詞。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0117_s017",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "五陰本來空寂，六塵並非實有，既不出定也不入定，既不執定也不散亂。",
+        "colloquial_translation": "構成身心的五蘊本來空寂無實，外在的六塵境界也不是實有，因此自心既沒有出定也沒有入定，既不落於死定也不會散亂。",
+        "dharma_analysis": "展開四組法義，玄策續以空有、出入與定亂四重破執，彰顯六祖禪定實貌。丁福保居士釋六塵為色、聲、香、味、觸、法，並引《起信論》點明三界虛偽、唯心所現，離心即無六塵境界。演培法師則逐層析言，五陰由緣起而有故自性本空，六塵乃唯心所現故非實有；既能觀照諸法空性猶如實相，則自心自然不落出定入定之相，體用亦超越定與亂之對待。依經文義推之，此四句正針對智隍二十年執定之病，直顯離相常定之境。",
+        "terms": [
+          {
+            "term": "五陰",
+            "explanation": "即五蘊（色、受、想、行、識），構成有情身心之五類元素，因緣和合而生，故其性本空。"
+          },
+          {
+            "term": "六塵",
+            "explanation": "色、聲、香、味、觸、法六種外境，因能染污心識故稱塵；唯心所現，離心則非實有。"
+          },
+          {
+            "term": "不出不入",
+            "explanation": "超越出定與入定的起止對待，指觀照諸法空性實相而恆處真定。"
+          },
+          {
+            "term": "不定不亂",
+            "explanation": "不執著於有為靜坐之定相，亦不隨境散亂，顯發體用如如之大定。"
+          },
+          {
+            "term": "自性",
+            "explanation": "此處泛指諸法本體之性，五陰緣起而無固定實性，故曰本空。"
+          },
+          {
+            "term": "實相",
+            "explanation": "諸法真實不虛之本來面目，即緣起性空、離一切虛妄分別之真如法性。"
+          },
+          {
+            "term": "體用",
+            "explanation": "心體本寂與應緣妙用之合稱，體用一如則超越定亂二邊。"
+          },
+          {
+            "term": "禪定",
+            "explanation": "六祖所說之無上大定，非執坐息妄，而是了達五陰本空、六塵非有而不出不入、不定不亂。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0657",
+          "quote": "六塵色聲香味觸法也。起信論，三界虛偽，唯心所現，離心則無六塵境界。",
+          "supports": "支持六塵為色聲香味觸法，並引《起信論》說明唯心所現、離心無六塵境界之義。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0133",
+          "quote": "「五陰」緣起而有，其性「本空；六塵」唯心所現，是「非有」的。觀諸法空猶如實相，其心「不出不入」，體用「不定不亂」。",
+          "supports": "支持五陰緣起本空、六塵唯心非有，觀諸法空如實相則心不出不入、體用不定不亂之逐層析義。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "四字排比節奏整齊，直譯與口語譯皆流暢清晰。",
+        "q2_enumeration": "列舉句四項（五陰本空、六塵非有、不出不入、不定不亂）均逐一翻譯並於名相表逐項立條。",
+        "q3_attribution": "已核對 G155n2590_j08_p0657 與 YP11n0017_j08_p0133，均自句首起至句號止，末句推論已標「依經文義推之」。",
+        "q4_landing": "法義解析共 190 字落於 [120, 260] 中帶，每句皆 ≤80 字（最長單句 77 字）。",
+        "q5_terms": "專名清單：五陰、六塵、不出不入、不定不亂、自性、實相、體用、禪定，均已逐句立條。",
+        "q6_redundancy": "無流程詞與冗語，繁體正字合規。"
+      }
+    }
+  ]
+}
