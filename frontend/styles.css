@@ -5055,15 +5055,16 @@ mark.comm-hit {
   60% { box-shadow: 0 0 46px 14px rgba(232,201,138,0.6); }
   100% { box-shadow: 0 0 24px 6px rgba(232,201,138,0.4); }
 }
-/* Ver2.63：受持經句呼吸光暈（使用者 2026-12-20 截圖要求）——3 秒緩慢明暗往返，
+/* Ver2.65：受持經句呼吸光暈加強（使用者 2026-12-20 截圖要求「再明顯一點」）——3 秒緩慢明暗往返，
+   峰值雙層光暈（內層濃、外層擴散 20px）、低點保留微光不全熄、opacity 0.88↔1；
    只動 text-shadow 與 opacity，不改尺寸/行高，不造成版面位移；祈請頁與首頁祈請卡共用 */
 @-webkit-keyframes prayerBreathe {
-  0%, 100% { text-shadow: 0 0 0 rgba(201,150,63,0); opacity: 0.94; }
-  50% { text-shadow: 0 0 12px rgba(201,150,63,0.5), 0 0 3px rgba(201,150,63,0.35); opacity: 1; }
+  0%, 100% { text-shadow: 0 0 4px rgba(201,150,63,0.22), 0 0 10px rgba(201,150,63,0.10); opacity: 0.88; }
+  50% { text-shadow: 0 0 20px rgba(201,150,63,0.75), 0 0 6px rgba(201,150,63,0.55); opacity: 1; }
 }
 @keyframes prayerBreathe {
-  0%, 100% { text-shadow: 0 0 0 rgba(201,150,63,0); opacity: 0.94; }
-  50% { text-shadow: 0 0 12px rgba(201,150,63,0.5), 0 0 3px rgba(201,150,63,0.35); opacity: 1; }
+  0%, 100% { text-shadow: 0 0 4px rgba(201,150,63,0.22), 0 0 10px rgba(201,150,63,0.10); opacity: 0.88; }
+  50% { text-shadow: 0 0 20px rgba(201,150,63,0.75), 0 0 6px rgba(201,150,63,0.55); opacity: 1; }
 }
 .prayer-breathe {
   -webkit-animation: prayerBreathe 3s ease-in-out infinite;
