@@ -50303,7 +50303,7 @@
    "sentence_id": "T08n0235_001_p0123_s001",
    "source_text": "「須菩提！",
    "source_hash": "sha256:883e9a6b61bb",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -50337,26 +50337,54 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "jiang_weinong_jiangyi",
       "hanshan_jueyi"
      ],
      "created_at": "2026-12-15T18:16:45+08:00",
      "content": {
       "literal_translation": "「須菩提啊！",
-      "colloquial_translation": "「須菩提啊！",
-      "dharma_analysis": "佛叫須菩提，話頭轉到弘傳：法既說透，便要教人如何受持演說。江味農《金剛般若波羅蜜經講義》說從此判為弘通，云何為人演說一句已明明揭示弘揚此經之法。憨山《金剛經決疑》說此處示化身佛說如如法，化身所說即是真實法。我們學法到最後，都要面對這一問：懂了之後，如何把法傳下去而不變味？佛先把話題引到演說，是要人明白：傳法不是傳知識，而是傳不取於相的心法。",
+      "colloquial_translation": "「須菩提，注意！",
+      "dharma_analysis": "法相之說完後，佛再次呼喚須菩提之名，另起一段。這一句只有稱呼，把聽者的心收回來。憨山說此下是示化身佛說如如法。須菩提 Subhūti 是被呼名的長老，也是這場問答的對象。",
       "terms": [
        {
-        "term": "演說",
-        "explanation": "為人講說演繹經義。與照本宣科不同，演說是闡其微、發其隱，使義曲暢旁通，令人得益。"
+        "term": "須菩提",
+        "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
        },
        {
-        "term": "受持",
-        "explanation": "領受持守、照著行持。與只聽懂不同，受持是把法持住不失、落在日常行持中。"
+        "term": "呼告",
+        "explanation": "呼喚對方。與敘事不同，呼告只是稱呼。"
        },
        {
-        "term": "化身佛說",
-        "explanation": "應化身佛所說的法。與法身說不同，化身說就示現說，法身說就真實說，兩者不異。"
+        "term": "化身",
+        "explanation": "梵名 nirmāṇakāya，隨感而現的佛身。與法身不同，憨山說化身佛所說即法身所說，三身不異。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_jueyi"
+     ],
+     "created_at": "2026-12-20T08:06:07+08:00",
+     "content": {
+      "literal_translation": "「須菩提啊！",
+      "colloquial_translation": "「須菩提，注意！",
+      "dharma_analysis": "法相之說完後，佛再次呼喚須菩提之名，另起一段。這一句只有稱呼，把聽者的心收回來。憨山說此下是示化身佛說如如法。須菩提 Subhūti 是被呼名的長老，也是這場問答的對象。",
+      "terms": [
+       {
+        "term": "須菩提",
+        "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+       },
+       {
+        "term": "呼告",
+        "explanation": "呼喚對方。與敘事不同，呼告只是稱呼。"
+       },
+       {
+        "term": "化身",
+        "explanation": "梵名 nirmāṇakāya，隨感而現的佛身。與法身不同，憨山說化身佛所說即法身所說，三身不異。"
        }
       ]
      }
@@ -50367,7 +50395,7 @@
    "sentence_id": "T08n0235_001_p0123_s002",
    "source_text": "若有人以滿無量阿僧祇世界七寶持用布施，若有善男子、善女人發菩薩心者，持於此經乃至四句偈等，受持、讀誦、為人演說，其福勝彼。",
    "source_hash": "sha256:3ce490073f96",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -50406,26 +50434,102 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "jiang_weinong_jiangyi",
-      "hanshan_jueyi"
+      "jiang_weinong_jiangyi"
      ],
      "created_at": "2026-12-15T18:16:45+08:00",
      "content": {
-      "literal_translation": "如果有人用裝滿無量阿僧祇世界的七寶拿來布施，如果有善男子、善女人發菩薩心的人，拿持這部經乃至四句偈等，受持、讀誦、為人演說，他的福德勝過那個人。",
-      "colloquial_translation": "要是有人拿裝滿無數世界的七寶來布施，福德已經很大；但發菩薩心的人，哪怕只受持、讀誦、為人講說這部經的四句偈，福德還勝過他。",
-      "dharma_analysis": "這一句把法施的福推到極致：滿無量阿僧祇世界七寶布施，不及持此經乃至四句偈為人演說。江味農《金剛般若波羅蜜經講義》說財施只救人身命，法施能救人慧命；弘揚此經便是紹隆佛種，其福勝彼。憨山《金剛經決疑》說化身說即法身說，能持四句為人演說，其福最勝。落點在分清兩種給予：給財物救一時，給法救慧命。我們助人時，當想的不只是給什麼，而是給的東西能否令人心開意解、走出執著。",
+      "literal_translation": "如果有人用充滿無量阿僧祇世界的七寶持用來布施；如果有善男子、善女人發菩薩心，奉持這部經，乃至四句偈等，受持、讀誦、為人演說，其福勝過七寶布施之福。",
+      "colloquial_translation": "若有人拿裝滿無數世界的七寶去布施；又若有善男子、善女人發了菩薩心，奉持這部經，哪怕只是四句偈，受持、讀誦、為別人演說，這個福德勝過前面那位布施七寶的人。",
+      "dharma_analysis": "此句前後兩個條件並舉，結語是其福勝彼。前一條件是有人以滿無量阿僧祇世界七寶布施。後一條件是善男女發菩薩心，持此經乃至四句偈，受持、讀誦、為人演說。勝的是持說經者，被勝的是七寶布施者。江味農說古本皆作發菩薩心，流通本作菩提，應從古本，因流通重在法施利眾。又說受持是自利，演說是利他；如法受持，其福便已勝彼；為人演說，是以無餘涅槃法布施。",
       "terms": [
        {
         "term": "阿僧祇",
-        "explanation": "無數、不可計數。與有量數目不同，阿僧祇是數量大到無法計算，無量阿僧祇是無數之無數。"
+        "explanation": "梵名 asaṃkhya，無數。與有限的數不同，是數不盡的大數。"
+       },
+       {
+        "term": "七寶",
+        "explanation": "七種珍貴的寶物。與普通財物不同，滿無量世界七寶是極大的財施。"
+       },
+       {
+        "term": "菩薩心",
+        "explanation": "發願度他的心。與菩提心不同，江味農說古本作菩薩心，以顯流通之意。"
+       },
+       {
+        "term": "菩提心",
+        "explanation": "梵名 bodhicitta，求無上覺悟之心。與菩薩心不同，江味農說菩提心含義甚廣，不止法施一事。"
        },
        {
         "term": "四句偈",
-        "explanation": "四句為一偈的經文。與全經不同，四句偈是經中最精要的四句，能持一句半偈亦可證道。"
+        "explanation": "四句為一偈。與半偈不同，江味農說四句為一偈，兩句為半偈。"
        },
        {
-        "term": "慧命",
-        "explanation": "智慧的生命、法身慧命。與身命不同，身命是肉體生命，慧命是覺悟的生命，法施救的是慧命。"
+        "term": "受持",
+        "explanation": "領受而奉持。與演說不同，江味農說受持句是自利。"
+       },
+       {
+        "term": "演說",
+        "explanation": "為人宣講此經。與受持不同，江味農說演說句是利他。"
+       },
+       {
+        "term": "其福勝彼",
+        "explanation": "持說此經者的福德勝過七寶布施者。與兩者相等不同，勝的是持說經者，被勝的是七寶布施者。"
+       },
+       {
+        "term": "無餘涅槃",
+        "explanation": "梵名 nirupadhiśeṣa-nirvāṇa，煩惱與身心依報都已滅盡的涅槃。與有餘涅槃不同，江味農說開章即說度無邊眾生入無餘涅槃。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "jiang_weinong_jiangyi"
+     ],
+     "created_at": "2026-12-20T08:06:07+08:00",
+     "content": {
+      "literal_translation": "如果有人用充滿無量阿僧祇世界的七寶持用來布施；如果有善男子、善女人發菩薩心，奉持這部經，乃至四句偈等，受持、讀誦、為人演說，其福勝過七寶布施之福。",
+      "colloquial_translation": "若有人拿裝滿無數世界的七寶去布施；又若有善男子、善女人發了菩薩心，奉持這部經，哪怕只是四句偈，受持、讀誦、為別人演說，這個福德勝過前面那位布施七寶的人。",
+      "dharma_analysis": "此句前後兩個條件並舉，結語是其福勝彼。前一條件是有人以滿無量阿僧祇世界七寶布施。後一條件是善男女發菩薩心，持此經乃至四句偈，受持、讀誦、為人演說。勝的是持說經者，被勝的是七寶布施者。江味農說古本皆作發菩薩心，流通本作菩提，應從古本，因流通重在法施利眾。又說受持是自利，演說是利他；如法受持，其福便已勝彼；為人演說，是以無餘涅槃法布施。",
+      "terms": [
+       {
+        "term": "阿僧祇",
+        "explanation": "梵名 asaṃkhya，無數。與有限的數不同，是數不盡的大數。"
+       },
+       {
+        "term": "七寶",
+        "explanation": "七種珍貴的寶物。與普通財物不同，滿無量世界七寶是極大的財施。"
+       },
+       {
+        "term": "菩薩心",
+        "explanation": "發願度他的心。與菩提心不同，江味農說古本作菩薩心，以顯流通之意。"
+       },
+       {
+        "term": "菩提心",
+        "explanation": "梵名 bodhicitta，求無上覺悟之心。與菩薩心不同，江味農說菩提心含義甚廣，不止法施一事。"
+       },
+       {
+        "term": "四句偈",
+        "explanation": "四句為一偈。與半偈不同，江味農說四句為一偈，兩句為半偈。"
+       },
+       {
+        "term": "受持",
+        "explanation": "領受而奉持。與演說不同，江味農說受持句是自利。"
+       },
+       {
+        "term": "演說",
+        "explanation": "為人宣講此經。與受持不同，江味農說演說句是利他。"
+       },
+       {
+        "term": "其福勝彼",
+        "explanation": "持說此經者的福德勝過七寶布施者。與兩者相等不同，勝的是持說經者，被勝的是七寶布施者。"
+       },
+       {
+        "term": "無餘涅槃",
+        "explanation": "梵名 nirupadhiśeṣa-nirvāṇa，煩惱與身心依報都已滅盡的涅槃。與有餘涅槃不同，江味農說開章即說度無邊眾生入無餘涅槃。"
        }
       ]
      }
@@ -50436,7 +50540,7 @@
    "sentence_id": "T08n0235_001_p0123_s003",
    "source_text": "云何為人演說？",
    "source_hash": "sha256:aa2c30530523",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -50475,21 +50579,67 @@
      ],
      "created_at": "2026-12-15T18:16:45+08:00",
      "content": {
-      "literal_translation": "怎樣為人演說呢？",
-      "colloquial_translation": "要怎麼為人講說這部經呢？",
-      "dharma_analysis": "「云何為人演說」一問，把弘傳的方法問透：演說的人應當如何，演說的義理應當如何？江味農《金剛般若波羅蜜經講義》說云何為人演說含二義：一問演說之人應當如何，一問演說經義應當如何。憨山《金剛經決疑》說以三身不異故，化身說即法身說。我們傳話、教人、分享道理時，常只顧內容對不對，忘了說的人心正不正。佛這一問提醒：方法先在心，演說者不取於相，話才不變味。",
+      "literal_translation": "如何為別人演說呢？",
+      "colloquial_translation": "要怎樣為別人演說呢？",
+      "dharma_analysis": "云何為人演說，是問如何為人演說此經。江味農說此中因將指示流通之法，所以特舉發菩薩心為言。憨山說空生疑化身佛所說之法不到法身境界，如何得福。所問落在如何演說：以何心、何相為人演說此經。",
       "terms": [
        {
-        "term": "云何為人演說",
-        "explanation": "如何為人演說此經的問語。與問內容不同，此問問的是方法：說者如何、所說如何，兩邊俱問。"
+        "term": "云何",
+        "explanation": "如何、怎樣。與何以故不同，是請問方法。"
        },
        {
-        "term": "三身不異",
-        "explanation": "法身、報身、應身不異、一體。與三身分立不同，不異是數雖有三、體無分別，故化身說即法身說。"
+        "term": "演說",
+        "explanation": "為人宣講此經。與受持不同，是利他之事。"
        },
        {
-        "term": "三輪體空",
-        "explanation": "說者、所說、聽者三者皆空而不著。與三輪清淨同義：體空就性說，清淨就心行說，皆指演說而不著相。"
+        "term": "化身",
+        "explanation": "梵名 nirmāṇakāya，隨感而現的佛身。與法身不同，憨山說化身佛所說之法被疑為不到法身境界。"
+       },
+       {
+        "term": "法身",
+        "explanation": "梵名 dharmakāya，佛的真身，與色身相對。與肉身不同，法身無形相。"
+       },
+       {
+        "term": "空生",
+        "explanation": "須菩提的意譯名。須菩提解空第一，故稱空生；本句指提問的須菩提。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "jiang_weinong_jiangyi",
+      "hanshan_jueyi"
+     ],
+     "created_at": "2026-12-20T08:06:07+08:00",
+     "content": {
+      "literal_translation": "如何為別人演說呢？",
+      "colloquial_translation": "要怎樣為別人演說呢？",
+      "dharma_analysis": "云何為人演說，是問如何為人演說此經。江味農說此中因將指示流通之法，所以特舉發菩薩心為言。憨山說空生疑化身佛所說之法不到法身境界，如何得福。所問落在如何演說：以何心、何相為人演說此經。",
+      "terms": [
+       {
+        "term": "云何",
+        "explanation": "如何、怎樣。與何以故不同，是請問方法。"
+       },
+       {
+        "term": "演說",
+        "explanation": "為人宣講此經。與受持不同，是利他之事。"
+       },
+       {
+        "term": "化身",
+        "explanation": "梵名 nirmāṇakāya，隨感而現的佛身。與法身不同，憨山說化身佛所說之法被疑為不到法身境界。"
+       },
+       {
+        "term": "法身",
+        "explanation": "梵名 dharmakāya，佛的真身，與色身相對。與肉身不同，法身無形相。"
+       },
+       {
+        "term": "空生",
+        "explanation": "須菩提的意譯名。須菩提解空第一，故稱空生；本句指提問的須菩提。"
        }
       ]
      }
@@ -50500,7 +50650,7 @@
    "sentence_id": "T08n0235_001_p0123_s004",
    "source_text": "不取於相，如如不動。",
    "source_hash": "sha256:98f39b5fe611",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -50535,26 +50685,70 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "jiang_weinong_jiangyi",
-      "hanshan_jueyi"
+      "jiang_weinong_jiangyi"
      ],
      "created_at": "2026-12-15T18:16:45+08:00",
      "content": {
-      "literal_translation": "不取著於相，如如不動。",
-      "colloquial_translation": "不執著任何相，心如如不動。",
-      "dharma_analysis": "這一句是全經的要領：不取於相，如如不動。江味農《金剛般若波羅蜜經講義》說此兩句正開示演說者應當遵守之軌則：於能說、所說、聽說者之相皆不取著，以不生滅心說實相法。憨山《金剛經決疑》說以不取於相、如如不動故，到此塵說剎說熾然說。落點不只在演說，更在一切行持：遇境不取相，心便如如不動；心一動，先看自己取了什麼相。取捨一停，生滅心便歇，本性當下現前。",
+      "literal_translation": "不取著於相，如如而不動搖。",
+      "colloquial_translation": "不執取相，如如不動。",
+      "dharma_analysis": "不取於相，如如不動，是為人演說的要點。江味農說以說者言，應於能說、所說及聽說者之相皆不取著，所謂以不生滅心說實相法；不生滅心即是本性，所謂如如不動。又說表面是開示云何演說，骨裏則是開示云何受持；如是演說，必先能如是受持。",
       "terms": [
        {
         "term": "不取於相",
-        "explanation": "於一切相皆不取著。與滅相不同，不取是相照常現前而心不抓取，空有兩邊皆不取。"
+        "explanation": "不執取任何相。與滅相不同，江味農說應於能說、所說及聽說者之相皆不取著。"
        },
        {
         "term": "如如不動",
-        "explanation": "真如本性不生不滅、寂照同時。與死水不動不同，如如不動是智理冥合、能所雙亡的活潑境界。"
+        "explanation": "真如之性不遷動。與死寂不同，江味農說不生滅心即是本性，所謂如如不動。"
        },
        {
         "term": "不生滅心",
-        "explanation": "不生不滅的本性之心。與生滅心相對：生滅心是分別執著，不生滅心是本性，以此說法才契實相。"
+        "explanation": "不隨生滅起落的心。與妄念之心不同，江味農說不生滅心即是本性。"
+       },
+       {
+        "term": "實相法",
+        "explanation": "顯示諸法真實相的法。與有相之法不同，江味農說此經正是實相法。"
+       },
+       {
+        "term": "受持",
+        "explanation": "領受而奉持。與演說不同，江味農說骨裏開示云何受持。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "jiang_weinong_jiangyi"
+     ],
+     "created_at": "2026-12-20T08:06:07+08:00",
+     "content": {
+      "literal_translation": "不取著於相，如如而不動搖。",
+      "colloquial_translation": "不執取相，如如不動。",
+      "dharma_analysis": "不取於相，如如不動，是為人演說的要點。江味農說以說者言，應於能說、所說及聽說者之相皆不取著，所謂以不生滅心說實相法；不生滅心即是本性，所謂如如不動。又說表面是開示云何演說，骨裏則是開示云何受持；如是演說，必先能如是受持。",
+      "terms": [
+       {
+        "term": "不取於相",
+        "explanation": "不執取任何相。與滅相不同，江味農說應於能說、所說及聽說者之相皆不取著。"
+       },
+       {
+        "term": "如如不動",
+        "explanation": "真如之性不遷動。與死寂不同，江味農說不生滅心即是本性，所謂如如不動。"
+       },
+       {
+        "term": "不生滅心",
+        "explanation": "不隨生滅起落的心。與妄念之心不同，江味農說不生滅心即是本性。"
+       },
+       {
+        "term": "實相法",
+        "explanation": "顯示諸法真實相的法。與有相之法不同，江味農說此經正是實相法。"
+       },
+       {
+        "term": "受持",
+        "explanation": "領受而奉持。與演說不同，江味農說骨裏開示云何受持。"
        }
       ]
      }
@@ -50565,7 +50759,7 @@
    "sentence_id": "T08n0235_001_p0123_s005",
    "source_text": "何以故？",
    "source_hash": "sha256:78567a572ad3",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -50604,26 +50798,54 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "jiang_weinong_jiangyi",
-      "hanshan_jueyi"
+      "jiang_weinong_jiangyi"
      ],
      "created_at": "2026-12-15T18:16:45+08:00",
      "content": {
       "literal_translation": "為什麼呢？",
-      "colloquial_translation": "為什麼呢？",
-      "dharma_analysis": "佛問何以故，要把不取於相的理由說透，答案便是下文四句偈。江味農《金剛般若波羅蜜經講義》說何以故者問不取於相之所以然：因何而不取、何以能不取，兩義俱在偈中。憨山《金剛經決疑》說此處入般若真空妙觀，以真空冥寂、藉假而觀。理由一透，方法便有根：不取不是硬忍，而是看清有為法如夢幻，自然不取。我們行持若只靠意志硬撐，終會鬆動；看清了道理，不取便成自然。",
+      "colloquial_translation": "這是什麼道理？",
+      "dharma_analysis": "何以故，是佛自問為何要不取於相、如如不動。這一句只是自問，並不帶答。江味農說，何以故者，問不取於相之所以然也；所以然有二義：一是因何而不取，二是何以能不取。所問之境是前一句所說的兩個要點，即不取於相與如如不動。江味農又說，如如不動者，生即無生之異名也。",
       "terms": [
        {
-        "term": "之所以然",
-        "explanation": "不取於相的根本理由。與表面原因不同，之所以然在此有二：因何不取、何以能不取，偈中俱答。"
+        "term": "何以故",
+        "explanation": "為什麼。與一般發問不同，這是自問自答的徵釋。"
        },
        {
-        "term": "真空妙觀",
-        "explanation": "般若真空的觀照法門。與觀空想不同，妙觀是藉假觀入真空：觀有為法如夢幻，相空性顯。"
+        "term": "不取於相",
+        "explanation": "不執取任何相。與滅相不同，是不著相而非毀相。"
        },
        {
-        "term": "藉假而觀",
-        "explanation": "借假相而起觀照。與執假為真不同，藉假是借有為法之相作觀，觀其緣生即空，引入真空。"
+        "term": "如如不動",
+        "explanation": "真如之性不遷動。與死寂不同，江味農說如如不動者生即無生之異名。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "jiang_weinong_jiangyi"
+     ],
+     "created_at": "2026-12-20T08:06:07+08:00",
+     "content": {
+      "literal_translation": "為什麼呢？",
+      "colloquial_translation": "這是什麼道理？",
+      "dharma_analysis": "何以故，是佛自問為何要不取於相、如如不動。這一句只是自問，並不帶答。江味農說，何以故者，問不取於相之所以然也；所以然有二義：一是因何而不取，二是何以能不取。所問之境是前一句所說的兩個要點，即不取於相與如如不動。江味農又說，如如不動者，生即無生之異名也。",
+      "terms": [
+       {
+        "term": "何以故",
+        "explanation": "為什麼。與一般發問不同，這是自問自答的徵釋。"
+       },
+       {
+        "term": "不取於相",
+        "explanation": "不執取任何相。與滅相不同，是不著相而非毀相。"
+       },
+       {
+        "term": "如如不動",
+        "explanation": "真如之性不遷動。與死寂不同，江味農說如如不動者生即無生之異名。"
        }
       ]
      }
@@ -50634,7 +50856,7 @@
    "sentence_id": "T08n0235_001_p0123_s006",
    "source_text": "「一切有為法，如夢、幻、泡、影，如露亦如電，應作如是觀。」",
    "source_hash": "sha256:d7157e2e8ccc",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -50669,26 +50891,112 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "jiang_weinong_jiangyi",
-      "hanshan_jueyi"
+      "hanshan_jueyi",
+      "jiang_weinong_jiangyi"
      ],
      "created_at": "2026-12-15T18:16:45+08:00",
      "content": {
-      "literal_translation": "一切有為法，如夢、如幻、如泡、如影，如露亦如電，應當作這樣的觀照。",
-      "colloquial_translation": "一切因緣造作的現象，都像夢、幻象、泡沫、影子，像露水、像閃電，應當這樣去觀照它。",
-      "dharma_analysis": "六個譬喻不是要人把世界看成虛假無用，而是教人在每一件有為法現前時，練習不被它牽著走。夢醒知夢非實，泡影露電皆不久住——江味農《金剛般若波羅蜜經講義》說如如不動應從觀一切法如夢如幻中證入；憨山《金剛經決疑》說六喻觀成則真空自現。修行落點不在逃開生活，而在得失、毀譽、聚散來時，心中先有這一觀：它會變、它無自性，於是該做的事照做，該放的執著鬆開，煩惱當下便少了立足之地。",
+      "literal_translation": "「一切有為法，如夢、幻、泡、影，如露，也如電，應當這樣觀照。」",
+      "colloquial_translation": "「一切有為法，像夢、像幻、像泡、像影，像露，也像電；應當這樣去觀。」",
+      "dharma_analysis": "一切有為法，如夢、幻、泡、影，如露亦如電，是以六喻示一切有為法。六喻依次為夢、幻、泡、影、露、電，逐項各自成喻。應作如是觀，是觀照其當體如喻，並非厭離世間。憨山說此入般若真空妙觀，以真空冥寂，藉假而觀；六喻觀成，則真空自現；此則正示觀法。憨山又說，諸修行人當從此入法身真境。江味農說，此偈答何以故有二義：前三句答因何而不取，全偈答何以能不取，歸重於應作如是觀。",
       "terms": [
        {
         "term": "有為法",
-        "explanation": "由因緣造作、會生滅變化的法。與無為法不同，有為法有生有滅、無自性，故如夢幻。"
+        "explanation": "由因緣造作而有生有滅的法。與無為法不同，是六喻所喻之對象。"
        },
        {
-        "term": "六喻",
-        "explanation": "夢、幻、泡、影、露、電六個譬喻。與隨意比喻不同，六喻各顯一面：不實、暫現、速滅。"
+        "term": "夢",
+        "explanation": "睡眠中所現之境。與實境不同，醒後無有。"
+       },
+       {
+        "term": "幻",
+        "explanation": "幻術所變現之事。與真實不同，是依術而現。"
+       },
+       {
+        "term": "泡",
+        "explanation": "水面的氣泡。與堅實之物不同，是一碰即破。"
+       },
+       {
+        "term": "影",
+        "explanation": "光照所成之影。與實體不同，是依形而有。"
+       },
+       {
+        "term": "露",
+        "explanation": "清晨的露水。與恆常不同，是日出即消。"
+       },
+       {
+        "term": "電",
+        "explanation": "瞬間的閃電。與久住不同，是倏現即逝。"
        },
        {
         "term": "應作如是觀",
-        "explanation": "應當這樣觀照。與只是想想不同，作觀是日常遇境時實際提起的看法，用以鬆開執著。"
+        "explanation": "應當這樣觀照。與厭世不同，是觀照其當體如喻，憨山說六喻觀成則真空自現。"
+       },
+       {
+        "term": "真空",
+        "explanation": "空而不空的真實境。與頑空不同，憨山說以真空冥寂，藉假而觀。"
+       },
+       {
+        "term": "法身",
+        "explanation": "梵名 dharmakāya，佛的真身，與色身相對。與肉身不同，法身無形相。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_jueyi",
+      "jiang_weinong_jiangyi"
+     ],
+     "created_at": "2026-12-20T08:06:07+08:00",
+     "content": {
+      "literal_translation": "「一切有為法，如夢、幻、泡、影，如露，也如電，應當這樣觀照。」",
+      "colloquial_translation": "「一切有為法，像夢、像幻、像泡、像影，像露，也像電；應當這樣去觀。」",
+      "dharma_analysis": "一切有為法，如夢、幻、泡、影，如露亦如電，是以六喻示一切有為法。六喻依次為夢、幻、泡、影、露、電，逐項各自成喻。應作如是觀，是觀照其當體如喻，並非厭離世間。憨山說此入般若真空妙觀，以真空冥寂，藉假而觀；六喻觀成，則真空自現；此則正示觀法。憨山又說，諸修行人當從此入法身真境。江味農說，此偈答何以故有二義：前三句答因何而不取，全偈答何以能不取，歸重於應作如是觀。",
+      "terms": [
+       {
+        "term": "有為法",
+        "explanation": "由因緣造作而有生有滅的法。與無為法不同，是六喻所喻之對象。"
+       },
+       {
+        "term": "夢",
+        "explanation": "睡眠中所現之境。與實境不同，醒後無有。"
+       },
+       {
+        "term": "幻",
+        "explanation": "幻術所變現之事。與真實不同，是依術而現。"
+       },
+       {
+        "term": "泡",
+        "explanation": "水面的氣泡。與堅實之物不同，是一碰即破。"
+       },
+       {
+        "term": "影",
+        "explanation": "光照所成之影。與實體不同，是依形而有。"
+       },
+       {
+        "term": "露",
+        "explanation": "清晨的露水。與恆常不同，是日出即消。"
+       },
+       {
+        "term": "電",
+        "explanation": "瞬間的閃電。與久住不同，是倏現即逝。"
+       },
+       {
+        "term": "應作如是觀",
+        "explanation": "應當這樣觀照。與厭世不同，是觀照其當體如喻，憨山說六喻觀成則真空自現。"
+       },
+       {
+        "term": "真空",
+        "explanation": "空而不空的真實境。與頑空不同，憨山說以真空冥寂，藉假而觀。"
+       },
+       {
+        "term": "法身",
+        "explanation": "梵名 dharmakāya，佛的真身，與色身相對。與肉身不同，法身無形相。"
        }
       ]
      }
@@ -50699,7 +51007,7 @@
    "sentence_id": "T08n0235_001_p0124_s001",
    "source_text": "佛說是經已，長老須菩提及諸比丘、比丘尼、優婆塞、優婆夷，一切世間天、人、阿修羅，聞佛所說，皆大歡喜，信受奉行。",
    "source_hash": "sha256:f2e8c9cd1bc2",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -50738,26 +51046,86 @@
      "model": "muse-spark",
      "prompt_version": "v3.0",
      "referenced_masters": [
-      "jiang_weinong_jiangyi",
       "hanshan_jueyi"
      ],
      "created_at": "2026-12-15T18:16:45+08:00",
      "content": {
-      "literal_translation": "佛說完這部經，長老須菩提及諸比丘、比丘尼、優婆塞、優婆夷，一切世間天、人、阿修羅，聽聞佛所說，都大歡喜，信受奉行。",
-      "colloquial_translation": "佛講完這部經，須菩提長老和比丘、比丘尼、優婆塞、優婆夷，以及一切天、人、阿修羅，聽了都非常歡喜，信受奉行。",
-      "dharma_analysis": "經說完了，眾人不是只說一句感動，而是歡喜之後信受奉行——聽懂若不落到日常行持，歡喜只是氣氛。江味農《金剛般若波羅蜜經講義》說「已」字正與歡喜奉行相呼應，顯明大眾能聞斯行之；憨山《金剛經決疑》說契於心則信得真、受得切、奉行不虛。讀者讀到此處，落點是把今日照見的那一點執著，帶回明天待人處事中改一分，經才真正說進自己的生活。",
+      "literal_translation": "佛說完這部經後，長老須菩提，以及諸比丘、比丘尼、優婆塞、優婆夷，一切世間的天、人、阿修羅，聽聞佛所說，都非常歡喜，信受奉行。",
+      "colloquial_translation": "佛把這部經說完了，須菩提長老、各位比丘、比丘尼、優婆塞、優婆夷，還有世間所有的天、人、阿修羅，聽了佛所說的，都大為歡喜，信受而奉行。",
+      "dharma_analysis": "佛說是經已，長老須菩提與四眾弟子，及一切世間天、人、阿修羅，聞佛所說，皆大歡喜，信受奉行，是全經的結語。四眾中比丘、比丘尼是出家眾，優婆塞、優婆夷是在家眾，再加天、人、阿修羅三類，聽眾逐項齊全。憨山說此結經者常規；凡所聞歡喜，必妙契於心；契則信之真、受之切，而奉行不虛。",
       "terms": [
        {
-        "term": "皆大歡喜",
-        "explanation": "大眾一同湧現大歡喜。與一時的愉快不同，此歡喜是聽法契心後的喜悅，帶著信受之力。"
+        "term": "須菩提",
+        "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
+       },
+       {
+        "term": "比丘",
+        "explanation": "梵名 bhikṣu，意譯乞士，出家受具足戒的男眾。與在家居士不同，是出家男眾。"
+       },
+       {
+        "term": "比丘尼",
+        "explanation": "梵名 bhikṣuṇī，出家受具足戒的女眾。與比丘不同，是出家女眾。"
+       },
+       {
+        "term": "優婆塞",
+        "explanation": "梵名 upāsaka，意譯近事男，在家受三皈五戒的男眾。與比丘不同，是在家男眾。"
+       },
+       {
+        "term": "優婆夷",
+        "explanation": "梵名 upāsikā，意譯近事女，在家受三皈五戒的女眾。與比丘尼不同，是在家女眾。"
+       },
+       {
+        "term": "天人阿修羅",
+        "explanation": "天、人與阿修羅（梵名 asura，意譯非天）三類眾生。與四眾弟子不同，是世間的一般聽眾。"
        },
        {
         "term": "信受奉行",
-        "explanation": "相信、領受並照著實行。與只信不做不同，奉行是把所聞落到日常行持中。"
+        "explanation": "信而領受，並依之奉行。與只是歡喜不同，憨山說契則信之真、受之切，而奉行不虛。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [
+      "hanshan_jueyi"
+     ],
+     "created_at": "2026-12-20T08:06:07+08:00",
+     "content": {
+      "literal_translation": "佛說完這部經後，長老須菩提，以及諸比丘、比丘尼、優婆塞、優婆夷，一切世間的天、人、阿修羅，聽聞佛所說，都非常歡喜，信受奉行。",
+      "colloquial_translation": "佛把這部經說完了，須菩提長老、各位比丘、比丘尼、優婆塞、優婆夷，還有世間所有的天、人、阿修羅，聽了佛所說的，都大為歡喜，信受而奉行。",
+      "dharma_analysis": "佛說是經已，長老須菩提與四眾弟子，及一切世間天、人、阿修羅，聞佛所說，皆大歡喜，信受奉行，是全經的結語。四眾中比丘、比丘尼是出家眾，優婆塞、優婆夷是在家眾，再加天、人、阿修羅三類，聽眾逐項齊全。憨山說此結經者常規；凡所聞歡喜，必妙契於心；契則信之真、受之切，而奉行不虛。",
+      "terms": [
+       {
+        "term": "須菩提",
+        "explanation": "梵名 Subhūti，意譯空生、善現、善吉。與泛稱弟子不同，這裡指與佛問答的長老。"
        },
        {
-        "term": "四眾",
-        "explanation": "比丘、比丘尼、優婆塞、優婆夷，出家在家四類弟子。與泛指人群不同，四眾是佛門正式弟子。"
+        "term": "比丘",
+        "explanation": "梵名 bhikṣu，意譯乞士，出家受具足戒的男眾。與在家居士不同，是出家男眾。"
+       },
+       {
+        "term": "比丘尼",
+        "explanation": "梵名 bhikṣuṇī，出家受具足戒的女眾。與比丘不同，是出家女眾。"
+       },
+       {
+        "term": "優婆塞",
+        "explanation": "梵名 upāsaka，意譯近事男，在家受三皈五戒的男眾。與比丘不同，是在家男眾。"
+       },
+       {
+        "term": "優婆夷",
+        "explanation": "梵名 upāsikā，意譯近事女，在家受三皈五戒的女眾。與比丘尼不同，是在家女眾。"
+       },
+       {
+        "term": "天人阿修羅",
+        "explanation": "天、人與阿修羅（梵名 asura，意譯非天）三類眾生。與四眾弟子不同，是世間的一般聽眾。"
+       },
+       {
+        "term": "信受奉行",
+        "explanation": "信而領受，並依之奉行。與只是歡喜不同，憨山說契則信之真、受之切，而奉行不虛。"
        }
       ]
      }
@@ -50768,7 +51136,7 @@
    "sentence_id": "T08n0235_001_p0125_s001",
    "source_text": "真言",
    "source_hash": "sha256:ba7589632498",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -50797,26 +51165,35 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "jiang_weinong_jiangyi"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T18:16:45+08:00",
      "content": {
-      "literal_translation": "真言（咒語）",
-      "colloquial_translation": "真言（咒語）",
-      "dharma_analysis": "經末附真言，先以「真言」二字標題。江味農《金剛般若波羅蜜經講義》正文註解至信受奉行為止，未逐句註解此段；依其總綱，文字般若是令人由文字起觀照、證實相，真言持誦亦是藉聲字攝心歸般若。真言附於經末，是弘通的方便：令持誦者於聲字中不取於相。落點在持誦的心：不執咒相、不求咒驗，心歸無住，方契本經宗旨。此句僅是標題，譯文保留「真言」二字。",
+      "literal_translation": "（標題）真言",
+      "colloquial_translation": "咒語標題：真言",
+      "dharma_analysis": "真言在此是標名，標出下面所附的咒語。真言梵名 mantra，是真實不虛之語，與經文長行不同，持誦時重在音，不重在逐字解義，所以不在此作義理說明。這一句只有名稱，沒有咒語本身。",
       "terms": [
        {
         "term": "真言",
-        "explanation": "佛的真實言教、咒語，梵語陀羅尼。與普通言語不同，真言是總持之音，持誦以攝心歸般若，不拆解字義。"
-       },
+        "explanation": "梵名 mantra，意譯咒、真實不虛之語。與經文長行不同，是不翻其義、重在持誦的語句。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-20T08:06:07+08:00",
+     "content": {
+      "literal_translation": "（標題）真言",
+      "colloquial_translation": "咒語標題：真言",
+      "dharma_analysis": "真言在此是標名，標出下面所附的咒語。真言梵名 mantra，是真實不虛之語，與經文長行不同，持誦時重在音，不重在逐字解義，所以不在此作義理說明。這一句只有名稱，沒有咒語本身。",
+      "terms": [
        {
-        "term": "持誦",
-        "explanation": "持守誦念真言或經文。與朗讀不同，持誦是攝心專注、念念相續，以聲字攝心不散。"
-       },
-       {
-        "term": "攝心",
-        "explanation": "收攝散亂的心歸於一處。與壓制心念不同，攝心是藉聲字把心收回，心歸般若而不被境牽。"
+        "term": "真言",
+        "explanation": "梵名 mantra，意譯咒、真實不虛之語。與經文長行不同，是不翻其義、重在持誦的語句。"
        }
       ]
      }
@@ -50827,7 +51204,7 @@
    "sentence_id": "T08n0235_001_p0126_s001",
    "source_text": "真言",
    "source_hash": "sha256:ba7589632498",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -50856,26 +51233,35 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "jiang_weinong_jiangyi"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T18:16:45+08:00",
      "content": {
-      "literal_translation": "真言（咒語）",
-      "colloquial_translation": "真言（咒語）",
-      "dharma_analysis": "此句同為「真言」標題，是藏經本真言段落的標示在切分中重出，今依切分逐句處理。江味農《金剛般若波羅蜜經講義》未逐句註解此段；依其總綱，本經為般若之綱，弘通之要正在令人如是演說、如是受持，永永流通紹隆佛種之大法。真言重出標題，提醒持誦者此段是經末的弘通方便：持誦當回向般若，觀一切有為法如夢幻泡影，不取於相、如如不動，方是真持誦。此處保留原文標示，不強解重出之因。",
+      "literal_translation": "（再標）真言",
+      "colloquial_translation": "重出標題：真言",
+      "dharma_analysis": "再標真言二字，與前一句相連，仍是標名。所標的是緊接著的咒語。真言梵名 mantra，與義理說明不同，是依音持誦的語句。這一句不另帶義理，所標之名與前一句相同，只是重複出現。",
       "terms": [
        {
         "term": "真言",
-        "explanation": "佛的真實言教、咒語。與經文長行不同，真言以音聲總持，持誦不逐字義譯，重在攝心。"
-       },
+        "explanation": "梵名 mantra，意譯咒、真實不虛之語。與經文長行不同，是不翻其義、重在持誦的語句。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-20T08:06:07+08:00",
+     "content": {
+      "literal_translation": "（再標）真言",
+      "colloquial_translation": "重出標題：真言",
+      "dharma_analysis": "再標真言二字，與前一句相連，仍是標名。所標的是緊接著的咒語。真言梵名 mantra，與義理說明不同，是依音持誦的語句。這一句不另帶義理，所標之名與前一句相同，只是重複出現。",
+      "terms": [
        {
-        "term": "回向",
-        "explanation": "把功德回轉歸向菩提與眾生。與自享功德不同，回向是持誦後不佔有功德，願眾生同得般若。"
-       },
-       {
-        "term": "紹隆佛種",
-        "explanation": "使佛的種子相續興隆、法脈不斷。與傳播知識不同，紹隆是令眾生因法而生般若種子，永續不絕。"
+        "term": "真言",
+        "explanation": "梵名 mantra，意譯咒、真實不虛之語。與經文長行不同，是不翻其義、重在持誦的語句。"
        }
       ]
      }
@@ -50886,7 +51272,7 @@
    "sentence_id": "T08n0235_001_p0127_s001",
    "source_text": "那謨婆伽跋帝鉢喇壤波羅弭多曳唵伊利底伊室利輸盧馱毘舍耶毘舍耶莎婆訶",
    "source_hash": "sha256:354c4ce918a8",
-   "active_version_id": "v3_muse_1",
+   "active_version_id": "v4_claude_1",
    "locked_by_human": false,
    "versions": [
     {
@@ -50923,30 +51309,75 @@
      "provider": "muse",
      "model": "muse-spark",
      "prompt_version": "v3.0",
-     "referenced_masters": [
-      "jiang_weinong_jiangyi"
-     ],
+     "referenced_masters": [],
      "created_at": "2026-12-15T18:16:45+08:00",
      "content": {
-      "literal_translation": "真言：那謨婆伽跋帝鉢喇壤波羅弭多曳唵伊利底伊室利輸盧馱毘舍耶毘舍耶莎婆訶",
-      "colloquial_translation": "那謨婆伽跋帝鉢喇壤波羅弭多曳，唵，伊利底，伊室利，輸盧馱，毘舍耶，毘舍耶，莎婆訶。（皈命於世尊般若波羅蜜多；以下種子真言保留音譯，持誦以攝心歸般若。）",
-      "dharma_analysis": "此句是真言的咒音，保留音譯不強譯、不拆解。江味農《金剛般若波羅蜜經講義》未逐字註解此真言；依其總綱，觀一切法如夢如幻中證入如如不動，持誦真言當以此心：歸命般若，觀一切有為法如夢幻泡影，不取於相、如如不動，方是真持誦。咒音的功用在攝心：聲字相續，心不散亂，漸入無住。種子字義各家傳承不一，今不強解，以免執著字相違本經宗旨。持誦者當以恭敬心誦持，回向眾生同證般若。",
+      "literal_translation": "歸命世尊般若波羅蜜多！唵，伊利底、伊室利、輸盧馱、毘舍耶、毘舍耶，莎婆訶。",
+      "colloquial_translation": "禮敬世尊般若波羅蜜多！唵，伊利底、伊室利、輸盧馱、毘舍耶、毘舍耶，莎婆訶。",
+      "dharma_analysis": "那謨是歸命，婆伽跋帝是世尊，鉢喇壤波羅弭多曳是般若波羅蜜多。唵是咒中種子字，莎婆訶是咒尾之聲，意為成就。中間的伊利底、伊室利、輸盧馱、毘舍耶，依咒語慣例音譯保留，不強譯其義。咒語大部分依音持誦，不逐字解義。",
       "terms": [
        {
-        "term": "那謨婆伽跋帝",
-        "explanation": "皈命於世尊的音譯，咒首歸命之辭。與逐字義譯不同，此處只明其歸命意趣，咒音不拆解。"
+        "term": "那謨",
+        "explanation": "梵名 namo，意譯歸命、禮敬。與一般問候語不同，是咒首的敬禮語。"
        },
        {
-        "term": "鉢喇壤波羅弭多曳",
-        "explanation": "般若波羅蜜多的音譯，指能到彼岸的智慧。與世間聰明不同，般若是照見空性的智慧，真言歸命於此。"
+        "term": "婆伽跋帝",
+        "explanation": "梵名 bhagavat，意譯世尊。與如來不同，是眾德圓滿的尊稱。"
+       },
+       {
+        "term": "鉢喇壤波羅弭多",
+        "explanation": "梵名 prajñāpāramitā，意譯般若波羅蜜多，智慧到彼岸。與一般智慧不同，是度到彼岸的智慧。"
        },
        {
         "term": "唵",
-        "explanation": "總持種子音，咒中攝心之音。與普通字音不同，唵是真言的種子，持誦以攝心歸一。"
+        "explanation": "梵名 oṃ，咒中種子字。與有義的詞不同，是咒語中的種子音。"
        },
        {
         "term": "莎婆訶",
-        "explanation": "成就圓滿之辭，咒末成就語。與結尾客套不同，莎婆訶是願所誦功德成就圓滿之意。"
+        "explanation": "梵名 svāhā，意譯成就、吉祥。與一般結語不同，是咒尾的成就之音。"
+       },
+       {
+        "term": "般若波羅蜜",
+        "explanation": "梵名 prajñāpāramitā，意譯智慧到彼岸。般若是照見實相的智慧，波羅蜜是到彼岸；咒中作般若波羅蜜多。"
+       }
+      ]
+     }
+    },
+    {
+     "version_id": "v4_claude_1",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5.5",
+     "prompt_version": "v4.1",
+     "referenced_masters": [],
+     "created_at": "2026-12-20T08:06:07+08:00",
+     "content": {
+      "literal_translation": "歸命世尊般若波羅蜜多！唵，伊利底、伊室利、輸盧馱、毘舍耶、毘舍耶，莎婆訶。",
+      "colloquial_translation": "禮敬世尊般若波羅蜜多！唵，伊利底、伊室利、輸盧馱、毘舍耶、毘舍耶，莎婆訶。",
+      "dharma_analysis": "那謨是歸命，婆伽跋帝是世尊，鉢喇壤波羅弭多曳是般若波羅蜜多。唵是咒中種子字，莎婆訶是咒尾之聲，意為成就。中間的伊利底、伊室利、輸盧馱、毘舍耶，依咒語慣例音譯保留，不強譯其義。咒語大部分依音持誦，不逐字解義。",
+      "terms": [
+       {
+        "term": "那謨",
+        "explanation": "梵名 namo，意譯歸命、禮敬。與一般問候語不同，是咒首的敬禮語。"
+       },
+       {
+        "term": "婆伽跋帝",
+        "explanation": "梵名 bhagavat，意譯世尊。與如來不同，是眾德圓滿的尊稱。"
+       },
+       {
+        "term": "鉢喇壤波羅弭多",
+        "explanation": "梵名 prajñāpāramitā，意譯般若波羅蜜多，智慧到彼岸。與一般智慧不同，是度到彼岸的智慧。"
+       },
+       {
+        "term": "唵",
+        "explanation": "梵名 oṃ，咒中種子字。與有義的詞不同，是咒語中的種子音。"
+       },
+       {
+        "term": "莎婆訶",
+        "explanation": "梵名 svāhā，意譯成就、吉祥。與一般結語不同，是咒尾的成就之音。"
+       },
+       {
+        "term": "般若波羅蜜",
+        "explanation": "梵名 prajñāpāramitā，意譯智慧到彼岸。般若是照見實相的智慧，波羅蜜是到彼岸；咒中作般若波羅蜜多。"
        }
       ]
      }
