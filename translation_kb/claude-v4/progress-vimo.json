@@ -3,7 +3,7 @@
   "sutra_name": "維摩詰所說經",
   "version_id": "v4_claude_1",
   "state": "awaiting_checkpoint",
-  "current_segment": 4,
+  "current_segment": 5,
   "queue_note": "Claude 佇列：圓覺 → 維摩詰 → 楞伽（使用者 2026-12-20 07:50 定）；開工由圓覺經第 3 段組裝後的裁決訊息觸發，未收到開工訊息前不得處理本經任何批次",
   "segments": [
     {
@@ -44,7 +44,7 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "checkpoint"
+      "status": "done"
     },
     {
       "segment": 5,
@@ -54,7 +54,7 @@
       ],
       "batch_count": 20,
       "sentence_count": 300,
-      "status": "pending"
+      "status": "checkpoint"
     },
     {
       "segment": 6,
@@ -801,181 +801,181 @@
     "081": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-081.json",
+      "self_check": "pass",
+      "retries": 2,
       "note": ""
     },
     "082": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-082.json",
+      "self_check": "pass",
+      "retries": 5,
       "note": ""
     },
     "083": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-083.json",
+      "self_check": "pass",
+      "retries": 6,
       "note": ""
     },
     "084": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-084.json",
+      "self_check": "pass",
+      "retries": 2,
       "note": ""
     },
     "085": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
+      "status": "done",
+      "output_file": "output/vimo/out-batch-085.json",
+      "self_check": "pass",
       "retries": 0,
       "note": ""
     },
     "086": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-086.json",
+      "self_check": "pass",
+      "retries": 1,
       "note": ""
     },
     "087": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-087.json",
+      "self_check": "pass",
+      "retries": 2,
       "note": ""
     },
     "088": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-088.json",
+      "self_check": "pass",
+      "retries": 1,
       "note": ""
     },
     "089": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-089.json",
+      "self_check": "pass",
+      "retries": 1,
       "note": ""
     },
     "090": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-090.json",
+      "self_check": "pass",
+      "retries": 2,
       "note": ""
     },
     "091": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-091.json",
+      "self_check": "pass",
+      "retries": 3,
       "note": ""
     },
     "092": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-092.json",
+      "self_check": "pass",
+      "retries": 2,
       "note": ""
     },
     "093": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-093.json",
+      "self_check": "pass",
+      "retries": 2,
       "note": ""
     },
     "094": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-094.json",
+      "self_check": "pass",
+      "retries": 1,
       "note": ""
     },
     "095": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-095.json",
+      "self_check": "pass",
+      "retries": 1,
       "note": ""
     },
     "096": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-096.json",
+      "self_check": "pass",
+      "retries": 4,
       "note": ""
     },
     "097": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-097.json",
+      "self_check": "pass",
+      "retries": 2,
       "note": ""
     },
     "098": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
+      "status": "done",
+      "output_file": "output/vimo/out-batch-098.json",
+      "self_check": "pass",
       "retries": 0,
       "note": ""
     },
     "099": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-099.json",
+      "self_check": "pass",
+      "retries": 2,
       "note": ""
     },
     "100": {
       "segment": 5,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-100.json",
+      "self_check": "pass",
+      "retries": 1,
       "note": ""
     },
     "101": {
@@ -1204,14 +1204,14 @@
       "note": ""
     }
   },
-  "last_msg_read": 18,
+  "last_msg_read": 19,
   "checkpoint": {
     "state": "CHECKPOINT",
     "sutra": "vimo",
-    "segment": 4,
-    "batches": "061-080",
+    "segment": 5,
+    "batches": "081-100",
     "done": 20,
     "failed": [],
-    "awaiting": "Muse 驗收 msg-019"
+    "awaiting": "Muse 驗收 msg-020"
   }
 }
