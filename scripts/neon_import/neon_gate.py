@@ -51,7 +51,8 @@ PROCESS_WORDS = ["判釋段", "牒文", "excerpt", "paragraph_ref", "self_check"
 SIMPLIFIED = set("国这来时过还进远运达选适遗邮邓郑郎郁学经义书长门问间关开闭闻阅队阶际陆陈险随隐难灵显风飞饭饮馆马驱验骤骨高鱼鸟鸡麦黄黑点党齐齿龙龟"
                  "个们么为于与万亿厂广庆应张当归录彦彻径征忆忧怀态总恋恒恳恶恼悦悬惧惨惩惫惬惭惮惯惰愧愤愿慑慷")
 # 繁簡同形字豁免（2026-12-20 壇經 T1 驗收）：高/骨/黑/愧/慷 繁簡同形，比照 Claude gate 不得判疑似簡體。
-SIMPLIFIED -= set("高骨黑愧慷")
+# 惰 2026-12-21 占察 S1 增列：懶惰/怠惰 繁簡同形，不得判疑似簡體。
+SIMPLIFIED -= set("高骨黑愧慷惰")
 SC_KEYS = ["q1_read_aloud", "q2_enumeration", "q3_attribution", "q4_landing", "q5_terms", "q6_redundancy"]
 
 
@@ -218,7 +219,18 @@ def scan_term_gate(rows):
 
 
 def _split_panshi_sents(text):
-    return [p for p in re.split(r"(?<=[。！？；])", _ws(text)) if p]
+    parts = [p for p in re.split(r"(?<=[。！？；])", _ws(text)) if p]
+    # 句末標點後的閉引號/括號屬前句（如 故。」又云），併回前句，否則完整引文永遠對不上切句
+    merged = []
+    for p in parts:
+        m = re.match(r"^[」』）)]+", p)
+        if m and merged:
+            merged[-1] += m.group(0)
+            p = p[m.end():]
+            if not p:
+                continue
+        merged.append(p)
+    return merged
 
 
 def _check_citation(cit, excerpts):
@@ -360,16 +372,31 @@ def validate_batch(inp, out):
         _ex_names = {}
         for _ex in s.get("commentary_excerpts", []) or []:
             _ex_names[_ex.get("master_id")] = _ex.get("master_name", "") or ""
+        _tok_counts = {}
+        for _mn0 in _ex_names.values():
+            _tok_counts[_mn0[:2]] = _tok_counts.get(_mn0[:2], 0) + 1
         for _mid, _mn in _ex_names.items():
             if _mid in ref_masters:
                 continue
             _tok = _mn[:2]
             _work_m = re.search(r"《([^》]+)》", _mn)
             _work = _work_m.group(1) if _work_m else ""
+            # 同作者多部著作（如蕅益《義疏》/《玄義》）時，作者名 token 不能區分著作，
+            # 只認法義中《…》書名與該著作名相符（全名或尾綴短名，如《玄義》）
+            if _tok_counts.get(_tok, 0) > 1:
+                _named = False
+                for _wm in re.finditer(r"《([^》]+)》", dharma):
+                    _short = _wm.group(1)
+                    if _work and (_short == _work or _work.endswith(_short)):
+                        _named = True
+                if _named:
+                    fl("A6", sid, "點名未列候選", f"法義點名 {_mn} 但 referenced_masters 未列 {_mid}")
+                continue
             if (_tok and _tok in dharma) or (_work and _work in dharma):
                 fl("A6", sid, "點名未列候選", f"法義點名 {_mn} 但 referenced_masters 未列 {_mid}")
-        # A7/A8
-        if _norm(lit) == _norm(s.get("source_text", "")):
+        # A7/A8（純呼告句豁免 A7：經文僅「善男子！」等稱呼時，直譯保留稱呼即忠實譯法，非未譯）
+        _vocative_only = _norm(s.get("source_text", "")) in {"善男子", "善女子", "諸善男子", "諸善女人", "善男子善女子"}
+        if _norm(lit) == _norm(s.get("source_text", "")) and not _vocative_only:
             hf("A7", sid, "直譯與經文原文正規化相同（未譯）")
         if _norm(lit) == _norm(col):
             hf("A8", sid, "直譯與口語正規化相同")
