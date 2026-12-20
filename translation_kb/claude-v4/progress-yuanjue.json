@@ -3,7 +3,7 @@
  "sutra_name": "大方廣圓覺修多羅了義經",
  "version_id": "v4_claude_1",
  "state": "awaiting_checkpoint",
- "current_segment": 2,
+ "current_segment": 3,
  "queue_note": "Claude 佇列：楞嚴 C10 → 金剛 → 圓覺（使用者 2026-12-19 13:45 定）",
  "segments": [
   {
@@ -34,7 +34,7 @@
    ],
    "batch_count": 6,
    "sentence_count": 90,
-   "status": "pending"
+   "status": "checkpoint"
   }
  ],
  "batches": {
@@ -401,66 +401,66 @@
   "041": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "done",
+   "output_file": "output/yuanjue/out-batch-041.json",
+   "self_check": "pass",
+   "retries": 3,
    "note": ""
   },
   "042": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "done",
+   "output_file": "output/yuanjue/out-batch-042.json",
+   "self_check": "pass",
+   "retries": 2,
    "note": ""
   },
   "043": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "done",
+   "output_file": "output/yuanjue/out-batch-043.json",
+   "self_check": "pass",
+   "retries": 2,
    "note": ""
   },
   "044": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "done",
+   "output_file": "output/yuanjue/out-batch-044.json",
+   "self_check": "pass",
+   "retries": 2,
    "note": ""
   },
   "045": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "done",
+   "output_file": "output/yuanjue/out-batch-045.json",
+   "self_check": "pass",
+   "retries": 3,
    "note": ""
   },
   "046": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "done",
+   "output_file": "output/yuanjue/out-batch-046.json",
+   "self_check": "pass",
+   "retries": 2,
    "note": ""
   }
  },
- "last_msg_read": 13,
+ "last_msg_read": 14,
  "checkpoint": {
   "state": "CHECKPOINT",
   "sutra": "yuanjue",
-  "segment": 2,
-  "batches": "021-040",
-  "done": 20,
+  "segment": 3,
+  "batches": "041-046",
+  "done": 6,
   "failed": [],
-  "awaiting": "Muse 驗收 msg-014"
+  "awaiting": "Muse 驗收 msg-015"
  }
 }
