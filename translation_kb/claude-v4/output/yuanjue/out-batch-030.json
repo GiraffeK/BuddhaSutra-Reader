@@ -1,0 +1,801 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T17n0842",
+ "batch_no": 30,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T17n0842_001_p0083_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongmi_yuanjue_dashu"
+   ],
+   "content": {
+    "literal_translation": "這樣的菩薩，名為先修禪那，同時修奢摩他、三摩鉢提。",
+    "colloquial_translation": "這種菩薩，叫做先修禪那，再一起修奢摩他和三摩鉢提。",
+    "dharma_analysis": "呈通之輪的標名「先修禪那，齊修奢摩他、三摩鉢提」：先修寂，再同時修止與觀。大疏說多寶佛先成道證如體，後於塔中發起法華，如靜幻無礙；又說初寂二，後齊兼靜、幻二，與標名先寂後齊兼止觀相合。",
+    "terms": [
+     {
+      "term": "禪那",
+      "explanation": "梵語 dhyāna，意譯靜慮。與單取靜或單取幻不同，是不取幻化與靜相的第三種方便。"
+     },
+     {
+      "term": "奢摩他",
+      "explanation": "梵語 śamatha，意譯止、寂靜。與觀不同，是以止息念慮為行的第一種方便。"
+     },
+     {
+      "term": "三摩鉢提",
+      "explanation": "梵語 samāpatti，意譯等至。與止不同，是起幻智以除幻的第二種方便。"
+     },
+     {
+      "term": "多寶呈通",
+      "explanation": "多寶佛先成道證如體，後於塔中發起法華。與只證體不同，大疏說如靜幻無礙。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongmi_yuanjue_dashu",
+     "paragraph_ref": "X09n0243_j03_p0257",
+     "quote": "解曰：多寶佛，先成道，證如體，後於塔中，發起法華，如靜幻無礙。",
+     "supports": "後於塔中"
+    },
+    {
+     "master_id": "zongmi_yuanjue_dashu",
+     "paragraph_ref": "X09n0243_j03_p0257",
+     "quote": "初寂二，後齊兼靜、幻二。",
+     "supports": "初寂二，後齊兼靜、幻二"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「此菩薩者，名先修禪那，齊修奢摩他、三摩鉢提」：先禪那、後齊修奢摩他與三摩鉢提，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "宗密大疏引句回對 X09n0243_j03_p0257「解曰：多寶佛，先成道，證如體，後於塔中，發起法華，如靜幻無礙。」；宗密大疏引句回對 X09n0243_j03_p0257「初寂二，後齊兼靜、幻二。」。二條引句為完整句；說話者是宗密；取多寶先證體後起法華之釋。",
+    "q4_landing": "落點止於齊修奢摩他、三摩鉢提。",
+    "q5_terms": "專名清單：禪那→已釋；奢摩他→已釋；三摩鉢提→已釋；多寶呈通→已釋。",
+    "q6_redundancy": "與前一句內容不同，這句為標名。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0084_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongmi_yuanjue_dashu",
+    "tongrun_yuanjue_jinshi"
+   ],
+   "content": {
+    "literal_translation": "若各位菩薩以寂滅的力量資助至靜，而生起變化；",
+    "colloquial_translation": "假如菩薩憑寂滅的力量去資助至靜，再生起變化；",
+    "dharma_analysis": "下方騰化一輪，經文是「以寂滅力資於至靜，而起變化」：以寂滅力資助至靜，而後起變化。大疏說這是《法華》菩薩六萬恒沙從下方現，並說初齊靜二，後兼幻一；近釋說下方騰化觀即地涌眾從下方現。",
+    "terms": [
+     {
+      "term": "寂滅力",
+      "explanation": "寂滅所生的力量。與取靜的力不同，是以寂為首之輪所憑。"
+     },
+     {
+      "term": "下方騰化",
+      "explanation": "《法華》地涌菩薩從下方湧現。與自上而來不同，大疏說六萬恒沙從下方現。"
+     },
+     {
+      "term": "資於至靜",
+      "explanation": "資助至靜。與擾動不同，是此輪第二句。"
+     },
+     {
+      "term": "變化",
+      "explanation": "隨緣起現的變化。與固定不動不同，是此輪結句。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongmi_yuanjue_dashu",
+     "paragraph_ref": "X09n0243_j03_p0259",
+     "quote": "解曰：即法華菩薩，六萬恒沙，從下方現。",
+     "supports": "即法華菩薩"
+    },
+    {
+     "master_id": "zongmi_yuanjue_dashu",
+     "paragraph_ref": "X09n0243_j03_p0259",
+     "quote": "初齊靜二，後兼幻一。",
+     "supports": "初齊靜二，後兼幻一"
+    },
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0032",
+     "quote": "六下方騰化觀，即地涌眾，從下方現。",
+     "supports": "六下方騰化觀"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「若諸菩薩以寂滅力資於至靜，而起變化」：以寂滅力資助至靜而起變化，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "宗密大疏引句回對 X09n0243_j03_p0259「解曰：即法華菩薩，六萬恒沙，從下方現。」；宗密大疏引句回對 X09n0243_j03_p0259「初齊靜二，後兼幻一。」；通潤近釋引句回對 X10n0259_j05_p0032「六下方騰化觀，即地涌眾，從下方現。」。三條引句為完整句；說話者是宗密與通潤；取下方騰化即地涌眾從下方現之釋。",
+    "q4_landing": "落點止於而起變化。",
+    "q5_terms": "專名清單：寂滅力→已釋；下方騰化→已釋；資於至靜→已釋；變化→已釋。",
+    "q6_redundancy": "與前一句標名不同，這句為下方騰化之輪的內容。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0084_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongmi_yuanjue_lueshu",
+    "zongmi_yuanjue_dashu"
+   ],
+   "content": {
+    "literal_translation": "這樣的菩薩，名為同時修禪那、奢摩他，之後修三摩鉢提。",
+    "colloquial_translation": "這種菩薩，叫做一起修禪那和奢摩他，再修三摩鉢提。",
+    "dharma_analysis": "騰化之輪的標名「齊修禪那、奢摩他，後修三摩鉢提」：同時修寂與止，之後修觀。大疏說這一輪是《法華》菩薩六萬恒沙從下方現，並說初齊靜二，後兼幻一，與標名先齊修寂止、後修觀相合。",
+    "terms": [
+     {
+      "term": "禪那",
+      "explanation": "梵語 dhyāna，意譯靜慮。與單取靜或單取幻不同，是不取幻化與靜相的第三種方便。"
+     },
+     {
+      "term": "奢摩他",
+      "explanation": "梵語 śamatha，意譯止、寂靜。與觀不同，是以止息念慮為行的第一種方便。"
+     },
+     {
+      "term": "三摩鉢提",
+      "explanation": "梵語 samāpatti，意譯等至。與止不同，是起幻智以除幻的第二種方便。"
+     },
+     {
+      "term": "下方騰化",
+      "explanation": "《法華》地涌菩薩從下方湧現。與自上而來不同，大疏說六萬恒沙從下方現。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongmi_yuanjue_lueshu",
+     "paragraph_ref": "T39n1795_j02_p0355",
+     "quote": "即《法華》菩薩六萬恒沙從下方現。",
+     "supports": "即《法華》菩薩六萬恒沙從下方現"
+    },
+    {
+     "master_id": "zongmi_yuanjue_dashu",
+     "paragraph_ref": "X09n0243_j03_p0259",
+     "quote": "初齊靜二，後兼幻一。",
+     "supports": "初齊靜二，後兼幻一"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「此菩薩者，名齊修禪那、奢摩他，後修三摩鉢提」：齊修禪那與奢摩他、後修三摩鉢提，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "宗密略疏引句回對 T39n1795_j02_p0355「即《法華》菩薩六萬恒沙從下方現。」；宗密大疏引句回對 X09n0243_j03_p0259「初齊靜二，後兼幻一。」。二條引句為完整句；說話者是宗密；取下方騰化與初齊後兼之釋。",
+    "q4_landing": "落點止於後修三摩鉢提。",
+    "q5_terms": "專名清單：禪那→已釋；奢摩他→已釋；三摩鉢提→已釋；下方騰化→已釋。",
+    "q6_redundancy": "與前一句內容不同，這句為標名。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0085_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongmi_yuanjue_dashu"
+   ],
+   "content": {
+    "literal_translation": "若各位菩薩以寂滅的力量資助變化，而生起至靜、清明的境與慧；",
+    "colloquial_translation": "假如菩薩憑寂滅的力量去資助變化，再生起至靜和清明的境界與智慧；",
+    "dharma_analysis": "帝青含變一輪，經文是「以寂滅力資於變化，而起至靜清明境慧」：以寂滅力資助變化，而後起至靜清明境慧。大疏說帝青之寶含諸物像，對則變應，應而還空，如靈心觀成，包含德用，應緣起幻而復安靜；並說初齊幻一，後兼靜二。",
+    "terms": [
+     {
+      "term": "寂滅力",
+      "explanation": "寂滅所生的力量。與取靜的力不同，是以寂為首之輪所憑。"
+     },
+     {
+      "term": "帝青含變",
+      "explanation": "帝青寶含諸物像，對則變應，應而還空。與只含不應不同，大疏喻靈心觀成，應緣起幻而復安靜。"
+     },
+     {
+      "term": "清明境慧",
+      "explanation": "清明的境與慧。與昏濁不同，是此輪結句所起。"
+     },
+     {
+      "term": "至靜",
+      "explanation": "最高的靜。與一般安靜不同，是此輪第二階段。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongmi_yuanjue_dashu",
+     "paragraph_ref": "X09n0243_j03_p0261",
+     "quote": "解曰：帝青之寶，含諸物像，對則變應，應而還空，如靈心觀成，包含德用，應緣起幻而復安靜。",
+     "supports": "應緣起幻而復安靜"
+    },
+    {
+     "master_id": "zongmi_yuanjue_dashu",
+     "paragraph_ref": "X09n0243_j03_p0261",
+     "quote": "初齊幻一，後兼靜二。",
+     "supports": "初齊幻一，後兼靜二"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「若諸菩薩以寂滅力資於變化，而起至靜清明境慧」：以寂滅力資助變化而起至靜清明境慧，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "宗密大疏引句回對 X09n0243_j03_p0261「解曰：帝青之寶，含諸物像，對則變應，應而還空，如靈心觀成，包含德用，應緣起幻而復安靜。」；宗密大疏引句回對 X09n0243_j03_p0261「初齊幻一，後兼靜二。」。二條引句為完整句；說話者是宗密；取帝青寶含物像應緣起幻而復安靜之釋。",
+    "q4_landing": "落點止於清明境慧。",
+    "q5_terms": "專名清單：寂滅力→已釋；帝青含變→已釋；清明境慧→已釋；至靜→已釋。",
+    "q6_redundancy": "與前一句標名不同，這句為帝青含變之輪的內容。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0085_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongmi_yuanjue_lueshu",
+    "zongmi_yuanjue_dashu"
+   ],
+   "content": {
+    "literal_translation": "這樣的菩薩，名為同時修禪那、三摩鉢提，之後修奢摩他。",
+    "colloquial_translation": "這種菩薩，叫做一起修禪那和三摩鉢提，再修奢摩他。",
+    "dharma_analysis": "含變之輪的標名「齊修禪那、三摩鉢提，後修奢摩他」：同時修寂與觀，之後修止，是以寂為首七輪的最後一輪。大疏說帝青之寶含諸物像，初齊幻一，後兼靜二；略疏說此寶含諸物像，對即變應，應而還空。",
+    "terms": [
+     {
+      "term": "禪那",
+      "explanation": "梵語 dhyāna，意譯靜慮。與單取靜或單取幻不同，是不取幻化與靜相的第三種方便。"
+     },
+     {
+      "term": "三摩鉢提",
+      "explanation": "梵語 samāpatti，意譯等至。與止不同，是起幻智以除幻的第二種方便。"
+     },
+     {
+      "term": "奢摩他",
+      "explanation": "梵語 śamatha，意譯止、寂靜。與觀不同，是以止息念慮為行的第一種方便。"
+     },
+     {
+      "term": "帝青含變",
+      "explanation": "帝青寶含諸物像，對則變應，應而還空。與只含不應不同，略疏說如靈心觀成。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongmi_yuanjue_lueshu",
+     "paragraph_ref": "T39n1795_j02_p0357",
+     "quote": "此寶含諸物像，對即變應，應而還空。",
+     "supports": "此寶含諸物像"
+    },
+    {
+     "master_id": "zongmi_yuanjue_dashu",
+     "paragraph_ref": "X09n0243_j03_p0261",
+     "quote": "初齊幻一，後兼靜二。",
+     "supports": "初齊幻一，後兼靜二"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「此菩薩者，名齊修禪那、三摩鉢提，後修奢摩他」：齊修禪那與三摩鉢提、後修奢摩他，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "宗密略疏引句回對 T39n1795_j02_p0357「此寶含諸物像，對即變應，應而還空。」；宗密大疏引句回對 X09n0243_j03_p0261「初齊幻一，後兼靜二。」。二條引句為完整句；說話者是宗密；取帝青寶含物像之釋之釋。",
+    "q4_landing": "落點止於後修奢摩他。",
+    "q5_terms": "專名清單：禪那→已釋；三摩鉢提→已釋；奢摩他→已釋；帝青含變→已釋。",
+    "q6_redundancy": "與前一句內容不同，這句為標名。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0086_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongmi_yuanjue_dashu",
+    "tongrun_yuanjue_jinshi"
+   ],
+   "content": {
+    "literal_translation": "若各位菩薩以圓覺的智慧圓融會合一切，對於各種性與相，不離覺性；",
+    "colloquial_translation": "假如菩薩用圓覺的智慧把一切圓融合起來，對各種性和相都不離開覺性；",
+    "dharma_analysis": "如意圓修一輪，經文是「以圓覺慧圓合一切，於諸性相無離覺性」：以圓覺慧圓合一切，性相都不離覺性。大疏說這名如意圓修觀，如意寶珠四方俱照，大智頓覺，三觀齊修；又說圓覺慧是稱圓覺而發慧，近釋說這是圓修三觀，無非隨順圓覺清淨自性。",
+    "terms": [
+     {
+      "term": "圓覺",
+      "explanation": "德無不周、靈源不昧的本具之覺。與修成才有的果位不同，是眾生本具。"
+     },
+     {
+      "term": "圓覺慧",
+      "explanation": "稱合圓覺而發的智慧。與分別之慧不同，大疏說稱圓覺而發慧故。"
+     },
+     {
+      "term": "覺性",
+      "explanation": "本具的覺悟之性。與修成後才有的覺不同，是眾生本來具有的性。"
+     },
+     {
+      "term": "圓合一切",
+      "explanation": "圓融會合一切事理。與只合一邊不同，是三觀齊修之相。"
+     },
+     {
+      "term": "如意圓修",
+      "explanation": "如意寶珠四方俱照，三觀齊修。與單修、互修不同，大疏說後有一輪如意圓攝。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongmi_yuanjue_dashu",
+     "paragraph_ref": "X09n0243_j03_p0264",
+     "quote": "解曰：此名如意圓修觀，謂如意寶珠，四方俱照，大智頓覺，三觀齊修。",
+     "supports": "此名如意圓修觀"
+    },
+    {
+     "master_id": "zongmi_yuanjue_dashu",
+     "paragraph_ref": "X09n0243_j03_p0265",
+     "quote": "圓覺慧者，稱圓覺而發慧故。",
+     "supports": "圓覺慧者，稱圓覺而發慧故"
+    },
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0035",
+     "quote": "若性、若相，若靜、若幻，乃至折旋俯仰、唾罵戲笑皆不離無上妙覺者，所謂一切障礙即究竟覺，是名圓修三觀，無非隨順圓覺清淨自性也。",
+     "supports": "無非隨順圓覺清淨自性也"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「若諸菩薩以圓覺慧圓合一切，於諸性相無離覺性」：以圓覺慧圓合一切而性相不離覺性，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "宗密大疏引句回對 X09n0243_j03_p0264「解曰：此名如意圓修觀，謂如意寶珠，四方俱照，大智頓覺，三觀齊修。」；宗密大疏引句回對 X09n0243_j03_p0265「圓覺慧者，稱圓覺而發慧故。」；通潤近釋引句回對 X10n0259_j05_p0035「若性、若相，若靜、若幻，乃至折旋俯仰、唾罵戲笑皆不離無上妙覺者，所謂一切障礙即究竟覺，是名圓修三觀，無非隨順圓覺清淨自性也。」。三條引句為完整句；說話者是宗密與通潤；取如意圓修與圓覺慧之釋之釋。",
+    "q4_landing": "落點止於無離覺性。",
+    "q5_terms": "專名清單：圓覺→已釋；圓覺慧→已釋；覺性→已釋；圓合一切→已釋；如意圓修→已釋。",
+    "q6_redundancy": "與前一句標名不同，這句為圓修之輪的內容。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0086_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongmi_yuanjue_lueshu",
+    "tongrun_yuanjue_jinshi"
+   ],
+   "content": {
+    "literal_translation": "這樣的菩薩，名為圓修三種自性清淨而隨順。",
+    "colloquial_translation": "這種菩薩，叫做三種自性清淨都圓滿修習而隨順。",
+    "dharma_analysis": "「此菩薩者，名為圓修三種自性清淨隨順」是二十五輪中最後一輪的標名：三觀圓滿同修，隨順自性清淨。略疏說依此修寂觀故，科為圓修三觀，並說體用無礙，寂照同時，是為圓滿無上妙覺；近釋說所有性相靜幻乃至威儀戲笑皆不離無上妙覺，是名圓修三觀，無非隨順圓覺清淨自性。",
+    "terms": [
+     {
+      "term": "圓修",
+      "explanation": "三觀圓滿同修。與單修、互修不同，略疏說科為圓修三觀。"
+     },
+     {
+      "term": "自性清淨隨順",
+      "explanation": "隨順圓覺清淨自性。與偏取一觀不同，近釋說無非隨順圓覺清淨自性也。"
+     },
+     {
+      "term": "體用無礙",
+      "explanation": "體與用互不障礙。與體用分離不同，略疏說寂照同時。"
+     },
+     {
+      "term": "圓覺",
+      "explanation": "德無不周、靈源不昧的本具之覺。與修成才有的果位不同，是眾生本具。"
+     },
+     {
+      "term": "無上妙覺",
+      "explanation": "最上的妙覺。與有上的覺不同，略疏說體用無礙寂照同時是為圓滿無上妙覺。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongmi_yuanjue_lueshu",
+     "paragraph_ref": "T39n1795_j02_p0361",
+     "quote": "依此修寂觀故，科云圓修三觀矣。",
+     "supports": "依此修寂觀故，科云圓修三觀矣"
+    },
+    {
+     "master_id": "zongmi_yuanjue_lueshu",
+     "paragraph_ref": "T39n1795_j02_p0361",
+     "quote": "體用無礙，寂照同時，是為圓滿無上妙覺。",
+     "supports": "是為圓滿無上妙覺"
+    },
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0035",
+     "quote": "若性、若相，若靜、若幻，乃至折旋俯仰、唾罵戲笑皆不離無上妙覺者，所謂一切障礙即究竟覺，是名圓修三觀，無非隨順圓覺清淨自性也。",
+     "supports": "無非隨順圓覺清淨自性也"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「此菩薩者，名為圓修三種自性清淨隨順」：最後一輪名為圓修三種自性清淨隨順，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "宗密略疏引句回對 T39n1795_j02_p0361「依此修寂觀故，科云圓修三觀矣。」；宗密略疏引句回對 T39n1795_j02_p0361「體用無礙，寂照同時，是為圓滿無上妙覺。」；通潤近釋引句回對 X10n0259_j05_p0035「若性、若相，若靜、若幻，乃至折旋俯仰、唾罵戲笑皆不離無上妙覺者，所謂一切障礙即究竟覺，是名圓修三觀，無非隨順圓覺清淨自性也。」。三條引句為完整句；說話者是宗密與通潤；取圓修三觀與體用無礙之釋之釋。",
+    "q4_landing": "落點止於圓修三種自性清淨隨順。",
+    "q5_terms": "專名清單：圓修→已釋；自性清淨隨順→已釋；體用無礙→已釋；圓覺→已釋；無上妙覺→已釋。",
+    "q6_redundancy": "與前一句內容不同，這句為標名。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0087_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "「善良的男子啊！",
+    "colloquial_translation": "「好孩子！",
+    "dharma_analysis": "二十五輪說完之後，世尊再喚辯音菩薩，另起一段作總結：這一聲稱呼提起聽者的注意。這一句只有稱呼作用，沒有獨立的義理內容，說法的重心不在這一聲。",
+    "terms": [
+     {
+      "term": "善男子",
+      "explanation": "梵名 kulaputra，意為善家之子。與一般男子不同，是佛對發心修行者的通稱。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「善男子」：稱呼辯音菩薩，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句無可引的直釋，依句本身的字義與前後語勢落筆，不引據。已查本句摘錄段落：T39n1795_j02_p0742、T39n1795_j02_p0743、T39n1795_j02_p0744、T39n1795_j02_p0745、X09n0243_j03_p0914、X09n0243_j03_p0915、X09n0243_j03_p0916、X09n0243_j03_p0917、X10n0259_j06_p0042、X10n0259_j06_p0043、X10n0259_j06_p0044、X10n0259_j06_p0045。",
+    "q4_landing": "落點止於稱呼。",
+    "q5_terms": "專名清單：善男子→已釋。",
+    "q6_redundancy": "與前一句圓修標名不同，這句是稱呼。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0087_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongmi_yuanjue_lueshu",
+    "zongmi_yuanjue_dashu",
+    "tongrun_yuanjue_jinshi"
+   ],
+   "content": {
+    "literal_translation": "這叫做菩薩的二十五輪，一切菩薩修行都是這樣。",
+    "colloquial_translation": "這就是菩薩的二十五輪，所有菩薩的修行都像這樣。",
+    "dharma_analysis": "是名菩薩二十五輪，一切菩薩修行如是，是二十五輪的總結：前面各輪都是菩薩二十五輪，一切菩薩的修行都是如此。大疏說示修習者修此二十五輪之時，於事中威儀法式及用心方便，三業事理具足修習；又說性即靜觀、相即幻觀，覺性即中道寂滅觀，故云圓修三觀；近釋說以圓覺慧圓合一切，是顯事事無礙。",
+    "terms": [
+     {
+      "term": "二十五輪",
+      "explanation": "由三觀單修、互修、圓修組合成的二十五種清淨定輪。與單一觀行不同，是一切菩薩修行的總相。"
+     },
+     {
+      "term": "覺性",
+      "explanation": "本具的覺悟之性。與修成後才有的覺不同，是眾生本來具有的性。"
+     },
+     {
+      "term": "圓修三觀",
+      "explanation": "靜、幻、寂三觀圓滿同修。與單修不同，大疏說性即靜觀，相即幻觀，覺性即中道寂滅觀。"
+     },
+     {
+      "term": "事事無礙",
+      "explanation": "一切事相互不障礙。與事理隔絕不同，近釋說以圓覺慧圓合一切是顯事事無礙。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongmi_yuanjue_lueshu",
+     "paragraph_ref": "T39n1795_j02_p0365",
+     "quote": "示修習者修此二十五輪之時，於事中威儀、法式及用心方便，三業事理，具足修習之意。",
+     "supports": "示修習者修此二十五輪之時"
+    },
+    {
+     "master_id": "zongmi_yuanjue_dashu",
+     "paragraph_ref": "X09n0243_j03_p0269",
+     "quote": "言「於諸性相，無離覺性」者，性即靜觀，相即幻觀，覺性即中道寂滅觀，故云圓修三觀矣。",
+     "supports": "故云圓修三觀矣"
+    },
+    {
+     "master_id": "zongmi_yuanjue_dashu",
+     "paragraph_ref": "X09n0243_j03_p0272",
+     "quote": "具戒定慧心，在觀門如是修行，必定成佛。",
+     "supports": "在觀門如是修行"
+    },
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0035",
+     "quote": "以圓覺慧圓合一切者，是顯事事無礙也。",
+     "supports": "以圓覺慧圓合一切者"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「是名菩薩二十五輪，一切菩薩修行如是」：是二十五輪、一切菩薩修行都如此，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "宗密略疏引句回對 T39n1795_j02_p0365「示修習者修此二十五輪之時，於事中威儀、法式及用心方便，三業事理，具足修習之意。」；宗密大疏引句回對 X09n0243_j03_p0269「言「於諸性相，無離覺性」者，性即靜觀，相即幻觀，覺性即中道寂滅觀，故云圓修三觀矣。」；宗密大疏引句回對 X09n0243_j03_p0272「具戒定慧心，在觀門如是修行，必定成佛。」；通潤近釋引句回對 X10n0259_j05_p0035「以圓覺慧圓合一切者，是顯事事無礙也。」。四條引句為完整句；說話者是宗密與通潤；取具足修習與圓修三觀之釋之釋。",
+    "q4_landing": "落點止於修行如是。",
+    "q5_terms": "專名清單：二十五輪→已釋；覺性→已釋；圓修三觀→已釋；事事無礙→已釋。",
+    "q6_redundancy": "與前一句稱呼不同，這句為總結二十五輪。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0087_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "tongrun_yuanjue_jinshi"
+   ],
+   "content": {
+    "literal_translation": "若各位菩薩及末世眾生依此輪修行，應當持守梵行，寂靜思惟，求哀懺悔，經過三個七日。",
+    "colloquial_translation": "若是菩薩和末世眾生依這些輪來修，要守住梵行，安靜地思惟，誠心求哀懺悔，這樣經過三七二十一天。",
+    "dharma_analysis": "依輪而修的儀軌，經文是「當持梵行，寂靜思惟，求哀懺悔，經三七日」：依二十五輪修者，要持梵行、寂靜思惟、求哀懺悔，經三個七日。近釋說這是結示修觀威儀法式及用心方便：梵行是戒，寂靜是定，思惟即正念，懺悔是發露先業。",
+    "terms": [
+     {
+      "term": "梵行",
+      "explanation": "清淨的行持，此處指戒。與放逸不同，近釋說梵行是戒。"
+     },
+     {
+      "term": "寂靜思惟",
+      "explanation": "寂靜而思惟。與散亂不同，近釋說寂靜是定，思惟即正念。"
+     },
+     {
+      "term": "求哀懺悔",
+      "explanation": "誠心求哀，發露先業。與掩飾不同，近釋說懺悔者發露先業也。"
+     },
+     {
+      "term": "三七日",
+      "explanation": "三個七日，即二十一天。與隨意時間不同，是此儀軌的期限。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0037",
+     "quote": "此結示修觀威儀法式及用心方便也。",
+     "supports": "此結示修觀威儀法式及用心方便也"
+    },
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0037",
+     "quote": "梵行是戒，寂靜是定，思惟即正念，觀察是慧。",
+     "supports": "梵行是戒"
+    },
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0037",
+     "quote": "懺悔者，發露先業也。",
+     "supports": "懺悔者，發露先業也"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「若諸菩薩及末世眾生依此輪者，當持梵行，寂靜思惟，求哀懺悔，經三七日」：依輪修者持梵行、寂靜思惟、求哀懺悔經三七日，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "通潤近釋引句回對 X10n0259_j05_p0037「此結示修觀威儀法式及用心方便也。」；通潤近釋引句回對 X10n0259_j05_p0037「梵行是戒，寂靜是定，思惟即正念，觀察是慧。」；通潤近釋引句回對 X10n0259_j05_p0037「懺悔者，發露先業也。」。三條引句為完整句；說話者是通潤；取威儀法式與用心方便之釋。",
+    "q4_landing": "落點止於經三七日。",
+    "q5_terms": "專名清單：梵行→已釋；寂靜思惟→已釋；求哀懺悔→已釋；三七日→已釋。",
+    "q6_redundancy": "與前一句總結不同，這句為修習的威儀。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0087_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "tongrun_yuanjue_jinshi"
+   ],
+   "content": {
+    "literal_translation": "在二十五輪各自安立標記，至誠求哀，隨手結取；",
+    "colloquial_translation": "在二十五輪上分別安放標記，誠心求哀，隨手抽取一個；",
+    "dharma_analysis": "依輪求取所修觀門的方法，經文是「於二十五輪各安標記，至心求哀，隨手結取」：於二十五輪各安標記，至心求哀，隨手結取。近釋說各安標記者，精祈一行；若自信一門，則不須祈卜；若狐疑不決，即憑聖力以卜，應修隨手取之，不宜揀擇。這裡的標記與隨手結取，是用來決定所修的一輪，重點在不宜揀擇，而非憑己意選取。",
+    "terms": [
+     {
+      "term": "各安標記",
+      "explanation": "在每一輪各安標記。與不作標記不同，近釋說各安標記者，精祈一行也。"
+     },
+     {
+      "term": "至心求哀",
+      "explanation": "至誠心地求哀。與隨便不同，是取結前的態度。"
+     },
+     {
+      "term": "隨手結取",
+      "explanation": "隨手取一個結。與揀擇不同，近釋說應修隨手取之，不宜揀擇。"
+     },
+     {
+      "term": "精祈一行",
+      "explanation": "專一祈求一種修行。與貪求多行不同，近釋說各安標記者精祈一行也。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0037",
+     "quote": "各安標記者，精祈一行也。",
+     "supports": "各安標記者，精祈一行也"
+    },
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0037",
+     "quote": "若自信一門，則不須祈卜。",
+     "supports": "若自信一門，則不須祈卜"
+    },
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0037",
+     "quote": "若狐疑不決，即憑聖力以卜，應修隨手取之，不宜揀擇。",
+     "supports": "應修隨手取之"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「於二十五輪各安標記，至心求哀，隨手結取」：在二十五輪各安標記、至心求哀、隨手結取，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "通潤近釋引句回對 X10n0259_j05_p0037「各安標記者，精祈一行也。」；通潤近釋引句回對 X10n0259_j05_p0037「若自信一門，則不須祈卜。」；通潤近釋引句回對 X10n0259_j05_p0037「若狐疑不決，即憑聖力以卜，應修隨手取之，不宜揀擇。」。三條引句為完整句；說話者是通潤；取各安標記精祈一行之釋。",
+    "q4_landing": "落點止於隨手結取。",
+    "q5_terms": "專名清單：各安標記→已釋；至心求哀→已釋；隨手結取→已釋；精祈一行→已釋。",
+    "q6_redundancy": "與前一句威儀不同，這句為取輪的方法。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0087_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "tongrun_yuanjue_jinshi"
+   ],
+   "content": {
+    "literal_translation": "依所取的結開示，便知道是頓是漸；一念疑悔，就不能成就。」",
+    "colloquial_translation": "照著取到的結來開示，就知道該頓修或漸修；只要一念疑悔，便不成就。」",
+    "dharma_analysis": "取結之後的結果：依結開示便知頓漸，一念疑悔即不成就。近釋說隨手取結，依所取結開而示之，便知頓漸，莫貪餘觀；若存一念疑悔，則心不專而志不一，即不成就；又說頓修即末後一輪，漸修即二十四輪。",
+    "terms": [
+     {
+      "term": "頓漸",
+      "explanation": "頓修與漸修。與同一種修法不同，近釋說頓修即末後一輪，漸修即二十四輪。"
+     },
+     {
+      "term": "依結開示",
+      "explanation": "依所取之結開示所修。與自行揀擇不同，近釋說依所取結開而示之。"
+     },
+     {
+      "term": "疑悔",
+      "explanation": "懷疑與後悔。與一心專注不同，近釋說存一念疑悔則心不專而志不一。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0037",
+     "quote": "故隨手取結，依所取結，開而示之，便知頓漸，莫貪餘觀。",
+     "supports": "便知頓漸"
+    },
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0037",
+     "quote": "若存一念疑悔，則心不專而志不一，即不成就矣。",
+     "supports": "若存一念疑悔"
+    },
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0039",
+     "quote": "頓漸修者，頓修即末後一輪，漸修即二十四輪也。",
+     "supports": "頓修即末後一輪"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「依結開示便知頓漸，一念疑悔即不成就」：依結開示便知頓漸、一念疑悔則不成就，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "通潤近釋引句回對 X10n0259_j05_p0037「故隨手取結，依所取結，開而示之，便知頓漸，莫貪餘觀。」；通潤近釋引句回對 X10n0259_j05_p0037「若存一念疑悔，則心不專而志不一，即不成就矣。」；通潤近釋引句回對 X10n0259_j05_p0039「頓漸修者，頓修即末後一輪，漸修即二十四輪也。」。三條引句為完整句；說話者是通潤；取取結頓漸與疑悔之釋之釋。",
+    "q4_landing": "落點止於即不成就。",
+    "q5_terms": "專名清單：頓漸→已釋；依結開示→已釋；疑悔→已釋。",
+    "q6_redundancy": "與前一句取輪方法不同，這句為取結的結果。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0088_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongmi_yuanjue_lueshu"
+   ],
+   "content": {
+    "literal_translation": "這時，世尊想要再宣說這個意思，便說偈：",
+    "colloquial_translation": "那時世尊想把這個道理再講一遍，就用偈頌說：",
+    "dharma_analysis": "轉語「爾時，世尊欲重宣此義而說偈言」，由長行轉入偈頌：世尊要把前面所說再宣說一遍，改用偈頌。略疏說偈有伽陀與祇夜兩種，祇夜意為應頌，是頌長行；此經的偈都是祇夜；又說此段五偈但重諷長行，更無別義。",
+    "terms": [
+     {
+      "term": "世尊",
+      "explanation": "佛的通號，梵名 Bhagavat，意為世間所尊者。與如來的稱呼不同，世尊是眾德總號。"
+     },
+     {
+      "term": "重宣",
+      "explanation": "再宣說一次。與另說新義不同，略疏說偈但重諷長行，更無別義。"
+     },
+     {
+      "term": "祇夜",
+      "explanation": "梵語 geya，意譯應頌。與孤起偈伽陀不同，是頌長行的偈。"
+     },
+     {
+      "term": "偈",
+      "explanation": "偈頌，整齊的詩句。與長行散文不同，是重頌前說之體。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongmi_yuanjue_lueshu",
+     "paragraph_ref": "T39n1795_j01_p0225",
+     "quote": "二、祇夜，此云應頌，頌長行也，或為鈍根重說、或為後來之徒、或為增明前說故，今此經偈皆祇夜也。",
+     "supports": "或為鈍根重說"
+    },
+    {
+     "master_id": "zongmi_yuanjue_lueshu",
+     "paragraph_ref": "T39n1795_j01_p0226",
+     "quote": "然此段中五偈，但重諷長行，更無別義，故如次依前四段科之。",
+     "supports": "然此段中五偈"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「爾時，世尊欲重宣此義而說偈言」：世尊要以偈重宣前義，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "宗密略疏引句回對 T39n1795_j01_p0225「二、祇夜，此云應頌，頌長行也，或為鈍根重說、或為後來之徒、或為增明前說故，今此經偈皆祇夜也。」；宗密略疏引句回對 T39n1795_j01_p0226「然此段中五偈，但重諷長行，更無別義，故如次依前四段科之。」。二條引句為完整句；說話者是宗密；取祇夜應頌長行之釋。",
+    "q4_landing": "落點止於說偈言。",
+    "q5_terms": "專名清單：世尊→已釋；重宣→已釋；祇夜→已釋；偈→已釋。",
+    "q6_redundancy": "與前一句取結不同，這句為轉入偈頌。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0089_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "insufficient_excerpt": true,
+   "content": {
+    "literal_translation": "「辯音，你應當知道：一切菩薩，無礙清淨的智慧，都依禪定而生。",
+    "colloquial_translation": "辯音啊，你要明白：所有菩薩無礙、清淨的智慧，都是靠禪定生出來的。",
+    "dharma_analysis": "辯音汝當知，一切諸菩薩，無礙清淨慧，皆依禪定生，是偈頌的第一偈：呼辯音菩薩要知道，一切菩薩的無礙清淨之慧，都依禪定而生。這一偈重述長行所說三觀與二十五輪的前提，把一切修行的慧歸到禪定這個根源：慧不離定，無礙清淨之慧由定而發，並非離開修習另有所得。",
+    "terms": [
+     {
+      "term": "辯音",
+      "explanation": "辯音菩薩。與威德自在不同，是本章請法者。"
+     },
+     {
+      "term": "無礙清淨慧",
+      "explanation": "沒有障礙而清淨的智慧。與有礙的分別慧不同，是菩薩由禪定所發。"
+     },
+     {
+      "term": "禪定",
+      "explanation": "梵語 dhyāna 與三摩地的總稱，使心專一不亂。與散亂不同，是慧所依的根源。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "默唸「辯音汝當知，一切諸菩薩，無礙清淨慧，皆依禪定生」：菩薩無礙清淨慧皆依禪定而生，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "本句無可引的直釋，依句本身的字義與前後語勢落筆，不引據。已查本句摘錄段落：T39n1795_j02_p0742、T39n1795_j02_p0743、T39n1795_j02_p0744、T39n1795_j02_p0745、X09n0243_j03_p0914、X09n0243_j03_p0915、X09n0243_j03_p0916、X09n0243_j03_p0917、X10n0259_j05_p0037、X10n0259_j05_p0038、X10n0259_j05_p0039、X10n0259_j05_p0040。",
+    "q4_landing": "落點止於皆依禪定生。",
+    "q5_terms": "專名清單：辯音→已釋；無礙清淨慧→已釋；禪定→已釋。",
+    "q6_redundancy": "與前一句轉語不同，這句為第一偈。"
+   }
+  },
+  {
+   "sentence_id": "T17n0842_001_p0089_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "tongrun_yuanjue_jinshi"
+   ],
+   "content": {
+    "literal_translation": "所謂奢摩他、三摩提、禪那，這三法有頓修、漸修，共有二十五種。",
+    "colloquial_translation": "所說的奢摩他、三摩提和禪那，這三種方法有頓有漸地修，共二十五種。",
+    "dharma_analysis": "所謂奢摩他、三摩提、禪那，三法頓漸修，有二十五種，是偈對三觀與二十五輪的總括：奢摩他、三摩提、禪那三法，頓修漸修，共有二十五種。近釋說頓修即末後一輪，漸修即二十四輪；二十五種的差別在於三觀單修、互修、圓修的組合，並非另立新的法門，而是把前面說過的三觀逐一組合清楚。",
+    "terms": [
+     {
+      "term": "奢摩他",
+      "explanation": "梵語 śamatha，意譯止、寂靜。與觀不同，是以止息念慮為行的第一種方便。"
+     },
+     {
+      "term": "三摩提",
+      "explanation": "即三摩鉢提，意譯等至。與止不同，是起幻智的第二種方便。"
+     },
+     {
+      "term": "禪那",
+      "explanation": "梵語 dhyāna，意譯靜慮。與單取靜或單取幻不同，是不取幻化與靜相的第三種方便。"
+     },
+     {
+      "term": "頓漸修",
+      "explanation": "頓修與漸修。與單一次第不同，近釋說頓修即末後一輪，漸修即二十四輪。"
+     },
+     {
+      "term": "二十五種",
+      "explanation": "由三觀組合成的二十五輪。與單一觀行不同，是三法頓漸修的總數。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "tongrun_yuanjue_jinshi",
+     "paragraph_ref": "X10n0259_j05_p0039",
+     "quote": "頓漸修者，頓修即末後一輪，漸修即二十四輪也。",
+     "supports": "漸修即二十四輪也"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "默唸「所謂奢摩他、三摩提、禪那，三法頓漸修，有二十五種」：三法頓漸修共有二十五種，無歧義。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "通潤近釋引句回對 X10n0259_j05_p0039「頓漸修者，頓修即末後一輪，漸修即二十四輪也。」。一條引句為完整句；說話者是通潤；取頓修末後一輪、漸修二十四輪之釋。",
+    "q4_landing": "落點止於有二十五種。",
+    "q5_terms": "專名清單：奢摩他→已釋；三摩提→已釋；禪那→已釋；頓漸修→已釋；二十五種→已釋。",
+    "q6_redundancy": "與前一句第一偈不同，這句為三法總括。"
+   }
+  }
+ ]
+}
