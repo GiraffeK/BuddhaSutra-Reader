@@ -5055,8 +5055,22 @@ mark.comm-hit {
   60% { box-shadow: 0 0 46px 14px rgba(232,201,138,0.6); }
   100% { box-shadow: 0 0 24px 6px rgba(232,201,138,0.4); }
 }
+/* Ver2.63：受持經句呼吸光暈（使用者 2026-12-20 截圖要求）——3 秒緩慢明暗往返，
+   只動 text-shadow 與 opacity，不改尺寸/行高，不造成版面位移；祈請頁與首頁祈請卡共用 */
+@-webkit-keyframes prayerBreathe {
+  0%, 100% { text-shadow: 0 0 0 rgba(201,150,63,0); opacity: 0.94; }
+  50% { text-shadow: 0 0 12px rgba(201,150,63,0.5), 0 0 3px rgba(201,150,63,0.35); opacity: 1; }
+}
+@keyframes prayerBreathe {
+  0%, 100% { text-shadow: 0 0 0 rgba(201,150,63,0); opacity: 0.94; }
+  50% { text-shadow: 0 0 12px rgba(201,150,63,0.5), 0 0 3px rgba(201,150,63,0.35); opacity: 1; }
+}
+.prayer-breathe {
+  -webkit-animation: prayerBreathe 3s ease-in-out infinite;
+  animation: prayerBreathe 3s ease-in-out infinite;
+}
 @media (prefers-reduced-motion: reduce) {
-  .prayer-chant-line, .prayer-card {
+  .prayer-chant-line, .prayer-card, .prayer-breathe {
     -webkit-animation: none;
     animation: none;
   }
