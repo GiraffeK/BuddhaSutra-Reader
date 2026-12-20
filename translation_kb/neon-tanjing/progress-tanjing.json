@@ -8,7 +8,7 @@
  "start_batch": 1,
  "total_batches": 51,
  "total_sentences_to_translate": 1502,
- "state": "not_started",
+ "state": "awaiting_checkpoint",
  "current_segment": 1,
  "segments": [
   {
@@ -17,8 +17,15 @@
     1,
     15
    ],
-   "status": "pending",
-   "checkpoint": null
+   "status": "checkpoint",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "segment": 1,
+    "batches": "001-015",
+    "done": 15,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
   },
   {
    "segment": 2,
@@ -51,123 +58,123 @@
  "batches": {
   "001": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-001.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "首次通過自檢"
   },
   "002": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-002.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次修正名相/引據後通過自檢"
   },
   "003": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-003.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次修正名相/引據後通過自檢"
   },
   "004": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-004.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "首次通過自檢"
   },
   "005": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-005.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "首次通過自檢"
   },
   "006": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-006.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次修正名相/引據後通過自檢"
   },
   "007": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-007.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次修正名相/引據後通過自檢"
   },
   "008": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-008.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "首次通過自檢"
   },
   "009": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-009.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次修正名相/引據後通過自檢"
   },
   "010": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-010.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次修正名相/引據後通過自檢"
   },
   "011": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-011.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "首次通過自檢"
   },
   "012": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-012.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次修正名相/引據後通過自檢"
   },
   "013": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-013.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "首次通過自檢"
   },
   "014": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-014.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次修正名相/引據後通過自檢"
   },
   "015": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-015.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次修正名相/引據後通過自檢"
   },
   "016": {
    "segment": 2,
