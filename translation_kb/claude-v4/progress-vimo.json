@@ -3,7 +3,7 @@
   "sutra_name": "維摩詰所說經",
   "version_id": "v4_claude_1",
   "state": "awaiting_checkpoint",
-  "current_segment": 6,
+  "current_segment": 7,
   "queue_note": "Claude 佇列：圓覺 → 維摩詰 → 楞伽（使用者 2026-12-20 07:50 定）；開工由圓覺經第 3 段組裝後的裁決訊息觸發，未收到開工訊息前不得處理本經任何批次",
   "segments": [
     {
@@ -74,7 +74,7 @@
       ],
       "batch_count": 5,
       "sentence_count": 62,
-      "status": "pending"
+      "status": "checkpoint"
     }
   ],
   "batches": {
@@ -1182,58 +1182,57 @@
     "121": {
       "segment": 7,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-121.json",
+      "self_check": "pass",
+      "retries": 3,
       "note": ""
     },
     "122": {
       "segment": 7,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-122.json",
+      "self_check": "pass",
+      "retries": 3,
       "note": ""
     },
     "123": {
       "segment": 7,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-123.json",
+      "self_check": "pass",
+      "retries": 3,
       "note": ""
     },
     "124": {
       "segment": 7,
       "sentences": 15,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-124.json",
+      "self_check": "pass",
+      "retries": 3,
       "note": ""
     },
     "125": {
       "segment": 7,
       "sentences": 2,
-      "status": "pending",
-      "output_file": null,
-      "self_check": "pending",
-      "retries": 0,
+      "status": "done",
+      "output_file": "output/vimo/out-batch-125.json",
+      "self_check": "pass",
+      "retries": 1,
       "note": ""
     }
   },
-  "last_msg_read": 23,
+  "last_msg_read": 25,
   "checkpoint": {
     "state": "CHECKPOINT",
     "sutra": "vimo",
-    "segment": 6,
-    "batches": "101-120",
-    "done": 20,
+    "segment": 7,
+    "batches": "121-125",
+    "done": 5,
     "failed": [],
-    "rework": "msg-022/023 退回 101、104、109、111、114、116、117、119、120，已重交",
-    "awaiting": "Muse 複驗"
+    "awaiting": "Muse 三層門驗收"
   }
 }
