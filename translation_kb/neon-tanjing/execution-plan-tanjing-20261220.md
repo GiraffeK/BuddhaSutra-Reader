@@ -6,7 +6,9 @@
 ## 名詞先講清楚（之後才用短稱）
 
 - **批**：一次交給 Neon 翻譯的一包經文。本計畫每批 30 句（最後一批 2 句），例如 batch-001 是第 1 批、含 30 句。
-- **段**：把連續幾批綁在一起交驗收的一組。本計畫每段 15 批、450 句（最後一段 6 批、152 句），例如第 1 段（短稱 T1）是 batch-001 到 batch-015。Neon 譯完整段上傳後停下，Muse 段末驗收，通過才譯下一段。
+- **段**：把連續幾批綁在一起交驗收的一組。本計畫每段 15 批、450 句（最後一段 6 批、152 句），例如第 1 段（短稱 T1）是 batch-001 到 batch-015。Neon 譯完整段上傳後輪詢裁決檔，Muse 段末驗收並把裁決推上分支，Neon 讀到通過裁決即譯下一段。
+- **裁決檔**：Muse 段末驗收後寫給 Neon 的判決檔案，放在分支 `translation_kb/neon-tanjing/messages/`，檔名 `verdict-<三位序號>-<段名>.md`（例如 `verdict-001-T1.md`），序號自 001 起跨段遞增。
+- **輪詢**：Neon 上傳後每約 3 分鐘 fetch 分支、檢查有沒有新裁決檔的等待方式，上限約 90 分鐘；逾時停下回報，使用者以貼上文字備援。協定全文見分支 `messages/msg-001-polling-protocol.md`（2026-12-20 08:49 使用者定案，比照 Claude 線）。
 - **v4**：新一版譯文的版本代號（本站第四代譯文）。例如壇經句的 v4 譯文版本編號寫作 `v4_gemini_1`，意思是「第四代、Gemini 產出、第 1 版」；舊的 v2、v3 譯文保留不刪。
 - **判釋**：古大德註疏裡解釋經文義理的文字。例如丁福保解釋「無念即正念也」的那段話，就是判釋；它與「註疏引用經文本身的那段引文」不同（後者叫牒文，只作定位用，不能當判釋引據）。
 - **錨定**：把一句經文對應到註疏的某一段文字的對應動作。例如經文「無念為宗」對應到丁福保箋註的第幾段——逐字對得上叫「逐字錨定」，逐字對不上、改用前後順序最近的一段叫「順序錨定」。
@@ -19,9 +21,9 @@
 ## 一、佇列位置與開跑時點
 
 - **裁示**：使用者 2026-12-20 08:18 定——Neon（Gemini，跑在 Antigravity 上）與 Claude Code 並行啟動 v4 重譯，**六祖壇經先**，之後依序解深密→占察→十輪。Claude 線同時跑圓覺→維摩詰→楞伽，兩線分支與資料夾完全隔離，互不干擾。
-- **隔離方式**：Claude 用原資料夾＋`claude-v4` 分支；Neon 用**第二個 clone 資料夾**＋`neon-tanjing` 分支。兩邊不共用工作區、不共用分支，git 操作互不打架（操作步驟見第八節）。
+- **隔離方式**：Claude 用原資料夾＋`claude-v4` 分支；Neon 用**第二個工作資料夾（git worktree `BuddhaSutra-Reader-neon`）**＋`neon-tanjing` 分支，永久停留在 neon-tanjing、不得切回 main。兩邊不共用工作區、不共用分支，git 操作互不打架（操作步驟見第八節）。
 - **輸入包狀態**：已建好，在本包 `input/tanjing/`——batch-001 到 batch-051，共 1,502 句全數待譯（無跳譯句；句表與站上 T48n2008 translations 逐句一致，含目錄、序贊、經題與附錄尾句）。包內已有 `progress-tanjing.json`、`progress-tracker-tanjing.csv`、`gemini-retranslation-spec-20261218.md` 與 `input/tanjing/manifest.json`（批清單與句號範圍）。
-- **開跑前置（Muse 做）**：在 GitHub 自 main 建立櫃台分支 `neon-tanjing` 並合入本包（`translation_kb/neon-tanjing/`）；使用者在第二 clone 切到該分支即可開跑。若開跑時分支尚不存在，啟動指令範本 B 內含備援：Neon 以 `checkout -b neon-tanjing origin/main` 自行建立並 `push -u` 上傳（細節見啟動指令檔）。
+- **開跑前置（Muse 做）**：在 GitHub 自 main 建立櫃台分支 `neon-tanjing` 並合入本包（`translation_kb/neon-tanjing/`）；使用者以 worktree 開第二工作資料夾停留在該分支即可開跑。若開跑時分支尚不存在，啟動指令範本 B 內含備援：Neon 以 `checkout -b neon-tanjing origin/main` 自行建立並 `push -u` 上傳（細節見啟動指令檔）。
 
 ## 二、批與段表
 
@@ -38,7 +40,7 @@
 
 句型分布（全經，驗收分工用）：敘事句 1,099、呼告/承接句 314、判釋句 42、列舉句 47。
 
-每段的停點節奏：**段首停點已取消**（使用者 2026-12-20 08:03 定案）——Neon 段內逐批連續譯完、整段上傳後停下，Muse 段末驗收（段首批於段末全查），通過、使用者核准組裝後，才放行下一段。
+每段的停點節奏：**段首停點已取消**（使用者 2026-12-20 08:03 定案）——Neon 段內逐批連續譯完、整段上傳後進入等待裁決輪詢，Muse 段末驗收（段首批於段末全查）後**先把裁決檔推上 neon-tanjing 分支**，Neon 讀到通過裁決即續跑下一段，組裝（使用者點核准卡）與下一段翻譯並行。輪詢上限約 90 分鐘，逾時 Neon 停下回報、使用者貼備援文字。
 
 ## 三、註疏分工
 
@@ -59,13 +61,13 @@
 
 1. **機械門**：`validate_segment.py`（repo `scripts/neon_import/`）逐批檢查：句號對齊、引據逐字在判釋段、法義字數落入 char_band、繁簡、流程詞、名相承載。硬失敗句退回 Neon 返工。
 2. **語意複核（三層門加寬版）**：呼告/承接、定性、無判釋、列舉四類全查；敘事句每批種子抽 5 句，缺陷率 >15% 該批全量複核；段首批於段末全查。定性專查：自性/無念/無相/無住、頓悟、定慧等持、能所定性、說話者立場（六祖與韋使君、神會、法達等問答逐位）、神秀偈/惠能偈/臥輪偈逐偈對位。
-3. **判決**：輕微句 Muse 直接小修（修訂對照先給使用者看）；誤譯句產返工清單，使用者貼給 Neon 只重做問題句。
+3. **判決**：輕微句 Muse 直接小修（修訂對照先給使用者看）；誤譯句寫入裁決檔返工清單。判決後先把裁決檔 `messages/verdict-<序號>-<段名>.md` 推上 neon-tanjing 分支（序號自 001 起），Neon 輪詢讀到即自動續跑或只重做問題句；通知使用者時附備援貼上文字（標明 Neon 輪詢逾時才需要貼）。
 4. **組裝**：通過後以最新 main 為基底，`assemble_tanjing.py` 組裝 `v4_gemini_1` 進 canons `T_20_諸宗部/T48n2008_六祖大師法寶壇經/translations/001.json`（壇經無 bundle，不雙寫），跑 SQA 全套，使用者核准（核准卡）才上線。櫃台分支永遠不自動併入 main。
 
 ## 五、額度
 
-- 庫存 349 credits（2026-12-19 購 500、楞嚴用 151）；Neon 燃燒約 0.84 credits/句，每批 30 句約 25 credits。
-- 349 credits 約夠 T1 前 13 批；全經 1,502 句約需 1,262 credits。Gemini 每週額度已於 2026-12-20 約 07:26 重置。
+- 額度以百分比窗計量（週額度窗＋5 小時額度窗）：2026-12-20 08:47 開跑水位為週剩 94%（6 天 22 小時後重置）、5 小時剩 92%（4 小時 45 分後重置）。段末請使用者截圖額度畫面，核對每段實際消耗百分比，再修正後續段估算。
+- 舊計量參考：庫存 349 credits（2026-12-19 購 500、楞嚴用 151）、燃燒約 0.84 credits/句（全經約 1,262 credits）——僅作歷史換算，實際以百分比窗為準。
 - 額度不足時照啟動指令「額度停點規則」：停在批邊界、先上傳已完成批、回報停點；絕不刪句省額度。補購與否由使用者裁示。
 - 模型用 **Neon Medium**（使用者 2026-12-19 定案 Medium 以控燃燒）；Antigravity 介面若顯示 High 檔，開跑前切 Medium。
 
@@ -75,16 +77,16 @@
 - **分支上傳連續失敗兩次**：該段改手動上傳——使用者把 `output/` 該段檔案＋`progress-tanjing.json`＋`progress-tracker-tanjing.csv` 壓縮上傳到 WhatsApp，Muse 照樣驗收。
 - **Neon 中途當機或某批自檢不過**：progress-tanjing.json 逐批記錄；自檢不過的批標記 failed、續跑下一批，段末一併回報，補做只做該批。
 
-## 七、第二 clone 操作步驟（使用者做，約五分鐘）
+## 七、第二工作資料夾操作步驟（使用者做，約五分鐘；2026-12-20 已完成）
 
-1. 在電腦另開一個資料夾 clone（不要用 Claude Code 正在用的那個資料夾）：`git clone https://github.com/GiraffeK/BuddhaSutra-Reader.git BuddhaSutra-Reader-Neon`（資料夾名可自訂）。
-2. 進資料夾切分支：`git checkout neon-tanjing`（Muse 已建好分支並合入任務包，`translation_kb/neon-tanjing/` 內應有本包全部檔案）。
-3. 用 Antigravity 開啟這個第二資料夾，模型切 Neon Medium。
-4. 把啟動指令檔的「指令全文」貼給 Neon agent，開跑。段末 Neon 自行上傳櫃台分支並停下回報；你把回報轉給 Muse（或等分支監視通知），驗收通過後回 Neon「驗收通過，續跑下一段」。
+1. 在現有資料夾終端機執行：`git fetch origin`，再 `git worktree add ..\BuddhaSutra-Reader-neon neon-tanjing`（不要用 Claude Code 正在用的那個資料夾跑 Neon 工作）。
+2. 用 Antigravity 開啟 `BuddhaSutra-Reader-neon` 資料夾，確認分支顯示 `neon-tanjing`，模型切 Neon Medium。
+3. 把啟動指令檔的「指令全文」貼給 Neon agent，開跑。段末 Neon 自行上傳櫃台分支、停留在 neon-tanjing 並輪詢裁決檔自動續跑；你只需在組裝推送時點核准卡，Neon 輪詢逾時才貼備援文字。
 
 ## 八、開跑檢查清單
 
-- [ ] 第二 clone 已切 neon-tanjing 分支，`translation_kb/neon-tanjing/input/tanjing/` 有 batch-001–051
-- [ ] Antigravity 模型＝Neon Medium
-- [ ] 當日可用額度確認（庫存 349 credits 起步）
-- [ ] 啟動指令全文已貼給 Neon
+- [x] 第二工作資料夾（worktree）已停留在 neon-tanjing 分支，`translation_kb/neon-tanjing/input/tanjing/` 有 batch-001–051
+- [x] Antigravity 模型＝Neon Medium
+- [x] 當日可用額度確認（開跑水位週剩 94%、5 小時剩 92%）
+- [x] 啟動指令全文已貼給 Neon（2026-12-20 08:42 開跑）
+- [x] 輪詢協定 msg-001 已推上分支（段末自動續跑，逾時備援貼文）

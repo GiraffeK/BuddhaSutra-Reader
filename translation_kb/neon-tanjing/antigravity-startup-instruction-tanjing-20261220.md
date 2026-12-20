@@ -9,8 +9,8 @@
 1. **經與範圍**：六祖大師法寶壇經（T48n2008，宗寶本）1 卷、1,502 句全數重譯（無跳譯句；句表與站上 translations 逐句一致，含目錄、序贊、經題與附錄尾句）。
 2. **段數**：四段（T1–T4），每段 15 批（末段 6 批）。
 3. **櫃台分支與資料夾**：分支 `neon-tanjing`、工作資料夾 `translation_kb/neon-tanjing/`。本線跑在**第二個 clone 資料夾**，與 Claude Code 的資料夾及 `claude-v4` 分支完全隔離，互不干擾。
-4. **段首停點已取消**（使用者 2026-12-20 08:03 定案）：不再每段第一批停下等裁示；段內逐批連續譯完、整段上傳後停下等段末驗收，段首批由 Muse 於段末全查。
-5. **壇經專條**：指令全文內含歷段實測累積的現行回饋十一條，加壇經專條六條；額度停點規則沿用（庫存 349 credits 起步）。
+4. **段首停點已取消**（使用者 2026-12-20 08:03 定案）：不再每段第一批停下等裁示；段內逐批連續譯完、整段上傳後停下等段末驗收，段首批由 Muse 於段末全查。**段末交接改自動輪詢**（使用者 2026-12-20 08:49 定案）：上傳後 Neon 自己輪詢分支上的裁決檔（`messages/verdict-<序號>-<段名>.md`）自動續跑，不再靠使用者貼回續跑文字；協定全文見分支 `translation_kb/neon-tanjing/messages/msg-001-polling-protocol.md`，自 T1 段末起生效。
+5. **壇經專條**：指令全文內含歷段實測累積的現行回饋十一條，加壇經專條六條；額度停點規則沿用（開跑額度水位 2026-12-20 08:47 實測：Gemini 週額度剩 94%、5 小時額度剩 92%；舊 credits 庫存 349 為歷史計量，實際消耗以百分比窗核對）。
 
 分支建立方式：`neon-tanjing` 由 Muse 於開跑前在 GitHub 自 main 建立並合入任務包；若 Neon 開跑時發現遠端尚無此分支，範本 B 內含備援——以 `checkout -b neon-tanjing origin/main` 自行建立並 `push -u` 上傳，不必停工等 Muse。
 
@@ -25,13 +25,15 @@
 - **批**：一次翻譯的一包經文，每批 30 句（末批 2 句）。例如 batch-001 是第 1 批。
 - **段**：15 批、450 句為一段（第 4 段 6 批、152 句），共 4 段。Neon 譯完整段上傳後停下交驗收，通過才譯下一段。
 - **判釋**：古大德註疏裡解釋經文義理的文字（例如丁福保解釋「無念即正念也」的那段話）；與之相對，註疏引用經文本身的引文段叫「牒文」，只作定位、不能當判釋引據。
-- **credits（額度單位）**：Antigravity 計量 Neon 用量的單位，歷段實測每句約耗 0.84 credits；額度用完 Neon 會停，停點規則見指令全文。
+- **額度**：Antigravity 以百分比窗計量 Gemini 用量（週額度窗＋5 小時額度窗）；2026-12-20 開跑水位為週剩 94%、5 小時剩 92%。舊計量單位 credits 歷段實測每句約耗 0.84（庫存 349），僅作歷史換算參考；實際消耗以百分比窗為準，段末核對。額度用完 Neon 會停，停點規則見指令全文。
+- **裁決檔**：Muse 段末驗收後寫給 Neon 的判決檔案，放在分支 `translation_kb/neon-tanjing/messages/`，檔名 `verdict-<三位序號>-<段名>.md`（例如 `verdict-001-T1.md`）。Neon 上傳後輪詢此資料夾，讀到新裁決即自動續跑或返工。
+- **輪詢**：上傳後每約 3 分鐘自己 fetch 分支、檢查有沒有新裁決檔的等待方式，上限約 90 分鐘；逾時停下回報，使用者以貼上文字備援。
 
 ## 佈局（你先做這三步）
 
-1. 在電腦另開第二個 clone 資料夾（不要用 Claude Code 正在用的那個）：`git clone https://github.com/GiraffeK/BuddhaSutra-Reader.git BuddhaSutra-Reader-Neon`，進資料夾 `git checkout neon-tanjing`。任務包已合入分支，`translation_kb/neon-tanjing/` 內應有 `gemini-retranslation-spec-20261218.md`、`antigravity-startup-instruction-tanjing-20261220.md`、`execution-plan-tanjing-20261220.md`、`progress-tanjing.json`、`progress-tracker-tanjing.csv`、`input/tanjing/`。`.gitignore` 不要動。
+1. 在現有資料夾終端機開第二個工作資料夾（git worktree，不要用 Claude Code 正在用的那個資料夾跑 Neon 工作）：`git fetch origin`，再 `git worktree add ..\BuddhaSutra-Reader-neon neon-tanjing`。任務包已合入分支，`translation_kb/neon-tanjing/` 內應有 `gemini-retranslation-spec-20261218.md`、`antigravity-startup-instruction-tanjing-20261220.md`、`execution-plan-tanjing-20261220.md`、`progress-tanjing.json`、`progress-tracker-tanjing.csv`、`input/tanjing/`、`messages/msg-001-polling-protocol.md`。`.gitignore` 不要動；此資料夾永久停留在 neon-tanjing，不得切回 main。
 2. 用 Antigravity 開啟這個第二資料夾，模型切 **Neon Medium**（控額度燃燒；介面若顯示 High 檔，開跑前切 Medium）。
-3. 把下方「指令全文」貼給 Antigravity 的 Neon agent。開跑前先確認當日可用額度（庫存 349 credits 約夠 T1 前 13 批）。
+3. 把下方「指令全文」貼給 Antigravity 的 Neon agent。開跑前先確認當日可用額度（開跑水位：週剩 94%、5 小時剩 92%）。段末交接為自動輪詢（見 `messages/msg-001-polling-protocol.md`），你只需在組裝推送時點核准卡；Neon 輪詢逾時才需要你貼備援文字。
 
 ## 指令全文（貼給 Antigravity Neon agent）
 
@@ -49,7 +51,7 @@
 (3) Bulletin.json：只在遇到需要外部支援而卡住時依 repo 規則疊加一筆（附 timestamp）；不觸發停工、不得加入段末 commit；卡住時仍以向使用者回報為主。
 除上述三檔外，.agent-rules、.antigravityrules 不得修改。
 -.gitignore 不要修改。logs/ 與 input/ 未追蹤是正常狀態，不需處理；上傳白名單永遠不會包含它們。
-- git 寫入只允許以下三種，且全部以覆寫 test_safe_command.py 執行：切換分支（checkout）、在 neon-tanjing 分支上 commit 白名單檔案、push neon-tanjing。絕對不得 push main、不得 force push、不得 git add -A（全加）、不得 merge、不得 git pull（pull 會把 main 合併進當前分支；需要下載更新時只用 fetch）。
+- git 寫入只允許以下四種，且全部以覆寫 test_safe_command.py 執行：切換分支（checkout，僅限切到 neon-tanjing 與還原 test_safe_command.py，不得切回 main——本資料夾是 neon-tanjing 專用 worktree，永久停留在 neon-tanjing）、在 neon-tanjing 分支上 commit 白名單檔案、push neon-tanjing、rebase（僅限把自己未推送的白名單 commit rebase 到 origin/neon-tanjing 之上，衝突停下回報）與快轉同步（git merge --ff-only origin/neon-tanjing，僅限同步裁決檔）。絕對不得 push main、不得 force push、不得 git add -A（全加）、不得一般 merge、不得 git pull（pull 會把 main 合併進當前分支；需要下載更新時只用 fetch）。messages/ 是 Muse 專屬寫入區，你永遠不得 commit 或修改 messages/ 內的檔案。
 - 若任何步驟需要動到邊界外的檔案，或下述硬檢查任一不過：停下來回報使用者，不要自行執行、不要繞過。
 
 任務範圍：六祖大師法寶壇經（T48n2008，宗寶本）1 卷，batch-001 起譯至 batch-051，共 51 批、1,502 句全數重譯（無跳譯句；經題句與序贊句照譯）。譯文直接進 v4：每筆 version_id=v4_gemini_1。註疏依據：主註丁福保《六祖大師法寶壇經箋註》（G155n2590，逐句箋註：牒文段引經文、判釋段訓詁釋義），輔註演培《六祖壇經講記》（YP11n0017，白話講解與科判補充）。許聖可《法寶壇經解義》、宗密《禪源諸詮集都序》、蓮池《正訛集》未入包，不得引用。
@@ -103,7 +105,7 @@
 
 額度停點規則：
 - 每批開工前估計額度：本批 30 句約耗 25 credits（0.84×30）。額度不足以完成整批時，該批不開工，停在批邊界。
-- 停點時：在 progress-tanjing.json 將當前批 status 保持 pending、note 寫明「額度停點：停於 batch-NNN 之前，待額度重置/補購」；已完成批照常 done。段內已有完成批時，依段末程序先上傳已完成批（commit 訊息註明「額度停點，未完成批 XXX–YYY」），切回 main，停下回報使用者（停點批號、已完成批數、估計餘量）。
+- 停點時：在 progress-tanjing.json 將當前批 status 保持 pending、note 寫明「額度停點：停於 batch-NNN 之前，待額度重置/補購」；已完成批照常 done。段內已有完成批時，依段末程序先上傳已完成批（commit 訊息註明「額度停點，未完成批 XXX–YYY」），停留在 neon-tanjing，進入等待裁決輪詢（裁決會指示部分驗收結果與續跑時機），並回報使用者（停點批號、已完成批數、估計餘量）。不得切回 main。
 - 絕對不得為了省額度刪句、縮短法義、跳過自檢或合併批次；額度問題只用「停批邊界」處理。
 - 使用者回覆額度已重置或已補購後，自停點批續跑（前置檢查照舊；續跑中途批不重觸發任何停點）。
 
@@ -115,11 +117,12 @@ b. git status 中，translation_kb/neon-tanjing/ 之外、且不在豁免清單�
 c. 暫存清單（git -c core.quotepath=false diff --cached --name-only；core.quotepath=false 是讓中文檔名直接顯示、不要變成引號八進位碼，否則白名單比對會誤判）逐檔核對：只允許 translation_kb/neon-tanjing/output/out-batch-*.json（本段批號）、translation_kb/neon-tanjing/progress-tanjing.json、translation_kb/neon-tanjing/progress-tracker-tanjing.csv。出現任何其他路徑（尤其 frontend/、input/、logs/、test_safe_command.py、development-log.md）即停下回報。
 - 暫存方式：以範本 C 逐路徑 git add 上列白名單檔案（禁止 git add -A、禁止 git add.），範本 C 會先印出暫存清單，核對通過才 commit。
 - commit 訊息格式：「Neon 壇經第 N 段交作業（batch-XXX–YYY，完成 n 批、失敗 m 批）」。
-- push 只推 neon-tanjing：git push origin neon-tanjing。若 push 被拒（例如遠端已有更新）：停下回報使用者，不要 force push、不要 pull merge 自行處理。
-- push 成功後：以範本 D 先把 test_safe_command.py 還原成 repo 版本（git checkout -- test_safe_command.py，它是草稿執行器，還原不遺失任何東西），再切換回 main 分支，確認目前分支＝main（讓使用者的工作區回到正式書稿狀態）。development-log.md 與 Bulletin.json 的修改會跟著切回 main 的工作區，這是正常現象，在回報中註明即可，不要還原它們。切換時 output/ 的已上傳檔案會自工作區消失（它們存在櫃台快照與 GitHub 上，下一段切回櫃台即回來），這是正常現象，不要因此重譯或重建。input/ 與 logs/ 是未追蹤檔案，切換分支不會消失。
-- 停下回報使用者：段號、完成/失敗批號、每批驗證結果摘要、上傳的 commit 識別碼（短碼）、目前分支＝main、額度餘量估計。回報後等 Muse 驗收。
-- 未經使用者回覆「驗收通過，續跑下一段」之前，不得處理下一段任何批次。使用者交回返工清單時：先做每段開工前置檢查（切到 neon-tanjing 分支），只重做清單所列問題句（批號、檔名不變），重做後重跑該批自我驗證，progress-tanjing.json 該批 status 改 rework_done，進度總表改「返工重做待驗收」，依上傳程序再次上傳櫃台（commit 訊息加「返工」），切回 main，再次停下回報。
-- 驗收通過後：progress-tanjing.json 該段 status 改 passed、current_segment 加 1、state 改 running，續跑下一段（前置檢查照舊）。
+- push 只推 neon-tanjing：git push origin neon-tanjing。上傳前先 git fetch origin neon-tanjing 並檢查 messages/ 有無新協定訊息或裁決（有新 msg 先讀完）。若 push 被拒（遠端已前進，例如 Muse 推了裁決檔）：依 rebase 授權把自己未推送的白名單 commit rebase 到 origin/neon-tanjing 之上再 push；rebase 衝突才停下回報使用者，不要 force push、不要 pull merge 自行處理。
+- push 成功後：以範本 D 把 test_safe_command.py 還原成 repo 版本（git checkout -- test_safe_command.py，它是草稿執行器，還原不遺失任何東西），確認目前分支＝neon-tanjing 並停留在 neon-tanjing（本資料夾是專用 worktree，永久停留在 neon-tanjing，不得切回 main）。development-log.md 與 Bulletin.json 的修改留在工作區是正常現象，在回報中註明即可，不要還原它們。
+- 回報使用者一次：段號、完成/失敗批號、每批驗證結果摘要、上傳的 commit 識別碼（短碼）、目前分支＝neon-tanjing、額度餘量估計、已進入等待裁決輪詢；回報末尾加一行「建議開新對話」並附續跑貼上文字（見 messages/msg-001-polling-protocol.md 第 6 條範本）。
+- 等待裁決輪詢（取代舊版停下等使用者貼文）：自上傳成功起每約 3 分鐘 git fetch origin neon-tanjing，檢查 messages/ 是否出現序號大於 progress-tanjing.json 的 last_msg_read 的新裁決檔 verdict-<序號>-<段名>.md（last_msg_read 只記 verdict 序號，欄位不存在視為 0；未讀 msg-*.md 一併讀，檔名記入 read_msgs）。讀到裁決：快轉同步本地分支（git merge --ff-only origin/neon-tanjing）、把序號寫入 last_msg_read、依裁決執行。輪詢上限約 90 分鐘；逾時未見裁決，停下回報「等待裁決逾時」，停留在 neon-tanjing，結束回合（使用者會以貼上文字備援；收到貼文先 fetch 讀裁決檔原文，裁決內容以分支裁決檔為準）。協定全文見 messages/msg-001-polling-protocol.md，與本指令衝突時以 msg-001 為準。
+- 未讀到新裁決檔之前，不得處理下一段任何批次。裁決為返工時：只重做裁決返工清單所列問題句（批號、檔名不變），重做後重跑該批自我驗證，progress-tanjing.json 該批 status 改 rework_done，進度總表改「返工重做待驗收」，依上傳程序再次上傳櫃台（commit 訊息加「返工」），再次進入等待裁決輪詢。
+- 裁決為通過後：progress-tanjing.json 該段 status 改 passed、current_segment 加 1、state 改 running，依裁決的下一段指示與回饋續跑下一段（前置檢查照舊；Muse 組裝與你的下一段翻譯並行，不必等組裝完成）。使用者未開新對話時在原對話續跑，不得停滯等待貼文。
 
 test_safe_command.py 範本（依 repo 規則：把範本內容覆寫進 test_safe_command.py，只執行 python test_safe_command.py；範本中的段號、批號、檔案清單依實際情況改；git 指令一律帶 -c http.sslBackend=openssl，與 repo 現行檔案一致；status 與 diff 帶 -c core.quotepath=false，讓中文檔名直接顯示，避免白名單比對誤判）：
 
@@ -171,7 +174,7 @@ run(["git", "commit", "-m", MSG])
 run(["git", "-c", "http.sslBackend=openssl", "push", "origin", "neon-tanjing"])
 run(["git", "log", "-1", "--oneline"])
 
-範本 D（push 成功後：還原 test_safe_command.py 並切回 main）：
+範本 D（push 成功後：還原 test_safe_command.py 並確認停留在 neon-tanjing，不得切回 main）：
 import subprocess, sys
 def run(cmd):
 print(">>>", " ".join(cmd))
@@ -179,8 +182,7 @@ r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors
 print(r.stdout); print(r.stderr, file=sys.stderr)
 if r.returncode!= 0: sys.exit(r.returncode)
 run(["git", "checkout", "--", "test_safe_command.py"])
-run(["git", "checkout", "main"])
-run(["git", "branch", "--show-current"])
+run(["git", "branch", "--show-current"])  # 必須顯示 neon-tanjing，不得切回 main
 run(["git", "-c", "core.quotepath=false", "status", "--porcelain=v1"])
 
 紀律：
@@ -194,15 +196,15 @@ run(["git", "-c", "core.quotepath=false", "status", "--porcelain=v1"])
 ## Muse 這邊的收件程序（你不用做，寫給你確認）
 
 1. 你回報「Neon 已上傳第 N 段」後（或分支監視偵測到新上傳），我 fetch（下載更新），從櫃台快照直接讀出該段 output 檔案存進我的驗收區 `hidden_files/neon-tanjing/intake/T<n>/`——不切換我的工作目錄、不碰 main。
-2. 驗收：機械門（`validate_segment.py`，程式自動檢查：句號對齊、引據逐字在判釋段、字數、繁簡、流程詞）→ 段首批段末全查 → 開頭掃描 → 三層門加寬版語意複核（呼告、定性、無判釋、列舉四類全查＋敘事句每批抽 5 句，缺陷率 >15% 該批全量複核）→ 引據逐條回對。輕微句我直接小修（修訂對照先給你看，你點頭才組裝）；誤譯句產返工清單給你貼給 Neon。
-3. 通過後：以最新 main 為基底，用 `assemble_tanjing.py` 組裝譯文進 T48n2008 的 canons translations 001，跑 SQA 全套，呈報你核准（核准卡），你核准才上線。櫃台分支永遠不自動併入 main。
+2. 驗收：機械門（`validate_segment.py`，程式自動檢查：句號對齊、引據逐字在判釋段、字數、繁簡、流程詞）→ 段首批段末全查 → 開頭掃描 → 三層門加寬版語意複核（呼告、定性、無判釋、列舉四類全查＋敘事句每批抽 5 句，缺陷率 >15% 該批全量複核）→ 引據逐條回對。輕微句我直接小修（修訂對照先給你看，你點頭才組裝）；誤譯句寫入裁決檔返工清單。
+3. 判決後先把裁決檔 `messages/verdict-<序號>-<段名>.md` 推上 neon-tanjing 分支（Neon 輪詢讀到即自動續跑或返工），再進行組裝：以最新 main 為基底，用 `assemble_tanjing.py` 組裝譯文進 T48n2008 的 canons translations 001，跑 SQA 全套，呈報你核准（核准卡），你核准才上線。組裝與 Neon 下一段翻譯並行。櫃台分支永遠不自動併入 main。
 
 ## 會發生的情況（逐一講明誰做什麼）
 
 | 情況 | 發生什麼 | 你要做的 |
 |---|---|---|
-| 正常一段 | Neon 上傳櫃台 → 我驗收 → 組裝 → 你核准 → 上線 | 看驗收報告、點核准卡、回 Neon「續跑下一段」 |
-| 驗收發現誤譯句 | 輕微句我小修（先給你看修訂對照）；誤譯句我產返工清單 | 把返工清單貼給 Neon；Neon 只重做問題句再上傳 |
+| 正常一段 | Neon 上傳櫃台 → 我驗收 → 裁決檔推上分支 → Neon 輪詢讀到自動續跑下一段；組裝與下一段翻譯並行 → 你核准 → 上線 | 看驗收報告、點核准卡（不必貼續跑文字） |
+| 驗收發現誤譯句 | 輕微句我小修（先給你看修訂對照）；誤譯句寫入裁決檔返工清單 | 無（Neon 讀裁決自動返工）；Neon 輪詢逾時才貼備援文字 |
 | Neon 想改不該改的檔案 | 上傳前白名單檢查攔下，Neon 停下回報；就算進了櫃台，我也只採用 output/ 譯文檔，讀者看不到櫃台 | 看回報即可；不需要你修檔案 |
 | 你在第二資料夾改了檔案還沒上傳，Neon 要開工 | 前置檢查發現工作區有未上傳修改，Neon 停下回報，不切換分支 | 你先上傳或還原你的修改，再回 Neon「續跑」 |
 | Claude 線同時在推 main，我正要組裝 | 我推送前先下載最新正式書稿，以新基底組裝再檢查 | 無（兩線推送互不覆蓋） |
@@ -210,8 +212,9 @@ run(["git", "-c", "core.quotepath=false", "status", "--porcelain=v1"])
 | 開跑時櫃台分支不存在 | 範本 B 備援：Neon 自 origin/main 建立 neon-tanjing 並上傳，回報中註明用了備援 | 無；我收到回報後確認分支狀態 |
 | 額度中途不足 | Neon 停在批邊界，先上傳已完成批並回報停點批號 | 裁示等重置或補購，額度到位後回 Neon「續跑」 |
 | Neon 中途當機或某批自檢不過 | progress-tanjing.json 逐批記錄，斷在哪查得到；自檢不過的批標記失敗、續跑下一批 | 段末看失敗清單；補做只做該批，不整段重來 |
-| Neon 覆寫 test_safe_command.py 執行 git | 這是 repo 規則的正常用法（該檔是草稿執行器）；段末 Neon 會把它還原成 repo 版本再切回 main | 無；切回 main 後該檔是乾淨的 |
-| Neon 寫了 development-log.md | 依 repo 規則的工作紀錄，跟著切回 main 的工作區，不進段末上傳 | 無；要不要 commit 這份紀錄由你決定 |
+| Neon 覆寫 test_safe_command.py 執行 git | 這是 repo 規則的正常用法（該檔是草稿執行器）；段末 Neon 會把它還原成 repo 版本並停留在 neon-tanjing | 無；還原後該檔是乾淨的 |
+| Neon 寫了 development-log.md | 依 repo 規則的工作紀錄，留在 neon-tanjing 工作區，不進段末上傳 | 無；要不要 commit 這份紀錄由你決定 |
+| Neon 輪詢逾時（90 分鐘未見裁決） | Neon 停下回報「等待裁決逾時」並結束回合 | 把我給的備援文字貼給 Neon，它 fetch 讀裁決檔後續跑 |
 | logs/ 沒加進.gitignore | logs 是未追蹤檔案，白名單上傳永遠不會帶到它 | 無；.gitignore 不要動 |
 
 ## 退路
