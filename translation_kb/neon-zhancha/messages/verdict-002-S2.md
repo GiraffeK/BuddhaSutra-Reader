@@ -18,7 +18,13 @@
 ## 停下指示（節奏決定，2026-12-21）
 
 - 下一部經是大乘大集地藏十輪經（neon-shilun 分支），但**現在不啟動**：等 Gemini 週額度於 2026-12-27 重置後再開工，避免額度中途耗盡。
-- 你讀完本裁決、寫入 last_msg_read=2 後即停下回報，不自行切換分支、不自行開新對話續跑。
+- 你讀完本裁決後：先把 last_msg_read=2 寫入 `progress-zhancha.json` 並 push 到 neon-zhancha 分支（這是停下前的最後一次上傳，Muse 以此確認你已讀裁決），然後執行下方「P620 睡眠」作為你的最後一個動作，之後停下回報；不自行切換分支、不自行開新對話續跑。
+
+## P620 睡眠（使用者 2026-12-21 06:50 定案，僅本通過裁決適用）
+
+- 順序不可換：① 寫入 last_msg_read=2 並 push final progress 到 neon-zhancha；② 確認 push 成功後，執行 `rundll32.exe powrprof.dll,SetSuspendState 0,1,0` 使 P620 進入睡眠；③ 睡眠指令之後不得再有任何動作。
+- 若 push 失敗，先回報使用者並停下，不要睡眠（睡眠會使未上傳的進度無法送出）。
+- 2026-12-27 十輪啟動時，使用者會先喚醒 P620 再引導你開工。
 - 2026-12-27 使用者會依提醒引導你切換至 neon-shilun 分支並貼十輪啟動指令；屆時先 fetch、讀十輪任務包與啟動指令，再開工。
 
 ## 回饋條款（下一部經須守住，逐條對應本段缺陷）
@@ -37,5 +43,5 @@
 占察已完成，本次不續跑，**不需開新對話**。2026-12-27 十輪啟動時再開新對話，啟動指令由使用者屆時貼上。若你已在等待迴圈中逾時停下，使用者會以備援貼文通知你讀本裁決，貼文如下（僅逾時才需要）：
 
 ```
-讀裁決：git fetch origin neon-zhancha，讀 translation_kb/neon-zhancha/messages/verdict-002-S2.md，依裁決寫入 last_msg_read=2 後停下，不切換分支。
+讀裁決：git fetch origin neon-zhancha，讀 translation_kb/neon-zhancha/messages/verdict-002-S2.md，依裁決寫入 last_msg_read=2 並 push 後，執行 rundll32.exe powrprof.dll,SetSuspendState 0,1,0 使 P620 睡眠，不切換分支。
 ```
