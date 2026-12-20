@@ -1023,8 +1023,9 @@
       "status": "done",
       "output_file": "output/vimo/out-batch-104.json",
       "self_check": "pass",
-      "retries": 2,
-      "note": ""
+      "retries": 3,
+      "note": "msg-022 返工已重交（缺陷句重譯，草稿修正1次）",
+      "rework_done": true
     },
     "105": {
       "segment": 6,
@@ -1087,7 +1088,8 @@
       "output_file": "output/vimo/out-batch-111.json",
       "self_check": "pass",
       "retries": 1,
-      "note": ""
+      "note": "msg-022 返工已重交（缺陷句重譯，草稿修正0次）",
+      "rework_done": true
     },
     "112": {
       "segment": 6,
@@ -1140,8 +1142,9 @@
       "status": "done",
       "output_file": "output/vimo/out-batch-117.json",
       "self_check": "pass",
-      "retries": 1,
-      "note": ""
+      "retries": 2,
+      "note": "msg-022 返工已重交（缺陷句重譯，草稿修正1次）",
+      "rework_done": true
     },
     "118": {
       "segment": 6,
@@ -1158,8 +1161,9 @@
       "status": "done",
       "output_file": "output/vimo/out-batch-119.json",
       "self_check": "pass",
-      "retries": 2,
-      "note": ""
+      "retries": 3,
+      "note": "msg-022 返工已重交（缺陷句重譯，草稿修正1次）",
+      "rework_done": true
     },
     "120": {
       "segment": 6,
@@ -1168,7 +1172,8 @@
       "output_file": "output/vimo/out-batch-120.json",
       "self_check": "pass",
       "retries": 2,
-      "note": ""
+      "note": "msg-022 返工已重交（缺陷句重譯，草稿修正0次）",
+      "rework_done": true
     },
     "121": {
       "segment": 7,
@@ -1216,7 +1221,7 @@
       "note": ""
     }
   },
-  "last_msg_read": 21,
+  "last_msg_read": 22,
   "checkpoint": {
     "state": "CHECKPOINT",
     "sutra": "vimo",
@@ -1224,6 +1229,7 @@
     "batches": "101-120",
     "done": 20,
     "failed": [],
-    "awaiting": "Muse 三層門驗收"
+    "rework": "msg-022 退回 104、111、117、119、120，已重交",
+    "awaiting": "Muse 複驗"
   }
 }
