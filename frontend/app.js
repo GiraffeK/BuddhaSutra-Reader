@@ -1,7 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.70";
-// Ver2.70：六祖壇經第3段組裝（Neon Gemini v4 450 句，段末驗收 過218/輕微232/不過0）；Ver2.69：六祖壇經 T2 組裝（Neon Gemini v4 450 句，段末驗收 過217/輕微233/不過0）；Ver2.68：受持經句效果改版（撤三重光暈，改金字流光掃過出處行文字；使用者 2026-12-20 18:43 定案）；Ver2.67：維摩詰所說經 S4 組裝（Claude v4 300 句，段末驗收 過0/輕微280/不過20）；Ver2.66：受持經句呼吸光暈第二次加強（背光暈＋字光三層 28px＋字色呼吸，opacity 0.85↔1；使用者 2026-12-20 18:04 回報 Ver2.65「還是不明顯」）；Ver2.65：受持經句呼吸光暈加強（峰值雙層 20px、低點微光、opacity 0.88↔1）；Ver2.64：維摩詰所說經 S3 組裝（Claude v4 300 句，段末驗收 過1/輕微295/不過4）；Ver2.64：祈請受持經句呼吸光暈（prayerBreathe 3 秒明暗往返，祈請頁＋首頁祈請卡共用，reduced-motion 停用；使用者 2026-12-20 截圖要求）
+const APP_VERSION = "Ver2.71";
+// Ver2.71：六祖壇經第3段組裝（Neon Gemini v4 450 句，段末驗收 過218/輕微232/不過0）；Ver2.69：六祖壇經 T2 組裝（Neon Gemini v4 450 句，段末驗收 過217/輕微233/不過0）；Ver2.68：受持經句效果改版（撤三重光暈，改金字流光掃過出處行文字；使用者 2026-12-20 18:43 定案）；Ver2.67：維摩詰所說經 S4 組裝（Claude v4 300 句，段末驗收 過0/輕微280/不過20）；Ver2.66：受持經句呼吸光暈第二次加強（背光暈＋字光三層 28px＋字色呼吸，opacity 0.85↔1；使用者 2026-12-20 18:04 回報 Ver2.65「還是不明顯」）；Ver2.65：受持經句呼吸光暈加強（峰值雙層 20px、低點微光、opacity 0.88↔1）；Ver2.64：維摩詰所說經 S3 組裝（Claude v4 300 句，段末驗收 過1/輕微295/不過4）；Ver2.64：祈請受持經句呼吸光暈（prayerBreathe 3 秒明暗往返，祈請頁＋首頁祈請卡共用，reduced-motion 停用；使用者 2026-12-20 截圖要求）
 // Ver2.62：維摩詰所說經 S2 組裝（Claude v4 300 句：p0040_s003–p0058_s035；段末驗收 過0/輕微290/不過10 修訂套用；維摩 v4 累計 600 句，S3 維持 v2 待續譯；組裝只寫 V4 槽，V3 槽不動；自動化模式 2026-12-20）
 // Ver2.58：版本切換器標籤修復（槽位身分改以 version_id 世代為準 slotGeneration；v3 槽內容修訂至 v4 標準後 prompt_version 如實標 v4.1，舊邏輯誤標「V4 修訂版」致楞嚴 2,455 句雙 V4 按鈕；SQA 新增 T94 標籤唯一性守衛）
 // Ver2.61：版本槽內容模型修正（使用者 2026-12-20 裁示）——V3 槽回歸 Muse 修訂線（楞嚴 3,665 句＋金剛 397 句還原 Muse 版 v3，含楞嚴批1 修訂 65 句），V4 槽維持 Claude/Gemini v4；組裝不再以 v4 覆寫 v3 槽；SQA T95 守衛
@@ -13427,7 +13427,7 @@ function runPrayerRitual() {
     prayerState.intensity = 1.2;
     content.innerHTML =
       `<div class="prayer-card">` +
-      `<div class="prayer-card-head prayer-sheen">佛 陀 開 示 · 《${buildDisplayGlyphHtml(stick.sutra_name)}》</div>` +
+      `<div class="prayer-card-head">佛 陀 開 示 · 《${buildDisplayGlyphHtml(stick.sutra_name)}》</div>` +
       `<div class="prayer-verse" id="prayerVerse"></div>` +
       `<div class="prayer-gloss" id="prayerGloss"></div>` +
       `<div class="prayer-ded" id="prayerDed">願此一句，解你今日之惑；願你依教奉行，早證菩提。</div>` +
