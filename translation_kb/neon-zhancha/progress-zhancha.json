@@ -8,9 +8,9 @@
  "start_batch": 1,
  "total_batches": 25,
  "total_sentences_to_translate": 741,
- "state": "awaiting_checkpoint",
+ "state": "completed",
  "current_segment": 2,
- "last_msg_read": 1,
+ "last_msg_read": 2,
  "read_msgs": [
   "msg-001-shell-wait-protocol.md"
  ],
@@ -39,7 +39,7 @@
     16,
     25
    ],
-   "status": "checkpoint",
+   "status": "passed",
    "checkpoint": {
     "state": "CHECKPOINT",
     "segment": 2,
