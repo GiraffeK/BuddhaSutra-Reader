@@ -1,0 +1,1150 @@
+{
+  "pack": "gemini-retranslation-v4",
+  "sutra_id": "T48n2008",
+  "batch_no": 50,
+  "prompt_version": "v4.1",
+  "entries": [
+    {
+      "sentence_id": "T48n2008_001_p0156_s005",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "我入滅之後，依照此處所說修行，如同我還在世的日子一樣；",
+        "colloquial_translation": "我走了以後，你們照著這樣去修行，就像我還在你們身邊的時候一樣。",
+        "dharma_analysis": "祖師以「滅度」指入滅，囑託門人依法修行。丁福保註先引《大集經》，言眾生心性本淨，煩惱不能染著，再囑令見性。依經文義推之，修行所依在法而不在師身，故滅後如同在日。",
+        "terms": [
+          {"term": "滅度", "explanation": "涅槃的意譯之一，此處指祖師入滅。"},
+          {"term": "涅槃", "explanation": "梵語 Nirvāṇa，意譯寂滅、滅度，指煩惱止息的境界。"},
+          {"term": "修行", "explanation": "依教法實踐身心的調伏與覺悟。"},
+          {"term": "見性", "explanation": "親見自己本具的清淨心性。"},
+          {"term": "大集經", "explanation": "丁福保註所引的經典，言眾生心性本淨。"},
+          {"term": "眾生", "explanation": "一切有情，此處指所有具心識者。"},
+          {"term": "煩惱", "explanation": "擾亂身心、使人迷惑的心理作用。"},
+          {"term": "心性本淨", "explanation": "心的本性原本清淨，不為煩惱所染。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0350",
+          "quote": "吾滅度後，依此修行，如吾在日。",
+          "supports": "祖師囑咐滅度之後依此修行，便如祖師仍在世的日子。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯讀來順暢，語氣為臨終囑託，無拗口處。",
+        "q2_enumeration": "經文僅一組「滅後依此修行，如在日」，註文所列《大集經》各項已於法義中交代。",
+        "q3_attribution": "引文一出自 dingfubao 的 G155n2590_j11_p0350，與句中「滅度後，依此修行，如吾在日」逐字相符；無其他引段。",
+        "q4_landing": "落在修行所依在法，而不依賴師身是否存世。",
+        "q5_terms": "專名清單：滅度、涅槃、修行、見性、大集經、眾生、煩惱、心性本淨，均已逐句立條。",
+        "q6_redundancy": "法義兩註分句陳述，與直譯、口語譯分工，無贅述。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0156_s006",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "若是違背我的教導，縱然我仍在世，也沒有任何益處。」",
+        "colloquial_translation": "要是不照我的教導去做，就算我還活著，對你們也沒有好處。",
+        "dharma_analysis": "反面申明：若違背祖師教導而不奉行，即使祖師仍在世間，亦無任何實益。丁福保註於囑咐之後，照錄「若違吾教，縱吾在世，亦無有益」一語。依經文義推之，修學的利益繫於如實奉行教法，而非徒然依賴師身住世；若心行背離所授，縱使親侍師側，亦無從得益。",
+        "terms": [
+          {"term": "違教", "explanation": "違背祖師所立的教導，不依法修行。"},
+          {"term": "在世", "explanation": "祖師仍然住世，未入滅。"},
+          {"term": "無益", "explanation": "得不到任何利益。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0350",
+          "quote": "若違吾教，縱吾在世，亦無有益。",
+          "supports": "違背教導時，即使祖師在世也沒有益處。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "讀來是條件句接結果句，節奏平順。",
+        "q2_enumeration": "僅有「違教、在世、無益」三項，已逐項立條。",
+        "q3_attribution": "引文出自 dingfubao 的 G155n2590_j11_p0350，與原句逐字相符。",
+        "q4_landing": "落在利益取決於奉行教法。",
+        "q5_terms": "專名清單：違教、在世、無益，均已逐句立條。",
+        "q6_redundancy": "兩註分句陳述，無與前後句重複之語。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0156_s007",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "又說了一首偈：",
+        "colloquial_translation": "他接著又說了一首偈。",
+        "dharma_analysis": "承接前文臨終囑託，開啟下文偈頌。丁福保註先標出「今再囑汝，令汝見性」一語，隨即接錄「復說偈曰」。依經文次第推論，偈頌乃承接前文囑咐而設，旨在凝練要旨；至於偈文內容，留待下文開展而不預說。",
+        "terms": [
+          {"term": "偈", "explanation": "梵語 gāthā 的意譯，以整齊字句宣說義理的頌文。"},
+          {"term": "見性", "explanation": "親見自己本具的清淨心性。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0350",
+          "quote": "今再囑汝，令汝見性。",
+          "supports": "偈頌之前，祖師已再囑門人令其見性。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "短句銜接自然，結尾以冒號引出下文。",
+        "q2_enumeration": "僅「偈」一項，另「見性」見於法義，均已立條。",
+        "q3_attribution": "引文出自 dingfubao 的 G155n2590_j11_p0350，僅取「今再囑汝，令汝見性」一句。",
+        "q4_landing": "落在承前啟後，不預說偈文內容。",
+        "q5_terms": "專名清單：偈、見性，均已逐句立條。",
+        "q6_redundancy": "法義只作呼告與推論標示，口語譯不添解釋。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0157_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "兀兀然不去修善，騰騰然不去造惡，寂寂然斷絕見聞，蕩蕩然心中沒有執著。」",
+        "colloquial_translation": "安然不動，不特意去修善；自在無為，也不去造惡；靜寂中見聞不起牽纏；心地坦蕩，沒有執著。",
+        "dharma_analysis": "兀兀與騰騰二詞，丁福保註分釋為不動貌與自在無所為貌，點出前兩句的從容氣象。依經文義推之，不修善亦不造惡，意在不落善惡對立的二邊，既不刻意造作有為之善，亦不隨流造作惡業。至於「寂寂斷見聞，蕩蕩心無著」，則明安靜寂然之中不為見聞所牽，心地坦蕩而無所黏著。",
+        "terms": [
+          {"term": "兀兀", "explanation": "不動的樣子。"},
+          {"term": "騰騰", "explanation": "自在而無所造作的樣子。"},
+          {"term": "寂寂", "explanation": "安靜寂然的樣子。"},
+          {"term": "蕩蕩", "explanation": "坦坦平平、無所罣礙的樣子。"},
+          {"term": "見聞", "explanation": "眼見耳聞，泛指六根所接的外境。"},
+          {"term": "無著", "explanation": "心不黏著、不執取。"},
+          {"term": "二邊", "explanation": "善與惡等對立的兩端。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0352",
+          "quote": "兀兀，不動貌。",
+          "supports": "「兀兀」的意思是不動的樣子。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0354",
+          "quote": "騰騰，自在無所為貌。",
+          "supports": "「騰騰」的意思是自在無所作為的樣子。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "四句對仗，直譯保留四字節奏，口語譯讀來通順。",
+        "q2_enumeration": "偈共四句：兀兀、騰騰、寂寂、蕩蕩，四項皆已立條。",
+        "q3_attribution": "引文一出自 G155n2590_j11_p0352（兀兀釋義），引文二出自 G155n2590_j11_p0354（騰騰釋義），均為丁福保註。",
+        "q4_landing": "落在心不動、不造作、不黏著於見聞。",
+        "q5_terms": "專名清單：兀兀、騰騰、寂寂、蕩蕩、見聞、無著、二邊，均已逐句立條。",
+        "q6_redundancy": "兩註分句，二邊之說已標推論，不與註文混同。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0158_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "祖師說完偈後，端正安坐直到三更，忽然對門人說：「我要走了！」",
+        "colloquial_translation": "六祖說完偈，端坐到半夜三更，忽然對弟子們說：「我走了！」",
+        "dharma_analysis": "碑文載有「至某載月日中，忽謂門人曰：吾將行矣！」，丁福保註引之，敘事語式與經文極為相近。祖師說偈之後端正安坐，直至子夜三更，忽然向門人道別，神情從容而不悲不亂。依經文義推之，端坐待時、臨別安詳，正見其心安定自若，於去來之際毫無驚怖與留戀。",
+        "terms": [
+          {"term": "三更", "explanation": "古代夜間五更之第三更，約當子夜。"},
+          {"term": "門人", "explanation": "跟隨祖師學法的弟子。"},
+          {"term": "吾行矣", "explanation": "「我要走了」，委婉指將入滅。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0257",
+          "quote": "至某載月日中，忽謂門人曰：吾將行矣！",
+          "supports": "註所引文有忽然對門人說要走了的相近記述。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "敘事與引語銜接順暢，驚嘆號保留。",
+        "q2_enumeration": "經文含說偈、端坐、告別三事，名相三項已逐項立條。",
+        "q3_attribution": "引文出自 dingfubao 的 G155n2590_j13_p0257，取首句「忽謂門人曰：吾將行矣」；其餘 p0256、p0258 未引。",
+        "q4_landing": "落在從容告別、心定如常。",
+        "q5_terms": "專名清單：三更、門人、吾行矣，均已逐句立條。",
+        "q6_redundancy": "法義兩註分句，不重述前句偈文。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0158_s002",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "安然地遷化了。",
+        "colloquial_translation": "就安安靜靜地去世了。",
+        "dharma_analysis": "承接前文，記述祖師示寂。註所引文以「彈指不留，水流燈焰」形容離去無所牽留。依經文次第推論，遷化緊接於「吾行矣」之語而成。",
+        "terms": [
+          {"term": "奄然", "explanation": "忽然、安然的樣子。"},
+          {"term": "遷化", "explanation": "高僧去世的敬稱，意為遷移其化身而去。"},
+          {"term": "示寂", "explanation": "僧人入滅的敬稱，示現寂滅。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0257",
+          "quote": "彈指不留，水流燈焰。",
+          "supports": "註引文以此二語形容離世時了無牽留。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "四字短句，讀來平穩。",
+        "q2_enumeration": "僅「奄然」「遷化」兩詞，另「示寂」見於法義，均已立條。",
+        "q3_attribution": "引文出自 dingfubao 的 G155n2590_j13_p0257，取「彈指不留，水流燈焰」一句。",
+        "q4_landing": "落在離世安然、無所牽留。",
+        "q5_terms": "專名清單：奄然、遷化、示寂，均已逐句立條。",
+        "q6_redundancy": "呼告承接句只作記述與推論標示，口語譯不添說明。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0158_s003",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "當時奇異的香氣充滿室內，白色長虹連接地面，林木變為白色，禽獸哀傷鳴叫。",
+        "colloquial_translation": "那時奇特的香氣布滿屋子，白虹連到地面，樹林都變白了，飛禽走獸也哀聲鳴叫。",
+        "dharma_analysis": "異香與白虹之事，丁福保註錄為「於時異香滿室，白虹屬地」，並釋屬為連屬。林木變白，註引《涅槃經》言佛入涅槃時樹木慘然變白。禽獸哀鳴一事註文未載，依經文義推之，乃寄哀悼之情。",
+        "terms": [
+          {"term": "異香", "explanation": "非常奇特、不同於世間的香氣。"},
+          {"term": "白虹", "explanation": "白色長虹，天象之一，此處象徵異相。"},
+          {"term": "屬", "explanation": "連屬、連接。"},
+          {"term": "涅槃", "explanation": "梵語 Nirvāṇa，意譯寂滅、滅度，指煩惱止息的境界。"},
+          {"term": "涅槃經", "explanation": "記佛入涅槃前後事的經典，註文引其林木變白之說。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0363",
+          "quote": "於時異香滿室，白虹屬地。",
+          "supports": "異香滿室、白虹連地的記述。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0364",
+          "quote": "屬，連屬也。",
+          "supports": "「屬」字的意思是連屬、連接。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0366",
+          "quote": "入𣵀槃已，其樹即時慘然變白，猶如白鶴。",
+          "supports": "佛入涅槃後樹木即時變白，為林木變白的對照。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "四個短分句並列，節奏明快。",
+        "q2_enumeration": "四象：異香、白虹、林木變白、禽獸哀鳴；名相另列屬與涅槃經，皆已立條。",
+        "q3_attribution": "引文一 G155n2590_j11_p0363（異香白虹），引文二 G155n2590_j11_p0364（屬字釋），引文三 G155n2590_j11_p0366（涅槃經樹變白）。",
+        "q4_landing": "落在以天地異象襯托祖師入滅。",
+        "q5_terms": "專名清單：異香、白虹、屬、涅槃、涅槃經，均已逐句立條。",
+        "q6_redundancy": "禽獸哀鳴註文無據，已標推論，不擴大引文所指。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0158_s004",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "十一月，廣州、韶州、新州三郡的官員僚屬，以及門人中的僧眾與俗眾，爭相迎請真身，無法決定去處。",
+        "colloquial_translation": "十一月，廣州、韶州、新州三郡的官員，連同弟子、出家人和在家人，都爭著要迎請祖師真身，沒法決定該去哪裡。",
+        "dharma_analysis": "年號更替之處，丁福保註指出：先天二年，此時已改為開元元年。十一月正落在改元之時，三郡爭迎真身。真身指祖師遺體，依經文義推之，爭迎之事反映門人與官民對祖師的敬仰。",
+        "terms": [
+          {"term": "先天二年", "explanation": "唐玄宗年號，西元七一三年。"},
+          {"term": "開元元年", "explanation": "唐玄宗改元後的第一年。"},
+          {"term": "三郡", "explanation": "廣州、韶州、新州三處轄地。"},
+          {"term": "真身", "explanation": "祖師遺留的色身遺體。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0368",
+          "quote": "即先天二年，是時已改開元元年。",
+          "supports": "當時年份為先天二年，已改稱開元元年。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "長句以頓號與逗號分層，讀來可斷句。",
+        "q2_enumeration": "三郡：廣、韶、新；人群：官僚、門人、僧、俗，已於直譯逐項列出。",
+        "q3_attribution": "引文出自 dingfubao 的 G155n2590_j11_p0368，只支持時間為先天二年已改開元元年。",
+        "q4_landing": "落在時間背景與三郡爭迎真身之事。",
+        "q5_terms": "專名清單：先天二年、開元元年、三郡、真身，均已逐句立條。",
+        "q6_redundancy": "敬仰之說已標推論，不併入引文支持範圍。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0158_s005",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["yanpei_tanjing_jiangji"],
+      "content": {
+        "literal_translation": "於是焚香禱告說：「香煙所指之處，就是祖師該歸去的地方。」",
+        "colloquial_translation": "於是大家焚香禱告說：「香煙指向哪裡，祖師就歸到哪裡。」",
+        "dharma_analysis": "嚴培講記指出，各方既無法議定去處，便焚香禱告，約定不必相爭，只看所焚香煙指向何方，即為祖師所歸之處，以免爭執傷及和氣。依經文義推之，眾人放下各自私見，將真身去處交託於香煙所指，既顯對祖師的虔敬，亦是平息三郡爭議的妥善辦法。",
+        "terms": [
+          {"term": "焚香", "explanation": "點燃香料，表示虔誠禱告。"},
+          {"term": "香煙所指", "explanation": "以香煙飄向的方位作為決定歸處的憑據。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j11_p0194",
+          "quote": "沒有辦法，「乃焚香禱」告「曰」：誰也不要爭，看所焚「香煙指」向什麼地方，就是「師所歸」的地方，不必為此爭執，相爭有傷和氣！",
+          "supports": "眾人焚香禱告，以香煙所指之處為祖師歸處。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "禱詞用引號標出，讀來莊重自然。",
+        "q2_enumeration": "僅焚香與香煙所指二項，均已立條。",
+        "q3_attribution": "引文出自 yanpei 的 YP11n0017_j11_p0194，與焚香禱曰之說逐字相符；本句無其他引段。",
+        "q4_landing": "落在以香煙決定祖師歸處。",
+        "q5_terms": "專名清單：焚香、香煙所指，均已逐句立條。",
+        "q6_redundancy": "止息爭執一說已標推論，不超出引文。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0158_s006",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["yanpei_tanjing_jiangji"],
+      "content": {
+        "literal_translation": "當時香煙一直貫向曹溪。",
+        "colloquial_translation": "這時香煙筆直地飄向曹溪。",
+        "dharma_analysis": "承接前文禱告，記香煙所向。嚴培講記說所燃香煙一直貫向曹溪，全體看了沒有異議。依經文次第推論，此一結果使真身去處之爭得以止息。",
+        "terms": [
+          {"term": "香煙", "explanation": "焚香所生的煙，此處作為決定去處的憑據。"},
+          {"term": "曹溪", "explanation": "祖師弘化的道場所在，位於今廣東韶關。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j11_p0194",
+          "quote": "「時」所燃的「香煙」，一「直貫」向「曹溪」。",
+          "supports": "所燃香煙一直貫向曹溪。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "短句直陳，讀來順暢。",
+        "q2_enumeration": "僅香煙與曹溪二項，均已立條。",
+        "q3_attribution": "引文出自 yanpei 的 YP11n0017_j11_p0194，與「香煙直貫曹溪」逐字相符。",
+        "q4_landing": "落在香煙所向即曹溪。",
+        "q5_terms": "專名清單：香煙、曹溪，均已逐句立條。",
+        "q6_redundancy": "呼告承接句僅作記述，口語譯不添解釋語。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0158_s007",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "十一月十三日，遷移神龕，連同所傳承的衣鉢一同回去。",
+        "colloquial_translation": "十一月十三日，把神龕連同祖師傳下來的衣鉢，一起請了回去。",
+        "dharma_analysis": "神龕一詞，丁福保註明辨其並非指塔或塔下室，而是指禪者平素端坐習靜的禪龕。至於所傳衣鉢，指祖師所承傳的法衣與缽，為宗門傳承信物，丁註於此未另作釋。依經文義推之，香煙既指曹溪，眾人遂於十一月十三日將神龕與衣鉢一同遷回，使傳法信物與祖師遺身相伴歸返。",
+        "terms": [
+          {"term": "神龕", "explanation": "安奉祖師遺身的龕，註文辨為禪龕而非塔。"},
+          {"term": "禪龕", "explanation": "禪者端坐習靜的龕形小室。"},
+          {"term": "衣鉢", "explanation": "祖師承傳的袈裟與缽，為傳法的信物。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0372",
+          "quote": "此神龕非指塔與塔下室而言，乃指禪龕而言也。",
+          "supports": "神龕不是塔或塔下室，而是禪龕。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "日期與動作銜接順暢。",
+        "q2_enumeration": "遷移對象為神龕與衣鉢二項，另禪龕見於註文，均已立條。",
+        "q3_attribution": "引文出自 dingfubao 的 G155n2590_j11_p0372，只支持神龕指禪龕；衣鉢之說無引文，已標推論。",
+        "q4_landing": "落在神龕與衣鉢一同回返。",
+        "q5_terms": "專名清單：神龕、禪龕、衣鉢，均已逐句立條。",
+        "q6_redundancy": "兩註分句陳述，不重複前句香煙之事。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0158_s008",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "次年七月出龕，弟子方辯用香泥塗上，門人想起取首的預記，仍用鐵葉與漆布固護祖師頸部，然後入塔。",
+        "colloquial_translation": "第二年七月請出神龕，弟子方辯用香泥塗在真身上；門人想起有人要取頭的預言，就用鐵片和漆布把祖師的頸部護牢，再入塔安奉。",
+        "dharma_analysis": "出龕日期，丁福保註錄為七月二十五日，記弟子方辯以香泥塗上遺身，並釋香泥乃以香末擣如泥而成。門人憶念取首之記一事，丁註於此未另詳釋。依經文義推之，門人因記起曾有人欲取祖師首級的懸記，故在真身入塔之前，特以鐵葉與漆布牢固護持頸部，意在周全守護遺身。",
+        "terms": [
+          {"term": "出龕", "explanation": "將安奉遺身的龕請出。"},
+          {"term": "方辯", "explanation": "祖師的弟子，擅長塑像。"},
+          {"term": "香泥", "explanation": "以香末擣成的泥，塗於遺身。"},
+          {"term": "取首之記", "explanation": "有人將取祖師首級的預記，門人因此憶念而加固護。"},
+          {"term": "入塔", "explanation": "將遺身安置於塔內供養。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0375",
+          "quote": "弟子方辯以香泥上之。",
+          "supports": "弟子方辯以香泥塗上遺身。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0376",
+          "quote": "香泥，以香末擣如泥也。",
+          "supports": "香泥是香末擣成的泥。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "多動作連貫，以逗號分段，讀來可通。",
+        "q2_enumeration": "動作五項：出龕、上香泥、憶取首之記、固護頸部、入塔，名相均已立條。",
+        "q3_attribution": "引文一 G155n2590_j11_p0375（方辯以香泥上之），引文二 G155n2590_j11_p0376（香泥釋義）。",
+        "q4_landing": "落在保全真身而安奉入塔。",
+        "q5_terms": "專名清單：出龕、方辯、香泥、取首之記、入塔，均已逐句立條。",
+        "q6_redundancy": "鐵葉漆布之用已標推論，不超出引文。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0158_s009",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "忽然在塔內出現白色光芒，一直向上衝向天空，三天後才散去。",
+        "colloquial_translation": "忽然塔裡冒出白光，直直衝上天空，過了三天才慢慢散去。",
+        "dharma_analysis": "塔內湧現白光之事，丁福保註照錄「忽於塔內白光出現，直上衝天，三日始散，韶州奏聞」，與經文記述相合。關於白光是否屬瑞相，丁註未另作評釋。依經文義推之，真身甫入塔便現白光衝天且歷三日方散，如此異象遂成門人與地方官民所見之瑞相，並成為韶州上奏朝廷的緣由。",
+        "terms": [
+          {"term": "白光", "explanation": "塔內出現的白色光芒，被視為異相。"},
+          {"term": "瑞相", "explanation": "吉祥的徵兆與現象。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0379",
+          "quote": "忽於塔內白光出現，直上衝天，三日始散，韶州奏聞。",
+          "supports": "塔內白光出現、直上衝天、三日方散，之後韶州上奏。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "三組動作連貫，讀來順暢。",
+        "q2_enumeration": "三項：白光出現、直衝天、三日散，均見於直譯。",
+        "q3_attribution": "引文出自 dingfubao 的 G155n2590_j11_p0379，整句取至「韶州奏聞」止，與原文逐字相符。",
+        "q4_landing": "落在白光異相與持續三日。",
+        "q5_terms": "專名清單：白光、瑞相，均已逐句立條。",
+        "q6_redundancy": "見證之說已標推論，不擴大引文。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0158_s010",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "韶州上奏朝廷，奉皇帝敕令立碑，記述祖師的道行。",
+        "colloquial_translation": "韶州把這件事上奏朝廷，朝廷下敕令立碑，來記載祖師的道行。",
+        "dharma_analysis": "朝廷立碑之事，丁福保註照錄「奉敕立碑，紀師道行」，並補述王維、柳子厚、劉禹錫及宋代兵部侍郎晏殊等人俱有碑記，惟晏殊碑文今已散佚。依經文義推之，韶州官府因前文異象具表奏聞，朝廷遂下敕立碑以紀祖師生平道行，使其德業得以長久流傳於世。",
+        "terms": [
+          {"term": "立碑", "explanation": "刻碑立石，記述事蹟。"},
+          {"term": "道行", "explanation": "修道的功行與德行。"},
+          {"term": "碑記", "explanation": "碑上所刻的記文。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0379",
+          "quote": "奉敕立碑，紀師道行。",
+          "supports": "奉敕立碑以紀述祖師道行。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0380",
+          "quote": "王維，柳子厚，劉禹錫，及宋兵部侍郎晏殊等俱有碑記。",
+          "supports": "王維、柳子厚、劉禹錫與晏殊等俱有碑記。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "三組短句，讀來平順。",
+        "q2_enumeration": "經文三事：奏聞、奉敕立碑、紀道行；註列四位撰碑者，已於法義逐項交代。",
+        "q3_attribution": "引文一 G155n2590_j11_p0379（奉敕立碑），引文二 G155n2590_j11_p0380（撰碑者）。",
+        "q4_landing": "落在朝廷立碑以紀祖師道行。",
+        "q5_terms": "專名清單：立碑、道行、碑記，均已逐句立條。",
+        "q6_redundancy": "兩註分句，不重述前句白光之事。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0159_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "祖師世壽七十六歲，二十四歲傳得衣法，三十九歲剃髮，說法利益眾生三十七年，嗣法弟子四十三人，悟道而超越凡夫的人，無法知道其數。",
+        "colloquial_translation": "六祖活了七十六歲，二十四歲得到衣法傳承，三十九歲剃髮出家，說法利益眾生三十七年，得法的弟子有四十三位，悟道超凡的人多得數不清。",
+        "dharma_analysis": "春秋即年齡，丁福保註釋之，祖師世壽七十有六。傳衣、祝髮、說法利生、嗣法者四十三人，註文逐項照錄。悟道超凡者莫知其數，言其眾多而無法計算。依經文義推之，三十七載弘化與四十三位嗣法並舉，顯示說法利生的成果。",
+        "terms": [
+          {"term": "春秋", "explanation": "古稱年齡，一年一春秋。"},
+          {"term": "傳衣", "explanation": "傳授法衣，表示得法傳承。"},
+          {"term": "祝髮", "explanation": "剃去頭髮，指出家。"},
+          {"term": "說法利生", "explanation": "宣說佛法以利益眾生。"},
+          {"term": "眾生", "explanation": "一切有情，此處指所有受化的人。"},
+          {"term": "嗣法", "explanation": "承繼祖師的法脈。"},
+          {"term": "悟道超凡", "explanation": "領悟道理而超越凡夫境地。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0382",
+          "quote": "春秋，年齡也。",
+          "supports": "「春秋」指年齡。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0383",
+          "quote": "年二十四傳衣，三十九祝髮。",
+          "supports": "二十四歲傳衣、三十九歲祝髮。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0383",
+          "quote": "說法利生，三十七載。",
+          "supports": "說法利生共三十七年。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0383",
+          "quote": "得旨嗣法者，四十三人。",
+          "supports": "得旨嗣法者共四十三人。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0385",
+          "quote": "悟道超凡者，莫知其數。",
+          "supports": "悟道超凡者多得無法知其數。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "數字分項以逗號隔開，讀來清楚。",
+        "q2_enumeration": "六項數：七十六、二十四、三十九、三十七、四十三、莫知其數，均已逐項對應。",
+        "q3_attribution": "引文依序出自丁福保註 G155n2590_j11_p0382（春秋釋義）、G155n2590_j11_p0383（三處，分對傳衣祝髮、說法利生、嗣法四十三人）、G155n2590_j11_p0385（悟道超凡莫知其數）。",
+        "q4_landing": "落在祖師生平年歲與弘化成果。",
+        "q5_terms": "專名清單：春秋、傳衣、祝髮、說法利生、眾生、嗣法、悟道超凡，均已逐句立條。",
+        "q6_redundancy": "兩註分句，數字不重複堆疊。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0159_s002",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "達磨所傳的信衣，中宗所賜的磨衲寶缽，以及方辯所塑的祖師真像與道具，永遠鎮守寶林道場。",
+        "colloquial_translation": "達磨傳下來的信衣，中宗賜的磨衲袈裟和寶缽，還有方辯塑的祖師真像和各種道具，都永遠留在寶林道場鎮守。",
+        "dharma_analysis": "達磨所傳之衣，丁福保註引《祖庭事苑》，說屈眴即達磨所傳袈裟，至六祖遂留於曹溪。信衣即達磨所傳此衣，留在寶林道場。中宗所賜磨衲寶缽與方辯所塑真像，註文未釋，依經文義推之，同屬鎮寺遺物。",
+        "terms": [
+          {"term": "達磨", "explanation": "梵語 Bodhidharma（菩提達磨），意為覺法，禪宗初祖。"},
+          {"term": "信衣", "explanation": "祖師傳授以表信憑的法衣。"},
+          {"term": "袈裟", "explanation": "梵語 Kaṣāya，意譯壞色、染衣，出家人的法衣。"},
+          {"term": "屈眴", "explanation": "註文所述西域布名，達磨所傳袈裟即其類。"},
+          {"term": "磨衲", "explanation": "中宗所賜的衲衣。"},
+          {"term": "寶缽", "explanation": "中宗所賜的缽。"},
+          {"term": "寶林道場", "explanation": "祖師弘化的道場，鎮存遺物之處。"},
+          {"term": "方辯", "explanation": "祖師弟子，所塑真像供於道場。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0386",
+          "quote": "祖庭事苑三，屈㫬，即達磨所傳袈裟，至六祖遂留於曹溪。",
+          "supports": "達磨所傳袈裟傳至六祖，遂留在曹溪。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "三組物件並列，句尾「永鎮」收束，讀來連貫。",
+        "q2_enumeration": "鎮寺三類物：信衣、中宗所賜磨衲寶缽、方辯所塑真像與道具，均已於直譯列出。",
+        "q3_attribution": "引文出自 dingfubao 的 G155n2590_j11_p0386，只支持達磨所傳袈裟留曹溪；中宗所賜與真像之說已標推論。",
+        "q4_landing": "落在傳法信物與遺像永留道場。",
+        "q5_terms": "專名清單：達磨、信衣、袈裟、屈眴、磨衲、寶缽、寶林道場、方辯，均已逐句立條。",
+        "q6_redundancy": "兩註分句陳述，與前句祖師生平不重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0159_s003",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "留下流傳《壇經》，用來彰顯宗旨，興隆三寶，普遍利益群生的人。",
+        "colloquial_translation": "留下《壇經》流傳，用來彰顯宗旨，這都是興隆三寶、普遍利益一切眾生的事。",
+        "dharma_analysis": "《壇經》流傳之旨，丁福保註照錄「流傳壇經，以顯宗旨」與「此皆興隆三寶」，並釋三寶即佛、法、僧，又釋群生為多類之眾生。依經文義推之，留傳《壇經》不僅為了彰顯祖師所立宗旨，更藉經典之久住而興隆佛法僧三寶，使一切多類眾生普遍蒙受法益。",
+        "terms": [
+          {"term": "壇經", "explanation": "記祖師於壇上說法的經典。"},
+          {"term": "宗旨", "explanation": "一宗所主張的根本義旨。"},
+          {"term": "三寶", "explanation": "佛、法、僧三者。"},
+          {"term": "佛法僧", "explanation": "佛陀、教法與僧團，合稱三寶。"},
+          {"term": "群生", "explanation": "多類的眾生。"},
+          {"term": "眾生", "explanation": "一切有情，此處指所有受益者。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0391",
+          "quote": "流傳壇經，以顯宗旨。",
+          "supports": "流傳《壇經》的目的在彰顯宗旨。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0391",
+          "quote": "此皆興隆三寶。",
+          "supports": "流傳《壇經》等事皆在興隆三寶。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0392",
+          "quote": "三寶，佛法僧也。",
+          "supports": "三寶指佛、法、僧。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0394",
+          "quote": "羣生多類之眾生也。",
+          "supports": "群生是多類的眾生。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "目的三層並列，句末以「者」收束，讀來可通。",
+        "q2_enumeration": "三層目的：顯宗旨、興隆三寶、普利群生，均已立條；三寶即佛法僧。",
+        "q3_attribution": "引文依序出自丁福保註 G155n2590_j11_p0391（兩句，對流傳壇經與興隆三寶）、G155n2590_j11_p0392（三寶釋義）、G155n2590_j11_p0394（群生釋義）。",
+        "q4_landing": "落在流傳《壇經》以顯宗旨、利益群生。",
+        "q5_terms": "專名清單：壇經、宗旨、三寶、佛法僧、群生、眾生，均已逐句立條。",
+        "q6_redundancy": "兩註分句，推論部分已標明。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0174_s002",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "朝廷下詔追諡為大鑒禪師，塔名叫靈照之塔。",
+        "colloquial_translation": "朝廷下詔追諡祖師為大鑒禪師，塔叫做靈照之塔。",
+        "dharma_analysis": "追諡之制，丁福保註考其源流，指出死而以行為諡始於周代，後世沿用，施於出家大德乃表尊崇之意。丁註又釋比丘參禪悟道者稱為禪師，並明塔乃貯存舍利之所。依經文義推之，朝廷詔諡大鑒禪師並賜名靈照之塔，正是對祖師德業與安奉遺身之塔的崇高表彰。",
+        "terms": [
+          {"term": "詔諡", "explanation": "朝廷下詔，依生前德行追贈諡號。"},
+          {"term": "大鑒禪師", "explanation": "朝廷賜給六祖的諡號。"},
+          {"term": "禪師", "explanation": "參禪悟道的比丘所得的稱號。"},
+          {"term": "比丘", "explanation": "梵語 Bhikṣu，意譯乞士，受具足戒的出家男眾。"},
+          {"term": "靈照之塔", "explanation": "祖師塔的名稱。"},
+          {"term": "舍利", "explanation": "梵語 Śarīra，意譯身骨，高僧遺骨。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0419",
+          "quote": "死而以行為諡，始於周代，後代因之。",
+          "supports": "以行為諡的制度始於周代，後世沿用。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0419",
+          "quote": "比丘之參禪悟道者稱禪師，如講大小乘法者曰法師，宏揚戒律者曰律師也。",
+          "supports": "參禪悟道的比丘稱禪師。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0421",
+          "quote": "塔，所以貯舍利者。",
+          "supports": "塔是用來貯存舍利的。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "兩分句：詔諡與塔名，讀來平順。",
+        "q2_enumeration": "二事：諡號、塔名；名相六項均已立條。",
+        "q3_attribution": "引文依序出自丁福保註 G155n2590_j13_p0419（兩處，分對諡制與禪師釋義）、G155n2590_j13_p0421（塔為貯舍利之所）。",
+        "q4_landing": "落在朝廷賜諡與立塔尊崇。",
+        "q5_terms": "專名清單：詔諡、大鑒禪師、禪師、比丘、靈照之塔、舍利，均已逐句立條。",
+        "q6_redundancy": "靈照塔安奉遺身之說已標推論。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0175_s011",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "他的道，以無為作為有，以空洞作為實，以廣大而不放蕩作為歸宿。",
+        "colloquial_translation": "他的道，把無為當作有，把空洞當作實在，以廣大而不放蕩為最後的歸處。",
+        "dharma_analysis": "空洞一詞，丁福保註釋為寬闊而無所有，並照錄「以廣大不蕩為歸」一語，點出祖師之道雖空寂而自有歸趣。經文以無為為有、以空洞為實，字面看似相反，依經文義推之，乃欲破除世俗於有與空之間的二邊執見，明無為之中自有真實功用，廣大寬容而不流於放蕩。",
+        "terms": [
+          {"term": "無為", "explanation": "不造作、無所作為的狀態。"},
+          {"term": "空洞", "explanation": "寬闊而無所有。"},
+          {"term": "寔", "explanation": "同「實」，真實。"},
+          {"term": "廣大不蕩", "explanation": "胸懷廣大而不放蕩。"},
+          {"term": "二邊", "explanation": "有與空等對立的兩端。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0489",
+          "quote": "空洞，寬濶而無所有也。",
+          "supports": "空洞的意思是寬闊而無所有。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0490",
+          "quote": "以廣大不蕩為歸。",
+          "supports": "以廣大不蕩為歸宿。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "三個「以…為…」並列，讀來整齊。",
+        "q2_enumeration": "三項：無為為有、空洞為實、廣大不蕩為歸；名相已逐項立條。",
+        "q3_attribution": "引文一 G155n2590_j13_p0489（空洞釋），引文二 G155n2590_j13_p0490（廣大不蕩為歸）。",
+        "q4_landing": "落在不落有無對待、歸於廣大而不蕩。",
+        "q5_terms": "專名清單：無為、空洞、寔、廣大不蕩、二邊，均已逐句立條。",
+        "q6_redundancy": "有空相破之說已標推論，不超出引文。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0175_s015",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "如今流布天下，凡是說禪的，都以曹溪為根本。",
+        "colloquial_translation": "現在這套教法傳遍天下，凡是談禪的，都以曹溪為根本。",
+        "dharma_analysis": "禪法廣布之盛況，丁福保註照錄「今佈天下」與「凡言禪，皆本曹溪」，並接記「大鑒去世，百有六年」，見出百餘年間教澤不絕。曹溪本為地名，於此代指祖師所傳法脈。依經文義推之，天下凡談禪者皆以曹溪為根本，正說明後世禪門諸系咸源出於六祖一脈。",
+        "terms": [
+          {"term": "禪", "explanation": "梵語 dhyāna 的略譯，指靜慮與禪宗的宗門。"},
+          {"term": "曹溪", "explanation": "祖師弘化的道場所在，借指六祖一脈。"},
+          {"term": "大鑒", "explanation": "六祖的諡號，禪師之稱。"},
+          {"term": "百有六年", "explanation": "自祖師去世至立碑時的一百零六年。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0492",
+          "quote": "今佈天下。",
+          "supports": "禪法如今流布天下。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0492",
+          "quote": "凡言禪，皆本曹溪。",
+          "supports": "凡是言禪者都以曹溪為根本。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0492",
+          "quote": "大鑒去世，百有六年。",
+          "supports": "大鑒去世已有一百零六年。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "兩分句：流布與本源，讀來順暢。",
+        "q2_enumeration": "兩項：布天下、本曹溪；名相四項均已立條。",
+        "q3_attribution": "三則引文均出自 dingfubao 的 G155n2590_j13_p0492，分別回對布天下、言禪本曹溪、去世百有六年。",
+        "q4_landing": "落在禪法皆源出曹溪。",
+        "q5_terms": "專名清單：禪、曹溪、大鑒、百有六年，均已逐句立條。",
+        "q6_redundancy": "兩註分句，源出六祖之說已標推論。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0176_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "達摩勤勉不懈，傳授佛語心，第六代承接他的傳授，由大鑒來臨其位。",
+        "colloquial_translation": "達摩勤勉不懈，傳下佛語心；傳到第六代接受這份傳授，就是大鑒來承當了。",
+        "dharma_analysis": "佛語心一詞，丁福保註引《楞伽經》註解，明其即諸佛所說之心法，並照錄「六承其授，大鑒是臨」，點出心法自初祖達摩一脈遞傳，至第六代而由大鑒承當臨位。至於「乾乾」二字，丁註未另作釋，依經文義推之，乃形容達摩東來弘法、傳授心法時勤勉不懈之狀。",
+        "terms": [
+          {"term": "達摩", "explanation": "梵語 Bodhidharma（菩提達磨），意為覺法，禪宗初祖。"},
+          {"term": "乾乾", "explanation": "勤勉不懈的樣子。"},
+          {"term": "佛語心", "explanation": "諸佛所說的心法。"},
+          {"term": "心法", "explanation": "以心傳心所授的法。"},
+          {"term": "楞伽經", "explanation": "註文引以釋佛語心的經典。"},
+          {"term": "六承其授", "explanation": "從達摩起傳至第六代承受傳授。"},
+          {"term": "大鑒", "explanation": "六祖的諡號。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0517",
+          "quote": "楞伽經註解一，佛語心者，即諸佛所說心法也。",
+          "supports": "佛語心指諸佛所說的心法。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0518",
+          "quote": "六承其授，大鑒是臨。",
+          "supports": "第六代承接傳授，由大鑒臨位。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "四字句對仗，直譯保留節奏。",
+        "q2_enumeration": "四項：達摩乾乾、傳佛語心、六承其授、大鑒是臨，名相已立條。",
+        "q3_attribution": "引文一 G155n2590_j13_p0517（佛語心釋），引文二 G155n2590_j13_p0518（六承其授，大鑒是臨）。",
+        "q4_landing": "落在心法自達摩傳至大鑒。",
+        "q5_terms": "專名清單：達摩、乾乾、佛語心、心法、楞伽經、六承其授、大鑒，均已逐句立條。",
+        "q6_redundancy": "乾乾之釋已標推論，不超出引文。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0176_s006",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "由於祖師內在明鑒，大家都獲得了素樸本然，不必種植根，不必耘除苗。",
+        "colloquial_translation": "靠著祖師內心的明鑒，大家都得到那份素樸的本然，既不用栽根，也不用除苗。",
+        "dharma_analysis": "內鑒之義，丁福保註所錄碑文作「由師內鑒，咸護于素」，與經文「獲」字略有出入，隨即接錄「不植乎根，不耘乎苗」。植根與耘苗皆屬農作功夫，於此則一概不假。依經文義推之，眾人承祖師內在明鑒而得返素樸，猶如不事栽植與耘除，比喻無須人為造作而順於本然。",
+        "terms": [
+          {"term": "內鑒", "explanation": "內心明鑒，不假外求。"},
+          {"term": "素", "explanation": "素樸本然的狀態。"},
+          {"term": "不植乎根", "explanation": "不必栽植根苗，比喻不假人為。"},
+          {"term": "不耘乎苗", "explanation": "不必除草養苗，比喻不假造作。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0526",
+          "quote": "由師內鑒，咸護于素。",
+          "supports": "原文記由祖師內鑒而人人守於素樸。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0526",
+          "quote": "不植乎根，不耘乎苗。",
+          "supports": "不種植根，不耘除苗。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "四字對句，直譯保留對仗。",
+        "q2_enumeration": "四項：內鑒、獲素、不植根、不耘苗，名相已立條。",
+        "q3_attribution": "引文一 G155n2590_j13_p0526（由師內鑒），引文二 G155n2590_j13_p0526（不植不耘）；獲與護字差異已於法義說明。",
+        "q4_landing": "落在順素樸本然，不假造作。",
+        "q5_terms": "專名清單：內鑒、素、不植乎根、不耘乎苗，均已逐句立條。",
+        "q6_redundancy": "比喻之說已標推論。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0178_s008",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "自達摩傳了六代到大鑒，如同串貫如意珠，有先後而沒有同異。",
+        "colloquial_translation": "從達摩傳了六代到大鑒，就像把如意珠串成一串，有先有後，卻沒有彼此的差異。",
+        "dharma_analysis": "貫珠之喻，丁福保註釋「意珠」即如意珠，並照錄「有先後而無同異」一語。自初祖達摩起歷經六傳而至大鑒，譬如以一線串貫諸顆如意珠，就傳承次第而言固然有先有後，就珠體本身而言則毫無差別。依經文義推之，此喻旨在彰顯六代祖師相承之道體完全一致，並無異致。",
+        "terms": [
+          {"term": "達摩", "explanation": "梵語 Bodhidharma（菩提達磨），意為覺法，禪宗初祖。"},
+          {"term": "六傳", "explanation": "自達摩至六祖共傳六代。"},
+          {"term": "意珠", "explanation": "即如意珠，能隨意生出所求之寶。"},
+          {"term": "先後", "explanation": "傳承的次第。"},
+          {"term": "同異", "explanation": "彼此相同與相異。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0564",
+          "quote": "意珠，如意珠也。",
+          "supports": "意珠就是如意珠。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0565",
+          "quote": "有先後而無同異。",
+          "supports": "傳承有先後而沒有同異。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "比喻居中，前後以「至」與「而」連接，讀來流暢。",
+        "q2_enumeration": "三項：六傳、貫意珠、先後無同異，名相已立條。",
+        "q3_attribution": "引文一 G155n2590_j13_p0564（意珠釋），引文二 G155n2590_j13_p0565（先後無同異）。",
+        "q4_landing": "落在六代相承而宗旨不二。",
+        "q5_terms": "專名清單：達摩、六傳、意珠、先後、同異，均已逐句立條。",
+        "q6_redundancy": "宗旨同一之說已標推論。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0178_s011",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "到了大鑒，把衣放置而不再傳授，難道是把它當作筌蹄嗎？",
+        "colloquial_translation": "到了大鑒，衣放在一邊不再傳了，莫非是把衣當作筌蹄嗎？",
+        "dharma_analysis": "設問以發微，丁福保註照錄「至大鑒，置而不傳」與「豈以是為筌蹄耶」，並引《莊子》釋筌為捕魚之器、蹄為捕兔之器，皆得物即忘。依經文義推之，佛衣猶如筌蹄，僅為引人入道之具，道既顯明，衣自可置而不傳。",
+        "terms": [
+          {"term": "筌蹄", "explanation": "筌是捕魚器，蹄是捕兔器，比喻得意後可捨的工具。"},
+          {"term": "置而不傳", "explanation": "把衣放置而不再傳授。"},
+          {"term": "莊子", "explanation": "註文引以釋筌蹄的典籍。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0569",
+          "quote": "至大鑒，置而不傳。",
+          "supports": "到大鑒時把衣置而不傳。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0569",
+          "quote": "豈以是為筌蹄耶。",
+          "supports": "反問是否以衣為筌蹄。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0570",
+          "quote": "莊子，筌者所以在魚，得魚而忘筌。",
+          "supports": "筌用來捕魚，得魚就忘了筌。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0570",
+          "quote": "蹄者，所以在兎，得兎而忘蹄。",
+          "supports": "蹄用來捕兔，得兔就忘了蹄。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "反問句以「豈…邪」收束，讀來有疑問語氣。",
+        "q2_enumeration": "二項：置而不傳、筌蹄；筌與蹄分立於法義。",
+        "q3_attribution": "引文依序出自丁福保註 G155n2590_j13_p0569（兩句，對置而不傳與反問筌蹄）、G155n2590_j13_p0570（兩句，分引《莊子》釋筌與釋蹄）。",
+        "q4_landing": "落在衣如筌蹄、得道可捨。",
+        "q5_terms": "專名清單：筌蹄、置而不傳、莊子，均已逐句立條。",
+        "q6_redundancy": "呼告句只作反問記述與推論標示，口語譯不添解釋語。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0179_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "考察大鑒，生於新州，三十歲出家，四十七年後去世，去世後過一百零六年才追諡。",
+        "colloquial_translation": "查考大鑒，生在新州，三十歲出家，活了四十七年出家歲月後去世，去世一百零六年後才得到諡號。",
+        "dharma_analysis": "生平數目，丁福保註錄為「按大鑒，生新州」與「三十出家，四十七年而歿，既歿百有六年而諡」。依經文義推之，這些記載點明生地、出家之年、歿後歲月與追諡之期，作為立碑的依據。",
+        "terms": [
+          {"term": "新州", "explanation": "祖師出生之地，在今廣東新興。"},
+          {"term": "出家", "explanation": "離開世俗家庭，入僧團修道。"},
+          {"term": "歿", "explanation": "去世。"},
+          {"term": "諡", "explanation": "死後依生前德行所追贈的稱號。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0573",
+          "quote": "按大鑒，生新州。",
+          "supports": "大鑒生於新州。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0573",
+          "quote": "三十出家，四十七年而歿，既歿百有六年而諡。",
+          "supports": "三十歲出家，四十七年而歿，歿後百有六年追諡。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "數字分項以逗號隔開，讀來清楚。",
+        "q2_enumeration": "四項：生新州、三十出家、四十七年而沒、百有六年而諡，均已對應。",
+        "q3_attribution": "引文一 G155n2590_j13_p0573（生新州），引文二 G155n2590_j13_p0573（出家、歿、諡之年）。",
+        "q4_landing": "落在祖師生平的年歲與追諡之期。",
+        "q5_terms": "專名清單：新州、出家、歿、諡，均已逐句立條。",
+        "q6_redundancy": "立碑依據之說已標推論。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0180_s007",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "我建立真正的筌，高舉於南方之國，無所修而修，無所得而得。",
+        "colloquial_translation": "我立起一個真實的筌，在南方高高舉起；沒有修卻在修，沒有得卻有所得。",
+        "dharma_analysis": "銘文藉祖師口吻自述教旨，丁福保註照錄「我立真筌，揭起南國」與「無修而修，無得而得」。依經文義推之，真筌指祖師於嶺南高揭的真實方便教法，既非虛設之具，亦不令人滯著於工具本身。所謂無修而修、無得而得，正明於修證之際不落造作與所得之跡。",
+        "terms": [
+          {"term": "筌", "explanation": "捕魚的竹器，比喻引人入道的方便。"},
+          {"term": "真筌", "explanation": "真實不虛的方便教法。"},
+          {"term": "南國", "explanation": "南方之地，指嶺南。"},
+          {"term": "無修而修", "explanation": "不執修的行跡而實在修行。"},
+          {"term": "無得而得", "explanation": "不執得的行跡而實有所得。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0593",
+          "quote": "我立真筌，揭起南國。",
+          "supports": "樹立真筌，高揭於南國。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0593",
+          "quote": "無修而修，無得而得。",
+          "supports": "無修而修，無得而得。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "前後兩組四字對句，讀來有節奏。",
+        "q2_enumeration": "四項：立真筌、揭南國、無修而修、無得而得，名相已立條。",
+        "q3_attribution": "引文一 G155n2590_j13_p0593（立真筌揭南國），引文二 G155n2590_j13_p0593（無修無得）。",
+        "q4_landing": "落在方便教法而修得不執。",
+        "q5_terms": "專名清單：筌、真筌、南國、無修而修、無得而得，均已逐句立條。",
+        "q6_redundancy": "真筌之解已標推論。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0180_s009",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "得到它是自然而然，終究不可傳授；口頭傳授、手上交付，就會被「有」所礙。",
+        "colloquial_translation": "這個道理是自然得到的，終究沒法傳；要是口傳手交，就被「有」礙住了。",
+        "dharma_analysis": "道體非由外授，丁福保註照錄「得之自然，竟不可傳」與「口傳手付，則礙於有」。既云自然而得，則終究無法如世間器物般輾轉傳授；倘若執著於口頭傳授或手上交付，反倒受限於有形有相之物。依經文義推之，此語申明真實之道不可憑藉言語與信物予以拘定。",
+        "terms": [
+          {"term": "自然", "explanation": "不假造作、本來如此。"},
+          {"term": "竟不可傳", "explanation": "終究不能傳授。"},
+          {"term": "口傳手付", "explanation": "口頭傳授、手上交付。"},
+          {"term": "礙於有", "explanation": "被有形有相的對象所拘礙。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0595",
+          "quote": "得之自然，竟不可傳。",
+          "supports": "得來自然，終究不可傳。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j13_p0595",
+          "quote": "口傳手付，則礙於有。",
+          "supports": "口傳手付便礙於有。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "兩組因果句，讀來順暢。",
+        "q2_enumeration": "四項：得之自然、竟不可傳、口傳手付、礙於有，均已立條。",
+        "q3_attribution": "引文一 G155n2590_j13_p0595（得之自然），引文二 G155n2590_j13_p0595（口傳手付）。",
+        "q4_landing": "落在道不可授受而不滯有。",
+        "q5_terms": "專名清單：自然、竟不可傳、口傳手付、礙於有，均已逐句立條。",
+        "q6_redundancy": "不可固定之說已標推論。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0182_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["yanpei_tanjing_jiangji"],
+      "content": {
+        "literal_translation": "我既然為僧琳撰寫了曹溪第二碑，又思考辨明六祖置衣不傳的旨趣，於是作《佛衣銘》。",
+        "colloquial_translation": "我已經替僧琳寫了曹溪第二碑，又想要辨明六祖把衣放著不傳的用意，就寫了《佛衣銘》。",
+        "dharma_analysis": "劉夢得即劉禹錫，嚴培講記說他撰有〈曹溪第六祖大鑒禪師第二碑〉。碑成之後，續思置衣不傳之旨，再作《佛衣銘》。置衣不傳之旨，所引註文未釋，依經文義推之，即《佛衣銘》所辨之事。",
+        "terms": [
+          {"term": "劉夢得", "explanation": "唐代劉禹錫，字夢得，撰曹溪第二碑。"},
+          {"term": "僧琳", "explanation": "請撰碑的僧人。"},
+          {"term": "曹溪第二碑", "explanation": "劉禹錫所撰〈曹溪第六祖大鑒禪師第二碑〉。"},
+          {"term": "置衣不傳", "explanation": "六祖把衣放置而不再傳授。"},
+          {"term": "佛衣銘", "explanation": "劉禹錫為辨置衣不傳之旨所作的銘文。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j11_p0200",
+          "quote": "此後，還有柳子厚宗元所撰〈曹溪第六祖賜謚大鑒禪師碑〉，劉夢得禹錫所撰〈曹溪第六祖大鑒禪師第二碑〉。",
+          "supports": "劉夢得（禹錫）撰有曹溪第六祖大鑒禪師第二碑。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "先因後果，結尾點出《佛衣銘》，讀來可通。",
+        "q2_enumeration": "二事：撰第二碑、作《佛衣銘》；名相五項均已立條。",
+        "q3_attribution": "引文出自 yanpei 的 YP11n0017_j11_p0200，只支持劉夢得撰第二碑；置衣不傳之旨已標推論。",
+        "q4_landing": "落在碑文之後再作銘以辨置衣不傳。",
+        "q5_terms": "專名清單：劉夢得、僧琳、曹溪第二碑、置衣不傳、佛衣銘，均已逐句立條。",
+        "q6_redundancy": "兩註分句，不與前句筌蹄之說重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0183_s006",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "壞色的衣，道並不在這裡，因為憑著它而信道，所以被視為寶。",
+        "colloquial_translation": "這件壞色的衣，道並不在衣上；人由它而生起信道之心，所以才算得寶。",
+        "dharma_analysis": "壞色之衣即出家人所著袈裟，丁福保註全引劉夢得《佛衣銘》，「壞色之衣，道不在茲」與「由之信道，所以為寶」二語俱在其中。銘文點出佛衣雖受珍重，然道並不在衣上；只因世人藉此衣而生起信道之心，故視之為寶。依經文義推之，佛衣乃是引生信心的方便，而非道之本體。",
+        "terms": [
+          {"term": "壞色之衣", "explanation": "即袈裟（梵語 Kaṣāya），意為壞色衣，出家人法衣。"},
+          {"term": "袈裟", "explanation": "梵語 Kaṣāya，意譯壞色、染衣。"},
+          {"term": "信道", "explanation": "對所傳的道生起信心。"},
+          {"term": "佛衣銘", "explanation": "劉禹錫所作銘文，此二語出於其中。"},
+          {"term": "寶", "explanation": "珍貴之物，此處指衣因信道而被珍重。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0118",
+          "quote": "壞色之衣，道不在茲。",
+          "supports": "壞色之衣，道不在衣上。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0118",
+          "quote": "由之信道，所以為寶。",
+          "supports": "由衣而信道，所以衣被視為寶。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "前後兩組四字句，讀來有節奏。",
+        "q2_enumeration": "二組：道不在茲、由之信道；名相五項均已立條。",
+        "q3_attribution": "引文一 G155n2590_j11_p0118（壞色之衣，道不在茲），引文二 G155n2590_j11_p0118（由之信道，所以為寶）。",
+        "q4_landing": "落在道不在衣，衣為信道之緣。",
+        "q5_terms": "專名清單：壞色之衣、袈裟、信道、佛衣銘、寶，均已逐句立條。",
+        "q6_redundancy": "方便非道本身之說已標推論。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0183_s011",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "我的道不會朽壞，衣在哪裡還有意義？它的功用已經陳設完畢，哪一樣不是芻狗？",
+        "colloquial_translation": "我的道不會朽壞，衣又何必還在？它的用處已經用過了，哪一樣不是祭完即棄的芻狗？",
+        "dharma_analysis": "不朽之道，丁福保註所引《佛衣銘》作「我道無朽，衣於何有」與「其用已陳，孰非芻狗」，僅「無朽」與經文「不朽」一字略異。道既長存而不朽壞，信衣便無足拘執；其傳信功用既已陳設完畢，便無異於祭後即棄的芻狗。依經文義推之，信器用畢即當放下，不須久存不捨。",
+        "terms": [
+          {"term": "我道不朽", "explanation": "祖師所傳的道不會朽壞。"},
+          {"term": "衣於何有", "explanation": "衣在何處還有意義，反問衣的位置。"},
+          {"term": "其用已陳", "explanation": "衣的作用已經陳設用過。"},
+          {"term": "芻狗", "explanation": "古時祭祀用草紮的狗，用畢即棄，比喻用過即可捨之物。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0118",
+          "quote": "我道無朽，衣於何有。",
+          "supports": "道不朽壞，衣又有什麼可執著。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j11_p0118",
+          "quote": "其用已陳，孰非芻狗。",
+          "supports": "衣的功用已經陳設用過，無一不是芻狗。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "四組四字句，直譯保留節奏。",
+        "q2_enumeration": "四項：道不朽、衣於何有、其用已陳、孰非芻狗，名相已立條。",
+        "q3_attribution": "引文一 G155n2590_j11_p0118（我道無朽，衣於何有），引文二 G155n2590_j11_p0118（其用已陳，孰非芻狗）；不朽與無朽之異已說明。",
+        "q4_landing": "落在道不朽而衣之用已盡。",
+        "q5_terms": "專名清單：我道不朽、衣於何有、其用已陳、芻狗，均已逐句立條。",
+        "q6_redundancy": "信器用畢之說已標推論。"
+      }
+    }
+  ]
+}

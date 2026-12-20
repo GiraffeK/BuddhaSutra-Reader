@@ -9,7 +9,7 @@
  "total_batches": 51,
  "total_sentences_to_translate": 1502,
  "state": "awaiting_checkpoint",
- "current_segment": 3,
+ "current_segment": 4,
  "segments": [
   {
    "segment": 1,
@@ -49,7 +49,7 @@
     31,
     45
    ],
-   "status": "checkpoint",
+   "status": "passed",
    "checkpoint": {
     "state": "CHECKPOINT",
     "segment": 3,
@@ -65,8 +65,15 @@
     46,
     51
    ],
-   "status": "pending",
-   "checkpoint": null
+   "status": "checkpoint",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "segment": 4,
+    "batches": "046-051",
+    "done": 6,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
   }
  ],
  "batches": {
@@ -432,55 +439,57 @@
   },
   "046": {
    "segment": 4,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-046.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊字帶/名相/引文後通過T4嚴格自檢"
   },
   "047": {
    "segment": 4,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-047.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊字帶/名相/引文後通過T4嚴格自檢"
   },
   "048": {
    "segment": 4,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-048.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊字帶/名相/引文後通過T4嚴格自檢"
   },
   "049": {
    "segment": 4,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-049.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊字帶/名相/引文後通過T4嚴格自檢"
   },
   "050": {
    "segment": 4,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-050.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊字帶/名相/引文後通過T4嚴格自檢"
   },
   "051": {
    "segment": 4,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-051.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊字帶/名相/引文後通過T4嚴格自檢"
   }
  },
- "last_msg_read": 2,
+ "last_msg_read": 3,
  "read_msgs": [
-  "msg-001-polling-protocol.md"
+  "msg-001-polling-protocol.md",
+  "msg-002-polling-cadence.md",
+  "msg-003-shell-wait.md"
  ]
 }

@@ -1,0 +1,91 @@
+{
+  "pack": "gemini-retranslation-v4",
+  "sutra_id": "T48n2008",
+  "batch_no": 51,
+  "prompt_version": "v4.1",
+  "entries": [
+    {
+      "sentence_id": "T48n2008_001_p0187_s002",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "全都是大乘圓頓的宗旨。",
+        "colloquial_translation": "這些都是大乘圓滿而頓成的宗旨。",
+        "dharma_analysis": "大乘是諸佛如來正真正覺之道。圓頓是體性非漸次而成，故名圓頓。旨即宗旨，是一家教法所歸趣之處。依經文次第推論，此語承上文總括，歸結於大乘宗旨。",
+        "terms": [
+          {"term": "大乘", "explanation": "諸佛如來正真正覺之道，所乘名為大乘，意指普度眾生的廣大教法。"},
+          {"term": "圓頓", "explanation": "體性不是漸次養成，故稱圓頓；圓指圓滿無缺，頓指不經階次。"},
+          {"term": "宗旨", "explanation": "一家教法所歸趣的根本主張。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j12_p0005",
+          "quote": "寶積經二十八，諸佛如來正真正覺之道，彼乘名為大乘。",
+          "supports": "大乘指諸佛如來正真正覺之道。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j12_p0005",
+          "quote": "四教儀集註下，體非漸成，故名圓頓。",
+          "supports": "圓頓的意思是體性非漸次而成。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j12_p0005",
+          "quote": "旨，宗旨也。",
+          "supports": "「旨」字即是宗旨。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "「皆大乘圓頓之旨」，朗讀順暢，語氣為承接前文的總括。",
+        "q2_enumeration": "列舉項為大乘、圓頓、宗旨三項，皆已立條。",
+        "q3_attribution": "三則引文皆出 G155n2590_j12_p0005：大乘之釋、圓頓之釋、「旨」字之釋，各自回對該段原句。",
+        "q4_landing": "解釋落在大乘圓頓宗旨；承接之意屬依經文次第推論，已標明。",
+        "q5_terms": "專名清單：大乘、圓頓、宗旨，均已逐句立條。",
+        "q6_redundancy": "直譯、口語譯與法義各司其職，無重複片段，與相鄰句無九字以上相同。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0187_s035",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": ["dingfubao_tanjing_jianzhu"],
+      "content": {
+        "literal_translation": "這是達磨單獨傳授、點明心源的那個「指」啊。",
+        "colloquial_translation": "它指的就是達磨祖師單單傳授心印、直接點出人心的要旨。",
+        "dharma_analysis": "達磨遙觀此土有大乘根機，即堪受大乘教法的根器，故泛海而來，單傳心印。此經不是文字本身，乃是指示心印之指。禪家宗旨不依經論文句，以單傳心印為要。依經文義推之，此指在使人當下見自本心。",
+        "terms": [
+          {"term": "大乘", "explanation": "諸佛如來正真正覺之道，普度眾生的廣大教法；達磨見此土有大乘根機，故來傳心印。"},
+          {"term": "達磨", "explanation": "梵名 Bodhidharma，意譯為「法」，禪宗初祖，自西域泛海東來傳心印。"},
+          {"term": "單傳", "explanation": "不憑經論文句，只以心印一脈單獨相傳。"},
+          {"term": "直指", "explanation": "不繞文字義理，直接點明人心，使人當下見自本心。"},
+          {"term": "心印", "explanation": "以心傳心、彼此印證的佛心宗旨，如印印物，不假言說。"},
+          {"term": "宗旨", "explanation": "禪家所歸趣的根本要義，在於單傳心印。"}
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j12_p0040",
+          "quote": "余曰：此經非文字也，達摩單傳直指之指也。",
+          "supports": "此經不是文字，而是達摩單傳直指所指向的那個「指」。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j12_p0041",
+          "quote": "禪家之宗旨，不依於經論文句，單傳心印之謂也。",
+          "supports": "禪家宗旨是不依經論文句，單傳心印。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "「達磨單傳直指之指也」，語氣收束，作全書末尾的判語。",
+        "q2_enumeration": "涉及大乘、達磨、單傳、直指、心印、宗旨六項，皆已立條。",
+        "q3_attribution": "第一則引 G155n2590_j12_p0040，說明此經非文字而是單傳直指之指；第二則引 G155n2590_j12_p0041，說明禪家宗旨在單傳心印，兩段皆屬自句判釋段。",
+        "q4_landing": "落點在經文非文字、乃指向心印之指；未越出所引判釋之範圍。",
+        "q5_terms": "專名清單：大乘、達磨、單傳、直指、心印、宗旨，均已逐句立條。",
+        "q6_redundancy": "三欄各述一面，不重複；與前一句無九字以上相同片段。"
+      }
+    }
+  ]
+}
