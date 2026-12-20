@@ -9,7 +9,7 @@
  "total_batches": 51,
  "total_sentences_to_translate": 1502,
  "state": "awaiting_checkpoint",
- "current_segment": 1,
+ "current_segment": 2,
  "segments": [
   {
    "segment": 1,
@@ -17,7 +17,7 @@
     1,
     15
    ],
-   "status": "checkpoint",
+   "status": "passed",
    "checkpoint": {
     "state": "CHECKPOINT",
     "segment": 1,
@@ -33,8 +33,15 @@
     16,
     30
    ],
-   "status": "pending",
-   "checkpoint": null
+   "status": "checkpoint",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "segment": 2,
+    "batches": "016-030",
+    "done": 15,
+    "failed": [],
+    "awaiting": "Muse 三層門驗收"
+   }
   },
   {
    "segment": 3,
@@ -178,123 +185,123 @@
   },
   "016": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-016.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "017": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-017.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "018": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-018.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "019": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-019.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "020": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-020.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "021": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-021.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "022": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-022.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "023": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-023.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "024": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-024.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "025": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-025.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "026": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-026.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "027": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-027.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "028": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-028.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "029": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-029.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "030": {
    "segment": 2,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-030.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "重試1次補齊定性詞/句界後通過T2嚴格自檢"
   },
   "031": {
    "segment": 3,
@@ -464,5 +471,9 @@
    "retries": 0,
    "note": ""
   }
- }
+ },
+ "last_msg_read": 1,
+ "read_msgs": [
+  "msg-001-polling-protocol.md"
+ ]
 }

@@ -1,0 +1,1527 @@
+{
+  "pack": "gemini-retranslation-v4",
+  "sutra_id": "T48n2008",
+  "batch_no": 27,
+  "prompt_version": "v4.1",
+  "entries": [
+    {
+      "sentence_id": "T48n2008_001_p0079_s046",
+      "version_id": "v4_gemini_1",
+      "insufficient_excerpt": true,
+      "referenced_masters": [],
+      "content": {
+        "literal_translation": "各位善知識啊！",
+        "colloquial_translation": "諸位道友！",
+        "dharma_analysis": "此句為六祖於前文開示之後，再度呼喚在座聽法大眾的尊稱。由此可見，六祖以此簡短呼告轉換語氣，收束前段分述，並引導聽眾提起正念，準備領受下文歸納自性與歸依的核心義理。",
+        "terms": [
+          {
+            "term": "善知識",
+            "explanation": "原指能引導眾生修善悟道的良師益友，六祖在《壇經》中以此尊稱所有在座聽法大眾，寓示人人皆具善根佛性。"
+          },
+          {
+            "term": "正念",
+            "explanation": "清晰覺照而不昏沉、不顛倒的專注心念，是領會佛法義理的基礎。"
+          },
+          {
+            "term": "自性",
+            "explanation": "眾生本具清淨圓滿的真心本體，不假外求，為《壇經》全經立論之核心。"
+          },
+          {
+            "term": "歸依",
+            "explanation": "歸投依靠之意，禪宗強調不僅止於外相儀式，更重回歸自性三寶。"
+          }
+        ]
+      },
+      "citations": [],
+      "self_check": {
+        "q1_read_aloud": "直譯貼合呼告口吻，口語譯簡潔自然且未增譯原文所無的祈使語，誦讀流暢。",
+        "q2_enumeration": "本句為單一呼告詞，無列舉結構。",
+        "q3_attribution": "自句丁福保判釋段（G155n2590_j07_p0176–0178）與演培判釋段（YP11n0017_j07_p0068–0070）皆未直接釋本句呼告，依規標記 insufficient_excerpt: true 且無引據。",
+        "q4_landing": "法義字數 81 字，落於 [60, 120] 中帶，各單句皆短於 80 字，並標明「由此可見」推論。",
+        "q5_terms": "已立專名：善知識、正念、自性、歸依，覆蓋經文與法義核心術語。",
+        "q6_redundancy": "直譯、口語譯與法義三欄分立，無重複片段，無簡體字或流程詞。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0079_s047",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "法身是本來就具足的，在每一個念頭中以自性親自照見本性，這就是報身佛。",
+        "colloquial_translation": "清淨的法身人人原本就具備，只要念念之間都能以自性明照自己的本性，當下就是報身佛。",
+        "dharma_analysis": "此句總攝法身與報身，點明二者不離當下自心。演培指出，清淨本然的法身原為自性本具，不假外求。他進一步說明，行者若能念念於自性中生起般若智慧而照見本性，當下即是報身佛。由此可見，三身實為一體顯發，皆歸於自性覺照。",
+        "terms": [
+          {
+            "term": "法身",
+            "explanation": "佛三身之一，指眾生本具、清淨無染的真如本性，超越生滅形相。"
+          },
+          {
+            "term": "自性",
+            "explanation": "眾生本具清淨圓滿的真心本體，是一切智慧與功德的根源。"
+          },
+          {
+            "term": "報身佛",
+            "explanation": "佛三身之一，指以般若智慧念念照見本性、圓滿清淨智光之顯現。"
+          },
+          {
+            "term": "般若",
+            "explanation": "梵語 Prajñā，意譯為智慧，指能照見實相與本性的無漏真智，不同於世俗聰明。"
+          },
+          {
+            "term": "三身",
+            "explanation": "指法身、報身、化身，禪宗將之會歸於自性一體的三重面向。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0072",
+          "quote": "「法身」清淨本然，是自性中「本」來「具」有；若能「念念」於「自性」中「自見」其性，生起般若智慧照見本性，「即是報身佛」，再「從報身思量」發起智慧運用，應現何身即現何身，此「即是化身佛」。",
+          "supports": "支持演培闡釋法身本具自性，以及念念生起般若智慧照見本性即是報身佛之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯忠實保留法身、念念、報身佛等語序，口語譯流暢易懂，朗讀自然。",
+        "q2_enumeration": "本句分述法身與報身，已逐一對應詮釋，無遺漏。",
+        "q3_attribution": "引據自句演培判釋段 YP11n0017_j07_p0072；丁福保自句判釋段 G155n2590_j07_p0177 為牒文、p0178 釋下句思量，故本句僅引演培。",
+        "q4_landing": "法義字數 105 字，落於 [80, 160] 中帶，單句皆 ≤80 字。",
+        "q5_terms": "已立專名：法身、自性、報身佛、般若（補梵名 Prajñā 與意譯）、三身，完整自足。",
+        "q6_redundancy": "三欄表達各異，法義首八字與原文及直譯不同，與前句無 ≥9 字重複。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0079_s048",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "從報身生起思量起用，這就是化身佛。",
+        "colloquial_translation": "由明覺的報身發起智慧的思量與運用，隨緣應現，這就是化身佛。",
+        "dharma_analysis": "本句承接報身而轉出化身，闡明體用相即之理。丁福保釋明，經文所言「思量」並非凡夫妄想，而是指發出智慧而言。演培則指出，從報身思量發起智慧運用，隨緣應現何身即現何身，即是化身佛。由此可見，化身乃智用自然流露，不離自性。",
+        "terms": [
+          {
+            "term": "報身",
+            "explanation": "佛三身之一，指念念自見本性的清淨智光，為化身起用之所依。"
+          },
+          {
+            "term": "思量",
+            "explanation": "此處非指凡夫分別妄念，依丁福保箋註，乃指由明覺報身所發出的智慧運用。"
+          },
+          {
+            "term": "化身佛",
+            "explanation": "佛三身之一，指依報身智慧隨緣應現、化度眾生之妙用。"
+          },
+          {
+            "term": "體用",
+            "explanation": "本體與作用的合稱；於此指清淨法身、智照報身與應現化身本體不二而妙用隨緣。"
+          },
+          {
+            "term": "自性",
+            "explanation": "眾生本具的清淨本心，為法、報、化三身所同歸之本體。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0178",
+          "quote": "此思量二字，指發出智慧而言。",
+          "supports": "支持丁福保釋明「思量」為發出智慧而非凡夫妄想之主張。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0072",
+          "quote": "「法身」清淨本然，是自性中「本」來「具」有；若能「念念」於「自性」中「自見」其性，生起般若智慧照見本性，「即是報身佛」，再「從報身思量」發起智慧運用，應現何身即現何身，此「即是化身佛」。",
+          "supports": "支持演培闡釋從報身思量發起智慧運用、應現何身即現何身即是化身佛之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯簡潔貼字，口語譯補出明覺與隨緣應現語境，通順好讀。",
+        "q2_enumeration": "本句闡明報身思量轉出化身之因果關聯，層次分明。",
+        "q3_attribution": "引據丁福保 G155n2590_j07_p0178 與演培 YP11n0017_j07_p0072，兩家分句陳述且均取自自句完整判釋句。",
+        "q4_landing": "法義字數 110 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：報身、思量、化身佛、體用、自性，全數自足。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句法義無 ≥9 字重疊。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0079_s049",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "自己覺悟並自己修證自性本具的功德，這才是真正的歸依。",
+        "colloquial_translation": "靠自己覺悟、靠自己切實修持，開發出本心原有的功德，才算得上是真正的歸依。",
+        "dharma_analysis": "此處揭示真實歸依的標準，不在外在形式，而在反求諸己。丁福保按語指出，功德本為自性所有，仍須透過親自覺悟與修持方能顯發。演培亦說明，歸依須由自己覺悟並如實修行，以契合自性功德，方稱真歸依。依此義，修悟不離本心。",
+        "terms": [
+          {
+            "term": "自性",
+            "explanation": "眾生本具之清淨本心，一切無漏功德皆本具於其中。"
+          },
+          {
+            "term": "功德",
+            "explanation": "指自性本具的無漏善法與清淨德能，須藉自悟自修而開顯。"
+          },
+          {
+            "term": "歸依",
+            "explanation": "歸投依靠之意，此處特指反歸自心、悟修自性功德之真實歸依。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0180",
+          "quote": "案，自悟自修自性功德者，自悟自性功德，自修自性功德也。功德，為自性中所本有，須待修悟耳。",
+          "supports": "支持丁福保按語指出功德本為自性所有、須待修悟方顯之主張。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0072",
+          "quote": "說到歸依，是要「自」己覺「悟、自」己如實「修」行，契於「自性功德」。這樣歸依，才「是真歸依」。",
+          "supports": "支持演培說明歸依須自己覺悟與如實修行、契於自性功德方是真歸依之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯保留「自悟自修」結構，口語譯語氣自然平實，讀來順口。",
+        "q2_enumeration": "「自悟」「自修」兩項並舉，已完整對譯並於法義中涵蓋。",
+        "q3_attribution": "引據丁福保 G155n2590_j07_p0180 與演培 YP11n0017_j07_p0072，兩註分句呈現。",
+        "q4_landing": "法義字數 104 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：自性、功德、歸依，覆蓋經文與法義要詞。",
+        "q6_redundancy": "三欄分立，無重複詞句，全繁體無流程詞。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0079_s050",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "皮囊血肉只是物質的色身，色身就像暫住的房舍，不能說歸依於它。",
+        "colloquial_translation": "血肉之軀不過是物質構成的身體，這副身軀好比短暫借住的房屋，絕不是值得歸依的對象。",
+        "dharma_analysis": "這句話將真假色法劃分清楚，破除眾生執著肉身的迷思。演培解釋，人體皮肉只是危脆敗壞的色身，如同暫居的舍宅。他並指出，色身雖可供借假修真之用，卻終非究竟，不足以作為歸依處。由此可見，唯有回歸常住自性，方能免於無常之苦。",
+        "terms": [
+          {
+            "term": "色身",
+            "explanation": "由四大物質和合而成的肉身，具生老病死之無常遷變特性。"
+          },
+          {
+            "term": "舍宅",
+            "explanation": "房舍住宅，佛經常以之比喻色身僅是心識暫時棲居之所，非究竟實我。"
+          },
+          {
+            "term": "歸依",
+            "explanation": "歸投依靠之意，須以清淨常住的自性三寶為依，而非執著敗壞肉身。"
+          },
+          {
+            "term": "自性",
+            "explanation": "眾生本具常住清淨的真心本體，與危脆無常的色身相對。"
+          },
+          {
+            "term": "無常",
+            "explanation": "一切有為法皆遷流變化、終歸壞滅的法則。"
+          },
+          {
+            "term": "眾生",
+            "explanation": "一切有情生命之總稱，常因無明執著虛幻色身而流轉生死。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0072",
+          "quote": "人體的「皮肉」只「是色身」，危脆敗壞「色身」，就「是」自己的「舍宅」，雖可『借假修真』，但實「不」足以「言歸依」。",
+          "supports": "支持演培說明皮肉為危脆色身如舍宅、雖可借假修真但不足以言歸依之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯緊扣皮肉、色身、舍宅層次，口語譯生動清晰，朗讀流暢。",
+        "q2_enumeration": "無多項列舉，遞進譬喻已完整對應。",
+        "q3_attribution": "引據演培 YP11n0017_j07_p0072；丁福保自句判釋段 G155n2590_j07_p0181–0184 無釋本句內容，故僅引演培。",
+        "q4_landing": "法義字數 107 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：色身、舍宅、歸依、自性、無常、眾生，完整對應。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0079_s051",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "只要覺悟自性本具的三身，就認識了自性中的佛。",
+        "colloquial_translation": "只要徹底悟透本心原有法、報、化三身，當下就能認清自己本具的佛性。",
+        "dharma_analysis": "本句總結自性三身與歸依自性佛的關係，將全段義理收歸一處。丁福保簡釋「識」即認識之意，點出識佛在於親切體認而非僅止名相。演培則指出，行者但能悟達自性三身，即可認識自性佛。他又進一步強調，若不能認識自性本具的三身佛，便不得稱為真實歸依。由此可見，清淨法身、圓滿報身與千百億化身皆統攝於自心，悟得三身一體即是見性識佛。",
+        "terms": [
+          {
+            "term": "自性",
+            "explanation": "眾生本具之清淨本心，為三身與自性佛所依止的根本。"
+          },
+          {
+            "term": "三身",
+            "explanation": "法身、報身、化身之合稱，皆為自性本具之體相用。"
+          },
+          {
+            "term": "法身",
+            "explanation": "三身之一，指自性清淨本然的真如法體。"
+          },
+          {
+            "term": "報身",
+            "explanation": "三身之一，指念念照見本性的圓滿智慧光明。"
+          },
+          {
+            "term": "化身",
+            "explanation": "三身之一，指依報身智慧隨緣應化之妙用。"
+          },
+          {
+            "term": "歸依",
+            "explanation": "歸投依靠，必以悟達自性三身、認識自性佛方為真歸依。"
+          },
+          {
+            "term": "見性",
+            "explanation": "親自照見自己本具清淨佛性，為禪宗頓悟之核心標的。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0182",
+          "quote": "識，認識也。",
+          "supports": "支持丁福保簡釋「識」為認識之意。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0072",
+          "quote": "行者「但」能「悟」達「自性三身，即」可認「識自性佛」。不認識自性本具三身佛，不得說為真歸依。",
+          "supports": "支持演培說明悟達自性三身即識自性佛，否則不得稱為真歸依之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯簡明對稱，口語譯點出法報化三身與本具佛性，易於理解。",
+        "q2_enumeration": "「三身」於口語譯與法義中明確展開法身、報身、化身三項，完整對應。",
+        "q3_attribution": "引據丁福保 G155n2590_j07_p0182 與演培 YP11n0017_j07_p0072，兩家分句陳述。",
+        "q4_landing": "法義字數 158 字，落於列舉句 [120, 260] 中帶，各單句皆 ≤80 字。",
+        "q5_terms": "已立專名：自性、三身、法身、報身、化身、歸依、見性，逐項完整。",
+        "q6_redundancy": "三欄分立無重複，無簡體字或流程詞。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0079_s052",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "我有一首無相頌，如果你們能夠誦讀受持，就在聽聞當下能讓你們累劫以來的迷惑罪業一時消滅。",
+        "colloquial_translation": "我這裡有一首〈無相頌〉，大家若能用心誦讀並依教奉行，在聽懂的當下就能令多生累劫的迷惑罪業頓時消除。",
+        "dharma_analysis": "六祖於宣說〈無相頌〉前，先標舉其消業滅罪的殊勝功用。演培解釋，若能讀誦受持此頌，便能於言下令累積多劫的迷惑罪業一時消除滅盡。丁福保則考證版本異同，指出古本將此二十句頌置於〈般若品〉末，此處乃依流行本編排。依此義，誦持重在當下領悟無相之旨。",
+        "terms": [
+          {
+            "term": "無相頌",
+            "explanation": "六祖所說闡明離相見性、自性真懺悔的二十句偈頌。"
+          },
+          {
+            "term": "無相",
+            "explanation": "於一切外境形相中不生執著，體達諸相皆空而心不染著之境。"
+          },
+          {
+            "term": "積劫",
+            "explanation": "累積無數劫的漫長時間，形容眾生無始以來所造迷罪深重久遠。"
+          },
+          {
+            "term": "般若",
+            "explanation": "梵語 Prajñā，意譯為智慧，亦為《壇經》第二品〈般若品〉之品名。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0184",
+          "quote": "按古本以今迷人修福等二十句頌。載記前般若第二末說通心通頌處，亦無別頌。茲順現世流行之本置此。",
+          "supports": "支持丁福保考證此二十句〈無相頌〉於古本與流行本編排位置異同之說。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0075",
+          "quote": "六祖說：現「吾有一無相頌」，我說出後，你們「若能」讀「誦」受「持」，於此「言下」立即使「令汝」等，累「積」多「劫」所有「迷」惑「罪」業，「一時」就可「消」除「滅」盡。",
+          "supports": "支持演培解說誦持此頌可於言下令積劫迷惑罪業一時消滅之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯皆通順自然，忠實傳達「言下」頓消迷罪之語勢。",
+        "q2_enumeration": "本句為條件與果效句，無列舉結構。",
+        "q3_attribution": "引據丁福保 G155n2590_j07_p0184 與演培 YP11n0017_j07_p0075，兩註分句陳述。",
+        "q4_landing": "法義字數 120 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：無相頌、無相、積劫、般若（補梵名 Prajñā 與意譯），完整自足。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0079_s053",
+      "version_id": "v4_gemini_1",
+      "insufficient_excerpt": true,
+      "referenced_masters": [],
+      "content": {
+        "literal_translation": "這首偈頌說道：",
+        "colloquial_translation": "偈頌的內容如下：",
+        "dharma_analysis": "此二字為引出下文〈無相頌〉正文之承接語，標誌法會開示由散文長行轉入韻文偈頌。由此可見，六祖藉易於記誦的偈頌形式，將真懺悔與見性頓法凝練呈現，便於大眾誦持受用。",
+        "terms": [
+          {
+            "term": "無相頌",
+            "explanation": "六祖於此處宣說的二十句韻文偈頌，主旨在破除迷修福報並開顯自性真懺悔。"
+          },
+          {
+            "term": "偈頌",
+            "explanation": "佛經中以整齊句式組成的韻文體裁，便於概括法義與大眾記誦受持。"
+          },
+          {
+            "term": "懺悔",
+            "explanation": "懺除往昔罪愆、悔改令不復造，禪宗尤重從自性心中斷除罪緣。"
+          },
+          {
+            "term": "見性",
+            "explanation": "明見自己本具的清淨佛性，為《壇經》頓悟法門的核心歸趣。"
+          }
+        ]
+      },
+      "citations": [],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯皆簡潔自然，準確傳達承接引文功能。",
+        "q2_enumeration": "本句為極短承接語，無列舉結構。",
+        "q3_attribution": "自句丁福保判釋段（G155n2590_j07_p0182–0184）與演培判釋段（YP11n0017_j07_p0074–0079）皆未單獨判釋「頌曰」二字，依規標記 insufficient_excerpt: true 且無引據。",
+        "q4_landing": "法義字數 79 字，落於 [60, 120] 中帶，各句皆 ≤80 字，並標「由此可見」推論。",
+        "q5_terms": "已立專名：無相頌、偈頌、懺悔、見性，覆蓋法義術語。",
+        "q6_redundancy": "三欄分立無重複，全繁體無流程詞。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0080_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "「迷惑的人只修福德而不修解脫之道，還只說修福就是修道；布施與供養所得的福德固然無邊，但內心的三種惡業原本還一直在造作。",
+        "colloquial_translation": "「愚迷的人只顧著累積福報卻不懂修習佛道，還誤以為修福就等於修道；布施供養固然能招感廣大福報，可心裡的貪瞋痴三惡卻依舊不斷在造作。",
+        "dharma_analysis": "頌文首四句直指世人偏重福報、忽略修道的盲點。演培指出，行者本宜福慧雙修，迷失心智者卻只肯修福而不知修道。他更說明，布施供養所得只是有漏福德，僅感人天福報，享盡後仍會造作三惡趣罪業。由此可見，若不調伏內心，外修難斷生死根源。",
+        "terms": [
+          {
+            "term": "修福",
+            "explanation": "透過布施、供養等善行積聚世間人天福報，但本身仍屬有漏善業。"
+          },
+          {
+            "term": "修道",
+            "explanation": "修習開啟般若智慧、斷除煩惱以證悟解脫的正道。"
+          },
+          {
+            "term": "布施",
+            "explanation": "以財物、佛法或無畏施予眾生，為菩薩六度之首。"
+          },
+          {
+            "term": "供養",
+            "explanation": "以香花、飲食、衣藥或如法修行敬奉三寶，以培植福德。"
+          },
+          {
+            "term": "三惡",
+            "explanation": "指心中貪、瞋、痴三毒惡念，亦通指由之招感地獄、餓鬼、畜生三惡趣之罪業。"
+          },
+          {
+            "term": "有漏",
+            "explanation": "帶有煩惱染著而未能出離生死輪迴的善惡業行與果報。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0077",
+          "quote": "依佛法說，一個行者，對於福慧，最好雙修，但世間「迷」失心智的「人」，對「修福」很肯得修，認為多多修福，就可得到福樂，但「不」知道如何「修道」。",
+          "supports": "支持演培指出行者宜福慧雙修，而迷人卻只肯修福不知修道之主張。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0077",
+          "quote": "應知這樣福德，只是有漏福德，只感人天福報，到了福報享完，同樣會造「三惡」趣的罪業，照舊要墮惡道受諸痛苦。",
+          "supports": "支持演培說明布施供養所得僅為有漏人天福報，享盡仍造三惡趣罪業之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯保留偈頌四句對比，口語譯流暢曉暢，保留前引號與原經一致。",
+        "q2_enumeration": "「修福」「修道」「布施供養」「心中三惡」皆已逐一對譯與析釋。",
+        "q3_attribution": "引據演培 YP11n0017_j07_p0077 兩處完整判釋句；丁福保自句判釋段 G155n2590_j07_p0182–0184 未釋此四句義，故僅引演培。",
+        "q4_landing": "法義字數 112 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：修福、修道、布施、供養、三惡、有漏，涵蓋完整。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0080_s002",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "打算靠修福來消滅罪業，來世雖然得到福報，罪業卻依然存在；只要往內心去除造罪的因緣，這才叫做自性中的真正懺悔。",
+        "colloquial_translation": "若想憑修福來抵銷罪業，來生雖能享福，罪業其實並未消失；唯有從內心徹底斷除造罪的根源，才是契合自性的真懺悔。",
+        "dharma_analysis": "這四句剖析善惡因果不相抵銷，進而開顯自性真懺悔。丁福保指出，有因必有果，善力強雖先報善果，不善業仍在而終必受報，唯心中無罪緣方為真懺悔。演培亦言，因果定律無人能改，唯有向內心根除罪緣並於自性中懺悔，才是真懺悔。依此義，滅罪須從心源下手。",
+        "terms": [
+          {
+            "term": "因果",
+            "explanation": "因緣與果報之法則，造善得樂果、造惡受苦報，善惡各報而不相抵銷。"
+          },
+          {
+            "term": "罪緣",
+            "explanation": "引發造作罪業的內心煩惱與邪念根源。"
+          },
+          {
+            "term": "自性",
+            "explanation": "眾生本具清淨本心，於此照見並斷除罪緣即是真懺悔。"
+          },
+          {
+            "term": "懺悔",
+            "explanation": "懺除過往罪業、悔改不再重犯，此處指直從心源斷除罪緣的無相真懺悔。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0194",
+          "quote": "有因必有果。造福善力強，先報其善。不善業仍在，終當報也。故云罪還在。",
+          "supports": "支持丁福保指出善惡因果各有其報、不善業仍在終必受報之主張。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0196",
+          "quote": "心中既無罪緣，洒洒落落，是真懺悔。",
+          "supports": "支持丁福保說明心中無罪緣方為真懺悔之主張。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0077",
+          "quote": "因「後世得福」，固沒有問題，但「罪」業「還在」，想不感惡報，絕對不可能，有如是因必有如是果，因果定律任何人改變不了。",
+          "supports": "支持演培強調因果定律無人能改、得福而罪業仍在之主張。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0077",
+          "quote": "「但向」內「心中」，根「除」一切「罪緣，各」於「自性中」勤求懺悔，方是「真懺悔」。",
+          "supports": "支持演培闡釋須向內心根除罪緣並於自性中懺悔才是真懺悔之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯均清楚表達福罪不相抵與向心除緣的轉折，流暢自然。",
+        "q2_enumeration": "本句為因果破立對照，前後兩層皆已完整譯出。",
+        "q3_attribution": "引據丁福保 G155n2590_j07_p0194、G155n2590_j07_p0196 與演培 YP11n0017_j07_p0077，皆取自自句完整判釋句並分句陳述。",
+        "q4_landing": "法義字數 120 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：因果、罪緣、自性、懺悔，完整自足。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0080_s003",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "一旦頓悟大乘的真正懺悔，去除邪迷、實行正道就沒有罪業；學道的人時常在自性中觀照，就能與十方諸佛屬於同一類別。",
+        "colloquial_translation": "若是忽然領悟了大乘真懺悔的道理，革除邪念、依正道而行，罪業當下就消除了；學佛修行常在自性上觀照，便能與諸佛等同無異。",
+        "dharma_analysis": "此四句承前說明頓悟真懺悔的效驗與學道歸趣。丁福保轉引《頓悟入道要門論》指出，見性者智慧如火、業障如草，如日照霜雪般能銷融過去業障。演培則解說，實行佛法正見即可消業無罪，且常於自性觀照、遠離邪見，便與諸佛同類而無生佛差別。",
+        "terms": [
+          {
+            "term": "大乘",
+            "explanation": "梵語 Mahāyāna，主張自覺覺他、普度眾生並直指人人本具佛性的佛教教法。"
+          },
+          {
+            "term": "懺悔",
+            "explanation": "此處指大乘無相真懺悔，以悟性除邪行正而頓消罪業。"
+          },
+          {
+            "term": "正見",
+            "explanation": "契合佛法實相、遠離邪迷顛倒的正確知見。"
+          },
+          {
+            "term": "自性",
+            "explanation": "眾生與諸佛無別之清淨本心，為學道觀照之所歸。"
+          },
+          {
+            "term": "見性",
+            "explanation": "親證自心本具佛性，生起般若智慧以銷融無始業障。"
+          },
+          {
+            "term": "業障",
+            "explanation": "過去身口意所造不善業形成的障礙，能阻礙修行與聖道顯發。"
+          },
+          {
+            "term": "頓悟",
+            "explanation": "不假繁瑣漸次、於當下豁然直契大乘真懺悔與自性實相之圓頓覺悟。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0198",
+          "quote": "頓悟入道要門論下，人問，一心修道，過去業障得消滅否？師曰：不見性人，未得消滅，若見性人，如日照霜雪。又見性人，猶如積草等須彌山，只用一星之火。業障如草，智慧似火。",
+          "supports": "支持丁福保轉引《頓悟入道要門論》以日照霜雪、智火燒草喻見性者能銷業障之主張。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0077",
+          "quote": "實「行」佛法「正」見，「即」可消業「無罪」，坦然前進。",
+          "supports": "支持演培說明實行佛法正見即可消業無罪之主張。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0078",
+          "quote": "真正修「學」佛「道」，遂「常於自性」中「觀」照，了解凡是所有，都是錯誤顛倒，遠離邪知邪見，「即與諸佛」等「同一類」，不復有生佛差別？",
+          "supports": "支持演培解說常於自性觀照、遠離邪見即與諸佛同類而無生佛差別之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯貼近偈頌四句結構，口語譯自然流暢，義理明晰。",
+        "q2_enumeration": "「除邪行正」「自性觀照」兩層工夫均已完整對譯。",
+        "q3_attribution": "引據丁福保 G155n2590_j07_p0198（註明轉引《頓悟入道要門論》）與演培 YP11n0017_j07_p0077、YP11n0017_j07_p0078。",
+        "q4_landing": "法義字數 113 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：大乘、懺悔、正見、自性、見性、業障、頓悟，完整自足。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0080_s004",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "我門歷代祖師只傳授這個頓悟法門，普遍祈願眾生見性而與佛同為一體；如果想要在未來尋得法身，就應遠離一切法相而在內心滌淨塵染。",
+        "colloquial_translation": "歷代祖師單單傳承這套頓悟心法，盼望人人都能明心見性，與諸佛合為一體；若想將來證得清淨法身，就得放下對外在諸相的執著，從自心洗淨塵垢。",
+        "dharma_analysis": "四句標舉禪宗心傳宗旨與證得法身之方。丁福保指出，心佛眾生本無差別，唯因心迷致隔；依祖傳頓法見性，時時在覺無迷，故與佛同一體。演培則說明，法身本具而毋庸外求，行者只要遠離諸法相並洗淨心中塵染，即可顯發法身。",
+        "terms": [
+          {
+            "term": "頓法",
+            "explanation": "即頓悟法門，直指人心、當下見性成佛的圓頓教法。"
+          },
+          {
+            "term": "見性",
+            "explanation": "徹見自心本具佛性，使覺性常明而不復沉迷。"
+          },
+          {
+            "term": "法身",
+            "explanation": "清淨本然、離諸形相的真如佛身，乃眾生本具而非外得。"
+          },
+          {
+            "term": "法相",
+            "explanation": "一切事物的差別形相與名言概念，執之則障蔽清淨法身。"
+          },
+          {
+            "term": "眾生",
+            "explanation": "一切有情生命之總稱，本具與佛無異之覺性，唯因迷悟而現差別。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0202",
+          "quote": "心佛眾生本無差別，為心迷故，眾生不能與佛同。今有此祖祖相傳之頓法，苟能見性則時時在覺無迷，佛覺眾生覺，故同一體。",
+          "supports": "支持丁福保闡釋心佛眾生本無差別，依祖傳頓法見性常覺故與佛同一體之主張。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0078",
+          "quote": "行者「若欲當來覓」得「法身」，不是怎樣難事，只要「離諸法相，心中洗」淨塵染，就可得到法身。因這是本具的，毋庸向外覓求。",
+          "supports": "支持演培說明法身本具毋庸外求，唯須離諸法相、洗淨心中塵染即得之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯保留祖師頓法與覓法身兩層文意，口語譯流暢有力。",
+        "q2_enumeration": "前二句明頓法傳承，後二句示覓法身之方，層次分明。",
+        "q3_attribution": "引據丁福保 G155n2590_j07_p0202 與演培 YP11n0017_j07_p0078，兩註分句陳述。",
+        "q4_landing": "法義字數 104 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：頓法、見性、法身、法相、眾生，完整自足。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0080_s005",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "要努力親自照見本性而切莫悠閒虛度，一旦後念忽然斷絕，這一世便告終止；如果領悟大乘而得以見性，就當虔誠恭敬地合掌以至誠之心求法。」",
+        "colloquial_translation": "大家應當抓緊功夫照見本心，千萬別悠哉度日，萬一氣息斷絕，這輩子就此結束；若想領悟大乘佛法而明心見性，務必虔誠恭敬地合掌、用最真摯的心去追尋。」",
+        "dharma_analysis": "頌文末尾以生死無常策勵大眾精進求道。丁福保釋明，「後念忽絕」即指命終，「休」為終止之意，並釋「虔」乃身心端嚴純一。演培亦勸勉行者莫悠悠空過光陰，因生命只在呼吸之間，若能虔誠合掌至心求道，必能悟達大乘而見本有自性。",
+        "terms": [
+          {
+            "term": "大乘",
+            "explanation": "梵語 Mahāyāna，弘廣深妙、直指見性成佛與廣度眾生的佛法。"
+          },
+          {
+            "term": "見性",
+            "explanation": "親自照見本有清淨佛性，為修行人應當把握今生努力證得之目標。"
+          },
+          {
+            "term": "自性",
+            "explanation": "眾生本具之清淨本心，不生不滅，為大乘頓法所親證之體。"
+          },
+          {
+            "term": "無常",
+            "explanation": "生命只在呼吸之間、隨時可能終止的遷滅真相。"
+          },
+          {
+            "term": "虔恭",
+            "explanation": "身心端嚴純一、誠摯恭敬的求法態度。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0210",
+          "quote": "前念今念已過去，後念忽絕，言已死也。故曰一世休。休，終止也。",
+          "supports": "支持丁福保釋明「後念忽絕」即命終、「休」為終止之意。"
+        },
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0212",
+          "quote": "䖍，身心端嚴純一也。",
+          "supports": "支持丁福保訓釋「虔」為身心端嚴純一。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0079",
+          "quote": "上對你們說明真懺悔，現望大家「努力自見」本心，千萬「莫」要「悠悠」的蹉跎歲月，空過光陰，因生命在呼吸間，一口氣不來，「後念忽」然斷「絕」，此「一世」人身即告完結（休）！",
+          "supports": "支持演培勸勉行者莫悠悠空過光陰、因生命在呼吸間之主張。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0079",
+          "quote": "假「若」了「悟大乘」圓頓妙法，「見」到本有自「性」，更「虔」誠「恭」敬的「合掌至心求」此無上大道，必如所求得到。",
+          "supports": "支持演培說明虔誠合掌至心求道必能悟達大乘而見本有自性之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯語氣懇切，忠實保留結尾引號，誦讀富有警策感。",
+        "q2_enumeration": "先警無常、後勸至心求法，二層結構完整對應。",
+        "q3_attribution": "引據丁福保 G155n2590_j07_p0210、G155n2590_j07_p0212 與演培 YP11n0017_j07_p0079，兩註分句陳述。",
+        "q4_landing": "法義字數 108 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：大乘、見性、自性、無常、虔恭，完整自足。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0081_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "大師說：「各位善知識啊！",
+        "colloquial_translation": "六祖大師又對大家說：「諸位道友！",
+        "dharma_analysis": "此句承接〈無相頌〉之後，開啟六祖臨別囑咐之辭。演培指出，六祖大師於此再次諄諄告誡諸善知識，語意誠摯殷切。由此可見，祖師特以呼告凝聚大眾心神，為下文叮嚀誦持與見性作勢。",
+        "terms": [
+          {
+            "term": "善知識",
+            "explanation": "良師益友之意，六祖以此尊稱聞法大眾，肯定其具足向道善根。"
+          },
+          {
+            "term": "無相頌",
+            "explanation": "六祖剛才所宣說的二十句見性懺悔偈頌。"
+          },
+          {
+            "term": "見性",
+            "explanation": "照見自己本具的清淨佛性。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0081",
+          "quote": "六祖大「師」又諄諄告誡「言」：諸「善知識」！",
+          "supports": "支持演培點出六祖於此再次諄諄告誡諸善知識之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯貼字，口語譯自然且不加多餘祈使語，保留前引號。",
+        "q2_enumeration": "本句為呼告開啟語，無列舉結構。",
+        "q3_attribution": "引據演培 YP11n0017_j07_p0081；丁福保自句判釋段 G155n2590_j07_p0214 係釋下句言下見性，故本句僅引演培。",
+        "q4_landing": "法義字數 83 字，落於 [60, 120] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：善知識、無相頌、見性，覆蓋完整。",
+        "q6_redundancy": "三欄分立無重複，全繁體無流程詞。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0081_s002",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "你們全都必須誦讀記取，依照這首頌文去修行，在聽聞的當下照見本性。",
+        "colloquial_translation": "各位務必把這首頌文熟讀記牢，照著裡頭的道理踏實修行，就在當下明見自己的本性。",
+        "dharma_analysis": "六祖叮囑聽眾莫將偈頌當作口頭禪，而須化為切實行履。丁福保簡明指出，經文所言即是在此偈文言下當下見性。演培亦強調，聞法後總須讀誦記取並如實修行，方能於言說之下確實見到自己本性。依此義，解行並進乃見性關鍵。",
+        "terms": [
+          {
+            "term": "見性",
+            "explanation": "於言說當下直接照見自己本具的清淨佛性。"
+          },
+          {
+            "term": "修行",
+            "explanation": "依照佛法正見修正身口意行，使理悟落實於日常行履。"
+          },
+          {
+            "term": "偈頌",
+            "explanation": "指前文六祖所宣說的〈無相頌〉。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0214",
+          "quote": "在此偈文言下見性也。",
+          "supports": "支持丁福保簡釋此句即是在偈文言下當下見性。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0081",
+          "quote": "你們老遠到這山來，所要聽聞的佛法，我已大略說過，你們想亦了解，但你們對我說的，「總須」讀「誦」記「取」，並要「依此」所說如實「修行」，而於此「言」說之「下」，確實「見」到自己本「性」，以後「雖」然離我惠能而「去」，縱有「千里」之遠，「如」同「常在吾」的身「邊」，不一定非要同我住在一起。",
+          "supports": "支持演培強調須讀誦記取、如實修行並於言說之下確實見到本性之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯語氣堅定清晰，三小句節奏分明。",
+        "q2_enumeration": "「誦取」「依此修行」「言下見性」三步遞進皆完整譯出。",
+        "q3_attribution": "引據丁福保 G155n2590_j07_p0214 與演培 YP11n0017_j07_p0081，兩註分句陳述。",
+        "q4_landing": "法義字數 102 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：見性、修行、偈頌，避免重複立目。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0081_s003",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "即使離開我千里之遠，也如同常常在我的身邊一樣。",
+        "colloquial_translation": "哪怕日後你們遠離我千里之外，只要依教見性，就和天天待在我身旁沒有兩樣。",
+        "dharma_analysis": "此句明示師弟相應貴在心印法契，不在形跡遠近。丁福保轉引《四十二章經》佛語為證，說明離佛數千里而憶念佛戒者必得道果。演培亦引佛經「善能如法持戒，與我同在」互明，指出身雖遠隔，心若相應便如常伴師側。由此可見，法脈相通超越空間阻隔。",
+        "terms": [
+          {
+            "term": "道果",
+            "explanation": "依佛法修行所證得的聖道果位與解脫受用。"
+          },
+          {
+            "term": "持戒",
+            "explanation": "奉持佛陀所制戒律，防非止惡，是與佛法相應之行持。"
+          },
+          {
+            "term": "見性",
+            "explanation": "徹見本具清淨佛性，契合祖師所傳心印。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0216",
+          "quote": "四十二章經，佛言：佛子！離吾數千里，憶念吾戒，必得道果。",
+          "supports": "支持丁福保轉引《四十二章經》離佛數千里而憶念佛戒必得道果之證。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0081",
+          "quote": "經中佛亦曾說：『善能如法持戒，與我同在』，其理由是一樣的。",
+          "supports": "支持演培引佛經「善能如法持戒，與我同在」互明身遠心近之理。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯簡明對仗，口語譯溫潤流暢，讀來親切。",
+        "q2_enumeration": "本句為讓步條件句，無列舉結構。",
+        "q3_attribution": "引據丁福保 G155n2590_j07_p0216（註明轉引《四十二章經》）與演培 YP11n0017_j07_p0081。",
+        "q4_landing": "法義字數 115 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：道果、持戒、見性，完整對應。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0081_s004",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "如果在這些話語當下不能開悟，就算面對面也像相隔千里，又何必辛勤遠道而來呢？",
+        "colloquial_translation": "要是聽了這番開示當下仍無法領悟，即使面對面站著，心裡也隔著十萬八千里，又何苦大老遠奔波前來求法？",
+        "dharma_analysis": "此句從反面警策，凸顯開悟與否才是學道成敗的分野。丁福保轉引《四十二章經》說明，即便常在佛陀左右，若不奉行其戒，終究不得道。演培則點出，若於言下不能領悟，縱使天天見面亦如相隔千里，徒勞遠道而來。依此義，參學重在心悟而非徒奔形跡。",
+        "terms": [
+          {
+            "term": "言下",
+            "explanation": "聽聞法語的當下時刻，禪宗重於言下直契心源而不落思惟計度。"
+          },
+          {
+            "term": "開悟",
+            "explanation": "破除無明疑惑，豁然領悟自性實相之境界。"
+          },
+          {
+            "term": "道",
+            "explanation": "解脫生死、親證佛性的真理與聖道。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0216",
+          "quote": "在左右雖常見吾，不須吾戒，終不得道。",
+          "supports": "支持丁福保轉引《四十二章經》說明常在左右不奉戒亦終不得道之義。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0081",
+          "quote": "反過來說：你們若「於」我「此言」之「下，不」能有所領「悟」，縱然時刻在我身邊，天天都能見面，實際「即」好像面「對面」的，猶如距離「千里」一樣，有什麼用？又「何」必不惜「勤」勞的「遠來」求法？",
+          "supports": "支持演培闡釋言下不悟則縱然天天見面亦如隔千里、徒勞遠來之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯皆自然傳達反詰語氣，警策感鮮明。",
+        "q2_enumeration": "本句為假設反問句，無列舉結構。",
+        "q3_attribution": "引據丁福保 G155n2590_j07_p0216 與演培 YP11n0017_j07_p0081，兩註分句陳述。",
+        "q4_landing": "法義字數 115 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：言下、開悟、道，覆蓋完整。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0081_s005",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "請多多珍重！",
+        "colloquial_translation": "大家多加保重！",
+        "dharma_analysis": "此語為六祖法會圓滿之際的臨別致意。丁福保轉引《僧史略》考釋，佛教臨別道「珍重」，乃相見情通後叮囑善加保重自愛之意。演培亦指出，此乃祖師對四方善信認真殷勤的叮嚀，足見慈悲關懷。",
+        "terms": [
+          {
+            "term": "珍重",
+            "explanation": "佛教叢林臨別致敬之常用語，意為善自保重、珍愛法身慧命。"
+          },
+          {
+            "term": "慈悲",
+            "explanation": "予樂拔苦之心，此處指祖師對聞法眾生的深切關懷與攝護。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0218",
+          "quote": "僧史略上，臨去辭曰珍重者，相見已畢，情意已通，囑曰珍重，猶言善加保重，請加自愛，宜保惜也。",
+          "supports": "支持丁福保轉引《僧史略》考釋臨別道「珍重」乃叮囑善加保重自愛之意。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0081",
+          "quote": "六祖說到這兒，再對四方來的善男信女，認真殷勤的叮嚀說：你們多多「珍重」，各各「好」好回到自己地方「去！一」群信「眾」，聽「聞」大師說「法」之後，人人都得開悟，所以說「靡不開悟」，都很「歡喜」的信受「奉行」！",
+          "supports": "支持演培說明此為祖師對四方善信認真殷勤叮嚀之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯皆簡潔自然，符合臨別道別語氣。",
+        "q2_enumeration": "本句為單一告別語，無列舉結構。",
+        "q3_attribution": "引據丁福保 G155n2590_j07_p0218（註明轉引《僧史略》）與演培 YP11n0017_j07_p0081 完整句（不截斷引號）。",
+        "q4_landing": "法義字數 88 字，落於 [60, 120] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：珍重、慈悲，完整自足。",
+        "q6_redundancy": "三欄分立無重複，全繁體無流程詞。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0081_s006",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "好好回去吧。」",
+        "colloquial_translation": "各自平安歸去吧。」",
+        "dharma_analysis": "這二字緊承「珍重」而發，為本品開示畫下溫厚句點。演培解說，這是祖師對四方來眾的殷勤叮囑，祝福眾人各自好好回到原地。由此可見，六祖寄望行者將所悟法義帶回日常處所切實受用。",
+        "terms": [
+          {
+            "term": "好去",
+            "explanation": "禪門長輩送別弟子或聽眾時之祝福語，意為安好歸去、善護道念。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0081",
+          "quote": "六祖說到這兒，再對四方來的善男信女，認真殷勤的叮嚀說：你們多多「珍重」，各各「好」好回到自己地方「去！一」群信「眾」，聽「聞」大師說「法」之後，人人都得開悟，所以說「靡不開悟」，都很「歡喜」的信受「奉行」！",
+          "supports": "支持演培解說「好去」乃祖師殷勤叮囑眾人各自好好回到原地之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯簡潔溫暖，保留結尾引號。",
+        "q2_enumeration": "本句為單一送別語，無列舉結構。",
+        "q3_attribution": "引據演培 YP11n0017_j07_p0081 完整句；丁福保 G155n2590_j07_p0217 為牒文、p0218 僅釋珍重，故本句僅引演培。",
+        "q4_landing": "法義字數 83 字，落於 [60, 120] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：好去，釋明禪門送別語義。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0082_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "在場全體大眾聽聞佛法後，沒有不開悟的，個個歡喜信受並依教奉行。",
+        "colloquial_translation": "全場聽眾領受這番說法之後，人人豁然開悟，都滿心歡喜地信受實踐。",
+        "dharma_analysis": "此句記敘〈懺悔品〉法會圓滿的盛況與聽眾得度之效。丁福保轉引《法華經》與《華嚴經》，以照明佛法、破除愚暗闡發「開悟」之義。演培則指出，大眾之所以歡喜奉行，實因祖師開示真切，期盼聞法者皆能明心見性而獲實益。",
+        "terms": [
+          {
+            "term": "開悟",
+            "explanation": "破除無明愚暗、豁然徹見佛法真義與自心本性。"
+          },
+          {
+            "term": "奉行",
+            "explanation": "信受佛法並於日常中切實依教實踐。"
+          },
+          {
+            "term": "見性",
+            "explanation": "明見自己本具的清淨佛性，為聞法大眾所期獲得的真實法益。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j07_p0220",
+          "quote": "法華經序品，照明佛法，開悟眾生。八十華嚴經四，開悟一切愚暗眾生。",
+          "supports": "支持丁福保轉引《法華經》與《華嚴經》以照明佛法、破除愚暗詮釋「開悟」。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j07_p0082",
+          "quote": "大眾所以非常歡喜的信受奉行，實因祖師開示太過真切，且苦口婆心的一再教誡，希望每個來山聞法者，都能明心見性，得到實際法益，如不切實奉行，怎能以報祖師慈意？",
+          "supports": "支持演培說明大眾歡喜奉行實因祖師開示真切、盼聞法者皆能明心見性獲實益之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯忠實還原「靡不」雙重否定，口語譯流暢明快。",
+        "q2_enumeration": "聞法、開悟、歡喜奉行三節依序呈現，無遺漏。",
+        "q3_attribution": "引據丁福保 G155n2590_j07_p0220（註明轉引《法華經》《華嚴經》）與演培 YP11n0017_j07_p0082。",
+        "q4_landing": "法義字數 103 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：開悟、奉行、見性，完整自足。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0083_s001",
+      "version_id": "v4_gemini_1",
+      "insufficient_excerpt": true,
+      "referenced_masters": [],
+      "content": {
+        "literal_translation": "機緣品第七",
+        "colloquial_translation": "第七品：機緣",
+        "dharma_analysis": "此為《壇經》第七品之品題，承接前品〈懺悔第六〉而開啟新章。依字面義與結構位置推論，「機緣」指弟子根機與師徒相遇契合之因緣，本品即依序輯錄六祖應機接引諸弟子悟道之公案。",
+        "terms": [
+          {
+            "term": "機緣",
+            "explanation": "眾生受法之根機與師資遇合之因緣，契合則能應機悟道。"
+          },
+          {
+            "term": "根機",
+            "explanation": "眾生宿世所植善根與當下領納佛法的能力資質。"
+          },
+          {
+            "term": "公案",
+            "explanation": "禪宗祖師與弟子問答勘驗、直指悟道的典範事例。"
+          }
+        ]
+      },
+      "citations": [],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯皆簡潔清晰，準確標示品題序次。",
+        "q2_enumeration": "本句為品題，無列舉結構。",
+        "q3_attribution": "自句丁福保（G155n2590_j07_p0220–0221）與演培（YP11n0017_j07_p0081–0082）皆屬前品結尾判釋，未釋〈機緣第七〉品題，依規標記 insufficient_excerpt: true 且無引據。",
+        "q4_landing": "法義字數 84 字，落於 [60, 120] 中帶，謹守品題規則只寫字面義與結構位置並標推論。",
+        "q5_terms": "已立專名：機緣、根機、公案，完整自足。",
+        "q6_redundancy": "三欄分立無重複，全繁體無流程詞。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0084_s001",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "大師自從在黃梅得到五祖傳法後，回到韶州曹侯村，當地沒有人認識他。",
+        "colloquial_translation": "六祖從湖北黃梅承繼五祖心法之後，南歸回到廣東韶州的曹侯村，當時村裡無人知曉他的身分。",
+        "dharma_analysis": "此句開啟〈機緣品〉首段因緣，敘述六祖南歸初期韜光養晦之景況。演培說明，六祖於蘄州黃梅東禪寺承繼五祖傳法後，回到廣東韶州村落，外貌如同尋常苦修僧，無人知其為一代祖師。由此可見，大德初隱市井，靜待弘化機緣成熟。",
+        "terms": [
+          {
+            "term": "黃梅",
+            "explanation": "今湖北黃梅縣，五祖弘忍大師東禪寺道場所在地，亦為六祖得法之處。"
+          },
+          {
+            "term": "得法",
+            "explanation": "親證佛法心印並承繼祖師法脈。"
+          },
+          {
+            "term": "韶州曹侯村",
+            "explanation": "位於今廣東韶關曹溪一帶，為六祖南歸後初期棲止與日後弘法之重鎮。"
+          },
+          {
+            "term": "機緣",
+            "explanation": "弘法度生時節與受法根機相互契合之因緣。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0005",
+          "quote": "六祖大「師自」從在蘄州「黃梅」東禪寺，「得」以承受五祖傳「法」給他後，就從湖北「回」到廣東「韶州」一個「曹」溪林的「村」莊。他像普通苦修僧，沒有人「知」他是一代祖師，並未對師有所重視。",
+          "supports": "支持演培說明六祖自黃梅得法歸至韶州村落、如普通苦修僧而無人知其為祖師之史實解說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯貼近古文敘事節奏，口語譯點明地域脈絡，通順清晰。",
+        "q2_enumeration": "本句為時地敘事句，無列舉結構。",
+        "q3_attribution": "引據演培 YP11n0017_j08_p0005；丁福保 G155n2590_j08_p0004 僅作「黃梅見前註」互參而無實質判釋，故僅引演培。",
+        "q4_landing": "法義字數 104 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：黃梅、得法、韶州曹侯村、機緣，完整自足。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0084_s002",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "當時有位讀書人劉志略，對大師禮待十分優厚。",
+        "colloquial_translation": "村裡有位儒家學者名叫劉志略，對六祖非常敬重且款待優厚。",
+        "dharma_analysis": "在眾人尚未識得六祖之際，此句點出首位傾心禮敬之護法因緣。丁福保轉引《萬姓統譜》考證，劉志略乃唐代劉志道之子。演培則指出，劉志略雖不知六祖為佛教大德，卻疑因宿世因緣而禮遇甚厚、毫無怠慢。依此義，善緣感召往往超越世俗名位。",
+        "terms": [
+          {
+            "term": "儒士",
+            "explanation": "研習儒家典籍、具備教養的讀書人。"
+          },
+          {
+            "term": "宿世因緣",
+            "explanation": "過去世累積結下的善惡緣分，於今生相遇時自然生起親近敬重之感應。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0008",
+          "quote": "萬姓統譜五十八，志略唐劉志道之子也。",
+          "supports": "支持丁福保轉引《萬姓統譜》考證劉志略身世為唐代劉志道之子。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0005",
+          "quote": "可是就在那「時，有」位宗於儒家的「儒士」，姓「劉」名「志略」其人，雖也不知師是佛教何等大德，可能由於宿世因緣，對師「禮遇甚」為優「厚」，並沒怎樣怠慢。",
+          "supports": "支持演培說明劉志略雖不知師是大德，卻疑因宿世因緣而禮遇甚厚之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯簡潔，口語譯流暢自然，人物與行為清楚。",
+        "q2_enumeration": "本句為單一敘事句，無列舉結構。",
+        "q3_attribution": "引據丁福保 G155n2590_j08_p0008（註明轉引《萬姓統譜》）與演培 YP11n0017_j08_p0005。",
+        "q4_landing": "法義字數 111 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：儒士、宿世因緣，完整對應。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0084_s003",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "劉志略有位姑母出家為尼，法名叫無盡藏，經常誦讀《大涅槃經》。",
+        "colloquial_translation": "劉志略的姑母是位出家比丘尼，法號無盡藏，平日精進持誦《大涅槃經》。",
+        "dharma_analysis": "此句引出本段公案主角無盡藏尼，為下文問字辨義埋下伏筆。丁福保釋明，姑為父之姊妹，尼即梵語比丘尼，指出家女子。演培亦介紹，無盡藏尼非尋常女子，出家後勤奮用功，常誦《大涅槃經》。由此可見，其久習經典正與六祖頓悟機鋒形成對照。",
+        "terms": [
+          {
+            "term": "比丘尼",
+            "explanation": "梵語 Bhikṣuṇī，指受具足戒的出家女性修行者。"
+          },
+          {
+            "term": "大涅槃經",
+            "explanation": "即《大般涅槃經》，佛陀臨入滅前宣說一切眾生悉有佛性之大乘經典；其中「涅槃」為梵語 Nirvāṇa，意譯為圓寂、滅度。"
+          },
+          {
+            "term": "公案",
+            "explanation": "禪宗紀錄祖師應機開示、破執顯真之經典問答事例。"
+          },
+          {
+            "term": "頓悟",
+            "explanation": "不假繁瑣階次、當下直契佛性實相的圓頓覺悟。"
+          },
+          {
+            "term": "機鋒",
+            "explanation": "禪門師資交鋒時敏銳犀利、直破執見的應機語句。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0012",
+          "quote": "父之姊妹曰姑。尼者出家之女子，梵語比丘尼。比丘之語通男女，而尼音則示女性也。",
+          "supports": "支持丁福保訓釋「姑」為父之姊妹、「尼」即梵語比丘尼指出家女子。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0005",
+          "quote": "「志略」儒士「有」個「姑」母出家「為」比丘「尼」，法「名」叫「無盡藏」。此尼不是普通女子，出家後非常用功，「常誦大涅槃經」。",
+          "supports": "支持演培介紹無盡藏尼出家後非常用功、常誦《大涅槃經》之解說。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯簡潔明晰，口語譯自然流暢，專名與經名準確。",
+        "q2_enumeration": "人物關係、法名與所誦經典三項並陳，完整無漏。",
+        "q3_attribution": "引據丁福保 G155n2590_j08_p0012 與演培 YP11n0017_j08_p0005，兩註分句陳述。",
+        "q4_landing": "法義字數 111 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：比丘尼（補梵名）、大涅槃經（含涅槃梵名 Nirvāṇa 與意譯圓寂、滅度）、公案、頓悟、機鋒。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0084_s004",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "大師只是略微一聽，立刻就領會了經中奧妙義理，於是為她講解說明。",
+        "colloquial_translation": "六祖在一旁只聽了片刻，便洞悉經文的深妙意旨，隨即為無盡藏尼解說起來。",
+        "dharma_analysis": "本句展現六祖明心見性後，觸耳即通經旨的無礙智慧。丁福保釋「暫」為須臾之間，凸顯六祖領悟之迅捷。演培指出，六祖僅在旁暫聽便知經中妙義，遂為無盡藏尼略加解說，令她聽後生起敬意。依此義，真悟自性者自能契會諸佛經義。",
+        "terms": [
+          {
+            "term": "妙義",
+            "explanation": "佛經文字背後所蘊含深邃圓融、契合實相的義理。"
+          },
+          {
+            "term": "見性",
+            "explanation": "明見自己本具清淨佛性，既已見性則能自然通達一切經教意旨。"
+          },
+          {
+            "term": "自性",
+            "explanation": "眾生本具清淨本心，諸佛一切經典皆從自性流出。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0014",
+          "quote": "暫，須臾之間也。",
+          "supports": "支持丁福保訓釋「暫」為須臾之間，凸顯領悟迅捷。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0005",
+          "quote": "六祖大「師」在旁「暫聽，即知」經中所說的「妙義」，並將所知妙義，為無盡藏尼略「為解說。尼」聽師所說妙義，認為講得相當不錯，就很恭敬的「乃」手「執」經「卷」，向師請「問」經中的文「字」，信為解說妙義的這位僧人，定會很樂意的告訴她。",
+          "supports": "支持演培說明六祖在旁暫聽即知妙義並為無盡藏尼解說，令其生敬之情節。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯緊扣「暫聽、即知、遂為」，口語譯生動自然。",
+        "q2_enumeration": "聽、知、說三動作依次呈現，簡明流暢。",
+        "q3_attribution": "引據丁福保 G155n2590_j08_p0014 與演培 YP11n0017_j08_p0005 完整句（不截斷引號）。",
+        "q4_landing": "法義字數 105 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：妙義、見性、自性，完整對應。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0084_s005",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "比丘尼於是拿著經卷請教字句，大師說：「文字我是不認識的，但義理你可以儘管請問。」",
+        "colloquial_translation": "無盡藏尼便捧著經本向六祖請教生字，六祖坦然答道：「字我確實不認得，但經中的道理你可以隨意發問。」",
+        "dharma_analysis": "此句描寫雙方問答的轉折，將話題由表層文字引向深層義理。演培解說，六祖坦白告知自己不識經中文字，但若問及經中義理，則願就所知一一解答。由此可見，六祖直言不諱，正欲藉此打破世人以識字等同明理的慣性認知。",
+        "terms": [
+          {
+            "term": "比丘尼",
+            "explanation": "梵語 Bhikṣuṇī，指受具足戒的出家女性修行者，此處即指無盡藏尼。"
+          },
+          {
+            "term": "文字",
+            "explanation": "記錄經典言教的文字符號，為詮顯佛理之工具而非真理本身。"
+          },
+          {
+            "term": "義理",
+            "explanation": "佛經所指涉的究竟法義與心性實理。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0005",
+          "quote": "那知六祖大「師」很坦白的對她說：講到經中的「字」，我是「不」認「識」的，至於經中的「義」理，不妨提出來向我「請問」，我會就我所知為你解說。",
+          "supports": "支持演培解說六祖坦白自言不識文字、而願解答經中義理之對話脈絡。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯忠實保留「字即不識，義即請問」對比，口語譯生動貼切。",
+        "q2_enumeration": "「字」與「義」對舉已清晰翻譯。",
+        "q3_attribution": "引據演培 YP11n0017_j08_p0005；丁福保 G155n2590_j08_p0016 係釋後句「諸佛妙理非關文字」，故本句僅引演培。",
+        "q4_landing": "法義字數 99 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：比丘尼（補梵名）、文字、義理，完整自足。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0084_s006",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "比丘尼說：「連字都還不認識，怎麼能領會義理呢？」",
+        "colloquial_translation": "無盡藏尼反問道：「您連經上的字都不認得，又怎麼可能懂得裡頭的道理？」",
+        "dharma_analysis": "無盡藏尼的反詰道出常人依文解義的普遍執見。演培指出，比丘尼聽聞不識字遂生疑竇，世人亦多同此見，就佛法而言，此乃以凡夫知見妄測聖人智慧。由此可見，執著文字表相易障蔽對實相妙理的體認。",
+        "terms": [
+          {
+            "term": "知見",
+            "explanation": "對事理的認知與見解，凡夫知見往往囿於名相分別而難測聖智。"
+          },
+          {
+            "term": "實相",
+            "explanation": "諸法離言絕相的真實本貌，非文字語言所能窮盡。"
+          },
+          {
+            "term": "文字",
+            "explanation": "表詮法義的符號媒介，若執之為實則反成悟道障礙。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0005",
+          "quote": "「尼」本對師頗有敬意，現在聽說字亦不識，於是不客氣「曰」：你對「字尚」且「不」認「識」，怎「會」了解經中的意「義」？不但該尼會感疑惑不解，就是其他人聽了，也會有這樣觀念。以佛法說，這是以凡夫的知見，妄測聖人的智慧，當然不免有此想法。",
+          "supports": "支持演培指出比丘尼與世人聞不識字生疑乃以凡夫知見妄測聖人智慧之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯皆自然還原疑問反詰口氣，讀來生動。",
+        "q2_enumeration": "本句為單一反問句，無列舉結構。",
+        "q3_attribution": "引據演培 YP11n0017_j08_p0005；丁福保 G155n2590_j08_p0016 係釋下句，故本句僅引演培。",
+        "q4_landing": "法義字數 91 字，落於 [60, 120] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：知見、實相、文字，覆蓋完整。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0084_s007",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "大師說：「十方諸佛微妙的真理，與文字並沒有關聯。」",
+        "colloquial_translation": "六祖回答道：「諸佛證悟的微妙真理，根本不繫於文字表面。」",
+        "dharma_analysis": "此乃禪宗直指心性、不立文字的著名法語。丁福保轉引《傳心法要》明示，佛道重在親證開悟，豈在言說，言說不過是用以接引初機之方便。演培亦指出，諸佛如來所說微妙義理並不存於文字之上。依此義，學道當離言詮而契真性。",
+        "terms": [
+          {
+            "term": "妙理",
+            "explanation": "諸佛所證深妙圓滿、超越語言分別的真理實相。"
+          },
+          {
+            "term": "直指",
+            "explanation": "禪宗「直指人心，見性成佛」之教法，直接契入本心而不繞道繁瑣名相。"
+          },
+          {
+            "term": "不立文字",
+            "explanation": "禪宗綱宗之一，意指佛法真義不以文字為究竟，而非一概廢棄經典。"
+          },
+          {
+            "term": "方便",
+            "explanation": "順應眾生根機而施設的善巧權宜之法，用以引導契入實相。"
+          },
+          {
+            "term": "開悟",
+            "explanation": "親證佛道真義與本具心性之覺悟。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0016",
+          "quote": "傳心法要，裴相公問師曰：山中四五百人，幾人得和尚法。師云：得者莫測其數，何故？道在悟，豈在言說，言說祇是化童蒙耳。",
+          "supports": "支持丁福保轉引《傳心法要》明示道在開悟不在言說、言說只是化導初機方便之主張。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0005",
+          "quote": "大「師」認真的回答尼「曰」：應知「諸佛」如來所說微「妙」義「理」，並「非關」於「文字」，文字上是沒有微妙義理的。",
+          "supports": "支持演培指出諸佛微妙義理非關文字、文字上無微妙義理之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯簡勁有力，口語譯平實透徹，傳神呈現六祖法語風骨。",
+        "q2_enumeration": "本句為斷言法語，無列舉結構。",
+        "q3_attribution": "引據丁福保 G155n2590_j08_p0016（註明轉引《傳心法要》）與演培 YP11n0017_j08_p0005。",
+        "q4_landing": "法義字數 99 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：妙理、直指、不立文字、方便、開悟，完整自足。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0084_s008",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "比丘尼對他感到驚訝奇異，便普遍告知鄉里中年高德劭的長輩說：「這是一位有道行的高士，應該迎請來供養。」",
+        "colloquial_translation": "無盡藏尼聽後大為驚嘆，趕忙走告村裡德高望重的長者說：「這位法師絕非凡俗，是有真修實證的高僧，大家應當迎請供養。」",
+        "dharma_analysis": "無盡藏尼聞言豁然改觀，進而廣結鄉里護法因緣。丁福保訓釋，「耆德」即年高德優之人。演培說明，比丘尼先因師不識字而微生輕視，聞妙理不關文字乃深感驚異，遂勸請鄉中長者供養此有道之士，既可培福亦得法益。",
+        "terms": [
+          {
+            "term": "耆德",
+            "explanation": "年高而德行優異、受鄉里敬重的長者。"
+          },
+          {
+            "term": "有道之士",
+            "explanation": "具有深厚修行證量與高尚德行的悟道高僧。"
+          },
+          {
+            "term": "供養",
+            "explanation": "以虔誠之心奉獻衣食住處等資具敬奉三寶大德，兼具培福與護法之功。"
+          },
+          {
+            "term": "法益",
+            "explanation": "親近善知識、聽聞佛法修行所獲得的心靈啟發與解脫利益。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0018",
+          "quote": "年高德優之人曰耆德。",
+          "supports": "支持丁福保訓釋「耆德」為年高德優之人。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0006",
+          "quote": "「尼」初聽說不識字，對師似有所輕視，聽義理不關文字後，又相當的感到「驚異」，認為此僧確不簡單，於是就在曹溪村，很誠懇的「徧告」村中的每個「耆德」。",
+          "supports": "支持演培說明比丘尼由微生輕視轉為驚異並遍告耆德之心境轉折。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0006",
+          "quote": "對諸耆德說：我們村中現住的這僧人，不是普通僧，「此」乃「是」位「有道之士」，我們「宜」應「請」來好好「供養」，除了培福，亦得法益。",
+          "supports": "支持演培闡釋勸請供養有道之士既可培福亦得法益之主張。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯與口語譯生動傳達驚嘆與誠懇推薦之情態，讀來自然。",
+        "q2_enumeration": "驚異、遍告、勸請供養三節情節完整對應。",
+        "q3_attribution": "引據丁福保 G155n2590_j08_p0018 與演培 YP11n0017_j08_p0006 兩完整句。",
+        "q4_landing": "法義字數 98 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：耆德、有道之士、供養、法益，完整對應。",
+        "q6_redundancy": "三欄分立無重複，與相鄰句無 ≥9 字重複片段。"
+      }
+    },
+    {
+      "sentence_id": "T48n2008_001_p0084_s009",
+      "version_id": "v4_gemini_1",
+      "referenced_masters": [
+        "dingfubao_tanjing_jianzhu",
+        "yanpei_tanjing_jiangji"
+      ],
+      "content": {
+        "literal_translation": "有魏武侯的玄孫曹叔良以及當地居民，都爭相前來瞻仰禮拜。",
+        "colloquial_translation": "於是魏武侯的後代曹叔良和村中百姓，紛紛爭先恐後趕來瞻仰頂禮六祖。",
+        "dharma_analysis": "此句記敘六祖德望初顯、感召一方士民歸心之盛況。丁福保附註異文，指出「魏」字別本作「晉」。演培則解說，曹叔良與鄉里居民聽聞無盡藏尼轉告後，皆爭先恐後前來瞻仰敬禮。由此可見，真修實悟終難掩藏，弘法契機於焉開展。",
+        "terms": [
+          {
+            "term": "魏武侯",
+            "explanation": "此處為曹叔良之先祖稱謂，別本或作「晉武侯」，係曹溪曹氏世系之追述。"
+          },
+          {
+            "term": "瞻禮",
+            "explanation": "瞻仰並頂禮致敬，表達對高僧大德的深切仰慕與歸敬。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "dingfubao_tanjing_jianzhu",
+          "paragraph_ref": "G155n2590_j08_p0022",
+          "quote": "魏一作晉。",
+          "supports": "支持丁福保註明「魏」字於別本作「晉」之異文。"
+        },
+        {
+          "master_id": "yanpei_tanjing_jiangji",
+          "paragraph_ref": "YP11n0017_j08_p0007",
+          "quote": "時曹「魏武侯玄孫曹叔良」以「及」一般「居民」，聽無盡藏比丘尼這樣說後，都爭先恐後的紛紛「競」相前「來」，除對六祖「瞻」仰，並誠心誠意的向六祖敬「禮」。",
+          "supports": "支持演培解說曹叔良與居民聞訊後皆爭先恐後前來瞻仰敬禮六祖之情節。"
+        }
+      ],
+      "self_check": {
+        "q1_read_aloud": "直譯簡明準確，口語譯自然流暢，人物與場景清楚。",
+        "q2_enumeration": "曹叔良與當地居民二者皆已對應譯出。",
+        "q3_attribution": "引據丁福保 G155n2590_j08_p0022 與演培 YP11n0017_j08_p0007，兩註分句陳述。",
+        "q4_landing": "法義字數 104 字，落於 [80, 160] 中帶，各句皆 ≤80 字。",
+        "q5_terms": "已立專名：魏武侯、瞻禮，完整自足。",
+        "q6_redundancy": "三欄分立無重複，全繁體無流程詞。"
+      }
+    }
+  ]
+}
