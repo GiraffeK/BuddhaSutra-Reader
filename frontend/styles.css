@@ -1337,7 +1337,7 @@ html.reader-bg-bamboo .home-view {
   cursor: pointer;
 }
 
-.follow-tts-toggle:has(input:checked) {
+.follow-tts-toggle.is-checked {
   background: #efe0bd;
   border-color: var(--accent);
   color: #543111;
