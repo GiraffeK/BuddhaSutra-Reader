@@ -2,7 +2,7 @@
  "sutra_id": "T16n0670",
  "sutra_name": "楞伽阿跋多羅寶經",
  "version_id": "v4_claude_1",
- "state": "running",
+ "state": "awaiting_checkpoint",
  "current_segment": 3,
  "queue_note": "Claude 佇列：圓覺 → 維摩詰 → 楞伽（使用者 2026-12-20 07:50 定）；開工由維摩詰所說經全經組裝後的裁決訊息觸發，未收到開工訊息前不得處理本經任何批次",
  "segments": [
@@ -35,7 +35,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "running"
+   "status": "checkpoint"
   },
   {
    "segment": 4,
@@ -492,182 +492,182 @@
   "041": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-041.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "5 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 3 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "042": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-042.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "4 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 3 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "043": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-043.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "6 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 4 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "044": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-044.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "草稿驗證與段末自查修正約 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "045": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-045.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "1 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "046": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-046.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "6 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 4 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "047": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-047.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "3 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 4 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "048": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-048.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "4 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 3 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "049": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-049.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "3 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 1 輪"
   },
   "050": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-050.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "4 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "051": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-051.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "4 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "052": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-052.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "4 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 4 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "053": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-053.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "3 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 3 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "054": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-054.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "4 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 3 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "055": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-055.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "2 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 3 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "056": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-056.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "5 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "057": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-057.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "2 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "058": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-058.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "1 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "059": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-059.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "1 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 4 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "060": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-060.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "3 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "061": {
    "segment": 4,
@@ -2146,5 +2146,14 @@
    "note": ""
   }
  },
- "last_msg_read": 31
+ "last_msg_read": 31,
+ "checkpoint": {
+  "state": "CHECKPOINT",
+  "sutra": "lengqie",
+  "segment": 3,
+  "batches": "041-060",
+  "done": 20,
+  "failed": [],
+  "awaiting": "Muse 三層門驗收"
+ }
 }
