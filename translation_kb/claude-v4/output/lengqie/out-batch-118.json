@@ -8,12 +8,13 @@
    "sentence_id": "T16n0670_002_p0107_s002",
    "version_id": "v4_claude_1",
    "referenced_masters": [
-    "hanshan_lengqie_ji"
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
    ],
    "content": {
     "literal_translation": "用心思量，我就為你解說。」",
     "colloquial_translation": "好好思惟記住，我這就講給你聽。」",
-    "dharma_analysis": "佛許為說，接「諦聽」之後。德清謂此科教外單傳、直指人心之旨，獨於此揭出。宗泐將大慧所請判為自覺聖智行相與一乘行相兩事，佛之應許即承此二事。「善思念之」是令受法者聽後用心思惟，「當為汝說」則是正式許答。",
+    "dharma_analysis": "佛許為說，接「諦聽」之後。德清謂此科教外單傳、直指人心之旨，獨於此揭出。宗泐將大慧所請判為自覺聖智行相與一乘行相兩事，佛的應許正由此而發。「善思念之」是令受法者聽後用心思惟，「當為汝說」則是正式許答。",
     "terms": [
      {
       "term": "善思念",
@@ -39,6 +40,12 @@
    },
    "citations": [
     {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0296",
+     "quote": "大慧因聞上究竟諸妄顯第一義，故以自證聖智行相及一乘行相為眾而請，思修取證也。",
+     "supports": "宗泐：以二種行相為眾啟請"
+    },
+    {
      "master_id": "hanshan_lengqie_ji",
      "paragraph_ref": "X17n0326_j04_p0291",
      "quote": "所謂教外單傳之旨，直指人心見性成佛之密意，特揭於此。",
@@ -48,7 +55,7 @@
    "self_check": {
     "q1_read_aloud": "直譯、白話、法義讀來通順。",
     "q2_enumeration": "一、善思念之；二、當為汝說。",
-    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：直指人心見性成佛之旨（回對 X17n0326_j04_p0291）",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：以二種行相為眾啟請；德清：直指人心見性成佛之旨（回對 T39n1789_j02_p0296、X17n0326_j04_p0291）",
     "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
     "q5_terms": "專名清單：善思念→已釋；許說→已釋；當為→已釋；直指人心→已釋；自覺聖智→已釋。",
     "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
@@ -57,7 +64,9 @@
   {
    "sentence_id": "T16n0670_002_p0108_s001",
    "version_id": "v4_claude_1",
-   "referenced_masters": [],
+   "referenced_masters": [
+    "zongle_ruqi_lengqie_zhujie"
+   ],
    "content": {
     "literal_translation": "大慧對佛說：「是的，我們領受教導。」",
     "colloquial_translation": "大慧向佛回答：「好的，弟子恭敬聆聽。」",
@@ -85,16 +94,22 @@
      }
     ]
    },
-   "citations": [],
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0296",
+     "quote": "大慧因聞上究竟諸妄顯第一義，故以自證聖智行相及一乘行相為眾而請，思修取證也。",
+     "supports": "宗泐：大慧為眾啟請"
+    }
+   ],
    "self_check": {
     "q1_read_aloud": "直譯、白話、法義讀來通順。",
     "q2_enumeration": "本句無並舉項目。",
-    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：大慧為眾啟請（回對 T39n1789_j02_p0296）",
     "q4_landing": "僅記應諾，不涉下文義理",
     "q5_terms": "專名清單：唯然→已釋；受教→已釋；應諾→已釋；啟請→已釋；大慧→已釋。",
     "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
-   },
-   "insufficient_excerpt": true
+   }
   },
   {
    "sentence_id": "T16n0670_002_p0109_s001",
@@ -182,7 +197,7 @@
    "content": {
     "literal_translation": "大慧啊！",
     "colloquial_translation": "大慧，請聽！",
-    "dharma_analysis": "正答自覺聖智相已畢，佛再呼「大慧」，以此一呼把話鋒轉向所請的第二事。宗泐判大慧所請有二行相，此呼介於兩答之間，令聽者收攝前義、另起一問，不使二事混同。",
+    "dharma_analysis": "正答自覺聖智相已畢，佛再呼「大慧」，以此一呼把話鋒轉向所請的另一事。此呼介於兩答之間，令聽者收攝前義、另起一問，不使二事混同。",
     "terms": [
      {
       "term": "呼告",
@@ -226,7 +241,7 @@
    "content": {
     "literal_translation": "什麼是一乘相？",
     "colloquial_translation": "一乘到底是怎樣的？",
-    "dharma_analysis": "佛自設問端。函是謂此下釋一乘，先舉其名而問其相；德清謂此明平等果覺以示如如理。「云何」是自為設問，引出下面的解說，問中並未先給答案。此問承大慧所請之第二事而起。",
+    "dharma_analysis": "佛自設問端，舉「一乘相」為所問名目。德清於此段判為明平等果覺、示如如理。「云何」是自為設問，承大慧所請的第二事而起，此處只舉所問，不先給答案。",
     "terms": [
      {
       "term": "云何",
@@ -255,13 +270,13 @@
      "master_id": "hanshan_lengqie_ji",
      "paragraph_ref": "X17n0326_j04_p0294",
      "quote": "記曰：此明平等果覺，以示如如理也。",
-     "supports": "德清：明平等果覺示如如理"
+     "supports": "德清（段判）：論證方向一致"
     }
    ],
    "self_check": {
     "q1_read_aloud": "直譯、白話、法義讀來通順。",
     "q2_enumeration": "本句無並舉項目。",
-    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：明平等果覺示如如理（回對 X17n0326_j04_p0294）",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清（段判）：論證方向一致（回對 X17n0326_j04_p0294）",
     "q4_landing": "設問只定位，未預演下文",
     "q5_terms": "專名清單：云何→已釋；一乘→已釋；相→已釋；自設問端→已釋；如如→已釋。",
     "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
@@ -309,6 +324,12 @@
     {
      "master_id": "zongle_ruqi_lengqie_zhujie",
      "paragraph_ref": "T39n1789_j02_p0300",
+     "quote": "此一乘法不離人之一心，所謂妙法者，即心也。",
+     "supports": "宗泐：一乘不離一心"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0300",
      "quote": "言一乘者，一佛乘也，謂如來所乘大乘之法也。",
      "supports": "宗泐：一乘即一佛乘不離一心"
     },
@@ -322,7 +343,7 @@
    "self_check": {
     "q1_read_aloud": "直譯、白話、法義讀來通順。",
     "q2_enumeration": "一、一乘道覺；二、一乘。",
-    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：一乘即一佛乘不離一心；德清：無智外如為智所入（回對 T39n1789_j02_p0300、X17n0326_j04_p0294）",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：一乘不離一心；宗泐：一乘即一佛乘不離一心；德清：無智外如為智所入（回對 T39n1789_j02_p0300、T39n1789_j02_p0300、X17n0326_j04_p0294）",
     "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
     "q5_terms": "專名清單：一乘道覺→已釋；一佛乘→已釋；道覺→已釋；一心→已釋；立名→已釋；如來→已釋。",
     "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
@@ -331,13 +352,11 @@
   {
    "sentence_id": "T16n0670_002_p0109_s005",
    "version_id": "v4_claude_1",
-   "referenced_masters": [
-    "zongle_ruqi_lengqie_zhujie"
-   ],
+   "referenced_masters": [],
    "content": {
     "literal_translation": "怎樣得到一乘的道覺？",
     "colloquial_translation": "一乘覺悟要怎樣證得？",
-    "dharma_analysis": "承上立名，佛更設一問，由「名」進而問「得」之法。宗泐謂欲覺一乘之道須究自心，此問即是引向修覺之要；智旭亦就離攝所攝妄想論一乘覺者。此處僅標問端，答語在後，不可先行鋪陳。",
+    "dharma_analysis": "承上立名，佛更設一問，由「名」轉而問「得」之方法。此處僅標問端，聽者由此知所問者是如何成就此覺，答語另在下句，不可先行鋪陳。",
     "terms": [
      {
       "term": "得",
@@ -358,29 +377,19 @@
      {
       "term": "究自心",
       "explanation": "參究自己的心。"
-     },
-     {
-      "term": "妄想",
-      "explanation": "虛妄分別。"
      }
     ]
    },
-   "citations": [
-    {
-     "master_id": "zongle_ruqi_lengqie_zhujie",
-     "paragraph_ref": "T39n1789_j02_p0300",
-     "quote": "欲覺一乘之道，須究自心，故云「攝所攝妄想」。",
-     "supports": "宗泐：覺一乘道須究自心"
-    }
-   ],
+   "citations": [],
    "self_check": {
     "q1_read_aloud": "直譯、白話、法義讀來通順。",
     "q2_enumeration": "本句無並舉項目。",
-    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：覺一乘道須究自心（回對 T39n1789_j02_p0300）",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
     "q4_landing": "設問只定位，未預演下文",
-    "q5_terms": "專名清單：得→已釋；道覺→已釋；一乘→已釋；設問→已釋；究自心→已釋；妄想→已釋。",
+    "q5_terms": "專名清單：得→已釋；道覺→已釋；一乘→已釋；設問→已釋；究自心→已釋。",
     "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
-   }
+   },
+   "insufficient_excerpt": true
   },
   {
    "sentence_id": "T16n0670_002_p0109_s006",
@@ -431,6 +440,24 @@
    },
    "citations": [
     {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0294",
+     "quote": "謂離能取所取分別，住如實處，一念不生，乃證如如理。",
+     "supports": "德清：一念不生乃證如如理"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0294",
+     "quote": "所謂不取於相，如如不動，是名一乘覺也。",
+     "supports": "德清：如如不動是名一乘覺"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0151",
+     "quote": "妄想者，葢謂現前眾生妄想境界，即是諸佛如來真俗無二大寂滅場，等一法界無有差別也。",
+     "supports": "函是：妄想境界即寂滅場"
+    },
+    {
      "master_id": "zongle_ruqi_lengqie_zhujie",
      "paragraph_ref": "T39n1789_j02_p0300",
      "quote": "謂了根塵能取所取妄心，即妄顯真，如實而住，故云「如實處不生妄想」。",
@@ -440,7 +467,7 @@
      "master_id": "hanshan_lengqie_ji",
      "paragraph_ref": "X17n0326_j04_p0294",
      "quote": "記曰：此明平等果覺，以示如如理也。",
-     "supports": "德清：離能所分別住如實處"
+     "supports": "德清（段判）：論證方向一致"
     },
     {
      "master_id": "hanshi_lengqie_xinyin",
@@ -452,7 +479,7 @@
    "self_check": {
     "q1_read_aloud": "直譯、白話、法義讀來通順。",
     "q2_enumeration": "一、攝所攝妄想；二、如實處不生妄想。",
-    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：即妄顯真如實而住；德清：離能所分別住如實處；函是：妄想境界即寂滅場（回對 T39n1789_j02_p0300、X17n0326_j04_p0294、X18n0334_j04_p0151）",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：一念不生乃證如如理；德清：如如不動是名一乘覺；函是：妄想境界即寂滅場；宗泐：即妄顯真如實而住；德清（段判）：論證方向一致；函是：妄想境界即寂滅場（回對 X17n0326_j04_p0294、X17n0326_j04_p0294、X18n0334_j04_p0151、T39n1789_j02_p0300、X17n0326_j04_p0294、X18n0334_j04_p0151）",
     "q4_landing": "保留「不生」之否定。",
     "q5_terms": "專名清單：攝所攝→已釋；如實處→已釋；一念不生→已釋；即妄顯真→已釋；寂滅場→已釋；妄想→已釋；如如→已釋；如來→已釋。",
     "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
@@ -465,7 +492,7 @@
    "content": {
     "literal_translation": "大慧啊！",
     "colloquial_translation": "大慧，留意！",
-    "dharma_analysis": "釋明一乘道覺的得法之後，佛又呼「大慧」，使聽者由「如何得」轉而注意此覺的歸屬。此呼承前啟後，只是提醒受法者凝神，義理另待下句分說。宗泐、德清皆依此處續釋一乘。",
+    "dharma_analysis": "釋明一乘道覺的得法之後，佛又呼「大慧」，使聽者暫作停頓、重新凝神。此呼承前啟後，只是提醒受法者留心續聽，義理另待下句分說。",
     "terms": [
      {
       "term": "呼告",
@@ -549,6 +576,12 @@
    },
    "citations": [
     {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0426",
+     "quote": "但唯如來乃能究盡，二乘尚不能知，況外道及梵天乎？",
+     "supports": "智旭：唯如來究盡二乘不知"
+    },
+    {
      "master_id": "zongle_ruqi_lengqie_zhujie",
      "paragraph_ref": "T39n1789_j02_p0300",
      "quote": "然此一乘覺道，唯佛與佛乃能究盡，故云非餘外道等之所能得也。",
@@ -570,7 +603,7 @@
    "self_check": {
     "q1_read_aloud": "直譯、白話、法義讀來通順。",
     "q2_enumeration": "一、外道；二、聲聞；三、緣覺；四、梵天王；五、唯除如來。",
-    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：唯佛究盡餘者不能得；智旭：唯如來究盡二乘不知；德清：唯佛與佛究盡實相（回對 T39n1789_j02_p0300、X17n0329_j02_p0426、X17n0326_j04_p0294）",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：智旭：唯如來究盡二乘不知；宗泐：唯佛究盡餘者不能得；智旭：唯如來究盡二乘不知；德清：唯佛與佛究盡實相（回對 X17n0329_j02_p0426、T39n1789_j02_p0300、X17n0329_j02_p0426、X17n0326_j04_p0294）",
     "q4_landing": "保留「非」與「唯除」。",
     "q5_terms": "專名清單：唯除→已釋；梵天王→已釋；究盡→已釋；諸法實相→已釋；六凡四聖→已釋；妄想→已釋；外道→已釋；二乘→已釋；如來→已釋。",
     "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
@@ -680,7 +713,7 @@
      "master_id": "hanshan_lengqie_ji",
      "paragraph_ref": "X17n0326_j04_p0298",
      "quote": "記曰：此明如來所以不說一乘之意，以顯即權即實，以離不平等過也。",
-     "supports": "德清：明不說一乘以離不平等過"
+     "supports": "德清（段判）：論證方向一致"
     },
     {
      "master_id": "zongle_ruqi_lengqie_zhujie",
@@ -692,7 +725,7 @@
    "self_check": {
     "q1_read_aloud": "直譯、白話、法義讀來通順。",
     "q2_enumeration": "一、說三乘；二、不說一乘。",
-    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：明不說一乘以離不平等過；宗泐：問但說小乘之意（回對 X17n0326_j04_p0298、T39n1789_j02_p0302）",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清（段判）：論證方向一致；宗泐：問但說小乘之意（回對 X17n0326_j04_p0298、T39n1789_j02_p0302）",
     "q4_landing": "保留「不」之否定。",
     "q5_terms": "專名清單：三乘→已釋；權實→已釋；設難→已釋；不平等過→已釋；自然→已釋；如來→已釋。",
     "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
@@ -746,6 +779,18 @@
     {
      "master_id": "zongle_ruqi_lengqie_zhujie",
      "paragraph_ref": "T39n1789_j02_p0302",
+     "quote": "此問如來但說小乘不說大乘之意，佛答以三義故不說一乘。",
+     "supports": "宗泐：以三義故不說一乘"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0154",
+     "quote": "本有自性，本自寂滅，不受生死。",
+     "supports": "函是：本自寂滅不受生死"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0302",
      "quote": "言不自般涅槃法者，以二乘不能了生死即涅槃，故不為說，一也。",
      "supports": "宗泐：二乘不了生死即涅槃"
     },
@@ -771,7 +816,7 @@
    "self_check": {
     "q1_read_aloud": "直譯、白話、法義讀來通順。",
     "q2_enumeration": "一、不自般涅槃法；二、聲聞；三、緣覺。",
-    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：二乘不了生死即涅槃；函是：自般涅槃即自性涅槃；智旭：不能自力入涅槃；德清：待時而說非畢竟不說（回對 T39n1789_j02_p0302、X18n0334_j04_p0154、X17n0329_j02_p0433、X17n0326_j04_p0298）",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：以三義故不說一乘；函是：本自寂滅不受生死；宗泐：二乘不了生死即涅槃；函是：自般涅槃即自性涅槃；智旭：不能自力入涅槃；德清：待時而說非畢竟不說（回對 T39n1789_j02_p0302、X18n0334_j04_p0154、T39n1789_j02_p0302、X18n0334_j04_p0154、X17n0329_j02_p0433、X17n0326_j04_p0298）",
     "q4_landing": "保留「不」之否定。",
     "q5_terms": "專名清單：自般涅槃→已釋；自性涅槃→已釋；二乘→已釋；待時而說→已釋；自力→已釋；第一義→已釋；如來→已釋。",
     "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
@@ -783,6 +828,7 @@
    "referenced_masters": [
     "hanshan_lengqie_ji",
     "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
     "zongle_ruqi_lengqie_zhujie"
    ],
    "content": {
@@ -826,6 +872,12 @@
    },
    "citations": [
     {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0433",
+     "quote": "所以施善誘之權而說三也。",
+     "supports": "智旭：善權施說三乘"
+    },
+    {
      "master_id": "zongle_ruqi_lengqie_zhujie",
      "paragraph_ref": "T39n1789_j02_p0302",
      "quote": "言調伏授寂靜等者，以其稟方便教修證空寂，但離虛妄，名為解脫，未得一切解脫，故不為說，二也。",
@@ -847,7 +899,7 @@
    "self_check": {
     "q1_read_aloud": "直譯、白話、法義讀來通順。",
     "q2_enumeration": "一、如來調伏；二、授寂靜方便；三、得解脫；四、非自己力。",
-    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：未得一切解脫故不說；德清：恐彼驚疑故不敢說；函是：依調伏得解脫道（回對 T39n1789_j02_p0302、X17n0326_j04_p0298、X18n0334_j04_p0154）",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：智旭：善權施說三乘；宗泐：未得一切解脫故不說；德清：恐彼驚疑故不敢說；函是：依調伏得解脫道（回對 X17n0329_j02_p0433、T39n1789_j02_p0302、X17n0326_j04_p0298、X18n0334_j04_p0154）",
     "q4_landing": "保留「非」與「不」之否定。",
     "q5_terms": "專名清單：調伏→已釋；寂靜方便→已釋；非己智分→已釋；一切解脫→已釋；善權→已釋；第一義→已釋；二乘→已釋；如來→已釋。",
     "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
@@ -857,12 +909,13 @@
    "sentence_id": "T16n0670_002_p0112_s001",
    "version_id": "v4_claude_1",
    "referenced_masters": [
-    "hanshan_lengqie_ji"
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
    ],
    "content": {
     "literal_translation": "「再者，大慧！",
     "colloquial_translation": "「大慧啊，還有另一層道理。",
-    "dharma_analysis": "佛開第二番理由。「復次」是續說的轉語，承前第一義而另立一因。宗泐謂此處為三義不說一乘之第二，德清亦分二意而說。此呼只作提舉，令受法者知其下別有一義，內容尚未陳述。",
+    "dharma_analysis": "佛開第二番理由。「復次」是續說的轉語，承前第一義而另立一因。宗泐三義之說，以煩惱習氣為第三；德清分二意，則併為第二意，兩說並存。此呼只作提舉，令受法者知其下別有一義，內容尚未陳述。",
     "terms": [
      {
       "term": "復次",
@@ -881,12 +934,22 @@
       "explanation": "本經請法的上首菩薩。"
      },
      {
+      "term": "習氣",
+      "explanation": "久熏所成的餘勢。"
+     },
+     {
       "term": "第一義",
       "explanation": "究竟真實之理。"
      }
     ]
    },
    "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0302",
+     "quote": "言煩惱障等者，以其但斷四住通惑，未斷習氣，別惑全在，故不為說，三也。",
+     "supports": "宗泐：數為第三義"
+    },
     {
      "master_id": "hanshan_lengqie_ji",
      "paragraph_ref": "X17n0326_j04_p0298",
@@ -897,9 +960,9 @@
    "self_check": {
     "q1_read_aloud": "直譯、白話、法義讀來通順。",
     "q2_enumeration": "本句無並舉項目。",
-    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：不說一乘分二意（回對 X17n0326_j04_p0298）",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：數為第三義；德清：不說一乘分二意（回對 T39n1789_j02_p0302、X17n0326_j04_p0298）",
     "q4_landing": "呼告只作定位，未預演下文",
-    "q5_terms": "專名清單：復次→已釋；第二因→已釋；呼告→已釋；大慧→已釋；第一義→已釋。",
+    "q5_terms": "專名清單：復次→已釋；第二因→已釋；呼告→已釋；大慧→已釋；習氣→已釋；第一義→已釋。",
     "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
    }
   }
