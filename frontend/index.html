@@ -9,13 +9,13 @@
   <meta name="apple-mobile-web-app-title" content="大藏經閱讀" />
   <link rel="manifest" href="./manifest.json" />
   <title>大正新脩大藏經｜AI 白話翻譯與古大德註疏系統</title>
-  <link rel="stylesheet" href="./styles.css?v=Ver2.84" />
+  <link rel="stylesheet" href="./styles.css?v=Ver2.85" />
   <script>
     // Ver2.02 修復（2026-12-17）：版本自檢防混合版本供檔。推送後 Pages 傳播期間，
     // 瀏覽器快取可能拿到舊 index/app.js 而資料檔已更新（徽章舊版、首頁卡缺漏、譯文未載入）。
     // 以 no-cache 讀 builtin_stats 的 site_version 與本頁版本比對，不一致則帶破快取參數重載一次。
     (function () {
-      var PAGE_VERSION = "Ver2.84";
+      var PAGE_VERSION = "Ver2.85";
       try {
         fetch("./data/builtin_stats.json", { cache: "no-cache" })
           .then(function (r) { return r.ok ? r.json() : null; })
@@ -96,7 +96,7 @@
       } catch (e) {}
       try {
         if (window.fetch) {
-          window.__prayerBgTextPromise = fetch("./assets/buddha-prayer.b64.txt?v=" + "Ver2.84")
+          window.__prayerBgTextPromise = fetch("./assets/buddha-prayer.b64.txt?v=" + "Ver2.85")
             .then(function (r) { return r.ok ? r.text() : ""; })
             .catch(function () { return ""; });
         }
@@ -182,7 +182,7 @@
       <div class="brand-block">
         <span class="brand-title">大正新脩大藏經・AI 翻譯與古大德註疏</span>
         <span id="mobileBrandSutraTitle" class="mobile-brand-sutra">大正新脩大藏經</span>
-        <span id="topbarVersionSub" class="brand-sub" title="目前版本">Ver2.84</span>
+        <span id="topbarVersionSub" class="brand-sub" title="目前版本">Ver2.85</span>
       </div>
     </div>
 
@@ -397,13 +397,14 @@
           <div class="ai-panel-wrap" id="aiPanelWrap">
             <div class="ai-panel-header">
               <div class="ai-panel-header-left">
-                <strong class="ai-panel-title" style="color:#6b411c;font-size:13.5px;"><span class="ai-title-full">AI 白話翻譯</span><span class="ai-title-short">白話翻譯</span></strong>
+                <strong class="ai-panel-title" style="color:#6b411c;font-size:13.5px;"><span class="ai-title-full">AI 白話翻譯</span><span class="ai-title-short">譯文</span></strong>
                 <label id="followTtsTransWrap" class="follow-tts-toggle" title="開啟後，朗讀到哪一句就自動顯示該句翻譯與註疏；回經文點選別句即改從該句起讀並看翻譯">
                   <input type="checkbox" id="followTtsTransChk" checked />
                   <span class="switch-track" aria-hidden="true"></span>
                   <span class="follow-label-full">隨讀翻譯</span><span class="follow-label-short">隨讀</span>
                 </label>
                 <button id="readFromSentenceBtn" class="tts-primary-btn" type="button" style="display:none;" title="從目前顯示的這一句開始朗讀"><svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>從此句朗讀</button>
+                <button id="ttsPrevSentenceBtn" class="tts-next-btn" type="button" style="display:none;" title="移至本卷上一句" aria-label="上一句">‹ 上一句</button>
                 <button id="ttsNextSentenceBtn" class="tts-next-btn" type="button" style="display:none;" title="移至本卷下一句" aria-label="下一句">下一句 ›</button>
               </div>
               <div class="ai-panel-header-actions">
@@ -517,7 +518,7 @@
   <div id="byokModal" class="modal-backdrop" style="display:none;">
     <div class="modal-card">
       <div class="modal-header">
-        <h3><svg class="uico uico-head uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.84</span></h3>
+        <h3><svg class="uico uico-head uico-stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.7 4.7M13.7 13.7l4.7 4.7M18.4 5.6l-4.7 4.7M10.3 13.7l-4.7 4.7"/></svg>系統設定 <span id="appVersionBadge" style="font-size:12px;font-weight:600;color:#8c5a2b;background:#f4ebd6;border:1px solid #d5be92;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle;">Ver2.85</span></h3>
         <button id="closeByokModalBtn" class="modal-close-btn" aria-label="關閉"><svg class="uico uico-solo" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
       </div>
       <div class="settings-main-tabs" role="tablist" aria-label="設定分類">
@@ -700,7 +701,7 @@
         <div id="settingsPaneHelp" data-settings-pane="help" style="display:none;">
           <div id="settingsHelpMount">
           <div id="helpContentShared">
-          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.84）</h4>
+          <h4 style="margin-top:0;"><svg class="uico uico-head" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>使用說明書與實戰技巧（Ver2.85）</h4>
           <p class="modal-desc" style="font-size:12.5px; margin-bottom:10px;">
             點選下列各節標題即可展開／收合詳細步驟；本說明書亦已備妥 Word 完整版（<code>docs/大正新脩大藏經AI閱讀系統_使用說明書.docx</code>）。
           </p>
@@ -763,7 +764,7 @@
                 <li><strong>🔊 朗讀與注音：</strong>點「朗讀原文」自選取句（未選句則跳過序文從正經）開讀，點任一句即刻跳轉；點「注音:關」切換「關 → 難字 → 全字」（《楞嚴經》10 卷已依 CH380 注音版校訂）。</li>
                 <li><strong>⚙️ 偏好分頁：</strong>系統設定新增「偏好」分頁，集中入站祈請、隨讀看翻譯、經文注音、法義解析朗讀按鈕、語速、朗讀模式與聲紋；與閱讀工具列同一份設定，任一處改動即時同步。</li>
                 <li><strong>🎨 讀經背景與文字框透明度：</strong>偏好分頁可選讀經背景（經典／經匣雙框／蓮花／壇城／曼荼羅／梵文／竹林禮佛），並以滑桿調整文字框透明度（0–30%，預設 10%）：經文卡、譯文與註疏面板底色透出背景，文字、底線與高亮維持不透明。</li>
-                <li><strong>⏭ 法義朗讀與下一句：</strong>開啟「顯示法義解析朗讀按鈕」後，法義解析標題後有「朗讀」鈕：朗讀先唸當句經文原文、再唸法義解析。移至本卷下一句請用 AI 白話翻譯標題列的「下一句 ›」（全站唯一一顆）：法義朗讀中按它自動續唸下一句的法義序列，經文朗讀中按它自下一句接續經文朗讀。</li>
+                <li><strong>⏭ 法義朗讀與下一句：</strong>開啟「顯示法義解析朗讀按鈕」後，法義解析標題後有「朗讀」鈕：朗讀先唸當句經文原文、再唸法義解析。移至本卷上一句／下一句請用 AI 白話翻譯標題列的「‹ 上一句」「下一句 ›」（各一顆，不跨卷；卷首／卷末自動停用）：法義朗讀中按它自動續唸該句的法義序列，經文朗讀中按它自該句接續經文朗讀。</li>
                 <li><strong>📊 讀經進度條：</strong>讀經頁頂欄下緣有一條進度細條，顯示本卷讀到第幾句；點按或拖曳細條可跳至對應句（朗讀中跳句會自該句接續朗讀）。可在「偏好」分頁關閉。</li>
                 <li><strong>📖 正音詞典：</strong>點朗讀列旁「📖 正音」可新增「原詞 → 改唸為」（只改發音、不改原字）。</li>
                 <li><strong>☁️ 鎖屏不斷音 MP3：</strong>於「📖 正音」最下方填入 HF Space 網址，語音選單即會出現「曉臻／雲哲（鎖屏MP3）」，iPhone 鎖屏也能持續聽經。</li>
@@ -1142,6 +1143,6 @@
        首頁時 appShell display:none 連提示一併消失，首頁分享複製成功卻看不見提示） -->
   <div id="cbetaToast" class="cbeta-toast" style="display:none;" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=Ver2.84"></script>
+  <script src="./app.js?v=Ver2.85"></script>
 </body>
 </html>

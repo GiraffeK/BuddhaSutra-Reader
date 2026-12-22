@@ -1296,12 +1296,12 @@ html.reader-bg-bamboo .home-view {
    標題列「連續譯經」在手機隱藏（底部快捷列已有同功能鈕），四元件合計寬 ≤ 360px 容器 */
 @media (max-width: 480px) {
   .ai-panel-header { padding: 6px 8px; gap: 5px; }
-  .ai-panel-header-left { gap: 5px; }
+  .ai-panel-header-left { gap: 4px; }
   .ai-title-full, .follow-label-full { display: none; }
   .ai-title-short, .follow-label-short { display: inline; }
-  .tts-primary-btn { padding: 0 9px; font-size: 13px; gap: 3px; }
+  .tts-primary-btn { padding: 0 8px; font-size: 13px; gap: 2px; }
   .tts-primary-btn .uico { width: 14px; height: 14px; }
-  .tts-next-btn { padding: 0 8px; font-size: 13px; }
+  .tts-next-btn { padding: 0 6px; font-size: 13px; }
   #followTtsTransWrap { font-size: 13px; gap: 5px; padding: 0; }
   #followTtsTransWrap .switch-track { width: 30px; }
   #followTtsTransWrap input:checked + .switch-track::after { transform: translateX(13px); }

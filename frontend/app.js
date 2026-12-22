@@ -1,7 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.84";
-// Ver2.84：法華經 V3 修訂全經完成合併推送（第 1–12 批 hold 累積 3,399 句全數修訂；T09n0262 移出 SUTRA_REVISION_ACTIVE、加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.83：版本標籤依各經修訂狀態（使用者 2026-12-21 15:35 回報華嚴經誤標「V3 舊版・修訂中」；15:39–15:40 裁示：V3 已用新品質譯好覆蓋舊版者直接標「V3」、V4 直接標「V4」）；新增 SUTRA_V3_REVISION_DONE 名單（初值華嚴經 T10n0279，與含心經的 SUTRA_REVISION_DONE 語意不同）；Ver2.82：法華經 V3 修訂開始（SUTRA_REVISION_ACTIVE 加入 T09n0262）；譯文提示行改全經顯示同一原句「譯文依古註譯出，修訂中，僅供參考，請以原文為準」（使用者 2026-12-21 15:09＋15:16：提醒讀者 AI 譯文未經大和尚驗證、難以保證 100% 正確、讀者須小心謹慎；不分狀態）；Ver2.81：華嚴經 V3 修訂全經完成合併推送（第 9–92 批 hold 累積 25,081 句；全經 27,495 句位中 27,482 句修訂、13 句判過未改；SUTRA_REVISION T10n0279 翻 DONE，修訂中提示撤下）；Ver2.80：舊版 Safari 相容修復（splitTextForTts 移除 lookbehind、隨讀勾選高亮改 class 切換；阿護 2026-12-21 巡檢發現）；Ver2.79：譯文提示文案改版（使用者 2026-12-21 核准：依古大德註疏譯出、持續修訂中、僅供參考、義理以經文與註疏原文為準）；Ver2.78：占察善惡業報經第2段組裝（Neon Gemini v4 291句，全經741句完成，段末驗收 過162/輕微128/不過1）；Ver2.77：占察善惡業報經第1段組裝（Neon Gemini v4 450句，段末驗收 過272/輕微177/不過1）；Ver2.76：六祖大師法寶壇經第4段組裝（Neon Gemini v4 152句，全經1,502句完成，段末驗收 過28/輕微124/不過0）；Ver2.75：維摩詰所說經第7段對帳修正（第27號補充對帳取嚴 3 句重寫：p0093_s007 三毒實相定性＋能入其中立條、p0096_s003 如斯之惡四項涵蓋、p0100_s001 迹本兩層；計數定案 過13/輕微42/不過7）；Ver2.74：維摩詰所說經第7段組裝（Claude v4 62句，全經1,862句完成，段末驗收 過19/輕微39/不過4，Muse修復組裝）；Ver2.73：維摩詰所說經第6段組裝（Claude v4 300句，返工複驗 過4/輕微12/不過0，Muse修復組裝）；Ver2.72：維摩詰所說經 S5 組裝（Claude v4 300 句，返工複驗 過3/輕微287/不過10，Muse 修復組裝）；Ver2.71：六祖壇經第3段組裝（Neon Gemini v4 450 句，段末驗收 過218/輕微232/不過0）；Ver2.69：六祖壇經 T2 組裝（Neon Gemini v4 450 句，段末驗收 過217/輕微233/不過0）；Ver2.68：受持經句效果改版（撤三重光暈，改金字流光掃過出處行文字；使用者 2026-12-20 18:43 定案）；Ver2.67：維摩詰所說經 S4 組裝（Claude v4 300 句，段末驗收 過0/輕微280/不過20）；Ver2.66：受持經句呼吸光暈第二次加強（背光暈＋字光三層 28px＋字色呼吸，opacity 0.85↔1；使用者 2026-12-20 18:04 回報 Ver2.65「還是不明顯」）；Ver2.65：受持經句呼吸光暈加強（峰值雙層 20px、低點微光、opacity 0.88↔1）；Ver2.64：維摩詰所說經 S3 組裝（Claude v4 300 句，段末驗收 過1/輕微295/不過4）；Ver2.64：祈請受持經句呼吸光暈（prayerBreathe 3 秒明暗往返，祈請頁＋首頁祈請卡共用，reduced-motion 停用；使用者 2026-12-20 截圖要求）
+const APP_VERSION = "Ver2.85";
+// Ver2.85：AI 翻譯標頭列新增「‹ 上一句」（下一句左邊，不跨卷、卷首停用，朗讀接續對稱下一句；手機標題短稱改「譯文」＋按鈕內距收緊維持單列；使用者 2026-12-22 11:40 截圖交代）；Ver2.84：法華經 V3 修訂全經完成合併推送（第 1–12 批 hold 累積 3,399 句全數修訂；T09n0262 移出 SUTRA_REVISION_ACTIVE、加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.83：版本標籤依各經修訂狀態（使用者 2026-12-21 15:35 回報華嚴經誤標「V3 舊版・修訂中」；15:39–15:40 裁示：V3 已用新品質譯好覆蓋舊版者直接標「V3」、V4 直接標「V4」）；新增 SUTRA_V3_REVISION_DONE 名單（初值華嚴經 T10n0279，與含心經的 SUTRA_REVISION_DONE 語意不同）；Ver2.82：法華經 V3 修訂開始（SUTRA_REVISION_ACTIVE 加入 T09n0262）；譯文提示行改全經顯示同一原句「譯文依古註譯出，修訂中，僅供參考，請以原文為準」（使用者 2026-12-21 15:09＋15:16：提醒讀者 AI 譯文未經大和尚驗證、難以保證 100% 正確、讀者須小心謹慎；不分狀態）；Ver2.81：華嚴經 V3 修訂全經完成合併推送（第 9–92 批 hold 累積 25,081 句；全經 27,495 句位中 27,482 句修訂、13 句判過未改；SUTRA_REVISION T10n0279 翻 DONE，修訂中提示撤下）；Ver2.80：舊版 Safari 相容修復（splitTextForTts 移除 lookbehind、隨讀勾選高亮改 class 切換；阿護 2026-12-21 巡檢發現）；Ver2.79：譯文提示文案改版（使用者 2026-12-21 核准：依古大德註疏譯出、持續修訂中、僅供參考、義理以經文與註疏原文為準）；Ver2.78：占察善惡業報經第2段組裝（Neon Gemini v4 291句，全經741句完成，段末驗收 過162/輕微128/不過1）；Ver2.77：占察善惡業報經第1段組裝（Neon Gemini v4 450句，段末驗收 過272/輕微177/不過1）；Ver2.76：六祖大師法寶壇經第4段組裝（Neon Gemini v4 152句，全經1,502句完成，段末驗收 過28/輕微124/不過0）；Ver2.75：維摩詰所說經第7段對帳修正（第27號補充對帳取嚴 3 句重寫：p0093_s007 三毒實相定性＋能入其中立條、p0096_s003 如斯之惡四項涵蓋、p0100_s001 迹本兩層；計數定案 過13/輕微42/不過7）；Ver2.74：維摩詰所說經第7段組裝（Claude v4 62句，全經1,862句完成，段末驗收 過19/輕微39/不過4，Muse修復組裝）；Ver2.73：維摩詰所說經第6段組裝（Claude v4 300句，返工複驗 過4/輕微12/不過0，Muse修復組裝）；Ver2.72：維摩詰所說經 S5 組裝（Claude v4 300 句，返工複驗 過3/輕微287/不過10，Muse 修復組裝）；Ver2.71：六祖壇經第3段組裝（Neon Gemini v4 450 句，段末驗收 過218/輕微232/不過0）；Ver2.69：六祖壇經 T2 組裝（Neon Gemini v4 450 句，段末驗收 過217/輕微233/不過0）；Ver2.68：受持經句效果改版（撤三重光暈，改金字流光掃過出處行文字；使用者 2026-12-20 18:43 定案）；Ver2.67：維摩詰所說經 S4 組裝（Claude v4 300 句，段末驗收 過0/輕微280/不過20）；Ver2.66：受持經句呼吸光暈第二次加強（背光暈＋字光三層 28px＋字色呼吸，opacity 0.85↔1；使用者 2026-12-20 18:04 回報 Ver2.65「還是不明顯」）；Ver2.65：受持經句呼吸光暈加強（峰值雙層 20px、低點微光、opacity 0.88↔1）；Ver2.64：維摩詰所說經 S3 組裝（Claude v4 300 句，段末驗收 過1/輕微295/不過4）；Ver2.64：祈請受持經句呼吸光暈（prayerBreathe 3 秒明暗往返，祈請頁＋首頁祈請卡共用，reduced-motion 停用；使用者 2026-12-20 截圖要求）
 // Ver2.62：維摩詰所說經 S2 組裝（Claude v4 300 句：p0040_s003–p0058_s035；段末驗收 過0/輕微290/不過10 修訂套用；維摩 v4 累計 600 句，S3 維持 v2 待續譯；組裝只寫 V4 槽，V3 槽不動；自動化模式 2026-12-20）
 // Ver2.58：版本切換器標籤修復（槽位身分改以 version_id 世代為準 slotGeneration；v3 槽內容修訂至 v4 標準後 prompt_version 如實標 v4.1，舊邏輯誤標「V4 修訂版」致楞嚴 2,455 句雙 V4 按鈕；SQA 新增 T94 標籤唯一性守衛）
 // Ver2.61：版本槽內容模型修正（使用者 2026-12-20 裁示）——V3 槽回歸 Muse 修訂線（楞嚴 3,665 句＋金剛 397 句還原 Muse 版 v3，含楞嚴批1 修訂 65 句），V4 槽維持 Claude/Gemini v4；組裝不再以 v4 覆寫 v3 槽；SQA T95 守衛
@@ -238,6 +238,7 @@ const els = {
   mobileGoAiBtn: document.getElementById("mobileGoAiBtn"),
   mobileReadFromBtn: document.getElementById("mobileReadFromBtn"),
   readFromSentenceBtn: document.getElementById("readFromSentenceBtn"),
+  ttsPrevSentenceBtn: document.getElementById("ttsPrevSentenceBtn"),
   ttsNextSentenceBtn: document.getElementById("ttsNextSentenceBtn"),
   mobileBatchTranslateBtn: document.getElementById("mobileBatchTranslateBtn"),
   desktopBatchTranslateBtn: document.getElementById("desktopBatchTranslateBtn"),
@@ -4987,6 +4988,12 @@ function nextSentenceIdInFascicle(sentenceId) {
   const idx = ids.indexOf(sentenceId);
   return idx >= 0 && idx + 1 < ids.length ? ids[idx + 1] : null;
 }
+// Ver2.85「上一句」：與下一句完全對稱（不跨卷、卷首停用）
+function prevSentenceIdInFascicle(sentenceId) {
+  const ids = fascicleSentenceIds();
+  const idx = ids.indexOf(sentenceId);
+  return idx > 0 ? ids[idx - 1] : null;
+}
 function updateNextSentenceBtns() {
   const cur = state.lockedSentenceId || state.activeSentenceId;
   const hasNext = Boolean(cur && nextSentenceIdInFascicle(cur));
@@ -4996,6 +5003,13 @@ function updateNextSentenceBtns() {
     btn.disabled = !hasNext;
     btn.title = hasNext ? "移至本卷下一句" : "已到卷末";
     btn.setAttribute("aria-label", hasNext ? "下一句" : "已到卷末");
+  }
+  const hasPrev = Boolean(cur && prevSentenceIdInFascicle(cur));
+  const prevBtn = document.getElementById("ttsPrevSentenceBtn");
+  if (prevBtn) {
+    prevBtn.disabled = !hasPrev;
+    prevBtn.title = hasPrev ? "移至本卷上一句" : "已到卷首";
+    prevBtn.setAttribute("aria-label", hasPrev ? "上一句" : "已到卷首");
   }
 }
 function updateDharmaNextBtn() {
@@ -5018,6 +5032,36 @@ function moveToNextSentence() {
 }
 // Ver2.20：唯一下一句（朗讀控制列）。接續規則：法義朗讀中→自下一句接續法義序列（經文→法義）；
  // 經文朗讀中→自下一句接續經文朗讀；閒置→只移句不朗讀。卷末由 moveToNextSentence 提示不跳卷
+function moveToPrevSentence() {
+  const cur = state.lockedSentenceId || state.activeSentenceId;
+  const prevId = cur ? prevSentenceIdInFascicle(cur) : null;
+  if (!prevId) {
+    showCbetaToast("已到卷首", 3);
+    updateNextSentenceBtns();
+    return null;
+  }
+  handleSentenceClick(prevId);
+  const el = sentenceElById(prevId);
+  if (el) el.scrollIntoView({ behavior: "smooth", block: "center", inline: "nearest" });
+  updateNextSentenceBtns();
+  return prevId;
+}
+// Ver2.85：上一句接續規則與下一句對稱（法義朗讀中→接續法義序列；經文朗讀中→接續經文；閒置→只移句）
+function goPrevSentenceFromControl() {
+  const wasDharmaPlaying = Boolean(ttsState.dharmaPlaying);
+  const wasMainPlaying = Boolean(ttsState.playing);
+  if (wasDharmaPlaying) unlockCloudTtsAudio();
+  const prevId = moveToPrevSentence();
+  if (!prevId) return;
+  if (wasDharmaPlaying) {
+    speakDharmaAnalysis(prevId);
+    return;
+  }
+  if (!wasMainPlaying) return;
+  if (findQueueIdxForSentence(ttsState.queue || [], prevId) === -1) {
+    startSutraTts({ fromSentenceId: prevId });
+  }
+}
 function goNextSentenceFromControl() {
   const wasDharmaPlaying = Boolean(ttsState.dharmaPlaying);
   const wasMainPlaying = Boolean(ttsState.playing);
@@ -6650,6 +6694,7 @@ function bindEvents() {
   els.readFromSentenceBtn?.addEventListener("click", readFromSelectedSentence);
   els.mobileReadFromBtn?.addEventListener("click", readFromSelectedSentence);
   // Ver2.18 朗讀控制列「下一句」
+  els.ttsPrevSentenceBtn?.addEventListener("click", goPrevSentenceFromControl);
   els.ttsNextSentenceBtn?.addEventListener("click", goNextSentenceFromControl);
 
   els.jumpParaBtn.addEventListener("click", () => {
@@ -12302,6 +12347,9 @@ function syncLockHeaderBadge() {
   }
   if (els.readFromSentenceBtn) {
     els.readFromSentenceBtn.style.display = state.activeSentenceId ? "inline-flex" : "none";
+  }
+  if (els.ttsPrevSentenceBtn) {
+    els.ttsPrevSentenceBtn.style.display = state.activeSentenceId ? "inline-flex" : "none";
   }
   if (els.ttsNextSentenceBtn) {
     els.ttsNextSentenceBtn.style.display = state.activeSentenceId ? "inline-flex" : "none";
