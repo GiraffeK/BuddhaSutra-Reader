@@ -35,7 +35,8 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "checkpoint"
+   "status": "checkpoint",
+   "rework_done": true
   },
   {
    "segment": 4,
@@ -649,7 +650,7 @@
    "output_file": "output/lengqie/out-batch-058.json",
    "self_check": "pass",
    "retries": 2,
-   "note": "1 句呼告等無可引之直解，標 insufficient_excerpt；草稿驗證與段末自查修正約 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
+   "note": "msg-032 返工重譯全批 15 句；本輪驗證修正 1 輪、引據歸屬自查修正 1 輪；s017 呼告無可引之直解，標 insufficient_excerpt；s009 引同批 s006/s008 摘錄之判釋已移除"
   },
   "059": {
    "segment": 3,
@@ -2146,7 +2147,7 @@
    "note": ""
   }
  },
- "last_msg_read": 31,
+ "last_msg_read": 32,
  "checkpoint": {
   "state": "CHECKPOINT",
   "sutra": "lengqie",
@@ -2154,6 +2155,6 @@
   "batches": "041-060",
   "done": 20,
   "failed": [],
-  "awaiting": "Muse 三層門驗收"
+  "awaiting": "Muse 驗收 batch-058 返工（msg-032）"
  }
 }
