@@ -2,7 +2,7 @@
  "sutra_id": "T16n0670",
  "sutra_name": "楞伽阿跋多羅寶經",
  "version_id": "v4_claude_1",
- "state": "awaiting_checkpoint",
+ "state": "rework",
  "current_segment": 2,
  "queue_note": "Claude 佇列：圓覺 → 維摩詰 → 楞伽（使用者 2026-12-20 07:50 定）；開工由維摩詰所說經全經組裝後的裁決訊息觸發，未收到開工訊息前不得處理本經任何批次",
  "segments": [
@@ -24,7 +24,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "checkpoint"
+   "status": "rework"
   },
   {
    "segment": 3,
@@ -2145,14 +2145,5 @@
    "note": ""
   }
  },
- "last_msg_read": 29,
- "checkpoint": {
-  "state": "CHECKPOINT",
-  "sutra": "lengqie",
-  "segment": 2,
-  "batches": "021-040",
-  "done": 20,
-  "failed": [],
-  "awaiting": "Muse 三層門驗收"
- }
+ "last_msg_read": 30
 }
