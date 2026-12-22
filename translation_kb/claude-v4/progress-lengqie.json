@@ -3,7 +3,7 @@
  "sutra_name": "楞伽阿跋多羅寶經",
  "version_id": "v4_claude_1",
  "state": "awaiting_checkpoint",
- "current_segment": 4,
+ "current_segment": 5,
  "queue_note": "Claude 佇列：圓覺 → 維摩詰 → 楞伽（使用者 2026-12-20 07:50 定）；開工由維摩詰所說經全經組裝後的裁決訊息觸發，未收到開工訊息前不得處理本經任何批次",
  "segments": [
   {
@@ -56,7 +56,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "checkpoint"
   },
   {
    "segment": 6,
@@ -853,182 +853,182 @@
   "081": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-081.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "引據段號、句首重複、字數、引文起點；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "082": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-082.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "字數、引文起點與跨句、直譯同原文；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "083": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-083.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "引據段號、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "084": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-084.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "引據段號、句首、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "085": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-085.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "字數、引文起點；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "086": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-086.json",
+   "self_check": "pass",
+   "retries": 5,
+   "note": "引據段號、句首、直譯同原文、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "087": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-087.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "句首、字數、引文起點；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "088": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-088.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "引文跨句與起點、句首、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "089": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-089.json",
+   "self_check": "pass",
+   "retries": 5,
+   "note": "名相缺條、字數、引文跨句、句首；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "090": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-090.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "引文起點與括號、字數、句首；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "091": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-091.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "引文起點、字數、名相缺條；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "092": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-092.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "引文起點、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "093": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-093.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "句首、引文起點、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "094": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-094.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "字數、引文起點與跨句；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "095": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-095.json",
+   "self_check": "pass",
+   "retries": 5,
+   "note": "引據段號、引文起點、句首、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "096": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-096.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "引文起點、句首、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "097": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-097.json",
+   "self_check": "pass",
+   "retries": 5,
+   "note": "引據段號、引文跨句與括號、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "098": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-098.json",
+   "self_check": "pass",
+   "retries": 5,
+   "note": "引據段號、句首、引文起點、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "099": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-099.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "句首、引文跨句與起點、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "100": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-100.json",
+   "self_check": "pass",
+   "retries": 5,
+   "note": "引據段號、引文起點、句首、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
   },
   "101": {
    "segment": 6,
@@ -2151,8 +2151,8 @@
  "checkpoint": {
   "state": "CHECKPOINT",
   "sutra": "lengqie",
-  "segment": 4,
-  "batches": "061-080",
+  "segment": 5,
+  "batches": "081-100",
   "done": 20,
   "failed": [],
   "awaiting": "Muse 三層門驗收"

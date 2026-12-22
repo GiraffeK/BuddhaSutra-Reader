@@ -1,0 +1,832 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0670",
+ "batch_no": 90,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T16n0670_002_p0058_s014",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "因為在其他眾生那裡顯現，所以並非沒有性。",
+    "colloquial_translation": "可是在別的眾生眼前它又清楚顯現，所以也不能說它全然沒有。",
+    "dharma_analysis": "此接恒河喻之另一面。宗泐謂自其見者言之非無恒河，故曰於餘現故非無性。函是謂餘眾生見不可言無，所謂不壞世間相而成出世法。智旭謂世人見之妄計有水，然世人謂有亦豈實有。",
+    "terms": [
+     {
+      "term": "非無性",
+      "explanation": "不可說為全無。"
+     },
+     {
+      "term": "世間相",
+      "explanation": "世間顯現的相狀。"
+     },
+     {
+      "term": "出世法",
+      "explanation": "超出世間之法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0148",
+     "quote": "無惑亂性者，謂不以見故為有，不以不見故為無，自其見者言之非無恒河，故曰「於餘現故非無性」也。",
+     "supports": "宗泐：見者前非無"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0011",
+     "quote": "餘眾生見，不可言無。",
+     "supports": "函是：餘見不可言無"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0270",
+     "quote": "世人謂有，亦豈實有哉？",
+     "supports": "智旭：有無皆非定"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、於餘現故；二、非無性。",
+    "q3_attribution": "餘現之理；宗泐、函是、智旭解。（回對 T39n1789_j02_p0148、X18n0334_j04_p0011、X17n0329_j02_p0270）",
+    "q4_landing": "保留「非無性」雙重否定。",
+    "q5_terms": "專名清單：非無性→已釋；世間相→已釋；出世法→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0058_s015",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "像這樣的惑亂，諸聖者離開顛倒與不顛倒。",
+    "colloquial_translation": "面對這樣的迷亂事相，聖人既離開顛倒的看法，也不執著有個「不顛倒」。",
+    "dharma_analysis": "經明聖者兩邊俱離。函是謂顛倒屬凡夫法、不顛倒屬二乘法，顛倒與不顛倒皆為分別、非法實相，故諸聖悉離。德清謂諸佛聖人不異眾人，但於諸法不起顛倒見。宗泐謂諸聖以離倒不倒見故，即彼惑亂體是常住。",
+    "terms": [
+     {
+      "term": "顛倒不顛倒",
+      "explanation": "兩類相待的見解。"
+     },
+     {
+      "term": "分別",
+      "explanation": "心識的取相計度。"
+     },
+     {
+      "term": "法實相",
+      "explanation": "諸法真實之相。"
+     },
+     {
+      "term": "二乘法",
+      "explanation": "聲聞緣覺之法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0011",
+     "quote": "顛倒與不顛倒，皆為分別，非法實相，故諸聖悉離耳。",
+     "supports": "函是：二者皆分別故俱離"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0012",
+     "quote": "是則諸佛聖人不異眾人，但於諸法不起顛倒見耳，故云諸聖離顛倒不顛倒。",
+     "supports": "德清：聖人不起顛倒見"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0148",
+     "quote": "如是惑亂等，正釋惑亂常義，謂諸聖以離倒不倒見故，即彼惑亂體是常住，以其法法不壞故也。",
+     "supports": "宗泐：離倒不倒見故體常"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、離顛倒；二、離不顛倒。",
+    "q3_attribution": "兩邊俱離；函是、德清、宗泐解。（回對 X18n0334_j04_p0011、X17n0326_j04_p0012、T39n1789_j02_p0148）",
+    "q4_landing": "保留雙邊俱離。",
+    "q5_terms": "專名清單：顛倒不顛倒→已釋；分別→已釋；法實相→已釋；二乘法→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0058_s016",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "所以惑亂是常，因為相與相不壞的緣故。",
+    "colloquial_translation": "因此說這惑亂是常，因為事相本身並沒有被毀壞。",
+    "dharma_analysis": "經結惑亂常義。宗泐謂即彼惑亂體是常住，以其法法不壞故。德清謂此所謂是法住法位、世間相常住，諸法寂滅當體如如，故云相相不壞。智旭謂法離有無是故即常。「是故」承上俱離之義。",
+    "terms": [
+     {
+      "term": "惑亂常",
+      "explanation": "妄法當體即常。"
+     },
+     {
+      "term": "相相不壞",
+      "explanation": "諸相各住其位而不壞。"
+     },
+     {
+      "term": "法住法位",
+      "explanation": "法安住於本位。"
+     },
+     {
+      "term": "當體如如",
+      "explanation": "本身即是如實。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0148",
+     "quote": "如是惑亂等，正釋惑亂常義，謂諸聖以離倒不倒見故，即彼惑亂體是常住，以其法法不壞故也。",
+     "supports": "宗泐：法法不壞故常"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0012",
+     "quote": "此所謂是法住法位，世間相常住，諸法寂滅當體如如，故云相相不壞。",
+     "supports": "德清：法住法位故相不壞"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0272",
+     "quote": "疏曰：法離有、無，是故即常。",
+     "supports": "智旭：離有無故常"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、是故惑亂常；二、相相不壞故。",
+    "q3_attribution": "常義之結；宗泐、德清、智旭解。（回對 T39n1789_j02_p0148、X17n0326_j04_p0012、X17n0329_j02_p0272）",
+    "q4_landing": "「常」就離有無之當體說。",
+    "q5_terms": "專名清單：惑亂常→已釋；相相不壞→已釋；法住法位→已釋；當體如如→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0058_s017",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧！",
+    "dharma_analysis": "承「相相不壞」而欲分辨壞與不壞，佛先呼「大慧」，令聽者審聽。德清謂然非諸法有差別相，但以愚夫妄想分別有別異耳，聞者宜於此留意。",
+    "terms": [
+     {
+      "term": "差別相",
+      "explanation": "種種不同之相。"
+     },
+     {
+      "term": "審聽",
+      "explanation": "仔細聽聞。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0012",
+     "quote": "然非諸法有差別相，但以愚夫妄想分別有別異耳，故云非惑亂種種相。",
+     "supports": "德清：差別由妄想"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、大慧之呼。",
+    "q3_attribution": "呼告；德清解。（回對 X17n0326_j04_p0012）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：差別相→已釋；審聽→已釋；妄想→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0058_s018",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "並不是惑亂的種種相毀壞，是妄想的相毀壞，所以惑亂是常。",
+    "colloquial_translation": "壞掉的不是那千差萬別的事相，而是虛妄分別的相；正因如此，惑亂本身是常的。",
+    "dharma_analysis": "經辨所壞者何。德清謂非惑亂種種相壞，妄想相壞，是欲我說惑亂真常。宗泐謂非諸妄法自有種種差別之相，以愚夫妄想分別見有異相，若離分別妄法即常。智旭謂除卻世人餓鬼二種妄想，則恒河本非有無。",
+    "terms": [
+     {
+      "term": "種種相",
+      "explanation": "諸法種種差別事相。"
+     },
+     {
+      "term": "妄想相",
+      "explanation": "虛妄分別之相。"
+     },
+     {
+      "term": "離分別",
+      "explanation": "不起取相計度。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0012",
+     "quote": "妄想相壞，是欲我說惑亂真常也。",
+     "supports": "德清：妄想相壞故真常"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0148",
+     "quote": "若離分別，妄法即常，故曰惑亂常也。",
+     "supports": "宗泐：離分別即常"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0272",
+     "quote": "而除却世人、餓鬼二種妄想，則恒河本非有、無。",
+     "supports": "智旭：除妄想則非有無"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、非惑亂種種相壞；二、妄想相壞；三、是故惑亂常。",
+    "q3_attribution": "辨壞者；德清、宗泐、智旭解。（回對 X17n0326_j04_p0012、T39n1789_j02_p0148、X17n0329_j02_p0272）",
+    "q4_landing": "保留「非」否定。",
+    "q5_terms": "專名清單：種種相→已釋；妄想相→已釋；離分別→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0058_s019",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧！",
+    "dharma_analysis": "常義說畢，佛再呼「大慧」，將轉明惑亂何以得名真實，故先收聽者之心。智旭謂依惑亂說竟之意由此漸顯，聞者宜繼續諦觀。呼名不別立義。",
+    "terms": [
+     {
+      "term": "依惑亂說",
+      "explanation": "就妄法而立說。"
+     },
+     {
+      "term": "真實",
+      "explanation": "不虛之實義。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0272",
+     "quote": "初、正明依惑亂說竟。",
+     "supports": "智旭：依惑亂說之科"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、大慧之呼。",
+    "q3_attribution": "呼告；智旭解。（回對 X17n0329_j02_p0272）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：依惑亂說→已釋；真實→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0058_s020",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "什麼是惑亂的真實？",
+    "colloquial_translation": "惑亂的真實指什麼？",
+    "dharma_analysis": "佛就惑亂真實設問。德清前釋惑亂真常之義，謂相相不壞故。前既說惑亂是常，此問更進一層，問其真實義何在。問端由此而起。答語見下句。",
+    "terms": [
+     {
+      "term": "惑亂真實",
+      "explanation": "妄法當體的實義。"
+     },
+     {
+      "term": "惑亂真常",
+      "explanation": "妄法當體即是常住。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0012",
+     "quote": "是故我說惑亂真常者，謂相相不壞故。",
+     "supports": "德清：惑亂真常"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、云何惑亂真實之問。",
+    "q3_attribution": "設問；德清解。（回對 X17n0326_j04_p0012）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：惑亂真實→已釋；惑亂真常→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0058_s021",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "如果又因緣之故，諸聖者對這惑亂不起顛倒的覺知，也不是不顛倒的覺知。",
+    "colloquial_translation": "聖者依著這樣的因緣面對迷亂的事相時，既不生起顛倒的認知，也不落在「非不顛倒」的認知上。",
+    "dharma_analysis": "經答真實在聖者之不起覺。宗泐引《入楞伽》謂諸聖者於妄法中不起顛倒、非顛倒覺。德清謂此教如實觀，一切諸法本自如如，但不起顛倒不顛倒見，以一念不生即名聖者。智旭謂覺知唯是自心現量，則不起有無二顛倒覺。函是云二乘自以為不顛倒，亦為覺想所轉。",
+    "terms": [
+     {
+      "term": "顛倒覺",
+      "explanation": "反於實相的覺知。"
+     },
+     {
+      "term": "如實觀",
+      "explanation": "照實而觀。"
+     },
+     {
+      "term": "一念不生",
+      "explanation": "心念不起。"
+     },
+     {
+      "term": "覺想",
+      "explanation": "分別的覺知念想。"
+     },
+     {
+      "term": "自心現",
+      "explanation": "一切唯自心所顯現。"
+     },
+     {
+      "term": "如如",
+      "explanation": "不變異的實性。"
+     },
+     {
+      "term": "二乘",
+      "explanation": "聲聞與緣覺。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0150",
+     "quote": "謂諸聖者於妄法中不起顛倒、非顛倒覺。",
+     "supports": "宗泐引入楞伽：不起倒非倒覺"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0014",
+     "quote": "一切諸法本自如如，但於諸法不起顛倒不顛倒見，以一念不生即名聖者。",
+     "supports": "德清：一念不生名聖"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0272",
+     "quote": "既於恒河不起有、無二顛倒覺，覺知唯是自心現量，心外無河，非不并覺世人、餓鬼之顛倒覺，而自實無顛倒覺也。",
+     "supports": "智旭：唯是自心現量"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0013",
+     "quote": "不知顛倒與不顛倒，皆為覺想所轉，而於惑亂真實自相，不得相應。",
+     "supports": "函是：倒不倒皆覺想所轉"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、因緣；二、不起顛倒覺；三、非不顛倒覺。",
+    "q3_attribution": "真實之答；宗泐、德清、智旭、函是解。（回對 T39n1789_j02_p0150、X17n0326_j04_p0014、X17n0329_j02_p0272、X18n0334_j04_p0013）",
+    "q4_landing": "依經文「非不顛倒覺」保留雙重否定。",
+    "q5_terms": "專名清單：顛倒覺→已釋；如實觀→已釋；一念不生→已釋；覺想→已釋；自心現→已釋；如如→已釋；二乘→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0058_s022",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧！",
+    "dharma_analysis": "聖者不起覺之義說畢，一呼「大慧」，令聽者辨取聖智與少分想的界限。函是謂有少分想即不能入聖智事。所呼仍是設問的當機。聞者宜審其分。",
+    "terms": [
+     {
+      "term": "聖智事",
+      "explanation": "聖者智慧的境地。"
+     },
+     {
+      "term": "少分想",
+      "explanation": "些微的分別念想。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0013",
+     "quote": "故知有少分想，即不能入聖智事耳。",
+     "supports": "函是：少分想不入聖智"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、大慧之呼。",
+    "q3_attribution": "呼告；函是解。（回對 X18n0334_j04_p0013）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：聖智事→已釋；少分想→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0058_s023",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "除了諸聖者以外，對這惑亂稍有一點念想的，就不是聖智的事想。",
+    "colloquial_translation": "除聖者之外，凡對這迷亂事相還存著一絲分別念頭的，那就不是聖智境界中的事。",
+    "dharma_analysis": "經以少分想判非聖智。德清謂若於諸法有少分想起心動念即乖法體，便非聖智境界。智旭謂設於恒河有少分四句妄想未盡即非聖智事相。宗泐謂若於妄法有少分想則非聖智。【版本考異文】經文作「非聖智事想」，諸註所錄經文作「非聖智事相」。",
+    "terms": [
+     {
+      "term": "聖智",
+      "explanation": "聖者內證之智。"
+     },
+     {
+      "term": "法體",
+      "explanation": "諸法的實體。"
+     },
+     {
+      "term": "四句妄想",
+      "explanation": "有無亦有亦無非有非無之分別。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0014",
+     "quote": "若於諸法有少分想起心動念，即乖法體，便非聖智境界。",
+     "supports": "德清：少分動念即非聖智"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0272",
+     "quote": "設於恒河有少分四句妄想未盡，即非聖智事相，但是愚夫戲論妄說耳。",
+     "supports": "智旭：四句未盡非聖智"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0150",
+     "quote": "若於妄法有少分想，則非聖智。",
+     "supports": "宗泐引入楞伽：有少分想非聖智"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、除諸聖；二、少分想；三、非聖智事想。",
+    "q3_attribution": "少分想判；德清、智旭、函是解。（回對 X17n0326_j04_p0014、X17n0329_j02_p0272、T39n1789_j02_p0150）",
+    "q4_landing": "依經文作「事想」。",
+    "q5_terms": "專名清單：聖智→已釋；法體→已釋；四句妄想→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0059_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "「大慧啊！",
+    "colloquial_translation": "「大慧！",
+    "dharma_analysis": "這一呼落在承上啟下之際，於聖智之判後再致叮嚀，使聽者記取言說之分。宗泐指有少想者當知是愚夫戲論，聞者由此分別聖凡之言。呼名之下義不別生。",
+    "terms": [
+     {
+      "term": "叮嚀",
+      "explanation": "再三囑告。"
+     },
+     {
+      "term": "聖凡之言",
+      "explanation": "聖者與凡愚的言說。"
+     },
+     {
+      "term": "戲論",
+      "explanation": "無益分別的言論。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0150",
+     "quote": "有少想者，當知則是愚夫戲論，非聖言說。",
+     "supports": "宗泐：聖凡言說之分"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、大慧之呼。",
+    "q3_attribution": "呼告；宗泐解。（回對 T39n1789_j02_p0150）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：叮嚀→已釋；聖凡之言→已釋；戲論→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0059_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "凡是說有的，都是愚夫虛妄的言說，不是聖者的言說。",
+    "colloquial_translation": "凡是主張「實有」的，都屬於凡愚的虛妄說法，而不是聖者的話。",
+    "dharma_analysis": "經判言有之屬。德清引唐譯云有少想者即是愚夫戲論非聖言也。智旭謂若有少分四句妄想未盡，但是愚夫戲論妄說。宗泐所述亦同此義。「凡有者」指執法實有的一類言說。句首「凡」字總攝一切此類之說。",
+    "terms": [
+     {
+      "term": "凡有者",
+      "explanation": "一切主張實有之說。"
+     },
+     {
+      "term": "戲論",
+      "explanation": "無益分別的言論。"
+     },
+     {
+      "term": "聖言",
+      "explanation": "聖者的言教。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0014",
+     "quote": "故唐譯云：有少想者，當知即是愚夫戲論，非聖言也。",
+     "supports": "德清引唐譯：愚夫戲論"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0272",
+     "quote": "設於恒河有少分四句妄想未盡，即非聖智事相，但是愚夫戲論妄說耳。",
+     "supports": "智旭：少分妄想即戲論"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0150",
+     "quote": "有少想者，當知則是愚夫戲論，非聖言說。",
+     "supports": "宗泐：非聖言說"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、凡有者；二、愚夫妄說；三、非聖言說。",
+    "q3_attribution": "言有之判；德清、智旭、宗泐解。（回對 X17n0326_j04_p0014、X17n0329_j02_p0272、T39n1789_j02_p0150）",
+    "q4_landing": "保留「非聖言說」否定。",
+    "q5_terms": "專名清單：凡有者→已釋；戲論→已釋；聖言→已釋；妄想→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0059_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "那惑亂，隨著顛倒與不顛倒的妄想，生起兩種種性，就是：聖種性和愚夫種性。",
+    "colloquial_translation": "就在同一個迷亂事相上，因為顛倒或不顛倒的分別，生出兩類根性：一是聖者的種性，一是凡夫的種性。",
+    "dharma_analysis": "經明一惑亂而分二種性。德清謂法本是一由機見各異，凡情起外道種性、聖解起三乘種性。智旭謂眾生在惑亂中，捨此惑亂更無所觀之境，但能觀之智有倒不倒。函是謂惑亂之法本自平等，但能離諸分別即名真如。宗泐謂非倒是聖、倒即愚夫。",
+    "terms": [
+     {
+      "term": "種性",
+      "explanation": "修行根器的類別。"
+     },
+     {
+      "term": "聖種性",
+      "explanation": "聖者的根性。"
+     },
+     {
+      "term": "愚夫種性",
+      "explanation": "凡夫的根性。"
+     },
+     {
+      "term": "機見",
+      "explanation": "根機所見。"
+     },
+     {
+      "term": "觀智",
+      "explanation": "能觀的智慧。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法的修學者。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0017",
+     "quote": "顛倒見，凡情也；",
+     "supports": "德清：顛倒屬凡情"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0017",
+     "quote": "不顛倒見，聖解也。",
+     "supports": "德清：不顛倒屬聖解"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0276",
+     "quote": "眾生無始以來在惑亂中，捨此惑亂妄法，更無所觀之境，但能觀之智有倒有不倒耳。",
+     "supports": "智旭：所觀唯一而觀智有倒不倒"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0017",
+     "quote": "此即惑亂顯示起二種性，以明惑亂之法本自平等，但能離諸分別即名真如也。",
+     "supports": "函是：惑亂平等離分別即真如"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0152",
+     "quote": "非倒是聖、倒即愚夫。",
+     "supports": "宗泐：非倒聖、倒愚夫"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、倒不倒妄想；二、聖種性；三、愚夫種性。",
+    "q3_attribution": "二種性；德清、智旭、函是、宗泐解。（回對 X17n0326_j04_p0017、X17n0329_j02_p0276、X18n0334_j04_p0017、T39n1789_j02_p0152）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：種性→已釋；聖種性→已釋；愚夫種性→已釋；機見→已釋；觀智→已釋；外道→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0059_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "聖種性，又有三種分別。",
+    "colloquial_translation": "聖者的種性又分成三類。",
+    "dharma_analysis": "經於聖種性中再分三類。宗泐謂先出聖種性，復有三種。德清謂由聖解故起三乘種性。下文依次舉其名，此先標其數。「三種」指根性有三類差等，仍同屬聖者一邊。此句只標數目。",
+    "terms": [
+     {
+      "term": "三種分別",
+      "explanation": "聖種性之三類區分。"
+     },
+     {
+      "term": "聖解",
+      "explanation": "聖者的見解。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0152",
+     "quote": "先出聖種性，復有三種，謂聲聞、緣覺、佛乘。",
+     "supports": "宗泐：聖種性有三"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0017",
+     "quote": "由聖解故，起三乘種性。",
+     "supports": "德清：聖解起三乘"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、聖種性；二、三種分別。",
+    "q3_attribution": "標數；宗泐、德清解。（回對 T39n1789_j02_p0152、X17n0326_j04_p0017）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：三種分別→已釋；聖解→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0059_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "就是：聲聞乘、緣覺乘、佛乘。",
+    "colloquial_translation": "這三類是：聲聞乘、緣覺乘和佛乘。",
+    "dharma_analysis": "經列聖種性三名。德清謂妄見三界五蘊諸法實有自共相而起厭離想者即名聲聞種性，了達緣生不樂計著離憒鬧者即名緣覺種性，達一切唯自心、觀心外無法者名佛乘種性。函是亦依此三分別說之。",
+    "terms": [
+     {
+      "term": "聲聞乘",
+      "explanation": "聞聲教而證之乘。"
+     },
+     {
+      "term": "緣覺乘",
+      "explanation": "觀緣起而證之乘。"
+     },
+     {
+      "term": "佛乘",
+      "explanation": "成佛之唯一大乘。"
+     },
+     {
+      "term": "緣生",
+      "explanation": "依緣而生。"
+     },
+     {
+      "term": "憒鬧",
+      "explanation": "喧亂雜擾。"
+     },
+     {
+      "term": "五蘊",
+      "explanation": "色受想行識。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0019",
+     "quote": "謂妄見三界五蘊諸法實有自相共相，而生計著起厭離想，即名聲聞種性。",
+     "supports": "德清：聲聞種性相"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0019",
+     "quote": "即彼五蘊了達緣生，不樂計著離於憒閙，即名緣覺種性。",
+     "supports": "德清：緣覺種性相"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0021",
+     "quote": "所謂了達一切唯是自心，分別所見無有外法，謂但能觀心外無法，是名智者即是佛乘種性也。",
+     "supports": "德清：佛乘種性相"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0017",
+     "quote": "即彼惑亂起佛乘種性者，謂即惑亂即非惑亂，當處想盡即如如佛。",
+     "supports": "函是：惑亂即非惑亂即如如佛"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、聲聞乘；二、緣覺乘；三、佛乘。",
+    "q3_attribution": "三名；德清、函是解。（回對 X17n0326_j04_p0019、X17n0326_j04_p0021、X18n0334_j04_p0017）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：聲聞乘→已釋；緣覺乘→已釋；佛乘→已釋；緣生→已釋；憒鬧→已釋；五蘊→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  }
+ ]
+}

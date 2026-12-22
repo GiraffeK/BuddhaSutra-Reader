@@ -1,0 +1,975 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0670",
+ "batch_no": 83,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T16n0670_002_p0042_s009",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "如果涅槃是有死的，就應當再受生而相續不斷。",
+    "colloquial_translation": "假使涅槃也會死，那它死後就該又去受生，一期接一期沒有完。",
+    "dharma_analysis": "此以反推顯涅槃不死。函是謂若涅槃死者復應受生相續。宗泐謂凡夫固有壞死，小乘入真空涅槃雖離分段之生，復受變易之生，是有相續之相。智旭云受生相續、墮有為相則為有，今離壞離死，故非有無。可知假設之語正為遮死而立。",
+    "terms": [
+     {
+      "term": "受生相續",
+      "explanation": "死後再生、前後接續。"
+     },
+     {
+      "term": "分段之生",
+      "explanation": "分段壽命之生。"
+     },
+     {
+      "term": "變易之生",
+      "explanation": "聖者微細遷變之生。"
+     },
+     {
+      "term": "有為相",
+      "explanation": "生滅造作之相。"
+     },
+     {
+      "term": "涅槃",
+      "explanation": "寂滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0115",
+     "quote": "涅槃不壞不死，若涅槃死者復應受生相續，若壞者應墮有為相，是故涅槃離壞離死，是故修行者之所歸依。",
+     "supports": "函是：死則應復受生"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0112",
+     "quote": "雖離分段之生，復受變易之生，是有相續之相。",
+     "supports": "宗泐：小乘猶有相續之相"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0219",
+     "quote": "言非有非無者，死壞則無；",
+     "supports": "智旭：離壞死故非有無"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、若涅槃死者；二、復應受生相續。",
+    "q3_attribution": "反推不死；函是、宗泐、智旭解。（回對 X18n0334_j03_p0115、T39n1789_j02_p0112、X17n0329_j02_p0219）",
+    "q4_landing": "保留假設語氣。",
+    "q5_terms": "專名清單：受生相續→已釋；分段之生→已釋；變易之生→已釋；有為相→已釋；涅槃→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0042_s010",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "如果是會壞的，就應當落入有為之相。",
+    "colloquial_translation": "假使涅槃可以壞滅，那它就該落在造作遷流的有為法裡了。",
+    "dharma_analysis": "由壞義反推涅槃非有為。函是謂若壞者應墮有為相。宗泐謂小乘雖離於有，復著於空，是猶有為；如來涅槃離此諸相。《涅槃經》經函是引云涅槃非有為、是無為、常不變，正與此反推相應。",
+    "terms": [
+     {
+      "term": "有為相",
+      "explanation": "生滅造作之相。"
+     },
+     {
+      "term": "無為",
+      "explanation": "不由造作、無生滅。"
+     },
+     {
+      "term": "著空",
+      "explanation": "執著於空。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     },
+     {
+      "term": "涅槃",
+      "explanation": "寂滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0115",
+     "quote": "涅槃不壞不死，若涅槃死者復應受生相續，若壞者應墮有為相，是故涅槃離壞離死，是故修行者之所歸依。",
+     "supports": "函是：壞則應墮有為相"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0112",
+     "quote": "雖離於有，復著於空，是猶有為。",
+     "supports": "宗泐：小乘猶墮有為"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0114",
+     "quote": "何以故？",
+     "supports": "函是引涅槃經：涅槃體是果"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、若壞者；二、應墮有為相。",
+    "q3_attribution": "反推不壞；函是、宗泐解。（回對 X18n0334_j03_p0115、T39n1789_j02_p0112、X18n0334_j03_p0114）",
+    "q4_landing": "保留假設語氣。",
+    "q5_terms": "專名清單：有為相→已釋；無為→已釋；著空→已釋；如來→已釋；涅槃→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0042_s011",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "所以涅槃離開壞滅、離開死亡。",
+    "colloquial_translation": "因此涅槃超出了壞滅，也超出了死亡。",
+    "dharma_analysis": "此承兩項反推作結。德清謂以不壞故不滅，不死故不生；不滅故為眾聖之靈府，不生故為群生之安宅。宗泐謂涅槃是不生不滅之理，不壞不死乃對有壞有死而言。兩解皆歸於涅槃無生滅可得。",
+    "terms": [
+     {
+      "term": "離壞離死",
+      "explanation": "超出敗壞與死亡。"
+     },
+     {
+      "term": "靈府",
+      "explanation": "所歸依的根本處。"
+     },
+     {
+      "term": "安宅",
+      "explanation": "安穩依止之處。"
+     },
+     {
+      "term": "不生不滅",
+      "explanation": "本無生起亦無滅盡。"
+     },
+     {
+      "term": "無生",
+      "explanation": "本來不生。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "生起與壞滅。"
+     },
+     {
+      "term": "涅槃",
+      "explanation": "寂滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0163",
+     "quote": "以不壞故不滅，不死故不生。",
+     "supports": "德清：不壞不滅、不死不生"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0163",
+     "quote": "不滅故為眾聖之靈府，不生故為羣生之安宅。",
+     "supports": "德清：眾聖靈府群生安宅"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0112",
+     "quote": "良以涅槃是不生不滅之理，若凡夫是有壞死，小乘入於真空涅槃，灰身無身、滅智無智，亦可謂不壞不死。",
+     "supports": "宗泐：不生不滅之理"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、離壞；二、離死。",
+    "q3_attribution": "結遮；德清、宗泐解。（回對 X17n0326_j03_p0163、T39n1789_j02_p0112）",
+    "q4_landing": "保留「離」之否定。",
+    "q5_terms": "專名清單：離壞離死→已釋；靈府→已釋；安宅→已釋；不生不滅→已釋；無生→已釋；生滅→已釋；涅槃→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0042_s012",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "所以是修行者所歸依之處。",
+    "colloquial_translation": "因此修行的人都以它為依歸。",
+    "dharma_analysis": "由不壞不死轉明涅槃是修行者歸依處。德清謂一切聖去來現在得自覺修行者之所歸依。宗泐謂今如來涅槃離有壞、空灰諸相，是大乘行者之所歸趣。歸依之義在其超出生死壞滅，非有一外在處所可投。",
+    "terms": [
+     {
+      "term": "歸依",
+      "explanation": "歸投依止。"
+     },
+     {
+      "term": "修行者",
+      "explanation": "依法修行之人。"
+     },
+     {
+      "term": "大乘行者",
+      "explanation": "修大乘行的人。"
+     },
+     {
+      "term": "灰身",
+      "explanation": "灰盡其身的小乘滅度。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     },
+     {
+      "term": "涅槃",
+      "explanation": "寂滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0163",
+     "quote": "故云一切聖去來現在得自覺修行者之所歸依也。",
+     "supports": "德清：聖者修行所歸依"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0112",
+     "quote": "今如來涅槃離此諸相，是為大乘行者之所歸趣。",
+     "supports": "宗泐：大乘行者歸趣"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、是故；二、修行者之所歸依。",
+    "q3_attribution": "歸依義；德清、宗泐解。（回對 X17n0326_j03_p0163、T39n1789_j02_p0112）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：歸依→已釋；修行者→已釋；大乘行者→已釋；灰身→已釋；如來→已釋；涅槃→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0043_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "「再者，大慧！",
+    "colloquial_translation": "「還有，大慧！",
+    "dharma_analysis": "佛再呼大慧，於不壞不死之外更申涅槃之義。宗泐於此後經文判為總結上義，聽者可知所說仍歸涅槃正義。「復次」之語表明前後相承，非另起別題；所呼仍是發問涅槃的當機。此處只作承接，義之所在仍是涅槃。",
+    "terms": [
+     {
+      "term": "當機",
+      "explanation": "應機受法者。"
+     },
+     {
+      "term": "涅槃正義",
+      "explanation": "涅槃的正確意趣。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0114",
+     "quote": "此一節是總結上義。",
+     "supports": "宗泐：總結上義"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、復次；二、大慧。",
+    "q3_attribution": "呼告起段；宗泐解。（回對 T39n1789_j02_p0114）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：當機→已釋；涅槃正義→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0043_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "涅槃不是捨棄的、不是得到的，不是斷滅、不是常住，不是一種意義、也不是種種意義。",
+    "colloquial_translation": "涅槃既沒有什麼可丟掉，也沒有什麼可拿到；不落斷滅，不落常住；既不是單一的一個意思，也不是許多不同的意思。",
+    "dharma_analysis": "此以三對遮詮示涅槃。智旭謂非捨者諸法性空無可捨故；非得者真如無物無可取故；非一義者不與多對；非種種義者不墮諸數；又即一切法故非一，離一切相故非種種。函是引《涅槃經》以解脫無異處釋非捨，以不可取持釋非得，以斷有為、生無漏釋非斷非常。宗泐謂非一是非空、非種種是非假，正顯中道大涅槃。",
+    "terms": [
+     {
+      "term": "遮詮",
+      "explanation": "以否定顯義。"
+     },
+     {
+      "term": "非捨非得",
+      "explanation": "無可捨亦無可取。"
+     },
+     {
+      "term": "非斷非常",
+      "explanation": "不落斷常二邊。"
+     },
+     {
+      "term": "非一義非種種義",
+      "explanation": "不落一與多。"
+     },
+     {
+      "term": "無漏",
+      "explanation": "離煩惱的清淨。"
+     },
+     {
+      "term": "中道",
+      "explanation": "離二邊之道。"
+     },
+     {
+      "term": "解脫",
+      "explanation": "離繫縛。"
+     },
+     {
+      "term": "涅槃",
+      "explanation": "寂滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0219",
+     "quote": "非捨者，諸法性空，無可捨故。",
+     "supports": "智旭：性空無可捨"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0219",
+     "quote": "非得者，真如無物，無可取故。",
+     "supports": "智旭：真如無可取"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0219",
+     "quote": "非一義者，不與多對故。",
+     "supports": "智旭：非一不與多對"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0219",
+     "quote": "非種種義者，不墮諸數故。",
+     "supports": "智旭：不墮諸數"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0118",
+     "quote": "夫斷有為則非常，生無漏則非斷。",
+     "supports": "函是引涅槃經：非斷非常"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0114",
+     "quote": "言非一者是非空，非種種者是非假，非空非假正顯中道大涅槃也。",
+     "supports": "宗泐：非空非假顯中道"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、非捨；二、非得；三、非斷；四、非常；五、非一義；六、非種種義。",
+    "q3_attribution": "三對遮詮；智旭、函是、宗泐解。（回對 X17n0329_j02_p0219、X18n0334_j03_p0118、T39n1789_j02_p0114）",
+    "q4_landing": "六「非」逐一保留。",
+    "q5_terms": "專名清單：遮詮→已釋；非捨非得→已釋；非斷非常→已釋；非一義非種種義→已釋；無漏→已釋；中道→已釋；解脫→已釋；涅槃→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0043_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "這叫作涅槃。",
+    "colloquial_translation": "這就稱為涅槃。",
+    "dharma_analysis": "佛以一語結前六非。德清謂此結示涅槃正義：三乘妄見取捨，外道妄執斷常一異，皆屬妄見分別；離此諸過、一切皆非，方是如來自性清淨大涅槃相。",
+    "terms": [
+     {
+      "term": "取捨",
+      "explanation": "取著與捨棄。"
+     },
+     {
+      "term": "自性清淨",
+      "explanation": "本性離染。"
+     },
+     {
+      "term": "斷常一異",
+      "explanation": "外道四類邊執。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法的修學者。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     },
+     {
+      "term": "涅槃",
+      "explanation": "寂滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0165",
+     "quote": "記曰：此結示涅槃正義也。",
+     "supports": "德清：結示涅槃正義"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0165",
+     "quote": "良以三乘妄見取捨，外道妄執斷常一異，總屬妄見分別如來自性清淨大涅槃相。",
+     "supports": "德清：離取捨斷常"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、是名涅槃之結。",
+    "q3_attribution": "結名；德清解。（回對 X17n0326_j03_p0165）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：取捨→已釋；自性清淨→已釋；斷常一異→已釋；外道→已釋；如來→已釋；涅槃→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0044_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "「再者，大慧！",
+    "colloquial_translation": "「另外，大慧！",
+    "dharma_analysis": "佛轉呼大慧，下就二乘所得涅槃分辨，先收攝聽者。德清判此處言二乘涅槃假果；所呼仍是請問涅槃的大慧，意在使其簡別大小所證不同。呼名一聲，示此下所辨與前說大涅槃有高下之別，不可混同。",
+    "terms": [
+     {
+      "term": "二乘",
+      "explanation": "聲聞與緣覺。"
+     },
+     {
+      "term": "假果",
+      "explanation": "非究竟的權果。"
+     },
+     {
+      "term": "涅槃",
+      "explanation": "寂滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0167",
+     "quote": "記曰：此言二乘涅槃假果也。",
+     "supports": "德清：二乘涅槃假果"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、復次；二、大慧。",
+    "q3_attribution": "呼告起段；德清解。（回對 X17n0326_j03_p0167）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：二乘→已釋；假果→已釋；涅槃→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0044_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "聲聞、緣覺的涅槃，是覺了自相、共相，不親近六塵境界，沒有顛倒見解，妄想不生起。",
+    "colloquial_translation": "聲聞和緣覺所謂的涅槃，是他們看清了事物的個別相和共通相，不去貼近外境，沒有顛倒看法，虛妄分別也不起。",
+    "dharma_analysis": "經敘二乘所得。宗泐謂二乘於陰界入自共相中修苦空無常無我觀，厭離生死心切，故不樂習近六塵；不顛倒見是斷見惑，妄想不生是斷思惑。智旭謂不習近六塵境界則斷思惑，不顛倒見則斷見惑。函是云聲聞緣覺於四顛倒起不顛倒見，作涅槃想。",
+    "terms": [
+     {
+      "term": "聲聞",
+      "explanation": "聞佛聲教而悟者。"
+     },
+     {
+      "term": "緣覺",
+      "explanation": "觀緣起而悟者。"
+     },
+     {
+      "term": "自相共相",
+      "explanation": "個別相與共通相。"
+     },
+     {
+      "term": "陰界入",
+      "explanation": "五陰十八界十二入。"
+     },
+     {
+      "term": "見惑",
+      "explanation": "見解上的迷惑。"
+     },
+     {
+      "term": "思惑",
+      "explanation": "思慮愛染的迷惑。"
+     },
+     {
+      "term": "四顛倒",
+      "explanation": "常樂我淨的倒見。"
+     },
+     {
+      "term": "六塵",
+      "explanation": "色聲香味觸法。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "無我",
+      "explanation": "沒有實我。"
+     },
+     {
+      "term": "涅槃",
+      "explanation": "寂滅。"
+     },
+     {
+      "term": "二乘",
+      "explanation": "聲聞與緣覺。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0116",
+     "quote": "二乘於陰界入自共相中，用苦、空、無常、無我之觀，厭離生死心切，故於六塵境界不樂習親近。",
+     "supports": "宗泐：陰界入中修苦空觀"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0116",
+     "quote": "言不顛倒見者，斷見惑也。",
+     "supports": "宗泐：斷見惑"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0116",
+     "quote": "妄想不生者，斷思惑也。",
+     "supports": "宗泐：斷思惑"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0223",
+     "quote": "疏曰：覺陰界入自相差別，無我我所共相，苦空無常不淨，不習近六塵境界，則斷思惑。",
+     "supports": "智旭：不習近六塵斷思惑"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0120",
+     "quote": "聲聞、緣覺於四顛倒起不顛倒見，作涅槃想也。",
+     "supports": "函是：四倒上起不顛倒見"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、覺自相共相；二、不習近境界；三、不顛倒見；四、妄想不生。",
+    "q3_attribution": "二乘所得；宗泐、智旭、函是解。（回對 T39n1789_j02_p0116、X17n0329_j02_p0223、X18n0334_j03_p0120）",
+    "q4_landing": "保留「不習近」「不生」否定。",
+    "q5_terms": "專名清單：聲聞→已釋；緣覺→已釋；自相共相→已釋；陰界入→已釋；見惑→已釋；思惑→已釋；四顛倒→已釋；六塵→已釋；妄想→已釋；無我→已釋；涅槃→已釋；二乘→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0044_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "他們對那境地，起了『這是涅槃』的覺知。",
+    "colloquial_translation": "他們就在那樣的境地上，以為自己已經涅槃了。",
+    "dharma_analysis": "「彼等」指二乘，「作涅槃覺」是自以為證得。宗泐謂二乘滅苦集而證真空，故曰於彼作涅槃覺。智旭謂三界妄想不生、出分段苦輪，便作安隱度脫之想，休息化城，故不達如來大涅槃。德清引魏譯謂非究竟處生涅槃想。",
+    "terms": [
+     {
+      "term": "真空",
+      "explanation": "偏空之理。"
+     },
+     {
+      "term": "化城",
+      "explanation": "權設暫息之處。"
+     },
+     {
+      "term": "分段苦輪",
+      "explanation": "分段生死的輪轉。"
+     },
+     {
+      "term": "魏譯",
+      "explanation": "本經魏代譯本。"
+     },
+     {
+      "term": "非究竟處",
+      "explanation": "未到究竟的位地。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     },
+     {
+      "term": "涅槃",
+      "explanation": "寂滅。"
+     },
+     {
+      "term": "二乘",
+      "explanation": "聲聞與緣覺。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0116",
+     "quote": "既滅苦、集而證真空，故曰「於彼作涅槃覺」。",
+     "supports": "宗泐：滅苦集證真空"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0223",
+     "quote": "三界妄想不生，出分段苦輪，便作安隱度脫之想，休息化城，所以不達如來所證大涅槃也。",
+     "supports": "智旭：休息化城未達大涅槃"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0167",
+     "quote": "故魏譯云：聲聞辟支佛非究竟處生涅槃想。",
+     "supports": "德清引魏譯：非究竟處"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、彼等於彼；二、作涅槃覺。",
+    "q3_attribution": "自謂涅槃；宗泐、智旭、德清解。（回對 T39n1789_j02_p0116、X17n0329_j02_p0223、X17n0326_j03_p0167）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：真空→已釋；化城→已釋；分段苦輪→已釋；魏譯→已釋；非究竟處→已釋；妄想→已釋；如來→已釋；涅槃→已釋；二乘→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0045_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "「再者，大慧！",
+    "colloquial_translation": "「接下來，大慧！",
+    "dharma_analysis": "再呼大慧，另起一段開示。「復次」承前二乘涅槃之辨，聽者應知上段所判並未了結諸問；德清稱二乘涅槃為假果，所呼之意即在使當機繼續簡別大小所證。聽者就此攝心，勿以二乘之證為極。",
+    "terms": [
+     {
+      "term": "當機",
+      "explanation": "應機受法者。"
+     },
+     {
+      "term": "假果",
+      "explanation": "非究竟的權果。"
+     },
+     {
+      "term": "涅槃",
+      "explanation": "寂滅。"
+     },
+     {
+      "term": "二乘",
+      "explanation": "聲聞與緣覺。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0167",
+     "quote": "記曰：此言二乘涅槃假果也。",
+     "supports": "德清：二乘涅槃假果"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、復次；二、大慧。",
+    "q3_attribution": "呼告起段；德清解。（回對 X17n0326_j03_p0167）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：當機→已釋；假果→已釋；涅槃→已釋；二乘→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0045_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "有兩種自性相。",
+    "colloquial_translation": "自性相分為兩種。",
+    "dharma_analysis": "佛先舉數目。德清謂特示二種自性相，欲令人知所轉者何；蓋如來轉一切自性習氣為涅槃，外道二乘則執有自性為涅槃。舉數之先，意在令聽者分別認取。",
+    "terms": [
+     {
+      "term": "自性相",
+      "explanation": "事物似有自體之相。"
+     },
+     {
+      "term": "轉",
+      "explanation": "轉染成淨。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法的修學者。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     },
+     {
+      "term": "涅槃",
+      "explanation": "寂滅。"
+     },
+     {
+      "term": "習氣",
+      "explanation": "無始熏習的餘勢。"
+     },
+     {
+      "term": "二乘",
+      "explanation": "聲聞與緣覺。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0171",
+     "quote": "然如來、涅槃所以不同外道、二乘者，以如來轉一切自性習氣為涅槃，外道、二乘執有自性為涅槃，所以不同。",
+     "supports": "德清：如來轉習氣為涅槃"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、二種；二、自性相。",
+    "q3_attribution": "舉數；德清解。（回對 X17n0326_j03_p0171）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：自性相→已釋；轉→已釋；外道→已釋；如來→已釋；涅槃→已釋；習氣→已釋；二乘→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0045_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "哪兩種呢？",
+    "colloquial_translation": "是哪兩種？",
+    "dharma_analysis": "佛承舉數自問，以引聽者注意所標二相各有其名。宗泐謂二種性相起各有由，如經所說；所問之二即下文依次作答的內容。設問一句，使聽者知有兩項當分。",
+    "terms": [
+     {
+      "term": "性相",
+      "explanation": "自性之相。"
+     },
+     {
+      "term": "起由",
+      "explanation": "生起的緣由。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0118",
+     "quote": "二種性相起各有由，如經所說。",
+     "supports": "宗泐：二相起各有由"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、云何為二之問。",
+    "q3_attribution": "設問；宗泐解。（回對 T39n1789_j02_p0118）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：性相→已釋；起由→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0045_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "就是：執著言說自性相；",
+    "colloquial_translation": "就是：執著言語說法有實在自體的相；",
+    "dharma_analysis": "二種之中先舉言說自性相計著。德清謂諸法寂滅本不可言宣，三界唯以名言為體，凡夫外道不知名言性空，妄計言說音聲有實自體。函是舉例云依白色說白、依黑色說黑，他土亦有不說黑白者，知是無始傳習。智旭謂此即名、相二種計著中之名，皆遍計所執性。",
+    "terms": [
+     {
+      "term": "言說自性",
+      "explanation": "執言說有實自體。"
+     },
+     {
+      "term": "計著",
+      "explanation": "分別執著。"
+     },
+     {
+      "term": "名言",
+      "explanation": "名稱言說。"
+     },
+     {
+      "term": "遍計所執性",
+      "explanation": "周遍計度所執之性。"
+     },
+     {
+      "term": "性空",
+      "explanation": "自性本空。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法的修學者。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0171",
+     "quote": "言說自性者，法華云：諸法寂滅相，不可以言宣。",
+     "supports": "德清：引法華釋言說性"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0171",
+     "quote": "故以凡夫、外道不知名言性空，妄計言說音聲有實自體，依之分別，造種種業，從來舊矣。",
+     "supports": "德清：妄計言說有實體"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0122",
+     "quote": "言說習氣計著者，如依白色而說為白，依黑色而說為黑，亦有他土不說黑白者，故知皆無始傳習，以為決定白決定黑也。",
+     "supports": "函是：無始傳習"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0226",
+     "quote": "疏曰：此即名、相二種計著，皆徧計所執性，妄計實我、實法，不惟違背大涅槃，亦不能證二乘涅槃也。",
+     "supports": "智旭：名相二計屬遍計所執"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、言說自性相；二、計著。",
+    "q3_attribution": "第一相；德清、函是、智旭解。（回對 X17n0326_j03_p0171、X18n0334_j03_p0122、X17n0329_j02_p0226）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：言說自性→已釋；計著→已釋；名言→已釋；遍計所執性→已釋；性空→已釋；外道→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0045_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "執著事物自性相。",
+    "colloquial_translation": "還有執著事物有實在自體的相。",
+    "dharma_analysis": "第二項為事自性相計著。德清引經云三界上下法唯是一心作，諸法唯心所現如鏡中像，二乘不了，心外取法，妄計諸法實有自體。函是謂如色心等生滅現前，或執有因、或執無因，皆由不知自心所現。宗泐以事即諸法。",
+    "terms": [
+     {
+      "term": "事自性",
+      "explanation": "執諸法事相有實體。"
+     },
+     {
+      "term": "唯心所現",
+      "explanation": "諸法唯心顯現。"
+     },
+     {
+      "term": "鏡中像",
+      "explanation": "喻有相無實。"
+     },
+     {
+      "term": "有因無因",
+      "explanation": "外道因果兩執。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "生起與壞滅。"
+     },
+     {
+      "term": "二乘",
+      "explanation": "聲聞與緣覺。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0171",
+     "quote": "事自性者，經云：三界上下法，唯是一心作。",
+     "supports": "德清：唯心所現如鏡像"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0171",
+     "quote": "二乘不了唯心，心外取法，妄計諸法實有自體。",
+     "supports": "德清：二乘心外取法"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0122",
+     "quote": "事自性計著者，如色心等生滅現前，或執有因，或執無因，皆由不知自心所現，妄起計度。",
+     "supports": "函是：不知自心所現"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0118",
+     "quote": "事即諸法也。",
+     "supports": "宗泐：事即諸法"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、事自性相；二、計著。",
+    "q3_attribution": "第二相；德清、函是、宗泐解。（回對 X17n0326_j03_p0171、X18n0334_j03_p0122、T39n1789_j02_p0118）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：事自性→已釋；唯心所現→已釋；鏡中像→已釋；有因無因→已釋；生滅→已釋；二乘→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  }
+ ]
+}

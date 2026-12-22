@@ -1,0 +1,808 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0670",
+ "batch_no": 99,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T16n0670_002_p0079_s006",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "什麼緣故一切法不可持來、不可持去？",
+    "colloquial_translation": "為什麼說一切事物既拿不來、也帶不走呢？",
+    "dharma_analysis": "經牒第二項徵問。德清謂此釋上自共相不可得義以破相見，下文何故云云皆牒疑詞。宗泐謂不可持來下以事言之非無去來，但以四句求自共相不可得，故不見有去來之跡。問句所指正是此「不可得」。",
+    "terms": [
+     {
+      "term": "持來持去",
+      "explanation": "拿來與帶走。"
+     },
+     {
+      "term": "相見",
+      "explanation": "執相之見。"
+     },
+     {
+      "term": "四句",
+      "explanation": "有無亦有亦無非有非無等分別。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0091",
+     "quote": "記曰：此釋上自共相不可得義，以破相見也。",
+     "supports": "德清：破相見"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0194",
+     "quote": "不可持來下，以事言之非無去來，但以四句求自共相不可得，故不見有去來之跡。",
+     "supports": "宗泐：求自共相不可得"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、不可持來；二、不可持去。",
+    "q3_attribution": "徵問；德清、宗泐解。（回對 X17n0326_j04_p0091、T39n1789_j02_p0194）",
+    "q4_landing": "保留「不可」否定。",
+    "q5_terms": "專名清單：持來持去→已釋；相見→已釋；四句→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0079_s007",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "因為以自相、共相，想要持來，卻沒有所從來處；",
+    "colloquial_translation": "因為就個別相和共通相而言，要把它拿來，卻找不到它從哪裡來；",
+    "dharma_analysis": "佛先答持來一邊。德清謂若自共相果有自體則可取、可取則可持來，今觀諸法來無所從。函是謂一切法無去來，自共相來無從去。此句就持來一面說起，下句接持去一面。此就持來一面破其有體可取之想。",
+    "terms": [
+     {
+      "term": "無所來",
+      "explanation": "沒有可從來之處。"
+     },
+     {
+      "term": "自體",
+      "explanation": "實有的自身。"
+     },
+     {
+      "term": "自共相",
+      "explanation": "個別相與共通相。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0091",
+     "quote": "若自共相果有自體則可取，可取則可持來；",
+     "supports": "德清：有自體方可持來"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0091",
+     "quote": "今觀諸法來無所從、去無所至，既無來去則不可得，於不可得中而妄計實有自共相者，皆邪見也。",
+     "supports": "德清：來去皆無"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0060",
+     "quote": "一切法無去來，自共相來無從去無至故；",
+     "supports": "函是：來無從去無至"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、欲持來；二、無所來。",
+    "q3_attribution": "持來之答；德清、函是解。（回對 X17n0326_j04_p0091、X18n0334_j04_p0060）",
+    "q4_landing": "保留「無」否定。",
+    "q5_terms": "專名清單：無所來→已釋；自體→已釋；自共相→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0079_s008",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "想要持去，卻沒有所去之處；",
+    "colloquial_translation": "要把它帶走，卻又沒有可去的地方；",
+    "dharma_analysis": "佛接答持去一邊，與上句相偶。德清謂既可取則可捨、可捨則可持去，今觀去無所至，於不可得中妄計實有自共相者皆邪見。宗泐引《淨名》來者無所從來、去者亦無所至以理言之。",
+    "terms": [
+     {
+      "term": "無所去",
+      "explanation": "沒有可去之處。"
+     },
+     {
+      "term": "淨名",
+      "explanation": "維摩詰經。"
+     },
+     {
+      "term": "邪見",
+      "explanation": "顛倒的見解。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0091",
+     "quote": "既可取則可捨，可捨則可持去。",
+     "supports": "德清：可捨方可持去"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0091",
+     "quote": "今觀諸法來無所從、去無所至，既無來去則不可得，於不可得中而妄計實有自共相者，皆邪見也。",
+     "supports": "德清：妄計屬邪見"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0194",
+     "quote": "《淨名經》云：「來者無所從來，去者亦無所至。」",
+     "supports": "宗泐引淨名：以理言之"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、欲持去；二、無所去。",
+    "q3_attribution": "持去之答；德清、宗泐解。（回對 X17n0326_j04_p0091、T39n1789_j02_p0194）",
+    "q4_landing": "保留「無」否定。",
+    "q5_terms": "專名清單：無所去→已釋；淨名→已釋；邪見→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0079_s009",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "所以一切法離開持來持去。",
+    "colloquial_translation": "因此，一切事物都超離了拿來和帶走。",
+    "dharma_analysis": "離持來去在此作結。德清謂以不可得故說諸法離自性不生，所以云體即無生，並引二祖覓心了不可得之事。函是謂一切法無去來。「是故」二字承上兩句，總收持來持去。經意由無可持取而歸於不生，非言諸法斷滅無有。",
+    "terms": [
+     {
+      "term": "離持來去",
+      "explanation": "超離取捨往來。"
+     },
+     {
+      "term": "體即無生",
+      "explanation": "當體本不生。"
+     },
+     {
+      "term": "二祖",
+      "explanation": "禪宗二祖慧可。"
+     },
+     {
+      "term": "了不可得",
+      "explanation": "全然尋求不到。"
+     },
+     {
+      "term": "自性",
+      "explanation": "事物自有的實體。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0091",
+     "quote": "以不可得故，說諸法離自性不生，所以云：體即無生。",
+     "supports": "德清：體即無生"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0091",
+     "quote": "故二祖乞師安心，師云：將心來，與汝安。",
+     "supports": "德清：引二祖覓心"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0060",
+     "quote": "一切法無去來，自共相來無從去無至故；",
+     "supports": "函是：無去來"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、是故；二、一切法；三、離持來去。",
+    "q3_attribution": "結離來去；德清、函是解。（回對 X17n0326_j04_p0091、X18n0334_j04_p0060）",
+    "q4_landing": "保留「離」之否定。",
+    "q5_terms": "專名清單：離持來去→已釋；體即無生→已釋；二祖→已釋；了不可得→已釋；自性→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0079_s010",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧！",
+    "dharma_analysis": "離持來去說畢，佛呼「大慧」，將徵第三義，先收聽者之心。德清謂以下仍是以止論制外道，聞者宜繼續諦聽。所呼仍是設問的當機大慧。",
+    "terms": [
+     {
+      "term": "第三義",
+      "explanation": "三番徵釋之後續。"
+     },
+     {
+      "term": "止論",
+      "explanation": "置答之論。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法的修學者。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0091",
+     "quote": "記曰：此釋上自共相不可得義，以破相見也。",
+     "supports": "德清：破相見"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、大慧之呼。",
+    "q3_attribution": "呼告；德清解。（回對 X17n0326_j04_p0091）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：第三義→已釋；止論→已釋；外道→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0079_s011",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "什麼緣故一切諸法不滅？",
+    "colloquial_translation": "為什麼說一切事物都不滅呢？",
+    "dharma_analysis": "經牒第三項徵問。德清謂此下破外道死後斷滅見。宗泐謂諸法不滅者一切法本無性相豈有滅乎。問端所指在無性。聽者由此轉聽不滅之理。",
+    "terms": [
+     {
+      "term": "斷滅見",
+      "explanation": "死後斷絕之見。"
+     },
+     {
+      "term": "性相",
+      "explanation": "性質與相狀。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法的修學者。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0093",
+     "quote": "記曰：此破外道死後斷滅見也。",
+     "supports": "德清：破斷滅見"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0194",
+     "quote": "諸法不滅者，謂一切法本無性相，豈有滅乎？",
+     "supports": "宗泐：無性相豈有滅"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、何故一切諸法不滅之問。",
+    "q3_attribution": "徵問；德清、宗泐解。（回對 X17n0326_j04_p0093、T39n1789_j02_p0194）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：斷滅見→已釋；性相→已釋；外道→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0079_s012",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "就是說性、自性、相都沒有的緣故，一切法不可得，所以一切法不滅。",
+    "colloquial_translation": "因為事物的自性和相狀根本不存在，一切都尋求不到，所以一切事物不滅。",
+    "dharma_analysis": "不滅之答落在無性相。德清謂由一切法無自性故不生，不生故不滅，殆非生而後滅亦非死後斷滅。宗泐謂一切法本無性相豈有滅乎。函是謂一切法不滅，無性相故。三個分句層層相承，末句即是答案。",
+    "terms": [
+     {
+      "term": "性自性相",
+      "explanation": "事物的自性與相狀。"
+     },
+     {
+      "term": "不生不滅",
+      "explanation": "本無生起故無壞滅。"
+     },
+     {
+      "term": "生而後滅",
+      "explanation": "先生後壞。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0093",
+     "quote": "由一切法無自性故不生，不生故不滅，殆非生而後滅，亦非死後斷滅也。",
+     "supports": "德清：不生故不滅"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0194",
+     "quote": "諸法不滅者，謂一切法本無性相，豈有滅乎？",
+     "supports": "宗泐：本無性相"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0060",
+     "quote": "一切法不滅，無性相故；",
+     "supports": "函是：無性相故不滅"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、性自性相無；二、一切法不可得；三、一切法不滅。",
+    "q3_attribution": "不滅之答；德清、宗泐、函是解。（回對 X17n0326_j04_p0093、T39n1789_j02_p0194、X18n0334_j04_p0060）",
+    "q4_landing": "「不滅」就本無自性說，保留否定。",
+    "q5_terms": "專名清單：性自性相→已釋；不生不滅→已釋；生而後滅→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0079_s013",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧！",
+    "dharma_analysis": "答完不滅，再呼「大慧」，轉就無常一邊收聽者之心。宗泐謂常無常句約情理言，聞者於此宜分情見與理。呼名不別立義。聞者由此待聽下問。",
+    "terms": [
+     {
+      "term": "情理",
+      "explanation": "情見與道理。"
+     },
+     {
+      "term": "常無常句",
+      "explanation": "常與無常的論句。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0194",
+     "quote": "常無常句約情理言，若以情見相相遷流，故云相起無常；",
+     "supports": "宗泐：常無常約情理"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、大慧之呼。",
+    "q3_attribution": "呼告；宗泐解。（回對 T39n1789_j02_p0194）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：情理→已釋；常無常句→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0079_s014",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "什麼緣故一切法無常？",
+    "colloquial_translation": "為什麼說一切事物無常呢？",
+    "dharma_analysis": "佛牒第四項徵問。德清謂此破凡夫外道確定常見：凡夫妄認四大為自身相執以為常，外道妄計生滅循環咸皆體恒。所問正對此常見。聽者宜就此分辨。",
+    "terms": [
+     {
+      "term": "常見",
+      "explanation": "執恆常不變之見。"
+     },
+     {
+      "term": "四大",
+      "explanation": "地水火風。"
+     },
+     {
+      "term": "體恆",
+      "explanation": "本體恆常。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法的修學者。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "生起與壞滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0095",
+     "quote": "記曰：此破凡夫外道確定常見也。",
+     "supports": "德清：破常見"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、何故一切法無常之問。",
+    "q3_attribution": "徵問；德清解。（回對 X17n0326_j04_p0095）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：常見→已釋；四大→已釋；體恆→已釋；外道→已釋；生滅→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0079_s015",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "就是說，相生起時沒有常住之性，所以說一切法無常。",
+    "colloquial_translation": "因為事物的相狀一生起就沒有恆常的性質，所以說一切事物無常。",
+    "dharma_analysis": "無常之義，經以相起無常性作答。德清謂以相起速滅、剎那不住、無有常性故我說無常，遮彼常見、殆非真無常。宗泐謂若以情見相相遷流故云相起無常。函是謂一切法無常相起無常性故。兩「無常」字所指前後一貫。",
+    "terms": [
+     {
+      "term": "相起",
+      "explanation": "相狀生起。"
+     },
+     {
+      "term": "剎那不住",
+      "explanation": "頃刻不停。"
+     },
+     {
+      "term": "相相遷流",
+      "explanation": "相與相遷變流轉。"
+     },
+     {
+      "term": "遮",
+      "explanation": "破除。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0095",
+     "quote": "以相起速滅，剎那不住，無有常性，故我說無常。",
+     "supports": "德清：剎那不住故無常"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0095",
+     "quote": "遮彼常見，殆非真無常也。",
+     "supports": "德清：遮常見非真無常"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0194",
+     "quote": "常無常句約情理言，若以情見相相遷流，故云相起無常；",
+     "supports": "宗泐：情見相遷"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0060",
+     "quote": "一切法無常相，起無常性故；",
+     "supports": "函是：起無常性"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、相起；二、無常性；三、說一切法無常。",
+    "q3_attribution": "無常之答；德清、宗泐、函是解。（回對 X17n0326_j04_p0095、T39n1789_j02_p0194、X18n0334_j04_p0060）",
+    "q4_landing": "「無常」就遮常見說。",
+    "q5_terms": "專名清單：相起→已釋；剎那不住→已釋；相相遷流→已釋；遮→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0079_s016",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧！",
+    "dharma_analysis": "就大慧而呼之，在答無常之後，將示常義以相對，令聽者收聽。德清謂下破二乘以真常為無常見。呼名不別立義，只令諦聽。聞者由此待聽下問之義。",
+    "terms": [
+     {
+      "term": "真常",
+      "explanation": "真實常住。"
+     },
+     {
+      "term": "無常見",
+      "explanation": "執一切無常之見。"
+     },
+     {
+      "term": "二乘",
+      "explanation": "聲聞與緣覺。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0097",
+     "quote": "記曰：此破二乘以真常為無常見也。",
+     "supports": "德清：破二乘無常見"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、大慧之呼。",
+    "q3_attribution": "呼告；德清解。（回對 X17n0326_j04_p0097）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：真常→已釋；無常見→已釋；二乘→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0079_s017",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "什麼緣故一切法是常？",
+    "colloquial_translation": "為什麼又說一切事物是常呢？",
+    "dharma_analysis": "佛牒末項徵問。德清謂二乘不了諸法當體真常而橫生厭離，故佛說一切法常。常與上無常相對而立，兩問各遮一邊。聽者宜就前後對看。",
+    "terms": [
+     {
+      "term": "二乘",
+      "explanation": "聲聞與緣覺。"
+     },
+     {
+      "term": "橫生厭離",
+      "explanation": "無端起厭捨。"
+     },
+     {
+      "term": "當體真常",
+      "explanation": "本身即是常住。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0097",
+     "quote": "以二乘不了諸法當體真常，而橫生厭離故。",
+     "supports": "德清：破二乘厭離"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、何故一切法常之問。",
+    "q3_attribution": "徵問；德清解。（回對 X17n0326_j04_p0097）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：二乘→已釋；橫生厭離→已釋；當體真常→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0079_s018",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "就是說，相生起時沒有生起之性，無常即是常，所以說一切法是常。」",
+    "colloquial_translation": "因為事物相狀雖起而其實沒有生起之性，無常的當下即是常住，所以說一切事物是常。」",
+    "dharma_analysis": "佛以無生性故答常。德清謂以諸法相起即是不起、如電速滅，以無所有故無常性常，常非離諸法外別求真常，以一切皆同如故。宗泐謂以理言之法法即性故云相起無生，此無常即常。函是謂一切法常起即不起，無常性常故。所言常者不離生滅諸相，非於相外別立一常住之物。",
+    "terms": [
+     {
+      "term": "無生性",
+      "explanation": "本無生起之性。"
+     },
+     {
+      "term": "法法即性",
+      "explanation": "法法當體即是實性。"
+     },
+     {
+      "term": "皆同如故",
+      "explanation": "一切同於如實。"
+     },
+     {
+      "term": "無常常",
+      "explanation": "無常性本身即常。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "生起與壞滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0097",
+     "quote": "我說一切法常，以初生即有滅，本無生性故，故云相起無生性無常。",
+     "supports": "德清：相起無生故常"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0097",
+     "quote": "常殆非離此諸法外別求真常也，以一切皆同如故，除真如外無片事可得故。",
+     "supports": "德清：不離諸法求真常"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0194",
+     "quote": "以理言之法法即性，故云相起無生，此無常即常也。",
+     "supports": "宗泐：理上無常即常"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0060",
+     "quote": "一切法常起即不起，無常性常故。",
+     "supports": "函是：起即不起"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、相起；二、無生性；三、無常常；四、說一切法常。",
+    "q3_attribution": "常義之答；德清、宗泐、函是解。（回對 X17n0326_j04_p0097、T39n1789_j02_p0194、X18n0334_j04_p0060）",
+    "q4_landing": "保留「無生性」「無常常」，不讀作離相另有常。",
+    "q5_terms": "專名清單：無生性→已釋；法法即性→已釋；皆同如故→已釋；無常常→已釋；生滅→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0080_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "那時，世尊想再次宣說這個義理而說偈言：",
+    "colloquial_translation": "這時，佛陀想把這番道理再講一遍，便說了偈頌：",
+    "dharma_analysis": "敘述一轉，引出記論偈。德清謂此偈意謂佛以四論不獨為弟子說法，亦為制諸外道。「重宣」表明偈中仍收前說記論之義，不另起新旨；偈言以整齊句式總攝散文。「爾時」承長行諸問答已畢。",
+    "terms": [
+     {
+      "term": "重宣",
+      "explanation": "再次宣說。"
+     },
+     {
+      "term": "四論",
+      "explanation": "四種記論。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法的修學者。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0102",
+     "quote": "記曰：此偈意謂佛以四論不獨為弟子說法，然亦為制諸外道也。",
+     "supports": "德清：四論兼制外道"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、爾時；二、重宣；三、說偈言。",
+    "q3_attribution": "經家敘事；德清解。（回對 X17n0326_j04_p0102）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：重宣→已釋；四論→已釋；外道→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0081_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "「記論有四種：一向、詰問、分別以及止論，用以制伏諸外道。",
+    "colloquial_translation": "「應答的論法有四種：直接回答、反問、分析解說、置而不答，用它們來折伏各種外道。",
+    "dharma_analysis": "偈列四種記論之名。德清謂一向謂隨問而答，魏云直答；反詰謂反詰所問而答，唐云反質答；分別謂簡辨而答；止論謂折伏外道故置而不答。智旭謂若為根熟用前三種，若為外道具用四種。宗泐謂制諸外道多用止論。函是謂一向直答、反詰質難答、分別條暢答、止論置答。",
+    "terms": [
+     {
+      "term": "一向",
+      "explanation": "隨問直答。"
+     },
+     {
+      "term": "詰問",
+      "explanation": "反問所問。"
+     },
+     {
+      "term": "分別",
+      "explanation": "詳辯而答。"
+     },
+     {
+      "term": "止論",
+      "explanation": "置而不答。"
+     },
+     {
+      "term": "根熟",
+      "explanation": "根機成熟。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法的修學者。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0100",
+     "quote": "四種記論者，一謂隨問而答名為一向，魏云直答；",
+     "supports": "德清：四名之義"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0316",
+     "quote": "若為根熟，用前三種；",
+     "supports": "智旭：根熟用前三"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0316",
+     "quote": "若為外道，具用四種。",
+     "supports": "智旭：外道具用四"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0197",
+     "quote": "止論，謂置而不答也，制諸外道多用止論。",
+     "supports": "宗泐：制外道多用止論"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0062",
+     "quote": "一向，直答也。",
+     "supports": "函是：直答"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、一向；二、詰問；三、分別；四、止論。",
+    "q3_attribution": "四記論名；德清、智旭、宗泐、函是解。（回對 X17n0326_j04_p0100、X17n0329_j02_p0316、T39n1789_j02_p0197、X18n0334_j04_p0062）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：一向→已釋；詰問→已釋；分別→已釋；止論→已釋；根熟→已釋；外道→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  }
+ ]
+}
