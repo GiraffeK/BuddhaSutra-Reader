@@ -1,0 +1,994 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0670",
+ "batch_no": 72,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T16n0670_002_p0013_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "「一切都是本來不生，也沒有因緣的滅，只是在那生滅之中，生起了因緣的想法。",
+    "colloquial_translation": "「一切法本來都沒有生起，也就沒有因緣的滅盡；只是人們在生滅的現象上，起了『有因緣』的念頭。",
+    "dharma_analysis": "偈首總明無生無滅。德清謂一切法本無生滅，但諸凡愚於無生中妄見生滅而起因緣之想。宗泐云漸次與頓俱不生，既云不生豈有滅乎，但以本迷而起生滅之想。智旭謂心外無法，故因緣生法即是無生，以無生故亦無滅。",
+    "terms": [
+     {
+      "term": "無生",
+      "explanation": "本來不生。"
+     },
+     {
+      "term": "因緣想",
+      "explanation": "認為有因緣的念頭。"
+     },
+     {
+      "term": "本迷",
+      "explanation": "根本的迷惑。"
+     },
+     {
+      "term": "心外無法",
+      "explanation": "心外沒有獨立之法。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "生起與壞滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0067",
+     "quote": "初一偈謂一切法本無生滅，但諸凡愚於無生中妄見生滅而起因緣之想。",
+     "supports": "德清：妄見生滅起因緣想"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0045",
+     "quote": "一切都無生者，言一切法漸次與頓俱不生也。",
+     "supports": "宗泐：漸頓俱不生"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0045",
+     "quote": "但以本迷而起生滅之想耳。",
+     "supports": "宗泐：本迷起想"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0106",
+     "quote": "疏曰：心外無法，故因緣生法即是無生。",
+     "supports": "智旭：因緣生法即無生"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0106",
+     "quote": "以無生故，亦無滅也。",
+     "supports": "智旭：無生故無滅"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、都無生；二、無因緣滅；三、生滅中起因緣想。",
+    "q3_attribution": "偈初；德清、宗泐、智旭解。（回對 X17n0326_j03_p0067、T39n1789_j02_p0045、X17n0329_j02_p0106）",
+    "q4_landing": "保留「無生」「無滅」的否定。",
+    "q5_terms": "專名清單：無生→已釋；因緣想→已釋；本迷→已釋；心外無法→已釋；生滅→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0013_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "不是為了遮止滅了又生，才有相續的因緣生起，只是為了斷除凡夫愚人，癡迷惑亂的妄想之緣。",
+    "colloquial_translation": "說因緣相續生起，並不是要否定滅了再生，只是為了斷除愚痴凡夫迷亂虛妄的攀緣分別。",
+    "dharma_analysis": "明說因緣之意。德清解此一偈半為妨難之答：非是遮彼滅而復生者而說因緣，但假以因緣名字破彼凡愚妄想，亦非實有因緣之相為彼生法。宗泐云佛之所以說無生滅者，非謂實無生滅緣起，為斷凡愚妄計作如是說。函是謂如來但遮癡惑而非遮諸因緣。",
+    "terms": [
+     {
+      "term": "遮",
+      "explanation": "否定遮除。"
+     },
+     {
+      "term": "假名字",
+      "explanation": "假借而施設的名稱。"
+     },
+     {
+      "term": "妨難",
+      "explanation": "對前義提出的質難。"
+     },
+     {
+      "term": "癡惑",
+      "explanation": "愚癡迷惑。"
+     },
+     {
+      "term": "因緣",
+      "explanation": "親因與助緣。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     },
+     {
+      "term": "無生",
+      "explanation": "本來不生。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "生起與壞滅。"
+     },
+     {
+      "term": "緣起",
+      "explanation": "依緣而生起。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0067",
+     "quote": "次一偈半妨難。",
+     "supports": "德清：妨難"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0067",
+     "quote": "故偈答曰：非是遮彼滅而復生者而說因緣，但假以因緣名字以破彼凡愚妄想耳，亦非實有因緣之相為彼生法也。",
+     "supports": "德清：假名破妄"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0045",
+     "quote": "非遮滅復生者，佛之所以說無生滅者，非謂實無生滅緣起，為斷凡愚妄計作如是說，若究其本性，何生何滅？",
+     "supports": "宗泐：為斷妄計而說"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0052",
+     "quote": "故如來但遮癡惑，而非遮諸因緣也。",
+     "supports": "函是：遮惑非遮緣"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、非遮滅復生；二、相續因緣起；三、唯斷凡愚癡惑。",
+    "q3_attribution": "說因緣意；德清、宗泐、函是解，異說並陳。（回對 X17n0326_j03_p0067、T39n1789_j02_p0045、X18n0334_j03_p0052）",
+    "q4_landing": "保留「非遮」及「唯」之限定。",
+    "q5_terms": "專名清單：遮→已釋；假名字→已釋；妨難→已釋；癡惑→已釋；因緣→已釋；妄想→已釋；如來→已釋；無生→已釋；生滅→已釋；緣起→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0013_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "有與無的緣起諸法，都沒有任何一法真正生起，是被習氣迷惑轉動，三有才由此顯現。",
+    "colloquial_translation": "不論說有還是說無，一切依緣而起的法，實際上都沒有生起；只是被累積的習氣迷惑牽轉，三界才從這裡呈現出來。",
+    "dharma_analysis": "明有無緣起皆無生，而三界由習迷而現。德清云況一切有無緣起之法盡是無生，又答難：三界之起但從眾生習氣迷轉乃自妄見。宗泐謂但無始習惑迷轉遂有三界生滅，三有即三界。智旭云遮撥唯心之生滅因緣，唯為斷凡愚執著妄情。",
+    "terms": [
+     {
+      "term": "緣起法",
+      "explanation": "依緣而起的法。"
+     },
+     {
+      "term": "習氣",
+      "explanation": "無始熏習的餘勢。"
+     },
+     {
+      "term": "三有",
+      "explanation": "欲有、色有、無色有，即三界。"
+     },
+     {
+      "term": "迷轉",
+      "explanation": "被迷惑牽轉。"
+     },
+     {
+      "term": "因緣",
+      "explanation": "親因與助緣。"
+     },
+     {
+      "term": "無生",
+      "explanation": "本來不生。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "生起與壞滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0067",
+     "quote": "況一切有無緣起之法盡是無生，豈有因緣之相耶？",
+     "supports": "德清：有無緣起皆無生"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0067",
+     "quote": "答曰：但從眾生習氣迷轉，乃自妄見三界之相耳。",
+     "supports": "德清：妄見三界"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0045",
+     "quote": "但無始習惑迷轉，遂有三界生滅。",
+     "supports": "宗泐：習惑迷轉有三界"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0045",
+     "quote": "三有者，即三界也。",
+     "supports": "宗泐：釋三有"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0106",
+     "quote": "然遮撥唯心之生滅因緣，唯為斷除凡愚之執著妄情耳。",
+     "supports": "智旭：唯斷執情"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、有緣起；二、無緣起；三、悉無生；四、習氣迷轉；五、三有現。",
+    "q3_attribution": "明無生；德清、宗泐解。（回對 X17n0326_j03_p0067、T39n1789_j02_p0045、X17n0329_j02_p0106）",
+    "q4_landing": "保留「無有生」的否定。",
+    "q5_terms": "專名清單：緣起法→已釋；習氣→已釋；三有→已釋；迷轉→已釋；因緣→已釋；無生→已釋；生滅→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0013_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "真實中沒有能生的緣，也沒有什麼滅，觀看一切有為法，就像虛空中的花。",
+    "colloquial_translation": "在究竟真實裡，沒有真能生起的因緣，也沒有真正的滅去；看一切造作的現象，都像空中幻現的花。",
+    "dharma_analysis": "示真實義。德清謂此頌正顯實義，真實本來無有生滅，但見一切有為之法如空中華。宗泐云言眾生於真如實理中起生滅見，如病眼見華。函是謂真實即如來藏心，一切有為於本來真實視如空華。智旭以瞖目妄見空華喻之，不可謂實有、亦不可謂定無。",
+    "terms": [
+     {
+      "term": "真實",
+      "explanation": "究竟實理。"
+     },
+     {
+      "term": "有為",
+      "explanation": "因緣造作之法。"
+     },
+     {
+      "term": "空華",
+      "explanation": "眼病所見虛空之花。"
+     },
+     {
+      "term": "如來藏心",
+      "explanation": "本具的如來體性。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "生起與壞滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0069",
+     "quote": "記曰：此頌正顯實義也。",
+     "supports": "德清：正顯實義"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0069",
+     "quote": "真實本來無有生滅，但見一切有為之法如空中華，遠離能取所取一切妄見，則頓見諸法本無已生當生，而彼一切因緣和合之相，皆是言說非實法也。",
+     "supports": "德清：有為如空華"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0047",
+     "quote": "猶如虛空華者，言眾生於真如實理中起生滅見，如病眼見華耳。",
+     "supports": "宗泐：病眼見華"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0052",
+     "quote": "真實，即本來真實，謂如來藏心也。",
+     "supports": "函是：真實即如來藏心"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0106",
+     "quote": "譬如瞖目妄見空華，不可謂實有，不可謂定無。",
+     "supports": "智旭：不可定有定無"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、真實無生緣；二、無有滅；三、觀有為如空華。",
+    "q3_attribution": "顯實義；德清、宗泐、函是、智旭解。（回對 X17n0326_j03_p0069、T39n1789_j02_p0047、X18n0334_j03_p0052、X17n0329_j02_p0106）",
+    "q4_landing": "保留「無」「無有」的否定。",
+    "q5_terms": "專名清單：真實→已釋；有為→已釋；空華→已釋；如來藏心→已釋；生滅→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0013_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "能攝受與所攝受，捨離惑亂的見解，便沒有已經生起、將要生起的法，也沒有因緣。",
+    "colloquial_translation": "把能取和所取這些迷亂的看法捨掉，就知道沒有什麼已經生、將要生的，也沒有真實的因緣。",
+    "dharma_analysis": "明離能所則無生無緣。德清謂遠離能取所取一切妄見，則頓見諸法本無已生當生。宗泐云攝受及所攝即能取所取，於此根塵境界不見有無惑亂等相，則已生當生一切無有。智旭謂若知能取所取、能生所生一一唯心無性，則隨俗說生滅亦何礙。函是云但離能所諸惑亂見，因緣生滅都無實義。",
+    "terms": [
+     {
+      "term": "攝受所攝",
+      "explanation": "能取與所取。"
+     },
+     {
+      "term": "惑亂見",
+      "explanation": "迷惑錯亂的見解。"
+     },
+     {
+      "term": "已生當生",
+      "explanation": "已經生起與將要生起。"
+     },
+     {
+      "term": "能取所取",
+      "explanation": "能認取者與被認取者。"
+     },
+     {
+      "term": "因緣",
+      "explanation": "親因與助緣。"
+     },
+     {
+      "term": "無生",
+      "explanation": "本來不生。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "生起與壞滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0069",
+     "quote": "真實本來無有生滅，但見一切有為之法如空中華，遠離能取所取一切妄見，則頓見諸法本無已生當生，而彼一切因緣和合之相，皆是言說非實法也。",
+     "supports": "德清：見無已生當生"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0047",
+     "quote": "攝受及所攝者，乃謂能取所取，於此根塵境界不見有無、惑亂等相，則已生當生一切無有，乃假名言說耳。",
+     "supports": "宗泐：能取所取"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0052",
+     "quote": "但離能所諸惑亂見，因緣生滅，都無實義，唯有世論耳。",
+     "supports": "函是：因緣生滅無實義"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0106",
+     "quote": "若知能取、所取，已生、當生，能生、所生，一一唯心，一一無性，則隨世俗說有生滅，亦何礙哉？",
+     "supports": "智旭：唯心無性亦不礙俗說"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、攝受及所攝；二、捨離惑亂見；三、非已生當生；四、無因緣。",
+    "q3_attribution": "明離能所；德清、宗泐、函是、智旭解。（回對 X17n0326_j03_p0069、T39n1789_j02_p0047、X18n0334_j03_p0052、X17n0329_j02_p0106）",
+    "q4_landing": "能所為惑亂見之所分，不讀作實境。",
+    "q5_terms": "專名清單：攝受所攝→已釋；惑亂見→已釋；已生當生→已釋；能取所取→已釋；因緣→已釋；無生→已釋；生滅→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0013_s006",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "一切都無所有，這些都只是言說罷了。」",
+    "colloquial_translation": "所謂一切，其實都沒有實體，那些不過是語言上的說法而已。」",
+    "dharma_analysis": "偈末結歸言說。德清謂彼一切因緣和合之相皆是言說非實法，且云此特示本無生滅、不假因緣，以但有言說都無實義故，斯直指一心真源以顯第一義諦，離名字、心緣、言說相。宗泐亦云已生當生一切無有，乃假名言說耳。此結又引出下文言說之問。",
+    "terms": [
+     {
+      "term": "無所有",
+      "explanation": "沒有實體可得。"
+     },
+     {
+      "term": "言說",
+      "explanation": "語言名相的說法。"
+     },
+     {
+      "term": "第一義諦",
+      "explanation": "究竟真實之理。"
+     },
+     {
+      "term": "假名",
+      "explanation": "假立的名稱。"
+     },
+     {
+      "term": "因緣",
+      "explanation": "親因與助緣。"
+     },
+     {
+      "term": "無生",
+      "explanation": "本來不生。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "生起與壞滅。"
+     },
+     {
+      "term": "和合",
+      "explanation": "因緣聚合。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0069",
+     "quote": "始因凡愚妄執異因能生諸法，起有無斷常二見，故世尊先示因緣生法破彼無因，令觀諸法緣生無性了悟無生。",
+     "supports": "德清：和合相唯是言說"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0069",
+     "quote": "斯則直指一心真源，以顯究竟第一義諦，離名字相、離心緣相、離言說相也。",
+     "supports": "德清：顯第一義諦離三相"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0047",
+     "quote": "攝受及所攝者，乃謂能取所取，於此根塵境界不見有無、惑亂等相，則已生當生一切無有，乃假名言說耳。",
+     "supports": "宗泐：乃假名言說"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、一切無所有；二、斯皆是言說。",
+    "q3_attribution": "偈結；德清、宗泐解。（回對 X17n0326_j03_p0069、T39n1789_j02_p0047）",
+    "q4_landing": "保留「無所有」的否定。",
+    "q5_terms": "專名清單：無所有→已釋；言說→已釋；第一義諦→已釋；假名→已釋；因緣→已釋；無生→已釋；生滅→已釋；和合→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0014_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "這時，大慧菩薩大士又對佛說：「世尊！",
+    "colloquial_translation": "這時，大慧菩薩大士又向佛陀稟白：「世尊！",
+    "dharma_analysis": "經家敘大慧再請。智旭謂前明一切皆是言說，而言說妄想必有其相，又能說所說二義必須通達方可自覺覺他，故問之。宗泐云凡愚多於言說起諸妄想不能會理，故大慧發如是問。偈末既結歸言說，請問自此而起。",
+    "terms": [
+     {
+      "term": "摩訶薩",
+      "explanation": "大菩薩。"
+     },
+     {
+      "term": "言說",
+      "explanation": "語言名相。"
+     },
+     {
+      "term": "自覺覺他",
+      "explanation": "自己覺悟並令他覺悟。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0110",
+     "quote": "疏曰：前明一切皆是言說，而言說妄想必有其相。",
+     "supports": "智旭：言說妄想必有其相"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0049",
+     "quote": "上云一切無所有，斯皆是言說。",
+     "supports": "宗泐：因凡愚起妄而問"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、大慧再白佛。",
+    "q3_attribution": "請法敘述；智旭、宗泐解。（回對 X17n0329_j02_p0110、T39n1789_j02_p0049）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：摩訶薩→已釋；言說→已釋；自覺覺他→已釋；妄想→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0014_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "只願您為我們解說『言說妄想相心經』。",
+    "colloquial_translation": "懇請您為我們開示關於言說與妄想相狀的心要經法。",
+    "dharma_analysis": "出所請之法。宗泐云言心經者即此經所說名相妄想、顯示第一義心。德清謂此躡跡伸疑致問，以明妄想無性、破徧計執：由初卷末云當依於義莫著言說，故請問言說妄想相及所說第一義。函是謂言說者口所詮示一切境界，妄想者分別境界主張詮示者。",
+    "terms": [
+     {
+      "term": "言說妄想相",
+      "explanation": "語言與妄想的相狀。"
+     },
+     {
+      "term": "心經",
+      "explanation": "心要的經法。"
+     },
+     {
+      "term": "徧計執",
+      "explanation": "普遍虛妄分別的執著。"
+     },
+     {
+      "term": "第一義心",
+      "explanation": "究竟真實之心。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0049",
+     "quote": "言心經者，即此經所說名相妄想，顯示第一義心。",
+     "supports": "宗泐：心經即顯第一義心"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0073",
+     "quote": "記曰：此亦躡跡伸疑致問，以明妄想無性，以破徧計執也。",
+     "supports": "德清：破徧計執"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0073",
+     "quote": "由初卷末云：當依於義，莫著言說。",
+     "supports": "德清：依義不著言"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0055",
+     "quote": "言說者，口所詮示一切境界也。",
+     "supports": "函是：釋言說"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、所請言說妄想相心經。",
+    "q3_attribution": "出所請；宗泐、德清、函是解。（回對 T39n1789_j02_p0049、X17n0326_j03_p0073、X18n0334_j03_p0055）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：言說妄想相→已釋；心經→已釋；徧計執→已釋；第一義心→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0014_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "世尊啊！",
+    "colloquial_translation": "世尊！",
+    "dharma_analysis": "再呼世尊，請法之情懇切。此呼承前所陳之請，欲世尊垂聽以下所說願通達二義之利，聽者亦因而收心待答；所問者在言說與妄想之相，故呼名之下宜知其意不在戲論而在求通達。",
+    "terms": [
+     {
+      "term": "世尊",
+      "explanation": "佛的尊號。"
+     },
+     {
+      "term": "二義",
+      "explanation": "能言說與所言說。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "戲論",
+      "explanation": "無益分別的言論。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "呼告一項。",
+    "q3_attribution": "呼告請法（查過 X17n0326_j03_p0072、X17n0329_j02_p0109）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：世尊→已釋；二義→已釋；妄想→已釋；戲論→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_002_p0014_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "我和其他菩薩大士，如果能夠善於了知言說妄想相的心要經法，就能通達言說與所說兩種道理，迅速得到無上正等正覺，用言說和所說這兩種進趣，淨化一切眾生。」",
+    "colloquial_translation": "我和其他的菩薩大士，若能善巧了知這部言說妄想相的心要法門，就能通達『能說』與『所說』兩層道理，很快證得無上正覺，並用這兩方面的法門使一切眾生得到清淨。」",
+    "dharma_analysis": "明請法之利益。德清云若能通達此二種義則遠離徧計，亦可以此法門淨治眾生。智旭謂能說所說二義必須通達方可自覺覺他。函是謂了達二義則知一切境界悉由妄想分別、因言說而有詮示，第一義者非言說分別覺境界。宗泐引入楞伽云通達能說所說義疾得無上菩提，令眾生於二義中亦得清淨。",
+    "terms": [
+     {
+      "term": "言說所說",
+      "explanation": "能詮的言語與所詮之義。"
+     },
+     {
+      "term": "阿耨多羅三藐三菩提",
+      "explanation": "無上正等正覺。"
+     },
+     {
+      "term": "二種趣",
+      "explanation": "兩種入道進路。"
+     },
+     {
+      "term": "遠離徧計",
+      "explanation": "捨離虛妄分別的執著。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "第一義",
+      "explanation": "究竟真實之義。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0073",
+     "quote": "若能通達此二種義，則遠離徧計，亦可以此法門淨治眾生也。",
+     "supports": "德清：離徧計可淨治眾生"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0110",
+     "quote": "又能說所說二義必須通達，方可自覺覺他，故問之也。",
+     "supports": "智旭：通達二義方能覺他"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0055",
+     "quote": "了達二義，則知一切境界，悉由妄想分別，因言說而有詮示。",
+     "supports": "函是：境界由妄想分別"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0049",
+     "quote": "二種義者，《入楞伽》云：「通達能說、所說義，疾得無上菩提，令一切眾生於二義中亦得清淨也。」",
+     "supports": "宗泐引《入楞伽》：二義清淨"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、善知言說妄想相心經；二、通達二義；三、疾得菩提；四、淨一切眾生。",
+    "q3_attribution": "明利益；德清、智旭、函是、宗泐解。（回對 X17n0326_j03_p0073、X17n0329_j02_p0110、X18n0334_j03_p0055、T39n1789_j02_p0049）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：言說所說→已釋；阿耨多羅三藐三菩提→已釋；二種趣→已釋；遠離徧計→已釋；妄想→已釋；第一義→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0015_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "佛告訴大慧：「仔細聽，仔細聽，好好地思念它，我就要為你解說。」",
+    "colloquial_translation": "佛陀對大慧說：「用心聽，用心聽，好好思考記住，我將為你解說。」",
+    "dharma_analysis": "佛許說並誡聽。大慧所請為言說妄想相心經，佛以諦聽善思二誡為開示之先。宗泐云真實理上離言說相，一尚叵得豈有四，如來說四者以言遣言，故聽者於下文所列亦當離著。此即受法之儀，先正聞思，而後領解。",
+    "terms": [
+     {
+      "term": "諦聽",
+      "explanation": "審諦而聽。"
+     },
+     {
+      "term": "善思念",
+      "explanation": "善加思惟記持。"
+     },
+     {
+      "term": "以言遣言",
+      "explanation": "藉言語遣除言語之執。"
+     },
+     {
+      "term": "離言",
+      "explanation": "超越言語名相。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0051",
+     "quote": "真實理上離言說相，一尚叵得，豈有四哉？",
+     "supports": "宗泐：以言遣言"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0051",
+     "quote": "如來說此四者，以言遣言，雖說第一義心，亦當離著，況此四種皆說眾生妄想也。",
+     "supports": "宗泐：聽者當離著"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、諦聽；二、善思念；三、當為汝說。",
+    "q3_attribution": "許說；宗泐解。（回對 T39n1789_j02_p0051）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：諦聽→已釋；善思念→已釋；以言遣言→已釋；離言→已釋；妄想→已釋；如來→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0016_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "大慧對佛說：「很好，世尊！",
+    "colloquial_translation": "大慧向佛陀回答：「好的，世尊！",
+    "dharma_analysis": "佛既誡諦聽善思，大慧以善哉稱歎並受之，見其樂聞之意。德清以此一問躡跡而來，前既承當依於義、莫著言說之教，今欲究言說與第一義之相，故樂受聽許；一聲善哉，是受誡聽之辭，亦顯求法者心志已定。",
+    "terms": [
+     {
+      "term": "善哉",
+      "explanation": "稱讚應許之辭。"
+     },
+     {
+      "term": "聽許",
+      "explanation": "應允聽受。"
+     },
+     {
+      "term": "第一義",
+      "explanation": "究竟真實之義。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0073",
+     "quote": "由初卷末云：當依於義，莫著言說。",
+     "supports": "德清：承依義不著言之教"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、大慧白佛；二、善哉。",
+    "q3_attribution": "受教；德清解。（回對 X17n0326_j03_p0073）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：善哉→已釋；聽許→已釋；第一義→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0016_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "我們接受教誨。」",
+    "colloquial_translation": "好的，我們恭聽教導。」",
+    "dharma_analysis": "受教之辭，一心以待。言唯然者應諾恭順，示其放下懷疑、專注聞法；諦聽之誡至此得其應，聽者亦當如是收心領受，不以先入之見揣量所說。",
+    "terms": [
+     {
+      "term": "唯然",
+      "explanation": "恭敬應諾之聲。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "受教一項。",
+    "q3_attribution": "受教呼應（查過 X17n0326_j03_p0074、X17n0329_j02_p0112）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：唯然→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_002_p0017_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "佛告訴大慧：「有四種言說妄想相，就是：相言說、夢言說、過妄想計著言說、無始妄想言說。",
+    "colloquial_translation": "佛陀告訴大慧：「由虛妄分別引起的言說相狀有四種：依色相而起的言說、依夢境而起的言說、因往昔過失執著而起的言說、以及無始以來習氣所生的言說。",
+    "dharma_analysis": "總列四種言說妄想相。德清謂一切言說不出此四，以妄想為言說因故，離此四外則無言說，無言說處即第一義諦，非言說能顯第一義諦。智旭云言說妄想雖多，以四種收之無不盡。函是亦謂此四括盡一切言說妄想，能了達則遠離妄想境界、得自覺聖智趣。宗泐謂此四種皆說眾生妄想。",
+    "terms": [
+     {
+      "term": "相言說",
+      "explanation": "依色相計著而生的言說。"
+     },
+     {
+      "term": "夢言說",
+      "explanation": "依夢境憶念而生的言說。"
+     },
+     {
+      "term": "過妄想計著言說",
+      "explanation": "憶昔所作而生的言說。"
+     },
+     {
+      "term": "無始妄想言說",
+      "explanation": "依無始習氣而生的言說。"
+     },
+     {
+      "term": "自覺聖智",
+      "explanation": "內證聖智。"
+     },
+     {
+      "term": "第一義",
+      "explanation": "究竟真實之義。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0075",
+     "quote": "一切言說不出此四，以妄想為言說因故。",
+     "supports": "德清：四攝一切言說"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0075",
+     "quote": "離此四外則無言說，無言說處即第一義諦，非言說能顯第一義諦也。",
+     "supports": "德清：無言說處即第一義"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0116",
+     "quote": "疏曰：言說妄想雖多，以四種收之，無不盡也。",
+     "supports": "智旭：四種收盡"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0057",
+     "quote": "以此四種，括盡一切言說妄想。",
+     "supports": "函是：四盡言說妄想"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0051",
+     "quote": "若能離此四種妄想言說，則顯一實妙理矣。",
+     "supports": "宗泐：離四顯實理"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、相言說；二、夢言說；三、過妄想計著言說；四、無始妄想言說。",
+    "q3_attribution": "列四相；德清、智旭、函是、宗泐解。（回對 X17n0326_j03_p0075、X17n0329_j02_p0116、X18n0334_j03_p0057、T39n1789_j02_p0051）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：相言說→已釋；夢言說→已釋；過妄想計著言說→已釋；無始妄想言說→已釋；自覺聖智→已釋；第一義→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0017_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "所謂相言說，是從自己虛妄分別、對色相的執著而生起的。",
+    "colloquial_translation": "所謂依相而起的言說，是由自己對所見色相的虛妄分別、執著不放而產生的。",
+    "dharma_analysis": "釋相言說。德清謂妄見男女身分顏貌好醜及一切資生器物美惡等相，妄起分別而有言說，名相言說。函是云依現前實境而起分別所有言說。宗泐謂從自心所現妄想色相分別自相、共相而生。三家皆言其以色相計著為因，非由外境自成言語。",
+    "terms": [
+     {
+      "term": "相言說",
+      "explanation": "依色相計著而生的言說。"
+     },
+     {
+      "term": "色相",
+      "explanation": "形色的相狀。"
+     },
+     {
+      "term": "計著",
+      "explanation": "執取不放。"
+     },
+     {
+      "term": "自心所現",
+      "explanation": "自心顯現。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0075",
+     "quote": "記曰：此示言說妄想相也。",
+     "supports": "德清：妄見相貌起分別"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0057",
+     "quote": "相言說者，妄想計著色相而生，謂依現前實境，而起分別所有言說也。",
+     "supports": "函是：依現前實境起分別"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0051",
+     "quote": "相言說者，謂從自心所現妄想色相，分別自相、共相而生也。",
+     "supports": "宗泐：分別自相共相"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、自妄想色相計著生。",
+    "q3_attribution": "釋相言說；德清、函是、宗泐解。（回對 X17n0326_j03_p0075、X18n0334_j03_p0057、T39n1789_j02_p0051）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：相言說→已釋；色相→已釋；計著→已釋；自心所現→已釋；妄想→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  }
+ ]
+}

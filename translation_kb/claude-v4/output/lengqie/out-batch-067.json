@@ -1,0 +1,1088 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0670",
+ "batch_no": 67,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T16n0670_002_p0003_s006",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "未來與現在的菩薩摩訶薩，不應該對此生起我見的執著。",
+    "colloquial_translation": "不論是將來的還是現在的大菩薩，都不應該在這上面生出『有我』的執著。",
+    "dharma_analysis": "誡勿起我見。智旭謂如來藏門乃離妄想無所有境界，不同外道所計之我，故未來現在菩薩不應於此而作我見計著。德清亦云此亦隨順方便、本無實法，當依於義莫著言說，不應作我見計著。",
+    "terms": [
+     {
+      "term": "我見",
+      "explanation": "執有實我的見解。"
+     },
+     {
+      "term": "計著",
+      "explanation": "執取為實。"
+     },
+     {
+      "term": "如來藏門",
+      "explanation": "能通入如來藏的法門。"
+     },
+     {
+      "term": "方便",
+      "explanation": "隨機施設的善巧。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法者。"
+     },
+     {
+      "term": "菩薩",
+      "explanation": "求覺的大士。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0018",
+     "quote": "是故未來現在菩薩，不應於此如來藏而作我見計著也。",
+     "supports": "智旭：不應於此作我見計著"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0018",
+     "quote": "而此如來藏門，乃是離妄想無所有境界，不同外道所計之我。",
+     "supports": "智旭：藏門非外道所計之我"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0010",
+     "quote": "此亦隨順方便本無實法，是故汝等當依於義莫著言說，不應作我見計著。",
+     "supports": "德清：依義莫著、不作我見"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、未來菩薩；二、現在菩薩；三、不應作我見計著。",
+    "q3_attribution": "勸誡；智旭、德清解。（回對 X17n0329_j02_p0018、X17n0326_j03_p0010）",
+    "q4_landing": "保留「不應」的否定勸誡。",
+    "q5_terms": "專名清單：我見→已釋；計著→已釋；如來藏門→已釋；方便→已釋；妄想→已釋；外道→已釋；菩薩→已釋；如來→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0003_s007",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "譬如製陶的人，在同一團泥上，用人工、水、木、輪子、繩索等方便，做出種種器皿。",
+    "colloquial_translation": "好比做陶器的師傅，用同一團泥巴，靠著人力、水、木棍、轉輪和繩子這些方法，做出各種各樣的器皿。",
+    "dharma_analysis": "舉陶家喻。德清謂泥本是一、隨緣故器異，以況法本不異、異自機耳。宗泐云泥聚一也，本無定器，陶家以作工方便故成種種器。智旭亦謂泥聚無性，隨諸方便作種種器，而種種器無非泥聚。",
+    "terms": [
+     {
+      "term": "陶家",
+      "explanation": "製陶的匠人。"
+     },
+     {
+      "term": "泥聚",
+      "explanation": "一團泥。"
+     },
+     {
+      "term": "方便",
+      "explanation": "成事的方法。"
+     },
+     {
+      "term": "隨緣",
+      "explanation": "隨順因緣。"
+     },
+     {
+      "term": "無性",
+      "explanation": "沒有固定自體。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0012",
+     "quote": "如陶家作器，泥本是一，隨緣故器異。",
+     "supports": "德清：泥一器異、法一機異"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0010",
+     "quote": "泥聚一也，本無定器，陶家以作工方便故成種種器，喻法無我亦一也，本無定名，以智慧方便說種種名，如前空、無相至涅槃等是也。",
+     "supports": "宗泐：泥一、方便故成諸器"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0021",
+     "quote": "疏曰：泥聚無性，隨諸方便作種種器，而種種器無非泥聚。",
+     "supports": "智旭：器無非泥聚"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、泥聚；二、人工；三、水；四、木；五、輪；六、繩；七、作種種器。",
+    "q3_attribution": "舉喻；德清、宗泐、智旭解。（回對 X17n0326_j03_p0012、T39n1789_j02_p0010、X17n0329_j02_p0021）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：陶家→已釋；泥聚→已釋；方便→已釋；隨緣→已釋；無性→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0003_s008",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "如來也是這樣，在遠離一切妄想相的法無我上，用種種智慧與善巧方便，或說如來藏，或說無我。",
+    "colloquial_translation": "如來也是如此：在超離一切虛妄分別的『法無我』之上，憑著種種智慧和善巧的方法，有時說『如來藏』，有時說『無我』。",
+    "dharma_analysis": "法合。德清引唐譯云如來於遠離一切分別相無我法中，以種種智慧方便善巧，或說如來藏、或說無我，種種名字各有差別。宗泐云喻法無我亦一也，本無定名，以智慧方便說種種名。智旭謂種種名皆法無我如來之藏。",
+    "terms": [
+     {
+      "term": "法無我",
+      "explanation": "諸法無有實我。"
+     },
+     {
+      "term": "妄想相",
+      "explanation": "虛妄分別之相。"
+     },
+     {
+      "term": "善巧方便",
+      "explanation": "隨機引導的智巧。"
+     },
+     {
+      "term": "如來藏",
+      "explanation": "眾生本具的如來體性。"
+     },
+     {
+      "term": "無我",
+      "explanation": "沒有實我。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     },
+     {
+      "term": "智慧",
+      "explanation": "照了諸法的智。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0012",
+     "quote": "故唐譯云：如來亦爾，於遠離一切分別相無我法中，以種種智慧方便善巧，或說如來藏、或說為無我，種種名字各有差別。",
+     "supports": "德清引唐譯：方便或說藏或無我"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0010",
+     "quote": "泥聚一也，本無定器，陶家以作工方便故成種種器，喻法無我亦一也，本無定名，以智慧方便說種種名，如前空、無相至涅槃等是也。",
+     "supports": "宗泐：法一名多"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0021",
+     "quote": "法無我如來藏，離一切妄想相故。",
+     "supports": "智旭：法無我離妄想故隨說種種名"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0021",
+     "quote": "豈同外道所說之我，或人或相續乃至或自在等耶？",
+     "supports": "智旭：不同外道之我"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、法無我；二、離一切妄想相；三、智慧；四、善巧方便；五、或說如來藏；六、或說無我。",
+    "q3_attribution": "法合；德清引唐譯、宗泐、智旭解。（回對 X17n0326_j03_p0012、T39n1789_j02_p0010、X17n0329_j02_p0021）",
+    "q4_landing": "保留「離」的遮遣。",
+    "q5_terms": "專名清單：法無我→已釋；妄想相→已釋；善巧方便→已釋；如來藏→已釋；無我→已釋；如來→已釋；智慧→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0003_s009",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "因為這樣的因緣，所以說如來藏，不同於外道所說的我。",
+    "colloquial_translation": "正因為這個緣故，佛才講如來藏，這和外道講的那個『我』並不相同。",
+    "dharma_analysis": "結歸不同外道。德清謂如來為開引計我諸外道故說如來藏，豈同外道所說我耶；如來以實智證理故法無不徹、權智說法故機無不宜。宗泐云名雖不同義則是一，蓋開引著我外道說如來藏，本令離著。",
+    "terms": [
+     {
+      "term": "因緣",
+      "explanation": "說法的緣由。"
+     },
+     {
+      "term": "實智權智",
+      "explanation": "證理之根本智與說法之方便智。"
+     },
+     {
+      "term": "開引",
+      "explanation": "開導引入。"
+     },
+     {
+      "term": "著我",
+      "explanation": "執著有我。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法者。"
+     },
+     {
+      "term": "如來藏",
+      "explanation": "眾生本具的如來體性。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0012",
+     "quote": "然如來以實智證理故法無不徹，權智說法故機無不宜。",
+     "supports": "德清：實智證理權智說法"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0012",
+     "quote": "故云：如來為開引計我諸外道故說如來藏，令離不實我見妄想入三解脫，疾得無上菩提也。",
+     "supports": "德清：豈同外道所說我"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0010",
+     "quote": "故結云「或說如來藏、或說無我。」",
+     "supports": "宗泐：名異義一、開引令離著"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、因緣；二、說如來藏；三、不同外道所說之我。",
+    "q3_attribution": "結判不同；德清、宗泐解。（回對 X17n0326_j03_p0012、T39n1789_j02_p0010）",
+    "q4_landing": "保留「不同」的否定判別。",
+    "q5_terms": "專名清單：因緣→已釋；實智權智→已釋；開引→已釋；著我→已釋；外道→已釋；如來藏→已釋；如來→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0003_s010",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "這叫作說如來藏。",
+    "colloquial_translation": "這就是所謂的宣說如來藏。",
+    "dharma_analysis": "收結說藏之名。智旭云佛所說如來藏，正是二無我之所顯，而佛所說二無我離妄想境界，乃名為如來藏耳。函是亦謂此申明如來種種方便互相發明清淨我相。聽者宜循此名而知藏與無我不相違。",
+    "terms": [
+     {
+      "term": "如來藏",
+      "explanation": "眾生本具的如來體性。"
+     },
+     {
+      "term": "二無我",
+      "explanation": "人無我與法無我。"
+     },
+     {
+      "term": "清淨我",
+      "explanation": "離染的常住真我。"
+     },
+     {
+      "term": "方便",
+      "explanation": "隨機施設的善巧。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "無我",
+      "explanation": "沒有實我。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0025",
+     "quote": "是故應知佛所說如來藏，正是二無我之所顯。",
+     "supports": "智旭：藏是二無我所顯"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0025",
+     "quote": "而佛所說二無我，離妄想境界，乃名為如來藏耳。",
+     "supports": "智旭：二無我離妄乃名藏"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0014",
+     "quote": "此復申明如來種種智慧善巧方便，或說無我，或說如來藏，互相發明如來清淨我相，開引計我外道，令離不實我見，故終曰當依無我如來之藏，此決定義也。",
+     "supports": "函是：互相發明清淨我相"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、結名說如來藏。",
+    "q3_attribution": "結名；智旭、函是解。（回對 X17n0329_j02_p0025、X18n0334_j03_p0014）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：如來藏→已釋；二無我→已釋；清淨我→已釋；方便→已釋；妄想→已釋；無我→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0003_s011",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "為了開導引入那些執著有我的外道的緣故，宣說如來藏，使他們離開不實的我見妄想，進入三解脫門的境界，期望他們迅速證得阿耨多羅三藐三菩提，因此如來、應供、等正覺才作這樣的宣說，說如來之藏。",
+    "colloquial_translation": "佛之所以講如來藏，是為了引導那些執著有個『我』的外道，讓他們拋掉虛假的我見和妄想，走入三解脫門的境界，盼望他們很快成就無上正等正覺；所以佛才這樣宣說如來藏。",
+    "dharma_analysis": "明說藏之用意。智旭謂正為外道妄計人我法我，故說如來藏以開悟引導，令離二種我見妄想，入空、無相、無願三解脫門，即得無上菩提。德清釋三解脫：自性清淨故云空，離一切相故云無相，眾生性自具足、不假外求故云無願。宗泐則以性淨、圓淨、方便淨三解脫釋之，與德清異。",
+    "terms": [
+     {
+      "term": "三解脫門",
+      "explanation": "空、無相、無願三門。"
+     },
+     {
+      "term": "人我法我",
+      "explanation": "執人與法為實。"
+     },
+     {
+      "term": "無上菩提",
+      "explanation": "無上正覺。"
+     },
+     {
+      "term": "阿耨多羅三藐三菩提",
+      "explanation": "無上正等正覺。"
+     },
+     {
+      "term": "菩提",
+      "explanation": "覺悟。"
+     },
+     {
+      "term": "性淨圓淨方便淨",
+      "explanation": "三種解脫。"
+     },
+     {
+      "term": "如來藏",
+      "explanation": "眾生本具的如來體性。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "自性",
+      "explanation": "事物自有的體性。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法者。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0025",
+     "quote": "疏曰：正為外道妄計人我、法我，故說如來藏以開悟而引導之，令離不實二種我見妄想，令入空、無相、無願三解脫門，令其即得無上菩提。",
+     "supports": "智旭：為破二我見、入三解脫"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0012",
+     "quote": "三解脫者，謂如來藏自性清淨故云空，離一切相故云無相，眾生性自具足不假外求故云無願。",
+     "supports": "德清：三解脫依藏性義"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0010",
+     "quote": "三解脫者，性淨解脫、圓淨解脫、方便淨解脫也。",
+     "supports": "宗泐：性淨、圓淨、方便淨"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、開引計我外道；二、離不實我見妄想；三、入三解脫門；四、疾得菩提；五、如來應供等正覺如是說。",
+    "q3_attribution": "明用意；智旭、德清解三解脫，宗泐異說並陳。（回對 X17n0329_j02_p0025、X17n0326_j03_p0012、T39n1789_j02_p0010）",
+    "q4_landing": "保留「離」的遮遣。",
+    "q5_terms": "專名清單：三解脫門→已釋；人我法我→已釋；無上菩提→已釋；阿耨多羅三藐三菩提→已釋；菩提→已釋；性淨圓淨方便淨→已釋；如來藏→已釋；妄想→已釋；自性→已釋；如來→已釋；外道→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0003_s012",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "如果不是這樣，就與外道所說的我相同了。",
+    "colloquial_translation": "要是不這樣講，那就和外道講的『我』沒有分別了。",
+    "dharma_analysis": "反顯正義。智旭謂若不如是方便善說，則一向說有、一向說空，反同於外道。德清云如來說法乃以實相印印定諸法，故皆與實相不相違背；外道無此法印，故曰不如是則同外道，以此誡識法者。",
+    "terms": [
+     {
+      "term": "實相印",
+      "explanation": "以諸法實相為印證。"
+     },
+     {
+      "term": "法印",
+      "explanation": "判定佛法的印記。"
+     },
+     {
+      "term": "一向說有一向說空",
+      "explanation": "偏執一邊之說。"
+     },
+     {
+      "term": "方便",
+      "explanation": "隨機施設的善巧。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法者。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0025",
+     "quote": "若不如是方便善說，則一向說有，一向說空，反同於外道矣。",
+     "supports": "智旭：偏說有空反同外道"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0014",
+     "quote": "謂如來說法，乃以實相印印定諸法，故隨其所說，皆與實相不相違背。",
+     "supports": "德清：實相印定故不違實相"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0014",
+     "quote": "外道無此法印，故曰不如是則同外道。",
+     "supports": "德清：無此法印故同外道"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、不如是；二、則同外道所說之我。",
+    "q3_attribution": "反顯；智旭、德清解。（回對 X17n0329_j02_p0025、X17n0326_j03_p0014）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：實相印→已釋；法印→已釋；一向說有一向說空→已釋；方便→已釋；外道→已釋；如來→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0003_s013",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "因此，大慧！",
+    "colloquial_translation": "所以呀，大慧！",
+    "dharma_analysis": "以「是故」結上而呼名。前明藏與外道我之別，至此呼大慧付以勸誡。呼聲令聽者承前所辨之義收心聽受，知勸誡乃由辨異而起，非泛泛之語。",
+    "terms": [
+     {
+      "term": "當機",
+      "explanation": "聞法請法的主要對象。"
+     },
+     {
+      "term": "勸誡",
+      "explanation": "勸勉與告誡。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法者。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "呼告與承接兩項。",
+    "q3_attribution": "承接呼告（查過 X17n0326_j03_p0013、X17n0329_j02_p0024）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：當機→已釋；勸誡→已釋；外道→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_002_p0003_s014",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "為了離開外道見解的緣故，應當依止無我的如來之藏。」",
+    "colloquial_translation": "為了擺脫外道的錯誤見解，應當依靠這個『無我的如來藏』。」",
+    "dharma_analysis": "勸依無我如來藏。智旭謂是故應知佛所說如來藏正是二無我之所顯。函是云開引計我外道令離不實我見，故終曰當依無我如來之藏，此決定義。德清謂懼如來藏乃佛性在纏之名，眾生識藏乃如來，故云如來之藏，依主釋。",
+    "terms": [
+     {
+      "term": "無我如來之藏",
+      "explanation": "以無我顯的如來藏。"
+     },
+     {
+      "term": "在纏",
+      "explanation": "佛性處於煩惱纏縛中。"
+     },
+     {
+      "term": "依主釋",
+      "explanation": "梵語複合詞的解釋法。"
+     },
+     {
+      "term": "決定義",
+      "explanation": "確定不移的義理。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法者。"
+     },
+     {
+      "term": "如來藏",
+      "explanation": "眾生本具的如來體性。"
+     },
+     {
+      "term": "二無我",
+      "explanation": "人無我與法無我。"
+     },
+     {
+      "term": "無我",
+      "explanation": "沒有實我。"
+     },
+     {
+      "term": "識藏",
+      "explanation": "藏識。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0025",
+     "quote": "是故應知佛所說如來藏，正是二無我之所顯。",
+     "supports": "智旭：藏由二無我所顯"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0014",
+     "quote": "此復申明如來種種智慧善巧方便，或說無我，或說如來藏，互相發明如來清淨我相，開引計我外道，令離不實我見，故終曰當依無我如來之藏，此決定義也。",
+     "supports": "函是：終曰依無我藏、決定義"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0014",
+     "quote": "痛令識法者，懼如來藏乃佛性在纏之名，謂眾生識藏乃如來也，故云如來之藏。",
+     "supports": "德清：如來藏為佛性在纏之名"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、離外道見；二、依無我如來之藏。",
+    "q3_attribution": "勸依結語；智旭、函是、德清解。（回對 X17n0329_j02_p0025、X18n0334_j03_p0014、X17n0326_j03_p0014）",
+    "q4_landing": "保留「離」的遮遣。",
+    "q5_terms": "專名清單：無我如來之藏→已釋；在纏→已釋；依主釋→已釋；決定義→已釋；外道→已釋；如來藏→已釋；二無我→已釋；無我→已釋；識藏→已釋；如來→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0004_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "那時，世尊想要重新宣明這個義理，而說偈頌道：",
+    "colloquial_translation": "這時，世尊想把這番道理再闡明一次，就用偈頌說道：",
+    "dharma_analysis": "長行轉偈。如來藏與外道我之辨既明，世尊復以偈重宣，使聽者就簡要之語而總持其旨。散文詳陳理路，偈頌則撮舉要目，便於憶念，不致忘失正邪之分，亦可持誦思惟其中的義理。",
+    "terms": [
+     {
+      "term": "重頌",
+      "explanation": "以偈重述前義。"
+     },
+     {
+      "term": "長行",
+      "explanation": "經中直述的散文。"
+     },
+     {
+      "term": "總持",
+      "explanation": "總攝受持。"
+     },
+     {
+      "term": "如來藏",
+      "explanation": "眾生本具的如來體性。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法者。"
+     },
+     {
+      "term": "偈",
+      "explanation": "頌文。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "敘述一項：欲重宣而說偈。",
+    "q3_attribution": "長行轉偈的敘述語（查過 X17n0326_j03_p0015、X17n0329_j02_p0027）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：重頌→已釋；長行→已釋；總持→已釋；如來藏→已釋；外道→已釋；偈→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_002_p0005_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "「人、相續、陰，緣與微塵，勝性與自在天所作，都是自心量起的妄想。」",
+    "colloquial_translation": "「所謂『人』、『相續的生命』、『五陰』，以及各種因緣、極微、勝性、自在天創造等說法，都只是自己心裡虛妄分別出來的。」",
+    "dharma_analysis": "偈頌破二我。智旭謂人即士夫、相續即壽命、陰即眾生，皆人我執；緣、微塵、勝性、大自在謂彼為能作者，皆法我執，二執皆妄想分別。宗泐云此我陰相續不斷，外道計從邪因緣與微塵及勝自在天所作，不知但心量妄想。函是亦謂異緣即數論三德。",
+    "terms": [
+     {
+      "term": "人我法我",
+      "explanation": "執人與法為實。"
+     },
+     {
+      "term": "相續",
+      "explanation": "前後接續的生滅。"
+     },
+     {
+      "term": "陰",
+      "explanation": "五陰。"
+     },
+     {
+      "term": "微塵",
+      "explanation": "極微之物質。"
+     },
+     {
+      "term": "勝性",
+      "explanation": "外道所計生因。"
+     },
+     {
+      "term": "自在天",
+      "explanation": "外道所立的造物主。"
+     },
+     {
+      "term": "士夫",
+      "explanation": "人。"
+     },
+     {
+      "term": "心量妄想",
+      "explanation": "自心虛妄計度。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法者。"
+     },
+     {
+      "term": "數論",
+      "explanation": "外道學派之一。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "因緣",
+      "explanation": "親因與助緣。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0028",
+     "quote": "人即士夫，相續即壽命，陰即眾生，皆是人我執也。",
+     "supports": "智旭：人相續陰皆人我執"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0028",
+     "quote": "緣謂四大虗空及時方等微塵可知，勝即冥初自性，自在即大自在天，謂彼等為能作者，體實徧常，皆是法我執也。",
+     "supports": "智旭：緣等皆法我執"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0028",
+     "quote": "此人我、法我二執，皆是妄想分別，不達自心現量如來藏也。",
+     "supports": "智旭：二執皆妄想"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0013",
+     "quote": "此我陰相續不斷者，外道計此之法從邪因緣與微塵及勝自在天所作。",
+     "supports": "宗泐：外道計從邪因緣所作"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0016",
+     "quote": "異緣，即如數論之薩埵剌闍答摩，數論師執我思緣，此三事合成是也。",
+     "supports": "函是：異緣即數論三事"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、人；二、相續；三、陰；四、緣；五、微塵；六、勝性；七、自在作；八、心量妄想。",
+    "q3_attribution": "偈破二我；智旭、宗泐、函是解。（回對 X17n0329_j02_p0028、T39n1789_j02_p0013、X18n0334_j03_p0016）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：人我法我→已釋；相續→已釋；陰→已釋；微塵→已釋；勝性→已釋；自在天→已釋；士夫→已釋；心量妄想→已釋；外道→已釋；數論→已釋；妄想→已釋；因緣→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0006_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "那時，大慧菩薩摩訶薩觀察未來的眾生，又請問世尊說：「只願為我們宣說無間修行的法門，如諸菩薩摩訶薩修行者的大方便。」",
+    "colloquial_translation": "這時大慧大菩薩考慮到未來的眾生，又向佛請求：「希望您為我們講說怎樣不間斷地修行，也就是大菩薩修行者所用的重要方法。」",
+    "dharma_analysis": "請問修行無間。德清謂顯理已極，大慧因觀未來眾生亦有頓根可成熟者，故特請修行無間。宗泐云菩提是道果，果非因行莫成、行非方便莫進，故為來世之機伸此請；無間者無間雜間斷也。函是則謂無間於自性、順性起修，非外作因緣。智旭云前明依無我藏，今問何方便如實修行乃能無間趣入。",
+    "terms": [
+     {
+      "term": "修行無間",
+      "explanation": "不間斷地修行。"
+     },
+     {
+      "term": "大方便",
+      "explanation": "殊勝的修行方法。"
+     },
+     {
+      "term": "頓根",
+      "explanation": "能頓悟的根器。"
+     },
+     {
+      "term": "自性",
+      "explanation": "本具的體性。"
+     },
+     {
+      "term": "道果",
+      "explanation": "修道所成之果。"
+     },
+     {
+      "term": "菩提",
+      "explanation": "覺悟。"
+     },
+     {
+      "term": "方便",
+      "explanation": "引導與成就的方法。"
+     },
+     {
+      "term": "五法",
+      "explanation": "名、相、妄想、正智、如如。"
+     },
+     {
+      "term": "因緣",
+      "explanation": "親因與助緣。"
+     },
+     {
+      "term": "無我",
+      "explanation": "沒有實我。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0022",
+     "quote": "問曰：前說唯心識觀、聖智、三相、二無我觀等，皆其行也。",
+     "supports": "德清：問答辨何以特指此為行"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0022",
+     "quote": "今從生滅會歸一心真源，顯理已極，故大慧因前五無間種性，故觀未來眾生亦有頓根可成熟者，故此特請修行無間，亦如前為諸菩薩所說修行大方便門，令其頓悟。",
+     "supports": "德清：顯理已極故請修行無間"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0015",
+     "quote": "大慧既聞入三解脫門疾得菩提，菩提是道果，果非因行莫成，行非方便莫進，故為來世之機伸此請也。",
+     "supports": "宗泐：為來世之機請行"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0015",
+     "quote": "無間者，無間雜間斷也。",
+     "supports": "宗泐：無間即不間斷"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0020",
+     "quote": "無間者，無間於自性，順性起修，非外作因緣也。",
+     "supports": "函是：順性起修"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0032",
+     "quote": "然此如來藏第一義心，具何方便如實修行，乃能無間趣入？",
+     "supports": "智旭：問以何方便無間趣入"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、觀未來眾生；二、復請世尊；三、修行無間；四、大方便。",
+    "q3_attribution": "啟請修行；德清、宗泐、函是、智旭解。（回對 X17n0326_j03_p0022、T39n1789_j02_p0015、X18n0334_j03_p0020、X17n0329_j02_p0032）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：修行無間→已釋；大方便→已釋；頓根→已釋；自性→已釋；道果→已釋；菩提→已釋；方便→已釋；五法→已釋；因緣→已釋；無我→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0007_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "佛告訴大慧：「菩薩摩訶薩成就四種法，便能得到修行者的大方便。",
+    "colloquial_translation": "佛告訴大慧：「大菩薩只要圓滿了四種法，就能得到修行者的重要方法。",
+    "dharma_analysis": "總標四法。德清謂未來之機非上根大智不能頓入唯心法門，故云成就四法得修行者大方便；有絲毫不透即為有間。宗泐云方便多門，四法乃方便之大，故與他方便不同，四者不出修性因果，全性起修、從因至果。",
+    "terms": [
+     {
+      "term": "四法",
+      "explanation": "下列四種修行法。"
+     },
+     {
+      "term": "大方便",
+      "explanation": "殊勝的修行方法。"
+     },
+     {
+      "term": "唯心法門",
+      "explanation": "一切唯心的教法。"
+     },
+     {
+      "term": "修性因果",
+      "explanation": "修與性、因與果。"
+     },
+     {
+      "term": "全性起修",
+      "explanation": "依本性而起修行。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0024",
+     "quote": "記曰：此正示行相能觀之智有四也。",
+     "supports": "德清：能觀之智有四"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0024",
+     "quote": "未來之機，非上根大智，不能頓入唯心法門，故云菩薩摩訶薩成就四法，得修行者大方便。",
+     "supports": "德清：成就四法方得大方便"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0017",
+     "quote": "答中言成就四法是大方便者，方便多門，四法乃方便之大，故與其他方便不同。",
+     "supports": "宗泐：四法乃方便之大"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0017",
+     "quote": "然此四者不出修性因果，謂全性起修，從因至果也。",
+     "supports": "宗泐：全性起修從因至果"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、成就四法；二、得修行者大方便。",
+    "q3_attribution": "總標；德清、宗泐解。（回對 X17n0326_j03_p0024、T39n1789_j02_p0017）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：四法→已釋；大方便→已釋；唯心法門→已釋；修性因果→已釋；全性起修→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0007_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "哪四種呢？",
+    "colloquial_translation": "是哪四種呢？",
+    "dharma_analysis": "自設徵問以引出四法。數目既標而名目未明，故以「云何為四」承之，令聽者凝心以待列舉；問語簡短，重在使人注意所聞四法的先後次第。",
+    "terms": [
+     {
+      "term": "四法",
+      "explanation": "下列四種修行法。"
+     },
+     {
+      "term": "徵",
+      "explanation": "設問以引起解說。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "問句一項。",
+    "q3_attribution": "徵起四法（查過 X17n0326_j03_p0023、X17n0329_j02_p0035）",
+    "q4_landing": "譯文依經文詞序，未增義。",
+    "q5_terms": "專名清單：四法→已釋；徵→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_002_p0007_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "就是：善於分別自心所顯現、觀察外在性法並非實有、離開生住滅的見解、得到自覺聖智的善樂，這叫作菩薩摩訶薩成就四種法，得到修行者的大方便。",
+    "colloquial_translation": "就是：善於明辨一切是自心顯現、看清心外事物並非真有、超越『生、住、滅』的見解、獲得自己親證的聖者智慧之樂；大菩薩具足這四樣，就得到修行者的重要方法。",
+    "dharma_analysis": "列四法。函是謂善分別自心現乃知三界皆唯識現；觀外性非性謂外一切性悉如夢幻；離生住滅見謂既知無性皆唯自心則諸識不起；自覺聖智善樂謂自覺聖智如日處空、任運得法樂。德清以初二法當空觀、假觀二義。宗泐云四者不出修性因果。",
+    "terms": [
+     {
+      "term": "自心現",
+      "explanation": "自心所顯現。"
+     },
+     {
+      "term": "外性非性",
+      "explanation": "心外之法無實自性。"
+     },
+     {
+      "term": "生住滅",
+      "explanation": "事物的生起、存續、壞滅。"
+     },
+     {
+      "term": "自覺聖智",
+      "explanation": "內證的聖智。"
+     },
+     {
+      "term": "善樂",
+      "explanation": "寂靜安樂。"
+     },
+     {
+      "term": "唯識",
+      "explanation": "一切唯識所現。"
+     },
+     {
+      "term": "空觀假觀",
+      "explanation": "觀空與觀假的觀行。"
+     },
+     {
+      "term": "三界",
+      "explanation": "欲、色、無色界。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0022",
+     "quote": "善分別自心現，謂知三界皆唯識現，非由別因也。",
+     "supports": "函是：知三界唯識現"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0022",
+     "quote": "觀外性非性，謂外一切性，悉如夢幻，無有自性也。",
+     "supports": "函是：外性如夢幻"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0022",
+     "quote": "離生住滅見，謂既知一切性無性，皆唯自心，則諸識不起，於爾𦦨法，無所攝受也。",
+     "supports": "函是：諸識不起"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j03_p0022",
+     "quote": "自覺聖智善樂，謂既知三界唯識，一切性無自性，諸識不生，則自覺聖智，如日處空，自然得自在法樂也。",
+     "supports": "函是：聖智如日得法樂"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0026",
+     "quote": "此當空觀義也。",
+     "supports": "德清：初法當空觀"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j03_p0028",
+     "quote": "無性故假，此當假觀義也。",
+     "supports": "德清：次法當假觀"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0017",
+     "quote": "然此四者不出修性因果，謂全性起修，從因至果也。",
+     "supports": "宗泐：四法不出修性因果"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "朗讀通順。",
+    "q2_enumeration": "一、善分別自心現；二、觀外性非性；三、離生住滅見；四、得自覺聖智善樂。",
+    "q3_attribution": "列四法；函是、德清、宗泐解。（回對 X18n0334_j03_p0022、X17n0326_j03_p0026、X17n0326_j03_p0028、T39n1789_j02_p0017）",
+    "q4_landing": "保留「非」「離」的遮遣。",
+    "q5_terms": "專名清單：自心現→已釋；外性非性→已釋；生住滅→已釋；自覺聖智→已釋；善樂→已釋；唯識→已釋；空觀假觀→已釋；三界→已釋。",
+    "q6_redundancy": "直譯、白話、法義各有分工。"
+   }
+  }
+ ]
+}
