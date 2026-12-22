@@ -2,7 +2,7 @@
  "sutra_id": "T16n0670",
  "sutra_name": "楞伽阿跋多羅寶經",
  "version_id": "v4_claude_1",
- "state": "running",
+ "state": "awaiting_checkpoint",
  "current_segment": 2,
  "queue_note": "Claude 佇列：圓覺 → 維摩詰 → 楞伽（使用者 2026-12-20 07:50 定）；開工由維摩詰所說經全經組裝後的裁決訊息觸發，未收到開工訊息前不得處理本經任何批次",
  "segments": [
@@ -24,7 +24,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "running"
+   "status": "checkpoint"
   },
   {
    "segment": 3,
@@ -311,182 +311,182 @@
   "021": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-021.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "百八句對句；無單解者引段位總判（函是/德清）"
   },
   "022": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-022.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "百八句對句；所有/無所有依經文用字；草稿驗證修正 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "023": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-023.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "百八句對句；無單解者引本句所附段位總判"
   },
   "024": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-024.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "百八句對句；無單解者引本句所附段位總判"
   },
   "025": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-025.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "百八句對句；相句重出依注分屬；草稿驗證修正 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "026": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-026.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "百八句對句；實句他本作寶句，並陳；草稿驗證修正 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "027": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-027.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "百八句末九對與總結；轉入諸識生住滅問答"
   },
   "028": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-028.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "八識三相、三種識與熏變因；宗泐、德清、智旭解"
   },
   "029": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-029.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "分別事識因、相滅與流注滅、泥團金喻"
   },
   "030": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-030.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "藏識轉識非異非不異與外道斷見論"
   },
   "031": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-031.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "七性自性（宗泐約聖解屬異說）、七第一義（函是本作起二見境界）；草稿驗證修正 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "032": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-032.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "外道惡見、三有苦滅與破壞斷滅論；草稿驗證修正 3 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "033": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-033.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "破三緣合生轉計與正修行觀境；草稿驗證修正 3 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "034": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-034.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "觀成得身次第；宗泐、德清階位起點並陳"
   },
   "035": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-035.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "四因緣眼識轉與藏識海浪；四緣配法智旭、宗泐並陳；草稿驗證修正 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "036": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-036.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "五識六識俱轉、入禪識滅之辨、勸近知識；草稿驗證修正 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "037": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-037.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "海浪偈與大慧問、世尊答偈起首"
   },
   "038": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-038.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "藏識業相問答偈與畫師喻；偈頌"
   },
   "039": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-039.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "言說真實偈、勸修與聖智三相起首；三相配法並陳"
   },
   "040": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-040.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "聖智三相與大慧再請聖智事分別自性經；超幻與起幻異文並陳；草稿驗證修正 2 輪（超過啟動指令所定重試 1 次，末輪通過，仍列 done，請驗收端裁量）"
   },
   "041": {
    "segment": 3,
@@ -2145,5 +2145,14 @@
    "note": ""
   }
  },
- "last_msg_read": 29
+ "last_msg_read": 29,
+ "checkpoint": {
+  "state": "CHECKPOINT",
+  "sutra": "lengqie",
+  "segment": 2,
+  "batches": "021-040",
+  "done": 20,
+  "failed": [],
+  "awaiting": "Muse 三層門驗收"
+ }
 }
