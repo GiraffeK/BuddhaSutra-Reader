@@ -56,7 +56,21 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "checkpoint"
+   "status": "checkpoint",
+   "rework_done": true,
+   "rework_report": {
+    "msg": 35,
+    "batch-099": {
+     "檢查": "15 句逐句：點名歸屬回對摘錄原文與段號、引文是否覆蓋主張、呼告/設問是否預演下文、列舉與名相條",
+     "改動": "15 句全數修訂。p0079_s010（虛構歸屬）刪德清歸屬與預演，改無引據；s013、s016 呼告同改無引據。s006、s011、s014、s017 設問刪下文答義，只留定位與段判。s009 覓心引文改引「祖云」句；s014、s018 補引凡夫/外道常執、相起即不起判釋句；s008 補「此以理言之」。s081_001 四論逐項引足，加經文/牒文異文考；s018 加「無常常」斷句考異"
+    },
+    "batch-100": {
+     "檢查": "15 句逐句，同上五項",
+     "改動": "13 句修訂，p0082_s004、s005 回對後維持。p0084_s001（虛構歸屬）刪德清、宗泐歸屬，改無引據；p0083_s001–s003、p0084_s002、p0085_s002 刪不對位歸屬或預演，改無引據。p0081_s002 更正智旭「二十三法由冥諦所生」並補數論、勝論引句；s081_003、p0082_s002、s003 引文補足（四果逐項引）；p0085_s003 刪下文人天七返之述"
+    },
+    "重試": "驗證器重跑：兩批首跑未過（字數下限、核心詞立條、句首、引文起點），修三輪後兩批皆 PASS，超出每批 1 次上限",
+    "用量": "本端讀不到 /usage 週額度與 session token 數"
+   }
   },
   {
    "segment": 6,
@@ -1018,8 +1032,8 @@
    "status": "done",
    "output_file": "output/lengqie/out-batch-099.json",
    "self_check": "pass",
-   "retries": 4,
-   "note": "句首、引文跨句與起點、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
+   "retries": 3,
+   "note": "msg-035 返工；驗證修正 3 輪（超過每批 1 次上限），末輪 PASS；詳見第 5 段 rework_report"
   },
   "100": {
    "segment": 5,
@@ -1027,8 +1041,8 @@
    "status": "done",
    "output_file": "output/lengqie/out-batch-100.json",
    "self_check": "pass",
-   "retries": 5,
-   "note": "引據段號、引文起點、句首、字數；段末自檢修訂句首／歸屬／引據（輪數為約值）"
+   "retries": 3,
+   "note": "msg-035 返工；驗證修正 3 輪（超過每批 1 次上限），末輪 PASS；詳見第 5 段 rework_report"
   },
   "101": {
    "segment": 6,
@@ -2147,14 +2161,14 @@
    "note": ""
   }
  },
- "last_msg_read": 34,
+ "last_msg_read": 35,
  "checkpoint": {
   "state": "CHECKPOINT",
   "sutra": "lengqie",
   "segment": 5,
-  "batches": "081-100",
-  "done": 20,
+  "batches": "099-100 返工",
+  "done": 2,
   "failed": [],
-  "awaiting": "Muse 三層門驗收"
+  "awaiting": "Muse 返工句複驗"
  }
 }
