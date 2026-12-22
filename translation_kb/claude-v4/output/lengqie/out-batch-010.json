@@ -1,0 +1,854 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0670",
+ "batch_no": 10,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T16n0670_001_p0025_s042",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "憑什麼說是空？",
+    "colloquial_translation": "為什麼說是空的？",
+    "dharma_analysis": "問端轉到世界與眾生的有相諸法。德清判此下十二句通問其生滅、常無常、真妄之別。函是解空為諸法性空，問眼前諸法分明而說空，是何道理。",
+    "terms": [
+     {
+      "term": "生滅",
+      "explanation": "事物的生起與滅去。"
+     },
+     {
+      "term": "空",
+      "explanation": "諸法無固定自性。"
+     },
+     {
+      "term": "性空",
+      "explanation": "本性空寂。"
+     },
+     {
+      "term": "常無常",
+      "explanation": "恆常與不恆常。"
+     },
+     {
+      "term": "真妄",
+      "explanation": "真實與虛妄。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0042",
+     "quote": "記曰：此十二句，通問世界眾生都是有相之法，因何而有生滅不生滅、常與無常、真妄之不同也。",
+     "supports": "十二句通問有相之法何以有諸多分別"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0044",
+     "quote": "空，謂諸法性空也。",
+     "supports": "空指諸法性空"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第四十句問，問空由何成；諸家分科或直解本句（回對 X17n0326_j01_p0042、X18n0334_j01_p0044）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：生滅→已釋；空→已釋；性空→已釋；常無常→已釋；真妄→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s043",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "什麼是剎那壞滅？",
+    "colloquial_translation": "一剎那就壞是什麼意思？",
+    "dharma_analysis": "承空再問無常之極細處。函是解剎那為微細念，念念不停。德清謂此二問蓋問依報世界何以有成住壞空。兩家一就念、一就世界。所問的是無常最細微的表現。",
+    "terms": [
+     {
+      "term": "剎那",
+      "explanation": "極短的時間。"
+     },
+     {
+      "term": "壞",
+      "explanation": "毀滅。"
+     },
+     {
+      "term": "依報",
+      "explanation": "所依的世界環境。"
+     },
+     {
+      "term": "成住壞空",
+      "explanation": "世界四階段。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0044",
+     "quote": "剎那，微細念也。",
+     "supports": "剎那指微細念"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0042",
+     "quote": "此蓋問依報世界為何而有成住壞空，特舉空壞以攝成住。",
+     "supports": "德清以空壞問依報成住壞空"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第四十一句問，問剎那滅壞；函是、德清兩說並陳（回對 X18n0334_j01_p0044、X17n0326_j01_p0042）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：剎那→已釋；壞→已釋；依報→已釋；成住壞空→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s044",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "什麼是胎藏的出生？",
+    "colloquial_translation": "胎裡出生是怎樣？",
+    "dharma_analysis": "由世界轉問眾生。函是解胎藏生為眾生分段生死。德清謂舉生以攝死，問正報眾生何以有生死遷流。生死的起端是此問的焦點。問者要明白生死遷流的緣由。",
+    "terms": [
+     {
+      "term": "胎藏生",
+      "explanation": "由母胎受生。"
+     },
+     {
+      "term": "分段生死",
+      "explanation": "有壽限形段的生死。"
+     },
+     {
+      "term": "正報",
+      "explanation": "眾生身心。"
+     },
+     {
+      "term": "遷流",
+      "explanation": "不停流轉。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0046",
+     "quote": "胎藏生，謂眾生分段生死也。",
+     "supports": "胎藏生指分段生死"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0042",
+     "quote": "云何胎藏生一句，問正報眾生為何而有生死遷流，蓋舉生以攝死耳。",
+     "supports": "舉生攝死問生死遷流"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第四十二句問，問生死胎藏；諸家分科或直解本句（回對 X18n0334_j01_p0046、X17n0326_j01_p0042）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：胎藏生→已釋；分段生死→已釋；正報→已釋；遷流→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s045",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "什麼是世間不動？",
+    "colloquial_translation": "世間「不動」是指什麼？",
+    "dharma_analysis": "前問遷流，此問不動。函是解國土屢遷而真性常住。德清謂世界眾生見今遷變無常，何以說常住不動，「世」字該有情無情二世間。此問與前句相對成一組。",
+    "terms": [
+     {
+      "term": "世不動",
+      "explanation": "世間常住不遷。"
+     },
+     {
+      "term": "真性",
+      "explanation": "真實本性。"
+     },
+     {
+      "term": "有情無情",
+      "explanation": "有情識與無情識者。"
+     },
+     {
+      "term": "常住",
+      "explanation": "恆常安住。"
+     },
+     {
+      "term": "國土",
+      "explanation": "世界。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0046",
+     "quote": "世不動，謂國土屢遷，而真性常住也。",
+     "supports": "國土屢遷而真性常住"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0042",
+     "quote": "云何世不動一句，義該上世界眾生見今而有遷變無常，為何而說常住不動，蓋世字指有情無情二世間。",
+     "supports": "問遷變中何以說不動"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第四十三句問，問世界不動；諸家分科或直解本句（回對 X18n0334_j01_p0046、X17n0326_j01_p0042）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：世不動→已釋；真性→已釋；有情無情→已釋；常住→已釋；國土→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s046",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "為什麼像幻術、夢境，像乾闥婆城，像世間炎熱時的陽焰，以及水中月光？",
+    "colloquial_translation": "為什麼說世界像幻像、像夢、像空中樓閣、像熱天的蜃氣，又像水裡的月影？",
+    "dharma_analysis": "連舉幻、夢、乾闥婆城、陽焰、水月五喻，問世間何以說為不實。函是以五喻總喻眾生與世界不實；德清謂有為諸法現今實有，何故說如幻不實。宗泐、如玘亦說此五喻皆喻世間生滅相無實義。問而未答，下續問覺知之智。",
+    "terms": [
+     {
+      "term": "幻",
+      "explanation": "幻術所現。"
+     },
+     {
+      "term": "夢",
+      "explanation": "睡中所見。"
+     },
+     {
+      "term": "乾闥婆城",
+      "explanation": "梵語 gandharva，蜃樓幻城。"
+     },
+     {
+      "term": "陽焰",
+      "explanation": "熱氣蒸騰似水的光影。"
+     },
+     {
+      "term": "水月",
+      "explanation": "水中月影。"
+     },
+     {
+      "term": "有為",
+      "explanation": "因緣造作之法。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "起與滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0046",
+     "quote": "幻夢、揵闥婆城、熱時𦦨、水月光，總喻眾生與世界不實也。",
+     "supports": "五喻總喻眾生世界不實"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j01_p0110",
+     "quote": "問此五喻，喻世間生滅相皆無實義。",
+     "supports": "五喻喻世間生滅相無實義"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0042",
+     "quote": "何因如幻夢下四句，唐譯云：云何諸世間如幻亦如夢等，意謂上諸眾生世界有為之法現今實有，為何而說如幻等不實。",
+     "supports": "問實有之法何以說如幻"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "五喻逐一譯出。",
+    "q2_enumeration": "幻、夢、乾闥婆城、陽焰、水月五喻全列，各立名相。",
+    "q3_attribution": "百八問偈中依經文問句順序第四十四句問，問五喻所喻；函是、宗泐、德清直解；德清所引唐譯標明。（回對 X18n0334_j01_p0046、T39n1789_j01_p0110、X17n0326_j01_p0042）",
+    "q4_landing": "落於下續問覺知，未述佛答。",
+    "q5_terms": "專名清單：幻→已釋；夢→已釋；乾闥婆城→已釋；陽焰→已釋；水月→已釋；有為→已釋；生滅→已釋。",
+    "q6_redundancy": "五喻、三家解、次第三層。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s047",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "為什麼說覺支以及菩提分？",
+    "colloquial_translation": "七覺支、菩提分又為何而說？",
+    "dharma_analysis": "由幻喻轉問能覺之法。函是解覺支、菩提皆指正智，即覺幻夢者。德清謂如何覺知上述世間諸法不實而當體常住，則為正智。問者要知道覺照的法門所指。",
+    "terms": [
+     {
+      "term": "覺支",
+      "explanation": "成就覺悟的支分。"
+     },
+     {
+      "term": "菩提分",
+      "explanation": "趣向覺悟的修行項目。"
+     },
+     {
+      "term": "正智",
+      "explanation": "如實的智慧。"
+     },
+     {
+      "term": "菩提",
+      "explanation": "覺悟。"
+     },
+     {
+      "term": "常住",
+      "explanation": "恆常安住。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0046",
+     "quote": "覺支、菩提，皆指正智，即覺幻夢者也。",
+     "supports": "覺支菩提指覺幻夢的正智"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0042",
+     "quote": "何因說覺支下二句，謂如何覺上世間諸法不實當體常住者則為正智，蓋覺支菩提總指正智也。",
+     "supports": "覺支菩提總指正智"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第四十五句問，問覺支與菩提分；諸家分科或直解本句（回對 X18n0334_j01_p0046、X17n0326_j01_p0042）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：覺支→已釋；菩提分→已釋；正智→已釋；菩提→已釋；常住→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s048",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "什麼是國土擾亂？",
+    "colloquial_translation": "國土動盪是怎麼回事？",
+    "dharma_analysis": "問世界不安的緣由。函是解國土亂為國土遷流；德清以「亂」即生滅不停。位置在覺支之問後、有見之問前，續問眾生對世界的見解。所問在世間為何不得安寧。",
+    "terms": [
+     {
+      "term": "國土亂",
+      "explanation": "世界遷流不安。"
+     },
+     {
+      "term": "遷流",
+      "explanation": "流轉變化。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "起滅不停。"
+     },
+     {
+      "term": "有見",
+      "explanation": "執諸法實有的見。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0046",
+     "quote": "國土亂，謂國土遷流。",
+     "supports": "國土亂指遷流"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0042",
+     "quote": "云何國土亂二句，謂如何見上世間諸法是實有無常者名為有見，蓋亂即生滅不停，有見即妄想分別也。",
+     "supports": "亂即生滅不停"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第四十六句問，問國土擾亂；諸家分科或直解本句（回對 X18n0334_j01_p0046、X17n0326_j01_p0042）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：國土亂→已釋；遷流→已釋；生滅→已釋；有見→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s049",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "什麼是起有的見解？",
+    "colloquial_translation": "「有見」怎麼生？",
+    "dharma_analysis": "承國土擾亂而問見。德清謂見世間法為實有無常名為有見，即妄想分別；宗泐、如玘解為諸法無體、何以作有見，有即三有。兩說一重分別、一重三有。",
+    "terms": [
+     {
+      "term": "作有見",
+      "explanation": "生起實有的見解。"
+     },
+     {
+      "term": "妄想分別",
+      "explanation": "虛妄的分別。"
+     },
+     {
+      "term": "三有",
+      "explanation": "欲有、色有、無色有。"
+     },
+     {
+      "term": "無體",
+      "explanation": "無實自體。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0042",
+     "quote": "云何國土亂二句，謂如何見上世間諸法是實有無常者名為有見，蓋亂即生滅不停，有見即妄想分別也。",
+     "supports": "有見即妄想分別"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j01_p0116",
+     "quote": "問諸法無體，何作有見？",
+     "supports": "問諸法無體何起有見"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第四十七句問，問有見從何生起；德清、宗泐兩說並陳（回對 X17n0326_j01_p0042、T39n1789_j01_p0116）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：作有見→已釋；妄想分別→已釋；三有→已釋；無體→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s050",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "什麼是不生滅，世間像空中花？",
+    "colloquial_translation": "世間如空花、不生不滅是怎麼說？",
+    "dharma_analysis": "問相與體的關係。德清判此下六句問如如。函是謂不生滅、虛空華皆指世間而言：世間本不生滅而妄見生滅，本如空華而妄見實有。此問引出覺知世間一層。",
+    "terms": [
+     {
+      "term": "不生滅",
+      "explanation": "無生起亦無滅壞。"
+     },
+     {
+      "term": "虛空華",
+      "explanation": "空中花影。"
+     },
+     {
+      "term": "如如",
+      "explanation": "真實如此的實性。"
+     },
+     {
+      "term": "妄見",
+      "explanation": "虛妄的知見。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0046",
+     "quote": "記曰：此六句問如如也。",
+     "supports": "此下六句問如如"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0048",
+     "quote": "不生滅、虗空華，皆指世間而言。",
+     "supports": "不生滅與空華皆指世間"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第四十八句問，問不生滅而世間如空花；諸家分科或直解本句（回對 X17n0326_j01_p0046、X18n0334_j01_p0048）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：不生滅→已釋；虛空華→已釋；如如→已釋；妄見→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s051",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "怎樣覺知世間？",
+    "colloquial_translation": "要怎麼看透這個世間？",
+    "dharma_analysis": "承上再問覺知。函是解覺世間為覺此不生滅如空華之世間。宗泐、如玘亦云問眾生云何覺知世法。位置在體相之問後、離字之問前。問者所求是看透世相的方法。",
+    "terms": [
+     {
+      "term": "覺世間",
+      "explanation": "覺知世間實相。"
+     },
+     {
+      "term": "空華",
+      "explanation": "空中花。"
+     },
+     {
+      "term": "世法",
+      "explanation": "世間諸法。"
+     },
+     {
+      "term": "不生滅",
+      "explanation": "不起不滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0048",
+     "quote": "覺世間，即覺此不生滅如空華之世間也。",
+     "supports": "覺世間即覺不生滅如空華之世間"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j01_p0120",
+     "quote": "問眾生云何覺知世法，云何離文字相。",
+     "supports": "問眾生如何覺知世法"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第四十九句問，問如何覺知世間；諸家分科或直解本句（回對 X18n0334_j01_p0048、T39n1789_j01_p0120）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：覺世間→已釋；空華→已釋；世法→已釋；不生滅→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s052",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "什麼是說離文字？",
+    "colloquial_translation": "何謂離文字？",
+    "dharma_analysis": "既覺世間，轉問言說。函是謂既覺世間便達如幻，不墮有無，非言說可及，故曰離。宗泐、如玘解為問云何離文字相。離言非廢言，是離言說相。",
+    "terms": [
+     {
+      "term": "離言",
+      "explanation": "離開言說之相。"
+     },
+     {
+      "term": "離字",
+      "explanation": "離文字相。"
+     },
+     {
+      "term": "文字相",
+      "explanation": "執著名言文字的相。"
+     },
+     {
+      "term": "言說",
+      "explanation": "語言表達。"
+     },
+     {
+      "term": "有無",
+      "explanation": "存在與不存在兩邊。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0048",
+     "quote": "既覺世間，便達如幻，不墮有無，非言說可及，故曰離也。",
+     "supports": "覺世間而不墮有無，言說不及故曰離"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j01_p0120",
+     "quote": "問眾生云何覺知世法，云何離文字相。",
+     "supports": "問云何離文字相"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第五十句問，問離文字相；諸家分科或直解本句（回對 X18n0334_j01_p0048、T39n1789_j01_p0120）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：離言→已釋；離字→已釋；文字相→已釋；言說→已釋；有無→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s053",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "離開妄想的是誰？",
+    "colloquial_translation": "能放下妄想的是什麼人？",
+    "dharma_analysis": "問離妄想的主體。函是說言說既離，分別頓息。宗泐、如玘解作問誰知諸法如虛空、離妄想分別。此問由法轉問能離之人。問句著眼在能離者是誰。",
+    "terms": [
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "虛空",
+      "explanation": "空無障礙之喻。"
+     },
+     {
+      "term": "分別",
+      "explanation": "心的取別作用。"
+     },
+     {
+      "term": "言說",
+      "explanation": "語言表達。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j01_p0122",
+     "quote": "問誰知諸法如虛空，離妄想分別。",
+     "supports": "問誰能離妄想分別"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0048",
+     "quote": "言說既離，則分別頓息，一切諸法猶如虗空，見本實相得達彼岸，徧歷諸地至於無受。",
+     "supports": "言說離則分別息"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第五十一句問，問誰能離妄想；諸家分科或直解本句（回對 T39n1789_j01_p0122、X18n0334_j01_p0048）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：妄想→已釋；虛空→已釋；分別→已釋；言說→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s054",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "什麼是虛空譬喻？",
+    "colloquial_translation": "虛空喻何義？",
+    "dharma_analysis": "承離妄想而問所舉之喻。德清謂遠離妄想分別猶若虛空，即是真如。函是亦說分別頓息，諸法猶如虛空。此問收住問如如的六句。比喻所要顯的道理待佛開示。",
+    "terms": [
+     {
+      "term": "如如",
+      "explanation": "真實如此的實性。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄的分別。"
+     },
+     {
+      "term": "虛空譬",
+      "explanation": "以虛空為喻。"
+     },
+     {
+      "term": "真如",
+      "explanation": "諸法如實之性。"
+     },
+     {
+      "term": "分別",
+      "explanation": "取別之心。"
+     },
+     {
+      "term": "實相",
+      "explanation": "諸法真實相。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0046",
+     "quote": "意謂如何悟彼世間生滅諸法，當體如如，離言說相，離名字相，如空中華，不生不滅，遠離妄想分別，猶若虗空，即是真如也。",
+     "supports": "遠離妄想分別猶若虛空即真如"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0048",
+     "quote": "言說既離，則分別頓息，一切諸法猶如虗空，見本實相得達彼岸，徧歷諸地至於無受。",
+     "supports": "分別息則諸法猶如虛空"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第五十二句問，問虛空之喻；諸家分科或直解本句（回對 X17n0326_j01_p0046、X18n0334_j01_p0048）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：如如→已釋；妄想→已釋；虛空譬→已釋；真如→已釋；分別→已釋；實相→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s055",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "如其真實的境界有幾種？",
+    "colloquial_translation": "真實境地分幾種？",
+    "dharma_analysis": "問如如中有無差別。德清判此下八句單問如如正智差別相，謂真如實際是一，何以又有頓漸修證之不同。函是解如實為所證真如三乘差別。",
+    "terms": [
+     {
+      "term": "如如",
+      "explanation": "真實如此的實性。"
+     },
+     {
+      "term": "如實",
+      "explanation": "如其真實的境界。"
+     },
+     {
+      "term": "真如實際",
+      "explanation": "諸法究竟實性。"
+     },
+     {
+      "term": "頓漸",
+      "explanation": "頓悟與漸修。"
+     },
+     {
+      "term": "正智",
+      "explanation": "如實智。"
+     },
+     {
+      "term": "三乘",
+      "explanation": "聲聞、緣覺、菩薩。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0050",
+     "quote": "記曰：此八句，單問如如正智差別相也。",
+     "supports": "八句單問如如正智差別"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0048",
+     "quote": "如實有幾種，謂所證真如三乘差別。",
+     "supports": "如實指三乘所證真如差別"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第五十三句問，問真如實際有幾種；諸家分科或直解本句（回對 X17n0326_j01_p0050、X18n0334_j01_p0048）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：如如→已釋；如實→已釋；真如實際→已釋；頓漸→已釋；正智→已釋；三乘→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s056",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "波羅蜜心有幾種？",
+    "colloquial_translation": "到彼岸的心行有幾種？",
+    "dharma_analysis": "承如實之問，轉到能趣的因行。德清謂幾波羅蜜問因行差別。函是解得度生死亦分三乘。「波羅蜜」意為到彼岸。因行的多寡是此問所在。",
+    "terms": [
+     {
+      "term": "波羅蜜",
+      "explanation": "梵語 pāramitā，到彼岸。"
+     },
+     {
+      "term": "因行",
+      "explanation": "成佛之因的修行。"
+     },
+     {
+      "term": "三乘",
+      "explanation": "聲聞、緣覺、菩薩。"
+     },
+     {
+      "term": "生死",
+      "explanation": "輪迴。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0050",
+     "quote": "幾波羅蜜，謂因行差別。",
+     "supports": "幾波羅蜜問因行差別"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0048",
+     "quote": "幾波羅蜜心，謂得度生死亦分三乘也。",
+     "supports": "得度生死分三乘"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句依經文只此一問，並舉之項已分別交代。",
+    "q3_attribution": "百八問偈中依經文問句順序第五十四句問，問波羅蜜心有幾種；諸家分科或直解本句（回對 X17n0326_j01_p0050、X18n0334_j01_p0048）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：波羅蜜→已釋；因行→已釋；三乘→已釋；生死→已釋。",
+    "q6_redundancy": "問意與次第分述。"
+   }
+  }
+ ]
+}

@@ -1,0 +1,837 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0670",
+ "batch_no": 8,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T16n0670_001_p0025_s012",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "怎麼會有三乘？",
+    "colloquial_translation": "為什麼有三種乘？",
+    "dharma_analysis": "由禪定境界轉問教乘的差別。宗泐、如玘解為問何故有聲聞、緣覺、菩薩三乘；德清則把此前後數句判為別問九界的差別相，首三句問三乘行相因何有緣起。",
+    "terms": [
+     {
+      "term": "三乘",
+      "explanation": "聲聞、緣覺、菩薩三種修行教法。"
+     },
+     {
+      "term": "聲聞",
+      "explanation": "聞佛聲教而悟者。"
+     },
+     {
+      "term": "緣覺",
+      "explanation": "觀因緣而悟者。"
+     },
+     {
+      "term": "菩薩",
+      "explanation": "自利利他求佛道者。"
+     },
+     {
+      "term": "九界",
+      "explanation": "除佛以外的九類生命境界。"
+     },
+     {
+      "term": "行相",
+      "explanation": "修行的相狀。"
+     },
+     {
+      "term": "緣起",
+      "explanation": "依因緣生起。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j01_p0056",
+     "quote": "問何故有聲聞、緣覺、菩薩三乘。",
+     "supports": "此句問三乘之所由"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0036",
+     "quote": "前三句，問三乘行相因何而有緣起。",
+     "supports": "首三句問三乘行相與緣起"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第十二句問，問三乘何以有別；三家分科或直解本組（回對 T39n1789_j01_p0056、X17n0326_j01_p0036）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：三乘→已釋；聲聞→已釋；緣覺→已釋；菩薩→已釋；九界→已釋；行相→已釋；緣起→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s013",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "希望您為我解說。",
+    "colloquial_translation": "請您為我講解。",
+    "dharma_analysis": "這不是另起一問，而是問到中途的懇請語，夾在三乘與緣起兩問之間，向佛求示。德清把前後十五句判作別問九界差別之相，此句正在其中。",
+    "terms": [
+     {
+      "term": "緣起",
+      "explanation": "依因緣生起。"
+     },
+     {
+      "term": "唯願",
+      "explanation": "懇切希望之辭。"
+     },
+     {
+      "term": "解說",
+      "explanation": "分別開示其義。"
+     },
+     {
+      "term": "九界",
+      "explanation": "佛界以外的九類境界。"
+     },
+     {
+      "term": "請法",
+      "explanation": "請佛說法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0036",
+     "quote": "記曰：此十五句，別問九界差別之相也。",
+     "supports": "此段十五句別問九界差別相，本句在其中"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短句清楚。",
+    "q2_enumeration": "本句無列舉。",
+    "q3_attribution": "此為請說語，非百八問中獨立一問；德清科判僅作定位。（回對 X17n0326_j01_p0036）",
+    "q4_landing": "僅寫懇請位置。",
+    "q5_terms": "專名清單：緣起→已釋；唯願→已釋；解說→已釋；九界→已釋；請法→已釋。",
+    "q6_redundancy": "性質與位置兩層。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s014",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "緣起從哪裡生？",
+    "colloquial_translation": "緣起法從何而來？",
+    "dharma_analysis": "問諸法依因緣生起的根源。函是解緣起為因緣所生法；宗泐、如玘則合下句釋作問善惡緣起與所作業果。此問位於三乘之後、業果之前。",
+    "terms": [
+     {
+      "term": "緣起",
+      "explanation": "依眾緣和合而生起。"
+     },
+     {
+      "term": "因緣所生法",
+      "explanation": "由因和條件生起的事物。"
+     },
+     {
+      "term": "三乘",
+      "explanation": "聲聞、緣覺、菩薩。"
+     },
+     {
+      "term": "業果",
+      "explanation": "業行與其果報。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0038",
+     "quote": "緣起，謂因緣所生法也。",
+     "supports": "緣起指因緣所生法"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j01_p0058",
+     "quote": "問善惡緣起及所作業果。",
+     "supports": "合下句問善惡緣起與業果"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第十三句問，問緣起從何而生；函是、宗泐直解（回對 X18n0334_j01_p0038、T39n1789_j01_p0058）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：緣起→已釋；因緣所生法→已釋；三乘→已釋；業果→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s015",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "什麼是作與所作？",
+    "colloquial_translation": "能作和所作是怎麼回事？",
+    "dharma_analysis": "承上緣起，追問造作一面。函是解作所作為能作、所作的業果；宗泐、如玘同樣歸到善惡緣起的業果。能作是造業者一邊，所作是所成的事，兩者不可混同。",
+    "terms": [
+     {
+      "term": "作所作",
+      "explanation": "能造作與所造作。"
+     },
+     {
+      "term": "能作",
+      "explanation": "發起行為的一邊。"
+     },
+     {
+      "term": "所作",
+      "explanation": "被造成的事。"
+     },
+     {
+      "term": "業果",
+      "explanation": "業行招感的結果。"
+     },
+     {
+      "term": "緣起",
+      "explanation": "依因緣生起。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0038",
+     "quote": "作所作，謂能作所作業果也。",
+     "supports": "作所作指能作所作的業果"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j01_p0058",
+     "quote": "問善惡緣起及所作業果。",
+     "supports": "亦指善惡緣起之業果"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第十四句問，問能作、所作與業果；函是、宗泐直解（回對 X18n0334_j01_p0038、T39n1789_j01_p0058）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：作所作→已釋；能作→已釋；所作→已釋；業果→已釋；緣起→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s016",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "什麼是種種不同的說法？",
+    "colloquial_translation": "那些不同的主張是怎麼回事？",
+    "dharma_analysis": "問端轉到教外的分歧。函是說俱異說指外道邪說；德清亦把這一帶判為問外道邪見因何而起。位置在業果問之後，增長問之前。問者要分清邪正的來歷。",
+    "terms": [
+     {
+      "term": "俱異說",
+      "explanation": "與正法相異的諸說。"
+     },
+     {
+      "term": "外道",
+      "explanation": "佛法以外的學說與修行者。"
+     },
+     {
+      "term": "邪說",
+      "explanation": "偏離正理的主張。"
+     },
+     {
+      "term": "邪見",
+      "explanation": "顛倒的見解。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0038",
+     "quote": "俱異說，指外道邪說也。",
+     "supports": "俱異說指外道邪說"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0036",
+     "quote": "問正法下二句，問外道邪見因何而起。",
+     "supports": "德清判此類為問外道邪見起因"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第十五句問，問各家異說由何而來；函是、德清直解（回對 X18n0334_j01_p0038、X17n0326_j01_p0036）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：俱異說→已釋；外道→已釋；邪說→已釋；邪見→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s017",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "什麼是增長？",
+    "colloquial_translation": "增長又是指什麼？",
+    "dharma_analysis": "問三界因果的相續擴增。函是解增長為三有因果何因而增長；德清亦謂此二句問三界因果因何而有。「三有」即欲有、色有、無色有。所問是生死相續何以不斷加深。",
+    "terms": [
+     {
+      "term": "增長",
+      "explanation": "因果相續而擴大。"
+     },
+     {
+      "term": "三有",
+      "explanation": "欲界、色界、無色界的生存。"
+     },
+     {
+      "term": "因果",
+      "explanation": "因與其所感果。"
+     },
+     {
+      "term": "三界",
+      "explanation": "欲界、色界、無色界。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0038",
+     "quote": "增長，謂三有因果，何因增長也。",
+     "supports": "增長指三有因果何因增長"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0036",
+     "quote": "云何為增長二句，問三界因果因何而有。",
+     "supports": "此類二句問三界因果之由"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第十六句問，問三有因果何以增長；函是、德清直解（回對 X18n0334_j01_p0038、X17n0326_j01_p0036）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：增長→已釋；三有→已釋；因果→已釋；三界→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s018",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "什麼是無色定，以及滅正受？",
+    "colloquial_translation": "無色界的定和滅盡定是什麼？",
+    "dharma_analysis": "合問兩種深定。函是說無色定指四空，滅正受指滅盡。德清把滅正受以下二句判為問小乘因何樂住寂定、不欣說法。問的範圍回到定境一類。",
+    "terms": [
+     {
+      "term": "無色定",
+      "explanation": "超越色法的四種定。"
+     },
+     {
+      "term": "四空",
+      "explanation": "空無邊處、識無邊處、無所有處、非想非非想處。"
+     },
+     {
+      "term": "滅正受",
+      "explanation": "滅盡定，心與心所暫停。"
+     },
+     {
+      "term": "小乘",
+      "explanation": "聲聞、緣覺之教。"
+     },
+     {
+      "term": "寂定",
+      "explanation": "寂靜的禪定。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0038",
+     "quote": "無色定，謂四空。",
+     "supports": "無色定即四空定"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0038",
+     "quote": "滅正受，謂滅盡。",
+     "supports": "滅正受即滅盡定"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0036",
+     "quote": "滅正受二句，問小乘因何樂住寂定不欣說法。",
+     "supports": "德清判此為問小乘樂住寂定之由"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第十七句問，問無色定與滅盡定；函是、德清直解（回對 X18n0334_j01_p0038、X18n0334_j01_p0038、X17n0326_j01_p0036）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：無色定→已釋；四空→已釋；滅正受→已釋；小乘→已釋；寂定→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s019",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "什麼是想滅？",
+    "colloquial_translation": "想滅定又是什麼？",
+    "dharma_analysis": "承接定境再問。函是解想滅為無想定；宗泐、如玘合下句說問的是受想心滅為定，如何能從定中起覺。兩說取向不同：一指定名，一重起定。",
+    "terms": [
+     {
+      "term": "想滅",
+      "explanation": "想念止息的定境。"
+     },
+     {
+      "term": "無想定",
+      "explanation": "令想心不起的禪定。"
+     },
+     {
+      "term": "受想心滅",
+      "explanation": "感受與想心俱止的定。"
+     },
+     {
+      "term": "起覺",
+      "explanation": "從定中出起覺知。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0038",
+     "quote": "想滅，謂無想定也。",
+     "supports": "函是以想滅為無想定"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j01_p0068",
+     "quote": "問受想心滅為定，何得從定起覺。",
+     "supports": "宗泐合下句問受想心滅如何起定"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第十八句問，問想滅之意；函是與宗泐、如玘異說並列（回對 X18n0334_j01_p0038、T39n1789_j01_p0068）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：想滅→已釋；無想定→已釋；受想心滅→已釋；起覺→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s020",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "為什麼從禪定中覺起？",
+    "colloquial_translation": "為何又從定中出來？",
+    "dharma_analysis": "前問入定之滅，此問出定。函是解為問如來何故從定而覺；德清判自此下四句問大乘菩薩為何樂說法度生。兩家主語不同，前者指佛，後者指菩薩。",
+    "terms": [
+     {
+      "term": "從定覺",
+      "explanation": "由禪定中出起。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     },
+     {
+      "term": "大乘菩薩",
+      "explanation": "發心度生的菩薩。"
+     },
+     {
+      "term": "說法度生",
+      "explanation": "宣說正法救度眾生。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0038",
+     "quote": "從定覺，謂如來何故從定而覺？",
+     "supports": "函是謂問如來何故出定"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0036",
+     "quote": "何因從定覺下四句，問大乘菩薩因何樂說法度生。",
+     "supports": "德清判問菩薩樂說法度生之由"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第十九句問，問為何從定中出起；函是與德清所指主體不同，並列（回對 X18n0334_j01_p0038、X17n0326_j01_p0036）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：從定覺→已釋；如來→已釋；大乘菩薩→已釋；說法度生→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s021",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "什麼是所作生起、行止進出與持守身相？",
+    "colloquial_translation": "出定後的行動、去來、身相是怎樣的？",
+    "dharma_analysis": "承出定而問其作用。函是說起諸作用、示身去住；宗泐、如玘說從定起用，一切作為是身去住得大自在。此問仍屬大乘度生一段。此問著眼在定後的作用，不在定境本身。",
+    "terms": [
+     {
+      "term": "所作生",
+      "explanation": "所起的作為。"
+     },
+     {
+      "term": "進去",
+      "explanation": "前往與停留的行動。"
+     },
+     {
+      "term": "持身",
+      "explanation": "保持身相。"
+     },
+     {
+      "term": "自在",
+      "explanation": "運用無礙。"
+     },
+     {
+      "term": "示身",
+      "explanation": "顯現身相。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0038",
+     "quote": "起諸作用，示身去住也。",
+     "supports": "指起諸作用、示現身相去住"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j01_p0070",
+     "quote": "問從定起用，凡所作為，是身去住得大自在。",
+     "supports": "宗泐解為從定起用、身去住自在"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第二十句問，問出定後的起作與持身；函是、宗泐直解（回對 X18n0334_j01_p0038、T39n1789_j01_p0070）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：所作生→已釋；進去→已釋；持身→已釋；自在→已釋；示身→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s022",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "怎樣顯現分別？",
+    "colloquial_translation": "如何分別演說各種法？",
+    "dharma_analysis": "問出定後的說法。函是解現分別為現說種種差別之法；德清的分科亦置之於問菩薩說法度生之下。位置接在持身之後。所問重在說法的方式與依據。",
+    "terms": [
+     {
+      "term": "現分別",
+      "explanation": "顯示種種差別法義。"
+     },
+     {
+      "term": "差別法",
+      "explanation": "彼此不同的教法。"
+     },
+     {
+      "term": "說法",
+      "explanation": "宣講佛法。"
+     },
+     {
+      "term": "持身",
+      "explanation": "保持身相。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0038",
+     "quote": "現分別，謂現說種種差別之法。",
+     "supports": "現分別指現說差別法"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第二十一句問，問如何顯現分別說法；函是直解（回對 X18n0334_j01_p0038）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：現分別→已釋；差別法→已釋；說法→已釋；持身→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s023",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "怎樣生起諸地？",
+    "colloquial_translation": "各地怎麼成立？",
+    "dharma_analysis": "由說法轉問修行階位。函是解生諸地為建立諸地行相；德清亦說此句問菩薩因何又立地位名目。宗泐、如玘引《入楞伽》作「入諸地」，屬魏譯對讀。",
+    "terms": [
+     {
+      "term": "諸地",
+      "explanation": "菩薩修行的各個階位。"
+     },
+     {
+      "term": "地位",
+      "explanation": "修行位次。"
+     },
+     {
+      "term": "行相",
+      "explanation": "修行的相狀。"
+     },
+     {
+      "term": "《入楞伽》",
+      "explanation": "魏譯十卷本。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0038",
+     "quote": "生諸地，謂建立諸地行相也。",
+     "supports": "生諸地即建立諸地行相"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0036",
+     "quote": "云何生諸地一句，問菩薩因何又立地位名目。",
+     "supports": "問菩薩為何立地位名目"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j01_p0074",
+     "quote": "問得悟入諸地位，《入楞伽》云：「云何入諸地？」",
+     "supports": "宗泐引魏譯作入諸地"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第二十二句問，問諸地如何建立；三家直解，已標魏譯對讀（回對 X18n0334_j01_p0038、X17n0326_j01_p0036、T39n1789_j01_p0074）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：諸地→已釋；地位→已釋；行相→已釋；《入楞伽》→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s024",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "能破除三有的是誰？",
+    "colloquial_translation": "是誰打破三界的生死？",
+    "dharma_analysis": "問能出三界者是誰。宗泐、如玘解為問能破諸有、出三界的是何佛子；函是說破三有總指三乘出三界有。德清則說此下八句特問三乘行相。",
+    "terms": [
+     {
+      "term": "三有",
+      "explanation": "欲界、色界、無色界的生存。"
+     },
+     {
+      "term": "破三有",
+      "explanation": "斷除三界生死。"
+     },
+     {
+      "term": "三界",
+      "explanation": "欲、色、無色三界。"
+     },
+     {
+      "term": "三乘",
+      "explanation": "聲聞、緣覺、菩薩。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j01_p0076",
+     "quote": "問能破諸有，出三界，是何佛子。",
+     "supports": "問能出三界者為何人"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0040",
+     "quote": "破三有，總指三乘出三界有也。",
+     "supports": "破三有指三乘出三界"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0038",
+     "quote": "記曰：此八句特問三乘行相也。",
+     "supports": "德清判此八句問三乘行相"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第二十三句問，問能破三有的是誰；三家直解（回對 T39n1789_j01_p0076、X18n0334_j01_p0040、X17n0326_j01_p0038）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：三有→已釋；破三有→已釋；三界→已釋；三乘→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s025",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "住在什麼地方，是什麼樣的身？",
+    "colloquial_translation": "出界之後住哪裡、是什麼身？",
+    "dharma_analysis": "承上問出界後的安頓。函是說三乘聖人同出三界，然而身土不同、應化各別；德清亦解為既出三界又生何處、受何身、住何處。此問合併處所與身相。",
+    "terms": [
+     {
+      "term": "身土",
+      "explanation": "身相與所居國土。"
+     },
+     {
+      "term": "應化",
+      "explanation": "應機變化之身。"
+     },
+     {
+      "term": "三乘聖人",
+      "explanation": "聲聞、緣覺、菩薩中的聖者。"
+     },
+     {
+      "term": "三界",
+      "explanation": "欲、色、無色三界。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0040",
+     "quote": "既出三界，住於何處，受何等身，往生何所，言三乘聖人同出三界，然身土不同，應化各別也。",
+     "supports": "出界後住處身相各別"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0038",
+     "quote": "謂三乘人為何出三界去？",
+     "supports": "德清解此組首問三乘何以出界"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第二十四句問，問出界後的住處與身；函是、德清直解（回對 X18n0334_j01_p0040、X17n0326_j01_p0038）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：身土→已釋；應化→已釋；三乘聖人→已釋；三界→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_001_p0025_s026",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "往生到什麼地方？",
+    "colloquial_translation": "往生到什麼地方去呢？",
+    "dharma_analysis": "與上句相接，再問去處。德清解為既出三界又生何處、既捨此身又受何身。函是把住處、身相、往生並作一組，說明三乘身土各有差別。",
+    "terms": [
+     {
+      "term": "往生",
+      "explanation": "捨此身而生到他處。"
+     },
+     {
+      "term": "捨身",
+      "explanation": "捨離現前身體。"
+     },
+     {
+      "term": "三界",
+      "explanation": "欲、色、無色三界。"
+     },
+     {
+      "term": "身土",
+      "explanation": "身相與國土。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j01_p0038",
+     "quote": "既出三界又生何處？",
+     "supports": "問出三界後生於何處"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j01_p0040",
+     "quote": "既出三界，住於何處，受何等身，往生何所，言三乘聖人同出三界，然身土不同，應化各別也。",
+     "supports": "與住處身相併問"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "短問讀來順。",
+    "q2_enumeration": "本句只一問，無列舉。",
+    "q3_attribution": "百八問偈中依經文問句順序第二十五句問，問往生到哪裡；德清、函是直解（回對 X17n0326_j01_p0038、X18n0334_j01_p0040）",
+    "q4_landing": "只寫問意與次第位置，未述佛答。",
+    "q5_terms": "專名清單：往生→已釋；捨身→已釋；三界→已釋；身土→已釋。",
+    "q6_redundancy": "問意與位置分述。"
+   }
+  }
+ ]
+}
