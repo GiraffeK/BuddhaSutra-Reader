@@ -1,0 +1,810 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0670",
+ "batch_no": 102,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T16n0670_002_p0085_s019",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧！",
+    "dharma_analysis": "分別身見一層說畢，將進而談俱生一層，佛先呼「大慧」以作承接。此呼不另立義，只請當機者收攝前聞，接續諦聽。身見二類，至此轉就第二類分說。",
+    "terms": [
+     {
+      "term": "俱生",
+      "explanation": "與生俱來。"
+     },
+     {
+      "term": "分別身見",
+      "explanation": "由思惟分別而起的身見。"
+     },
+     {
+      "term": "大慧",
+      "explanation": "本經請法的上首菩薩。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、大慧之呼。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位，未預演下文",
+    "q5_terms": "專名清單：俱生→已釋；分別身見→已釋；大慧→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s020",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "所謂俱生身見，是須陀洹觀察自身與他身的受等四蘊並無色相的緣故。",
+    "colloquial_translation": "至於與生俱來的身見，初果聖者觀察自己和別人身心中受、想、行、識四部分，發現它們沒有任何形質可得。",
+    "dharma_analysis": "俱生身見的對治從四蘊無色相觀起。德清謂例觀自他，受等四蘊但有名字，本無實體。智旭亦謂受想行識毫無色相，但有名字。宗泐指此是初果人觀察自他之身。四蘊無形可指，執之為我便無著處。",
+    "terms": [
+     {
+      "term": "俱生身見",
+      "explanation": "與生俱來、任運而起的身見。"
+     },
+     {
+      "term": "四陰",
+      "explanation": "受、想、行、識四蘊。"
+     },
+     {
+      "term": "色相",
+      "explanation": "可見可觸的形質。"
+     },
+     {
+      "term": "自他身",
+      "explanation": "自己與他人的身心。"
+     },
+     {
+      "term": "須陀洹",
+      "explanation": "預流果聖者。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0131",
+     "quote": "謂例觀自他，受等四蘊但有名字，本無實體。",
+     "supports": "德清：四蘊但有名字本無實體"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0328",
+     "quote": "而受想行識，毫無色相，但有名字。",
+     "supports": "智旭：四蘊無色相"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0207",
+     "quote": "俱生身見者，初果人觀察自他之身受、想、行、識四陰無色相故。",
+     "supports": "宗泐：觀自他之身四陰無色相"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、自身；二、他身；三、受想行識四陰無色相。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：四蘊但有名字本無實體；智旭：四蘊無色相；宗泐：觀自他之身四陰無色相（回對 X17n0326_j04_p0131、X17n0329_j02_p0328、T39n1789_j02_p0207）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：俱生身見→已釋；四陰→已釋；色相→已釋；自他身→已釋；須陀洹→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s021",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "因為色法是由四大能造、所造而生，彼此展轉互為因的緣故，四大與色也並不和合聚成。",
+    "colloquial_translation": "身體這一部分則是四大造成的，四大互相依賴，而四大和色法之間也並沒有一個能把它們捏合起來的主體。",
+    "dharma_analysis": "接著觀色蘊。德清謂色陰雖有假相，但從四大種所造，展轉相因而成此形；四大中各無主宰，故云色不集。智旭謂四大展轉相因，無有實性。宗泐釋造及所造即能造所造，不集是大種與色性無和合。色蘊既依他而成，亦無可執為我。",
+    "terms": [
+     {
+      "term": "色陰",
+      "explanation": "色蘊，物質部分。"
+     },
+     {
+      "term": "大種",
+      "explanation": "地水火風四大。"
+     },
+     {
+      "term": "能造所造",
+      "explanation": "能生的四大與所生之色。"
+     },
+     {
+      "term": "展轉相因",
+      "explanation": "彼此互為條件。"
+     },
+     {
+      "term": "和合",
+      "explanation": "聚合成一體。"
+     },
+     {
+      "term": "主宰",
+      "explanation": "能作主的我。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0131",
+     "quote": "且色陰雖有假相，但從四大種所造，展轉相因而成此形。",
+     "supports": "德清：四大所造展轉相因"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0131",
+     "quote": "然四大中各無主宰，誰能合集以成色乎？",
+     "supports": "德清：無主宰故色不集"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0328",
+     "quote": "四大又復展轉相因，無有實性。",
+     "supports": "智旭：四大相因無實性"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0207",
+     "quote": "不集者，謂大種與色性無和合。",
+     "supports": "宗泐：大種與色性無和合"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、色生造及所造；二、展轉相因；三、大種及色不集。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：四大所造展轉相因；德清：無主宰故色不集；智旭：四大相因無實性；宗泐：大種與色性無和合（回對 X17n0326_j04_p0131、X17n0326_j04_p0131、X17n0329_j02_p0328、T39n1789_j02_p0207）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：色陰→已釋；大種→已釋；能造所造→已釋；展轉相因→已釋；和合→已釋；主宰→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s022",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "須陀洹觀察到有品、無品都不可得，身見就斷了。",
+    "colloquial_translation": "初果聖者看清楚：有形的色身和無形的四蘊都找不出一個「我」，執身為我的見解就此斷除。",
+    "dharma_analysis": "觀行至此成就。德清以有品為色、無品為四蘊，謂能觀自他五蘊悉空無主，身見則斷。宗泐謂五蘊有無皆不可得，孰為身見。【版本考異文】經文作「有無品見」，德清、智旭、宗泐所出文作「有無品不現」，後者明示二品俱不可得。",
+    "terms": [
+     {
+      "term": "有品",
+      "explanation": "有形質的色蘊。"
+     },
+     {
+      "term": "無品",
+      "explanation": "無形質的四蘊。"
+     },
+     {
+      "term": "五蘊",
+      "explanation": "色受想行識。"
+     },
+     {
+      "term": "身見",
+      "explanation": "執身為我的見解。"
+     },
+     {
+      "term": "觀行成就",
+      "explanation": "觀察修習圓滿。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0133",
+     "quote": "謂須陀洹能觀自他五蘊悉空無主，身見則斷。",
+     "supports": "德清：五蘊空無主、身見斷"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0207",
+     "quote": "如是觀之，五陰有無皆不可得，孰為身見？",
+     "supports": "宗泐：五陰有無皆不可得"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、有品；二、無品；三、身見斷。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：五蘊空無主、身見斷；宗泐：五陰有無皆不可得（回對 X17n0326_j04_p0133、T39n1789_j02_p0207）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：有品→已釋；無品→已釋；五蘊→已釋；身見→已釋；觀行成就→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s023",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "這樣身見斷了，貪欲就不再生起，這叫做身見的相狀。",
+    "colloquial_translation": "身見一除，貪愛便沒有了依托，不再生起；這就是所謂斷身見的相狀。",
+    "dharma_analysis": "由斷身見而及於貪。德清謂身見若斷則貪愛不生，貪愛不生則生因永絕。智旭謂俱生身見斷而三界貪不生，便成阿羅漢。宗泐亦謂身見既斷，貪亦不生。三家皆以身見為貪的根本，所成果位的說法各有側重。",
+    "terms": [
+     {
+      "term": "貪愛",
+      "explanation": "對所愛的染著。"
+     },
+     {
+      "term": "生因",
+      "explanation": "招感來生的因。"
+     },
+     {
+      "term": "三界",
+      "explanation": "欲界、色界、無色界。"
+     },
+     {
+      "term": "阿羅漢",
+      "explanation": "聲聞第四果。"
+     },
+     {
+      "term": "身見相",
+      "explanation": "斷身見的行相。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0133",
+     "quote": "身見若斷，則貪愛不生。",
+     "supports": "德清：貪愛不生、生因永絕"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0328",
+     "quote": "故俱生身見斷，而三界貪不生，便成阿羅漢也。",
+     "supports": "智旭：三界貪不生成阿羅漢"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0207",
+     "quote": "身見既斷，貪亦不生也。",
+     "supports": "宗泐：貪亦不生"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、身見斷；二、貪不生。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：貪愛不生、生因永絕；智旭：三界貪不生成阿羅漢；宗泐：貪亦不生（回對 X17n0326_j04_p0133、X17n0329_j02_p0328、T39n1789_j02_p0207）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：貪愛→已釋；生因→已釋；三界→已釋；阿羅漢→已釋；身見相→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s024",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧！",
+    "dharma_analysis": "身見相至此作結，佛又喚「大慧」，劃開前後兩結的段落。此呼只為提起聽者注意，本身不帶另外的教義，受呼者仍是大慧。一問一答之間，以此稱呼為節。",
+    "terms": [
+     {
+      "term": "身見相",
+      "explanation": "斷身見的行相。"
+     },
+     {
+      "term": "大慧",
+      "explanation": "本經請法的上首菩薩。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、大慧之呼。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位，未預演下文",
+    "q5_terms": "專名清單：身見相→已釋；大慧→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s025",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "所謂疑相，是因為得法、善於照見真相，以及先前兩種身見的妄想已斷，所以對於法的疑惑不生。",
+    "colloquial_translation": "再說斷疑的情形：聖者已經親證真理、看得清楚，加上兩種身見的虛妄分別也已斷掉，對於正法便不再猶豫。",
+    "dharma_analysis": "轉入第二結。德清謂於所得真諦法善能觀察見彼真理，故於理不疑；先二種身見斷故，於法不疑。智旭謂於四諦法中已善見其真實相，分別身見永斷，故於因果法中決不生疑。宗泐以四諦法諦了無惑釋善見相。",
+    "terms": [
+     {
+      "term": "疑相",
+      "explanation": "斷疑的行相。"
+     },
+     {
+      "term": "得法善見相",
+      "explanation": "親證真理而照見分明。"
+     },
+     {
+      "term": "二種身見",
+      "explanation": "俱生與分別兩類身見。"
+     },
+     {
+      "term": "四諦",
+      "explanation": "苦集滅道。"
+     },
+     {
+      "term": "真諦",
+      "explanation": "真實之理。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0135",
+     "quote": "得法善見相者，謂於所得真諦法，善能觀察見彼真理，故於理不疑。",
+     "supports": "德清：善觀真理故不疑"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0330",
+     "quote": "須陀洹人於所證得四諦法中已善見其真實相故，分別身見已永斷故，世出世間因果法中決不生疑，於佛法僧得不壞信，故更不於外道天魔等處起大師見，疑其為淨為不淨也。",
+     "supports": "智旭：善見四諦決不生疑"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0209",
+     "quote": "此疑相中，謂初果人於四諦法諦了無惑，即善見相，及前二種身見分別斷故，於諸法中更不生疑，自然明了邪正，不復餘外道處起大師想。",
+     "supports": "宗泐：四諦諦了無惑即善見相"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、得法善見相；二、先二種身見妄想斷；三、疑法不生。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：善觀真理故不疑；智旭：善見四諦決不生疑；宗泐：四諦諦了無惑即善見相（回對 X17n0326_j04_p0135、X17n0329_j02_p0330、T39n1789_j02_p0209）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：疑相→已釋；得法善見相→已釋；二種身見→已釋；四諦→已釋；真諦→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s026",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "也不在別處生起大師之見，懷疑什麼是淨、什麼是不淨。",
+    "colloquial_translation": "他也不會再跑到別的地方尋找導師，猶豫哪一家才清淨可靠。",
+    "dharma_analysis": "疑斷之後在擇師上的表現。德清謂今見理既真，於法不疑則不疑其人，故不於餘處生大師想。智旭謂更不於外道天魔等處起大師見，疑其為淨為不淨。函是謂法、己二疑得人而斷，「為淨不淨」是疑詞。信有所歸，故不旁求。",
+    "terms": [
+     {
+      "term": "大師見",
+      "explanation": "奉某人為導師的見解。"
+     },
+     {
+      "term": "淨不淨",
+      "explanation": "清淨與否的猶疑。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法的修學者。"
+     },
+     {
+      "term": "天魔",
+      "explanation": "欲界天的魔王。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0135",
+     "quote": "今見理既真，於法不疑，則不疑其人，故云不於餘處生大師想。",
+     "supports": "德清：法不疑則人不疑"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0330",
+     "quote": "須陀洹人於所證得四諦法中已善見其真實相故，分別身見已永斷故，世出世間因果法中決不生疑，於佛法僧得不壞信，故更不於外道天魔等處起大師見，疑其為淨為不淨也。",
+     "supports": "智旭：不於外道天魔起大師見"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0077",
+     "quote": "為淨、不淨者，疑詞也。",
+     "supports": "函是：淨不淨為疑詞"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、不起大師見；二、為淨；三、不淨。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：法不疑則人不疑；智旭：不於外道天魔起大師見；函是：淨不淨為疑詞（回對 X17n0326_j04_p0135、X17n0329_j02_p0330、X18n0334_j04_p0077）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：大師見→已釋；淨不淨→已釋；外道→已釋；天魔→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s027",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "這叫做須陀洹斷除疑的相狀。",
+    "colloquial_translation": "以上就是初果聖者所斷之疑的情形。",
+    "dharma_analysis": "此句總結第二結。德清判是名為須陀洹所斷疑相。函是指疑有疑法、疑己、疑人三種，證法善見則不疑法，身見已斷則不疑己，二者既斷亦不疑人。所斷的是對法、對己、對師的猶豫。",
+    "terms": [
+     {
+      "term": "疑相",
+      "explanation": "所斷之疑的行相。"
+     },
+     {
+      "term": "疑法",
+      "explanation": "懷疑所聞之法。"
+     },
+     {
+      "term": "疑己",
+      "explanation": "懷疑自身能否證入。"
+     },
+     {
+      "term": "疑人",
+      "explanation": "懷疑說法之師。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0135",
+     "quote": "是名須陀洹所斷疑相。",
+     "supports": "德清：總結斷疑相"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0077",
+     "quote": "證法善見則不疑法，身見已斷則不疑己，不疑法、不疑己則亦不疑人，謂法、己二疑得人而斷，故不於餘處起大師想也。",
+     "supports": "函是：三疑次第斷除"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、是名疑相；二、須陀洹斷。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：總結斷疑相；函是：三疑次第斷除（回對 X17n0326_j04_p0135、X18n0334_j04_p0077）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：疑相→已釋；疑法→已釋；疑己→已釋；疑人→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s028",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧！",
+    "dharma_analysis": "疑相既已收束，下接第三結之前，佛再呼「大慧」以資承轉。呼名之外別無所詮，僅使聽者知道話題將有更端。經中每易一事，多以此呼領起。",
+    "terms": [
+     {
+      "term": "承轉",
+      "explanation": "承上啟下的轉接。"
+     },
+     {
+      "term": "大慧",
+      "explanation": "本經請法的上首菩薩。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、大慧之呼。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位，未預演下文",
+    "q5_terms": "專名清單：承轉→已釋；大慧→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s029",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji"
+   ],
+   "content": {
+    "literal_translation": "所謂戒取，須陀洹怎麼是不取戒呢？",
+    "colloquial_translation": "接著說戒取：為什麼說初果聖者不執取戒行呢？",
+    "dharma_analysis": "第三結以設問開端：須陀洹何以不取戒。問中先標「戒取」之名，再就「不取」發問，引聽者思惟持戒與取戒的分別。「云何」二字是求解之詞，持此問端以待下文。德清就此段判為釋斷戒取行相。",
+    "terms": [
+     {
+      "term": "戒取",
+      "explanation": "執取邪戒或以戒求果的見解。"
+     },
+     {
+      "term": "須陀洹",
+      "explanation": "預流果聖者。"
+     },
+     {
+      "term": "行相",
+      "explanation": "修行表現的相狀。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0137",
+     "quote": "記曰：此釋斷戒取行相也。",
+     "supports": "德清（段判）：釋斷戒取行相"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、戒取之名；二、云何不取戒之問。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清（段判）：釋斷戒取行相（回對 X17n0326_j04_p0137）",
+    "q4_landing": "設問只作定位，未述佛答。",
+    "q5_terms": "專名清單：戒取→已釋；須陀洹→已釋；行相→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s030",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "就是因為清楚照見受生之處都是苦相，所以不取。",
+    "colloquial_translation": "因為他看透了無論投生到哪裡都帶著痛苦，所以不去執取那種戒。",
+    "dharma_analysis": "不取的理由在於見苦。德清謂有漏戒善乃人天之因，須陀洹不取者，以明見生處苦相。智旭謂貪著後有而持諸戒皆名戒取。宗泐謂見彼受報苦相，徒勞苦行，故不取。既不求受生，以求生為目的之戒便無所取。",
+    "terms": [
+     {
+      "term": "有漏戒善",
+      "explanation": "帶煩惱的持戒善行。"
+     },
+     {
+      "term": "後有",
+      "explanation": "未來的生死果報。"
+     },
+     {
+      "term": "苦相",
+      "explanation": "逼迫不安的相狀。"
+     },
+     {
+      "term": "生處",
+      "explanation": "受生的去處。"
+     },
+     {
+      "term": "苦行",
+      "explanation": "自苦求果的修法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0137",
+     "quote": "然有漏戒善乃人天之因，而須陀洹所以不取者，以明見生處苦相故。",
+     "supports": "德清：明見生處苦相故不取"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j02_p0332",
+     "quote": "疏曰：貪著後有而持諸戒，皆名戒取。",
+     "supports": "智旭：貪著後有持戒名戒取"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0211",
+     "quote": "初果人不取彼戒，謂善見彼受報苦相，徒勞苦行，故不取也。",
+     "supports": "宗泐：見受報苦相故不取"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、善見受生處苦相；二、是故不取。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：明見生處苦相故不取；智旭：貪著後有持戒名戒取；宗泐：見受報苦相故不取（回對 X17n0326_j04_p0137、X17n0329_j02_p0332、T39n1789_j02_p0211）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：有漏戒善→已釋；後有→已釋；苦相→已釋；生處→已釋；苦行→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s031",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧！",
+    "dharma_analysis": "佛答出不取之由後，又喚「大慧」，欲就「取」字本身再作分辨。此呼承前啟後，不別立義理，聞者因而專注。一字之義尚待剖析，先喚其人。",
+    "terms": [
+     {
+      "term": "取",
+      "explanation": "執取不放。"
+     },
+     {
+      "term": "大慧",
+      "explanation": "本經請法的上首菩薩。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、大慧之呼。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位，未預演下文",
+    "q5_terms": "專名清單：取→已釋；大慧→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s032",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "所謂取，是指愚癡凡夫下定決心修習苦行，為了得到種種享樂的資具，因而祈求受生；",
+    "colloquial_translation": "執取戒行的人，是那些不明白道理的凡夫：他們一心苦修，圖的是來生享有各種快樂，所以盼望投生；",
+    "dharma_analysis": "說明何謂「取」。德清謂諸凡愚於諸有中貪著世樂，故苦行持戒願生於彼，外道更持牛狗等戒。宗泐謂愚夫以五欲等眾具為樂故求受生。函是亦以求生樂處而取戒支為戒取。【版本考異文】經文「眾樂具」，德清所出文作「眾具樂」。",
+    "terms": [
+     {
+      "term": "愚夫",
+      "explanation": "不明真理的凡夫。"
+     },
+     {
+      "term": "苦行",
+      "explanation": "自苦求果的修法。"
+     },
+     {
+      "term": "眾樂具",
+      "explanation": "種種享樂的資具。"
+     },
+     {
+      "term": "牛狗戒",
+      "explanation": "仿效牛狗行徑的邪戒。"
+     },
+     {
+      "term": "外道",
+      "explanation": "心外取法的修學者。"
+     },
+     {
+      "term": "諸有",
+      "explanation": "三界中的各種生存。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0137",
+     "quote": "夫其取者，乃諸凡愚於諸有中貪著世樂，故苦行持戒願生於彼。",
+     "supports": "德清：貪世樂苦行求生"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0211",
+     "quote": "愚夫取者，以五欲等眾具為樂，故求受生。",
+     "supports": "宗泐：以五欲眾具為樂求受生"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0079",
+     "quote": "求生樂處而取戒支，是為戒取。",
+     "supports": "函是：求生樂處取戒支"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、決定受習苦行；二、為眾樂具；三、求受生。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：貪世樂苦行求生；宗泐：以五欲眾具為樂求受生；函是：求生樂處取戒支（回對 X17n0326_j04_p0137、T39n1789_j02_p0211、X18n0334_j04_p0079）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：愚夫→已釋；苦行→已釋；眾樂具→已釋；牛狗戒→已釋；外道→已釋；諸有→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_002_p0085_s033",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "他卻不取，只除了回向自覺的殊勝境界、遠離妄想、以無漏法相行持的方便而受持戒支，這叫做須陀洹斷戒取的相狀。",
+    "colloquial_translation": "初果聖者不這樣執取；他受持戒條，只是為了回向內證的勝境，遠離虛妄分別，走向沒有煩惱滲漏的修行。這就是斷戒取的情形。",
+    "dharma_analysis": "不取並非廢戒。德清謂其亦有所持戒品，乃唯求最勝無漏無分別法，殆非凡愚取相邪戒。宗泐謂非無自己所持之戒，即彼所修戒行迴因向果，然非大乘無取之戒。函是謂所有受持皆為自覺勝回向無漏法行，故戒取斷。",
+    "terms": [
+     {
+      "term": "自覺勝",
+      "explanation": "內證的殊勝境界。"
+     },
+     {
+      "term": "無漏",
+      "explanation": "無煩惱滲漏。"
+     },
+     {
+      "term": "戒支",
+      "explanation": "戒的各分條目。"
+     },
+     {
+      "term": "回向",
+      "explanation": "將修行轉向所趣之果。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "方便",
+      "explanation": "善巧的修行方法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j04_p0137",
+     "quote": "然其亦有所持戒品，乃是唯求最勝無漏無分別法，故所修者乃定共戒，殆非凡愚取相邪戒。",
+     "supports": "德清：唯求無漏無分別法"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j02_p0211",
+     "quote": "雖不取乎彼而取乎此，然非大乘無取之戒，是亦取也。",
+     "supports": "宗泐：非大乘無取之戒"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j04_p0079",
+     "quote": "須陀洹所有受持，皆為自覺勝回向無漏法行，故戒取斷。",
+     "supports": "函是：回向無漏法行故戒取斷"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、彼則不取；二、回向自覺勝；三、離妄想；四、無漏法相行方便；五、受持戒支；六、取戒相斷。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：唯求無漏無分別法；宗泐：非大乘無取之戒；函是：回向無漏法行故戒取斷（回對 X17n0326_j04_p0137、T39n1789_j02_p0211、X18n0334_j04_p0079）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：自覺勝→已釋；無漏→已釋；戒支→已釋；回向→已釋；妄想→已釋；方便→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  }
+ ]
+}
