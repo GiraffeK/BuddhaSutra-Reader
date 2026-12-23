@@ -7,7 +7,7 @@
       "sentence_id": "T16n0670_003_p0001_s001",
       "source_text": "楞伽阿跋多羅寶經卷第三宋天竺三藏求那跋陀羅譯一切佛語心品之三",
       "source_hash": "sha256:93b49a49c158",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -47,6 +47,47 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "《楞伽阿跋多羅寶經》卷第三，劉宋時天竺三藏求那跋陀羅翻譯，《一切佛語心品》之三。",
+            "colloquial_translation": "《楞伽阿跋多羅寶經》第三卷，由南朝宋代的印度法師求那跋陀羅翻譯成漢文，這是《一切佛語心品》的第三部分。",
+            "dharma_analysis": "此為卷首題署，記經名、卷次、譯者與品名。求那跋陀羅為劉宋時天竺三藏。德清於此卷初判云此下舉果驗因以示一乘真因相，分二；題署本身只作標識，卷中義理待下文逐句分說。",
+            "terms": [
+              {
+                "term": "題署",
+                "explanation": "卷首記名之文。"
+              },
+              {
+                "term": "三藏",
+                "explanation": "通達經律論者之稱。"
+              },
+              {
+                "term": "天竺",
+                "explanation": "古印度。"
+              },
+              {
+                "term": "品",
+                "explanation": "經中的篇章。"
+              },
+              {
+                "term": "一切佛語心",
+                "explanation": "諸佛所說的心要。"
+              },
+              {
+                "term": "求那跋陀羅",
+                "explanation": "劉宋時天竺譯經師。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54,7 +95,7 @@
       "sentence_id": "T16n0670_003_p0002_s001",
       "source_text": "爾時，世尊告大慧菩薩摩訶薩言：「意生身分別通相，我今當說。",
       "source_hash": "sha256:38d41db90eb5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -100,6 +141,52 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "那時，世尊告訴大慧菩薩摩訶薩說：「意生身分別通相，我現在要解說。",
+            "colloquial_translation": "這時，佛陀對大慧大菩薩說：「關於意生身的分別與共通相狀，我現在要講給你聽。",
+            "dharma_analysis": "佛發起意生身一段。德清謂由前二卷初大慧問無間行、如來答成就四法得意生身，此復辯果德以驗真因；「前但言八地所得故名通相，今言地地皆得故云分別」。宗泐謂三種意生身乃通教菩薩自行化他之道，如來不待問而告之。",
+            "terms": [
+              {
+                "term": "意生身",
+                "explanation": "隨意所成、速疾無礙之身。"
+              },
+              {
+                "term": "分別相",
+                "explanation": "各地差別之相。"
+              },
+              {
+                "term": "通相",
+                "explanation": "諸法共通的相狀，無常無我等共相義。"
+              },
+              {
+                "term": "無間行",
+                "explanation": "不間斷的修行。"
+              },
+              {
+                "term": "不待問而告",
+                "explanation": "未請而自說。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的德號。"
+              },
+              {
+                "term": "通教",
+                "explanation": "天台四教之一，通於三乘之教。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -107,7 +194,7 @@
       "sentence_id": "T16n0670_003_p0002_s002",
       "source_text": "諦聽，諦聽！",
       "source_hash": "sha256:7872ec706c96",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -139,6 +226,47 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "仔細聽，仔細聽！",
+            "colloquial_translation": "請注意聽，好好聽！",
+            "dharma_analysis": "佛重言「諦聽」以鄭重其事。宗泐謂如來不待問而告，故先以此令專心。此句只作誡聽之語，令受法者收攝心念，義理在下文，不於此處發揮。",
+            "terms": [
+              {
+                "term": "諦聽",
+                "explanation": "專心審諦聽受教法，信受奉行而不疑。"
+              },
+              {
+                "term": "重言",
+                "explanation": "重複以示鄭重。"
+              },
+              {
+                "term": "誡聽",
+                "explanation": "告誡專心聽受。"
+              },
+              {
+                "term": "收攝",
+                "explanation": "收斂心念。"
+              },
+              {
+                "term": "不待問",
+                "explanation": "未經請問。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的德號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -146,7 +274,7 @@
       "sentence_id": "T16n0670_003_p0002_s003",
       "source_text": "善思念之。」",
       "source_hash": "sha256:700b53e30547",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -178,6 +306,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "用心思量。」",
+            "colloquial_translation": "好好記住。」",
+            "dharma_analysis": "「善思念之」繼「諦聽」之後，令聽者不僅耳聞，且須用心思惟憶持。二者合為聞思之誡。佛至此作開示前的叮囑，義理仍待下面正說。此句承前重言而總結告誡。",
+            "terms": [
+              {
+                "term": "善思念",
+                "explanation": "用心思惟憶持。"
+              },
+              {
+                "term": "聞思",
+                "explanation": "聞教思惟義理，聞思慧漸次修學增進。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -185,7 +336,7 @@
       "sentence_id": "T16n0670_003_p0003_s001",
       "source_text": "大慧白佛言：「善哉，世尊！",
       "source_hash": "sha256:265c92cb0205",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -221,6 +372,47 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "大慧對佛說：「好極了，世尊！",
+            "colloquial_translation": "大慧向佛回應：「太好了，世尊！",
+            "dharma_analysis": "大慧先讚歎許可。「善哉」是稱讚佛陀垂愛主動開示之辭。宗泐謂如來不待問而告，大慧以此歡喜領受。此處只表讚歎感謝的心情，下句方是受教應諾之語；讚歎在先，領受在後，次第分明。",
+            "terms": [
+              {
+                "term": "善哉",
+                "explanation": "讚歎之詞。"
+              },
+              {
+                "term": "垂愛",
+                "explanation": "俯加憐愛。"
+              },
+              {
+                "term": "歡喜領受",
+                "explanation": "欣然受教。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              },
+              {
+                "term": "大慧",
+                "explanation": "本經請法上首。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的德號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -228,7 +420,7 @@
       "sentence_id": "T16n0670_003_p0003_s002",
       "source_text": "唯然受教。」",
       "source_hash": "sha256:158214eff49a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -264,6 +456,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "是的，弟子領受教導。」",
+            "colloquial_translation": "好的，弟子恭敬聆聽。」",
+            "dharma_analysis": "大慧受教之詞。「唯然」表恭順應諾，表示願專心聽受佛所開示。至此問答之禮備，佛下文方入正說，此句不含新的義理，僅作應諾之辭，與上句合成完整的答覆。",
+            "terms": [
+              {
+                "term": "唯然",
+                "explanation": "恭敬應答之詞。"
+              },
+              {
+                "term": "受教",
+                "explanation": "領受教誨而奉行，聞法信解並修習實踐。"
+              },
+              {
+                "term": "應諾",
+                "explanation": "答應聽受。"
+              },
+              {
+                "term": "正說",
+                "explanation": "正式的開示。"
+              },
+              {
+                "term": "問答之禮",
+                "explanation": "請受相應的儀節。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -271,7 +498,7 @@
       "sentence_id": "T16n0670_003_p0004_s001",
       "source_text": "佛告大慧：「有三種意生身。",
       "source_hash": "sha256:7045ec11584d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -303,6 +530,57 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zhixu_lengqie_yishu",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "佛陀告訴大慧：「意生身共有三種。",
+            "colloquial_translation": "佛對大慧說：「意生身分成三類。",
+            "dharma_analysis": "佛先總標其數，告大慧意生身有三種。此句只舉總數，承接大慧受教之請，使聽者先知其類別有三、心有所攝，三者的名目與相狀待下文逐一分說，此處不預作分辨高下深淺。只標數目而已。",
+            "terms": [
+              {
+                "term": "總標",
+                "explanation": "先舉總數。"
+              },
+              {
+                "term": "三種",
+                "explanation": "三類。"
+              },
+              {
+                "term": "差別名",
+                "explanation": "各別的名稱。"
+              },
+              {
+                "term": "相似三觀",
+                "explanation": "近似的空假中觀。"
+              },
+              {
+                "term": "徵釋",
+                "explanation": "提問而後解釋。"
+              },
+              {
+                "term": "自性",
+                "explanation": "事物被認為自有的體性。"
+              },
+              {
+                "term": "三昧",
+                "explanation": "心定一處的禪定。"
+              },
+              {
+                "term": "意生身",
+                "explanation": "隨意所成之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -310,7 +588,7 @@
       "sentence_id": "T16n0670_003_p0004_s002",
       "source_text": "云何為三？",
       "source_hash": "sha256:c9a07db6949e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -342,6 +620,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "哪三種呢？",
+            "colloquial_translation": "是哪三種呢？",
+            "dharma_analysis": "承總標之數而自設問，引出下面的三名。此問只在提起聽者注意，令其留神三者的名目，答語另在下句，此處不預作分辨高下深淺之別。",
+            "terms": [
+              {
+                "term": "云何",
+                "explanation": "怎樣、哪些。"
+              },
+              {
+                "term": "三種",
+                "explanation": "前所標之數。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -349,7 +650,7 @@
       "sentence_id": "T16n0670_003_p0004_s003",
       "source_text": "所謂：三昧樂正受意生身、覺法自性性意生身、種類俱生無行作意生身。",
       "source_hash": "sha256:90db5664b5f1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -408,6 +709,61 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhixu_lengqie_yishu",
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "這三種是：三昧樂正受意生身、覺法自性性意生身、種類俱生無行作意生身。",
+            "colloquial_translation": "就是由禪定之樂的正受而成的意生身、覺了諸法自性而成的意生身，以及隨類同時出現而毫不造作的意生身。",
+            "dharma_analysis": "佛列三名。智旭謂三昧翻等持亦翻正定，樂者出世寂滅樂，正受者不受世間諸受。德清謂三昧樂為其受用故云三昧樂正受。函是謂三種可配三觀，三昧正受奢摩他攝、覺法自性性三摩鉢提攝、種類俱生無行作即中道禪那攝。三家配屬不同，並存。",
+            "terms": [
+              {
+                "term": "三昧樂正受",
+                "explanation": "以禪定之樂為受用。"
+              },
+              {
+                "term": "覺法自性性",
+                "explanation": "聖者自證諸法本性空寂的智慧境界，離言說分別。"
+              },
+              {
+                "term": "種類俱生",
+                "explanation": "隨類同時俱現。"
+              },
+              {
+                "term": "無行作",
+                "explanation": "無造作行相可得，離有為造作而寂靜。"
+              },
+              {
+                "term": "奢摩他",
+                "explanation": "止。"
+              },
+              {
+                "term": "三摩鉢提",
+                "explanation": "觀。"
+              },
+              {
+                "term": "中道",
+                "explanation": "不落空有二邊之道。"
+              },
+              {
+                "term": "三觀",
+                "explanation": "空、假、中三重觀照，照了諸法實相的智慧。"
+              },
+              {
+                "term": "禪那",
+                "explanation": "靜慮，禪定。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -415,7 +771,7 @@
       "sentence_id": "T16n0670_003_p0004_s004",
       "source_text": "修行者了知初地上增進相，得三種身。",
       "source_hash": "sha256:81198bfd1cc0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -458,6 +814,60 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "修行的人了知初地以上增進的相狀，得到三種身。",
+            "colloquial_translation": "修行者明白從初地開始往上不斷提升的情形，就能獲得這三種身。",
+            "dharma_analysis": "總明得身之由。德清謂此三身地地皆得、深淺差別。函是謂三種身從初地至佛地分別所證，三昧樂為初地至七地、覺法自性性為八地至十地、種類俱生無行作則金剛地最後所證；並謂隨地深淺不妨各有親證，圓融不礙行布。",
+            "terms": [
+              {
+                "term": "初地",
+                "explanation": "十地之始。"
+              },
+              {
+                "term": "增進相",
+                "explanation": "逐地向上的相狀。"
+              },
+              {
+                "term": "行布",
+                "explanation": "次第分位。"
+              },
+              {
+                "term": "圓融",
+                "explanation": "互攝無礙。"
+              },
+              {
+                "term": "金剛地",
+                "explanation": "金剛喻定之位。"
+              },
+              {
+                "term": "自性",
+                "explanation": "事物被認為自有的體性。"
+              },
+              {
+                "term": "三昧",
+                "explanation": "心定一處的禪定。"
+              },
+              {
+                "term": "十地",
+                "explanation": "菩薩十種階位。"
+              },
+              {
+                "term": "三身",
+                "explanation": "法身、報身、化身三種佛身，體用圓滿具足。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -465,7 +875,7 @@
       "sentence_id": "T16n0670_003_p0004_s005",
       "source_text": "大慧！",
       "source_hash": "sha256:3cc2468da21d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -497,6 +907,25 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "大慧啊！",
+            "colloquial_translation": "大慧，請聽！",
+            "dharma_analysis": "三身總標已畢，佛呼「大慧」，使聽者收攝心神、留神所說。此呼只作提舉注意，承接前文總標，令聽者分清前後，義理不在此句另行開陳。",
+            "terms": [
+              {
+                "term": "大慧",
+                "explanation": "本經請法的上首菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -504,7 +933,7 @@
       "sentence_id": "T16n0670_003_p0004_s006",
       "source_text": "云何三昧樂正受意生身？",
       "source_hash": "sha256:d579ef6742d4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -536,6 +965,40 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "什麼是三昧樂正受意生身？",
+            "colloquial_translation": "禪定樂受的意生身是什麼？",
+            "dharma_analysis": "佛就首身設問。德清謂此釋初身相，宗泐謂先列名而後徵釋。「云何」僅提出所問之名目，位次與相狀待下分說，此處不作鋪陳，只令聽者知所問何事。",
+            "terms": [
+              {
+                "term": "云何",
+                "explanation": "怎樣、什麼。"
+              },
+              {
+                "term": "三昧樂正受",
+                "explanation": "禪定中安樂正受，離妄想分別而心安住不散。"
+              },
+              {
+                "term": "意生身",
+                "explanation": "隨意所成之身。"
+              },
+              {
+                "term": "徵釋",
+                "explanation": "提問而後解釋。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -543,7 +1006,7 @@
       "sentence_id": "T16n0670_003_p0004_s007",
       "source_text": "謂：第三第四第五地，三昧樂正受故，種種自心寂靜，安住心海，起浪識相不生，知自心現境界性非性，是名三昧樂正受意生身。",
       "source_hash": "sha256:3709f607544a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -605,6 +1068,57 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "就是：第三、第四、第五地，以三昧樂正受的緣故，種種自心寂靜，安住在心海中，起浪的識相不再生起，知道自心所現境界的自性非有自性，這叫做三昧樂正受意生身。",
+            "colloquial_translation": "就是指菩薩在第三、第四、第五地，因為受用禪定之樂，心中的種種造作歸於寂靜，安住在如大海的心體裡，像波浪般的識相不再翻起，明白眼前所現的境界都是自心顯現、並無實在的自性，這就是第一種意生身。",
+            "dharma_analysis": "佛釋初身相。德清謂初登地證平等真如直至七地，已捨藏識故云種種自心寂靜，七識波浪不生故云安住心海起浪，識相不生已斷俱生我執；七地證此而云三四五地者舉中以該初後。宗泐謂三地至四地斷見惑、五地至七地斷思惑。函是謂自初地至四地斷見惑盡、自五地至七地斷思惑盡。位次諸家有異，並存。",
+            "terms": [
+              {
+                "term": "心海起浪",
+                "explanation": "以海浪喻心體起識。"
+              },
+              {
+                "term": "識相",
+                "explanation": "心識顯現的相狀，分別境界的行相作用。"
+              },
+              {
+                "term": "自心現境界",
+                "explanation": "唯心所現之境。"
+              },
+              {
+                "term": "性非性",
+                "explanation": "境之自性有無。"
+              },
+              {
+                "term": "俱生我執",
+                "explanation": "與生俱來的我執。"
+              },
+              {
+                "term": "藏識",
+                "explanation": "含藏種子的根本識。"
+              },
+              {
+                "term": "見惑",
+                "explanation": "見道所斷之惑。"
+              },
+              {
+                "term": "思惑",
+                "explanation": "修道所斷之惑。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -612,7 +1126,7 @@
       "sentence_id": "T16n0670_003_p0004_s008",
       "source_text": "大慧！",
       "source_hash": "sha256:3cc2468da21d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -644,6 +1158,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "大慧啊！",
+            "colloquial_translation": "大慧，再聽！",
+            "dharma_analysis": "初身釋畢，佛再呼「大慧」，使聽者收攝心神、留神所說。此呼只作提舉注意，承接前文的釋義，令聽者分清前後兩段，義理不在此句另行開陳。",
+            "terms": [
+              {
+                "term": "大慧",
+                "explanation": "本經請法的上首菩薩。"
+              },
+              {
+                "term": "第二身",
+                "explanation": "三種意生身之次者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -651,7 +1188,7 @@
       "sentence_id": "T16n0670_003_p0004_s009",
       "source_text": "云何覺法自性性意生身？",
       "source_hash": "sha256:47d8e4f89c15",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -683,6 +1220,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zhixu_lengqie_yishu",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T08:01:19+08:00",
+          "content": {
+            "literal_translation": "什麼是覺法自性性意生身？",
+            "colloquial_translation": "覺法性的意生身又是什麼？",
+            "dharma_analysis": "佛就次身設問。德清謂此釋次身相，宗泐謂先列名而後徵釋。「覺法自性性」者，智旭謂知其種種差別。此問只舉名目，其地位與相狀待下分說。",
+            "terms": [
+              {
+                "term": "覺法自性性",
+                "explanation": "聖者自證諸法本性空寂的智慧境界，離言說分別。"
+              },
+              {
+                "term": "次身",
+                "explanation": "第二種意生身。"
+              },
+              {
+                "term": "徵問",
+                "explanation": "提出問題。"
+              },
+              {
+                "term": "意生身",
+                "explanation": "隨意所成之身。"
+              }
+            ]
+          }
         }
       ]
     },
