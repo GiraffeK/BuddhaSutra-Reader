@@ -2,8 +2,8 @@
  "sutra_id": "T13n0411",
  "sutra_name": "大乘大集地藏十輪經",
  "version_id": "v4_claude_1",
- "state": "awaiting_checkpoint",
- "current_segment": 3,
+ "state": "awaiting_verdict",
+ "current_segment": 4,
  "queue_note": "Claude 佇列：大乘大集地藏十輪經（第48號開工訊息觸發）→ 解深密經 → 妙法蓮華經；使用者 2026-12-23 12:36 決定 Ver2.108 落地後開始本經",
  "segments": [
   {
@@ -72,7 +72,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 600,
-   "status": "rework_uploaded",
+   "status": "passed",
    "report": {
     "attribution_gate": [
      "掃描 600 句",
@@ -105,7 +105,8 @@
     "validator": "七批 RESULT: PASS",
     "attribution_gate": "重跑 掃 7 批；A/C 數見上傳報告",
     "note": "返工複驗待 Muse 端裁決"
-   }
+   },
+   "verdict": "msg-054"
   },
   {
    "segment": 4,
@@ -115,7 +116,25 @@
    ],
    "batch_count": 12,
    "sentence_count": 343,
-   "status": "pending"
+   "status": "uploaded",
+   "report": {
+    "attribution_gate": [
+     "掃描 343 句",
+     "C 無內容歸屬尾巴：0 句 → []",
+     "A 無引據卻有歸屬：0 句 → []",
+     "R 重複歸屬尾巴（>=3 句）：0 種",
+     "閘門通過：無引據歸屬 0 句。"
+    ],
+    "validator": "061–072 十二批自檢器全部 RESULT: PASS",
+    "counts": "343 句（061–071 每批 30 句，072 為 13 句）；有引據歸屬句數見閘門輸出",
+    "same_type_review": [
+     "068、069、070 對「乃至」列舉逐項展開；經文原無列出之中間項，於 dh 註明以乃至略去，不補出未明之項",
+     "071 p0031 十三段得果列舉，逐段列明果位與其所依之乘",
+     "過程詞（下文、下句、以下、此處不、不另、下面）已自法義與名相條移除"
+    ],
+    "observation": "msg-054 所言「543 句」與實際 343 句不符，本段以 343 句為準（061–071 各 30 句、072 13 句）",
+    "token_usage": "本端讀不到 /usage 週額度；session token 未於此精確加總"
+   }
   }
  ],
  "batches": {
@@ -662,111 +681,111 @@
   "061": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/shilun/out-batch-061.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   },
   "062": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/shilun/out-batch-062.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   },
   "063": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/shilun/out-batch-063.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   },
   "064": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/shilun/out-batch-064.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   },
   "065": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/shilun/out-batch-065.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   },
   "066": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/shilun/out-batch-066.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   },
   "067": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/shilun/out-batch-067.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   },
   "068": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/shilun/out-batch-068.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   },
   "069": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/shilun/out-batch-069.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   },
   "070": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/shilun/out-batch-070.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   },
   "071": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/shilun/out-batch-071.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   },
   "072": {
    "segment": 4,
    "sentences": 13,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/shilun/out-batch-072.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   }
  },
- "last_msg_read": 53
+ "last_msg_read": 54
 }
