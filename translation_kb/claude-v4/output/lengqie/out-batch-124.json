@@ -1,0 +1,872 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0670",
+ "batch_no": 124,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T16n0670_003_p0015_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "佛告訴大慧：「覺了人無我、法無我，了知兩種障礙，離開兩種死，斷除兩種煩惱，這叫做佛的知覺。",
+    "colloquial_translation": "佛對大慧說：「能覺悟人與法都沒有實我，明白煩惱與所知兩重障礙，超脫兩種生死，斷盡兩類煩惱，這就叫作佛的知覺。",
+    "dharma_analysis": "佛總答知覺之相。德清謂二障即煩惱、所知，二死即分段、變易，二煩惱即根本支末，但能斷如上諸過即名佛之知覺。智旭謂人我執障大涅槃、法我執障大菩提，故覺二無我則了知二障。兩家一舉其名目、一明其由我執法執而成，側重各異，並存。",
+    "terms": [
+     {
+      "term": "人法無我",
+      "explanation": "人與法皆無實我。"
+     },
+     {
+      "term": "二障",
+      "explanation": "煩惱障與所知障。"
+     },
+     {
+      "term": "二種死",
+      "explanation": "分段死與變易死。"
+     },
+     {
+      "term": "二煩惱",
+      "explanation": "根本與支末煩惱。"
+     },
+     {
+      "term": "佛之知覺",
+      "explanation": "佛所覺所知。"
+     },
+     {
+      "term": "涅槃",
+      "explanation": "滅除煩惱生死的寂滅境界。"
+     },
+     {
+      "term": "菩提",
+      "explanation": "覺悟。"
+     },
+     {
+      "term": "法執",
+      "explanation": "執法為實有。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j05_p0053",
+     "quote": "二障即煩惱、所知，二死即分段、變易，二煩惱即根本支末。",
+     "supports": "德清：二障二死二煩惱之目"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j03_p0058",
+     "quote": "疏曰：人我執障大涅槃，法我執障大菩提，故覺二無我，則了知二障也。",
+     "supports": "智旭：人執法執與二障相應"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、覺人法無我；二、了知二障；三、離二種死；四、斷二煩惱。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：二障二死二煩惱之目；智旭：人執法執與二障相應（回對 X17n0326_j05_p0053、X17n0329_j03_p0058）",
+    "q4_landing": "異說並陳。",
+    "q5_terms": "專名清單：人法無我→已釋；二障→已釋；二種死→已釋；二煩惱→已釋；佛之知覺→已釋；涅槃→已釋；菩提→已釋；法執→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0015_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "聲聞、緣覺若得到這法，也名為佛。",
+    "colloquial_translation": "即使是聲聞、緣覺，只要證得這個法，同樣可以稱作佛。",
+    "dharma_analysis": "佛明得法者皆可名佛。智旭謂鈍根先觀人無我、斷四住煩惱、離分段死，故名聲聞緣覺；若至三昧酒消復入上上無漏界，則亦名為佛。德清謂但能斷如上諸過即名佛之知覺。名佛依所得之法而不依原來之位。",
+    "terms": [
+     {
+      "term": "聲聞",
+      "explanation": "聞聲教而悟者。"
+     },
+     {
+      "term": "緣覺",
+      "explanation": "觀因緣而悟者。"
+     },
+     {
+      "term": "回心向大",
+      "explanation": "轉向大乘。"
+     },
+     {
+      "term": "四住煩惱",
+      "explanation": "四種住地煩惱。"
+     },
+     {
+      "term": "名為佛",
+      "explanation": "依所證立佛名。"
+     },
+     {
+      "term": "無漏",
+      "explanation": "無煩惱滲漏。"
+     },
+     {
+      "term": "無我",
+      "explanation": "沒有實我。"
+     },
+     {
+      "term": "三昧",
+      "explanation": "心定一處的禪定。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j03_p0058",
+     "quote": "鈍根之人先觀人無我，了涅槃障，斷四住煩惱，離分段生死，故名聲聞、緣覺。",
+     "supports": "智旭：鈍根先斷分段後亦名佛"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j05_p0053",
+     "quote": "舊註為四住并無明，亦不出此，謂但能斷如上諸過，即名佛之知覺。",
+     "supports": "德清：斷諸過即名佛知覺"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、聲聞；二、緣覺；三、亦名為佛。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：智旭：鈍根先斷分段後亦名佛；德清：斷諸過即名佛知覺（回對 X17n0329_j03_p0058、X17n0326_j05_p0053）",
+    "q4_landing": "保留「得此法」之條件。",
+    "q5_terms": "專名清單：聲聞→已釋；緣覺→已釋；回心向大→已釋；四住煩惱→已釋；名為佛→已釋；無漏→已釋；無我→已釋；三昧→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0015_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "因為這個因緣，我說一乘。」",
+    "colloquial_translation": "正是因為這個緣故，我才說唯有一佛乘。」",
+    "dharma_analysis": "佛結上起一乘之名。函是謂乃知一乘即知覺性，知覺之性無異、性之知覺不同，由此不同故所證亦別。一乘之名依人人皆可得此知覺而立，非另有一乘可離知覺外別求，故經以「以是因緣」收束。",
+    "terms": [
+     {
+      "term": "因緣",
+      "explanation": "此指前述道理為因由。"
+     },
+     {
+      "term": "知覺性",
+      "explanation": "能知覺的本性。"
+     },
+     {
+      "term": "一乘",
+      "explanation": "唯一成佛之道。"
+     },
+     {
+      "term": "結上",
+      "explanation": "收束上文。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j05_p0046",
+     "quote": "乃知一乘，即知覺性。",
+     "supports": "函是：一乘即知覺性"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、以是因緣故；二、我說一乘。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：函是：一乘即知覺性（回對 X18n0334_j05_p0046）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：因緣→已釋；知覺性→已釋；一乘→已釋；結上→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0016_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "那時，世尊想再次宣說這個義理而說偈言：",
+    "colloquial_translation": "這時，佛陀想把這番道理再講一遍，便用偈頌說道：",
+    "dharma_analysis": "長行示佛知覺既畢，轉入重頌。智旭謂重頌可知、初正明佛知覺竟。本句僅為引偈之語，是長行到偈頌的交接，偈義與前長行相應，待下分說，此處不預作鋪陳，只承前轉入偈文而已。",
+    "terms": [
+     {
+      "term": "重頌",
+      "explanation": "以偈重述長行。"
+     },
+     {
+      "term": "重宣",
+      "explanation": "再次宣說。"
+     },
+     {
+      "term": "偈言",
+      "explanation": "韻文的言辭。"
+     },
+     {
+      "term": "長行",
+      "explanation": "經中散文部分。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j03_p0058",
+     "quote": "重頌可知。",
+     "supports": "智旭：重頌可知"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、爾時；二、重宣此義；三、說偈言。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：智旭：重頌可知（回對 X17n0329_j03_p0058）",
+    "q4_landing": "引偈句只承前定位",
+    "q5_terms": "專名清單：重頌→已釋；重宣→已釋；偈言→已釋；長行→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0017_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "「善於知曉兩種無我，斷除兩種障礙與煩惱，永遠離開兩種死，這叫做佛的知覺。」",
+    "colloquial_translation": "「能透徹明白人法兩種無我，斷盡兩重障礙和煩惱，永遠超脫兩種生死，這就是佛的知覺。」",
+    "dharma_analysis": "偈總頌四義。德清謂此總明果覺之相，並分果佛為緣生報佛與法身真佛二種：緣生報佛乃歷劫修生，法身真佛則有佛無佛性相常住。函是謂如其性而覺、無有別覺，則人法二我當下釋然；二死既離則二煩惱斷。宗泐謂二煩惱須至極果方能斷盡。四句與長行相應而文省。",
+    "terms": [
+     {
+      "term": "二無我",
+      "explanation": "人無我與法無我。"
+     },
+     {
+      "term": "二障",
+      "explanation": "煩惱障與所知障。"
+     },
+     {
+      "term": "二種死",
+      "explanation": "分段與變易生死。"
+     },
+     {
+      "term": "緣生報佛",
+      "explanation": "修因所成之佛。"
+     },
+     {
+      "term": "法身真佛",
+      "explanation": "本自常住之佛。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j05_p0056",
+     "quote": "記曰：此總明果覺之相也。",
+     "supports": "德清（段判）：論證方向一致"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j05_p0056",
+     "quote": "然果佛有二，謂一緣生報佛，二法身真佛。",
+     "supports": "德清：果佛有緣生與法身二種"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j05_p0046",
+     "quote": "如其性而覺，無有別覺，則人法二我，當下釋然矣。",
+     "supports": "函是：如性而覺二我釋然"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0033",
+     "quote": "二煩惱者，謂通、別二惑也，此二惑累至於極果方能斷盡。",
+     "supports": "宗泐：二煩惱為通別二惑"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、善知二無我；二、二障煩惱斷；三、永離二種死；四、是名佛知覺。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清（段判）：論證方向一致；德清：果佛有緣生與法身二種；函是：如性而覺二我釋然；宗泐：二煩惱為通別二惑（回對 X17n0326_j05_p0056、X17n0326_j05_p0056、X18n0334_j05_p0046、T39n1789_j03_p0033）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：二無我→已釋；二障→已釋；二種死→已釋；緣生報佛→已釋；法身真佛→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0018_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "那時，大慧菩薩對佛說：「世尊！",
+    "colloquial_translation": "這時，大慧菩薩向佛請教：「世尊！",
+    "dharma_analysis": "知覺之義說畢，大慧另起一疑。德清謂此下將明緣生報化二身以顯佛佛道同、果德不二，故致此問。智旭謂此疑既是過去諸佛，不應復有種種受生。本句只是發端，所疑內容在下句，此處不先鋪陳疑情。",
+    "terms": [
+     {
+      "term": "發端",
+      "explanation": "引起請問的開頭。"
+     },
+     {
+      "term": "緣生報化",
+      "explanation": "依緣而現的報身化身。"
+     },
+     {
+      "term": "道同",
+      "explanation": "道法相同。"
+     },
+     {
+      "term": "疑情",
+      "explanation": "心中所疑。"
+     },
+     {
+      "term": "不二",
+      "explanation": "離兩邊的平等。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j05_p0059",
+     "quote": "記曰：此下將明緣生報化二身，以顯佛佛道同果德不二，故致此問也。",
+     "supports": "德清（段判）：論證方向一致"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j03_p0062",
+     "quote": "疏曰：此疑既是過去諸佛，不應復有種種受生。",
+     "supports": "智旭：疑既是過去佛何有受生"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清（段判）：論證方向一致；智旭：疑既是過去佛何有受生（回對 X17n0326_j05_p0059、X17n0329_j03_p0062）",
+    "q4_landing": "呼告只釋發端，未預演下文",
+    "q5_terms": "專名清單：發端→已釋；緣生報化→已釋；道同→已釋；疑情→已釋；不二→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0018_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "為什麼世尊在大眾中宣說：『我是過去一切佛，以及種種受生；我那時曾作曼陀轉輪聖王、六牙大象，以及鸚鵡鳥、帝釋天、善眼仙人』，像這樣百千本生的經說？」",
+    "colloquial_translation": "為什麼您在大眾面前說：『過去一切佛就是我』，又說自己種種受生，曾經做過曼陀轉輪聖王、六牙大象、鸚鵡、帝釋天、善眼仙人等成百上千的前生故事呢？」",
+    "dharma_analysis": "大慧正陳其疑。宗泐謂三世諸佛道無不同而覺知前後有去來今之異，云何世尊言「我是過去一切佛」又曰「種種受生」，持此兩端舉以為問。德清謂既云是過去佛，何以又言受種種身、百千本生，則自語相違，此蓋常情所疑。兩端相牴，正是問處。",
+    "terms": [
+     {
+      "term": "本生",
+      "explanation": "佛過去生事跡。"
+     },
+     {
+      "term": "漫陀轉輪聖王",
+      "explanation": "頂生轉輪王。"
+     },
+     {
+      "term": "六牙大象",
+      "explanation": "佛本生所現之象。"
+     },
+     {
+      "term": "釋提桓因",
+      "explanation": "天帝釋。"
+     },
+     {
+      "term": "善眼仙人",
+      "explanation": "本生中的仙人。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0035",
+     "quote": "大慧持此兩端，舉以為問。",
+     "supports": "宗泐：持兩端為問"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j05_p0059",
+     "quote": "因上佛說覺無我等名之為佛，大慧意謂世尊既因覺法為佛，乃現在修成，蓋非已成之佛來應世者，如何世尊乃云我是過去佛耶？",
+     "supports": "德清：既因修成何云是過去佛"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j05_p0059",
+     "quote": "如此則自語相違也。",
+     "supports": "德清：常情疑其自語相違"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、我是過去一切佛；二、種種受生；三、轉輪聖王；四、六牙大象；五、鸚鵡；六、釋提桓因；七、善眼仙人；八、百千本生經說。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：持兩端為問；德清：既因修成何云是過去佛；德清：常情疑其自語相違（回對 T39n1789_j03_p0035、X17n0326_j05_p0059、X17n0326_j05_p0059）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：本生→已釋；漫陀轉輪聖王→已釋；六牙大象→已釋；釋提桓因→已釋；善眼仙人→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0018_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "」佛告訴大慧：「因為四種平等的緣故，如來、應供、等正覺，在大眾中宣說：『我那時作拘留孫、拘那含牟尼、迦葉佛。』",
+    "colloquial_translation": "佛對大慧說：「依於四種平等，如來、應供、正等覺才在大眾中宣稱：『我在那時就是拘留孫佛、拘那含牟尼佛、迦葉佛。』",
+    "dharma_analysis": "佛答以四等。宗泐謂佛告以四等故作拘留孫等佛，乃酬上我是過去諸佛之問。函是謂以四等故如來於大眾中唱言迦葉、拘留孫、拘那含是我，此如來權實互顯之答。智旭謂此但釋我是過去諸佛乃密意語，百千本生皆由願力化現，非密意語。",
+    "terms": [
+     {
+      "term": "四等",
+      "explanation": "字、語、法、身四種平等。"
+     },
+     {
+      "term": "拘留孫佛",
+      "explanation": "賢劫第一佛。"
+     },
+     {
+      "term": "拘那含牟尼佛",
+      "explanation": "賢劫第二佛。"
+     },
+     {
+      "term": "迦葉佛",
+      "explanation": "賢劫第三佛。"
+     },
+     {
+      "term": "密意語",
+      "explanation": "含有深意的說法。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0037",
+     "quote": "佛告以四等故，作拘留孫等佛，乃詶上我是過去諸佛之問。",
+     "supports": "宗泐：以四等故酬過去佛之問"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j05_p0051",
+     "quote": "以四等故，如來於大眾中唱言，迦葉，拘留孫，拘那含，是我。",
+     "supports": "函是：權實互顯之答"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j03_p0066",
+     "quote": "疏曰：此但釋我是過去諸佛，乃密意語，則知百千本生皆由願力化現，非密意語也。",
+     "supports": "智旭：密意語與願力化現"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、拘留孫；二、拘那含牟尼；三、迦葉。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：以四等故酬過去佛之問；函是：權實互顯之答；智旭：密意語與願力化現（回對 T39n1789_j03_p0037、X18n0334_j05_p0051、X17n0329_j03_p0066）",
+    "q4_landing": "異說未涉。",
+    "q5_terms": "專名清單：四等→已釋；拘留孫佛→已釋；拘那含牟尼佛→已釋；迦葉佛→已釋；密意語→已釋；如來→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0018_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "哪四種平等？",
+    "colloquial_translation": "是哪四種平等呢？",
+    "dharma_analysis": "佛承「四等」之數而自設問。此問僅為引出名目，令聽者先知有四，再聞其名；答語在下句，各項之義更在其後，此處不作分辨，以免越序。",
+    "terms": [
+     {
+      "term": "四等",
+      "explanation": "四種平等。"
+     },
+     {
+      "term": "自設問端",
+      "explanation": "自己提出問題。"
+     },
+     {
+      "term": "名目",
+      "explanation": "事項名稱。"
+     },
+     {
+      "term": "越序",
+      "explanation": "超越說法次第。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "徵數只定位，未預演下文",
+    "q5_terms": "專名清單：四等→已釋；自設問端→已釋；名目→已釋；越序→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_003_p0018_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "就是：字平等、語平等、法平等、身平等，這叫做四等。",
+    "colloquial_translation": "就是文字上的平等、言語上的平等、法義上的平等、色身上的平等，合稱四等。",
+    "dharma_analysis": "佛列四等之名。宗泐謂四等義見下文。四項分別就名字、音聲、所證之法、身相立說，各項實義尚待佛逐一解說，此處但舉總目而不分說，使聽者先知其數與名，再待佛一一分別解說其義。",
+    "terms": [
+     {
+      "term": "字等",
+      "explanation": "名字稱號平等。"
+     },
+     {
+      "term": "語等",
+      "explanation": "言語音聲平等。"
+     },
+     {
+      "term": "法等",
+      "explanation": "所得之法平等。"
+     },
+     {
+      "term": "身等",
+      "explanation": "身相平等。"
+     },
+     {
+      "term": "總目",
+      "explanation": "總舉的名目。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0037",
+     "quote": "四等義見下文。",
+     "supports": "宗泐：義見下文"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、字等；二、語等；三、法等；四、身等。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：義見下文（回對 T39n1789_j03_p0037）",
+    "q4_landing": "只列名目，未預演下文",
+    "q5_terms": "專名清單：字等→已釋；語等→已釋；法等→已釋；身等→已釋；總目→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0018_s006",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "因為這四種平等，如來、應供、等正覺，在大眾中這樣宣說。",
+    "colloquial_translation": "由於具足這四種平等，如來、應供、正等覺才在大眾中說出那樣的話。",
+    "dharma_analysis": "佛重申答意，明四等即是宣說「我是過去佛」的根據。函是謂證自覺聖智者自知自證無可說示，權為指陳故曰權，亦可即此冥會故曰實。智旭謂此但釋密意語。佛以四等為由而唱言，非謂色身即是昔佛之身。",
+    "terms": [
+     {
+      "term": "唱言",
+      "explanation": "當眾宣說。"
+     },
+     {
+      "term": "權實互顯",
+      "explanation": "權說與實義互相顯明。"
+     },
+     {
+      "term": "冥會",
+      "explanation": "默然契會。"
+     },
+     {
+      "term": "應供",
+      "explanation": "應受供養者。"
+     },
+     {
+      "term": "等正覺",
+      "explanation": "正遍知覺。"
+     },
+     {
+      "term": "自覺聖智",
+      "explanation": "內身親證的聖智。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j05_p0051",
+     "quote": "權為指陳，故曰權。",
+     "supports": "函是：權實互顯"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j03_p0066",
+     "quote": "疏曰：此但釋我是過去諸佛，乃密意語，則知百千本生皆由願力化現，非密意語也。",
+     "supports": "智旭：是過去佛為密意語"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：函是：權實互顯；智旭：是過去佛為密意語（回對 X18n0334_j05_p0051、X17n0329_j03_p0066）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：唱言→已釋；權實互顯→已釋；冥會→已釋；應供→已釋；等正覺→已釋；自覺聖智→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0018_s007",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "什麼是字等？",
+    "colloquial_translation": "字等是指什麼？",
+    "dharma_analysis": "佛就第一等設問。函是謂字即名字，三世如來皆名為佛；此處只舉問端，以「字」為名目之首項發問，其平等之義下句方明。聽者由此知道佛先從名號一層說起。",
+    "terms": [
+     {
+      "term": "云何",
+      "explanation": "什麼。"
+     },
+     {
+      "term": "字",
+      "explanation": "名字稱號。"
+     },
+     {
+      "term": "問端",
+      "explanation": "提問的開頭。"
+     },
+     {
+      "term": "首項",
+      "explanation": "四等中第一項。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j05_p0053",
+     "quote": "字等，字即名字，三世如來皆名為佛也。",
+     "supports": "函是：字即名字"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：函是：字即名字（回對 X18n0334_j05_p0053）",
+    "q4_landing": "設問只定位，未預演下文",
+    "q5_terms": "專名清單：云何→已釋；字→已釋；問端→已釋；首項→已釋；如來→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0018_s008",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "如果文字稱我為佛，那文字也稱一切諸佛，那文字的自性沒有差別，這叫做字等。",
+    "colloquial_translation": "用來稱我為「佛」的那個名字，同樣也稱呼一切諸佛，這個名稱的本性毫無分別，這就叫字等。",
+    "dharma_analysis": "佛釋字等。函是謂字即名字，三世如來皆名為佛；字自性謂佛字所顯覺自性義亦無差別。德清謂以實等故名亦等，其他三乘不得此名者以未臻其實故。名同由於實同，故說我即諸佛。",
+    "terms": [
+     {
+      "term": "字自性",
+      "explanation": "名字所顯的本性。"
+     },
+     {
+      "term": "覺自性",
+      "explanation": "覺悟的本性。"
+     },
+     {
+      "term": "以實等故名亦等",
+      "explanation": "實同則名同。"
+     },
+     {
+      "term": "名者實之賓",
+      "explanation": "名是實的附屬。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j05_p0053",
+     "quote": "字自性，謂佛字所顯覺自性義，亦無差別也。",
+     "supports": "函是：佛字顯覺自性無差"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j05_p0061",
+     "quote": "然名者實之賓也，以實等故名亦等。",
+     "supports": "德清：實等故名等"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j05_p0061",
+     "quote": "其他三乘皆不得此名者，以未臻其實故。",
+     "supports": "德清：三乘未臻其實"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、稱我為佛；二、亦稱一切諸佛；三、字性無差別。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：函是：佛字顯覺自性無差；德清：實等故名等；德清：三乘未臻其實（回對 X18n0334_j05_p0053、X17n0326_j05_p0061、X17n0326_j05_p0061）",
+    "q4_landing": "保留「無有」之否定。",
+    "q5_terms": "專名清單：字自性→已釋；覺自性→已釋；以實等故名亦等→已釋；名者實之賓→已釋；如來→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0018_s009",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin"
+   ],
+   "content": {
+    "literal_translation": "什麼是語等？",
+    "colloquial_translation": "語等是指什麼？",
+    "dharma_analysis": "佛承字等之後，就第二等發問。函是謂西域聲有八轉、佛具六十四相；此處只舉「語」一項之問端，音聲之相與平等之義待下句開陳，此時不作預述。聽者依序聽受。",
+    "terms": [
+     {
+      "term": "云何",
+      "explanation": "什麼。"
+     },
+     {
+      "term": "語",
+      "explanation": "言語音聲。"
+     },
+     {
+      "term": "次第",
+      "explanation": "先後順序。"
+     },
+     {
+      "term": "開陳",
+      "explanation": "陳述展開。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j05_p0053",
+     "quote": "語等，古註謂西域聲有八轉：一體，二業，三俱，四為，五從，六屬，七於，八呼。",
+     "supports": "函是：語等依八轉之說"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：函是：語等依八轉之說（回對 X18n0334_j05_p0053）",
+    "q4_landing": "設問只定位，未預演下文",
+    "q5_terms": "專名清單：云何→已釋；語→已釋；次第→已釋；開陳→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0018_s010",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "就是：我以六十四種梵音的言語相生起，那些如來、應供、等正覺也是這樣以六十四種梵音言語相生起，不增不減，沒有差別，都如迦陵頻伽鳥般的清淨音聲性。",
+    "colloquial_translation": "就是說，我發出具足六十四種清淨音聲的言語，一切如來、應供、正等覺也同樣如此，沒有多也沒有少，毫無差異，都像迦陵頻伽鳥的妙音一般。",
+    "dharma_analysis": "佛釋語等。函是謂西域聲有八轉、如來各具八德，故八八六十四相。德清謂非唯釋迦一佛、一切諸佛音聲亦皆如是，迦陵頻伽此云妙聲鳥。智旭謂迦陵頻伽鳥人天等聲無能及者，故以譬佛音聲。音聲平等，正顯諸佛果德無二，此是四等中語等的正釋。",
+    "terms": [
+     {
+      "term": "梵音",
+      "explanation": "清淨的佛聲。"
+     },
+     {
+      "term": "八轉",
+      "explanation": "梵語八種語格。"
+     },
+     {
+      "term": "八德",
+      "explanation": "每轉所具八種功德。"
+     },
+     {
+      "term": "迦陵頻伽",
+      "explanation": "妙聲鳥。"
+     },
+     {
+      "term": "言語相生",
+      "explanation": "言語依相而發。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j05_p0053",
+     "quote": "如來於此八轉各具八德：一調和，二柔軟，三諦了，四易解，五無錯謬，六無雌小，七廣大，八深遠。",
+     "supports": "函是：八轉八德成六十四"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j05_p0063",
+     "quote": "非唯釋迦一佛，一切諸佛音聲亦皆如是。",
+     "supports": "德清：諸佛音聲皆如是"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j03_p0069",
+     "quote": "迦陵頻伽，此翻妙聲，鳥、人、天等聲無能及者，故以譬佛音聲。",
+     "supports": "智旭：以妙聲鳥譬佛音"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、六十四種梵音；二、無增無減；三、無有差別；四、迦陵頻伽梵音聲性。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：函是：八轉八德成六十四；德清：諸佛音聲皆如是；智旭：以妙聲鳥譬佛音（回對 X18n0334_j05_p0053、X17n0326_j05_p0063、X17n0329_j03_p0069）",
+    "q4_landing": "保留「無」之否定。",
+    "q5_terms": "專名清單：梵音→已釋；八轉→已釋；八德→已釋；迦陵頻伽→已釋；言語相生→已釋；如來→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  }
+ ]
+}
