@@ -7,7 +7,7 @@
       "sentence_id": "T13n0411_004_p0015_s001",
       "source_text": "「『被殑伽沙等，諸佛法幢相，觀此離諸惡，必不害眾生。』",
       "source_hash": "sha256:b884af9872f4",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -72,6 +72,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T15:50:06+08:00",
+          "content": {
+            "literal_translation": "「『披著如恆河沙諸佛的法幢相，觀見此相便遠離各種惡行，必定不傷害眾生。』",
+            "colloquial_translation": "「『身上披著像恆河沙數諸佛那樣的法幢之相，看見這相就離開種種惡事，一定不會害眾生。』",
+            "dharma_analysis": "以偈言袈裟之相。法幢相是諸佛共持的標幟，見之者當離惡、不害生。此偈在故事中是對所見衣相的信賴之辭，寓出家形服能引人生善的道理，與本品護持僧相之旨相通。偈短而意深，聞者宜反覆思之。佛法重相好莊嚴，亦重其所表之德，非僅外觀而已。袈裟之相能攝心向善，即是其功德所在，而持戒護相亦由此可知其重要。",
+            "terms": [
+              {
+                "term": "法幢相",
+                "explanation": "喻袈裟為正法的標幟。"
+              },
+              {
+                "term": "殑伽沙",
+                "explanation": "恆河沙，喻數極多。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成就的德能與利益。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -79,7 +106,7 @@
       "sentence_id": "T13n0411_004_p0016_s001",
       "source_text": "「時，彼母象以頌答曰：",
       "source_hash": "sha256:5f438f9a4cee",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -136,6 +163,25 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T15:50:06+08:00",
+          "content": {
+            "literal_translation": "「這時，那母象以偈回答說：",
+            "colloquial_translation": "「這時母象用偈子回答：",
+            "dharma_analysis": "故事敘述以問答推進。母象聞前偈而作答，其見解與象王或有不同，由對答顯出是非之辨。偈前先敘說話者，使聽者分明誰言何事。問答次第井然，亦使故事易於記持。亦見經中敘事之法。",
+            "terms": [
+              {
+                "term": "頌",
+                "explanation": "韻文體裁，以整齊句式重述長行所說之義"
+              }
+            ]
+          }
         }
       ]
     },
@@ -143,7 +189,7 @@
       "sentence_id": "T13n0411_004_p0017_s001",
       "source_text": "「『雖知被法服，而執持弓箭，是惡旃荼羅，樂惡無悲愍。』",
       "source_hash": "sha256:07349490db35",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -208,6 +254,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T15:50:06+08:00",
+          "content": {
+            "literal_translation": "「『雖然知道他披著法服，卻手執弓箭，這是兇惡的旃荼羅，好作惡事、沒有慈悲憐憫。』",
+            "colloquial_translation": "「『雖然看得出他穿著法衣，可是手裡拿著弓箭，這是個兇惡的屠夫之流，愛做壞事，沒有慈悲心。』",
+            "dharma_analysis": "母象所疑在形行相違：身被法服而手持兵刃。此正是常人所見之理，外相不足以保其內心。然經藉此反顯象王所觀更深一層。所見近乎常情，不可謂之無理；惟其見止於事相之表。聞者宜知。",
+            "terms": [
+              {
+                "term": "旃荼羅",
+                "explanation": "印度以屠殺為業的人。"
+              },
+              {
+                "term": "法服",
+                "explanation": "出家法衣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -215,7 +284,7 @@
       "sentence_id": "T13n0411_004_p0018_s001",
       "source_text": "「時，大象王復說頌曰：",
       "source_hash": "sha256:df7e971f254a",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -272,6 +341,25 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T15:50:06+08:00",
+          "content": {
+            "literal_translation": "「這時，大象王又以偈頌說：",
+            "colloquial_translation": "「這時大象王又用偈子說道：",
+            "dharma_analysis": "象王答其所疑，復以偈申說。王之所見與母象不同，故引出下述護持袈裟相的理由；此句僅標明發言者，義理在其偈中。偈中所言，繼前而深一層，聞者宜細讀。前後問答之旨，至此而漸明。",
+            "terms": [
+              {
+                "term": "象王",
+                "explanation": "大象群的首領。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -279,7 +367,7 @@
       "sentence_id": "T13n0411_004_p0019_s001",
       "source_text": "「『見袈裟一相，知是慈悲本，此必歸佛者，愍念諸眾生。",
       "source_hash": "sha256:e24dcbc22360",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -344,6 +432,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T15:50:06+08:00",
+          "content": {
+            "literal_translation": "「『看見袈裟這一相，便知它是慈悲的根本，這人必定是歸依佛的人，會憐憫各類眾生。",
+            "colloquial_translation": "「『只看那一身袈裟，就知道它代表慈悲的根本，穿的人一定是歸依佛的，會憐憫眾生。",
+            "dharma_analysis": "由相推心，是象王之見。袈裟表慈悲，故信其必歸依佛、愍念眾生。此信不依個人行跡，而依法服所表之法，是對佛制的敬重。然其所執之物與所推之心是否相符，故事另有分曉。此種信敬之心，正合尊重僧相的教誡。",
+            "terms": [
+              {
+                "term": "袈裟",
+                "explanation": "出家人的法衣。"
+              },
+              {
+                "term": "愍念",
+                "explanation": "憐憫惦念。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -351,7 +462,7 @@
       "sentence_id": "T13n0411_004_p0019_s002",
       "source_text": "汝勿懷疑慮，宜應速攝心，被此法衣人，欲渡生死海。』",
       "source_hash": "sha256:3696ad56c489",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -416,6 +527,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T15:50:06+08:00",
+          "content": {
+            "literal_translation": "你不要心懷疑慮，應當速速收攝心念，披著這法衣的人，是想要渡過生死大海的。』",
+            "colloquial_translation": "你別起疑心，趕快把心收好，穿這種法衣的人，是想渡過生死苦海的人。』",
+            "dharma_analysis": "勸母象息疑，是偈末之意。攝心是制其驚懼猜忌；「欲渡生死海」說明披衣者所表之志向。寧信其向道之意，亦示對僧相的恭敬。此段可見經中護持袈裟之教，由畜生之口說出，尤足警人。聞者當知此偈是象王的心意表白。",
+            "terms": [
+              {
+                "term": "生死海",
+                "explanation": "喻生死輪迴深廣如海。"
+              },
+              {
+                "term": "攝心",
+                "explanation": "收攝心念不使散亂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -423,7 +557,7 @@
       "sentence_id": "T13n0411_004_p0020_s001",
       "source_text": "「時，旃荼羅即以毒箭彎弓審射，中象王心。",
       "source_hash": "sha256:941997112a2f",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -488,6 +622,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T15:50:06+08:00",
+          "content": {
+            "literal_translation": "「這時，那旃荼羅就用毒箭拉弓瞄準射擊，射中了象王的心。",
+            "colloquial_translation": "「結果那旃荼羅竟拉弓用毒箭瞄準，一箭射中象王的心臟。",
+            "dharma_analysis": "事與象王所信相違：所見為法衣，所行為毒害。經直敘其惡行，以見袈裟之相可被惡人假借的危險。象王之敬出於對佛法的信心，雖遭箭害，其信不為愚癡，施害者自負其惡業。故事至此急轉，令人警覺。",
+            "terms": [
+              {
+                "term": "旃荼羅",
+                "explanation": "以屠殺為業者。"
+              },
+              {
+                "term": "審射",
+                "explanation": "瞄準而射。"
+              }
+            ]
+          }
         }
       ]
     },
