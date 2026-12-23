@@ -3,7 +3,7 @@
  "sutra_name": "大乘大集地藏十輪經",
  "version_id": "v4_claude_1",
  "state": "awaiting_checkpoint",
- "current_segment": 1,
+ "current_segment": 2,
  "queue_note": "Claude 佇列：大乘大集地藏十輪經（第48號開工訊息觸發）→ 解深密經 → 妙法蓮華經；使用者 2026-12-23 12:36 決定 Ver2.108 落地後開始本經",
  "segments": [
   {
@@ -33,7 +33,8 @@
      "p0046_s004 等未在返工清單的句子亦依同型缺陷修訂"
     ],
     "token_usage": "本端讀不到 /usage 週額度；返工階段 session token（由第1段上傳後的對話紀錄加總）：輸入 50、輸出 49181、快取寫入 226799、快取讀取 3922701"
-   }
+   },
+   "verdict": "msg-050：返工複驗通過（過36／輕微53／不過0）"
   },
   {
    "segment": 2,
@@ -43,7 +44,25 @@
    ],
    "batch_count": 20,
    "sentence_count": 600,
-   "status": "pending"
+   "status": "checkpoint",
+   "report": {
+    "attribution_gate": [
+     "掃描 1200 句",
+     "C 無內容歸屬尾巴：0 句 → []",
+     "A 無引據卻有歸屬：0 句 → []",
+     "R 重複歸屬尾巴（>=3 句）：0 種",
+     "閘門通過：無引據歸屬 0 句。"
+    ],
+    "validator": "021–040 二十批自檢器全部 PASS",
+    "counts": "600 句；點名歸屬 15 句（夢參 14、弘一 1）；insufficient_excerpt 585 句；引文重複 0、法義整段重複 0",
+    "same_type_review": [
+     "點名句逐句回對引文：p0033_s002、p0033_s007 法義原含引文以外的轉述，已改為只述引文所言",
+     "法數總名逐項展開（十善、十惡、十二有支、五蘊、六根六境六識、八支聖道、四無所畏、十力、十八不共法、十號等）",
+     "名相表拆開合併條目（非有／非空、蘊／界／處、菩提／涅槃等）"
+    ],
+    "observation": "本段多數句的 excerpt_ranges 與經句錯位（夢參段落釋他處經文，弘一多為段位判攝），故 insufficient_excerpt 比例高；建議 Muse 端檢查本段切分對位",
+    "token_usage": "本端讀不到 /usage 週額度；第2段 session token（依對話紀錄加總，含壓縮前）：輸入 430、輸出 528985、快取寫入 1305964、快取讀取 44603584"
+   }
   },
   {
    "segment": 3,
@@ -250,182 +269,182 @@
   "021": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-021.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "022": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-022.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "023": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-023.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "024": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-024.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "025": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-025.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "026": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-026.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "027": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-027.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "028": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-028.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "029": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-029.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "030": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-030.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "031": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-031.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "032": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-032.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "033": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-033.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "034": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-034.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "035": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-035.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "036": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-036.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "037": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-037.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "038": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-038.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "039": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-039.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "040": {
    "segment": 2,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/shilun/out-batch-040.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數"
   },
   "041": {
    "segment": 3,
@@ -716,5 +735,5 @@
    "note": ""
   }
  },
- "last_msg_read": 49
+ "last_msg_read": 50
 }
