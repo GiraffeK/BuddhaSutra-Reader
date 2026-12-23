@@ -1,0 +1,980 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0670",
+ "batch_no": 150,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T16n0670_003_p0078_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "隨順三解脫，智也不可得。",
+    "colloquial_translation": "與三種解脫相應，連智慧本身也抓不到什麼實體。",
+    "dharma_analysis": "佛明智體亦泯。德清謂心境無生則順三解脫，三解脫謂空、無相、無願，非智不入，既入已則智體亦忘。函是謂雖順三解脫門而亦無聖智可得。智旭謂智體亦忘乃是真智。順字表趨入，不可得則不留能入之智。",
+    "terms": [
+     {
+      "term": "順",
+      "explanation": "趨入相應。"
+     },
+     {
+      "term": "三解脫",
+      "explanation": "空、無相、無願三門。"
+     },
+     {
+      "term": "智體亦忘",
+      "explanation": "連智慧的自體也不執。"
+     },
+     {
+      "term": "真智",
+      "explanation": "契理之智。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0082",
+     "quote": "三解脫，謂空、無相、無願。",
+     "supports": "德清：三解脫即空無相無願"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0082",
+     "quote": "然三解脫，非智不入。",
+     "supports": "德清：入已則智體亦忘"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j06_p0049",
+     "quote": "雖順三解脫門，而亦無聖智可得。",
+     "supports": "函是：順解脫亦無聖智可得"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j03_p0265",
+     "quote": "疏曰：此明了境唯心，故無境可得，智體亦忘，乃是真智。",
+     "supports": "智旭：智體亦忘乃是真智"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、順三解脫；二、智亦不得。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：三解脫即空無相無願；德清：入已則智體亦忘；函是：順解脫亦無聖智可得；智旭：智體亦忘乃是真智（回對 X17n0326_j06_p0082、X17n0326_j06_p0082、X18n0334_j06_p0049、X17n0329_j03_p0265）",
+    "q4_landing": "保留「不」之否定。",
+    "q5_terms": "專名清單：順→已釋；三解脫→已釋；智體亦忘→已釋；真智→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0078_s006",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "不是虛妄分別者，以無始以來有性非性的虛偽熏習之智，能作這樣的知解。",
+    "colloquial_translation": "這不是虛妄分別的凡夫憑著從無始以來那套認為有、認為沒有的虛假熏習知見，所能明白的。",
+    "dharma_analysis": "佛簡別妄智。德清謂智無知處殆非妄想愚夫以無始虛偽戲論熏習之智能作如是知，此亡知之知非彼所知。宗泐謂非妄想者揀妄知也，不知諸法唯心、知彼事物而不知自性。函是謂隨無始習氣所知境界，此彼之所知正真無智。否定語首尾兼攝。",
+    "terms": [
+     {
+      "term": "熏習",
+      "explanation": "經久薰染而成的習性。"
+     },
+     {
+      "term": "揀妄知",
+      "explanation": "簡別虛妄的知解。"
+     },
+     {
+      "term": "亡知之知",
+      "explanation": "忘卻分別的知。"
+     },
+     {
+      "term": "無始",
+      "explanation": "沒有起點的久遠。"
+     },
+     {
+      "term": "戲論",
+      "explanation": "無益的虛妄言論。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "習氣",
+      "explanation": "久熏所成的餘勢。"
+     },
+     {
+      "term": "自性",
+      "explanation": "事物被認為自有的體性。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0082",
+     "quote": "然智無知處，殆非妄想愚夫，以無始虗偽戲論熏習之智，能作如是知也。",
+     "supports": "德清：妄想愚夫不能作如是知"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0082",
+     "quote": "此亡知之知，非彼所知。",
+     "supports": "德清：亡知之知非彼所知"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0171",
+     "quote": "非妄想者，揀妄知也，謂非如一切妄想凡夫無始以來有無虛妄熏習之智，不知諸法唯心，知彼事物而不知自性，則喪智於物，故云「是知彼不知」也。",
+     "supports": "宗泐：簡別妄知喪智於物"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j06_p0049",
+     "quote": "謂安住心海，本有寂照，不同外道妄覺，隨無始習氣所知境界。",
+     "supports": "函是：不同外道妄覺習氣"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、非妄想者；二、無始性非性虛偽習智。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：妄想愚夫不能作如是知；德清：亡知之知非彼所知；宗泐：簡別妄知喪智於物；函是：不同外道妄覺習氣（回對 X17n0326_j06_p0082、X17n0326_j06_p0082、T39n1789_j03_p0171、X18n0334_j06_p0049）",
+    "q4_landing": "保留「非」之否定。",
+    "q5_terms": "專名清單：熏習→已釋；揀妄知→已釋；亡知之知→已釋；無始→已釋；戲論→已釋；妄想→已釋；習氣→已釋；自性→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0078_s007",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "這就是「知道他們所不知道的」。",
+    "colloquial_translation": "這正是凡夫不懂的那種知。",
+    "dharma_analysis": "佛結正智不同妄知。德清謂由不知無知之知，故於外境形相有無妄想分別相續不斷。宗泐謂如是而知、知而不知是為事不得也。函是謂此彼之所知正所謂真無智。句義約指凡愚不解此知。",
+    "terms": [
+     {
+      "term": "無知之知",
+      "explanation": "超越分別的知。"
+     },
+     {
+      "term": "事不得",
+      "explanation": "事境不可得。"
+     },
+     {
+      "term": "妄想分別",
+      "explanation": "虛妄的分辨。"
+     },
+     {
+      "term": "知",
+      "explanation": "了知作用。"
+     },
+     {
+      "term": "正智",
+      "explanation": "契理的智慧。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0082",
+     "quote": "由不知無知之知，故於外境界，形相有無，妄想分別，相續不斷。",
+     "supports": "德清：不知此知故於外境分別"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0171",
+     "quote": "如是而知、知而不知，是為事不得也。",
+     "supports": "宗泐：知而不知是為事不得"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j06_p0049",
+     "quote": "此彼之所知，正所謂真無智也。",
+     "supports": "函是：妄覺所知正是真無智"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：不知此知故於外境分別；宗泐：知而不知是為事不得；函是：妄覺所知正是真無智（回對 X17n0326_j06_p0082、T39n1789_j03_p0171、X18n0334_j06_p0049）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：無知之知→已釋；事不得→已釋；妄想分別→已釋；知→已釋；正智→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0078_s008",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "所以對外界事物處所，有性無性上造作無性之見，虛妄分別不能斷絕。",
+    "colloquial_translation": "因此他們對外在的事物與處所，在有本性或沒本性上打轉，虛妄分別停不下來。",
+    "dharma_analysis": "佛示彼不知之相。函是謂彼一切處所有無諸法現在妄想不斷，悉從自心現量建立能所攝受計著。宗泐謂此承上而言，彼妄知於外境界形相有無分別不斷。德清謂於外境界形相有無妄想分別相續不斷。",
+    "terms": [
+     {
+      "term": "處所",
+      "explanation": "事物安住之處。"
+     },
+     {
+      "term": "相續不斷",
+      "explanation": "一再延續不停。"
+     },
+     {
+      "term": "能所",
+      "explanation": "能取與所取。"
+     },
+     {
+      "term": "攝受計著",
+      "explanation": "取著執認。"
+     },
+     {
+      "term": "自心現",
+      "explanation": "唯自心所顯現。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j06_p0051",
+     "quote": "此正示彼不知也。",
+     "supports": "函是：論證方向一致"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j06_p0051",
+     "quote": "彼一切處所有無諸法，現在妄想不斷，悉從自心現量，建立能所攝受計著。",
+     "supports": "函是：妄想從心建立能所"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0173",
+     "quote": "此承上而言，謂彼妄知於外境界，形相有無分別不斷，此於自心現量妄自建立，計人、法二我而生取著，蓋不覺知是自心量，於前外境妄想不斷，墮於常見。",
+     "supports": "宗泐：外境有無分別不斷"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0082",
+     "quote": "由不知無知之知，故於外境界，形相有無，妄想分別，相續不斷。",
+     "supports": "德清：外境分別相續不斷"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、外事處所；二、相性作無性；三、妄想不斷。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：函是：論證方向一致；函是：妄想從心建立能所；宗泐：外境有無分別不斷；德清：外境分別相續不斷（回對 X18n0334_j06_p0051、X18n0334_j06_p0051、T39n1789_j03_p0173、X17n0326_j06_p0082）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：處所→已釋；相續不斷→已釋；能所→已釋；攝受計著→已釋；自心現→已釋；妄想→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0078_s009",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "由自心現量而建立，說我和我所的形相，攝取執著。",
+    "colloquial_translation": "他們是照著自己心裡顯現的東西去構築，說有『我』、有『我的』，抓住不放。",
+    "dharma_analysis": "我所之執由心建立，經文於此點出。德清引魏譯謂為離虛妄心故說一切法唯自心見，執著我我所故；彼於自心現量建立說我我所相。函是謂悉從自心現量建立能所攝受計著。宗泐謂此於自心現量妄自建立，計人法二我而生取著。",
+    "terms": [
+     {
+      "term": "我所",
+      "explanation": "屬於我的事物。"
+     },
+     {
+      "term": "人法二我",
+      "explanation": "以人與法為實有。"
+     },
+     {
+      "term": "自心現量",
+      "explanation": "唯自心顯現的境界。"
+     },
+     {
+      "term": "建立",
+      "explanation": "安立執認。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0082",
+     "quote": "故魏譯云：為離如是虗妄心故，說一切法，唯自心見，執著我我所故。",
+     "supports": "德清引魏譯：唯自心見執我所"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0173",
+     "quote": "此承上而言，謂彼妄知於外境界，形相有無分別不斷，此於自心現量妄自建立，計人、法二我而生取著，蓋不覺知是自心量，於前外境妄想不斷，墮於常見。",
+     "supports": "宗泐：外境分別不斷"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j06_p0051",
+     "quote": "此正示彼不知也。",
+     "supports": "函是：論證方向一致"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、建立說我我所相；二、攝受計著。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清引魏譯：唯自心見執我所；宗泐：外境分別不斷；函是：論證方向一致（回對 X17n0326_j06_p0082、T39n1789_j03_p0173、X18n0334_j06_p0051）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：我所→已釋；人法二我→已釋；自心現量→已釋；建立→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0078_s010",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "不覺知是自心所顯現，在智和所知境界上生起妄想。",
+    "colloquial_translation": "他們不明白一切只是自心的顯現，就在智慧與所知境界上胡亂分別起來。",
+    "dharma_analysis": "妄想生於不覺，是此句要義。函是謂究其初但唯不覺，故於無分別智自生分別。德清謂由不達我我所諸法自心現量故，於智於境起於妄想。智旭謂若不了唯心計著外法有性無性，如是之知即是不知。",
+    "terms": [
+     {
+      "term": "不覺",
+      "explanation": "不能覺知。"
+     },
+     {
+      "term": "無分別智",
+      "explanation": "不起分別的智。"
+     },
+     {
+      "term": "唯心",
+      "explanation": "一切唯心所現。"
+     },
+     {
+      "term": "自心現",
+      "explanation": "唯自心所顯現。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j06_p0051",
+     "quote": "究其初，但唯不覺，故於無分別智，自生分別。",
+     "supports": "函是：不覺故於無分別智生分別"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0084",
+     "quote": "由不達我我所諸法自心現量故，於智於境起於妄想。",
+     "supports": "德清：不達自心現量起妄"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j03_p0265",
+     "quote": "若不了唯心，計著外法有性無性，如是之知，即是不知。",
+     "supports": "智旭：不了唯心即是不知"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、不覺自心現量；二、於智爾焰起妄想。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：函是：不覺故於無分別智生分別；德清：不達自心現量起妄；智旭：不了唯心即是不知（回對 X18n0334_j06_p0051、X17n0326_j06_p0084、X17n0329_j03_p0265）",
+    "q4_landing": "保留「不」之否定。",
+    "q5_terms": "專名清單：不覺→已釋；無分別智→已釋；唯心→已釋；自心現→已釋；妄想→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0078_s011",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "因為虛妄分別，對外界有性非性的觀察無所得，就依附於斷滅見。」",
+    "colloquial_translation": "由於胡亂分別，觀察外境有本性、沒本性卻一無所獲，結果就落入『什麼都沒有』的斷滅見解。」",
+    "dharma_analysis": "佛結凡愚墮斷。德清謂以妄想故觀察若有若無不得實義，遂於智境依斷滅見而起分別是皆不善。智旭謂若不了外法體非有無則智及境界分別宛然，而又拍盲言不可得是依斷見。宗泐謂以分別故於外法有無觀察不可得處而生斷見。",
+    "terms": [
+     {
+      "term": "斷見",
+      "explanation": "認為一切斷滅的邪見。"
+     },
+     {
+      "term": "拍盲",
+      "explanation": "盲目矇昧。"
+     },
+     {
+      "term": "實義",
+      "explanation": "真實的意義。"
+     },
+     {
+      "term": "分別宛然",
+      "explanation": "分別依然清楚存在。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0084",
+     "quote": "以妄想故，觀察若有若無，不得實義，遂於智境依斷滅見而起分別，是皆不善。",
+     "supports": "德清：不得實義依斷滅見"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j03_p0265",
+     "quote": "若不了外法體非有無，則智及境界分別宛然。",
+     "supports": "智旭：盲言不可得即依斷見"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0173",
+     "quote": "於後智體能所不妄，轉為智障而起分別，以分別故於外法有無觀察不可得處而生斷見。",
+     "supports": "宗泐：不可得處生斷見"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、妄想故；二、外性非性觀察不得；三、依於斷見。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：不得實義依斷滅見；智旭：盲言不可得即依斷見；宗泐：不可得處生斷見（回對 X17n0326_j06_p0084、X17n0329_j03_p0265、T39n1789_j03_p0173）",
+    "q4_landing": "保留「不」之否定。",
+    "q5_terms": "專名清單：斷見→已釋；拍盲→已釋；實義→已釋；分別宛然→已釋；妄想→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0079_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "那時，世尊想要重新宣明這個道理而說偈道：",
+    "colloquial_translation": "這時，世尊打算用偈頌把上面的道理再講一遍，就說道：",
+    "dharma_analysis": "長行答問已畢，佛以偈重頌。函是謂偈說前三種智所有不得悉非智者。宗泐判此頌上智慧不得之義。智旭謂此頌但斥所問之非。此句是經家引偈的敘語。偈文對準前面三番設難，文勢由散文轉入韻語。",
+    "terms": [
+     {
+      "term": "重頌",
+      "explanation": "以偈重說。"
+     },
+     {
+      "term": "三番設難",
+      "explanation": "三次提出的詰難。"
+     },
+     {
+      "term": "經家",
+      "explanation": "結集經文者。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j06_p0053",
+     "quote": "偈說前三種智所有不得悉非智者，知彼非智，則智於攝受不生計著，但唯施設心量所行，非境界可議耳。",
+     "supports": "函是：偈說三種不得悉非智"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j03_p0268",
+     "quote": "疏曰：此頌但斥所問之非，所以深警末世邪禪也。",
+     "supports": "智旭：偈斥所問之非警邪禪"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0176",
+     "quote": "有境可緣者，是凡夫之智。",
+     "supports": "宗泐：頌智慧不得之義"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：函是：偈說三種不得悉非智；智旭：偈斥所問之非警邪禪；宗泐：頌智慧不得之義（回對 X18n0334_j06_p0053、X17n0329_j03_p0268、T39n1789_j03_p0176）",
+    "q4_landing": "引偈語只承前定位",
+    "q5_terms": "專名清單：重頌→已釋；三番設難→已釋；經家→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0080_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "「有各種攀緣的事境，智慧不去觀察，這是無智非智，是虛妄分別者所說。",
+    "colloquial_translation": "「如果說明明有可攀緣的事情，智慧卻沒有去觀察，就把這叫做不是智慧，這只是虛妄分別的人的說法。",
+    "dharma_analysis": "偈首斥凡愚之疑。德清謂若實有攀緣境界而言智慧不觀察，即妄分別以無智為非智者，皆妄想愚夫所說非明智。宗泐謂有境可緣是凡夫之智，了境唯心是正智之智；正智無緣而緣故為無智，以此為非智者是凡夫妄想。",
+    "terms": [
+     {
+      "term": "明智",
+      "explanation": "明白的智慧。"
+     },
+     {
+      "term": "無緣而緣",
+      "explanation": "無所緣而能照。"
+     },
+     {
+      "term": "正智之智",
+      "explanation": "契理的智慧。"
+     },
+     {
+      "term": "攀緣事",
+      "explanation": "心所緣的事境。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0087",
+     "quote": "記曰：此總頌斥疑也。",
+     "supports": "德清（段判）：論證方向一致"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0087",
+     "quote": "謂若實有攀緣境界，而言智慧不觀察，即妄分別以無智為非智者，此皆是妄想愚夫所說，非明智也。",
+     "supports": "德清：以無智為非智是妄想說"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0176",
+     "quote": "有境可緣者，是凡夫之智。",
+     "supports": "宗泐：有境為凡智唯心為正智"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0176",
+     "quote": "正智則無緣而緣，是為無智。",
+     "supports": "宗泐：以無智為非智是妄想"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、有諸攀緣事；二、智慧不觀察；三、無智非智；四、妄想者說。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清（段判）：論證方向一致；德清：以無智為非智是妄想說；宗泐：有境為凡智唯心為正智；宗泐：以無智為非智是妄想（回對 X17n0326_j06_p0087、X17n0326_j06_p0087、T39n1789_j03_p0176、T39n1789_j03_p0176）",
+    "q4_landing": "保留「不」之否定。",
+    "q5_terms": "專名清單：明智→已釋；無緣而緣→已釋；正智之智→已釋；攀緣事→已釋；妄想→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0080_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "對於不相異的相性，智慧不去觀察，以及障礙與遠近，這叫作邪智。",
+    "colloquial_translation": "如果認為是因為特徵不分彼此、或因為阻擋、太遠太近，智慧就沒去觀察，這其實叫做不正當的知見。",
+    "dharma_analysis": "偈合斥三問為邪智。德清謂此合頌三問總斥為邪智不正見。宗泐謂於不異相性智慧不觀察者頌上自相共相異不異，不觀察即智不得也。函是謂知彼非智則智於攝受不生計著。邪智斥其執境立智。",
+    "terms": [
+     {
+      "term": "邪智",
+      "explanation": "不正的知見。"
+     },
+     {
+      "term": "不異相性",
+      "explanation": "不相異的相狀與自性。"
+     },
+     {
+      "term": "合頌",
+      "explanation": "一併以偈稱述。"
+     },
+     {
+      "term": "不正見",
+      "explanation": "錯誤的見解。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0089",
+     "quote": "記曰：此合頌三問，總斥為邪智不正見也。",
+     "supports": "德清（段判）：論證方向一致"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0176",
+     "quote": "於不異相性智慧不觀察者，此頌上自相共相異不異。",
+     "supports": "宗泐：頌自相共相異不異"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j06_p0053",
+     "quote": "偈說前三種智所有不得悉非智者，知彼非智，則智於攝受不生計著，但唯施設心量所行，非境界可議耳。",
+     "supports": "函是：知彼非智不生計著"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、不異相性；二、智慧不觀察；三、障礙及遠近；四、邪智。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清（段判）：論證方向一致；宗泐：頌自相共相異不異；函是：知彼非智不生計著（回對 X17n0326_j06_p0089、T39n1789_j03_p0176、X18n0334_j06_p0053）",
+    "q4_landing": "保留「不」之否定。",
+    "q5_terms": "專名清單：邪智→已釋；不異相性→已釋；合頌→已釋；不正見→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0080_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "年老年幼、諸根昏昧，而智慧不生起，卻實有所知境界，這也叫作邪智。",
+    "colloquial_translation": "又認為年老年幼、感官昏昧的人生不出智慧，同時卻承認確實有境界在那裡，這同樣叫做邪智。",
+    "dharma_analysis": "偈斥第四問。德清謂此頌第四問，合前三問皆以有所知境界方名智之義，總斥曰此亦邪智；若實有爾燄亦是邪說，足知所知障空。宗泐謂餘皆頌上可見。關鍵在承認實有境界：以境立智即墮邪見。",
+    "terms": [
+     {
+      "term": "所知障",
+      "explanation": "礙智之障。"
+     },
+     {
+      "term": "爾燄",
+      "explanation": "所知境界。"
+     },
+     {
+      "term": "實有",
+      "explanation": "當作真實存在。"
+     },
+     {
+      "term": "以境立智",
+      "explanation": "依外境而成立智。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0091",
+     "quote": "記曰：此頌第四問。",
+     "supports": "德清（段判）：論證方向一致"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0091",
+     "quote": "合前三問中，皆以有所知境界方名為智之義，總斥之曰：此亦為邪智。",
+     "supports": "德清：有境方智亦為邪智"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0091",
+     "quote": "然若實有爾𦦨，是亦邪說，足知所知障空也。",
+     "supports": "德清：實有爾燄亦是邪說"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0176",
+     "quote": "餘皆頌上可見。",
+     "supports": "宗泐：餘頌依上可見"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、老小諸根冥；二、智慧不生；三、實有爾燄；四、是亦邪智。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清（段判）：論證方向一致；德清：有境方智亦為邪智；德清：實有爾燄亦是邪說；宗泐：餘頌依上可見（回對 X17n0326_j06_p0091、X17n0326_j06_p0091、X17n0326_j06_p0091、T39n1789_j03_p0176）",
+    "q4_landing": "保留「不」之否定。",
+    "q5_terms": "專名清單：所知障→已釋；爾燄→已釋；實有→已釋；以境立智→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0081_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "「再者，大慧啊！",
+    "colloquial_translation": "「接著，大慧，請聽！",
+    "dharma_analysis": "偈後佛轉說另一義門。德清謂此總結示果海離緣，故責大慧於第一義諦自覺聖智妄起分別。智旭謂前明宗通說通約三乘，今明自宗通及說通惟約圓頓。宗泐謂前為眾請、此佛自述。「復次」是承上開新之辭。",
+    "terms": [
+     {
+      "term": "復次",
+      "explanation": "再次、進一步。"
+     },
+     {
+      "term": "第一義諦",
+      "explanation": "最究竟的真理。"
+     },
+     {
+      "term": "圓頓",
+      "explanation": "圓滿頓速的教義。"
+     },
+     {
+      "term": "義門",
+      "explanation": "論述的分科。"
+     },
+     {
+      "term": "自覺聖智",
+      "explanation": "內身親證的聖智。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0095",
+     "quote": "記曰：此總結示果海離緣。",
+     "supports": "德清（段判）：論證方向一致"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j03_p0272",
+     "quote": "疏曰：前明宗通、說通二相，總約三乘自行化他言之。",
+     "supports": "智旭：今明自宗通及說通約圓頓"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0178",
+     "quote": "又前為眾請，此佛自述。",
+     "supports": "宗泐：此段佛自述"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清（段判）：論證方向一致；智旭：今明自宗通及說通約圓頓；宗泐：此段佛自述（回對 X17n0326_j06_p0095、X17n0329_j03_p0272、T39n1789_j03_p0178）",
+    "q4_landing": "開端語只承前定位",
+    "q5_terms": "專名清單：復次→已釋；第一義諦→已釋；圓頓→已釋；義門→已釋；自覺聖智→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0081_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "愚癡凡夫，被無始以來虛偽惡邪的妄想所迴轉，迴轉時，對自宗通與說通不能善加了知。",
+    "colloquial_translation": "愚昧的凡夫被無始以來那些虛假邪曲的分別推著轉，在被轉的時候，對於親證的通達和言說的通達都弄不清楚。",
+    "dharma_analysis": "佛責凡愚不善二通。德清謂皆無始虛偽妄想惡習之所回轉，於自宗說通不善了知。函是謂此愚夫不善了知自宗四句清淨通相故有此問。宗泐謂二法凡夫本有、但為迷轉故全體不知；迴轉謂迷自己故迴內迴外。",
+    "terms": [
+     {
+      "term": "迴轉",
+      "explanation": "被推著打轉。"
+     },
+     {
+      "term": "說通",
+      "explanation": "依機宣說的通達。"
+     },
+     {
+      "term": "宗通",
+      "explanation": "親證自宗的通達。"
+     },
+     {
+      "term": "惡習",
+      "explanation": "惡劣的熏習。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0095",
+     "quote": "斯皆無始虗偽妄想惡習之所回轉，而於自宗說通，不善了知，但執外境以為實有，故著方便言說，而不能善入清淨實相，離知境界也。",
+     "supports": "德清：惡習回轉不善二通"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j06_p0057",
+     "quote": "此為愚夫不善了知自宗四句清淨通相，故有此問也。",
+     "supports": "函是：不善四句清淨通相"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0178",
+     "quote": "迴轉者，謂迷自己故迴內迴外，惟著自心現外相等境界，亦著方便言教，故於自心宗本離四句所通清淨之相不能明了，於是大慧因而致請。",
+     "supports": "宗泐：迷自迴內迴外"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、自宗通；二、說通。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：惡習回轉不善二通；函是：不善四句清淨通相；宗泐：迷自迴內迴外（回對 X17n0326_j06_p0095、X18n0334_j06_p0057、T39n1789_j03_p0178）",
+    "q4_landing": "保留「不」之否定。",
+    "q5_terms": "專名清單：迴轉→已釋；說通→已釋；宗通→已釋；惡習→已釋；妄想→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0081_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "執著自心顯現的外性相狀，因而依附方便言說，對於自宗四句清淨通相不善分別。」",
+    "colloquial_translation": "他們抓住自心所現的外在事物相貌，只黏著在權宜的言說上，對親證宗門中超越四句分別的清淨通達，不能善加辨明。」",
+    "dharma_analysis": "佛示病根。德清謂但執外境以為實有故著方便言說，而不能善入清淨實相離知境界。智旭謂如實圓理本離四句故名清淨。函是謂四句即有無四句、離四句得法體清淨。宗泐謂於自心宗本離四句所通清淨之相不能明了。",
+    "terms": [
+     {
+      "term": "四句",
+      "explanation": "有、無、亦有亦無、非有非無。"
+     },
+     {
+      "term": "清淨通相",
+      "explanation": "超越四句的通達之相。"
+     },
+     {
+      "term": "如實圓理",
+      "explanation": "如實圓滿之理。"
+     },
+     {
+      "term": "方便言說",
+      "explanation": "權宜的語言。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0095",
+     "quote": "斯皆無始虗偽妄想惡習之所回轉，而於自宗說通，不善了知，但執外境以為實有，故著方便言說，而不能善入清淨實相，離知境界也。",
+     "supports": "德清：執外境著方便言說"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j03_p0272",
+     "quote": "自宗四句清淨通相者，如實圓理，本離四句，故名清淨。",
+     "supports": "智旭：本離四句故名清淨"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j06_p0057",
+     "quote": "四句即有無四句，離四句得法體清淨，是為清淨通相也。",
+     "supports": "函是：離四句得法體清淨"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0178",
+     "quote": "迴轉者，謂迷自己故迴內迴外，惟著自心現外相等境界，亦著方便言教，故於自心宗本離四句所通清淨之相不能明了，於是大慧因而致請。",
+     "supports": "宗泐：不能明了清淨通相"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、著自心現外性相；二、著方便說；三、不善分別四句清淨通相。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：執外境著方便言說；智旭：本離四句故名清淨；函是：離四句得法體清淨；宗泐：不能明了清淨通相（回對 X17n0326_j06_p0095、X17n0329_j03_p0272、X18n0334_j06_p0057、T39n1789_j03_p0178）",
+    "q4_landing": "保留「不」之否定。",
+    "q5_terms": "專名清單：四句→已釋；清淨通相→已釋；如實圓理→已釋；方便言說→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_003_p0082_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "大慧向佛稟告說：「的確如您所教。",
+    "colloquial_translation": "大慧向佛稟告說：「正如您所教導的。",
+    "dharma_analysis": "大慧領受斥責。德清謂此大慧因佛斥不善二通、於聖智妄起分別故，責躬請教二通。宗泐謂言愚癡凡夫二法嘗無之，於是大慧因而致請。「誠如尊教」是認前說不虛，再開請法之端。",
+    "terms": [
+     {
+      "term": "責躬",
+      "explanation": "引咎自省。"
+     },
+     {
+      "term": "二通",
+      "explanation": "宗通與說通。"
+     },
+     {
+      "term": "請教",
+      "explanation": "懇請指教。"
+     },
+     {
+      "term": "尊教",
+      "explanation": "佛的教誨。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j06_p0099",
+     "quote": "記曰：此大慧因佛斥責不善二通，而於聖智妄起分別，故此責躬請教二通也。",
+     "supports": "德清（段判）：論證方向一致"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j03_p0178",
+     "quote": "迴轉者，謂迷自己故迴內迴外，惟著自心現外相等境界，亦著方便言教，故於自心宗本離四句所通清淨之相不能明了，於是大慧因而致請。",
+     "supports": "宗泐：大慧因而致請"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清（段判）：論證方向一致；宗泐：大慧因而致請（回對 X17n0326_j06_p0099、T39n1789_j03_p0178）",
+    "q4_landing": "領教語只承前定位",
+    "q5_terms": "專名清單：責躬→已釋；二通→已釋；請教→已釋；尊教→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  }
+ ]
+}

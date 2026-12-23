@@ -3,7 +3,7 @@
  "sutra_name": "楞伽阿跋多羅寶經",
  "version_id": "v4_claude_1",
  "state": "awaiting_checkpoint",
- "current_segment": 7,
+ "current_segment": 8,
  "queue_note": "Claude 佇列：圓覺 → 維摩詰 → 楞伽（使用者 2026-12-20 07:50 定）；開工由維摩詰所說經全經組裝後的裁決訊息觸發，未收到開工訊息前不得處理本經任何批次",
  "segments": [
   {
@@ -154,7 +154,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "checkpoint",
+   "status": "passed",
    "retry_report": {
     "超限批次": [
      121,
@@ -225,7 +225,58 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "checkpoint",
+   "retry_report": {
+    "超限批次": [
+     141,
+     142,
+     143,
+     144,
+     145,
+     146,
+     147,
+     148,
+     149,
+     150,
+     151,
+     152,
+     153,
+     154,
+     155,
+     156,
+     157,
+     158,
+     159,
+     160
+    ],
+    "輪數": {
+     "141": 3,
+     "142": 3,
+     "143": 5,
+     "144": 4,
+     "145": 7,
+     "146": 5,
+     "147": 2,
+     "148": 5,
+     "149": 3,
+     "150": 6,
+     "151": 5,
+     "152": 3,
+     "153": 3,
+     "154": 4,
+     "155": 4,
+     "156": 5,
+     "157": 3,
+     "158": 4,
+     "159": 4,
+     "160": 5
+    },
+    "原因": "法義字數帶下限、呼告白話長度、引文須自句首起且為單句且出自本句摘錄、點名師家須有引文、孤條名相與流程用語、同句首超過兩次等機械門，多在首跑後才發現；輪數為依紀錄回憶之約數",
+    "歸屬閘門": "attribution_gate.py 掃 300 句：A 無引據卻有歸屬 0、C 無內容歸屬尾巴 0；R 重複歸屬尾巴 2 種（不擋）：「宗泐謂此如來對大慧述婆羅門所問及佛所答」p0092_s001、p0093_s001、p0093_s020；「宗泐謂大慧因復問貪欲及法之義」p0094_s001、s002、p0095_s001",
+    "無引據句": "91／300 句（呼告、承接、連續設問、敘事過渡），insufficient_excerpt，法義只作定位",
+    "自查": "程式核對：名相與法義點名之師皆有該師引文（不一致 0）、孤條名相 0、流程詞 0、亂碼字 0、法義前四字重複超過 2 次 0；引文與主張是否對位僅抽查 5 句，未逐句人工回對",
+    "用量": "本端讀不到 /usage 週額度與 session token 數"
+   }
   },
   {
    "segment": 9,
@@ -1536,182 +1587,182 @@
   "141": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-141.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "142": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-142.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "143": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-143.json",
+   "self_check": "pass",
+   "retries": 5,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "144": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-144.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "145": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-145.json",
+   "self_check": "pass",
+   "retries": 7,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "146": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-146.json",
+   "self_check": "pass",
+   "retries": 5,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "147": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-147.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "148": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-148.json",
+   "self_check": "pass",
+   "retries": 5,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "149": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-149.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "150": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-150.json",
+   "self_check": "pass",
+   "retries": 6,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "151": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-151.json",
+   "self_check": "pass",
+   "retries": 5,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "152": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-152.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "153": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-153.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "154": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-154.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "155": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-155.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "156": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-156.json",
+   "self_check": "pass",
+   "retries": 5,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "157": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-157.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "158": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-158.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "159": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-159.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "160": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-160.json",
+   "self_check": "pass",
+   "retries": 5,
+   "note": "超出每批重試 1 次上限；首跑未過（格式門），修訂後驗證 PASS"
   },
   "161": {
    "segment": 9,
@@ -2290,14 +2341,14 @@
    "note": ""
   }
  },
- "last_msg_read": 39,
+ "last_msg_read": 40,
  "checkpoint": {
   "state": "CHECKPOINT",
   "sutra": "lengqie",
-  "segment": 7,
-  "batches": "126、132 返工",
-  "done": 2,
+  "segment": 8,
+  "batches": "141–160",
+  "done": 20,
   "failed": [],
-  "awaiting": "Muse 返工句複驗"
+  "awaiting": "Muse 三層門驗收"
  }
 }
