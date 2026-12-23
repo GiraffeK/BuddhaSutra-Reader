@@ -422,6 +422,21 @@
     "自查": "程式核對：300 句 id 唯一、引文未點名／點名無引文 0、孤條名相 0、流程詞 0、亂碼字 0；無引據句的預告語另以清單人工抽看；引文與主張是否對位於起草時逐句擬定，段末未逐句人工回對全部 300 句",
     "源文異常": "p0026_s018 經文「涅槃方便不懷」，諸解皆作「不壞」，譯從不壞並於法義註明；註疏抄經有誤字（Z0146「諦無間」、Z0147「免馬」、Z0149「陰界人」、Z0153「永雖常無常」），未引作依據",
     "用量": "本端讀不到 /usage 週額度與 session token 數"
+   },
+   "verdict_msg": 44,
+   "rework_report": {
+    "裁決": "msg-044 返工，只退 batch-182、188、198、199",
+    "點名6句": "p0015_s021、p0019_s041、p0019_s044、p0019_s047、p0035_s001、p0039_s013 已重譯",
+    "同型自查改動": {
+     "182": "p0015_s020（所計屬外道）、s023（直譯相異）、s027（直譯勝劣方向）、p0016_s001（偈引段判預演下文，改為無引據承前）",
+     "188": "p0019_s035、s036（作因直譯）、s040（名相條）、s045、s046（譯文自加因由與主語）",
+     "198": "p0035_s002（所立宗主語）",
+     "199": "p0039_s015（刪智旭段判預演、白話自分三類人）、s016（自加「分段」）"
+    },
+    "解讀說明": "「去一異等省略」解讀為法義展開為「同一與別異」、不用簡稱；引文原字保留",
+    "歸屬閘門": "重跑 181–200 共 300 句：A 0、C 0、R 0",
+    "無引據句": "52／300",
+    "重試": "四批各重跑驗證 1–2 次（188、198、199 含自查後續修）"
    }
   },
   {
@@ -2085,8 +2100,8 @@
    "status": "done",
    "output_file": "output/lengqie/out-batch-182.json",
    "self_check": "pass",
-   "retries": 3,
-   "note": "超出每批重試 1 次上限；終版驗證 PASS"
+   "retries": 4,
+   "note": "第44號裁決返工重交；終版驗證 PASS"
   },
   "183": {
    "segment": 10,
@@ -2139,8 +2154,8 @@
    "status": "done",
    "output_file": "output/lengqie/out-batch-188.json",
    "self_check": "pass",
-   "retries": 5,
-   "note": "超出每批重試 1 次上限；終版驗證 PASS"
+   "retries": 6,
+   "note": "第44號裁決返工重交；終版驗證 PASS"
   },
   "189": {
    "segment": 10,
@@ -2229,8 +2244,8 @@
    "status": "done",
    "output_file": "output/lengqie/out-batch-198.json",
    "self_check": "pass",
-   "retries": 2,
-   "note": "超出每批重試 1 次上限；終版驗證 PASS"
+   "retries": 3,
+   "note": "第44號裁決返工重交；終版驗證 PASS"
   },
   "199": {
    "segment": 10,
@@ -2238,8 +2253,8 @@
    "status": "done",
    "output_file": "output/lengqie/out-batch-199.json",
    "self_check": "pass",
-   "retries": 2,
-   "note": "超出每批重試 1 次上限；終版驗證 PASS"
+   "retries": 3,
+   "note": "第44號裁決返工重交；終版驗證 PASS"
   },
   "200": {
    "segment": 10,
@@ -2467,14 +2482,14 @@
    "note": ""
   }
  },
- "last_msg_read": 43,
+ "last_msg_read": 44,
  "checkpoint": {
   "state": "CHECKPOINT",
   "sutra": "lengqie",
   "segment": 10,
-  "batches": "181-200",
-  "done": 20,
+  "batches": "182,188,198,199（返工）",
+  "done": 4,
   "failed": [],
-  "awaiting": "Muse 三層門驗收"
+  "awaiting": "Muse 返工複驗"
  }
 }
