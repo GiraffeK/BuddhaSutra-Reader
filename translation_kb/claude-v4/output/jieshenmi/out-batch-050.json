@@ -1,0 +1,1611 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0676",
+ "batch_no": 50,
+ "prompt_version": "v4.1",
+ "model": "Sonnet 5.6",
+ "effort": "High",
+ "entries": [
+  {
+   "sentence_id": "T16n0676_004_p0035_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "像這樣的六種到彼岸法門，每一種各有幾類品別的差異呢？」",
+    "colloquial_translation": "這六度當中的每一項，還可以再細分成幾類不同的做法呢？」",
+    "dharma_analysis": "問六度各自的品類。圓測判此下第七六度品類差別門，先問後答，此即問辭。演培云菩薩所應行的六波羅蜜多，一一各有幾種差別品類可得。前面已辨名目、相攝、次第，此處更就每度之內求其分類；「各有」表示六度分別開列，不合為一總類。答案即分別在以下各度之下開列。",
+    "terms": [
+     {
+      "term": "品類差別",
+      "explanation": "同一行法中的分類不同。"
+     },
+     {
+      "term": "六種波羅蜜多",
+      "explanation": "布施、持戒、忍辱、精進、靜慮、慧。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0240",
+     "quote": "釋曰：自下第七六度品類差別門，先問後答。",
+     "supports": "圓測：支持第七六度品類差別門先問後答"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "當機者問：菩薩所應行的六波羅密多，一一各有幾種的差別品類可得呢？",
+     "supports": "演培：支持問六度一一各有幾種差別品類"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "六度：布施、持戒、忍辱、精進、靜慮、慧，各問幾種品類",
+    "q3_attribution": "圓測引句回對 YC_j08_p0240「釋曰：自下第七六度品類差別門，先問後答。」；演培引句回對 YP_j08_p0063「當機者問：菩薩所應行的六波羅密多，一一各有幾種的差別品類可得呢？」。",
+    "q4_landing": "法義落在「多，各有幾種品類差別？」」，未引入後文。",
+    "q5_terms": "專名清單：品類差別→已釋；六種波羅蜜多→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "佛陀告訴觀自在菩薩說：「修善的男子啊！",
+    "colloquial_translation": "佛陀回答觀世音菩薩道：「善良的人啊！",
+    "dharma_analysis": "佛起而分別品類。圓測判此下第二世尊正說，先總標六三合有十八，後次第別開。此句僅是敘述與稱呼，沒有法義陳述；品類的數目與名目俱在下文。",
+    "terms": [
+     {
+      "term": "善男子",
+      "explanation": "對修善男子的稱呼。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0242",
+     "quote": "釋曰：自下第二世尊正說，於中有二：初總標六三合有十八，後次第別開六種各三。",
+     "supports": "圓測：支持第二世尊正說分總標與別開"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「佛告觀自在菩薩曰」；2「善男子」。",
+    "q3_attribution": "圓測引句回對 YC_j08_p0242「釋曰：自下第二世尊正說，於中有二：初總標六三合有十八，後次第別開六種各三。」。",
+    "q4_landing": "法義落在「觀自在菩薩曰：「善男子！」，未引入後文。",
+    "q5_terms": "專名清單：善男子→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "每一種都各有三類。",
+    "colloquial_translation": "六項功課裏的每一項，都分成三個類別。",
+    "dharma_analysis": "先出總數。圓測云此總標六三合有十八，並辨諸教開合不同：解深密經、相續深密、攝大乘論、瑜伽七十八約前六度各開三類而不解釋。演培亦謂一一各有三種品類差別。",
+    "terms": [
+     {
+      "term": "六度三品",
+      "explanation": "施：法施、財施、無畏施；戒：轉捨不善戒、轉生善戒、轉生饒益有情戒；忍：耐怨害忍、安受苦忍、諦察法忍；精進：被甲精進、轉生善法加行精進、饒益有情加行精進；靜慮：無分別寂靜等樂住靜慮、引發功德靜慮、引發饒益有情靜慮；慧：緣世俗諦慧、緣勝義諦慧、緣饒益有情慧。"
+     },
+     {
+      "term": "瑜伽",
+      "explanation": "相應的修行，也指瑜伽行派的教法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0242",
+     "quote": "釋曰：自下第二世尊正說，於中有二：初總標六三合有十八，後次第別開六種各三。此即初也。",
+     "supports": "圓測：支持總標六三合有十八"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0242",
+     "quote": "然此品類諸教不同，解深密經、相續深密、攝大乘論、瑜伽七十八，約前六度各開三類而不解瑜伽。",
+     "supports": "圓測：支持諸教開三類而解釋有無不同"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "佛解答說：一一各有三種品類差別。",
+     "supports": "演培：支持一一各有三種"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「各有三種」。",
+    "q3_attribution": "圓測引句回對 YC_j08_p0242「釋曰：自下第二世尊正說，於中有二：初總標六三合有十八，後次第別開六種各三。此即初也。」；圓測引句回對 YC_j08_p0242「然此品類諸教不同，解深密經、相續深密、攝大乘論、瑜伽七十八，約前六度各開三類而不解瑜伽。」；演培引句回對 YP_j08_p0063「佛解答說：一一各有三種品類差別。」。",
+    "q4_landing": "法義落在「各有三種。」，未引入後文。",
+    "q5_terms": "專名清單：六度三品→已釋；瑜伽→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "布施的三類是：第一，以法布施；",
+    "colloquial_translation": "布施分三種：第一種是把正確的道理送給別人；",
+    "dharma_analysis": "施三品之首。三品為法施、財施、無畏施。圓測云瑜伽以無倒說法、稱理說法、勤修學處三相釋法施；世親釋謂法、財、無畏如次益他善根、身、心。演培云法施是以不求名利的清淨心，為希求正法者宣說無垢言教，使得法樂而增長善根。法施所益最內，故列於先。故行施者以傳法為首要之一端。",
+    "terms": [
+     {
+      "term": "法施",
+      "explanation": "以正法惠施。"
+     },
+     {
+      "term": "善根",
+      "explanation": "能生善法的根本。"
+     },
+     {
+      "term": "瑜伽",
+      "explanation": "相應的修行，也指瑜伽行派的教法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0244",
+     "quote": "瑜伽三十九以九種相釋施三類，彼云：財施者，謂以上妙如法財物而行惠施、調伏慳垢而行惠施、調伏畜積而行惠施，廣說如彼。",
+     "supports": "圓測：支持引瑜伽九相釋施三類"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0244",
+     "quote": "法施者，無倒說法、稱理說法、勤修學處。",
+     "supports": "圓測：支持瑜伽以無倒稱理勤修釋法施"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0244",
+     "quote": "世親釋曰：法、財、無畏，如次益他、善根、身、心，以是因緣故說三種。",
+     "supports": "圓測：支持法財無畏益善根身心"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "一、布施的三種：㈠、法施，謂以不求名聞利養的清淨心，為諸希求正法的有情，宣說無垢清淨的言教，使諸聽聞正法者得到法樂，以此法樂資益增長善根。",
+     "supports": "演培：支持法施以清淨心宣說無垢言教"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "施三品：法施、財施、無畏施；本句舉第一",
+    "q3_attribution": "圓測引句回對 YC_j08_p0244「瑜伽三十九以九種相釋施三類，彼云：財施者，謂以上妙如法財物而行惠施、調伏慳垢而行惠施、調伏畜積而行惠施，廣說如彼。」；圓測引句回對 YC_j08_p0244「法施者，無倒說法、稱理說法、勤修學處。」；圓測引句回對 YC_j08_p0244「世親釋曰：法、財、無畏，如次益他、善根、身、心，以是因緣故說三種。」；演培引句回對 YP_j08_p0063「一、布施的三種：㈠、法施，謂以不求名聞利養的清淨心，為諸希求正法的有情，宣說無垢清淨的言教，使諸聽聞正法者得到法樂，以此法樂資益增長善根。」。",
+    "q4_landing": "法義落在「施三種者：一者、法施；」，未引入後文。",
+    "q5_terms": "專名清單：法施→已釋；善根→已釋；瑜伽→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第二，以財物布施；",
+    "colloquial_translation": "第二種是把生活上的物資送給有需要的人；",
+    "dharma_analysis": "施三品之二。圓測引瑜伽云財施者，以上妙如法財物惠施、調伏慳垢與畜積而行惠施；依梁釋論則財施利益他身，又能引向惡者歸善。演培云財施以不求酬報的清淨心，用種種資生之具施予有德或貧窮無依者，使免飢寒、身心安樂。施財者除他身之苦，亦調自心之慳。此品與法施相對，一在心、一在身。",
+    "terms": [
+     {
+      "term": "財施",
+      "explanation": "以財物惠施。"
+     },
+     {
+      "term": "資生之具",
+      "explanation": "維持生活的物品。"
+     },
+     {
+      "term": "瑜伽",
+      "explanation": "相應的修行，也指瑜伽行派的教法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0244",
+     "quote": "瑜伽三十九以九種相釋施三類，彼云：財施者，謂以上妙如法財物而行惠施、調伏慳垢而行惠施、調伏畜積而行惠施，廣說如彼。",
+     "supports": "圓測：支持以如法財物惠施調伏慳垢"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0244",
+     "quote": "復次由財施有向惡者引令皈善，由無畏施攝彼令成眷屬，由法施生彼善根及成熟解脫。",
+     "supports": "圓測：支持財施引向惡者歸善"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "㈡、財施，謂以不求酬報的清淨心，用種種的資生之具，諸施有德或貧窮無依的眾生，使其不受飢寒的痛苦，獲得身心的安樂。",
+     "supports": "演培：支持財施以資生之具施予有德或貧窮者"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0244",
+     "quote": "同世親說益身心等，依梁釋論有二復次，彼云：法施利益他心，財施利益他身，無畏施通益身心。",
+     "supports": "圓測：圓測依梁釋論三施利益"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "施三品第二：財施",
+    "q3_attribution": "圓測引句回對 YC_j08_p0244「瑜伽三十九以九種相釋施三類，彼云：財施者，謂以上妙如法財物而行惠施、調伏慳垢而行惠施、調伏畜積而行惠施，廣說如彼。」；圓測引句回對 YC_j08_p0244「復次由財施有向惡者引令皈善，由無畏施攝彼令成眷屬，由法施生彼善根及成熟解脫。」；演培引句回對 YP_j08_p0063「㈡、財施，謂以不求酬報的清淨心，用種種的資生之具，諸施有德或貧窮無依的眾生，使其不受飢寒的痛苦，獲得身心的安樂。」；圓測引句回對 YC_j08_p0244「同世親說益身心等，依梁釋論有二復次，彼云：法施利益他心，財施利益他身，無畏施通益身心。」。",
+    "q4_landing": "法義落在「二者、財施；」，未引入後文。",
+    "q5_terms": "專名清單：財施→已釋；資生之具→已釋；瑜伽→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第三，施予無所畏懼。",
+    "colloquial_translation": "第三種是幫助別人脫離恐懼，讓他們安心。",
+    "dharma_analysis": "施三品之末。圓測引瑜伽云無畏施者，濟拔師子虎狼鬼魅等畏、王賊等畏、水火等畏；依梁釋論則無畏施通益身心，又能攝受彼使成眷屬。演培云眾生遇猛獸、匪盜、水火風雪之害，菩薩以方便協助解決、安慰令無怖畏。三品合看，所施由法、物而及於心安。無畏施所濟者多為急難當前之苦。",
+    "terms": [
+     {
+      "term": "無畏施",
+      "explanation": "施予安全與安心，使離怖畏。"
+     },
+     {
+      "term": "瑜伽",
+      "explanation": "相應的修行，也指瑜伽行派的教法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0244",
+     "quote": "瑜伽三十九以九種相釋施三類，彼云：財施者，謂以上妙如法財物而行惠施、調伏慳垢而行惠施、調伏畜積而行惠施，廣說如彼。",
+     "supports": "圓測：支持引瑜伽九相釋施三類"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0244",
+     "quote": "無畏施者，謂濟拔師子虎狼鬼魅等畏、濟拔王賊等畏、濟拔水火等畏。",
+     "supports": "圓測：支持濟拔猛獸王賊水火諸畏"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0244",
+     "quote": "同世親說益身心等，依梁釋論有二復次，彼云：法施利益他心，財施利益他身，無畏施通益身心。",
+     "supports": "圓測：支持無畏施通益身心"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "㈢、無畏施，謂諸眾生遇到獅子虎狼的威脅，國王匪盜的壓迫，水火風雪的災害，菩薩能以種種方便協助他解決這些困難，安慰他不要以此畏懼，使其內心無怖畏苦。",
+     "supports": "演培：支持無畏施解決怖畏之苦"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "施三品第三：無畏施",
+    "q3_attribution": "圓測引句回對 YC_j08_p0244「瑜伽三十九以九種相釋施三類，彼云：財施者，謂以上妙如法財物而行惠施、調伏慳垢而行惠施、調伏畜積而行惠施，廣說如彼。」；圓測引句回對 YC_j08_p0244「無畏施者，謂濟拔師子虎狼鬼魅等畏、濟拔王賊等畏、濟拔水火等畏。」；圓測引句回對 YC_j08_p0244「同世親說益身心等，依梁釋論有二復次，彼云：法施利益他心，財施利益他身，無畏施通益身心。」；演培引句回對 YP_j08_p0063「㈢、無畏施，謂諸眾生遇到獅子虎狼的威脅，國王匪盜的壓迫，水火風雪的災害，菩薩能以種種方便協助他解決這些困難，安慰他不要以此畏懼，使其內心無怖畏苦。」。",
+    "q4_landing": "法義落在「三者、無畏施。」，未引入後文。",
+    "q5_terms": "專名清單：無畏施→已釋；瑜伽→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s006",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "持戒的三類是：第一，轉離不善的戒；",
+    "colloquial_translation": "守戒分三種：第一種是遠離一切惡行的戒律；",
+    "dharma_analysis": "戒三品之首。圓測云此意同攝論、成唯識等，三品即律儀戒、攝善法戒、饒益有情戒；瑜伽謂律儀戒為菩薩所受七眾別解脫戒。演培以轉捨不善戒當攝論之律儀戒，重在防非止惡，不作一切惡業。此品居首，因後二戒須依之建立。故列舉之序亦即受持之序。此即止惡一面的起點。",
+    "terms": [
+     {
+      "term": "轉捨不善戒",
+      "explanation": "止惡的律儀戒。"
+     },
+     {
+      "term": "律儀戒",
+      "explanation": "防非止惡的戒。"
+     },
+     {
+      "term": "瑜伽",
+      "explanation": "相應的修行，也指瑜伽行派的教法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0246",
+     "quote": "戒中三品，謂律儀戒、攝善法戒、饒益有情戒。",
+     "supports": "圓測：支持戒三品即律儀攝善饒益"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0246",
+     "quote": "故瑜伽論四十云：在家、出家二分淨戒，略有三種：一、律儀戒，謂諸菩薩所受七眾別解脫戒。",
+     "supports": "圓測：支持律儀戒為七眾別解脫戒"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "二、持戒的三品：㈠、轉捨不善戒，即《攝論》所說的律儀戒。",
+     "supports": "演培：支持轉捨不善戒即律儀戒"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "他的功用，重在消極的防非止惡，不作一切惡業，離種種的雜染法，所以本經名為轉捨不善戒。",
+     "supports": "演培：支持重在防非止惡"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "戒三品：轉捨不善戒、轉生善戒、轉生饒益有情戒；本句舉第一",
+    "q3_attribution": "圓測引句回對 YC_j08_p0246「戒中三品，謂律儀戒、攝善法戒、饒益有情戒。」；圓測引句回對 YC_j08_p0246「故瑜伽論四十云：在家、出家二分淨戒，略有三種：一、律儀戒，謂諸菩薩所受七眾別解脫戒。」；演培引句回對 YP_j08_p0063「二、持戒的三品：㈠、轉捨不善戒，即《攝論》所說的律儀戒。」；演培引句回對 YP_j08_p0063「他的功用，重在消極的防非止惡，不作一切惡業，離種種的雜染法，所以本經名為轉捨不善戒。」。",
+    "q4_landing": "法義落在「種者：一者、轉捨不善戒；」，未引入後文。",
+    "q5_terms": "專名清單：轉捨不善戒→已釋；律儀戒→已釋；瑜伽→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s007",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第二，轉而生起善法的戒；",
+    "colloquial_translation": "第二種是主動培養一切善行的戒律；",
+    "dharma_analysis": "戒三品之二。圓測引瑜伽云攝善法戒者，菩薩受別解脫後，所有一切為大菩提，由身語意積集諸善。演培以轉生善戒當攝善法戒，受戒後積極行善利生，修學一切佛法功德，如所修諸波羅蜜多皆屬此。前品防非，此品進善，兩者一止一作。故此品所攝極廣，凡向菩提之善皆在其中。",
+    "terms": [
+     {
+      "term": "轉生善戒",
+      "explanation": "積集善法的攝善法戒。"
+     },
+     {
+      "term": "攝善法戒",
+      "explanation": "總攝一切善法的戒。"
+     },
+     {
+      "term": "菩提",
+      "explanation": "佛的覺悟。"
+     },
+     {
+      "term": "瑜伽",
+      "explanation": "相應的修行，也指瑜伽行派的教法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0246",
+     "quote": "故瑜伽論四十云：在家、出家二分淨戒，略有三種：一、律儀戒，謂諸菩薩所受七眾別解脫戒。",
+     "supports": "圓測：支持引瑜伽論四十說三種戒"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0246",
+     "quote": "二、攝善法戒，謂諸菩薩受別解脫後，所有一切為大菩提，由身、語、意積集諸善，總說名為攝善法戒。",
+     "supports": "圓測：支持攝善法戒為由身語意積集諸善"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "㈡、轉生善戒，即《攝論》所說的攝善法戒。",
+     "supports": "演培：支持轉生善戒即攝善法戒"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "因此，這戒是建立在自己修學一切佛法的功德上的，如諸菩薩所修的波羅密多等，都是屬此，所以本經名為轉生善戒。",
+     "supports": "演培：支持此戒立於修學一切佛法功德"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "戒三品第二：轉生善戒",
+    "q3_attribution": "圓測引句回對 YC_j08_p0246「故瑜伽論四十云：在家、出家二分淨戒，略有三種：一、律儀戒，謂諸菩薩所受七眾別解脫戒。」；圓測引句回對 YC_j08_p0246「二、攝善法戒，謂諸菩薩受別解脫後，所有一切為大菩提，由身、語、意積集諸善，總說名為攝善法戒。」；演培引句回對 YP_j08_p0063「㈡、轉生善戒，即《攝論》所說的攝善法戒。」；演培引句回對 YP_j08_p0063「因此，這戒是建立在自己修學一切佛法的功德上的，如諸菩薩所修的波羅密多等，都是屬此，所以本經名為轉生善戒。」。",
+    "q4_landing": "法義落在「二者、轉生善戒；」，未引入後文。",
+    "q5_terms": "專名清單：轉生善戒→已釋；攝善法戒→已釋；菩提→已釋；瑜伽→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s008",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第三，轉而生起利益有情的戒。",
+    "colloquial_translation": "第三種是致力於利益一切眾生的戒律。",
+    "dharma_analysis": "戒三品之末。圓測引瑜伽云饒益有情戒者，菩薩於諸有情能引義利。演培以此當饒益有情戒，謂修四無量心、行四攝法門及種種利生事業，毫不損害眾生；並指律儀戒為三者基礎，不修善法、不利有情即違菩薩律儀。三品由自防而自修，再及利他，次第相承。其名「轉生」者，取由止惡進而生利他之意。",
+    "terms": [
+     {
+      "term": "轉生饒益有情戒",
+      "explanation": "利益眾生的饒益有情戒。"
+     },
+     {
+      "term": "四攝",
+      "explanation": "布施、愛語、利行、同事。"
+     },
+     {
+      "term": "瑜伽",
+      "explanation": "相應的修行，也指瑜伽行派的教法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0246",
+     "quote": "故瑜伽論四十云：在家、出家二分淨戒，略有三種：一、律儀戒，謂諸菩薩所受七眾別解脫戒。",
+     "supports": "圓測：支持引瑜伽論四十說三種戒"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0246",
+     "quote": "三、饒益有情戒，謂諸菩薩於諸有情能引義利。",
+     "supports": "圓測：支持饒益有情戒能引義利"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "㈢、轉生饒益有情戒，即《攝論》所說的饒益有情戒。",
+     "supports": "演培：支持即饒益有情戒"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "如此三戒，以律儀戒為基礎，攝善法及饒益有情的二戒，要以律儀戒為所依才能建立。",
+     "supports": "演培：支持律儀戒為後二戒所依"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "如諸菩薩修學四無量心，實踐四攝法門，以及行種種利益眾生的事業，毫不做損害眾生的工作，所以此戒是建立利益成熟一切有情上的。",
+     "supports": "演培：演培述四無量四攝"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "而且不修善法、不利有情，根本就違犯菩薩的律儀。",
+     "supports": "演培：演培述違犯菩薩律儀"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "戒三品第三：轉生饒益有情戒",
+    "q3_attribution": "圓測引句回對 YC_j08_p0246「故瑜伽論四十云：在家、出家二分淨戒，略有三種：一、律儀戒，謂諸菩薩所受七眾別解脫戒。」；圓測引句回對 YC_j08_p0246「三、饒益有情戒，謂諸菩薩於諸有情能引義利。」；演培引句回對 YP_j08_p0063「㈢、轉生饒益有情戒，即《攝論》所說的饒益有情戒。」；演培引句回對 YP_j08_p0063「如此三戒，以律儀戒為基礎，攝善法及饒益有情的二戒，要以律儀戒為所依才能建立。」；演培引句回對 YP_j08_p0063「如諸菩薩修學四無量心，實踐四攝法門，以及行種種利益眾生的事業，毫不做損害眾生的工作，所以此戒是建立利益成熟一切有情上的。」；演培引句回對 YP_j08_p0063「而且不修善法、不利有情，根本就違犯菩薩的律儀。」。",
+    "q4_landing": "法義落在「三者、轉生饒益有情戒。」，未引入後文。",
+    "q5_terms": "專名清單：轉生饒益有情戒→已釋；四攝→已釋；瑜伽→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s009",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "忍辱的三類是：第一，能耐受怨恨傷害的忍；",
+    "colloquial_translation": "忍辱分三種：第一種是承受他人加害而不怨恨；",
+    "dharma_analysis": "忍三品之首。圓測引菩薩地：耐怨害忍者，從他怨害所生諸苦現前時，應思此是我自業過，由先業今受此苦；無性釋謂此忍是有情成熟轉因。演培云菩薩深入生死利生，眾生反加侮辱迫害，一一忍受而不退利生事業。所忍之境在人。三忍中唯此一品以他人的加害為所緣境。",
+    "terms": [
+     {
+      "term": "耐怨害忍",
+      "explanation": "忍受他人怨恨加害的忍。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0248",
+     "quote": "依菩薩地忍品說云：忍有三種：一耐怨害忍，謂諸菩薩從他怨害所生諸苦現在前時，應如是學：如此是我自業過耳，由我先業今受此苦。",
+     "supports": "圓測：支持耐怨害忍觀自業過"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0248",
+     "quote": "無性釋云：耐怨害忍是諸有情成熟轉因，安受苦忍是成佛因，寒熱飢渴種種苦事皆能忍受，無退轉故。",
+     "supports": "圓測：支持無性謂耐怨害忍為成熟有情轉因"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "三、忍辱的三品：㈠、耐怨害忍，這是忍受眾生所給予的痛苦。",
+     "supports": "演培：支持忍受眾生所給予的痛苦"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "然菩薩不以無知的眾生這種行動為忤，而能一一的忍受下去，且決不以此退失自己利生的事業。",
+     "supports": "演培：支持忍辱而不退利生事業"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "發菩提心的菩薩，為了救拔苦海中的眾生，不惜犧牲個己的利益安樂，長期的深入生死海中，作種種的利生事業，可是眾生不了解菩薩的用心，不特不能隨順菩薩的指示去行，反而時時給予菩薩的侮辱、迫害；",
+     "supports": "演培：演培述受侮而不退"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "忍三品：耐怨害忍、安受苦忍、諦察法忍；本句舉第一",
+    "q3_attribution": "圓測引句回對 YC_j08_p0248「依菩薩地忍品說云：忍有三種：一耐怨害忍，謂諸菩薩從他怨害所生諸苦現在前時，應如是學：如此是我自業過耳，由我先業今受此苦。」；圓測引句回對 YC_j08_p0248「無性釋云：耐怨害忍是諸有情成熟轉因，安受苦忍是成佛因，寒熱飢渴種種苦事皆能忍受，無退轉故。」；演培引句回對 YP_j08_p0063「三、忍辱的三品：㈠、耐怨害忍，這是忍受眾生所給予的痛苦。」；演培引句回對 YP_j08_p0063「然菩薩不以無知的眾生這種行動為忤，而能一一的忍受下去，且決不以此退失自己利生的事業。」；演培引句回對 YP_j08_p0063「發菩提心的菩薩，為了救拔苦海中的眾生，不惜犧牲個己的利益安樂，長期的深入生死海中，作種種的利生事業，可是眾生不了解菩薩的用心，不特不能隨順菩薩的指示去行，反而時時給予菩薩的侮辱、迫害；」。",
+    "q4_landing": "法義落在「三種者：一者、耐怨害忍；」，未引入後文。",
+    "q5_terms": "專名清單：耐怨害忍→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s010",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第二，安然承受苦楚的忍；",
+    "colloquial_translation": "第二種是平靜地接受生活中的各種痛苦；",
+    "dharma_analysis": "忍三品之二。圓測引菩薩地：菩薩思擇為求最勝善品，尚應忍受百千拘胝大苦，何況小苦；無性釋謂寒熱飢渴諸苦皆能忍受而無退轉，是成佛因。演培云安受苦忍是忍受自然界所給予的痛苦，風霜雨雪、寒熱交逼，皆安然受之，不動度生大志。所忍之境不在人而在苦。菩薩在生死中久處，此忍是不可缺的支撐。",
+    "terms": [
+     {
+      "term": "安受苦忍",
+      "explanation": "安然忍受眾苦的忍。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0248",
+     "quote": "二安受苦忍，菩薩思擇：我今為求能引安穩最勝善品，尚應思擇忍受百千拘胝大苦，況少小苦而不忍受？",
+     "supports": "圓測：支持思擇求善尚應忍大苦"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0248",
+     "quote": "無性釋云：耐怨害忍是諸有情成熟轉因，安受苦忍是成佛因，寒熱飢渴種種苦事皆能忍受，無退轉故。",
+     "supports": "圓測：支持寒熱飢渴皆能忍受無退轉"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "㈡、安受苦忍，這是忍受自然界所給予的種種痛苦。",
+     "supports": "演培：支持忍受自然界所給予的痛苦"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "發菩提心的菩薩，既願長期的在生死海中救度眾生，而生死界是免不了風霜雨雪寒熱交逼的痛苦的，然菩薩能安然的忍受這些痛苦，決不因這種種痛苦的襲擊而動搖了自己度生的大志。",
+     "supports": "演培：支持不因痛苦而動搖度生大志"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "忍三品第二：安受苦忍",
+    "q3_attribution": "圓測引句回對 YC_j08_p0248「二安受苦忍，菩薩思擇：我今為求能引安穩最勝善品，尚應思擇忍受百千拘胝大苦，況少小苦而不忍受？」；圓測引句回對 YC_j08_p0248「無性釋云：耐怨害忍是諸有情成熟轉因，安受苦忍是成佛因，寒熱飢渴種種苦事皆能忍受，無退轉故。」；演培引句回對 YP_j08_p0063「㈡、安受苦忍，這是忍受自然界所給予的種種痛苦。」；演培引句回對 YP_j08_p0063「發菩提心的菩薩，既願長期的在生死海中救度眾生，而生死界是免不了風霜雨雪寒熱交逼的痛苦的，然菩薩能安然的忍受這些痛苦，決不因這種種痛苦的襲擊而動搖了自己度生的大志。」。",
+    "q4_landing": "法義落在「二者、安受苦忍；」，未引入後文。",
+    "q5_terms": "專名清單：安受苦忍→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s011",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第三，審察諸法而安住的忍。",
+    "colloquial_translation": "第三種是深入觀察諸法道理，能夠安心接受它。",
+    "dharma_analysis": "忍三品之末。圓測引菩薩地以能正思擇諸法善安勝解釋之；無性釋謂諦察法忍是前二忍所依止處，堪忍甚深廣大法故。演培云菩薩以般若智慧審諦觀察諸法實相，了達空無自性，於此甚深廣大教法能深信忍可、決定無疑。此忍以智為體，故能支持前兩忍。前二忍就境立名，此忍就能觀之智立名。",
+    "terms": [
+     {
+      "term": "諦察法忍",
+      "explanation": "審觀諸法而能忍可的忍。"
+     },
+     {
+      "term": "忍可",
+      "explanation": "信受認定。"
+     },
+     {
+      "term": "無自性",
+      "explanation": "沒有所執的自性。"
+     },
+     {
+      "term": "般若",
+      "explanation": "照見諸法真實的智慧。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0248",
+     "quote": "三法思勝解忍，謂諸菩薩於一切法能正思擇善安勝解。",
+     "supports": "圓測：支持正思擇諸法善安勝解"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0248",
+     "quote": "諦察法忍是前二忍所依止處，堪忍甚深廣大法故。",
+     "supports": "圓測：支持諦察法忍為前二忍所依"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "㈢、諦察法忍，謂諸菩薩以般若智慧審諦觀察諸法實相，了達諸法空無自性，於此空無自性的甚深廣大教法，能夠深信忍可，決定無疑。",
+     "supports": "演培：支持般若審觀諸法實相而忍可"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "忍三品第三：諦察法忍",
+    "q3_attribution": "圓測引句回對 YC_j08_p0248「三法思勝解忍，謂諸菩薩於一切法能正思擇善安勝解。」；圓測引句回對 YC_j08_p0248「諦察法忍是前二忍所依止處，堪忍甚深廣大法故。」；演培引句回對 YP_j08_p0063「㈢、諦察法忍，謂諸菩薩以般若智慧審諦觀察諸法實相，了達諸法空無自性，於此空無自性的甚深廣大教法，能夠深信忍可，決定無疑。」。",
+    "q4_landing": "法義落在「三者、諦察法忍。」，未引入後文。",
+    "q5_terms": "專名清單：諦察法忍→已釋；忍可→已釋；無自性→已釋；般若→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s012",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "精進的三類是：第一，披甲式的精進；",
+    "colloquial_translation": "勤勉分三種：第一種像戰士出陣前披上鎧甲那樣，先立下堅定的決心；",
+    "dharma_analysis": "精進三品之首。圓測引菩薩地云擐甲精進者，心勇悍先擐誓甲：若為脫一有情苦，經千大劫處地獄方證覺，亦無退屈。演培喻戰士臨陣必先披甲，發心菩薩為成佛道先修六度、積福智資糧，以助精進。此品在發心立誓，尚未及實際加行。三品精進的區分，在時間先後與所為對象。",
+    "terms": [
+     {
+      "term": "被甲精進",
+      "explanation": "先立弘誓的勇悍精進。"
+     },
+     {
+      "term": "資糧",
+      "explanation": "成就某事的助緣。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0250",
+     "quote": "瑜伽菩薩地精進品云：精進有三：一擐甲精進，謂諸菩薩加行其心勇悍，先擐誓甲：若我為脫一有情苦，以千大劫等一日夜處那落迦，經爾所時證無上覺。",
+     "supports": "圓測：支持擐甲精進先擐誓甲"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0250",
+     "quote": "假使過此百千俱胝倍數時劫證無上覺，我之勇悍亦無退屈，是名菩薩擐甲精進。",
+     "supports": "圓測：支持歷劫無退屈"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "四、精進的三品：㈠、被甲精進，如守衛國土的戰士要到前線與敵人作戰時，必須先披起防護身體的鎧甲；",
+     "supports": "演培：支持戰士披甲之喻"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "發心修學的菩薩，為了完成無上的佛道，得先修習六波羅密多，積集福德智慧資糧，以助成精進，所以譬如被甲。",
+     "supports": "演培：支持修六度積資糧如被甲"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "精進三品：被甲精進、轉生善法加行精進、饒益有情加行精進；本句舉第一",
+    "q3_attribution": "圓測引句回對 YC_j08_p0250「瑜伽菩薩地精進品云：精進有三：一擐甲精進，謂諸菩薩加行其心勇悍，先擐誓甲：若我為脫一有情苦，以千大劫等一日夜處那落迦，經爾所時證無上覺。」；圓測引句回對 YC_j08_p0250「假使過此百千俱胝倍數時劫證無上覺，我之勇悍亦無退屈，是名菩薩擐甲精進。」；演培引句回對 YP_j08_p0063「四、精進的三品：㈠、被甲精進，如守衛國土的戰士要到前線與敵人作戰時，必須先披起防護身體的鎧甲；」；演培引句回對 YP_j08_p0063「發心修學的菩薩，為了完成無上的佛道，得先修習六波羅密多，積集福德智慧資糧，以助成精進，所以譬如被甲。」。",
+    "q4_landing": "法義落在「三種者：一者、被甲精進；」，未引入後文。",
+    "q5_terms": "專名清單：被甲精進→已釋；資糧→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s013",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第二，能轉而生起善法的加功精進；",
+    "colloquial_translation": "第二種是實際投入修行、讓善法不斷生起的勤勉；",
+    "dharma_analysis": "精進三品之二。圓測引菩薩地以攝善法精進當之，謂能為諸度加行成辦。演培云戰士披甲之後向前邁進是加行，菩薩向大道出發，更積極精進修諸加行以成辦諸波羅蜜多，故名轉生善法加行精進。被甲是立志，此品是實行。其名「善法加行」者，取向善法上起行之意。其與前品的分界在行與願。",
+    "terms": [
+     {
+      "term": "加行",
+      "explanation": "加功用行。"
+     },
+     {
+      "term": "轉生善法加行精進",
+      "explanation": "於善法上的實行精進。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0250",
+     "quote": "二攝善法精進，謂諸菩薩所有精進，能為諸度加行成辦。",
+     "supports": "圓測：支持攝善法精進為諸度加行成辦"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "㈡、轉生善法加行精進，作戰的鬥士，披起鎧甲，一切準備妥當了，向前邁進，這是加行；",
+     "supports": "演培：支持披甲後向前邁進是加行"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "菩薩開始向菩提大道出發時，更積極更精進的修諸加行，以成辦諸波羅密多，所以名為轉生善法加行精進。",
+     "supports": "演培：支持更積極修諸加行成辦諸度"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "精進三品第二：轉生善法加行精進",
+    "q3_attribution": "圓測引句回對 YC_j08_p0250「二攝善法精進，謂諸菩薩所有精進，能為諸度加行成辦。」；演培引句回對 YP_j08_p0063「㈡、轉生善法加行精進，作戰的鬥士，披起鎧甲，一切準備妥當了，向前邁進，這是加行；」；演培引句回對 YP_j08_p0063「菩薩開始向菩提大道出發時，更積極更精進的修諸加行，以成辦諸波羅密多，所以名為轉生善法加行精進。」。",
+    "q4_landing": "法義落在「二者、轉生善法加行精進；」，未引入後文。",
+    "q5_terms": "專名清單：加行→已釋；轉生善法加行精進→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s014",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第三，利益有情的加功精進。",
+    "colloquial_translation": "第三種是為了讓眾生受益而奮發不懈的勤勉。",
+    "dharma_analysis": "精進三品之末。圓測引菩薩地謂饒益有情精進如戒品饒益尸羅中說。演培云向大道出發行精進是成自利事業，此則為饒益有情而加行，是成利他事業；為度一有情，留生死苦海經百千俱胝那由他劫亦不退屈。三品由立誓、實修而歸於利他。利他之心既起，勇悍便無有限極。",
+    "terms": [
+     {
+      "term": "饒益有情加行精進",
+      "explanation": "以利他為目的的精進。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0250",
+     "quote": "三饒益有情精進，如戒品中、饒益尸羅中說。",
+     "supports": "圓測：支持饒益有情精進如戒品饒益尸羅"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "㈢、饒益有情加行精進，向菩提大道出發而行精進，是為了完成自利的事業，現為饒益有情而加行精進，是為了完成利他的事業。",
+     "supports": "演培：支持此是完成利他事業的加行精進"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "謂諸菩薩，為了解決眾生的痛苦，為了給予眾生的快樂，有時就是為了度脫一個有情，留在生死苦海中，經百千俱胝那由他劫，亦不退屈救度眾生的勇悍，所以名為饒益有情加行精進。",
+     "supports": "演培：支持度一有情歷劫不退"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "精進三品第三：饒益有情加行精進",
+    "q3_attribution": "圓測引句回對 YC_j08_p0250「三饒益有情精進，如戒品中、饒益尸羅中說。」；演培引句回對 YP_j08_p0063「㈢、饒益有情加行精進，向菩提大道出發而行精進，是為了完成自利的事業，現為饒益有情而加行精進，是為了完成利他的事業。」；演培引句回對 YP_j08_p0063「謂諸菩薩，為了解決眾生的痛苦，為了給予眾生的快樂，有時就是為了度脫一個有情，留在生死苦海中，經百千俱胝那由他劫，亦不退屈救度眾生的勇悍，所以名為饒益有情加行精進。」。",
+    "q4_landing": "法義落在「三者、饒益有情加行精進。」，未引入後文。",
+    "q5_terms": "專名清單：饒益有情加行精進→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s015",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "靜慮的三類是：第一，沒有分別、寂靜、極其寂靜、沒有過失，因而能對治煩惱各種痛苦的安樂住的靜慮；",
+    "colloquial_translation": "禪定分三種：第一種是不起虛妄分別、極其寧靜且毫無過患，能消解煩惱之苦、讓身心安住快樂的禪定；",
+    "dharma_analysis": "靜慮三品之首，含四句。圓測依諸論分釋：無分別寂靜者離一切虛妄分別及麤重；極寂靜者遠諸愛味、泯一切相；無罪者離慢、見、愛而清淨；對治煩惱眾苦樂住者，能治煩惱苦而得現法樂。演培同依此四段解，並指由定力對治煩惱逼迫之苦。此四句合為一品，不可拆作四種靜慮。",
+    "terms": [
+     {
+      "term": "無分別寂靜",
+      "explanation": "離分別而身心輕安。"
+     },
+     {
+      "term": "極寂靜",
+      "explanation": "遠離愛味、泯一切相。"
+     },
+     {
+      "term": "無罪",
+      "explanation": "離慢見愛而清淨。"
+     },
+     {
+      "term": "樂住靜慮",
+      "explanation": "現法安樂住的禪定。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0252",
+     "quote": "一無分別寂靜者，離一切虗妄分別及以麤重故，名無分別寂靜。",
+     "supports": "圓測：支持無分別寂靜離分別麤重"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0252",
+     "quote": "二極寂靜者，瑜伽論云：遠諸愛味，泯一切相也。",
+     "supports": "圓測：支持極寂靜遠愛味泯一切相"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0252",
+     "quote": "三無罪故者，無性論云：離慢見愛，得清淨故。",
+     "supports": "圓測：支持無罪離慢見愛"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0252",
+     "quote": "四對治煩惱眾苦樂住者，由此定能治煩惱苦，神通自在，得現法樂。",
+     "supports": "圓測：支持對治煩惱得現法樂"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "如是由此定力，就能對治煩惱逼迫的痛苦，獲得神通自在，現法樂住了。",
+     "supports": "演培：支持定力對治煩惱逼迫得現法樂住"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "初品四句：無分別寂靜、極寂靜、無罪故、對治煩惱眾苦樂住",
+    "q3_attribution": "圓測引句回對 YC_j08_p0252「一無分別寂靜者，離一切虗妄分別及以麤重故，名無分別寂靜。」；圓測引句回對 YC_j08_p0252「二極寂靜者，瑜伽論云：遠諸愛味，泯一切相也。」；圓測引句回對 YC_j08_p0252「三無罪故者，無性論云：離慢見愛，得清淨故。」；圓測引句回對 YC_j08_p0252「四對治煩惱眾苦樂住者，由此定能治煩惱苦，神通自在，得現法樂。」；演培引句回對 YP_j08_p0063「如是由此定力，就能對治煩惱逼迫的痛苦，獲得神通自在，現法樂住了。」。",
+    "q4_landing": "法義落在「，對治煩惱眾苦樂住靜慮；」，未引入後文。",
+    "q5_terms": "專名清單：無分別寂靜→已釋；極寂靜→已釋；無罪→已釋；樂住靜慮→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s016",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第二，能引發功德的靜慮；",
+    "colloquial_translation": "第二種是能從中生出各種殊勝能力與德行的禪定；",
+    "dharma_analysis": "靜慮三品之二。圓測云後二品如文可知；所引菩薩地以能引能住種種殊勝等持之靜慮當之，一切聲聞獨覺不知其名；世親論則謂由此能引六種神通。演培云靜慮完成後，從此定中引發神通等殊勝功德。初品就安住說，此品就所引德能說。此品所引者為定中所得的勝用。故以功德為名。",
+    "terms": [
+     {
+      "term": "引發功德靜慮",
+      "explanation": "能發起勝德的禪定。"
+     },
+     {
+      "term": "六神通",
+      "explanation": "六種超常的能力。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0252",
+     "quote": "後之二品，如文可知。",
+     "supports": "圓測：支持後二品如文可知"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0252",
+     "quote": "世親論云：安住靜慮者，由此能安現法樂；",
+     "supports": "圓測：支持世親論釋安住靜慮"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0252",
+     "quote": "二者能引菩薩等持功德靜慮，謂諸菩薩所有靜慮，能引能住種種殊勝不可思議不可度量十力種姓所攝等持，一切聲聞及獨覺等不知其名，何況能入，乃至廣說。",
+     "supports": "圓測：支持能引殊勝等持功德"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0252",
+     "quote": "引發靜慮者，由此能引六種神通；",
+     "supports": "圓測：支持由此能引六種神通"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "㈡、引發功德靜慮，謂由靜慮的完成，從此定中引發神通等殊勝功德。",
+     "supports": "演培：支持從定中引發神通等功德"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "靜慮三品第二：引發功德靜慮",
+    "q3_attribution": "圓測引句回對 YC_j08_p0252「後之二品，如文可知。」；圓測引句回對 YC_j08_p0252「世親論云：安住靜慮者，由此能安現法樂；」；圓測引句回對 YC_j08_p0252「二者能引菩薩等持功德靜慮，謂諸菩薩所有靜慮，能引能住種種殊勝不可思議不可度量十力種姓所攝等持，一切聲聞及獨覺等不知其名，何況能入，乃至廣說。」；圓測引句回對 YC_j08_p0252「引發靜慮者，由此能引六種神通；」；演培引句回對 YP_j08_p0063「㈡、引發功德靜慮，謂由靜慮的完成，從此定中引發神通等殊勝功德。」。",
+    "q4_landing": "法義落在「二者、引發功德靜慮；」，未引入後文。",
+    "q5_terms": "專名清單：引發功德靜慮→已釋；六神通→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s017",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第三，能引發利益有情事業的靜慮。",
+    "colloquial_translation": "第三種是由定中發起、用來造福眾生的禪定。",
+    "dharma_analysis": "靜慮三品之末。圓測引菩薩地：依止靜慮，於諸有情能引義利，作助伴、除眾苦、如理說法、善隨心轉。演培云靜慮完成而引發神通，以神通作種種饒益有情的事業。前品所引在自德，此品所引在利他，禪定由此不止於自身安樂。故三品靜慮，由樂住而功德而利他。所利者在他，故名饒益有情。",
+    "terms": [
+     {
+      "term": "引發饒益有情靜慮",
+      "explanation": "能引利益眾生事業的禪定。"
+     },
+     {
+      "term": "義利",
+      "explanation": "對眾生的利益。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0252",
+     "quote": "三者饒益有情靜慮，謂諸菩薩依止靜慮，於諸有情能引義利，彼彼事業與作助伴，能為除苦，能如理說，於諸有情善隨心轉，為物現通方便引攝，具說如彼。",
+     "supports": "圓測：支持依靜慮於有情引義利作助伴"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "㈢、引發饒益有情靜慮，謂由靜慮的完成，引發各種的神通，以此神通，作種種饒益有情的事業。",
+     "supports": "演培：支持以神通作饒益有情事業"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "靜慮三品第三：引發饒益有情靜慮",
+    "q3_attribution": "圓測引句回對 YC_j08_p0252「三者饒益有情靜慮，謂諸菩薩依止靜慮，於諸有情能引義利，彼彼事業與作助伴，能為除苦，能如理說，於諸有情善隨心轉，為物現通方便引攝，具說如彼。」；演培引句回對 YP_j08_p0063「㈢、引發饒益有情靜慮，謂由靜慮的完成，引發各種的神通，以此神通，作種種饒益有情的事業。」。",
+    "q4_landing": "法義落在「三者、引發饒益有情靜慮。」，未引入後文。",
+    "q5_terms": "專名清單：引發饒益有情靜慮→已釋；義利→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s018",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "智慧的三類是：第一，以世俗真理為所緣的智慧；",
+    "colloquial_translation": "智慧分三種：第一種是明了世間層面各種事理的智慧；",
+    "dharma_analysis": "慧三品之首。三品為緣世俗諦慧、緣勝義諦慧、緣饒益有情慧。圓測引菩薩地以於五明及三聚中決定之慧、緣俗自利當之；又列諸論開三之別，各據一義。演培云緣世俗諦慧即緣世俗諸法的智慧。此品就所緣的層面立名，與後二品對舉而成三。三品以所緣為別，非有三種不同的體性。",
+    "terms": [
+     {
+      "term": "世俗諦",
+      "explanation": "世間依名言安立的真實。"
+     },
+     {
+      "term": "緣",
+      "explanation": "以之為所觀的對象。"
+     },
+     {
+      "term": "勝義",
+      "explanation": "聖智所證的最殊勝真實。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0254",
+     "quote": "慧品有二種三：初三慧者，一能於所知真實隨覺慧、二於五明及三聚中決定慧、三於一切有情義利慧。",
+     "supports": "圓測：支持菩薩地之三慧"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0254",
+     "quote": "解云：初一緣真，次一緣俗自利，後一緣俗利他。",
+     "supports": "圓測：支持初緣真次緣俗自利後緣俗利他之配"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0254",
+     "quote": "義品非一，各據一義，故不相違。",
+     "supports": "圓測：支持諸教各據一義不相違"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "六、智慧的三品：㈠、緣世俗諦慧，就是緣世俗諸法的智慧。",
+     "supports": "演培：支持緣世俗諸法之智慧"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "慧三品：緣世俗諦慧、緣勝義諦慧、緣饒益有情慧；本句舉第一",
+    "q3_attribution": "圓測引句回對 YC_j08_p0254「慧品有二種三：初三慧者，一能於所知真實隨覺慧、二於五明及三聚中決定慧、三於一切有情義利慧。」；圓測引句回對 YC_j08_p0254「解云：初一緣真，次一緣俗自利，後一緣俗利他。」；圓測引句回對 YC_j08_p0254「義品非一，各據一義，故不相違。」；演培引句回對 YP_j08_p0063「六、智慧的三品：㈠、緣世俗諦慧，就是緣世俗諸法的智慧。」。",
+    "q4_landing": "法義落在「種者：一者、緣世俗諦慧；」，未引入後文。",
+    "q5_terms": "專名清單：世俗諦→已釋；緣→已釋；勝義→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s019",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第二，以勝義真理為所緣的智慧；",
+    "colloquial_translation": "第二種是直接照見最究竟真實的智慧；",
+    "dharma_analysis": "慧三品之二。圓測引菩薩地以能於所知真實隨覺之慧當之，屬緣真者；又引雜集謂緣世俗、勝義、有情之慧如次證入大地、引發佛法、建立佛事。演培云緣勝義諦慧即緣勝義諦理的智慧。勝義是聖智所證的殊勝真實，此慧所緣與前品有真俗之別。緣真與緣俗，是二慧分立的所在。",
+    "terms": [
+     {
+      "term": "勝義諦",
+      "explanation": "聖智所證的最殊勝真實。"
+     },
+     {
+      "term": "世俗",
+      "explanation": "世間依名言安立的層面。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0254",
+     "quote": "解云：初一緣真，次一緣俗自利，後一緣俗利他。",
+     "supports": "圓測：支持初一緣真之解"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0254",
+     "quote": "雜集論云：緣世俗勝義、緣有情慧，如其次第證入大地，引發佛法，建立佛事。",
+     "supports": "圓測：支持雜集三慧如次證地引法建事"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "㈡、緣勝義諦慧，就是緣勝義諦理的智慧。",
+     "supports": "演培：支持緣勝義諦理之智慧"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "慧三品第二：緣勝義諦慧",
+    "q3_attribution": "圓測引句回對 YC_j08_p0254「解云：初一緣真，次一緣俗自利，後一緣俗利他。」；圓測引句回對 YC_j08_p0254「雜集論云：緣世俗勝義、緣有情慧，如其次第證入大地，引發佛法，建立佛事。」；演培引句回對 YP_j08_p0063「㈡、緣勝義諦慧，就是緣勝義諦理的智慧。」。",
+    "q4_landing": "法義落在「二者、緣勝義諦慧；」，未引入後文。",
+    "q5_terms": "專名清單：勝義諦→已釋；世俗→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0036_s020",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第三，以利益有情為所緣的智慧。」",
+    "colloquial_translation": "第三種是著眼於利益一切眾生而運用的智慧。」",
+    "dharma_analysis": "慧三品之末。圓測引菩薩地之一切有情義利慧當之，解為緣俗利他。演培云緣饒益有情慧是現觀邊後所起的諸世俗智，能種種說法利益眾生。至此六度各三、合十八品列畢，每度末品多歸於利他。此品所緣在有情，故名從所緣而得。此品與前二品合為三慧，各有所緣。合前二品，恰盡慧的三門。",
+    "terms": [
+     {
+      "term": "緣饒益有情慧",
+      "explanation": "以利益眾生為目的的智慧。"
+     },
+     {
+      "term": "現觀邊世俗智",
+      "explanation": "見道後邊所起的世俗智。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j08_p0254",
+     "quote": "慧品有二種三：初三慧者，一能於所知真實隨覺慧、二於五明及三聚中決定慧、三於一切有情義利慧。解云：初一緣真，次一緣俗自利，後一緣俗利他。",
+     "supports": "圓測：支持第三為緣俗利他"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0063",
+     "quote": "㈢、緣饒益有情慧，就是現觀邊後所起的諸世俗智，而能種種說法利益眾生的智慧。",
+     "supports": "演培：支持現觀邊後所起諸世俗智說法利生"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "慧三品第三：緣饒益有情慧",
+    "q3_attribution": "圓測引句回對 YC_j08_p0254「慧品有二種三：初三慧者，一能於所知真實隨覺慧、二於五明及三聚中決定慧、三於一切有情義利慧。解云：初一緣真，次一緣俗自利，後一緣俗利他。」；演培引句回對 YP_j08_p0063「㈢、緣饒益有情慧，就是現觀邊後所起的諸世俗智，而能種種說法利益眾生的智慧。」。",
+    "q4_landing": "法義落在「三者、緣饒益有情慧。」」，未引入後文。",
+    "q5_terms": "專名清單：緣饒益有情慧→已釋；現觀邊世俗智→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0037_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "觀自在菩薩又向佛稟白說：「世尊！",
+    "colloquial_translation": "觀世音菩薩再向佛陀提出問題：「敬愛的世尊啊！",
+    "dharma_analysis": "轉問總名之義。圓測判此下第八波羅蜜多得名門，先問後答。此句僅是敘述與呼告，沒有法義陳述，所問在其後。問意僅在得名一事。問意僅此一端。",
+    "terms": [
+     {
+      "term": "觀自在菩薩",
+      "explanation": "本品請法的大菩薩，又稱觀世音。"
+     },
+     {
+      "term": "世尊",
+      "explanation": "對佛的尊稱。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0005",
+     "quote": "釋曰：自下第八波羅蜜多得名門，先問後答。此即第一菩薩請問何因緣故名波羅蜜多。",
+     "supports": "圓測：支持第八波羅蜜多得名門先問"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「觀自在菩薩復白佛言」；2「世尊」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0005「釋曰：自下第八波羅蜜多得名門，先問後答。此即第一菩薩請問何因緣故名波羅蜜多。」。",
+    "q4_landing": "法義落在「在菩薩復白佛言：「世尊！」，未引入後文。",
+    "q5_terms": "專名清單：觀自在菩薩→已釋；世尊→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0037_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "是什麼緣故，到彼岸法門叫作「到彼岸」呢？」",
+    "colloquial_translation": "為什麼這些修行能得到「到彼岸」的名稱呢？」",
+    "dharma_analysis": "問得名之由。圓測云總別之名前已解說，今問因何義得波羅蜜之名。演培云施等別名從上品類解釋中已知，唯總名所由尚請再釋。問的是立名依據。",
+    "terms": [
+     {
+      "term": "波羅蜜多",
+      "explanation": "到彼岸的勝行。"
+     },
+     {
+      "term": "得名",
+      "explanation": "立名的緣由。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0005",
+     "quote": "釋總別名，已如上說。今問因緣何義故得波羅蜜名。",
+     "supports": "圓測：支持今問因何義得名"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0065",
+     "quote": "當機者問：施、戒、忍、進、禪、慧的別名，從上品類差別的解釋中已經知道了；但為什麼諸波羅密多得名波羅密多呢？",
+     "supports": "演培：支持別名已知而問總名所由"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「何因緣故」；2「波羅蜜多說名波羅蜜多」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0005「釋總別名，已如上說。今問因緣何義故得波羅蜜名。」；演培引句回對 YP_j08_p0065「當機者問：施、戒、忍、進、禪、慧的別名，從上品類差別的解釋中已經知道了；但為什麼諸波羅密多得名波羅密多呢？」。",
+    "q4_landing": "法義落在「波羅蜜多說名波羅蜜多？」」，未引入後文。",
+    "q5_terms": "專名清單：波羅蜜多→已釋；得名→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0038_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "佛陀告訴觀自在菩薩說：「修善的男子啊！",
+    "colloquial_translation": "佛陀回應觀世音菩薩道：「善良的人啊！",
+    "dharma_analysis": "佛起而解釋得名。圓測判此第二世尊正說，內有四段：標章舉數、依數列名、次第別釋、逐難重釋。此句僅是敘述與稱呼，沒有法義陳述。",
+    "terms": [
+     {
+      "term": "善男子",
+      "explanation": "對修善男子的稱呼。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0007",
+     "quote": "釋曰：第二世尊正說。於中有四：一標章舉數、二依數列名、三次第別釋、四逐難重釋。此即第一標章舉數，由五相故名到彼岸。",
+     "supports": "圓測：支持第二世尊正說分四段"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「佛告觀自在菩薩曰」；2「善男子」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0007「釋曰：第二世尊正說。於中有四：一標章舉數、二依數列名、三次第別釋、四逐難重釋。此即第一標章舉數，由五相故名到彼岸。」。",
+    "q4_landing": "法義落在「觀自在菩薩曰：「善男子！」，未引入後文。",
+    "q5_terms": "專名清單：善男子→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0038_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "有五種因緣的緣故：第一，是沒有染污執著的緣故；",
+    "colloquial_translation": "理由有五項：第一，是因為修行時不沾染任何執著；",
+    "dharma_analysis": "得名五因之首。圓測云此下依數列名，次第別釋五緣。五因緣為無染著、無顧戀、無罪過、無分別、正迴向。演培云五者是總標，下文別釋；無染著指不生絲毫染著於慳悋、毀犯、忿恚、懈怠、散動、惡慧六障。修六度而染六蔽，則不成其為到彼岸，故此緣居首。此緣就所離的過失立名。",
+    "terms": [
+     {
+      "term": "五因緣",
+      "explanation": "無染著、無顧戀、無罪過、無分別、正迴向。"
+     },
+     {
+      "term": "無染著",
+      "explanation": "不染著與六度相違之事。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0009",
+     "quote": "釋曰：第二依數列名。",
+     "supports": "圓測：支持第二依數列名"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0067",
+     "quote": "一者無染著故至五者正迴向故，是總標五種因緣；",
+     "supports": "演培：支持五因緣為總標"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0067",
+     "quote": "一、無染著者，謂對六波羅密多的諸相違事：如於慳悋、毀犯、忿恚、懈怠、散動、惡慧的六障，不生絲毫的染著。",
+     "supports": "演培：支持不染著六障"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "五因緣：一無染著、二無顧戀、三無罪過、四無分別、五正迴向；本句舉第一",
+    "q3_attribution": "圓測引句回對 YC_j09_p0009「釋曰：第二依數列名。」；演培引句回對 YP_j08_p0067「一者無染著故至五者正迴向故，是總標五種因緣；」；演培引句回對 YP_j08_p0067「一、無染著者，謂對六波羅密多的諸相違事：如於慳悋、毀犯、忿恚、懈怠、散動、惡慧的六障，不生絲毫的染著。」。",
+    "q4_landing": "法義落在「因緣故：一者、無染著故；」，未引入後文。",
+    "q5_terms": "專名清單：五因緣→已釋；無染著→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0038_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第二，是沒有顧念貪戀的緣故；",
+    "colloquial_translation": "第二，是因為心裏不惦記任何回報；",
+    "dharma_analysis": "得名五因之二。演培云行六度的目的在對治自身煩惱、饒益有情，故不因行度而希求財富、美色、名稱等異熟果，亦不希望眾生報恩，所以說心無繫縛。顧戀即對果報、恩惠的牽掛；行善而繫於所得，仍滯此岸，故能離顧戀方名到彼岸。故此緣由果報、恩惠兩邊而說。故知此緣兼戒自他兩面的貪求。",
+    "terms": [
+     {
+      "term": "無顧戀",
+      "explanation": "對果異熟與報恩心無繫縛。"
+     },
+     {
+      "term": "異熟",
+      "explanation": "由過去業因所感、異時成熟的果報。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0009",
+     "quote": "釋曰：第二依數列名。",
+     "supports": "圓測：支持依數列名"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0067",
+     "quote": "就對治自己的煩惱說，當就不因行六波羅密多而希望得到財富、美色、名稱等的諸異熟果了；",
+     "supports": "演培：支持不因行度而希望異熟果"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0067",
+     "quote": "就利益有情說，當就不因行六波羅密多而希望眾生報答自己所給予的恩惠了。",
+     "supports": "演培：支持不希望眾生報答恩惠"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "五因緣第二：無顧戀故",
+    "q3_attribution": "圓測引句回對 YC_j09_p0009「釋曰：第二依數列名。」；演培引句回對 YP_j08_p0067「就對治自己的煩惱說，當就不因行六波羅密多而希望得到財富、美色、名稱等的諸異熟果了；」；演培引句回對 YP_j08_p0067「就利益有情說，當就不因行六波羅密多而希望眾生報答自己所給予的恩惠了。」。",
+    "q4_landing": "法義落在「二者、無顧戀故；」，未引入後文。",
+    "q5_terms": "專名清單：無顧戀→已釋；異熟→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0038_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第三，是沒有罪咎過失的緣故；",
+    "colloquial_translation": "第三，是因為行持當中沒有過失瑕疵；",
+    "dharma_analysis": "得名五因之三。演培云罪過指下文所說無悲、不如理、不常、不慇重四種間雜染法，以及唯以財物饒益有情而不令其出不善處的非方便行；發心菩薩實踐諸度而無此等雜染與非方便，故名無罪過。可見此緣就行法本身的純正而言。離此二過，行法方得純淨。故此緣重在行法本身的清淨。",
+    "terms": [
+     {
+      "term": "無罪過",
+      "explanation": "無間雜染法、離非方便行。"
+     },
+     {
+      "term": "非方便行",
+      "explanation": "只施財物而不令眾生安住善處的行為。"
+     },
+     {
+      "term": "雜染",
+      "explanation": "煩惱、業與生死等染污法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0009",
+     "quote": "釋曰：第二依數列名。",
+     "supports": "圓測：支持依數列名"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0067",
+     "quote": "三、無罪過者，罪過指下文所說的無悲加行、不如理加行、不常加行、不慇重加行的四種間雜染法，及唯以財物饒益有情而不令出不善處安置善處的非方便行。",
+     "supports": "演培：支持罪過指四種間雜染法與非方便行"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0067",
+     "quote": "現謂發心修學的菩薩，實踐如是諸波羅密多，沒有無悲等四加行的間雜染法及不安置善處的非方便行，所以名為無罪過。",
+     "supports": "演培：支持菩薩無此故名無罪過"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "五因緣第三：無罪過故",
+    "q3_attribution": "圓測引句回對 YC_j09_p0009「釋曰：第二依數列名。」；演培引句回對 YP_j08_p0067「三、無罪過者，罪過指下文所說的無悲加行、不如理加行、不常加行、不慇重加行的四種間雜染法，及唯以財物饒益有情而不令出不善處安置善處的非方便行。」；演培引句回對 YP_j08_p0067「現謂發心修學的菩薩，實踐如是諸波羅密多，沒有無悲等四加行的間雜染法及不安置善處的非方便行，所以名為無罪過。」。",
+    "q4_landing": "法義落在「三者、無罪過故；」，未引入後文。",
+    "q5_terms": "專名清單：無罪過→已釋；非方便行→已釋；雜染→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0038_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第四，是沒有分別的緣故；",
+    "colloquial_translation": "第四，是因為心中不起虛妄分別；",
+    "dharma_analysis": "得名五因之四。演培云修六度者不依名言所說的布施等相而執為實有自性，因為修度時為通達一切法空的無分別智所攝，亦即三輪體空；如布施時不見施者、受者、施物三相。到彼岸不只是行善，行而不執其相方名之。所離者是實執，非廢棄施等行事。所謂分別，指依言詞而起的執著。",
+    "terms": [
+     {
+      "term": "無分別",
+      "explanation": "不依名言執著自相。"
+     },
+     {
+      "term": "無分別智",
+      "explanation": "通達法空而不起分別的智慧。"
+     },
+     {
+      "term": "三輪體空",
+      "explanation": "施者受者施物皆不執實有。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0009",
+     "quote": "釋曰：第二依數列名。",
+     "supports": "圓測：支持依數列名"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0067",
+     "quote": "四、無分別者，謂行如是六波羅密多的菩薩，不去如他言詞所說布施等，而執著實有布施等的自相，因為在修六度時，是為通達一切法性空的無分別智所攝的，所以不執施等的自相，也可以說是三輪體空的意思。",
+     "supports": "演培：支持不執施等自相"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0067",
+     "quote": "如布施時，不見有施者、受者、及所施財物的三相，所以名為無分別。",
+     "supports": "演培：支持布施不見三相故名無分別"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "五因緣第四：無分別故",
+    "q3_attribution": "圓測引句回對 YC_j09_p0009「釋曰：第二依數列名。」；演培引句回對 YP_j08_p0067「四、無分別者，謂行如是六波羅密多的菩薩，不去如他言詞所說布施等，而執著實有布施等的自相，因為在修六度時，是為通達一切法性空的無分別智所攝的，所以不執施等的自相，也可以說是三輪體空的意思。」；演培引句回對 YP_j08_p0067「如布施時，不見有施者、受者、及所施財物的三相，所以名為無分別。」。",
+    "q4_landing": "法義落在「四者、無分別故；」，未引入後文。",
+    "q5_terms": "專名清單：無分別→已釋；無分別智→已釋；三輪體空→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0038_s006",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第五，是正確迴向的緣故。",
+    "colloquial_translation": "第五，是因為能把功德正確地轉向覺悟的目標。",
+    "dharma_analysis": "得名五因之末。演培云行菩薩道者，不論初時所作或增長時所集的波羅蜜多，所得功德悉皆迴向求證無上大菩提果，不作人天或小果資糧，故名正迴向。前四緣就行時離過說，此緣就功德歸趣說；方向既正，到彼岸之名乃得圓滿。此緣之後，列舉五緣已畢。故以迴向二字總攝一切所集功德的去處。",
+    "terms": [
+     {
+      "term": "正迴向",
+      "explanation": "以所作所集功德迴求無上菩提。"
+     },
+     {
+      "term": "無上大菩提",
+      "explanation": "佛的覺悟。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0009",
+     "quote": "釋曰：第二依數列名。",
+     "supports": "圓測：支持依數列名"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0067",
+     "quote": "五、正迴向者，謂行菩薩道的菩薩，不論是在開始時這樣所作的波羅密多，或者是在增長時這樣所集的波羅密多，以其由此所得一切功德，悉皆迴向求證無上大菩提果，不作其餘人天或小果的資糧，所以名為正迴向。",
+     "supports": "演培：支持功德悉迴向無上菩提"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "五因緣第五：正迴向故",
+    "q3_attribution": "圓測引句回對 YC_j09_p0009「釋曰：第二依數列名。」；演培引句回對 YP_j08_p0067「五、正迴向者，謂行菩薩道的菩薩，不論是在開始時這樣所作的波羅密多，或者是在增長時這樣所集的波羅密多，以其由此所得一切功德，悉皆迴向求證無上大菩提果，不作其餘人天或小果的資糧，所以名為正迴向。」。",
+    "q4_landing": "法義落在「五者、正迴向故。」，未引入後文。",
+    "q5_terms": "專名清單：正迴向→已釋；無上大菩提→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0038_s007",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "所謂沒有染污執著，就是說不對那些與到彼岸法門相違背的事情生起染著。",
+    "colloquial_translation": "「不染著」的意思是：對凡是和六度背道而馳的事物都不沾惹、不貪戀。",
+    "dharma_analysis": "別釋第一緣。圓測云此即第一無染著相，謂違六度的六相違障名為相違，於彼相違無所染著；廣釋六障如下經說。演培指六障即慳悋、毀犯、忿恚、懈怠、散動、惡慧，六度本即度此六蔽，染之則不能行度。",
+    "terms": [
+     {
+      "term": "相違事",
+      "explanation": "與六度相反的障礙。"
+     },
+     {
+      "term": "染著",
+      "explanation": "沾染執取。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0011",
+     "quote": "此即第一無染著相，謂違六度。六相違障名相違，於彼相違無染著故。",
+     "supports": "圓測：支持違六度的相違障而無染著"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0011",
+     "quote": "廣釋六障，如下經說。",
+     "supports": "圓測：支持廣釋六障如下經"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0067",
+     "quote": "一、無染著者，謂對六波羅密多的諸相違事：如於慳悋、毀犯、忿恚、懈怠、散動、惡慧的六障，不生絲毫的染著。",
+     "supports": "演培：支持不染著慳悋等六障"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0067",
+     "quote": "六度本即度此六蔽的，如果染著六蔽，就不能行六波羅密，行六波羅密，就不染著六蔽，所以名為無染著。",
+     "supports": "演培：支持染六蔽則不能行度"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「無染著者」；2「謂不染著波羅蜜多諸相違事」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0011「此即第一無染著相，謂違六度。六相違障名相違，於彼相違無染著故。」；圓測引句回對 YC_j09_p0011「廣釋六障，如下經說。」；演培引句回對 YP_j08_p0067「一、無染著者，謂對六波羅密多的諸相違事：如於慳悋、毀犯、忿恚、懈怠、散動、惡慧的六障，不生絲毫的染著。」；演培引句回對 YP_j08_p0067「六度本即度此六蔽的，如果染著六蔽，就不能行六波羅密，行六波羅密，就不染著六蔽，所以名為無染著。」。",
+    "q4_landing": "法義落在「不染著波羅蜜多諸相違事。」，未引入後文。",
+    "q5_terms": "專名清單：相違事→已釋；染著→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  }
+ ]
+}

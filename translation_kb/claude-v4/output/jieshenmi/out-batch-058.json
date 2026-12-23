@@ -1,0 +1,652 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0676",
+ "batch_no": 58,
+ "prompt_version": "v4.1",
+ "model": "Sonnet 5.6",
+ "effort": "High",
+ "entries": [
+  {
+   "sentence_id": "T16n0676_004_p0087_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "那時候，世尊想要重新宣說這個義理，就說偈頌道：",
+    "colloquial_translation": "這時，世尊打算把上面的意思再講一遍，於是用偈頌說：",
+    "dharma_analysis": "長行已畢，世尊以偈頌重宣。圓測科此為舉頌略說，先發起頌文、後舉頌正說；演培說是舉頌重頌上面長行所說諸義。偈頌體簡而便於憶持，用以收攝前文。",
+    "terms": [
+     {
+      "term": "重宣",
+      "explanation": "再次宣說。"
+     },
+     {
+      "term": "頌",
+      "explanation": "偈頌，佛典中的韻文體裁。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0297",
+     "quote": "釋曰：自下第二舉頌略說。",
+     "supports": "圓測：圓測科舉頌略說"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0297",
+     "quote": "於中有二：初發起頌文，後舉頌正說。",
+     "supports": "圓測：圓測分頌文為二"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0135",
+     "quote": "這是舉頌重頌上面長行所說的諸義：初一頌是頌諸地、諸度，後二頌是頌一乘意趣。",
+     "supports": "演培：演培述重頌"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「爾時」；2「世尊欲重宣此義」；3「而說頌曰」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0297「釋曰：自下第二舉頌略說。」；圓測引句回對 YC_j09_p0297「於中有二：初發起頌文，後舉頌正說。」；演培引句回對 YP_j08_p0135「這是舉頌重頌上面長行所說的諸義：初一頌是頌諸地、諸度，後二頌是頌一乘意趣。」。",
+    "q4_landing": "法義落在「尊欲重宣此義，而說頌曰：」，未引入後文。",
+    "q5_terms": "專名清單：重宣→已釋；頌→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0088_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "「諸地的統攝、名想、所對治的障、殊勝、受生、願以及各種學處，由於依佛所說這就是大乘，在這當中善加修習，便成就大覺。",
+    "colloquial_translation": "「十地由哪些法攝持、各地的名稱、要對治的障礙、清淨的殊勝、受生、願力和各種修學，這些依佛所說就是大乘；在這裡好好修行，就能成就無上覺悟。",
+    "dharma_analysis": "首頌撮舉地波羅蜜多的綱目，共七項：諸地攝、想、所對治、殊勝、生、願、諸學。圓測逐項配屬：攝頌四淨及十一分能攝諸地；想即名，頌十地名義；所對治頌二十二愚及十一麤重；殊勝頌八種清淨；生頌菩薩勝生；願頌三願；諸學頌諸度門類。演培大意相近，但說攝頌四清淨與十分，分數與圓測不同；又說隨眠已含於所對治，故不重頌。末二句勸依大乘修學以取大覺。",
+    "terms": [
+     {
+      "term": "諸地攝",
+      "explanation": "總攝諸地的法門。"
+     },
+     {
+      "term": "想",
+      "explanation": "名稱、名義。"
+     },
+     {
+      "term": "所對治",
+      "explanation": "諸地應當對治的愚與麤重。"
+     },
+     {
+      "term": "生",
+      "explanation": "菩薩的殊勝受生。"
+     },
+     {
+      "term": "諸學",
+      "explanation": "諸度等應修學的法。"
+     },
+     {
+      "term": "大覺",
+      "explanation": "佛的圓滿覺悟。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0299",
+     "quote": "諸地攝者，頌上四淨及十一分能攝諸地。",
+     "supports": "圓測：圓測釋諸地攝"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0299",
+     "quote": "諸地想心者，頌釋十地名。想者，名也。",
+     "supports": "圓測：圓測釋想"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0299",
+     "quote": "諸地所對治者，頌二十二愚及十一麤重，十地之行所對治故。",
+     "supports": "圓測：圓測釋所對治"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0299",
+     "quote": "諸地殊勝者，頌上八種殊勝清淨。諸地殊勝生者，頌上菩薩勝生。諸地願者，頌上三願。諸地諸學者，頌上諸度種種諸門。",
+     "supports": "圓測：圓測釋殊勝生願諸學"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0299",
+     "quote": "上來正頌已訖，後有二句勸學大乘令取大覺，或可二句生起二頌。",
+     "supports": "圓測：圓測釋末二句"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0135",
+     "quote": "諸地攝，頌上四清淨及十分，以此二者能總攝諸地的。",
+     "supports": "演培：演培釋諸地攝"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0135",
+     "quote": "至長行中的隨眠等義，含攝在所對治裡，所以頌文就不重頌了。",
+     "supports": "演培：演培釋隨眠含攝"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0135",
+     "quote": "末後二句，是勸學佛者，依佛所說的大乘諸義，去實際的修學，以期完成佛果位上的大覺。",
+     "supports": "演培：演培釋末二句"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "首頌七目：諸地攝、想、所對治、殊勝、生、願、諸學，七項全列並各附釋",
+    "q3_attribution": "圓測引句回對 YC_j09_p0299「諸地攝者，頌上四淨及十一分能攝諸地。」；圓測引句回對 YC_j09_p0299「諸地想心者，頌釋十地名。想者，名也。」；圓測引句回對 YC_j09_p0299「諸地所對治者，頌二十二愚及十一麤重，十地之行所對治故。」；圓測引句回對 YC_j09_p0299「諸地殊勝者，頌上八種殊勝清淨。諸地殊勝生者，頌上菩薩勝生。諸地願者，頌上三願。諸地諸學者，頌上諸度種種諸門。」；圓測引句回對 YC_j09_p0299「上來正頌已訖，後有二句勸學大乘令取大覺，或可二句生起二頌。」；演培引句回對 YP_j08_p0135「諸地攝，頌上四清淨及十分，以此二者能總攝諸地的。」；演培引句回對 YP_j08_p0135「至長行中的隨眠等義，含攝在所對治裡，所以頌文就不重頌了。」；演培引句回對 YP_j08_p0135「末後二句，是勸學佛者，依佛所說的大乘諸義，去實際的修學，以期完成佛果位上的大覺。」。",
+    "q4_landing": "法義落在「是大乘，於此善修成大覺。」，未引入後文。",
+    "q5_terms": "專名清單：諸地攝→已釋；想→已釋；所對治→已釋；生→已釋；諸學→已釋；大覺→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0088_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "宣說諸法種種的自性，又說它們都是同一理趣，就是在下乘或上乘之中，因此我說乘沒有不同的體性。",
+    "colloquial_translation": "我講說一切法各式各樣的自性，又說它們都歸於同一個道理，不論在較淺的乘或較高的乘都是如此；所以我說各乘沒有本質上的差異。",
+    "dharma_analysis": "此頌重宣一乘密意：分說諸法種種自性，又說皆同一理趣。圓測解下指聲聞、上指如來乘，二者理趣同一，故佛不說有其異性，以真如相同故。演培以後二頌配長行的一乘意趣。「無異性」的根據在理趣同一，並非指聽法者的根機與階位沒有高下。",
+    "terms": [
+     {
+      "term": "下乘",
+      "explanation": "聲聞等乘。"
+     },
+     {
+      "term": "上乘",
+      "explanation": "大乘、如來乘。"
+     },
+     {
+      "term": "乘無異性",
+      "explanation": "各乘在理趣上沒有別異的體性。"
+     },
+     {
+      "term": "同一理趣",
+      "explanation": "歸趣於同一道理。"
+     },
+     {
+      "term": "真如",
+      "explanation": "諸法如實不變的真實性。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0301",
+     "quote": "釋曰：自下第二頌頌上一乘。",
+     "supports": "圓測：圓測科頌一乘"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0301",
+     "quote": "此頌佛告至乘差別，謂於下聲聞及上如來同一理趣，故我不說有其異性，真如同故。",
+     "supports": "圓測：圓測釋無異性"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0135",
+     "quote": "第二頌，是頌上一乘；第三頌，是頌於乘義上起執、起諍，如文可知。",
+     "supports": "演培：演培配後二頌"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「宣說諸法種種性」；2「復說皆同一理趣」；3「謂於下乘或上乘」；4「故我說乘無異性」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0301「釋曰：自下第二頌頌上一乘。」；圓測引句回對 YC_j09_p0301「此頌佛告至乘差別，謂於下聲聞及上如來同一理趣，故我不說有其異性，真如同故。」；演培引句回對 YP_j08_p0135「第二頌，是頌上一乘；第三頌，是頌於乘義上起執、起諍，如文可知。」。",
+    "q4_landing": "法義落在「或上乘，故我說乘無異性。」，未引入後文。",
+    "q5_terms": "專名清單：下乘→已釋；上乘→已釋；乘無異性→已釋；同一理趣→已釋；真如→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0088_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "按照言語對義理虛妄分別，有的增益，有的損減，認為這兩者彼此相違，愚癡的意念理解便造成乖違的爭論。」",
+    "colloquial_translation": "有些人照字面胡亂分別道理，不是添加本無的，就是否定本有的，還以為兩邊互相矛盾，糊塗的見解就這樣引出爭吵。」",
+    "dharma_analysis": "末頌點出乘義起諍的因由：依言取義而生妄分別，落入增益、損減兩端，又把兩端看成不可並立，於是以愚癡的意解互相乖諍。圓測指此以下至「此中密意」廣釋一乘之義，第四卷中已說，故不重出；演培亦謂此頌乘義上的起執起諍，其文易知。過失在解者的執取，不在教說本身。",
+    "terms": [
+     {
+      "term": "增益",
+      "explanation": "把本無的執為有。"
+     },
+     {
+      "term": "損減",
+      "explanation": "把本有的撥為無。"
+     },
+     {
+      "term": "乖諍",
+      "explanation": "因見解乖違而起爭論。"
+     },
+     {
+      "term": "意解",
+      "explanation": "意識上的理解推度。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0305",
+     "quote": "於諸已下乃至此中密意廣釋一乘，如前第四說中已說。",
+     "supports": "圓測：圓測指廣釋已說"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0135",
+     "quote": "第三頌，是頌於乘義上起執、起諍，如文可知。",
+     "supports": "演培：演培釋末頌"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「如言於義妄分別」；2「或有增益或損減」；3「謂此二種互相違」；4「愚癡意解成乖諍」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0305「於諸已下乃至此中密意廣釋一乘，如前第四說中已說。」；演培引句回對 YP_j08_p0135「第三頌，是頌於乘義上起執、起諍，如文可知。」。",
+    "q4_landing": "法義落在「相違，愚癡意解成乖諍。」」，未引入後文。",
+    "q5_terms": "專名清單：增益→已釋；損減→已釋；乖諍→已釋；意解→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0089_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "那時，觀自在菩薩大菩薩又向佛說道：「世尊啊！",
+    "colloquial_translation": "這時，觀自在菩薩摩訶薩再一次向佛請示：「世尊！",
+    "dharma_analysis": "偈頌既畢，觀自在菩薩重又啟白。圓測科判自此進入本品後一大段，體例仍是先問後答。經文此處具稱「菩薩摩訶薩」，摩訶薩即大士，表其發大心、荷大法；由這樣的上首代眾請問，收束一品。",
+    "terms": [
+     {
+      "term": "摩訶薩",
+      "explanation": "大有情、大士。"
+     },
+     {
+      "term": "世尊",
+      "explanation": "佛的尊號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0307",
+     "quote": "釋曰：自下大段第二依教奉持分，於中有二：先問、後答。",
+     "supports": "圓測：圓測科先問後答"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「爾時」；2「觀自在菩薩摩訶薩復白佛言」；3「世尊」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0307「釋曰：自下大段第二依教奉持分，於中有二：先問、後答。」。",
+    "q4_landing": "法義落在「摩訶薩復白佛言：「世尊！」，未引入後文。",
+    "q5_terms": "專名清單：摩訶薩→已釋；世尊→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0089_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yanpei_jieshenmi_yuti",
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "在這個解深密法門當中，這稱為什麼教法？",
+    "colloquial_translation": "在這部解深密的法門裡，剛才所講的這番教說叫什麼名字？",
+    "dharma_analysis": "菩薩聽聞所詮之義以後，再問能詮之教的名稱，使傳持有所依據。演培說菩薩雖已明瞭其中教義，但教名應當叫做什麼、如何奉持，尚未清楚，故特請示。圓測判此句所在為請問奉持之義。「解深密法門」是全經的總稱，所問則是本品教說的別名。",
+    "terms": [
+     {
+      "term": "解深密法門",
+      "explanation": "開解甚深隱密義理的法門。"
+     },
+     {
+      "term": "能詮之教",
+      "explanation": "用以表達義理的言教。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0137",
+     "quote": "佛給觀自在菩薩詳細的說明了諸地、諸愚、諸度、諸隨眠後，觀自在菩薩雖已明瞭其中所詮的教義，但能詮的教名應當叫做什麼，以及怎樣的去奉持這個教法，還不怎樣清楚，所以特又提出來請示佛陀。",
+     "supports": "演培：演培述請示緣由"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0307",
+     "quote": "此即請問奉持之義。",
+     "supports": "圓測：圓測科請問奉持"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「於是解深密法門中」；2「此名何教」。",
+    "q3_attribution": "演培引句回對 YP_j08_p0137「佛給觀自在菩薩詳細的說明了諸地、諸愚、諸度、諸隨眠後，觀自在菩薩雖已明瞭其中所詮的教義，但能詮的教名應當叫做什麼，以及怎樣的去奉持這個教法，還不怎樣清楚，所以特又提出來請示佛陀。」；圓測引句回對 YC_j09_p0307「此即請問奉持之義。」。",
+    "q4_landing": "法義落在「解深密法門中，此名何教？」，未引入後文。",
+    "q5_terms": "專名清單：解深密法門→已釋；能詮之教→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0089_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "我應當怎樣奉持呢？」",
+    "colloquial_translation": "我又該怎樣受持、遵行它呢？」",
+    "dharma_analysis": "由問名進而問持法：知道名目之外，還要知道如何領受保任。圓測科此段為請問奉持之義，演培亦說菩薩是為明瞭怎樣奉持這一教法而發問。所問落在實行，不止於聽聞理解。",
+    "terms": [
+     {
+      "term": "奉持",
+      "explanation": "恭敬受持、依教實行。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0307",
+     "quote": "此即請問奉持之義。",
+     "supports": "圓測：圓測科請問奉持"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0137",
+     "quote": "佛給觀自在菩薩詳細的說明了諸地、諸愚、諸度、諸隨眠後，觀自在菩薩雖已明瞭其中所詮的教義，但能詮的教名應當叫做什麼，以及怎樣的去奉持這個教法，還不怎樣清楚，所以特又提出來請示佛陀。",
+     "supports": "演培：演培述請示緣由"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「我當云何奉持」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0307「此即請問奉持之義。」；演培引句回對 YP_j08_p0137「佛給觀自在菩薩詳細的說明了諸地、諸愚、諸度、諸隨眠後，觀自在菩薩雖已明瞭其中所詮的教義，但能詮的教名應當叫做什麼，以及怎樣的去奉持這個教法，還不怎樣清楚，所以特又提出來請示佛陀。」。",
+    "q4_landing": "法義落在「我當云何奉持？」」，未引入後文。",
+    "q5_terms": "專名清單：奉持→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0090_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "佛告訴觀自在菩薩道：「善男子！",
+    "colloquial_translation": "佛回答觀自在菩薩說：「善男子啊！",
+    "dharma_analysis": "菩薩問畢教名與奉持，佛先以「善男子」相呼。圓測判此下為如來正答。這一稱呼承接全品最後一番問對，佛的開示至此已臨近收結。兩問合於一答。",
+    "terms": [
+     {
+      "term": "善男子",
+      "explanation": "佛對請法者的敬稱。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0309",
+     "quote": "釋曰：自下第二如來正答。",
+     "supports": "圓測：圓測科如來正答"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「佛告觀自在菩薩曰」；2「善男子」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0309「釋曰：自下第二如來正答。」。",
+    "q4_landing": "法義落在「觀自在菩薩曰：「善男子！」，未引入後文。",
+    "q5_terms": "專名清單：善男子→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0090_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "這稱為諸地波羅蜜多了義之教，對於這諸地波羅蜜多了義之教，你應當奉持！」",
+    "colloquial_translation": "這番教法叫做諸地波羅蜜多的了義教，這部究竟的教說，你要好好受持！」",
+    "dharma_analysis": "佛為本品教說立名：所說以十地與波羅蜜多為主體，稱「了義」者，表示義理究竟顯了，不必另作密意轉釋。一句之內兩舉教名，前者回答「此名何教」，後者接以「汝當奉持」，回應奉持之問。圓測判此為第一勸學奉持；演培說佛既告以教名，又告以奉持。",
+    "terms": [
+     {
+      "term": "諸地波羅蜜多",
+      "explanation": "菩薩十地所修的諸波羅蜜多。"
+     },
+     {
+      "term": "了義之教",
+      "explanation": "義理究竟顯了的教法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0309",
+     "quote": "此即第一勸學奉持。",
+     "supports": "圓測：圓測科勸學奉持"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0137",
+     "quote": "佛陀，一方面告訴他叫做什麼教名，一方面又告訴他如何奉持：由此可知佛陀的悲心是怎樣的了！",
+     "supports": "演培：演培述二告"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「此名諸地波羅蜜多了義之教」；2「於此諸地波羅蜜多了義之教」；3「汝當奉持」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0309「此即第一勸學奉持。」；演培引句回對 YP_j08_p0137「佛陀，一方面告訴他叫做什麼教名，一方面又告訴他如何奉持：由此可知佛陀的悲心是怎樣的了！」。",
+    "q4_landing": "法義落在「多了義之教，汝當奉持！」」，未引入後文。",
+    "q5_terms": "專名清單：諸地波羅蜜多→已釋；了義之教→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0091_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "宣說這諸地波羅蜜多了義教的時候，在大會當中有七萬五千位菩薩，都得到菩薩大乘光明三摩地。",
+    "colloquial_translation": "佛講這部諸地波羅蜜多了義教的時候，法會中有七萬五千位菩薩，都證得了菩薩的大乘光明禪定。",
+    "dharma_analysis": "末舉聞教勝益：會中七萬五千菩薩皆得大乘光明三摩地。圓測引成唯識論：此定能發照了大乘理教行果的智慧光明；又引梁攝論，依止此定得無分別智照真如，並能破一闡提的無明闇。演培釋「光明」舉三義：一謂此定修成，能開發照了大乘教理行果的智慧光明；二謂定中發無分別慧光照真如，與佛所證無別；三謂定中所發智光破除闡提眾生的無明黑暗。本品得益者只舉菩薩，演培以所說是菩薩事解之。",
+    "terms": [
+     {
+      "term": "七十五千",
+      "explanation": "七萬五千。"
+     },
+     {
+      "term": "大乘光明三摩地",
+      "explanation": "能發照了大乘理教行果智慧光明的禪定。"
+     },
+     {
+      "term": "三摩地",
+      "explanation": "等持、定。"
+     },
+     {
+      "term": "一闡提",
+      "explanation": "斷善根、不樂求解脫的眾生。"
+     },
+     {
+      "term": "真如",
+      "explanation": "諸法如實不變的真實性。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0311",
+     "quote": "大乘光明三摩地者，如成唯識第九卷云：大乘光明定者，謂此能發照了大乘理教行果智光明故。",
+     "supports": "圓測：圓測引成唯識"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0311",
+     "quote": "依止此定，得無分別智照真如，乃佛不異，故名光明。",
+     "supports": "圓測：圓測引梁攝論照真如"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0311",
+     "quote": "又此定能破一闡提無明闇，是闇對治，故名光明。",
+     "supports": "圓測：圓測引梁攝論破闇"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0139",
+     "quote": "在深密法會中，聽佛說了地波羅密多了義教以後，當下得到法益的，有七萬五千菩薩。",
+     "supports": "演培：演培述得益人數"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0139",
+     "quote": "三摩地，是所修的定，這定修成功了，能夠開發照了大乘教理行果的智慧光明；所以名為大乘光明三摩地。",
+     "supports": "演培：演培第一義"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0139",
+     "quote": "或說從此定中發出無分別慧光，照了真如之理，與佛所證的沒有一點差別，所以名為大乘光明三摩地。",
+     "supports": "演培：演培第二義"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0139",
+     "quote": "或也可說從此定中發出智慧之光，破除闡提眾生的無明黑暗，使之也能循著佛法的中道行，向最高的佛果邁進，所以名為大乘光明三摩地。",
+     "supports": "演培：演培第三義"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0139",
+     "quote": "前幾品的說到聞法得益，都有聲聞眾，本品沒有，這是什麼道理呢？因本品是說的菩薩事啊！",
+     "supports": "演培：演培解唯舉菩薩"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「說此諸地波羅蜜多了義教時」；2「於大會中有七十五千菩薩」；3「皆得菩薩大乘光明三摩地」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0311「大乘光明三摩地者，如成唯識第九卷云：大乘光明定者，謂此能發照了大乘理教行果智光明故。」；圓測引句回對 YC_j09_p0311「依止此定，得無分別智照真如，乃佛不異，故名光明。」；圓測引句回對 YC_j09_p0311「又此定能破一闡提無明闇，是闇對治，故名光明。」；演培引句回對 YP_j08_p0139「在深密法會中，聽佛說了地波羅密多了義教以後，當下得到法益的，有七萬五千菩薩。」；演培引句回對 YP_j08_p0139「三摩地，是所修的定，這定修成功了，能夠開發照了大乘教理行果的智慧光明；所以名為大乘光明三摩地。」；演培引句回對 YP_j08_p0139「或說從此定中發出無分別慧光，照了真如之理，與佛所證的沒有一點差別，所以名為大乘光明三摩地。」；演培引句回對 YP_j08_p0139「或也可說從此定中發出智慧之光，破除闡提眾生的無明黑暗，使之也能循著佛法的中道行，向最高的佛果邁進，所以名為大乘光明三摩地。」；演培引句回對 YP_j08_p0139「前幾品的說到聞法得益，都有聲聞眾，本品沒有，這是什麼道理呢？因本品是說的菩薩事啊！」。",
+    "q4_landing": "法義落在「皆得菩薩大乘光明三摩地。」，未引入後文。",
+    "q5_terms": "專名清單：七十五千→已釋；大乘光明三摩地→已釋；三摩地→已釋；一闡提→已釋；真如→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0092_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "《解深密經》第四卷到此。",
+    "colloquial_translation": "以上是《解深密經》的第四卷。",
+    "dharma_analysis": "此為卷四的尾題，標明本卷到此終了。它不是佛所說法的內容，沒有法義陳述；作用在分卷記次，使讀誦受持者知道章段的起訖。經名「解深密」意謂解釋甚深密意。",
+    "terms": [
+     {
+      "term": "解深密經",
+      "explanation": "解釋甚深密意之經。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「解深密經卷第四」。",
+    "q3_attribution": "本句所附註疏段落（BUP07_p0709、SJD_j78_p0044、SJD_j78_p0045、SJD_j78_p0046、SJD_j78_p0047、SJD_j78_p0048、SJD_j78_p0049、SJD_j78_p0050、SJD_j78_p0051、YP_j09_p0006、YP_j09_p0007、YP_j09_p0008）未見直接判釋此句者，不掛任何歸屬。",
+    "q4_landing": "法義落在「解深密經卷第四」，未引入後文。",
+    "q5_terms": "專名清單：解深密經→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0676_005_p0001_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "《解深密經》第五卷。",
+    "colloquial_translation": "這裡開始是《解深密經》的第五卷。",
+    "dharma_analysis": "此為卷五的首題，標明下文屬第五卷。它不是佛所說法的內容，沒有法義陳述；作用在分卷記次，使讀誦受持者知道新卷從此開始。經名與前卷相同，卷次遞進。",
+    "terms": [
+     {
+      "term": "解深密經",
+      "explanation": "解釋甚深密意之經。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「解深密經卷第五」。",
+    "q3_attribution": "本句所附註疏段落（BUP07_p0709、SJD_j78_p0044、SJD_j78_p0045、SJD_j78_p0046、SJD_j78_p0047、SJD_j78_p0048、SJD_j78_p0049、SJD_j78_p0050、SJD_j78_p0051、YP_j09_p0006、YP_j09_p0007、YP_j09_p0008）未見直接判釋此句者，不掛任何歸屬。",
+    "q4_landing": "法義落在「解深密經卷第五」，未引入後文。",
+    "q5_terms": "專名清單：解深密經→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0676_005_p0002_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "大唐三藏法師玄奘遵奉皇帝詔命翻譯。",
+    "colloquial_translation": "本卷由唐朝的三藏法師玄奘，奉朝廷詔令譯成漢文。",
+    "dharma_analysis": "此為卷首的譯者題署，記朝代、譯師身分與奉詔翻譯的緣由，不屬經文所詮的法義。三藏指經、律、論三類聖典，法師通曉三藏故有此稱。題署使讀者知道譯本的出處與傳承。本卷譯文由此而起。",
+    "terms": [
+     {
+      "term": "三藏法師",
+      "explanation": "通曉經律論三藏的法師。"
+     },
+     {
+      "term": "奉詔譯",
+      "explanation": "受皇帝詔命翻譯。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「大唐三藏法師玄奘奉詔譯」。",
+    "q3_attribution": "本句所附註疏段落（BUP08_p0022、BUP08_p0023、SJD_j78_p0044、SJD_j78_p0045、SJD_j78_p0046、SJD_j78_p0047、SJD_j78_p0048、SJD_j78_p0049、SJD_j78_p0050、SJD_j78_p0051、YP_j09_p0006、YP_j09_p0007、YP_j09_p0008）未見直接判釋此句者，不掛任何歸屬。",
+    "q4_landing": "法義落在「大唐三藏法師玄奘奉詔譯」，未引入後文。",
+    "q5_terms": "專名清單：三藏法師→已釋；奉詔譯→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   },
+   "insufficient_excerpt": true
+  }
+ ]
+}

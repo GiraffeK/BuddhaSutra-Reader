@@ -1,0 +1,1524 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0676",
+ "batch_no": 56,
+ "prompt_version": "v4.1",
+ "model": "Sonnet 5.6",
+ "effort": "High",
+ "entries": [
+  {
+   "sentence_id": "T16n0676_004_p0070_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "觀自在菩薩又向佛稟白說：「世尊！",
+    "colloquial_translation": "觀世音菩薩再向佛陀提出問題：「敬愛的世尊啊！",
+    "dharma_analysis": "轉問取法無性。圓測判此下第十七般若取法無性門，內有問、答、難、通、結五節。此句僅是敘述與呼告，沒有法義陳述；所問在下句。",
+    "terms": [
+     {
+      "term": "觀自在菩薩",
+      "explanation": "本品請法的大菩薩，又稱觀世音。"
+     },
+     {
+      "term": "世尊",
+      "explanation": "對佛的尊稱。"
+     },
+     {
+      "term": "般若",
+      "explanation": "照見諸法真實的智慧。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0215",
+     "quote": "釋曰：自下第十七般若取法無性門，於中有五：一問、二答、三難、四通、五結。",
+     "supports": "圓測：支持第十七般若取法無性門分五節"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「觀自在菩薩復白佛言」；2「世尊」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0215「釋曰：自下第十七般若取法無性門，於中有五：一問、二答、三難、四通、五結。」。",
+    "q4_landing": "法義落在「在菩薩復白佛言：「世尊！」，未引入後文。",
+    "q5_terms": "專名清單：觀自在菩薩→已釋；世尊→已釋；般若→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0070_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "菩薩是用哪一種到彼岸法門，來把握一切法沒有自性的性質呢？」",
+    "colloquial_translation": "在六度當中，菩薩靠哪一項來體認一切事物沒有固定本性呢？」",
+    "dharma_analysis": "問能取無性之度。圓測云此即第一菩薩請問六度中何度能取諸法無性。演培云所問無自性性，即〈無自性相品〉所說的相、生、勝義三無自性性，或即指真如無自性性。「取」在此謂把握、證知。",
+    "terms": [
+     {
+      "term": "取",
+      "explanation": "此指把握證知。"
+     },
+     {
+      "term": "無自性性",
+      "explanation": "沒有所執自性的性質。"
+     },
+     {
+      "term": "勝義",
+      "explanation": "聖智所證的最殊勝真實。"
+     },
+     {
+      "term": "真如",
+      "explanation": "諸法如實不變的真實性。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0215",
+     "quote": "此即第一菩薩請問於六度中何度能取諸法無性。",
+     "supports": "圓測：支持請問六度中何度能取諸法無性"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0109",
+     "quote": "諸法的無自性性，就是〈無自性相品〉中所說的相、生、勝義的三無自性性；或即指真如無自性性。",
+     "supports": "演培：支持無自性性指三無性或真如無自性"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「菩薩以何等波羅蜜多」；2「取一切法無自性性」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0215「此即第一菩薩請問於六度中何度能取諸法無性。」；演培引句回對 YP_j08_p0109「諸法的無自性性，就是〈無自性相品〉中所說的相、生、勝義的三無自性性；或即指真如無自性性。」。",
+    "q4_landing": "法義落在「多，取一切法無自性性？」」，未引入後文。",
+    "q5_terms": "專名清單：取→已釋；無自性性→已釋；勝義→已釋；真如→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0071_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "佛陀告訴觀自在菩薩說：「修善的男子啊！",
+    "colloquial_translation": "佛陀回答觀世音菩薩道：「善良的人啊！",
+    "dharma_analysis": "佛起而作答。圓測判此下第二如來正答。此句僅是敘述與稱呼，沒有法義陳述；答辭在下句。稱呼之後即入正答。答辭的內容自下一句起。",
+    "terms": [
+     {
+      "term": "善男子",
+      "explanation": "對修善男子的稱呼。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0217",
+     "quote": "釋曰：第二如來正答。",
+     "supports": "圓測：支持第二如來正答"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「佛告觀自在菩薩曰」；2「善男子」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0217「釋曰：第二如來正答。」。",
+    "q4_landing": "法義落在「觀自在菩薩曰：「善男子！」，未引入後文。",
+    "q5_terms": "專名清單：善男子→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0071_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "是用般若到彼岸法門能夠把握諸法沒有自性的性質。」",
+    "colloquial_translation": "能讓人體認一切事物沒有固定本性的，是般若這一度。」",
+    "dharma_analysis": "答能取者唯般若。圓測謂般若是慧性故能取諸法無性，所說無性即真如無自性性或三種無自性性。演培云六度雖多，唯以慧為性的般若能取諸法無自性性：唯般若無分別智能洞達空理，餘度隨般若方名波羅蜜多，若無般若不成其度。",
+    "terms": [
+     {
+      "term": "般若波羅蜜多",
+      "explanation": "以智慧到彼岸。"
+     },
+     {
+      "term": "無分別智",
+      "explanation": "不起分別的根本智。"
+     },
+     {
+      "term": "無自性",
+      "explanation": "沒有所執的自性。"
+     },
+     {
+      "term": "真如",
+      "explanation": "諸法如實不變的真實性。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0217",
+     "quote": "然此所說無自性性，即是真如無自性性，或是三種無自性性。",
+     "supports": "圓測：支持無自性性即真如或三種無自性性"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0109",
+     "quote": "佛解答說：波羅密多雖然有六，但唯有以慧為性的般若波羅密多，能取諸法的無自性性。",
+     "supports": "演培：支持唯般若能取諸法無自性性"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0109",
+     "quote": "般若是智慧，約契會無自性空說，唯有般若無分別智才能洞達，離了般若，是無法契會無自性空的真理的。其餘的波羅密多，是隨般若名為波羅密多的，若無般若，根本不成其為波羅密多，怎麼還能取一切法無自性性呢？",
+     "supports": "演培：支持無分別智方能洞達而餘度隨般若得名"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0217",
+     "quote": "六十般若是慧性故，能取諸法無自性性。",
+     "supports": "圓測：圓測述般若慧性"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「以般若波羅蜜多能取諸法無自性性」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0217「然此所說無自性性，即是真如無自性性，或是三種無自性性。」；演培引句回對 YP_j08_p0109「佛解答說：波羅密多雖然有六，但唯有以慧為性的般若波羅密多，能取諸法的無自性性。」；演培引句回對 YP_j08_p0109「般若是智慧，約契會無自性空說，唯有般若無分別智才能洞達，離了般若，是無法契會無自性空的真理的。其餘的波羅密多，是隨般若名為波羅密多的，若無般若，根本不成其為波羅密多，怎麼還能取一切法無自性性呢？」；圓測引句回對 YC_j09_p0217「六十般若是慧性故，能取諸法無自性性。」。",
+    "q4_landing": "法義落在「蜜多能取諸法無自性性。」」，未引入後文。",
+    "q5_terms": "專名清單：般若波羅蜜多→已釋；無分別智→已釋；無自性→已釋；真如→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0072_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "「世尊啊！",
+    "colloquial_translation": "「敬愛的世尊啊！",
+    "dharma_analysis": "菩薩設難之前先呼佛。圓測判此第三菩薩設難。此句僅是呼告，沒有法義陳述；難辭在下句，稱呼之後方及所疑。先呼佛名，次陳所疑。",
+    "terms": [
+     {
+      "term": "世尊",
+      "explanation": "對佛的尊稱。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0219",
+     "quote": "釋曰：第三、菩薩設難。",
+     "supports": "圓測：支持第三菩薩設難"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「世尊」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0219「釋曰：第三、菩薩設難。」。",
+    "q4_landing": "法義落在「「世尊！」，未引入後文。",
+    "q5_terms": "專名清單：世尊→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0072_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "如果般若到彼岸法門能夠把握諸法沒有自性的性質，為什麼不把握有自性的性質呢？」",
+    "colloquial_translation": "既然般若能體認「沒有固定本性」這一面，為什麼不連「有本性」那一面也一起把握呢？」",
+    "dharma_analysis": "設難。圓測列三解：若取無性即是執著，應取所執，何不取有自性性；或謂一真如具有性無性二義，亦應能取有性；或謂三種無性亦有二義。演培亦謂三無性非全無自性，依他起、圓成實非無其自性，又真如具有性無性二義，故生此難。",
+    "terms": [
+     {
+      "term": "有自性性",
+      "explanation": "有自性的一面。"
+     },
+     {
+      "term": "設難",
+      "explanation": "提出反問以求釋疑。"
+     },
+     {
+      "term": "依他起",
+      "explanation": "依因緣而生起的諸法。"
+     },
+     {
+      "term": "圓成實",
+      "explanation": "遠離遍計所執後所顯的圓滿真實性。"
+     },
+     {
+      "term": "無自性",
+      "explanation": "沒有所執的自性。"
+     },
+     {
+      "term": "真如",
+      "explanation": "諸法如實不變的真實性。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0219",
+     "quote": "此難意云：若取無性，即是執著，應取所執，如何不取有自性性？",
+     "supports": "圓測：支持取無性即執著何不取有性之難"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0219",
+     "quote": "又解：謂若般若能取諸法無自性性，亦應能取有自性性，於一真如具有性、無性義故。或可云：三種無自性性，亦有無性、有性二義，如何不取有性義耶？",
+     "supports": "圓測：支持真如具二義及三種無性亦有二義之解"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0109",
+     "quote": "如果般若波羅密多能取諸法的無自性性，為什麼不能取諸法的有自性性呢？這問的意思是：三種無自性性，不是真的全無自性，依〈無自性相品〉說：徧計執為相無自性性，是澈底沒有的，依他起為生無自性性，圓成實為勝義無自性性，這二者不是沒有他的自性，不過約某一意義說為無性而已。",
+     "supports": "演培：支持三無性非全無自性故生此難"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「若般若波羅蜜多能取諸法無自性性」；2「何故不取有自性性」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0219「此難意云：若取無性，即是執著，應取所執，如何不取有自性性？」；圓測引句回對 YC_j09_p0219「又解：謂若般若能取諸法無自性性，亦應能取有自性性，於一真如具有性、無性義故。或可云：三種無自性性，亦有無性、有性二義，如何不取有性義耶？」；演培引句回對 YP_j08_p0109「如果般若波羅密多能取諸法的無自性性，為什麼不能取諸法的有自性性呢？這問的意思是：三種無自性性，不是真的全無自性，依〈無自性相品〉說：徧計執為相無自性性，是澈底沒有的，依他起為生無自性性，圓成實為勝義無自性性，這二者不是沒有他的自性，不過約某一意義說為無性而已。」。",
+    "q4_landing": "法義落在「性，何故不取有自性性？」」，未引入後文。",
+    "q5_terms": "專名清單：有自性性→已釋；設難→已釋；依他起→已釋；圓成實→已釋；無自性→已釋；真如→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0073_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "「修善的男子啊！",
+    "colloquial_translation": "「善良的人啊！",
+    "dharma_analysis": "佛起而解難。圓測判此下第四如來釋通，內有反解、順釋、通外伏難三節。此句僅是呼告，沒有法義陳述；解難之辭在下句。解難之語由此發端。",
+    "terms": [
+     {
+      "term": "善男子",
+      "explanation": "對修善男子的稱呼。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0221",
+     "quote": "釋曰：自下第四如來釋通，於中有三：反解、順釋、通外、伏難。",
+     "supports": "圓測：支持第四如來釋通分三節"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「善男子」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0221「釋曰：自下第四如來釋通，於中有三：反解、順釋、通外、伏難。」。",
+    "q4_landing": "法義落在「「善男子！」，未引入後文。",
+    "q5_terms": "專名清單：善男子→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0073_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "我終究不說是用沒有自性的性質去把握那沒有自性的性質。",
+    "colloquial_translation": "我從來沒有主張過：拿「無自性」這個東西去抓取「無自性」。",
+    "dharma_analysis": "反解其難。圓測出兩釋：一云終不說以有執著的無自性性取無自性性故說取有性；一云終不說以無自性性取無性性，以無性離名言故，亦不得言取有性。演培亦兼此二義：無性離言，有何可取；無性尚不取，豈可說取有性。",
+    "terms": [
+     {
+      "term": "以無自性性取無自性性",
+      "explanation": "以所謂無性為能取去取無性。"
+     },
+     {
+      "term": "執著",
+      "explanation": "執取為實。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0221",
+     "quote": "此即反解通外難，自有兩釋：一云、我終不說以有執著無自性性取無自性性故，我說取有自性性。",
+     "supports": "圓測：支持不以有執著無自性性取之一釋"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0221",
+     "quote": "一云、我終不說以無自性性取無性性，以無自性性離名言故，是故亦不得言取有自性性。",
+     "supports": "圓測：支持以無性離名言故亦不得言取有性"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0109",
+     "quote": "同時，我始終也不會說以無自性性而取無自性性，因為無自性性是離名字語言的，有何可取？無自性性尚且不取，那裏還可說取有自性性呢？",
+     "supports": "演培：支持無性離名言有何可取"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「我終不說以無自性性取無自性性」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0221「此即反解通外難，自有兩釋：一云、我終不說以有執著無自性性取無自性性故，我說取有自性性。」；圓測引句回對 YC_j09_p0221「一云、我終不說以無自性性取無性性，以無自性性離名言故，是故亦不得言取有自性性。」；演培引句回對 YP_j08_p0109「同時，我始終也不會說以無自性性而取無自性性，因為無自性性是離名字語言的，有何可取？無自性性尚且不取，那裏還可說取有自性性呢？」。",
+    "q4_landing": "法義落在「說以無自性性取無自性性。」，未引入後文。",
+    "q5_terms": "專名清單：以無自性性取無自性性→已釋；執著→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0073_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "然而沒有自性的性質，離開各種文字，是由自己內心親證的；",
+    "colloquial_translation": "不過，這個「無自性」超越一切文字言語，只能靠自己親身體證；",
+    "dharma_analysis": "順釋無性的性質。圓測云此第二順釋，無自性性是內所證，引勝義諦相品勝義諦離諸名言尋思，尋思但行名言境界；又引瑜伽菩薩地謂菩薩深入法無我智，於離言自性唯取其事唯取真如。演培亦引同品文，並謂所說是約勝義無自性性說。",
+    "terms": [
+     {
+      "term": "自內所證",
+      "explanation": "由聖者自心親證而非由他傳得。"
+     },
+     {
+      "term": "離諸文字",
+      "explanation": "超越名言文句。"
+     },
+     {
+      "term": "勝義",
+      "explanation": "聖智所證的最殊勝真實。"
+     },
+     {
+      "term": "無自性",
+      "explanation": "沒有所執的自性。"
+     },
+     {
+      "term": "真如",
+      "explanation": "諸法如實不變的真實性。"
+     },
+     {
+      "term": "尋思",
+      "explanation": "意識的推求思量。"
+     },
+     {
+      "term": "瑜伽",
+      "explanation": "相應的修行，也指瑜伽行派的教法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0223",
+     "quote": "釋曰：第二順釋，無自性性是內所證。",
+     "supports": "圓測：支持第二順釋無性是內所證"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0223",
+     "quote": "又瑜伽論三十六云：又諸菩薩由能深入法無我智，於一切法離言自性如實知已，達無少法及少品類可起分別，唯取其事，唯取真如。",
+     "supports": "圓測：支持引瑜伽論深入法無我智"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0223",
+     "quote": "又勝義諦是諸聖者自內所證，尋思所行是諸異生展轉所證。",
+     "supports": "圓測：支持勝義是諸聖者自內所證而尋思展轉所證"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0109",
+     "quote": "所謂無自性性離諸文字是內所證，是約勝義無自性性說的。",
+     "supports": "演培：支持就勝義無自性性而說"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0223",
+     "quote": "故初卷云：勝義諦謂離諸名言尋思，但行名言境界。",
+     "supports": "圓測：圓測引勝義諦相品"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「然無自性性」；2「離諸文字自內所證」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0223「釋曰：第二順釋，無自性性是內所證。」；圓測引句回對 YC_j09_p0223「又瑜伽論三十六云：又諸菩薩由能深入法無我智，於一切法離言自性如實知已，達無少法及少品類可起分別，唯取其事，唯取真如。」；圓測引句回對 YC_j09_p0223「又勝義諦是諸聖者自內所證，尋思所行是諸異生展轉所證。」；演培引句回對 YP_j08_p0109「所謂無自性性離諸文字是內所證，是約勝義無自性性說的。」；圓測引句回對 YC_j09_p0223「故初卷云：勝義諦謂離諸名言尋思，但行名言境界。」。",
+    "q4_landing": "法義落在「性性，離諸文字自內所證；」，未引入後文。",
+    "q5_terms": "專名清單：自內所證→已釋；離諸文字→已釋；勝義→已釋；無自性→已釋；真如→已釋；尋思→已釋；瑜伽→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0073_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "卻又不能捨棄言說文字而把它宣說出來。",
+    "colloquial_translation": "可是要把它講給別人聽，又不能不借助語言文字。",
+    "dharma_analysis": "釋外伏難：若離言說，何以前說般若能取。圓測云為通此難故說不可捨言而能宣說，引瑜伽謂不起言說則他不能聞，不聞則不知離言自性。演培云為使眾生明白證得，不得不於無言說中假起言說。無性離言，傳示仍借言。",
+    "terms": [
+     {
+      "term": "言說文字",
+      "explanation": "名言與文句。"
+     },
+     {
+      "term": "假起言說",
+      "explanation": "為利他而暫借名言。"
+     },
+     {
+      "term": "瑜伽",
+      "explanation": "相應的修行，也指瑜伽行派的教法。"
+     },
+     {
+      "term": "般若",
+      "explanation": "照見諸法真實的智慧。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0225",
+     "quote": "謂外伏難若離言說，何故前說般若能取？無自性性故作此通，不可捨言而能宣說。",
+     "supports": "圓測：支持外伏難與不可捨言而宣說之通釋"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0225",
+     "quote": "如是問答，亦如瑜伽論三十六說：問：若離言者，何因緣故於一切法離言自性而起言說？",
+     "supports": "圓測：支持引瑜伽論同樣問答"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0225",
+     "quote": "答：若不起言說，則不能為他說一切法離言自性，他亦不能聞如是義。若無有聞，則不能知此一切法離言自性，是故於此離言自性而起言說。",
+     "supports": "圓測：支持不起言說他不能聞故於離言起言說"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0109",
+     "quote": "現為使諸眾生也能明白以及證得這一真理，不得不於無言說中假起言說，所以說不可捨於言說文字而能宣說。",
+     "supports": "演培：支持為使眾生明白而於無言中假起言說"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「不可捨於言說文字而能宣說」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0225「謂外伏難若離言說，何故前說般若能取？無自性性故作此通，不可捨言而能宣說。」；圓測引句回對 YC_j09_p0225「如是問答，亦如瑜伽論三十六說：問：若離言者，何因緣故於一切法離言自性而起言說？」；圓測引句回對 YC_j09_p0225「答：若不起言說，則不能為他說一切法離言自性，他亦不能聞如是義。若無有聞，則不能知此一切法離言自性，是故於此離言自性而起言說。」；演培引句回對 YP_j08_p0109「現為使諸眾生也能明白以及證得這一真理，不得不於無言說中假起言說，所以說不可捨於言說文字而能宣說。」。",
+    "q4_landing": "法義落在「可捨於言說文字而能宣說。」，未引入後文。",
+    "q5_terms": "專名清單：言說文字→已釋；假起言說→已釋；瑜伽→已釋；般若→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0073_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "因為這樣，我才說般若到彼岸法門能夠把握諸法沒有自性的性質。」",
+    "colloquial_translation": "正是基於這個道理，我說般若能體認一切事物沒有固定本性。」",
+    "dharma_analysis": "結答。圓測判此第五結文，義可知。演培引勝義諦相品「彼諸聖者以聖智聖見離名言故現正等覺」等語，謂佛說般若能取無性，不說能取有性。「故」字承離言而假言之理：說「取」是方便言詮，非另有一物可執。",
+    "terms": [
+     {
+      "term": "是故",
+      "explanation": "承上文理由所作結語。"
+     },
+     {
+      "term": "方便言詮",
+      "explanation": "為化導而設的言說。"
+     },
+     {
+      "term": "勝義",
+      "explanation": "聖智所證的最殊勝真實。"
+     },
+     {
+      "term": "般若",
+      "explanation": "照見諸法真實的智慧。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0227",
+     "quote": "釋曰：第五結文可知。",
+     "supports": "圓測：支持第五結文可知"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0109",
+     "quote": "〈勝義諦相品〉中說：『彼諸聖者，以聖智聖見離名言故，現正等覺；即於如是離言法性，為欲令他現等覺故，假立名想，或謂有為，或謂無為』，所以佛說般若波羅密多能取諸法無自性性，不說般若能取諸法有自性性。",
+     "supports": "演培：支持引聖智離名言之文而謂佛說般若取無性不說取有性"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「是故我說般若波羅蜜多能取諸法無自性性」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0227「釋曰：第五結文可知。」；演培引句回對 YP_j08_p0109「〈勝義諦相品〉中說：『彼諸聖者，以聖智聖見離名言故，現正等覺；即於如是離言法性，為欲令他現等覺故，假立名想，或謂有為，或謂無為』，所以佛說般若波羅密多能取諸法無自性性，不說般若能取諸法有自性性。」。",
+    "q4_landing": "法義落在「蜜多能取諸法無自性性。」」，未引入後文。",
+    "q5_terms": "專名清單：是故→已釋；方便言詮→已釋；勝義→已釋；般若→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0074_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "觀自在菩薩又向佛稟白說：「世尊！",
+    "colloquial_translation": "觀世音菩薩再次請問佛陀：「敬愛的世尊啊！",
+    "dharma_analysis": "更起一問。圓測判此下第十八三種波羅蜜多門，先問後答。此句僅是敘述與呼告，沒有法義陳述；所問三種之名見於下文。問端在三名之分。",
+    "terms": [
+     {
+      "term": "觀自在菩薩",
+      "explanation": "本品請法的大菩薩，又稱觀世音。"
+     },
+     {
+      "term": "世尊",
+      "explanation": "對佛的尊稱。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0229",
+     "quote": "釋曰：自下第十八三種波羅蜜多門，於中有二：先問、後答。此即問也。",
+     "supports": "圓測：支持第十八三種波羅蜜多門先問後答"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「觀自在菩薩復白佛言」；2「世尊」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0229「釋曰：自下第十八三種波羅蜜多門，於中有二：先問、後答。此即問也。」。",
+    "q4_landing": "法義落在「在菩薩復白佛言：「世尊！」，未引入後文。",
+    "q5_terms": "專名清單：觀自在菩薩→已釋；世尊→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0074_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "像佛所說的到彼岸法門、接近到彼岸的法門、廣大的到彼岸法門。",
+    "colloquial_translation": "您曾講過「到彼岸」、「接近到彼岸」和「大到彼岸」這三個層次。",
+    "dharma_analysis": "先牒舊說。圓測云問中先牒後問；有本牒中有三、問中但二而脫初問，依瑜伽、相續、深密皆有三問故知其脫。演培謂當機者問意如文可知。三名層層相進：同為到彼岸而淺深有別。",
+    "terms": [
+     {
+      "term": "近波羅蜜多",
+      "explanation": "漸次接近究竟的度行。"
+     },
+     {
+      "term": "大波羅蜜多",
+      "explanation": "廣大圓勝的度行。"
+     },
+     {
+      "term": "瑜伽",
+      "explanation": "相應的修行，也指瑜伽行派的教法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0229",
+     "quote": "問中有二：先牒、後問。",
+     "supports": "圓測：支持問中先牒後問"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0229",
+     "quote": "若依瑜伽相續深密，皆有三問，故知脫也。",
+     "supports": "圓測：支持依瑜伽等皆有三問故知有脫"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0111",
+     "quote": "當機者的問意，如文可知。",
+     "supports": "演培：支持當機者問意如文可知"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「如佛所說波羅蜜多」；2「近波羅蜜多」；3「大波羅蜜多」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0229「問中有二：先牒、後問。」；圓測引句回對 YC_j09_p0229「若依瑜伽相續深密，皆有三問，故知脫也。」；演培引句回對 YP_j08_p0111「當機者的問意，如文可知。」。",
+    "q4_landing": "法義落在「近波羅蜜多，大波羅蜜多。」，未引入後文。",
+    "q5_terms": "專名清單：近波羅蜜多→已釋；大波羅蜜多→已釋；瑜伽→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0074_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "什麼叫作「到彼岸」呢？",
+    "colloquial_translation": "哪一種程度算是「到彼岸」？",
+    "dharma_analysis": "三問之首。圓測云依瑜伽、相續、深密皆有三問，此其第一，有本脫之。演培謂問意如文可知。所問在三名之中最初一層的界定，待佛分說。",
+    "terms": [
+     {
+      "term": "波羅蜜多",
+      "explanation": "到彼岸的勝行。"
+     },
+     {
+      "term": "瑜伽",
+      "explanation": "相應的修行，也指瑜伽行派的教法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0229",
+     "quote": "有一本經，牒中有三，問中但二，脫初一問。",
+     "supports": "圓測：支持有本脫初一問"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0229",
+     "quote": "若依瑜伽相續深密，皆有三問，故知脫也。",
+     "supports": "圓測：支持依他本皆有三問"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0111",
+     "quote": "當機者的問意，如文可知。",
+     "supports": "演培：支持問意如文可知"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「云何波羅蜜多」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0229「有一本經，牒中有三，問中但二，脫初一問。」；圓測引句回對 YC_j09_p0229「若依瑜伽相續深密，皆有三問，故知脫也。」；演培引句回對 YP_j08_p0111「當機者的問意，如文可知。」。",
+    "q4_landing": "法義落在「云何波羅蜜多？」，未引入後文。",
+    "q5_terms": "專名清單：波羅蜜多→已釋；瑜伽→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0074_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "什麼叫作「接近到彼岸」呢？",
+    "colloquial_translation": "什麼程度又叫作「接近到彼岸」？",
+    "dharma_analysis": "三問之次。「近」表其已趨近而未臻。圓測謂先牒後問，牒中有三而問當相應有三。演培云問意如文可知。此句僅是發問，位次界限由下文分判。",
+    "terms": [
+     {
+      "term": "近波羅蜜多",
+      "explanation": "漸次接近究竟的度行。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0229",
+     "quote": "問中有二：先問、後答。此即問也。問中有二：先牒、後問。",
+     "supports": "圓測：支持問中先問後答先牒後問"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0111",
+     "quote": "當機者的問意，如文可知。",
+     "supports": "演培：支持問意如文可知"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「云何近波羅蜜多」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0229「問中有二：先問、後答。此即問也。問中有二：先牒、後問。」；演培引句回對 YP_j08_p0111「當機者的問意，如文可知。」。",
+    "q4_landing": "法義落在「云何近波羅蜜多？」，未引入後文。",
+    "q5_terms": "專名清單：近波羅蜜多→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0074_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "什麼叫作「廣大的到彼岸」呢？」",
+    "colloquial_translation": "什麼程度才稱得上「大到彼岸」？」",
+    "dharma_analysis": "三問之末。圓測判此下第十八門問答中所問至此俱出。演培亦謂問意如文可知。「大」表其勢力轉勝，名義與界限仍待佛說。三問一併而出。",
+    "terms": [
+     {
+      "term": "大波羅蜜多",
+      "explanation": "勢力廣大圓勝的度行。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0229",
+     "quote": "釋曰：自下第十八三種波羅蜜多門，於中有二：先問、後答。",
+     "supports": "圓測：支持第十八三種波羅蜜多門"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0111",
+     "quote": "當機者的問意，如文可知。",
+     "supports": "演培：支持問意如文可知"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「云何大波羅蜜多」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0229「釋曰：自下第十八三種波羅蜜多門，於中有二：先問、後答。」；演培引句回對 YP_j08_p0111「當機者的問意，如文可知。」。",
+    "q4_landing": "法義落在「云何大波羅蜜多？」」，未引入後文。",
+    "q5_terms": "專名清單：大波羅蜜多→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0075_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "佛陀告訴觀自在菩薩說：「修善的男子啊！",
+    "colloquial_translation": "佛陀回答觀世音菩薩道：「善良的人啊！",
+    "dharma_analysis": "佛起而分判三名。圓測判此下第二如來正答，分為三段。此句僅是敘述與稱呼，沒有法義陳述；三段內容自下句起依次開示。此處僅作開端。",
+    "terms": [
+     {
+      "term": "善男子",
+      "explanation": "對修善男子的稱呼。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0231",
+     "quote": "釋曰：自下第二如來正答中有三，即為三段，此即第一釋初也。",
+     "supports": "圓測：支持第二如來正答分三段"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「佛告觀自在菩薩曰」；2「善男子」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0231「釋曰：自下第二如來正答中有三，即為三段，此即第一釋初也。」。",
+    "q4_landing": "法義落在「觀自在菩薩曰：「善男子！」，未引入後文。",
+    "q5_terms": "專名清單：善男子→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0075_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "倘若各位菩薩經過無量的時間修行布施等法門、成就善法，但各種煩惱依舊現起活動，沒有能力制伏它們，反而被它們所制伏，就是說在勝解行地中軟中品勝解轉起之時，這叫作到彼岸法門。",
+    "colloquial_translation": "菩薩雖經過極長的時間修布施等行、累積善法，可是煩惱照樣冒出來，不但壓不住，還常被煩惱牽著走；這是在尚未登地的階段、信解力初步成長的時期，稱為「到彼岸」。",
+    "dharma_analysis": "三名之首。圓測云初僧祇中成就施等而六蔽增故，未能伏彼而為所制；勝解行地出其位，軟中勝解出修行時，地前所修未成上品。演培指此在加行位的煖位中品，中三十心及四加行皆屬勝解行地，修施等至此名為波羅蜜多。此階段煩惱尚強而道力尚弱。",
+    "terms": [
+     {
+      "term": "勝解行地",
+      "explanation": "初地以前依勝解而修行的階段。"
+     },
+     {
+      "term": "軟中勝解",
+      "explanation": "軟品中的中等勝解。"
+     },
+     {
+      "term": "煩惱現行",
+      "explanation": "煩惱正在活動。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0231",
+     "quote": "三僧祇中所修施等三名差別，謂初僧祇成就施等六弊等增，故現行未能伏彼，然為六弊之制伏。言謂於勝解行地者，出其位地。",
+     "supports": "圓測：支持初僧祇未能伏彼反為所伏及勝解行地出位"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0231",
+     "quote": "言耎中勝解轉時者，出修行時。地前所修未成，上品是耎品，中品勝解轉勝。",
+     "supports": "圓測：支持軟中勝解出修行時而上品未成"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0111",
+     "quote": "這個時期，約菩薩的位次說，是在勝解行地的階段上。勝解行地，含有十住、十行、十迴向的三十心，及煖、頂、忍、世第一的四加行。",
+     "supports": "演培：支持勝解行地含三十心及四加行"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0111",
+     "quote": "所謂勝解行地輭中勝解轉時，是指四加行中的輭位說的。輭有上、中、下的三品，地前所修未成上品，所以說輭位中品勝解轉時。",
+     "supports": "演培：支持輭中指煖位中品"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「若諸菩薩經無量時修行施等成就善法」；2「而諸煩惱猶故現行」；3「未能制伏然為彼伏」；4「謂於勝解行地軟中勝解轉時」；5「是名波羅蜜多」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0231「三僧祇中所修施等三名差別，謂初僧祇成就施等六弊等增，故現行未能伏彼，然為六弊之制伏。言謂於勝解行地者，出其位地。」；圓測引句回對 YC_j09_p0231「言耎中勝解轉時者，出修行時。地前所修未成，上品是耎品，中品勝解轉勝。」；演培引句回對 YP_j08_p0111「這個時期，約菩薩的位次說，是在勝解行地的階段上。勝解行地，含有十住、十行、十迴向的三十心，及煖、頂、忍、世第一的四加行。」；演培引句回對 YP_j08_p0111「所謂勝解行地輭中勝解轉時，是指四加行中的輭位說的。輭有上、中、下的三品，地前所修未成上品，所以說輭位中品勝解轉時。」。",
+    "q4_landing": "法義落在「勝解轉時，是名波羅蜜多。」，未引入後文。",
+    "q5_terms": "專名清單：勝解行地→已釋；軟中勝解→已釋；煩惱現行→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0075_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "又經過無量的時間修行布施等法門，逐漸更加增上，成就善法，但各種煩惱依舊現起活動，然而能夠制伏它們、不被它們制伏，就是說從初地以上，這叫作接近到彼岸法門。",
+    "colloquial_translation": "再經過極漫長的修行，布施等功行一天天增強、善法越積越厚，煩惱雖然仍會冒出，卻已能壓得住它而不再受它擺布；這是登上第一地之後的情形，稱為「接近到彼岸」。",
+    "dharma_analysis": "三名之次。圓測云第二僧祇所修施等漸增上故，貪等煩惱設現行然能伏彼非彼所伏，漸近菩提故名近。演培云此約初地至七地，施等漸增，煩惱雖現行而不起擾亂，且能以所修制伏之。分界在能伏與否：前者被伏，此能伏彼。此階段道力已勝而惑未盡滅。",
+    "terms": [
+     {
+      "term": "近波羅蜜多",
+      "explanation": "漸次接近菩提的度行。"
+     },
+     {
+      "term": "初地已上",
+      "explanation": "自初地起的登地位次。"
+     },
+     {
+      "term": "菩提",
+      "explanation": "佛的覺悟。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0233",
+     "quote": "謂從初地已上第二僧祇，所修施等漸增上故。貪等煩惱雖設現行，然能伏彼非彼所伏，漸近菩提為近也。",
+     "supports": "圓測：支持第二僧祇能伏煩惱而漸近菩提故名近"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0111",
+     "quote": "二、行菩薩道的菩薩，從勝解行地，進入初地以及七地，復經過第二阿僧祇劫的長時間，修行施等的六波羅密多，使所修的施等漸復增上，而又成就無量的善法。這時煩惱雖仍經常的不斷的現行，但已不起擾亂作用，不特如此，且可運用所修的施等，制伏煩惱的活動，而不為煩惱所制伏了。由此前進，漸漸的接近大菩提果，所以名為近波密羅多。",
+     "supports": "演培：支持初地至七地制伏煩惱漸近大菩提果"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「復於無量時修行施等」；2「漸復增上」；3「成就善法」；4「而諸煩惱猶故現行」；5「然能制伏非彼所伏」；6「謂從初地已上」；7「是名近波羅蜜多」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0233「謂從初地已上第二僧祇，所修施等漸增上故。貪等煩惱雖設現行，然能伏彼非彼所伏，漸近菩提為近也。」；演培引句回對 YP_j08_p0111「二、行菩薩道的菩薩，從勝解行地，進入初地以及七地，復經過第二阿僧祇劫的長時間，修行施等的六波羅密多，使所修的施等漸復增上，而又成就無量的善法。這時煩惱雖仍經常的不斷的現行，但已不起擾亂作用，不特如此，且可運用所修的施等，制伏煩惱的活動，而不為煩惱所制伏了。由此前進，漸漸的接近大菩提果，所以名為近波密羅多。」。",
+    "q4_landing": "法義落在「地已上，是名近波羅蜜多。」，未引入後文。",
+    "q5_terms": "專名清單：近波羅蜜多→已釋；初地已上→已釋；菩提→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0075_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "又經過無量的時間修行布施等法門，更進一步增上，成就善法，一切煩惱全都不再現起活動，就是說從八地以上，這叫作廣大的到彼岸法門。」",
+    "colloquial_translation": "再經過漫長的修行，功行更加深厚，一切煩惱都不再冒出來了；這是進入第八地以後的境地，稱為「大到彼岸」。」",
+    "dharma_analysis": "三名之末。圓測云第三僧祇施等轉增，常入觀故一切煩惱皆不現行，八地已上無功用修，一行中起無量行故得大名；引成唯識、瑜伽下中上之說，並辨深密以波羅蜜、近波羅蜜配地前為異。演培亦謂任運無功用行，一行中起無量行，故名大。",
+    "terms": [
+     {
+      "term": "大波羅蜜多",
+      "explanation": "一行中起無量行的度行。"
+     },
+     {
+      "term": "無功用",
+      "explanation": "不假加行而任運。"
+     },
+     {
+      "term": "瑜伽",
+      "explanation": "相應的修行，也指瑜伽行派的教法。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0235",
+     "quote": "於中三節准前應知，謂八地已上第三僧祇所修施等轉增，故當入觀，故一切煩惱皆不現行。",
+     "supports": "圓測：支持第三僧祇八地已上煩惱皆不現行"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0235",
+     "quote": "八地已上無功用修，一一行中起無量行，故得大名。",
+     "supports": "圓測：支持一一行中起無量行故得大名"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0235",
+     "quote": "依瑜伽論第四十五，名下、中、上，故彼論云：福德、智慧二種莊嚴，菩薩於初無數大劫所修習者，應知名下；",
+     "supports": "圓測：支持引瑜伽論名下中上"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0235",
+     "quote": "波羅蜜、近波羅蜜配入地前，大波羅蜜配入初地已上望第十地。",
+     "supports": "圓測：支持深密以前二名配地前之異"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0111",
+     "quote": "三、行菩薩道的菩薩，從有功用行的七地進入無功用行的八地以上，復經過第三阿僧祇劫的長時間，修行施等的六波羅密多，使所修的施等更加增上，而又成就無量的善法。菩薩到這地步，由於任運無功用行的修一切波羅密多，所以一切煩惱皆不能現行活動，由煩惱的不現行活動，所以能在一行中起無量行，由一行中能起無量行的因緣，所以名為大波羅密多。",
+     "supports": "演培：支持任運無功用行故名大波羅蜜多"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「復於無量時修行布施等」；2「轉復增上」；3「成就善法」；4「一切煩惱皆不現行」；5「謂從八地已上」；6「是名大波羅蜜多」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0235「於中三節准前應知，謂八地已上第三僧祇所修施等轉增，故當入觀，故一切煩惱皆不現行。」；圓測引句回對 YC_j09_p0235「八地已上無功用修，一一行中起無量行，故得大名。」；圓測引句回對 YC_j09_p0235「依瑜伽論第四十五，名下、中、上，故彼論云：福德、智慧二種莊嚴，菩薩於初無數大劫所修習者，應知名下；」；圓測引句回對 YC_j09_p0235「波羅蜜、近波羅蜜配入地前，大波羅蜜配入初地已上望第十地。」；演培引句回對 YP_j08_p0111「三、行菩薩道的菩薩，從有功用行的七地進入無功用行的八地以上，復經過第三阿僧祇劫的長時間，修行施等的六波羅密多，使所修的施等更加增上，而又成就無量的善法。菩薩到這地步，由於任運無功用行的修一切波羅密多，所以一切煩惱皆不能現行活動，由煩惱的不現行活動，所以能在一行中起無量行，由一行中能起無量行的因緣，所以名為大波羅密多。」。",
+    "q4_landing": "法義落在「已上，是名大波羅蜜多。」」，未引入後文。",
+    "q5_terms": "專名清單：大波羅蜜多→已釋；無功用→已釋；瑜伽→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0076_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "觀自在菩薩又向佛稟白說：「世尊！",
+    "colloquial_translation": "觀世音菩薩接著又問佛陀：「敬愛的世尊啊！",
+    "dharma_analysis": "轉問地中煩惱。圓測判此下第三分別地中隨眠等障，內分四事：隨眠種數、麤重斷所顯示、斷之時分、菩薩煩惱德失。此句僅是敘述與呼告，沒有法義陳述。",
+    "terms": [
+     {
+      "term": "觀自在菩薩",
+      "explanation": "本品請法的大菩薩，又稱觀世音。"
+     },
+     {
+      "term": "世尊",
+      "explanation": "對佛的尊稱。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0237",
+     "quote": "釋曰：自下第三分別地中隨眠等障，於中有四：一分別隨眠種數多少，二分別麤重斷所顯示，三分別麤重斷之時分，四分別菩薩煩惱德失。",
+     "supports": "圓測：支持第三分別地中隨眠等障分四事"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「觀自在菩薩復白佛言」；2「世尊」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0237「釋曰：自下第三分別地中隨眠等障，於中有四：一分別隨眠種數多少，二分別麤重斷所顯示，三分別麤重斷之時分，四分別菩薩煩惱德失。」。",
+    "q4_landing": "法義落在「在菩薩復白佛言：「世尊！」，未引入後文。",
+    "q5_terms": "專名清單：觀自在菩薩→已釋；世尊→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0076_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "在這些階位當中，煩惱的隨眠可以分成幾種呢？」",
+    "colloquial_translation": "這些修行階段裏，潛伏的煩惱根子大約有幾類？」",
+    "dharma_analysis": "問隨眠種數。圓測釋隨眠梵音阿奴耶，隨逐行者眠伏不起故名，並以經部及大乘即說種子名為隨眠。演培亦云隨者隨逐、眠者眠伏，依經部、唯識煩惱種子叫做隨眠。所問非現行，乃潛伏之種。",
+    "terms": [
+     {
+      "term": "隨眠",
+      "explanation": "隨逐行者潛伏不起的煩惱種子。"
+     },
+     {
+      "term": "種子",
+      "explanation": "識中能生起後果的功能。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0237",
+     "quote": "梵音阿奴耶，此云隨眠，謂隨逐眠，即伏眠。隨逐行者，眠伏不起，故名隨眠。",
+     "supports": "圓測：支持隨眠之名隨逐眠伏"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0237",
+     "quote": "是經部及大乘宗，即說種子名為隨眠。",
+     "supports": "圓測：支持經部及大乘說種子名為隨眠"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0113",
+     "quote": "根據小乘的經部、大乘的唯識說，煩惱的種子，叫做隨眠。",
+     "supports": "演培：支持煩惱種子叫做隨眠"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「此諸地中煩惱隨眠可有幾種」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0237「梵音阿奴耶，此云隨眠，謂隨逐眠，即伏眠。隨逐行者，眠伏不起，故名隨眠。」；圓測引句回對 YC_j09_p0237「是經部及大乘宗，即說種子名為隨眠。」；演培引句回對 YP_j08_p0113「根據小乘的經部、大乘的唯識說，煩惱的種子，叫做隨眠。」。",
+    "q4_landing": "法義落在「地中煩惱隨眠可有幾種？」」，未引入後文。",
+    "q5_terms": "專名清單：隨眠→已釋；種子→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0077_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "佛陀告訴觀自在菩薩說：「修善的男子啊！",
+    "colloquial_translation": "佛陀回答觀世音菩薩道：「善良的人啊！",
+    "dharma_analysis": "佛起而作答。圓測判此第二如來正答，先標數略答、後次第別釋。此句僅是敘述與稱呼，沒有法義陳述；隨眠之數在下句。下句方列其目。",
+    "terms": [
+     {
+      "term": "善男子",
+      "explanation": "對修善男子的稱呼。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0239",
+     "quote": "釋曰：自下第二如來正答。於中有二：初標數略答，後次第別釋。此即初也。",
+     "supports": "圓測：支持第二如來正答分標數與別釋"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「佛告觀自在菩薩曰」；2「善男子」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0239「釋曰：自下第二如來正答。於中有二：初標數略答，後次第別釋。此即初也。」。",
+    "q4_landing": "法義落在「觀自在菩薩曰：「善男子！」，未引入後文。",
+    "q5_terms": "專名清單：善男子→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0077_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "大略地有三種：第一種，是受到損害的伴侶的隨眠，就是指在前五地中的那一類。",
+    "colloquial_translation": "大致可分三類：第一類叫「失去同伴的潛伏煩惱」，屬於前面五個地位的情形。",
+    "dharma_analysis": "三隨眠之首。三者為害伴、羸劣、微細。圓測云此釋第一害伴隨眠，文有標名、配位、徵詰、正釋、結名五節；依大乘宗煩惱有俱生與分別二類，分別者見所斷、俱生者修所斷。演培亦舉俱生、分別二類為釋害伴之本。三者依位次由淺入深而分。此類為見道所斷的分別煩惱既除之後所立之名。",
+    "terms": [
+     {
+      "term": "三種隨眠",
+      "explanation": "害伴隨眠、羸劣隨眠、微細隨眠。"
+     },
+     {
+      "term": "害伴",
+      "explanation": "俱生煩惱的助伴已被斷除。"
+     },
+     {
+      "term": "前五地",
+      "explanation": "初地至第五地。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0241",
+     "quote": "此釋第一害伴隨眠，文有五節：一標名，二配位，三徵詰，四正釋，五結名。言害伴者，標名也。",
+     "supports": "圓測：支持第一害伴隨眠五節"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0241",
+     "quote": "依大乘宗，一切煩惱略有二種：一者俱生，二分別起。分別即是見所斷惑。言俱生者，修所斷惑。",
+     "supports": "圓測：支持俱生與分別二類及見修所斷之分"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0115",
+     "quote": "佛解答說，諸地的煩惱隨眠，概略的分別約有三種：一、害伴隨眠，這在前五地中澈底解決！",
+     "supports": "演培：支持前五地中澈底解決"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0115",
+     "quote": "依通常的說，一切煩惱約有兩種，就是俱生的與分別的。分別煩惱，是由現在的外緣力所生的，不是與生以俱來的，如聽了不正的邪教，或妄自分別以後所起的；俱生煩惱，是由無始時來虛妄熏習的內在的因緣力所生而與生以俱來，不是假藉什麼邪教、邪分別的外緣力所起的。",
+     "supports": "演培：演培辨俱生分別"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "三隨眠：害伴（前五地）、羸劣（六七地）、微細（八地已上）；本句舉第一",
+    "q3_attribution": "圓測引句回對 YC_j09_p0241「此釋第一害伴隨眠，文有五節：一標名，二配位，三徵詰，四正釋，五結名。言害伴者，標名也。」；圓測引句回對 YC_j09_p0241「依大乘宗，一切煩惱略有二種：一者俱生，二分別起。分別即是見所斷惑。言俱生者，修所斷惑。」；演培引句回對 YP_j08_p0115「佛解答說，諸地的煩惱隨眠，概略的分別約有三種：一、害伴隨眠，這在前五地中澈底解決！」；演培引句回對 YP_j08_p0115「依通常的說，一切煩惱約有兩種，就是俱生的與分別的。分別煩惱，是由現在的外緣力所生的，不是與生以俱來的，如聽了不正的邪教，或妄自分別以後所起的；俱生煩惱，是由無始時來虛妄熏習的內在的因緣力所生而與生以俱來，不是假藉什麼邪教、邪分別的外緣力所起的。」。",
+    "q4_landing": "法義落在「、害伴隨眠，謂於前五地。」，未引入後文。",
+    "q5_terms": "專名清單：三種隨眠→已釋；害伴→已釋；前五地→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0077_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "是什麼緣故呢？",
+    "colloquial_translation": "為什麼叫這個名稱呢？",
+    "dharma_analysis": "設問徵起名義。圓測云經文五節中此為徵詰。演培亦於此先問怎樣呢，以引出解釋。此句僅是發問，沒有法義陳述。下文即就此而釋。下句為所答。",
+    "terms": [
+     {
+      "term": "何以故",
+      "explanation": "什麼緣故。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0241",
+     "quote": "何以故者，徵詰。",
+     "supports": "圓測：支持何以故者徵詰"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0115",
+     "quote": "怎樣呢？",
+     "supports": "演培：支持設問以引出解釋"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「何以故」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0241「何以故者，徵詰。」；演培引句回對 YP_j08_p0115「怎樣呢？」。",
+    "q4_landing": "法義落在「何以故？」，未引入後文。",
+    "q5_terms": "專名清單：何以故→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0077_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "修善的男子啊！",
+    "colloquial_translation": "善良的人啊！",
+    "dharma_analysis": "佛自徵之後呼聽者。圓測云言善男子等正釋名義。此句僅是呼告，沒有法義陳述；名義的解釋在下句。呼聲之後接解名義。名義解說在後。",
+    "terms": [
+     {
+      "term": "善男子",
+      "explanation": "對修善男子的稱呼。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0241",
+     "quote": "言善男子等，正釋名義。",
+     "supports": "圓測：支持言善男子等正釋名義"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「善男子」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0241「言善男子等，正釋名義。」。",
+    "q4_landing": "法義落在「善男子！」，未引入後文。",
+    "q5_terms": "專名清單：善男子→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0077_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "各種不是與生俱來而現起的煩惱，是與生俱來的煩惱現起時的輔助伴侶，它們在那時永遠不再有了，因此叫作受到損害的伴侶的隨眠；",
+    "colloquial_translation": "那些後天引發的煩惱，原本是與生俱來的煩惱發作時的幫手，到這個階段已經永遠清除了，所以稱為「幫手已被除掉的潛伏煩惱」。",
+    "dharma_analysis": "正釋害伴。圓測云不俱生現行煩惱即見道所斷分別煩惱，俱生者為六識相應修所斷惑，見道前展轉相伴，今已害見惑不俱生伴故名害伴；又謂據實害伴是現行惑，而隨眠名害伴者是害伴之隨眠，依主釋。演培亦引此說，並謂分別惑已被見道無漏智所害。",
+    "terms": [
+     {
+      "term": "不俱生現行煩惱",
+      "explanation": "由外緣後天生起的分別煩惱。"
+     },
+     {
+      "term": "俱生煩惱",
+      "explanation": "無始以來與生俱有的煩惱。"
+     },
+     {
+      "term": "依主釋",
+      "explanation": "依所屬主體解釋複合詞。"
+     },
+     {
+      "term": "無漏",
+      "explanation": "不帶煩惱雜染。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0241",
+     "quote": "今言諸不俱生現行煩惱者，見道所斷分別煩惱。言俱生者，六識相應修所斷惑，見道位前展轉相伴而得現行，今見道後已害見惑不俱生伴，故名害伴。",
+     "supports": "圓測：支持分別煩惱見道所斷而俱生者失其伴"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0241",
+     "quote": "據實害伴是現行惑，而說隨眠名害伴者，是害伴之隨眠，故名害伴。即六釋中依主釋也。",
+     "supports": "圓測：支持害伴之隨眠名害伴依主釋"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0115",
+     "quote": "一旦見道以後，那為俱生煩惱做助伴的分別煩惱，已被見道的無漏聖智所害，所以名為害伴。",
+     "supports": "演培：支持助伴分別煩惱為見道無漏智所害"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「諸不俱生現行煩惱」；2「是俱生煩惱現行助伴」；3「彼於爾時永無復有」；4「是故說名害伴隨眠」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0241「今言諸不俱生現行煩惱者，見道所斷分別煩惱。言俱生者，六識相應修所斷惑，見道位前展轉相伴而得現行，今見道後已害見惑不俱生伴，故名害伴。」；圓測引句回對 YC_j09_p0241「據實害伴是現行惑，而說隨眠名害伴者，是害伴之隨眠，故名害伴。即六釋中依主釋也。」；演培引句回對 YP_j08_p0115「一旦見道以後，那為俱生煩惱做助伴的分別煩惱，已被見道的無漏聖智所害，所以名為害伴。」。",
+    "q4_landing": "法義落在「復有，是故說名害伴隨眠；」，未引入後文。",
+    "q5_terms": "專名清單：不俱生現行煩惱→已釋；俱生煩惱→已釋；依主釋→已釋；無漏→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0077_s006",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第二種，是衰弱無力的隨眠，就是指在第六、第七地中細微地現起活動，但若被修道所制伏就不再現行；",
+    "colloquial_translation": "第二類是「衰弱的潛伏煩惱」，出現在第六、第七地，活動已經很微弱，只要用修行加以壓服就不再發作；",
+    "dharma_analysis": "三隨眠之二。圓測云六七地中微細現行者配位對前麤故名細，「若修所伏不現行故」釋羸劣義，「若」字不定：有七地以來不伏而令現行者，有伏令不起者；縱令現行亦名羸劣。演培謂其羸弱無力，一修觀行即可伏令不現。此類仍可現行，唯力量已弱。名為羸劣，取其力弱易伏。",
+    "terms": [
+     {
+      "term": "羸劣隨眠",
+      "explanation": "力量衰弱的潛伏煩惱。"
+     },
+     {
+      "term": "修所伏",
+      "explanation": "由修道觀行所制伏。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0243",
+     "quote": "言六七地中微細現行者，配位對前麤故名為微細。言若修所伏不現行故者，釋羸劣義。",
+     "supports": "圓測：支持配位對前麤名微細及釋羸劣"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0243",
+     "quote": "若者不定之聲，謂有菩薩七地已來不伏煩惱故令現行，自有菩薩伏令不起，有此不定故說若言。",
+     "supports": "圓測：支持若者不定之聲"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0115",
+     "quote": "謂在第六、第七地中所微細現行的煩惱，是羸弱而無力的，沒有強有力的反動性能，只要菩薩行者一修觀行，就可伏彼煩惱令不現行了，所以名為羸劣隨眠。",
+     "supports": "演培：支持六七地煩惱羸弱修觀即伏"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "三隨眠第二：羸劣隨眠（第六、第七地）",
+    "q3_attribution": "圓測引句回對 YC_j09_p0243「言六七地中微細現行者，配位對前麤故名為微細。言若修所伏不現行故者，釋羸劣義。」；圓測引句回對 YC_j09_p0243「若者不定之聲，謂有菩薩七地已來不伏煩惱故令現行，自有菩薩伏令不起，有此不定故說若言。」；演培引句回對 YP_j08_p0115「謂在第六、第七地中所微細現行的煩惱，是羸弱而無力的，沒有強有力的反動性能，只要菩薩行者一修觀行，就可伏彼煩惱令不現行了，所以名為羸劣隨眠。」。",
+    "q4_landing": "法義落在「現行，若修所伏不現行故；」，未引入後文。",
+    "q5_terms": "專名清單：羸劣隨眠→已釋；修所伏→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0077_s007",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu",
+    "yanpei_jieshenmi_yuti"
+   ],
+   "content": {
+    "literal_translation": "第三種，是極其微細的隨眠，就是指在第八地以上，從這裏開始，一切煩惱不再現起活動，只有所知方面的障礙作為依止的緣故。」",
+    "colloquial_translation": "第三類是「極細微的潛伏煩惱」，屬於第八地以上；到了這裏煩惱完全不再發作，只剩下認知上的障蔽還作為它寄存的所依。」",
+    "dharma_analysis": "三隨眠之末。圓測云八地以上一切煩惱皆不現行，又唯有末那識俱所知障與有漏法為所依止，有種子而其相難知故言微細。演培亦舉二因：任運入觀故煩惱不再現起，唯所知障為有漏法所依。圓測另就此三隨眠何障所攝出三釋：一云唯所知障，一云前二屬煩惱、第三唯所知障，一云唯煩惱障，而以後說為正。至此隨眠之相最為難知。故名微細。",
+    "terms": [
+     {
+      "term": "微細隨眠",
+      "explanation": "相難知的潛伏煩惱。"
+     },
+     {
+      "term": "所知障",
+      "explanation": "覆蔽所知境的障。"
+     },
+     {
+      "term": "末那",
+      "explanation": "恆常執我的第七識。"
+     },
+     {
+      "term": "種子",
+      "explanation": "識中能生起後果的功能。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0245",
+     "quote": "有其二因：一者八地已上一切煩惱皆不現行，於一切時常入觀故。",
+     "supports": "圓測：支持八地已上煩惱皆不現行"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0245",
+     "quote": "二者唯有所知障為依止故，謂以八地已上無煩惱故，唯有末那、識俱所知障與有漏法為所依止。",
+     "supports": "圓測：支持唯末那識俱所知障為所依"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0245",
+     "quote": "一云：此三唯所知障。",
+     "supports": "圓測：支持一云此三唯所知障"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0245",
+     "quote": "一云：初二煩惱、第三隨眠唯所知障。",
+     "supports": "圓測：支持一云初二煩惱第三唯所知障"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0245",
+     "quote": "一云：此三唯煩惱障。",
+     "supports": "圓測：支持一云此三唯煩惱障"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0245",
+     "quote": "雖有三釋，後說為正，順文相故。",
+     "supports": "圓測：支持三釋中後說為正"
+    },
+    {
+     "master_id": "yanpei_jieshenmi_yuti",
+     "paragraph_ref": "YP_j08_p0115",
+     "quote": "㈡、八地以上的菩薩，既再沒有煩惱現行，可知就唯有與末那識相俱的所知障為有漏法之所依止，所以說唯有所知障為依止故。",
+     "supports": "演培：支持唯所知障為有漏法所依止"
+    },
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0245",
+     "quote": "由此二因，雖有種子，其相難知，故言微細。",
+     "supports": "圓測：圓測釋微細"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "三隨眠第三：微細隨眠（第八地已上），兩因：煩惱不現行、唯所知障為依止",
+    "q3_attribution": "圓測引句回對 YC_j09_p0245「有其二因：一者八地已上一切煩惱皆不現行，於一切時常入觀故。」；圓測引句回對 YC_j09_p0245「二者唯有所知障為依止故，謂以八地已上無煩惱故，唯有末那、識俱所知障與有漏法為所依止。」；圓測引句回對 YC_j09_p0245「一云：此三唯所知障。」；圓測引句回對 YC_j09_p0245「一云：初二煩惱、第三隨眠唯所知障。」；圓測引句回對 YC_j09_p0245「一云：此三唯煩惱障。」；圓測引句回對 YC_j09_p0245「雖有三釋，後說為正，順文相故。」；演培引句回對 YP_j08_p0115「㈡、八地以上的菩薩，既再沒有煩惱現行，可知就唯有與末那識相俱的所知障為有漏法之所依止，所以說唯有所知障為依止故。」；圓測引句回對 YC_j09_p0245「由此二因，雖有種子，其相難知，故言微細。」。",
+    "q4_landing": "法義落在「，唯有所知障為依止故。」」，未引入後文。",
+    "q5_terms": "專名清單：微細隨眠→已釋；所知障→已釋；末那→已釋；種子→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T16n0676_004_p0078_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "yuance_jieshenmi_shu"
+   ],
+   "content": {
+    "literal_translation": "觀自在菩薩又向佛稟白說：「世尊！",
+    "colloquial_translation": "觀世音菩薩再向佛陀請問：「敬愛的世尊啊！",
+    "dharma_analysis": "續起麤重之問。圓測判此下第二分別麤重斷所顯示，先問後答，並謂此段意趣難解，故先辨隨眠麤重差別之相。此句僅是敘述與呼告，沒有法義陳述。",
+    "terms": [
+     {
+      "term": "觀自在菩薩",
+      "explanation": "本品請法的大菩薩，又稱觀世音。"
+     },
+     {
+      "term": "世尊",
+      "explanation": "對佛的尊稱。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "yuance_jieshenmi_shu",
+     "paragraph_ref": "YC_j09_p0247",
+     "quote": "釋曰：自下第二分別麤重斷所顯示，於中有二：先問後答。然此一段意趣難解，故先分別隨眠麤重差別之相，後方釋文。",
+     "supports": "圓測：支持第二分別麤重斷所顯示先辨隨眠麤重差別"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「觀自在菩薩復白佛言」；2「世尊」。",
+    "q3_attribution": "圓測引句回對 YC_j09_p0247「釋曰：自下第二分別麤重斷所顯示，於中有二：先問後答。然此一段意趣難解，故先分別隨眠麤重差別之相，後方釋文。」。",
+    "q4_landing": "法義落在「在菩薩復白佛言：「世尊！」，未引入後文。",
+    "q5_terms": "專名清單：觀自在菩薩→已釋；世尊→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  }
+ ]
+}
