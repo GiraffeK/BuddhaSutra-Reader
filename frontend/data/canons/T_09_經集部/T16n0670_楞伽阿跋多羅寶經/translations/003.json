@@ -51481,7 +51481,7 @@
       "sentence_id": "T16n0670_003_p0095_s002",
       "source_text": "汝乃能為未來眾生，思惟諮問如是句義。",
       "source_hash": "sha256:a7fbda33da4d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -51521,6 +51521,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhixu_lengqie_yishu",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "你於是能為未來的眾生，思惟請問像這樣的句義。",
+            "colloquial_translation": "你能夠替將來的眾生著想，思量之後提出這樣的文句義理來問。",
+            "dharma_analysis": "佛嘉許大慧之問有利將來。智旭引經云汝乃能為未來眾生思惟諮問如是句義。宗泐謂大慧因復問貪欲及法之義。所嘉在於問者的用心：所問雖出當下，受益者兼及後世學人。句義指前面所問的貪欲與法。",
+            "terms": [
+              {
+                "term": "諮問",
+                "explanation": "請教詢問。"
+              },
+              {
+                "term": "句義",
+                "explanation": "文句所含的義理。"
+              },
+              {
+                "term": "嘉許",
+                "explanation": "稱讚認可。"
+              },
+              {
+                "term": "學人",
+                "explanation": "修學佛法的人。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -51528,7 +51562,7 @@
       "sentence_id": "T16n0670_003_p0095_s003",
       "source_text": "諦聽，諦聽！",
       "source_hash": "sha256:7872ec706c96",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -51564,6 +51598,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "仔細聽，仔細聽！",
+            "colloquial_translation": "用心聽，用心聽！",
+            "dharma_analysis": "讚許大慧之問以後，佛重言誡聽。兩聲相疊，語氣鄭重，令當機者收起散心、專意受法。重言的作用在攝聽，本句不立別的義理，叮嚀之切可見所問關乎要害。",
+            "terms": [
+              {
+                "term": "諦聽",
+                "explanation": "仔細地聽。"
+              },
+              {
+                "term": "誡聽",
+                "explanation": "告誡弟子專心聽。"
+              },
+              {
+                "term": "重言",
+                "explanation": "同一語連說兩次。"
+              },
+              {
+                "term": "當機者",
+                "explanation": "接受教法的對象。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -51571,7 +51636,7 @@
       "sentence_id": "T16n0670_003_p0095_s004",
       "source_text": "善思念之，當為汝說。」",
       "source_hash": "sha256:e4b412ea36a3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -51607,6 +51672,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "好好思量記取，我將為你解說。」",
+            "colloquial_translation": "要仔細思考、記在心裡，我就要為你講解。」",
+            "dharma_analysis": "佛許為解說。德清謂此世尊趣舉大慧請詞以結答問意。宗泐謂貪欲及法之義正由大慧復問而起。許說所應的，正是大慧所問貪欲與法兩端；本句只記誡聽之後的許說，不陳答義。先誡其諦聽善思，再許為說，聽者心念既收，答義方有所入。",
+            "terms": [
+              {
+                "term": "許說",
+                "explanation": "答應宣說。"
+              },
+              {
+                "term": "趣舉",
+                "explanation": "擇要舉出。"
+              },
+              {
+                "term": "兩端",
+                "explanation": "指貪欲與法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -51614,7 +51709,7 @@
       "sentence_id": "T16n0670_003_p0096_s001",
       "source_text": "大慧白佛言：「唯然受教。」",
       "source_hash": "sha256:146b8dd3e532",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -51650,6 +51745,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "大慧向佛稟告說：「是的，領受教導。」",
+            "colloquial_translation": "大慧恭敬回答：「是，願聽您的教誨。」",
+            "dharma_analysis": "經家記大慧的應答。佛既誡聽許說，大慧以「唯然受教」四字回應，恭順領命。這一句交代問答往返的禮節，沒有立法義主張。答語簡短而鄭重，弟子求法的誠敬由此可見。師資相得，於此一答可以想見。",
+            "terms": [
+              {
+                "term": "唯然",
+                "explanation": "恭敬應諾之詞。"
+              },
+              {
+                "term": "受教",
+                "explanation": "大慧聽聞佛陀開示後領納於心，作為斷疑修行的入手處，而非僅記文字。"
+              },
+              {
+                "term": "經家",
+                "explanation": "結集經文者。"
+              },
+              {
+                "term": "誠敬",
+                "explanation": "請法者以至誠恭敬之心承接教誡，使聞思不被我慢障蔽而能入理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -51657,7 +51783,7 @@
       "sentence_id": "T16n0670_003_p0097_s001",
       "source_text": "佛告大慧：「所謂貪者，若取、若捨、若觸、若味，繫著外塵，墮二邊見。",
       "source_hash": "sha256:2deceee22528",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -51704,6 +51830,41 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "佛告訴大慧：「所說的貪，是指或取或捨、或觸或味，繫縛執著外在塵境，墮入兩邊的見解。",
+            "colloquial_translation": "佛告訴大慧：「我講的貪，就是對外境或抓取、或丟棄、或接觸、或品嘗，黏在上面不放，落到兩邊偏見裡。",
+            "dharma_analysis": "佛先釋貪，四事為取、捨、觸、味。函是謂貪欲之法唯取捨二心，括盡身覺境界；或現在法相、或意法虛緣，悉名塵境，循塵境而取捨，悉墮有無相見。德清謂苟少有可觸受、可取味者，即為邪命，觸、味亦在著塵之列。宗泐謂此是結指所問所答，答中舉取捨以明貪，貪即煩惱，以貪故繫著外塵即結業。二邊之見由此而墮。",
+            "terms": [
+              {
+                "term": "取捨",
+                "explanation": "抓取與丟棄。"
+              },
+              {
+                "term": "外塵",
+                "explanation": "外在境界。"
+              },
+              {
+                "term": "結業",
+                "explanation": "造作牽纏的業。"
+              },
+              {
+                "term": "二邊",
+                "explanation": "有無、斷常等兩端偏見。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -51711,7 +51872,7 @@
       "sentence_id": "T16n0670_003_p0097_s002",
       "source_text": "復生苦陰，生老病死憂悲苦惱。",
       "source_hash": "sha256:fe8e5b20b3a4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -51754,6 +51915,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "又生起苦蘊，生老病死憂愁悲傷苦惱。",
+            "colloquial_translation": "接著又生出一堆苦果：出生、衰老、生病、死亡，以及憂愁、悲傷、苦惱。",
+            "dharma_analysis": "由貪而招苦果，苦相為生、老、病、死、憂、悲、苦、惱。宗泐謂復生苦陰即苦道，然皆以愛為本。函是謂一切苦聚成於貪愛，愛有為因、生死為果。此句承上句墮二邊而說其報：由取捨之心起，苦聚相續而生。",
+            "terms": [
+              {
+                "term": "苦陰",
+                "explanation": "由五蘊聚成的苦身。"
+              },
+              {
+                "term": "苦道",
+                "explanation": "招感生死苦果的一途。"
+              },
+              {
+                "term": "苦聚",
+                "explanation": "五陰和合所成之身心，苦受層層累積，唯心妄執使之不得解脫。"
+              },
+              {
+                "term": "愛",
+                "explanation": "貪著之心。"
+              },
+              {
+                "term": "二邊",
+                "explanation": "有無、斷常等兩端偏見。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -51761,7 +51960,7 @@
       "sentence_id": "T16n0670_003_p0097_s003",
       "source_text": "如是諸患，皆從愛起，斯由習近世論，及世論者，我及諸佛說名為貪。",
       "source_hash": "sha256:3a4e064dc898",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -51808,6 +52007,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zongle_ruqi_lengqie_zhujie",
+            "zhixu_lengqie_yishu"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "像這些種種禍患，都是從愛生起，這是由於親近修習世間論以及世間論師，我和諸佛把它稱為貪。",
+            "colloquial_translation": "這些禍害全是從貪愛長出來的，起因就在親近、學習世俗理論和那些講世俗理論的人；我和各位佛都管這叫做貪。",
+            "dharma_analysis": "佛示諸患之本與所由。宗泐謂愛復由習近世論，及世論者即人也，皆能攝令生貪。智旭謂習近世論及世論者唯與愛見相應、心外取法。所習之法與所親之人同為生貪之緣。經文明言我及諸佛同說此名。",
+            "terms": [
+              {
+                "term": "諸患",
+                "explanation": "各種禍害。"
+              },
+              {
+                "term": "世論者",
+                "explanation": "講世俗理論的人。"
+              },
+              {
+                "term": "愛見",
+                "explanation": "貪著境界之情與執理之見互為根源，纏縛眾生流轉生死不得出離。"
+              },
+              {
+                "term": "心外取法",
+                "explanation": "向心外執取事物。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -51815,7 +52048,7 @@
       "sentence_id": "T16n0670_003_p0097_s004",
       "source_text": "是名攝受貪欲，不攝受法。",
       "source_hash": "sha256:f51a2cd2dd8a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -51858,6 +52091,45 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zongle_ruqi_lengqie_zhujie",
+            "zhixu_lengqie_yishu",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "這就叫作攝受貪欲，不攝受法。」",
+            "colloquial_translation": "這就是所謂只招進貪欲，沒有領受佛法。」",
+            "dharma_analysis": "佛結第一問。宗泐謂言不攝受法者，不攝受正法也。智旭謂如此安得不增長生死、違遠涅槃。函是謂此世論所為不可近習。攝受與不攝受相對，所得唯貪而法無分。這一句總收前面貪的諸義。",
+            "terms": [
+              {
+                "term": "攝受",
+                "explanation": "收取領受。"
+              },
+              {
+                "term": "正法",
+                "explanation": "佛所說的正確教法。"
+              },
+              {
+                "term": "違遠",
+                "explanation": "背離遠隔。"
+              },
+              {
+                "term": "法無分",
+                "explanation": "得不到佛法。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -51865,7 +52137,7 @@
       "sentence_id": "T16n0670_003_p0097_s005",
       "source_text": "大慧！",
       "source_hash": "sha256:3cc2468da21d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -51901,6 +52173,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "大慧啊！",
+            "colloquial_translation": "大慧，請聽！",
+            "dharma_analysis": "貪欲之義辨明之際，佛以名喚大慧。上文說到攝受貪欲而不攝受法，病在何處已經點出。這一呼承前作結，使聽者記住病根，本身不添新的法義。",
+            "terms": [
+              {
+                "term": "病根",
+                "explanation": "過患的根本。"
+              },
+              {
+                "term": "攝受",
+                "explanation": "取著領納。"
+              },
+              {
+                "term": "點出",
+                "explanation": "指明。"
+              },
+              {
+                "term": "大慧",
+                "explanation": "本經的發問菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -51908,7 +52211,7 @@
       "sentence_id": "T16n0670_003_p0097_s006",
       "source_text": "云何攝受法？",
       "source_hash": "sha256:b6c1d629ff8b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -51944,6 +52247,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "什麼是攝受法？",
+            "colloquial_translation": "怎樣才算領受佛法？",
+            "dharma_analysis": "佛自設問端。前句結攝受貪欲而不攝受法，此句轉問云何攝受法，問端在此；本句只立問，不陳答義。貪欲一邊既已結明，正法一邊如何攝受，須另立問端方能分判；問與答相對，攝受與否的界線在此轉折。",
+            "terms": [
+              {
+                "term": "設問",
+                "explanation": "自己提問。"
+              },
+              {
+                "term": "答詞",
+                "explanation": "回答的言辭。"
+              },
+              {
+                "term": "問端",
+                "explanation": "提問的起點。"
+              },
+              {
+                "term": "攝受法",
+                "explanation": "領納正法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -51951,7 +52285,7 @@
       "sentence_id": "T16n0670_003_p0097_s007",
       "source_text": "謂：善覺知自心現量，見人無我及法無我相，妄想不生。",
       "source_hash": "sha256:b07584628674",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -51998,6 +52332,57 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie",
+            "zhixu_lengqie_yishu"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "是指善於覺知自心所顯現，見到人無我及法無我的相，虛妄分別不生起。",
+            "colloquial_translation": "就是好好地明白一切是自己心所顯現，看清人沒有實我、事物也沒有實我，虛妄分別不再生起。",
+            "dharma_analysis": "佛示攝受法的入手：善覺知自心現量，見人無我、法無我，妄想不生。德清謂能善覺知自心現量、見二無我、離心意識，則自然不墮諸見。宗泐謂所攝受非別有法，即覺知唯心所現、見二無我、不取於相、離諸分別。智旭謂既了唯心則我法本空。",
+            "terms": [
+              {
+                "term": "二無我",
+                "explanation": "人無我與法無我。"
+              },
+              {
+                "term": "不取於相",
+                "explanation": "不執著形相。"
+              },
+              {
+                "term": "唯心",
+                "explanation": "一切唯心所現。"
+              },
+              {
+                "term": "我法本空",
+                "explanation": "眾生身心與一切諸法皆無實我可得，本來空寂，破除人法二種執著。"
+              },
+              {
+                "term": "自然",
+                "explanation": "順理而然，非造作。"
+              },
+              {
+                "term": "自心現",
+                "explanation": "一切境界皆是藏識種子變現的影像，並非心外別有實法可得。"
+              },
+              {
+                "term": "意識",
+                "explanation": "第六識。"
+              },
+              {
+                "term": "現量",
+                "explanation": "自心直下顯現的境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52005,7 +52390,7 @@
       "sentence_id": "T16n0670_003_p0097_s008",
       "source_text": "善知上下地，離心意意識，一切諸佛智慧灌頂，具足攝受十無盡句，於一切法無開發自在，是名為法。",
       "source_hash": "sha256:a339aaed2e22",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52052,6 +52437,57 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zongle_ruqi_lengqie_zhujie",
+            "zhixu_lengqie_yishu",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "善於了知上上地，遠離心、意、意識，蒙一切諸佛智慧灌頂，具足攝受十無盡句，在一切法中無開發而自在，這就叫作法。",
+            "colloquial_translation": "清楚了解各個向上的階位，超越心、意、意識的分別，得到諸佛的智慧灌頂，圓滿承受十種無盡的大願，對一切事物不假造作就能自在，這才叫做佛法。",
+            "dharma_analysis": "佛述所攝受之法的功德。宗泐謂善知諸地行相，離心意識，受諸佛灌頂，具足受行十種大願，於一切法悉得自在，是名法利。智旭謂依所顯真如方便建立上上諸地，轉八識成四智，諸佛灌頂，行無盡願。函是謂自能以十無盡句不勤功用、自在增勝耳。",
+            "terms": [
+              {
+                "term": "上地",
+                "explanation": "向上的修行階位。"
+              },
+              {
+                "term": "灌頂",
+                "explanation": "佛以智水授記。"
+              },
+              {
+                "term": "十無盡句",
+                "explanation": "菩薩十種無盡大願。"
+              },
+              {
+                "term": "不勤功用",
+                "explanation": "不假造作用力。"
+              },
+              {
+                "term": "八識",
+                "explanation": "眼等前六識與末那、藏識。"
+              },
+              {
+                "term": "方便",
+                "explanation": "善巧的方法。"
+              },
+              {
+                "term": "意識",
+                "explanation": "第六識。"
+              },
+              {
+                "term": "四智",
+                "explanation": "轉八識所成的四種佛智。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52059,7 +52495,7 @@
       "sentence_id": "T16n0670_003_p0097_s009",
       "source_text": "所謂不墮一切見、一切虛偽、一切妄想、一切性、一切二邊。",
       "source_hash": "sha256:0eac0d036b7a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52106,6 +52542,53 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "就是所謂不墮入一切見、一切虛偽、一切妄想、一切性、一切二邊。",
+            "colloquial_translation": "也就是不落進任何成見、任何虛假、任何虛妄分別、任何對本性的執著，也不落進任何兩邊偏見。",
+            "dharma_analysis": "佛列不墮五項：一切見是不墮邪見，一切虛偽是不墮虛妄不實，一切妄想是不墮虛妄分別，一切性是不墮執有自性，一切二邊是不墮斷常兩端。德清謂以不墮一切見而能消一切見。宗泐謂顯自性離諸邪倒。函是謂外道墮此起斷常執，此自通身覺之別深切著明。攝受法的相貌就在這些遣除之中顯出。",
+            "terms": [
+              {
+                "term": "邪倒",
+                "explanation": "於無我法中妄計有我，於無常境上執為常住，遂與實相背反。"
+              },
+              {
+                "term": "遮詞",
+                "explanation": "否定之詞。"
+              },
+              {
+                "term": "身覺",
+                "explanation": "指世論的身覺境界。"
+              },
+              {
+                "term": "斷常",
+                "explanation": "斷滅與恆常兩見。"
+              },
+              {
+                "term": "自性",
+                "explanation": "事物被認為自有的體性。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              },
+              {
+                "term": "二邊",
+                "explanation": "斷常、有無等兩端偏見。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52113,7 +52596,7 @@
       "sentence_id": "T16n0670_003_p0097_s010",
       "source_text": "大慧！",
       "source_hash": "sha256:3cc2468da21d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52149,6 +52632,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "大慧啊！",
+            "colloquial_translation": "大慧，請留意！",
+            "dharma_analysis": "大慧受喚之處，緊接不墮一切見與二邊的攝受法。上文所列已把正法的樣貌說明。佛用一聲稱名收束這段，使聽者牢記不墮之義，呼聲自身沒有另立主張。墮邊之失與正法之別，上文已見對照。",
+            "terms": [
+              {
+                "term": "墮邊",
+                "explanation": "落入一端之見。"
+              },
+              {
+                "term": "不墮",
+                "explanation": "不陷入。"
+              },
+              {
+                "term": "稱名",
+                "explanation": "呼喚名字。"
+              },
+              {
+                "term": "大慧",
+                "explanation": "本經的發問菩薩。"
+              },
+              {
+                "term": "二邊",
+                "explanation": "斷常、有無等兩端偏見。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52156,7 +52674,7 @@
       "sentence_id": "T16n0670_003_p0097_s011",
       "source_text": "多有外道癡人，墮於二邊若常若斷，非黠慧者。",
       "source_hash": "sha256:d5d1a9df3ec2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52196,6 +52714,43 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "有許多愚癡的外道，墮在或常或斷的兩邊，不是聰慧的人。",
+            "colloquial_translation": "很多愚昧的外道落在『永恆不變』或『斷滅不存』兩邊，算不上明白人。",
+            "dharma_analysis": "佛舉外道墮邊以反顯：多有外道癡人墮於常、斷二邊，不是黠慧者。宗泐謂多有外道下凡墮邊見皆愚人法非黠慧者，謂斷常邪見，非小乘黠慧。常執不變、斷執滅盡，兩頭皆是邊見；既墮邊見，便與黠慧相違，正法不攝受的病根正在此處。",
+            "terms": [
+              {
+                "term": "黠慧",
+                "explanation": "聰明有智。"
+              },
+              {
+                "term": "邊見",
+                "explanation": "偏執一端的見解。"
+              },
+              {
+                "term": "無因論",
+                "explanation": "認為無因而生的學說。"
+              },
+              {
+                "term": "斷常",
+                "explanation": "斷滅與恆常兩種偏見。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52203,7 +52758,7 @@
       "sentence_id": "T16n0670_003_p0097_s012",
       "source_text": "受無因論，則起常見；",
       "source_hash": "sha256:d7551fe6e1f7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52246,6 +52801,41 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhixu_lengqie_yishu",
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "接受無因的理論，就生起常見；",
+            "colloquial_translation": "他們相信『沒有原因』那套理論，於是認定事物永恆不變；",
+            "dharma_analysis": "佛明常見的由來。智旭謂若無黠慧、不達心外無法而受無因論，則以法皆本有為常。舊注謂計四大不從因生則起常見，德清承引。宗泐謂四大性常、不假因成，故墮常見。三說皆以「無因」推出「本有」，常見由是而立。",
+            "terms": [
+              {
+                "term": "無因論",
+                "explanation": "認為無因而生的學說。"
+              },
+              {
+                "term": "常見",
+                "explanation": "執為恆有的見解。"
+              },
+              {
+                "term": "四大",
+                "explanation": "地水火風。"
+              },
+              {
+                "term": "本有為常",
+                "explanation": "以本來就有為永恆。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52253,7 +52843,7 @@
       "sentence_id": "T16n0670_003_p0097_s013",
       "source_text": "外因壞因緣非性，則起斷見。",
       "source_hash": "sha256:deaa833bcc56",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52300,6 +52890,45 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhixu_lengqie_yishu",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "外在的因壞滅、因緣沒有實性，就生起斷見。",
+            "colloquial_translation": "又看到外在的條件壞掉、因緣並無實性，就認定一切斷滅、什麼都沒有了。",
+            "dharma_analysis": "佛明斷見的由來。智旭謂見外因滅則以不可復得為斷。宗泐謂或見外因壞滅、計因緣非性，則成斷見。德清引舊注謂或計造色外因壞滅、不復更生，因緣之性亦無，則起斷見。常斷兩端同出於不達自心。",
+            "terms": [
+              {
+                "term": "斷見",
+                "explanation": "認為一切斷滅的見解。"
+              },
+              {
+                "term": "外因",
+                "explanation": "外在的條件。"
+              },
+              {
+                "term": "造色",
+                "explanation": "四大所造之色。"
+              },
+              {
+                "term": "非性",
+                "explanation": "沒有實在的自性。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "生起事物的主因與助緣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52307,7 +52936,7 @@
       "sentence_id": "T16n0670_003_p0097_s014",
       "source_text": "大慧！",
       "source_hash": "sha256:3cc2468da21d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52343,6 +52972,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "大慧啊！",
+            "colloquial_translation": "大慧，請聽！",
+            "dharma_analysis": "斷見之起既已指明，佛喚大慧。前面說外因壞滅、因緣無性，便生斷滅之見。此處一呼提醒當機者看清這個過失，呼告之中沒有另外的宗旨。",
+            "terms": [
+              {
+                "term": "斷見",
+                "explanation": "認為一切斷滅的見解。"
+              },
+              {
+                "term": "外因",
+                "explanation": "外在的條件。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "生起事物的條件。"
+              },
+              {
+                "term": "過失",
+                "explanation": "錯誤之處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52350,7 +53010,7 @@
       "sentence_id": "T16n0670_003_p0097_s015",
       "source_text": "我不見生住滅故，說名為法。",
       "source_hash": "sha256:05c284282f61",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52393,6 +53053,49 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "我因為不見有生、住、滅，所以說這叫作法。",
+            "colloquial_translation": "我之所以稱它為『法』，是因為看不到任何實在的生起、停住、消滅。",
+            "dharma_analysis": "佛示名法之由。宗泐謂不見生住滅者則生而無生、住而非住、滅而非滅，則異乎斷常是名為法。德清謂此結證世出世法所以異：彼墮生滅二見故名貪欲，我不見生住滅故名為法。函是謂外道起斷常執，此自通身覺之別深切著明。",
+            "terms": [
+              {
+                "term": "生住滅",
+                "explanation": "生起、停留、消滅。"
+              },
+              {
+                "term": "世出世法",
+                "explanation": "有漏造作感生死果報者與無漏修證趨涅槃者，兩類因果截然分途。"
+              },
+              {
+                "term": "結證",
+                "explanation": "一段論義終了時收束前文要義，並引佛語印證所說真實不虛。"
+              },
+              {
+                "term": "異乎",
+                "explanation": "不同於。"
+              },
+              {
+                "term": "生滅",
+                "explanation": "諸法剎那起而即滅，念念遷變無常，凡夫誤認有常住實體。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52400,7 +53103,7 @@
       "sentence_id": "T16n0670_003_p0097_s016",
       "source_text": "大慧！",
       "source_hash": "sha256:3cc2468da21d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52436,6 +53139,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "大慧啊！",
+            "colloquial_translation": "大慧，請留意！",
+            "dharma_analysis": "不見生住滅、故名為法，這一判定剛剛說完。佛隨即稱呼大慧，使聽者收攝心念、記取此名之由。呼聲只承前句，不更陳義。說法的叮嚀之意，寓於稱名一聲。",
+            "terms": [
+              {
+                "term": "生住滅",
+                "explanation": "諸法緣起時起、暫存、壞散三相，皆藏識種子現行之遷流。"
+              },
+              {
+                "term": "收攝",
+                "explanation": "收斂心神。"
+              },
+              {
+                "term": "記取",
+                "explanation": "記住。"
+              },
+              {
+                "term": "大慧",
+                "explanation": "本經的發問菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52443,7 +53177,7 @@
       "sentence_id": "T16n0670_003_p0097_s017",
       "source_text": "是名貪欲及法。",
       "source_hash": "sha256:491e76a885f0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52479,6 +53213,45 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "這就叫作貪欲和法。",
+            "colloquial_translation": "以上講的，就是所謂的貪欲和法。",
+            "dharma_analysis": "佛總結二問。宗泐謂此段結勸可見。德清謂彼墮生滅二見故名貪欲。前明貪、後明法，至此合而收之，兩問的次第由此完足。函是謂自通身覺之別深切著明。一句總括兩端，前文分說至此合攏。",
+            "terms": [
+              {
+                "term": "結勸",
+                "explanation": "文末收束全段宗旨而勉勵聽者依教修行，使聞思落實於行持。"
+              },
+              {
+                "term": "身覺",
+                "explanation": "指世論的身覺境界。"
+              },
+              {
+                "term": "自通",
+                "explanation": "自身親證的通達。"
+              },
+              {
+                "term": "合攏",
+                "explanation": "併歸一處。"
+              },
+              {
+                "term": "生滅",
+                "explanation": "諸法剎那起而即滅，念念遷變無常，凡夫誤認有常住實體。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52486,7 +53259,7 @@
       "sentence_id": "T16n0670_003_p0097_s018",
       "source_text": "汝及餘菩薩摩訶薩，應當修學。」",
       "source_hash": "sha256:854988e93441",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52522,6 +53295,44 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "你和其他大菩薩，應當修學。」",
+            "colloquial_translation": "你和各位大菩薩都該好好學習修持。」",
+            "dharma_analysis": "佛勸修學。宗泐謂結勸可見。函是謂如來所為示人於劃然自盡處、全體大用。佛以大慧與諸菩薩為受教者，修學所在即前所說的辨貪取法。勸詞簡短，義在實行。聽聞之後須能依教用心，不止於知解而已。",
+            "terms": [
+              {
+                "term": "劃然自盡",
+                "explanation": "徹底了盡。"
+              },
+              {
+                "term": "全體大用",
+                "explanation": "本體的完整作用。"
+              },
+              {
+                "term": "辨貪取法",
+                "explanation": "辨明貪欲而領納正法。"
+              },
+              {
+                "term": "受教者",
+                "explanation": "聽法領教的人。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的德號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52529,7 +53340,7 @@
       "sentence_id": "T16n0670_003_p0098_s001",
       "source_text": "爾時，世尊欲重宣此義而說偈言：",
       "source_hash": "sha256:6d4c2cb5a520",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52572,6 +53383,45 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "那時，世尊想要重新宣明這個道理而說偈道：",
+            "colloquial_translation": "這時，世尊打算用偈子把上面的道理再說一遍，就說道：",
+            "dharma_analysis": "長行答問已畢，佛以偈重宣此義。此句是經家引偈的敘語，只交代由長行轉入偈頌，不陳偈義。所重宣者即前文貪欲與法之辨，長行已明其義，再以偈句收束全段，使聞者於問答大意不致遺忘，重宣並非另立新說。",
+            "terms": [
+              {
+                "term": "重宣",
+                "explanation": "再次宣說。"
+              },
+              {
+                "term": "長行",
+                "explanation": "經中散文部分。"
+              },
+              {
+                "term": "能所攝受",
+                "explanation": "能取與所取的執著。"
+              },
+              {
+                "term": "引偈",
+                "explanation": "長行說理之後帶出偈頌，以韻文重述要義，方便行者受持憶念。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52579,7 +53429,7 @@
       "sentence_id": "T16n0670_003_p0099_s001",
       "source_text": "「一切世間論，外道虛妄說，妄見作所作，彼則無自宗。",
       "source_hash": "sha256:89219844a949",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52626,6 +53476,49 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "「一切世間的論說，是外道虛妄之談，虛妄地見有造作者與所造作，他們沒有自宗。",
+            "colloquial_translation": "「所有世俗理論都是外道虛假的說法，他們錯誤地認定有造作者、有被造之物，自己卻沒有親證的宗旨。",
+            "dharma_analysis": "偈首破世論。德清謂外道計梵天為能作、一切諸法為所作，故於正法真實自宗不能成立。宗泐謂不知唯自心量，則以有無為宗。函是謂皆由能所攝受遂為妄想流轉。能作所作之見，正是失其自宗之由。",
+            "terms": [
+              {
+                "term": "能作",
+                "explanation": "造作者。"
+              },
+              {
+                "term": "所作",
+                "explanation": "被造之物。"
+              },
+              {
+                "term": "自宗",
+                "explanation": "親證的宗旨。"
+              },
+              {
+                "term": "梵天",
+                "explanation": "外道所立的造物主。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52633,7 +53526,7 @@
       "sentence_id": "T16n0670_003_p0099_s002",
       "source_text": "惟我一自宗，離於作所作，為諸弟子說，遠離諸世論。",
       "source_hash": "sha256:c91d97039906",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52669,6 +53562,49 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "只有我的一個自宗，遠離造作與所造作，為諸弟子說，令他們遠離一切世間論。",
+            "colloquial_translation": "唯獨我親證的這一個宗旨，離開了造作者與被造物的分別，我把它講給弟子，讓他們遠離各種世俗理論。",
+            "dharma_analysis": "偈顯佛之自宗。德清謂我以一心為自宗、離於能作所作，以此為諸弟子說，令其遠離彼諸世論。宗泐謂唯我以自心為宗、離妄計能作所作。函是謂如來自宗與外道異，亦唯遠離能所。",
+            "terms": [
+              {
+                "term": "一心",
+                "explanation": "心的本源。"
+              },
+              {
+                "term": "自心為宗",
+                "explanation": "全經以徹見境界唯心所現為歸趣，破外道外境實有之執。"
+              },
+              {
+                "term": "妄計",
+                "explanation": "虛妄執著。"
+              },
+              {
+                "term": "能所",
+                "explanation": "取境之心與被取之境相對而立，妄分內外，實皆自心所現。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的德號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52676,7 +53612,7 @@
       "sentence_id": "T16n0670_003_p0099_s003",
       "source_text": "心量不可見，不觀察二心，攝所攝非性，斷常二俱離，乃至心流轉，是則為世論。",
       "source_hash": "sha256:580c3995a4ba",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52729,6 +53665,61 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "心量不可看見，不去觀察有無二心，能取所取沒有實性，斷常兩者都遠離，乃至心一有流轉，就是世間論。",
+            "colloquial_translation": "心的本量是看不到的，不必去觀察有、無這兩種心念；能取的和被取的都沒有實性，斷滅和永恆兩種偏見一併離開；只要心念一有流動轉變，那就落入世俗理論了。",
+            "dharma_analysis": "偈明自心現量之相：心量不可見，不觀察有無二心，攝與所攝皆非實性，斷常二俱離，乃至心流轉即是世論。德清謂真心現量本自無相、不可以妄見見，外道妄執有無能所斷常，俱不能離故為世論。宗泐謂心離性執，不可以有無見、不可以能所攝，二心即有無見。函是謂稍涉微念即被流轉翻成世論。",
+            "terms": [
+              {
+                "term": "現量",
+                "explanation": "直下顯現的境界。"
+              },
+              {
+                "term": "二心",
+                "explanation": "有見與無見。"
+              },
+              {
+                "term": "性執",
+                "explanation": "執有自性。"
+              },
+              {
+                "term": "流轉",
+                "explanation": "心念遷動。"
+              },
+              {
+                "term": "真心",
+                "explanation": "本來清淨的心。"
+              },
+              {
+                "term": "自心現",
+                "explanation": "一切境界皆是藏識種子變現的影像，並非心外別有實法可得。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              },
+              {
+                "term": "無相",
+                "explanation": "無可執取的相狀。"
+              },
+              {
+                "term": "非性",
+                "explanation": "沒有實在的自性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52736,7 +53727,7 @@
       "sentence_id": "T16n0670_003_p0099_s004",
       "source_text": "妄想不轉者，是人見自心，來者謂事生，去者事不現。",
       "source_hash": "sha256:8cb18e497a8f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52782,6 +53773,53 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "妄想不轉動的人，是能見自心的人，來是指事物生起，去是指事物不再現起。",
+            "colloquial_translation": "虛妄分別不再轉動的人，才算真正看見自己的心；所謂『來』是指事物生出，『去』是指事物消失不現。",
+            "dharma_analysis": "偈由不轉說到去來。德清謂若能於妄想境界不被動轉者，是人則為真能明見自心現量。宗泐謂若彼外道計來者為生、去者為滅，事即生死事也，不現即滅也。函是謂妄想不轉者是人見自心。",
+            "terms": [
+              {
+                "term": "不轉",
+                "explanation": "不被牽動。"
+              },
+              {
+                "term": "明見",
+                "explanation": "清楚照見。"
+              },
+              {
+                "term": "生死事",
+                "explanation": "生起與滅去之事。"
+              },
+              {
+                "term": "不現",
+                "explanation": "妄境息滅後不再於心中影現，如夢醒後夢中諸事了無蹤跡可尋。"
+              },
+              {
+                "term": "自心現",
+                "explanation": "一切境界皆是藏識種子變現的影像，並非心外別有實法可得。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52789,7 +53827,7 @@
       "sentence_id": "T16n0670_003_p0099_s005",
       "source_text": "明了知去來，妄想不復生，有常及無常，所作無所作，此世他世等，斯皆世論通。」",
       "source_hash": "sha256:f45f37642031",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52836,6 +53874,49 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "明白了知來去，虛妄分別就不再生起，有常和無常、所作和無所作、此世他世等，這些都通屬世間論。」",
+            "colloquial_translation": "清楚明白了來去的真相，虛妄分別就不再升起；至於永恆與無常、被造與非造、今生與來世之類的說法，全都通通屬於世俗理論。」",
+            "dharma_analysis": "偈末總收。德清謂若人觀察諸法、明見去來生滅之相、了知本來寂滅者，是人則妄想不復生。宗泐謂佛說無去無來即不生不滅，故云明了知去來、妄想不復生。函是謂自他不隔、今古齊觀，不如世論之有常無常、所作無作、此世他世種種見覺。三組對待之見，斯皆世論通。",
+            "terms": [
+              {
+                "term": "寂滅",
+                "explanation": "本來止息。"
+              },
+              {
+                "term": "齊觀",
+                "explanation": "平等看待。"
+              },
+              {
+                "term": "自他不隔",
+                "explanation": "證悟唯心之後，自己與他人同出一心，彼此之間再無對立隔閡。"
+              },
+              {
+                "term": "有常無常",
+                "explanation": "恆常與無常兩見。"
+              },
+              {
+                "term": "生滅",
+                "explanation": "諸法剎那起而即滅，念念遷變無常，凡夫誤認有常住實體。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52843,7 +53924,7 @@
       "sentence_id": "T16n0670_003_p0100_s001",
       "source_text": "爾時，大慧菩薩復白佛言：「世尊！",
       "source_hash": "sha256:ce066491d4c7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52879,6 +53960,45 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "那時，大慧菩薩又向佛稟告說：「世尊！",
+            "colloquial_translation": "這時，大慧菩薩再次向佛稟告說：「世尊啊！",
+            "dharma_analysis": "偈頌重宣之後，大慧復白佛言，稱呼世尊，另起一問。此句只記經家敘事與稱呼，不陳所問之義。前文偈頌方結世論之辨，問者再起新疑；稱呼在先、問義在後，經家以此標明問答轉入另一主題。",
+            "terms": [
+              {
+                "term": "能證之行",
+                "explanation": "修證的行持。"
+              },
+              {
+                "term": "所證之果",
+                "explanation": "證得的果位。"
+              },
+              {
+                "term": "正因",
+                "explanation": "與菩提相應的真實修因，如實知自心，方能感得清淨果報。"
+              },
+              {
+                "term": "經家",
+                "explanation": "結集經文者。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52886,7 +54006,7 @@
       "sentence_id": "T16n0670_003_p0100_s002",
       "source_text": "所言涅槃者，為何等法，名為涅槃？",
       "source_hash": "sha256:d780f1d894fa",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52929,6 +54049,45 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zhixu_lengqie_yishu",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "所說的涅槃，是以什麼法叫作涅槃？",
+            "colloquial_translation": "您所說的涅槃，究竟是指什麼樣的法才叫涅槃呢？",
+            "dharma_analysis": "大慧問涅槃之相。德清謂二轉依果謂轉煩惱成菩提、轉生死成涅槃，此先問涅槃相。智旭謂第二卷中已明般涅槃義，今因一切世論亦各妄計涅槃故問之。宗泐謂恐理未盡明、見未盡破。",
+            "terms": [
+              {
+                "term": "轉依",
+                "explanation": "轉捨煩惱而得菩提涅槃。"
+              },
+              {
+                "term": "般涅槃",
+                "explanation": "圓滿寂滅。"
+              },
+              {
+                "term": "妄計",
+                "explanation": "虛妄執著。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "覺悟。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52936,7 +54095,7 @@
       "sentence_id": "T16n0670_003_p0100_s003",
       "source_text": "而諸外道各起妄想。」",
       "source_hash": "sha256:790e5a0d9ebd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -52972,6 +54131,40 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zhixu_lengqie_yishu"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "而各種外道各自生起虛妄分別？」",
+            "colloquial_translation": "各派外道又是怎樣各自生出虛妄的想法？」",
+            "dharma_analysis": "問中兼舉外道的妄想。德清謂此先問涅槃相，外道乃於涅槃法作妄想分別。智旭謂今因一切世論亦各妄計涅槃，故問之也。問者一併請佛分辨涅槃正義與外道妄計，答義尚待下文。一問之中正邪並舉，方見分辨的必要。",
+            "terms": [
+              {
+                "term": "妄計",
+                "explanation": "虛妄執著。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -52979,7 +54172,7 @@
       "sentence_id": "T16n0670_003_p0101_s001",
       "source_text": "佛告大慧：「諦聽，諦聽！",
       "source_hash": "sha256:ac96a0247bb8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53015,6 +54208,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "佛告訴大慧：「仔細聽，仔細聽！",
+            "colloquial_translation": "佛對大慧說：「用心聽，用心聽！",
+            "dharma_analysis": "大慧請問涅槃正義與外道妄計之後，佛先重言「諦聽」誡聽。重言使聽者收攝心念、專心受法；本句只作承接喚起注意，不陳述新的名義相狀，也不先作判語。問義雖已陳明，答者仍先攝其聽心，再許為說，鄭重之意由此可見。",
+            "terms": [
+              {
+                "term": "諦聽",
+                "explanation": "仔細聽。"
+              },
+              {
+                "term": "叮嚀",
+                "explanation": "反覆囑咐。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53022,7 +54238,7 @@
       "sentence_id": "T16n0670_003_p0101_s002",
       "source_text": "善思念之，當為汝說。",
       "source_hash": "sha256:70a02b955eb8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53058,6 +54274,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "好好思量記取，我將為你解說。",
+            "colloquial_translation": "要好好思考、牢記在心，我這就為你講解。",
+            "dharma_analysis": "許說之辭緊接誡聽。佛囑大慧善加思念，表明自己當為解說。聽、思、說三事相連，令當機者知道聞法不止於耳，還須在心中思惟。本句是許說的言辭，沒有判立義理。聞者依言善思，方不負此番叮囑。",
+            "terms": [
+              {
+                "term": "善思",
+                "explanation": "好好思惟。"
+              },
+              {
+                "term": "許說",
+                "explanation": "答應解說。"
+              },
+              {
+                "term": "當機者",
+                "explanation": "接受教法的對象。"
+              },
+              {
+                "term": "聞法",
+                "explanation": "聽受佛法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53065,7 +54312,7 @@
       "sentence_id": "T16n0670_003_p0101_s003",
       "source_text": "如諸外道妄想涅槃，非彼妄想隨順涅槃。」",
       "source_hash": "sha256:ffb2254378ec",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53101,6 +54348,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "像各種外道虛妄分別的涅槃，並不是他們的妄想隨順著涅槃。」",
+            "colloquial_translation": "各派外道憑虛妄分別想出來的涅槃，他們那些想法並不能契合真正的涅槃。」",
+            "dharma_analysis": "佛總揭外道所計非真。函是謂妄想與隨順，邪正較然，下列種種不出妄想。德清謂故先揀邪宗後示正果。所謂隨順是隨順自性，與憑思量構想出的涅槃不可相混。佛在此先立判準。真偽之辨由此開端。",
+            "terms": [
+              {
+                "term": "隨順",
+                "explanation": "依順契合。"
+              },
+              {
+                "term": "自性",
+                "explanation": "本具的體性。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53108,7 +54393,7 @@
       "sentence_id": "T16n0670_003_p0102_s001",
       "source_text": "大慧白佛言：「唯然受教。」",
       "source_hash": "sha256:146b8dd3e532",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53144,6 +54429,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "大慧向佛稟告說：「是的，領受教誨。」",
+            "colloquial_translation": "大慧恭敬答道：「是，願聽開示。」",
+            "dharma_analysis": "經家敘述大慧的回應。前面佛分別邪正、誡聽許說，大慧以「唯然受教」承命。一答之間，弟子恭受的態度已經分明。此句記往返之節，不立法義主張。問法與聽法的次序井然，弟子的虛心亦可想見。",
+            "terms": [
+              {
+                "term": "唯然",
+                "explanation": "恭敬應諾之詞。"
+              },
+              {
+                "term": "受教",
+                "explanation": "大慧聽聞佛陀開示後領納於心，作為斷疑修行的入手處，而非僅記文字。"
+              },
+              {
+                "term": "往返",
+                "explanation": "一問一答。"
+              },
+              {
+                "term": "邪正",
+                "explanation": "外道的邪見與正法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53151,7 +54467,7 @@
       "sentence_id": "T16n0670_003_p0103_s001",
       "source_text": "佛告大慧：「或有外道，陰界入滅，境界離欲，見法無常，心心法品不生，不念去來現在境界，諸受陰盡，如燈火滅，如種子壞，妄想不生。",
       "source_hash": "sha256:71c74fff0ee4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53198,6 +54514,53 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "佛告訴大慧：「或有外道，五陰、十八界、六入滅盡，離開對境界的欲求，觀見法無常，心與心所不再生起，不念過去、現在、未來的境界，諸受蘊息盡，如同燈火熄滅，如同種子壞爛，妄想不生。",
+            "colloquial_translation": "佛告訴大慧：「有些外道讓自己的五蘊、界、入統統停息，對外境不再貪求，看著事物無常，心念和心的各種作用都不再升起，也不去想過去、現在、未來的境界，感受徹底停歇，像燈熄滅、像種子壞掉一樣，不起虛妄分別。",
+            "dharma_analysis": "第一種外道所計如此：陰界入滅、境界離欲、見法無常、心心法品不生、不念去來現在境界、諸受陰盡、如燈火滅、如種子壞、妄想不生。德清謂此無想外道，以見五陰界入俱滅、離欲界繫見諸法無常，心心數不起為定，持心一境不見三世之相。函是謂觀察陰界入法畢竟無常、不貪境界，心心數法不現在前。宗泐引提婆論謂諸受陰盡如燈滅種壞名涅槃。",
+            "terms": [
+              {
+                "term": "陰界入",
+                "explanation": "色受想行識、根塵識十八界與六根門，總攝眾生身心諸法。"
+              },
+              {
+                "term": "心心數",
+                "explanation": "心王與心所。"
+              },
+              {
+                "term": "無想外道",
+                "explanation": "以滅想為涅槃的外道。"
+              },
+              {
+                "term": "受陰",
+                "explanation": "受蘊。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "五陰",
+                "explanation": "色受想行識。"
+              },
+              {
+                "term": "欲界",
+                "explanation": "有飲食男女之欲的界地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53205,7 +54568,7 @@
       "sentence_id": "T16n0670_003_p0103_s002",
       "source_text": "斯等於此，作涅槃想。",
       "source_hash": "sha256:d33717f3531c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53241,6 +54604,45 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "這些人就在這上面，生起涅槃的想法。",
+            "colloquial_translation": "這些人便把這種狀態當成涅槃。",
+            "dharma_analysis": "佛指出其計著之處。德清謂云斯等者言其不一。函是謂此一種妄計但為想壞而非見壞。宗泐謂受滅則想滅，且約想滅云爾。所謂涅槃想，乃是把心念停息誤認為解脫，故須加以簡別。",
+            "terms": [
+              {
+                "term": "斯等",
+                "explanation": "這一類人。"
+              },
+              {
+                "term": "想壞",
+                "explanation": "念想停息。"
+              },
+              {
+                "term": "見壞",
+                "explanation": "邪見破除。"
+              },
+              {
+                "term": "簡別",
+                "explanation": "加以區分。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53248,7 +54650,7 @@
       "sentence_id": "T16n0670_003_p0103_s003",
       "source_text": "大慧！",
       "source_hash": "sha256:3cc2468da21d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53284,6 +54686,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "大慧啊！",
+            "colloquial_translation": "大慧，請聽！",
+            "dharma_analysis": "第一類妄計剛剛舉出，即斯等於此作涅槃想。佛隨之一呼大慧，提醒留意這種錯認的要害。呼告本身不下破斥之語，只使聽者的心念集中。",
+            "terms": [
+              {
+                "term": "妄計",
+                "explanation": "以虛假分別揣度諸法，於無自性處妄立有無斷常等種種見解。"
+              },
+              {
+                "term": "涅槃想",
+                "explanation": "以為是涅槃的念頭。"
+              },
+              {
+                "term": "要害",
+                "explanation": "緊要之處。"
+              },
+              {
+                "term": "錯認",
+                "explanation": "誤認。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53291,7 +54724,7 @@
       "sentence_id": "T16n0670_003_p0103_s004",
       "source_text": "非以見壞，名為涅槃。",
       "source_hash": "sha256:bd0773e3ec77",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53327,6 +54760,49 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "並不是以見的滅壞，叫作涅槃。",
+            "colloquial_translation": "這樣把念想停掉，並不叫做涅槃。",
+            "dharma_analysis": "佛簡別前說。函是謂見壞者觀自心現量，了知陰界入法由迷自心妄現境界，本無生滅，生滅見離、自性涅槃。宗泐謂其實見想不除故斥曰非以見壞為涅槃。德清謂此等非以見壞為涅槃。所斥者在念滅而見未除。",
+            "terms": [
+              {
+                "term": "見想",
+                "explanation": "由邪見生起的分別念想，妄認外境實有，是輪迴繫縛的根源。"
+              },
+              {
+                "term": "自性涅槃",
+                "explanation": "本具的寂滅。"
+              },
+              {
+                "term": "生滅見",
+                "explanation": "執著諸法實有起滅的見解，未達不生不滅的如來藏理體。"
+              },
+              {
+                "term": "斥",
+                "explanation": "以正理破斥外道邪計，令其堅執之說無所依託而自退散。"
+              },
+              {
+                "term": "自心現",
+                "explanation": "一切境界皆是藏識種子變現的影像，並非心外別有實法可得。"
+              },
+              {
+                "term": "現量",
+                "explanation": "自心直接顯現的量度。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53334,7 +54810,7 @@
       "sentence_id": "T16n0670_003_p0103_s005",
       "source_text": "大慧！",
       "source_hash": "sha256:3cc2468da21d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53370,6 +54846,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "大慧啊！",
+            "colloquial_translation": "大慧，請留意！",
+            "dharma_analysis": "非以見壞名為涅槃，這句簡別說完，佛便稱呼大慧。稱名之處正是前一類邪計收結之時，使受法者把所破記清，聲中別無所立。聞名之際，心當專一。",
+            "terms": [
+              {
+                "term": "簡別",
+                "explanation": "揀擇分辨。"
+              },
+              {
+                "term": "邪計",
+                "explanation": "錯誤的推度。"
+              },
+              {
+                "term": "受法者",
+                "explanation": "接受教法的人。"
+              },
+              {
+                "term": "所破",
+                "explanation": "被破斥的主張。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53377,7 +54888,7 @@
       "sentence_id": "T16n0670_003_p0103_s006",
       "source_text": "或以從方至方，名為解脫，境界想滅，猶如風止。",
       "source_hash": "sha256:bd92e751cc7b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53419,6 +54930,49 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者把從一方到另一方，叫作解脫，境界的念想滅了，好像風停止一樣。",
+            "colloquial_translation": "有些人認為從這個方位轉到那個方位就是解脫，對外境的念想一停，好比風停了下來。",
+            "dharma_analysis": "依方立涅槃者，此為一類。德清謂此常見外道立無因為涅槃：境界想滅其實未盡想元，故云如風暫止。宗泐引論謂第二外道說最初有方，從方生世間及人，次第滅沒還入彼處。函是謂依此妄計以為常住，一切境界希望想滅如風頓止，計為涅槃。二說同指依方立常。",
+            "terms": [
+              {
+                "term": "從方至方",
+                "explanation": "依方位往返立說。"
+              },
+              {
+                "term": "想元",
+                "explanation": "念想的根本。"
+              },
+              {
+                "term": "常住",
+                "explanation": "恆常不變。"
+              },
+              {
+                "term": "常見",
+                "explanation": "執恆常的偏見。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53426,7 +54980,7 @@
       "sentence_id": "T16n0670_003_p0103_s007",
       "source_text": "或復以覺所覺見壞，名為解脫。",
       "source_hash": "sha256:d1cf46b38421",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53462,6 +55016,49 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zhixu_lengqie_yishu",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者又以能覺與所覺的知見壞滅，叫作解脫。",
+            "colloquial_translation": "另一些人認為，能覺知的心和被覺知的境一併壞滅，就是解脫。",
+            "dharma_analysis": "能覺所覺俱壞之說，列在此處。德清謂此生滅想心已滅、妄謂理中自然成不生滅。智旭謂不達本無能所，但以不見名為涅槃，是拍盲邪禪。函是謂覺所覺見壞者，謂不見能覺之心與所覺之境。斷滅為其病。",
+            "terms": [
+              {
+                "term": "覺所覺",
+                "explanation": "能了知的心與被了知的境相對而立，皆是分別所立並非究竟實相。"
+              },
+              {
+                "term": "拍盲",
+                "explanation": "盲昧無知。"
+              },
+              {
+                "term": "不生滅",
+                "explanation": "真如法性本無生起亦無消滅，超越生死遷流，為涅槃的實相。"
+              },
+              {
+                "term": "斷滅",
+                "explanation": "撥為全無。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "自然",
+                "explanation": "不待因緣而自爾。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53469,7 +55066,7 @@
       "sentence_id": "T16n0670_003_p0103_s008",
       "source_text": "或見常無常，作解脫想。",
       "source_hash": "sha256:a0986577fc57",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53505,6 +55102,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者見常與無常，作解脫的想法。",
+            "colloquial_translation": "還有人抓住『恆常』或『無常』，把它當作解脫。",
+            "dharma_analysis": "常與無常之見，亦有人執為解脫，諸家讀法不同。德清謂以所覺不壞者為常、以能覺見壞為無常，正如楞嚴所明四顛倒見，一分常一分無常。函是則謂見常無常者謂不起常無常見。兩讀一取執常執無常，一取不起分別，同歸妄計解脫想。",
+            "terms": [
+              {
+                "term": "四顛倒",
+                "explanation": "四種與實相相反的見。"
+              },
+              {
+                "term": "所覺",
+                "explanation": "被覺知的境。"
+              },
+              {
+                "term": "能覺",
+                "explanation": "覺知的心。"
+              },
+              {
+                "term": "解脫想",
+                "explanation": "自以為已得解脫的念頭。"
+              },
+              {
+                "term": "人執",
+                "explanation": "執人我為實有。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53512,7 +55147,7 @@
       "sentence_id": "T16n0670_003_p0103_s009",
       "source_text": "或見種種相想，招致苦生因；",
       "source_hash": "sha256:1d37c260b08b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53548,6 +55183,52 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者見到種種形相念想，招致苦生的因；",
+            "colloquial_translation": "還有人看到各種形相與念想會招來痛苦的根源；",
+            "dharma_analysis": "畏懼形相者又是一類，本句先點其病因。德清謂此指計七斷滅為涅槃者，欲界人天諸相為生苦因。宗泐謂以相想為苦因，不知相即自心所現。相想本是自心所現，執相為實便招致苦生。",
+            "terms": [
+              {
+                "term": "相想",
+                "explanation": "外境形相與內心分別念想互相熏習，織成虛妄境界的網。"
+              },
+              {
+                "term": "苦生因",
+                "explanation": "無明愛取等煩惱種子熏習藏識，遇緣現行而招感生死苦果。"
+              },
+              {
+                "term": "七斷滅",
+                "explanation": "外道執身壞即永盡等七類邪見，以斷滅空無否定因果相續之理。"
+              },
+              {
+                "term": "無相解脫",
+                "explanation": "不取形相的解脫。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              },
+              {
+                "term": "欲界",
+                "explanation": "有飲食男女之欲的界地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53555,7 +55236,7 @@
       "sentence_id": "T16n0670_003_p0103_s010",
       "source_text": "思惟是已，不善覺知自心現量，怖畏於相，而見無相，深生愛樂，作涅槃想。",
       "source_hash": "sha256:021d202ed32d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53591,6 +55272,61 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "想到這些之後，不能善加覺知自心所顯現，畏懼形相，而見到無相，深生愛樂，作涅槃想。」",
+            "colloquial_translation": "他們這樣想過以後，因為不明白一切是自心的顯現，害怕各種形相，轉而抓住『沒有形相』，深深喜愛它，就把它當成涅槃。",
+            "dharma_analysis": "佛示其病根。德清謂以不善覺知自心現量故怖畏於相、而見無相，深生愛樂，此上五種皆斷見。函是謂此類二乘觀無常苦空作無我想，守偏真如樂於空寂。宗泐謂捨相而著無相之見，於此愛樂以為涅槃。",
+            "terms": [
+              {
+                "term": "怖畏",
+                "explanation": "畏懼。"
+              },
+              {
+                "term": "偏真如",
+                "explanation": "偏於空寂一邊的真如。"
+              },
+              {
+                "term": "二乘",
+                "explanation": "聲聞與緣覺。"
+              },
+              {
+                "term": "斷見",
+                "explanation": "認為一切斷滅的見解。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "自心現",
+                "explanation": "一切境界皆是藏識種子變現的影像，並非心外別有實法可得。"
+              },
+              {
+                "term": "無我",
+                "explanation": "沒有實我。"
+              },
+              {
+                "term": "無相",
+                "explanation": "無可執取的相狀。"
+              },
+              {
+                "term": "現量",
+                "explanation": "自心直接顯現的量度。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53598,7 +55334,7 @@
       "sentence_id": "T16n0670_003_p0103_s011",
       "source_text": "或有覺知內外諸法，自相共相，去來現在，有性不壞，作涅槃想。",
       "source_hash": "sha256:5a565dbce9bf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53634,6 +55370,50 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zhixu_lengqie_yishu",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或有人覺知內外一切法的自相與共相，以過去、未來、現在的法各有體性而不壞滅，作涅槃的想法。",
+            "colloquial_translation": "又有些人認知身內身外的種種事物，有各自的特性，也有共通的性質，認定過去、未來、現在這些東西的本性永遠不會毀壞，就把這當成涅槃。",
+            "dharma_analysis": "所計為法體三世常存。德清的段判以為這是計五蘊根塵實有自性、相續不壞。智旭謂不達唯心，妄見自共相常住。函是謂認五陰中我名為自性，是常計。宗泐亦以神我之性不壞為說。諸說所指皆在法體不壞一面。",
+            "terms": [
+              {
+                "term": "自相共相",
+                "explanation": "各別的特性與共通的性質。"
+              },
+              {
+                "term": "常計",
+                "explanation": "執為常住的見解。"
+              },
+              {
+                "term": "神我",
+                "explanation": "外道所立的常存自我。"
+              },
+              {
+                "term": "五蘊",
+                "explanation": "色受想行識。"
+              },
+              {
+                "term": "五陰",
+                "explanation": "色受想行識。"
+              },
+              {
+                "term": "自性",
+                "explanation": "事物被認為自有的體性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53641,7 +55421,7 @@
       "sentence_id": "T16n0670_003_p0103_s012",
       "source_text": "或謂我、人、眾生、壽命，一切法壞，作涅槃想。",
       "source_hash": "sha256:890841638f08",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53677,6 +55457,50 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji",
+            "zhixu_lengqie_yishu"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者認為我、人、眾生、壽命以及一切法都歸於壞滅，作涅槃的想法。",
+            "colloquial_translation": "還有人認為自我、他人、眾生、壽命乃至所有事物最後都毀滅消失，就把這種毀滅看作涅槃。",
+            "dharma_analysis": "與前家相反，此以壞滅為歸宿。函是謂四相滅壞同於虛空，成斷見。宗泐謂妄以四相之法滅壞為涅槃。德清亦判為死後無相的斷見。智旭則分兩讀：依宋譯是形死神滅的斷見，依魏唐譯以我法終不壞滅，反成常見。",
+            "terms": [
+              {
+                "term": "四相",
+                "explanation": "我、人、眾生、壽命四種執相。"
+              },
+              {
+                "term": "斷見",
+                "explanation": "執人死永滅的偏見。"
+              },
+              {
+                "term": "常見",
+                "explanation": "執法常住不滅的偏見。"
+              },
+              {
+                "term": "形死神滅",
+                "explanation": "外道主張身形死後心識隨之斷滅，否定業果相續，屬斷見之說。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "無相",
+                "explanation": "無可執取的相狀。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53684,7 +55508,7 @@
       "sentence_id": "T16n0670_003_p0103_s013",
       "source_text": "或以外道惡燒智慧，見自性及士夫，彼二有間，士夫所出，名為自性。",
       "source_hash": "sha256:02cea7fa0844",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53744,6 +55568,50 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhixu_lengqie_yishu",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者因外道邪惡的火燒壞了智慧，見到自性與士夫，這兩者之間有別，士夫所生出的叫做自性。",
+            "colloquial_translation": "也有人正智被外道的邪見燒壞了，看到所謂自性和士夫，認為兩者彼此不同，又說從士夫生出來的就叫自性。",
+            "dharma_analysis": "此句敘數論一系的根本二法。智旭謂冥諦名自性，神我名士夫。函是亦以冥諦、神我釋之，謂士夫從自性出。宗泐以間為異，取自性與士夫有別，並不取「二有」之讀。德清則讀作冥初生覺、覺生我心兩重之有。",
+            "terms": [
+              {
+                "term": "惡燒智慧",
+                "explanation": "邪見如火燒滅正智。"
+              },
+              {
+                "term": "士夫",
+                "explanation": "指神我。"
+              },
+              {
+                "term": "冥諦",
+                "explanation": "數論所立萬物初因。"
+              },
+              {
+                "term": "神我",
+                "explanation": "外道所立的常存自我。"
+              },
+              {
+                "term": "數論",
+                "explanation": "古印度一派哲學。"
+              },
+              {
+                "term": "自性",
+                "explanation": "事物被認為自有的體性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53751,7 +55619,7 @@
       "sentence_id": "T16n0670_003_p0103_s014",
       "source_text": "如冥初比，求那轉變，求那是作者，作涅槃想。",
       "source_hash": "sha256:c0f31bbbdd30",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53787,6 +55655,50 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji",
+            "zhixu_lengqie_yishu"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "如同冥初生覺的比況，依此轉變；依者就是能造作的主體，作涅槃的想法。",
+            "colloquial_translation": "就像冥初生出覺性那樣，認為有個「求那」在依附轉變，它就是創造一切的作者，而把這當作涅槃。",
+            "dharma_analysis": "前句立二法，此句說轉變的作者。函是以求那翻作依，謂神我依冥初轉變而生。宗泐謂依自性轉變能作諸法。德清則以求那為塵，謂微塵依諸緣轉變作一切物。智旭謂二十三法皆依冥諦轉成。「求那」所指，諸家不一。",
+            "terms": [
+              {
+                "term": "求那",
+                "explanation": "外道所立的依或塵。"
+              },
+              {
+                "term": "冥初",
+                "explanation": "數論所說的原初狀態。"
+              },
+              {
+                "term": "微塵",
+                "explanation": "極細的物質。"
+              },
+              {
+                "term": "二十三法",
+                "explanation": "數論由冥諦轉出的諸法。"
+              },
+              {
+                "term": "作者",
+                "explanation": "能造作的主體。"
+              },
+              {
+                "term": "自性",
+                "explanation": "事物被認為自有的體性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53794,7 +55706,7 @@
       "sentence_id": "T16n0670_003_p0103_s015",
       "source_text": "或謂福非福盡，或謂諸煩惱盡，或謂智慧。",
       "source_hash": "sha256:52a01f139654",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53843,6 +55755,46 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "hanshan_lengqie_ji",
+            "zhixu_lengqie_yishu",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者認為福與非福窮盡，或者認為各種煩惱窮盡，或者認為智慧，即是涅槃。",
+            "colloquial_translation": "有人說善福與罪業都消盡了就是涅槃，有人說煩惱統統滅盡才是，也有人說靠智慧才是。",
+            "dharma_analysis": "三說同列一句。函是謂福非福盡即撥無罪福因果，煩惱與智慧判為二，皆非正因。德清謂計豁達空，非福即罪。智旭亦以非福為罪，彼計罪盡福亦盡。宗泐謂罪福俱盡，皆指盡處為涅槃。其中撥罪福者，即是撥無因果。",
+            "terms": [
+              {
+                "term": "非福",
+                "explanation": "指罪業。"
+              },
+              {
+                "term": "撥無",
+                "explanation": "否認不承認。"
+              },
+              {
+                "term": "豁達空",
+                "explanation": "空到撥無因果的偏見。"
+              },
+              {
+                "term": "正因",
+                "explanation": "與菩提相應的真實修因，如實知自心，方能感得清淨果報。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53850,7 +55802,7 @@
       "sentence_id": "T16n0670_003_p0103_s016",
       "source_text": "或見自在是真實作生死者，作涅槃想。",
       "source_hash": "sha256:c4364aad4611",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53886,6 +55838,46 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie",
+            "zhixu_lengqie_yishu"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者見自在天是真實造作生死的主宰，作涅槃的想法。",
+            "colloquial_translation": "還有人認定自在天才是真正造出生死輪迴的那位，把歸向祂當作涅槃。",
+            "dharma_analysis": "以天神為生死之因。德清謂計大自在天體實遍常，能生諸法。函是謂自在即大梵天，順世師以能作為常住。宗泐引論謂自在天能造作生死，能作名常。智旭謂凡妄計天生萬物皆此類。所執在一能造的常主。",
+            "terms": [
+              {
+                "term": "自在",
+                "explanation": "外道所計能生萬物的主宰天神，經中破其為妄想施設而非實因。"
+              },
+              {
+                "term": "大梵天",
+                "explanation": "色界天主。"
+              },
+              {
+                "term": "順世師",
+                "explanation": "主張唯物的外道。"
+              },
+              {
+                "term": "能作",
+                "explanation": "妄計在因緣之外別有造物主宰，能生萬法，經中破其無因。"
+              },
+              {
+                "term": "常住",
+                "explanation": "恆久不變。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53893,7 +55885,7 @@
       "sentence_id": "T16n0670_003_p0103_s017",
       "source_text": "或謂展轉相生，生死更無餘因。",
       "source_hash": "sha256:4a77f1ea5c82",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53929,6 +55921,42 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "zhixu_lengqie_yishu",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者認為輾轉相生，生死之外再沒有別的原因。",
+            "colloquial_translation": "也有人主張生命一代生一代地接連下去，生死除此以外沒有其他緣由。",
+            "dharma_analysis": "只見代代相續為其要旨。函是謂父生子、子生孫，無有別因。智旭亦謂彼直計父母生子，相生不斷即名涅槃。宗泐引尼犍子論師劫初一男一女之說。德清則以大梵為眾生主釋展轉相生，且斥舊注指男女生處之解為陋。兩讀並存。",
+            "terms": [
+              {
+                "term": "展轉相生",
+                "explanation": "一代生一代地相續。"
+              },
+              {
+                "term": "尼犍子",
+                "explanation": "耆那教一派。"
+              },
+              {
+                "term": "劫初",
+                "explanation": "世界初成之時。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53936,7 +55964,7 @@
       "sentence_id": "T16n0670_003_p0103_s018",
       "source_text": "如是即是計著因，而彼愚癡不能覺知。",
       "source_hash": "sha256:7af39483e7df",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -53979,6 +56007,57 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "hanshan_lengqie_ji",
+            "zhixu_lengqie_yishu"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "這樣就是執著於因，而那些愚癡的人不能覺察知曉。",
+            "colloquial_translation": "這其實正是對「因」起了執著，可是那些迷惑的人完全沒有發覺。",
+            "dharma_analysis": "佛指出上述所執正是計因。函是謂不知流愛為種、結想為胎，攝受無明惑業才是生死根本。德清謂外道不知無明愛業為生因，卻妄指大梵。智旭謂彼尚未知中陰與父母有緣的權說，何況唯心所現的實義。",
+            "terms": [
+              {
+                "term": "計著因",
+                "explanation": "執著於某一原因。"
+              },
+              {
+                "term": "流愛",
+                "explanation": "隨境遷流而攀緣不捨的貪著之情，牽引識種相續投生受報。"
+              },
+              {
+                "term": "中陰",
+                "explanation": "死後受生前的身。"
+              },
+              {
+                "term": "權說",
+                "explanation": "方便的說法。"
+              },
+              {
+                "term": "實義",
+                "explanation": "究竟的道理。"
+              },
+              {
+                "term": "無明",
+                "explanation": "不明真理的根本迷惑。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              },
+              {
+                "term": "無明惑",
+                "explanation": "根本不覺的迷惑，遮蔽真如而生起分別，是生死流轉的最初因緣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -53986,7 +56065,7 @@
       "sentence_id": "T16n0670_003_p0103_s019",
       "source_text": "不知故，作涅槃想。",
       "source_hash": "sha256:c6b692a616da",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54022,6 +56101,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "因為不知道的緣故，作涅槃的想法。",
+            "colloquial_translation": "正因為不明白這一點，他們就把眼前的錯誤看法當成了涅槃。",
+            "dharma_analysis": "承前句點明錯認的來由。函是謂以不知故安於生死，作涅槃想，如世間誤以父子祖孫生死相繼為法爾。德清謂妄指大梵為生死因，故云以不知故作涅槃想。無知是錯認解脫的根，能知其因，方不把流轉當歸宿。",
+            "terms": [
+              {
+                "term": "法爾",
+                "explanation": "本來如此。"
+              },
+              {
+                "term": "安於生死",
+                "explanation": "甘心留在生死中。"
+              },
+              {
+                "term": "錯認",
+                "explanation": "誤把假的當真。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54029,7 +56142,7 @@
       "sentence_id": "T16n0670_003_p0103_s020",
       "source_text": "或有外道言，得真諦道，作涅槃想。",
       "source_hash": "sha256:5bd4edac95c5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54065,6 +56178,46 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "zhixu_lengqie_yishu",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者有外道說，得到了真諦之道，作涅槃的想法。",
+            "colloquial_translation": "另外又有外道宣稱自己證得了真理之道，就以為那便是涅槃。",
+            "dharma_analysis": "此真諦是外道自立。函是謂真諦即冥諦，執冥諦以為道。智旭謂指外道所立邪諦，非出世四聖諦。宗泐謂僧佉論師以二十五諦從冥初生，證此為真實之道。德清段判亦以計冥諦為真諦。名同實異，不可混。",
+            "terms": [
+              {
+                "term": "真諦",
+                "explanation": "此指外道自立的諦理。"
+              },
+              {
+                "term": "邪諦",
+                "explanation": "錯誤的諦理。"
+              },
+              {
+                "term": "僧佉",
+                "explanation": "即數論。"
+              },
+              {
+                "term": "四聖諦",
+                "explanation": "苦集滅道四真理。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54072,7 +56225,7 @@
       "sentence_id": "T16n0670_003_p0103_s021",
       "source_text": "或見功德，功德所起和合，一異、俱不俱，作涅槃想。",
       "source_hash": "sha256:588b09bf9afe",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54118,6 +56271,50 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "zhixu_lengqie_yishu",
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者見到功德以及功德所生起的事物相和合，是一還是異、俱或不俱，作涅槃的想法。",
+            "colloquial_translation": "也有人看到功德和由功德生出的東西結合在一起，在「相同、不同、兼有、兼無」上打轉，把這個當作涅槃。",
+            "dharma_analysis": "此計落在能所和合的四句裡。函是謂功德與功德所起即能作所作，一異俱不俱總不出四句。智旭謂求那或譯依諦，宋譯功德，魏譯作。德清謂計六句為生因。宗泐以功德多指苦行，於和合處起四句見。",
+            "terms": [
+              {
+                "term": "能作所作",
+                "explanation": "造作者與所造者。"
+              },
+              {
+                "term": "四句",
+                "explanation": "一、異、俱、不俱四種分別。"
+              },
+              {
+                "term": "依諦",
+                "explanation": "一切言教所依止的真實道理，即離言說相的自證聖智境界。"
+              },
+              {
+                "term": "六句",
+                "explanation": "勝論所立六類範疇。"
+              },
+              {
+                "term": "苦行",
+                "explanation": "折磨身體的修行。"
+              },
+              {
+                "term": "和合",
+                "explanation": "眾緣聚合。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54125,7 +56322,7 @@
       "sentence_id": "T16n0670_003_p0103_s022",
       "source_text": "或見自性所起孔雀文彩，種種雜寶，及利刺等性，見已作涅槃想。",
       "source_hash": "sha256:429172109e34",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54167,6 +56364,54 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "zhixu_lengqie_yishu",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者見到自性所生起的孔雀花紋、各種雜寶以及尖銳的荊刺等性質，見了以後作涅槃的想法。",
+            "colloquial_translation": "還有人看到孔雀羽毛的花紋、各種珍寶、尖利的棘刺這些天生的樣貌，看了就生出涅槃的念頭。",
+            "dharma_analysis": "把天然形相當作解脫依據：孔雀文彩、種種雜寶、利刺等性，見已作涅槃想。函是謂自性所起即自然生，同於無因。智旭謂與行陰魔中二無因論相同。宗泐引《入楞伽》謂執自然以為涅槃。德清段判亦以計自然為涅槃。撥因者無從談解脫之道。",
+            "terms": [
+              {
+                "term": "無因",
+                "explanation": "沒有原因而生。"
+              },
+              {
+                "term": "行陰魔",
+                "explanation": "行蘊境界中的邪解。"
+              },
+              {
+                "term": "二無因",
+                "explanation": "兩種無因的見解。"
+              },
+              {
+                "term": "撥因",
+                "explanation": "否認因果。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "自然",
+                "explanation": "不待因緣而自爾。"
+              },
+              {
+                "term": "自性",
+                "explanation": "事物被認為自有的體性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54174,7 +56419,7 @@
       "sentence_id": "T16n0670_003_p0103_s023",
       "source_text": "大慧！",
       "source_hash": "sha256:3cc2468da21d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54210,6 +56455,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "大慧啊！",
+            "colloquial_translation": "大慧呀！",
+            "dharma_analysis": "大慧之名在諸家涅槃計執的列舉中途出現。剛說完孔雀文彩、雜寶利刺之類，有人見已作涅槃想。這一喚使聽者在繁多名目裡保持攝念，不添新的法義。",
+            "terms": [
+              {
+                "term": "計執",
+                "explanation": "意識依名言分別推度，堅認所計為實，障蔽自心本來面目。"
+              },
+              {
+                "term": "文彩",
+                "explanation": "花紋色彩。"
+              },
+              {
+                "term": "攝念",
+                "explanation": "收回散亂攀緣的心思安住一境，使妄想漸息而定慧得以現前。"
+              },
+              {
+                "term": "名目",
+                "explanation": "各種說法的名稱。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54217,7 +56497,7 @@
       "sentence_id": "T16n0670_003_p0103_s024",
       "source_text": "或有覺二十五真實，或王守護國，受六德論，作涅槃想。",
       "source_hash": "sha256:d4d09e735c9f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54257,6 +56537,42 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "zhixu_lengqie_yishu",
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者有人覺知二十五諦的真實，或者王者守護國土、受持六德論，作涅槃的想法。",
+            "colloquial_translation": "有人自稱覺悟了二十五諦的真理，也有君王憑著六德論守護國家，都把這個當成涅槃。",
+            "dharma_analysis": "此家以能覺能受為解脫。函是謂前家即以二十五冥諦及六句為涅槃，此家則以能覺能受為涅槃。智旭同謂覺二十五諦乃得涅槃。德清謂能受六分論、守護眾生即得涅槃。宗泐解王守護國為令萬民安樂。",
+            "terms": [
+              {
+                "term": "二十五諦",
+                "explanation": "數論的二十五項真理。"
+              },
+              {
+                "term": "六德論",
+                "explanation": "即勝論六句。"
+              },
+              {
+                "term": "能覺能受",
+                "explanation": "心識具有覺知境界與領受苦樂的作用，凡夫誤認此中有實我主宰。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54264,7 +56580,7 @@
       "sentence_id": "T16n0670_003_p0103_s025",
       "source_text": "或見時是作者，時節世間，如是覺者，作涅槃想。",
       "source_hash": "sha256:cf6794da4cf1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54306,6 +56622,49 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者見到時間是造作者，由時節而有世間，如此覺知的人，作涅槃的想法。",
+            "colloquial_translation": "也有人認為時間才是創造者，世間萬物隨時節而生，懂得這一點就算是涅槃。",
+            "dharma_analysis": "時論為又一家。函是謂外道執一切法皆從時生，觀草木榮枯而計時為常一。宗泐謂時敬論師以時節為因，時有變遷而作者不異。德清謂此計時即涅槃，乃外道常住七法之一。所立的常因，正是遷流不息的時節。",
+            "terms": [
+              {
+                "term": "時敬論師",
+                "explanation": "以時為生因的外道。"
+              },
+              {
+                "term": "榮枯",
+                "explanation": "繁茂與凋零。"
+              },
+              {
+                "term": "遷流",
+                "explanation": "識浪念念相續如水流不息，剎那變異而無一法暫時停住。"
+              },
+              {
+                "term": "七法",
+                "explanation": "外道所計七種常住法。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54313,7 +56672,7 @@
       "sentence_id": "T16n0670_003_p0103_s026",
       "source_text": "或謂性，或謂非性，或謂知性非性，或見有覺與涅槃差別，作涅槃想。",
       "source_hash": "sha256:94cd62eb3b0a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54359,6 +56718,45 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "或者認為是有，或者認為非有，或者認為知道有與非有，或者見到覺與涅槃有差別，作涅槃的想法。",
+            "colloquial_translation": "有人執「有」，有人執「無」，有人執兼知有無，也有人看覺想和涅槃是否不同，各自把它當成涅槃。",
+            "dharma_analysis": "句中各執多落在有無四句。德清謂計有、無、亦有亦無三句。函是謂性即物，非有非無亦因無因所攝，覺想動搖而涅槃寂靜，或計為別或計無別。宗泐引《入楞伽》以有物無物解之，又謂以萬物喧動與涅槃寂靜無別者。",
+            "terms": [
+              {
+                "term": "性非性",
+                "explanation": "有與沒有。"
+              },
+              {
+                "term": "覺想",
+                "explanation": "緣境起分別之念想，以為能知外境，實為藏識影現之妄覺。"
+              },
+              {
+                "term": "喧動",
+                "explanation": "外境紛擾與內心躁動互相激盪，令寂靜本心被遮蔽而不能安住。"
+              },
+              {
+                "term": "入楞伽",
+                "explanation": "本經另一漢譯本。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54366,7 +56764,7 @@
       "sentence_id": "T16n0670_003_p0103_s027",
       "source_text": "有如是比種種妄想，外道所說，不成所成，智者所棄。",
       "source_hash": "sha256:45ed957f3b35",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54406,6 +56804,54 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie",
+            "zhixu_lengqie_yishu"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "像這樣的種種虛妄分別，是外道所說的，不能成就他們所要成就的，為有智慧的人所捨棄。",
+            "colloquial_translation": "上面這類五花八門的想法，都是外道的說法，他們想成就的涅槃根本成就不了，有智慧的人是不會接受的。",
+            "dharma_analysis": "佛於此總結前列諸計。德清謂比者類也，上出二十一種外道涅槃相，皆不成真實涅槃。函是謂皆妄想見，不成涅槃。宗泐以不成所成為結斥第一點。智旭謂外道遍計我法，唯屬妄想，從來無性。智者所棄，正以其不實。",
+            "terms": [
+              {
+                "term": "結斥",
+                "explanation": "論辯收尾時總結正義要點，並斥破外道邪見，使正理得以顯明。"
+              },
+              {
+                "term": "遍計",
+                "explanation": "周遍計度的虛妄執著。"
+              },
+              {
+                "term": "無性",
+                "explanation": "沒有實在的自體。"
+              },
+              {
+                "term": "比",
+                "explanation": "類。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54413,7 +56859,7 @@
       "sentence_id": "T16n0670_003_p0103_s028",
       "source_text": "大慧！",
       "source_hash": "sha256:3cc2468da21d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54449,6 +56895,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "大慧啊！",
+            "colloquial_translation": "大慧呀！",
+            "dharma_analysis": "總結外道之說「不成所成、智者所棄」以後，佛喚大慧。呼聲承接這一定判，使當機者牢記諸計不能成立，本身不更陳理由。聞名者但須謹記此判，勿再游移。",
+            "terms": [
+              {
+                "term": "定判",
+                "explanation": "確定的評斷。"
+              },
+              {
+                "term": "不成",
+                "explanation": "妄計的實體經推求終不能安立，顯示其本無自性可得而畢竟空。"
+              },
+              {
+                "term": "諸計",
+                "explanation": "各種推度。"
+              },
+              {
+                "term": "當機者",
+                "explanation": "接受教法的對象。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54456,7 +56937,7 @@
       "sentence_id": "T16n0670_003_p0103_s029",
       "source_text": "如是一切，悉墮二邊，作涅槃想。",
       "source_hash": "sha256:22a83f20ff0a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54502,6 +56983,45 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "像這一切，都墮在兩邊，而作涅槃的想法。",
+            "colloquial_translation": "所有這些說法，全都落在兩個極端裡，卻把那裡當作涅槃。",
+            "dharma_analysis": "佛指出不成的緣由在墮邊。德清謂彼所以不成真實涅槃，以墮二邊故。函是謂不出有無二邊，若住若出都無實義。宗泐亦以悉墮二邊為結斥第二義。落於一端，便不能與寂滅相應，停在有邊或無邊都是如此。",
+            "terms": [
+              {
+                "term": "二邊",
+                "explanation": "有與無兩個極端。"
+              },
+              {
+                "term": "墮邊",
+                "explanation": "落入偏邊。"
+              },
+              {
+                "term": "寂滅",
+                "explanation": "煩惱止息的境界。"
+              },
+              {
+                "term": "若住若出",
+                "explanation": "或停住或出離。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54509,7 +57029,7 @@
       "sentence_id": "T16n0670_003_p0103_s030",
       "source_text": "如是等外道涅槃妄想，彼中都無若生若滅。",
       "source_hash": "sha256:f6589bc4b714",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54556,6 +57076,49 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zhixu_lengqie_yishu",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "像這樣各種外道的涅槃妄想，其中根本沒有生，也沒有滅。",
+            "colloquial_translation": "這類外道對涅槃的胡亂想像，裡面其實並沒有什麼生起，也沒有什麼消滅。",
+            "dharma_analysis": "生滅之相只在妄計之中。德清謂彼涅槃妄想中本無生滅，但愚夫妄想自生滅。智旭謂遍計本空，無可生滅。宗泐謂彼雖妄計生滅，實法何曾生滅。三家都在妄想上說生滅，實法上不立。",
+            "terms": [
+              {
+                "term": "生滅之相",
+                "explanation": "生起壞滅的相貌。"
+              },
+              {
+                "term": "愚夫",
+                "explanation": "迷昧的凡夫。"
+              },
+              {
+                "term": "實法",
+                "explanation": "離妄想分別而如實安住之法性，不生不滅，為諸法之實相。"
+              },
+              {
+                "term": "本空",
+                "explanation": "本來沒有實體。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54563,7 +57126,7 @@
       "sentence_id": "T16n0670_003_p0103_s031",
       "source_text": "大慧！",
       "source_hash": "sha256:3cc2468da21d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54599,6 +57162,49 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "大慧啊！",
+            "colloquial_translation": "大慧呀！",
+            "dharma_analysis": "佛在「彼中都無若生若滅」之後稱喚大慧，令聞者在這個無生滅的斷語上停心。呼告只承前定位，沒有新的旨趣。當機者聞喚收心，所記即是此語。",
+            "terms": [
+              {
+                "term": "收語",
+                "explanation": "收束的話。"
+              },
+              {
+                "term": "斷語",
+                "explanation": "判定的話。"
+              },
+              {
+                "term": "停心",
+                "explanation": "使心安住。"
+              },
+              {
+                "term": "生滅",
+                "explanation": "諸法剎那起而即滅，念念遷變無常，凡夫誤認有常住實體。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54606,7 +57212,7 @@
       "sentence_id": "T16n0670_003_p0103_s032",
       "source_text": "彼一一外道涅槃，彼等自論。",
       "source_hash": "sha256:8068a25b1c24",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54646,6 +57252,53 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshi_lengqie_xinyin"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "那一個一個外道的涅槃，都是他們各自的論說。",
+            "colloquial_translation": "每一種外道的涅槃，說到底都只是他們自家的理論。",
+            "dharma_analysis": "佛指各計出自自宗之論。德清謂彼外道涅槃皆依自宗而生妄想，違背正理。宗泐謂彼所計皆是邪論，以正智觀之無所成立。函是謂此皆不由覺知自心現量。離開自心的覺知，所立便只是門戶之說。",
+            "terms": [
+              {
+                "term": "自宗",
+                "explanation": "本經所立的根本宗旨，即唯心現量與自證聖智的究竟立場。"
+              },
+              {
+                "term": "正理",
+                "explanation": "契合實相、不落有無二邊的道理，是檢驗諸說是非的根本準繩。"
+              },
+              {
+                "term": "正智",
+                "explanation": "契理的智慧。"
+              },
+              {
+                "term": "自心現量",
+                "explanation": "親證境界唯是自心顯現的現前覺知，不待比量推度而明了。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54653,7 +57306,7 @@
       "sentence_id": "T16n0670_003_p0103_s033",
       "source_text": "智慧觀察，都無所立。",
       "source_hash": "sha256:ffb47f56acce",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54700,6 +57353,45 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "用智慧去觀察，全都沒有可以成立的。",
+            "colloquial_translation": "若拿真正的智慧來審察，沒有一個站得住腳。",
+            "dharma_analysis": "以智觀之，各家之計皆不能立。德清謂若以智慧觀察，無所成就，故云都無所立。函是謂隨自心現虛妄分別，無如實智，一切所作俱不成立。宗泐亦謂以正智觀之無所成立。如實智正是檢驗的準繩。",
+            "terms": [
+              {
+                "term": "如實智",
+                "explanation": "照見真實的智慧。"
+              },
+              {
+                "term": "所立",
+                "explanation": "所建立的主張。"
+              },
+              {
+                "term": "準繩",
+                "explanation": "衡量的標準。"
+              },
+              {
+                "term": "自心現",
+                "explanation": "一切境界皆是藏識種子變現的影像，並非心外別有實法可得。"
+              },
+              {
+                "term": "正智",
+                "explanation": "契理的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54707,7 +57399,7 @@
       "sentence_id": "T16n0670_003_p0103_s034",
       "source_text": "如彼妄想心意來去，漂馳流動，一切無有得涅槃者。",
       "source_hash": "sha256:fe66dc619b4a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54754,6 +57446,49 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "像他們那樣虛妄分別，心意往來、漂蕩奔馳、流轉不停，沒有一個能得到涅槃的。",
+            "colloquial_translation": "照他們那套想法，心思只會來來去去、飄蕩不定，沒有任何人能因此得到涅槃。",
+            "dharma_analysis": "妄求涅槃反使心更動。德清謂若依彼妄想而求，唯令心意掉散往來，徒費辛勤。函是謂總屬心意漂動，即使究竟滅盡，亦無真得涅槃者。宗泐謂心想流動乖涅槃性。涅槃寂靜，與漂動相違。",
+            "terms": [
+              {
+                "term": "掉散",
+                "explanation": "心散亂浮動。"
+              },
+              {
+                "term": "漂動",
+                "explanation": "漂浮不定。"
+              },
+              {
+                "term": "乖",
+                "explanation": "違背。"
+              },
+              {
+                "term": "徒費辛勤",
+                "explanation": "白費力氣。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54761,7 +57496,7 @@
       "sentence_id": "T16n0670_003_p0103_s035",
       "source_text": "大慧！",
       "source_hash": "sha256:3cc2468da21d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54797,6 +57532,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "大慧啊！",
+            "colloquial_translation": "大慧呀！",
+            "dharma_analysis": "心意來去、漂馳流動，無一得涅槃者，破邪至此說得透徹。佛隨即呼喚大慧，讓這一結論沉入聽者心中。稱呼之外，不立別的義理。聞者宜含容此語，靜心體味。",
+            "terms": [
+              {
+                "term": "漂馳",
+                "explanation": "漂蕩奔走。"
+              },
+              {
+                "term": "破邪",
+                "explanation": "遮破外道與二乘偏執，顯明唯心無我，使正見得以建立。"
+              },
+              {
+                "term": "透徹",
+                "explanation": "清楚徹底。"
+              },
+              {
+                "term": "沉入",
+                "explanation": "深深記住。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54804,7 +57574,7 @@
       "sentence_id": "T16n0670_003_p0103_s036",
       "source_text": "如我所說涅槃者，謂善覺知自心現量，不著外性，離於四句，見如實處，不隨自心現妄想二邊，攝所攝不可得。",
       "source_hash": "sha256:49ee0f7a41fa",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54855,6 +57625,69 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "像我所說的涅槃，是指善於覺知唯自心所現的量度，不執著外在體性，離開四句，見到如實之處，不隨從自心所現虛妄分別的兩邊，能取與所取都不可得。",
+            "colloquial_translation": "我所講的涅槃，是能清楚覺知一切只是自心的顯現，不再抓取心外的東西，超出是非有無的四種說法，看見事物本來的實相，不跟著自心的虛妄分別落到兩邊，能抓取的心和被抓取的境都找不到。",
+            "dharma_analysis": "佛正示如來涅槃，與外道對照。德清謂此示無上大涅槃真常之果。函是謂自心現量即本來清淨涅槃，一切有情平等共有，唯聖者自內所證；覺知此已見本寂性，所謂不著外性、離四句見如實處。宗泐謂對邪顯正，不墮妄想二邊則能取所取不可得。三家皆就自心上立涅槃。",
+            "terms": [
+              {
+                "term": "能取所取",
+                "explanation": "能抓取的心與被抓取的境。"
+              },
+              {
+                "term": "四句",
+                "explanation": "有、無、亦有亦無、非有非無。"
+              },
+              {
+                "term": "如實處",
+                "explanation": "真實的所在。"
+              },
+              {
+                "term": "自內所證",
+                "explanation": "親身內在證得。"
+              },
+              {
+                "term": "真常",
+                "explanation": "不生不滅、如實不變的究竟實性，非生滅法中暫時不壞之相。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "自心現",
+                "explanation": "一切境界皆是藏識種子變現的影像，並非心外別有實法可得。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的德號。"
+              },
+              {
+                "term": "二邊",
+                "explanation": "有與無兩個極端。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54862,7 +57695,7 @@
       "sentence_id": "T16n0670_003_p0103_s037",
       "source_text": "一切度量不見所成，愚於真實，不應攝受。",
       "source_hash": "sha256:0ea18a59e808",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54908,6 +57741,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "一切度量之中不見有所成立，對真實不應當有所攝取執受，免為所愚。",
+            "colloquial_translation": "任何推量衡度都看不出能成立什麼，連「真實」本身也不要去抓取執著，以免反被它迷惑。",
+            "dharma_analysis": "此句遣除對真實的抓取。函是謂真如理顯、想相俱寂，如實處非言思湊泊，徒為所愚，故不應攝受。宗泐謂度量即數，愚即迷，迷於實理者隨有所見不應取著。兩家釋「愚」略有出入，皆不許執取。",
+            "terms": [
+              {
+                "term": "度量",
+                "explanation": "推算衡量。"
+              },
+              {
+                "term": "湊泊",
+                "explanation": "契合貼近。"
+              },
+              {
+                "term": "取著",
+                "explanation": "心攀緣境界並堅執不捨，誤認虛妄之境為實有，因而造業受報。"
+              },
+              {
+                "term": "理顯",
+                "explanation": "遮破妄執之後，真如實理自然彰明，不由造作增添而有。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54915,7 +57782,7 @@
       "sentence_id": "T16n0670_003_p0103_s038",
       "source_text": "棄捨彼已，得自覺聖法。",
       "source_hash": "sha256:80cff68c324b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -54951,6 +57818,48 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "捨棄了那些之後，得到自覺聖法。",
+            "colloquial_translation": "放下前面那些錯誤見解以後，就能親身證得聖者的覺悟之法。",
+            "dharma_analysis": "佛言離妄之後即得正法。宗泐謂棄彼妄見已，即得自覺聖智之法。德清引唐譯云住於聖智所現證法。捨妄與得法是一件事的兩面。所捨者是妄見，所證者是自覺聖智；捨與證不分兩截，離妄之處即是入法之門。",
+            "terms": [
+              {
+                "term": "自覺聖法",
+                "explanation": "親身覺悟的聖者之法。"
+              },
+              {
+                "term": "現證",
+                "explanation": "當下親自證得。"
+              },
+              {
+                "term": "諸地",
+                "explanation": "菩薩修行的各階位。"
+              },
+              {
+                "term": "佛地",
+                "explanation": "成佛的果位。"
+              },
+              {
+                "term": "自覺聖智",
+                "explanation": "內身親證的聖智。"
+              },
+              {
+                "term": "無我",
+                "explanation": "沒有實我。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -54958,7 +57867,7 @@
       "sentence_id": "T16n0670_003_p0103_s039",
       "source_text": "知二無我，離二煩惱，淨除二障，永離二死。",
       "source_hash": "sha256:16a3a6917174",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55020,6 +57929,68 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "明瞭兩種無我，遠離兩種煩惱，清淨除去兩種障礙，永遠脫離兩種生死。",
+            "colloquial_translation": "懂得人與法都沒有實我，斷掉兩類煩惱，掃除兩重障礙，徹底超出兩種生死。",
+            "dharma_analysis": "四組二數是所證的內容。函是謂二無我即人無我、法無我，二煩惱為根本及隨，二障為惑智，二死為分段、變易。宗泐則以二惑為通別二惑，餘三組相同。覺知自心現量時一併俱見。",
+            "terms": [
+              {
+                "term": "二無我",
+                "explanation": "人無我與法無我。"
+              },
+              {
+                "term": "根本及隨",
+                "explanation": "根本煩惱與隨煩惱。"
+              },
+              {
+                "term": "惑智",
+                "explanation": "煩惱與所知兩重障礙。"
+              },
+              {
+                "term": "分段",
+                "explanation": "凡夫有限量的生死。"
+              },
+              {
+                "term": "變易",
+                "explanation": "聖者微細轉變的生死。"
+              },
+              {
+                "term": "通別二惑",
+                "explanation": "通惑與別惑。"
+              },
+              {
+                "term": "自心現",
+                "explanation": "一切境界皆是藏識種子變現的影像，並非心外別有實法可得。"
+              },
+              {
+                "term": "二障",
+                "explanation": "煩惱障與所知障兩重障礙。"
+              },
+              {
+                "term": "現量",
+                "explanation": "自心現前親證的量度。"
+              },
+              {
+                "term": "二煩惱",
+                "explanation": "根本煩惱與隨煩惱。"
+              },
+              {
+                "term": "二死",
+                "explanation": "分段生死與變易生死。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55027,7 +57998,7 @@
       "sentence_id": "T16n0670_003_p0103_s040",
       "source_text": "上上地如來地，如影幻等諸深三昧，離心、意、意識，說名涅槃。",
       "source_hash": "sha256:10c16a979f5d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55078,6 +58049,69 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhixu_lengqie_yishu",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "登上上地乃至如來地，得如影如幻等各種甚深三昧，離開心、意、意識，這就叫做涅槃。",
+            "colloquial_translation": "一級級上升直到佛的境地，得到像影子、像幻化那樣的種種深定，超出心、意和意識的作用，這才稱為涅槃。",
+            "dharma_analysis": "本句總結如來涅槃之果：由上上地登至如來地，得如影如幻等甚深三昧，離心、意、意識。智旭謂轉八識成四智，故云離心意識。函是謂此涅槃即真如理，出所知障，悲智常輔，不住生死涅槃。宗泐謂如幻三昧離心意識皆能顯涅槃，究論三德涅槃，如伊字三點不縱不橫。",
+            "terms": [
+              {
+                "term": "八識",
+                "explanation": "眼等前六識、末那與藏識。"
+              },
+              {
+                "term": "四智",
+                "explanation": "佛的四種智慧。"
+              },
+              {
+                "term": "三德涅槃",
+                "explanation": "法身、般若、解脫。"
+              },
+              {
+                "term": "伊字三點",
+                "explanation": "三者不縱不橫之喻。"
+              },
+              {
+                "term": "悲智",
+                "explanation": "大悲救度眾生、大智照見空性，菩薩二行相資而圓成佛果。"
+              },
+              {
+                "term": "意識",
+                "explanation": "第六識。"
+              },
+              {
+                "term": "三昧",
+                "explanation": "心定一處的禪定。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的德號。"
+              },
+              {
+                "term": "所知障",
+                "explanation": "障蔽真知的法執。"
+              },
+              {
+                "term": "心",
+                "explanation": "藏識，含藏種子的根本識。"
+              },
+              {
+                "term": "意",
+                "explanation": "末那識，恆審思量執我。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55085,7 +58119,7 @@
       "sentence_id": "T16n0670_003_p0103_s041",
       "source_text": "大慧！",
       "source_hash": "sha256:3cc2468da21d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55121,6 +58155,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "大慧啊！",
+            "colloquial_translation": "大慧呀！",
+            "dharma_analysis": "離心、意、意識說名涅槃，正義剛剛建立。佛以一聲稱喚繫住大慧，使受教者珍重這個界說。呼告只承前文，未加別義。受喚的大慧代表一切學人，聞之應起恭敬。",
+            "terms": [
+              {
+                "term": "界說",
+                "explanation": "為劃清概念範圍而作的界定說明，使名言所指不致混淆錯置。"
+              },
+              {
+                "term": "繫住",
+                "explanation": "令心不散。"
+              },
+              {
+                "term": "珍重",
+                "explanation": "看重愛護。"
+              },
+              {
+                "term": "意識",
+                "explanation": "分別事物的心。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55128,7 +58197,7 @@
       "sentence_id": "T16n0670_003_p0103_s042",
       "source_text": "汝等及餘菩薩摩訶薩，應當修學，當疾遠離一切外道諸涅槃見。」",
       "source_hash": "sha256:71385463ce21",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55168,6 +58237,52 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "你們以及其他菩薩大士，應當修學，應當趕快遠離一切外道的各種涅槃見解。」",
+            "colloquial_translation": "你和其他各位菩薩都該好好學習，趕緊離開一切外道那些關於涅槃的錯誤看法。」",
+            "dharma_analysis": "佛以勸學遠邪結束此段。德清謂諸修如實行者當速遠離外道妄想，諸涅槃見不應親習。宗泐謂誡學者應當修學，離彼邪見，而所顯涅槃究竟三德。修學與遠離並舉，一進一捨。勸誡的重心在速離，使學者不為邪見所染。",
+            "terms": [
+              {
+                "term": "如實行",
+                "explanation": "依實理修行。"
+              },
+              {
+                "term": "親習",
+                "explanation": "親近善知識並反覆熏習正法，使清淨種子增長，轉變舊有習氣。"
+              },
+              {
+                "term": "三德",
+                "explanation": "法身、般若、解脫。"
+              },
+              {
+                "term": "勸學",
+                "explanation": "佛陀勸勉大慧等菩薩勤修此法，以免滯於文字分別之學。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55175,7 +58290,7 @@
       "sentence_id": "T16n0670_003_p0104_s001",
       "source_text": "爾時，世尊欲重宣此義而說偈言：",
       "source_hash": "sha256:6d4c2cb5a520",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55215,6 +58330,45 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "那時，世尊想要重新宣說這番義理，而說偈頌：",
+            "colloquial_translation": "這時候，佛陀想再一次把這個道理講清楚，便用偈頌唱出來：",
+            "dharma_analysis": "經家敘佛以偈重宣前義。此句是長行與偈頌之間的過渡，偈文即承前涅槃之辨而作重申。重頌令聞者易記，亦令義理再次顯明，偈頌即由此開始。所重宣者即前文涅槃邪正之辨，長行判明之後再以偈句收束，使聞者記取何者當離、何者當修學。",
+            "terms": [
+              {
+                "term": "偈頌",
+                "explanation": "韻文體的頌文。"
+              },
+              {
+                "term": "長行",
+                "explanation": "散文體經文。"
+              },
+              {
+                "term": "重頌",
+                "explanation": "以偈重述前義。"
+              },
+              {
+                "term": "經家",
+                "explanation": "結集經典者。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55222,7 +58376,7 @@
       "sentence_id": "T16n0670_003_p0105_s001",
       "source_text": "「外道涅槃見，各各起妄想，斯從心想生，無解脫方便。",
       "source_hash": "sha256:8d3341af9fe0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55269,6 +58423,53 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "「外道的涅槃見解，各自生起虛妄分別，這都是從心的想像生出來的，沒有解脫的方便。",
+            "colloquial_translation": "「外道各自對涅槃生起的那些看法，全是心裡想像出來的，裡面沒有通往解脫的辦法。",
+            "dharma_analysis": "偈頌首四句總斥諸見。德清謂此頌上多種外道涅槃之見，但從各各自心妄想所生，都無解脫方便。函是謂無解脫方便即不善覺自心現量。宗泐謂二十一種不同皆起於邪習心想，無善巧方便不能得解脫。",
+            "terms": [
+              {
+                "term": "解脫方便",
+                "explanation": "通向解脫的方法。"
+              },
+              {
+                "term": "邪習",
+                "explanation": "錯誤的熏習。"
+              },
+              {
+                "term": "善巧",
+                "explanation": "巧妙得當。"
+              },
+              {
+                "term": "自心現量",
+                "explanation": "親證境界唯是自心顯現的現前覺知，不待比量推度而明了。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55276,7 +58477,7 @@
       "sentence_id": "T16n0670_003_p0105_s002",
       "source_text": "愚於縛縛者，遠離善方便，外道解脫想，解脫終不生。",
       "source_hash": "sha256:144722d64ac3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55323,6 +58524,49 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "愚昧的人對於能縛與所縛，遠離了善巧方便，外道以為是解脫，而解脫終究不能生起。",
+            "colloquial_translation": "迷昧的人在能綁與被綁之間打轉，把好的方法拋在一旁，自以為解脫了，解脫卻始終不會出現。",
+            "dharma_analysis": "此四句辨能所束縛。德清謂愚於縛者不能至無縛處，定執涅槃可取，反為所縛；以縛為解脫想，終不生解脫。函是謂見有能縛則有心可空，見有所縛則有境可離。宗泐謂捨善巧方便，欲求解脫終不可得。",
+            "terms": [
+              {
+                "term": "能縛",
+                "explanation": "煩惱與業習如繩索繫縛眾生，使其流轉三界不得自在出離。"
+              },
+              {
+                "term": "所縛",
+                "explanation": "被繫縛者。"
+              },
+              {
+                "term": "定執",
+                "explanation": "固守一端見解而不肯轉動，於空有等法生決定取著難捨難離。"
+              },
+              {
+                "term": "無縛處",
+                "explanation": "沒有繫縛的境地。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "方便",
+                "explanation": "善巧的方法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55330,7 +58574,7 @@
       "sentence_id": "T16n0670_003_p0105_s003",
       "source_text": "眾智各異趣，外道所見通，彼悉無解脫，愚癡妄想故。",
       "source_hash": "sha256:210f045a979f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55377,6 +58621,49 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "各種智慧各有不同的趨向，是外道所見而自以為通達的，他們全都沒有解脫，只因愚癡虛妄分別的緣故。",
+            "colloquial_translation": "各家的見解走向不一，外道認定自己已經通達，其實沒有一個得到解脫，全因愚昧的胡思亂想。",
+            "dharma_analysis": "頌文明斥自以為通者。德清謂眾智異趣所見不一，彼不悟而返自以為通，豈非愚之甚。函是謂種種攝取各稱智者而實無智。宗泐謂諸外道苦行所成通智是妄非真。名為通達，實則仍在妄想。",
+            "terms": [
+              {
+                "term": "異趣",
+                "explanation": "趨向不同。"
+              },
+              {
+                "term": "通智",
+                "explanation": "外道苦行所得的神通智。"
+              },
+              {
+                "term": "攝取",
+                "explanation": "抓取。"
+              },
+              {
+                "term": "愚之甚",
+                "explanation": "愚昧到極點。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              },
+              {
+                "term": "外道",
+                "explanation": "佛法以外的修學者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55384,7 +58671,7 @@
       "sentence_id": "T16n0670_003_p0105_s004",
       "source_text": "一切癡外道，妄見作所作，有無有品論，彼悉無解脫。",
       "source_hash": "sha256:e2b992b5b864",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55431,6 +58718,45 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "一切愚癡的外道，虛妄地看見能作與所作，在有與無的兩類論議中，他們全都沒有解脫。",
+            "colloquial_translation": "所有迷昧的外道，錯把造作者與被造物當成實有，一直在「有」「無」兩類說法上打轉，沒有一個能解脫。",
+            "dharma_analysis": "此四句斥作所作之見。宗泐謂此二句是結斥外計，以能作所作為妄。函是謂作者即所計因相，所作即因所生法，總墮有無二品。德清謂此類妄計皆由不聞真實智慧，但依名言妄想而立。",
+            "terms": [
+              {
+                "term": "能作",
+                "explanation": "妄計在因緣之外別有造物主宰，能生萬法，經中破其無因。"
+              },
+              {
+                "term": "所作",
+                "explanation": "由業力造作而成的果報現象，皆屬有為遷流，無有自性可得。"
+              },
+              {
+                "term": "品論",
+                "explanation": "分類立說的論議。"
+              },
+              {
+                "term": "名言",
+                "explanation": "語言名稱只是隨俗施設的假名，指向實相卻不等同實相本身。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55438,7 +58764,7 @@
       "sentence_id": "T16n0670_003_p0105_s005",
       "source_text": "凡愚樂妄想，不聞真實慧，言語三苦本，真實滅苦因。",
       "source_hash": "sha256:cc415de434da",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55491,6 +58817,45 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "凡夫愚人喜樂虛妄分別，不聽聞真實的智慧；言語是三種苦的根本，真實則是滅苦的原因。",
+            "colloquial_translation": "一般迷昧的人喜歡胡思亂想，不去聽真正的智慧；口頭的言說是三種痛苦的根源，看見真實才能把苦滅掉。",
+            "dharma_analysis": "偈中以言語與真實對舉。德清謂不依真實而依言語，正謂以苦捨苦，悉無解脫。函是謂若見真實則諸妄頓息即滅苦因。宗泐謂妄想出於言論為苦本，真實反於妄想故為滅苦之因。言與實之分正是苦樂所由。",
+            "terms": [
+              {
+                "term": "三苦",
+                "explanation": "苦苦、壞苦、行苦。"
+              },
+              {
+                "term": "以苦捨苦",
+                "explanation": "用苦的方式去離苦。"
+              },
+              {
+                "term": "頓息",
+                "explanation": "當下停息。"
+              },
+              {
+                "term": "言論",
+                "explanation": "依名句文身施設之論說，僅為指月之指，不可執為實義。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55498,7 +58863,7 @@
       "sentence_id": "T16n0670_003_p0105_s006",
       "source_text": "譬如鏡中像，雖現而非有，於妄想心鏡，愚夫見有二。",
       "source_hash": "sha256:5475272ee456",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55544,6 +58909,45 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "譬如鏡子裡的影像，雖然顯現而並非實有，在虛妄分別的心鏡中，愚人見到有二。",
+            "colloquial_translation": "就像鏡中的影子，看得見卻不是真的存在；在胡思亂想的心鏡上，愚昧的人以為有兩樣東西。",
+            "dharma_analysis": "以鏡像喻諸法。德清謂此喻顯如實行，三界五蘊根塵諸法本來不有，如鏡中像。函是謂鏡喻自心，像喻自心所現色心境界。宗泐謂鏡以喻心、像以喻鏡中所見，見有心外法而起分別。見二即是妄。",
+            "terms": [
+              {
+                "term": "心鏡",
+                "explanation": "以鏡比心。"
+              },
+              {
+                "term": "根塵",
+                "explanation": "眼耳等六種感官與色聲等六種境界相對，觸發識心分別取相。"
+              },
+              {
+                "term": "心外法",
+                "explanation": "被誤認在心之外的事物。"
+              },
+              {
+                "term": "如鏡中像",
+                "explanation": "似有而非有。"
+              },
+              {
+                "term": "五蘊",
+                "explanation": "色受想行識。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55551,7 +58955,7 @@
       "sentence_id": "T16n0670_003_p0105_s007",
       "source_text": "不識心及緣，則起二妄想，了心及境界，妄想則不生。",
       "source_hash": "sha256:ad1f5de9cb8b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55604,6 +59008,45 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "不認識心與所緣，就會生起兩種虛妄分別；明瞭心與境界，虛妄分別就不生起。",
+            "colloquial_translation": "弄不清自己的心和心所攀的對象，就生出兩邊的妄想；一旦看透心與境，妄想便不再冒出來。",
+            "dharma_analysis": "識與不識，決定妄想起滅。德清謂以不知心境本來寂滅，故妄起二見；若了唯心現量，能所雙忘，妄想即不生。函是謂心與境界其性無二。宗泐謂緣即境，若了心境一如，妄從何起。",
+            "terms": [
+              {
+                "term": "緣",
+                "explanation": "所攀緣的境。"
+              },
+              {
+                "term": "能所雙忘",
+                "explanation": "能緣所緣俱泯。"
+              },
+              {
+                "term": "心境一如",
+                "explanation": "心與境本無二致。"
+              },
+              {
+                "term": "二見",
+                "explanation": "落於兩邊的見解。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55611,7 +59054,7 @@
       "sentence_id": "T16n0670_003_p0105_s008",
       "source_text": "心者即種種，遠離相所相，事現而無現，如彼愚妄想。",
       "source_hash": "sha256:f375d3c6a311",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55658,6 +59101,41 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "心就是種種事相，遠離能相與所相，事相顯現而沒有實在的顯現，就像那愚人的虛妄分別。",
+            "colloquial_translation": "一切種種都不外是心，超出能標誌與被標誌的分別，事物看似出現卻並非實有，如同愚人的妄想一般。",
+            "dharma_analysis": "偈顯唯心之義。德清謂一切諸法既唯心現，種種即心、心即種種，雖現而無現。函是謂了則種種皆心，能所俱忘，如幻如電，不可有無。宗泐謂諸境唯心則無能相所相。現而無現正是不落有無。",
+            "terms": [
+              {
+                "term": "能相所相",
+                "explanation": "能表現與所表現的相。"
+              },
+              {
+                "term": "如幻如電",
+                "explanation": "像幻化和閃電般無實。"
+              },
+              {
+                "term": "唯心現",
+                "explanation": "唯自心所顯。"
+              },
+              {
+                "term": "現而無現",
+                "explanation": "顯現卻無實體。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55665,7 +59143,7 @@
       "sentence_id": "T16n0670_003_p0105_s009",
       "source_text": "三有惟妄想，外義悉無有，妄想種種現，凡愚不能了。",
       "source_hash": "sha256:19b6a149ff5b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55711,6 +59189,45 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie",
+            "hanshan_lengqie_ji"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "三有只是虛妄分別，心外的境義全都沒有，虛妄分別變現出種種事相，愚人凡夫不能明瞭。",
+            "colloquial_translation": "欲界、色界、無色界不過是妄想所成，心外根本沒有實在的東西，是妄想變出千差萬別，迷昧的人卻看不透。",
+            "dharma_analysis": "偈言三界唯妄想。函是謂三有諸法皆由內識變似有外境生，實無別義。宗泐謂三界六道生死皆無實體，但由妄想見種種外境。德清謂三界唯心但妄想見，實無外境與心為緣。愚人於此妄生分別。",
+            "terms": [
+              {
+                "term": "三有",
+                "explanation": "欲有、色有、無色有。"
+              },
+              {
+                "term": "外義",
+                "explanation": "心外的實物。"
+              },
+              {
+                "term": "內識",
+                "explanation": "藏識等內在心識，境界由其變現而有，並非心外別有實物對應。"
+              },
+              {
+                "term": "六道",
+                "explanation": "天、人、阿修羅、畜生、餓鬼、地獄。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55718,7 +59235,7 @@
       "sentence_id": "T16n0670_003_p0105_s010",
       "source_text": "經經說妄想，終不出於名，若離於言語，亦無有所說。」",
       "source_hash": "sha256:f8ec507108a4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55765,6 +59282,41 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_lengqie_ji",
+            "hanshi_lengqie_xinyin",
+            "zongle_ruqi_lengqie_zhujie"
+          ],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "各部經典所說的虛妄分別，終究不出於名稱；如果離開言語，也就沒有所說的了。」",
+            "colloquial_translation": "經典裡講的種種妄想，說到底只是名字而已；要是拿掉言語，也就沒什麼可講的了。」",
+            "dharma_analysis": "偈末以名言收束。德清謂此頌結示諸法但以名言為體，若達名言體空，妄想諸法皆不可得。函是謂妄想既虛，說亦非有，若緣聖教而執，即成執藥成病。宗泐謂能了言說而無言說，則所說之法亦不可得。",
+            "terms": [
+              {
+                "term": "體空",
+                "explanation": "諸法本體了無自性，當體即空，故能隨緣變現而不礙作用。"
+              },
+              {
+                "term": "執藥成病",
+                "explanation": "把治病的法執為病。"
+              },
+              {
+                "term": "能了言說",
+                "explanation": "懂得言說的性質。"
+              },
+              {
+                "term": "妄想",
+                "explanation": "虛妄分別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -55772,7 +59324,7 @@
       "sentence_id": "T16n0670_003_p0106_s001",
       "source_text": "楞伽阿跋多羅寶經卷第三",
       "source_hash": "sha256:a832aa57e9c6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -55815,6 +59367,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T10:32:12+08:00",
+          "content": {
+            "literal_translation": "《楞伽阿跋多羅寶經》卷第三終。",
+            "colloquial_translation": "《楞伽阿跋多羅寶經》第三卷到此。",
+            "dharma_analysis": "這一行是經本卷尾的題名，記明部帙為楞伽阿跋多羅寶經、卷次為第三。它屬於經典的編次記錄，沒有另立法義主張。讀者憑此知道前面偈頌歸在這一卷之末。卷帙分明，翻檢可尋，亦便於後人稽考引用。",
+            "terms": [
+              {
+                "term": "部帙",
+                "explanation": "經典的部類卷冊。"
+              },
+              {
+                "term": "卷次",
+                "explanation": "第幾卷。"
+              },
+              {
+                "term": "編次",
+                "explanation": "結集者依義理淺深排定經文章節，使讀者循序入於甚深法。"
+              },
+              {
+                "term": "阿跋多羅",
+                "explanation": "梵語，意為入。"
+              }
+            ]
+          }
         }
       ]
     }
