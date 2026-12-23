@@ -14,7 +14,26 @@
    ],
    "batch_count": 20,
    "sentence_count": 600,
-   "status": "checkpoint"
+   "status": "checkpoint",
+   "rework_done": true,
+   "rework_report": {
+    "attribution_gate": [
+     "掃描 600 句",
+     "C 無內容歸屬尾巴：0 句 → []",
+     "A 無引據卻有歸屬：0 句 → []",
+     "R 重複歸屬尾巴（>=3 句）：0 種",
+     "閘門通過：無引據歸屬 0 句。"
+    ],
+    "validator": "005、006、007、008、009、013 六批自檢器全部 PASS",
+    "same_type_review": [
+     "六批 180 句逐句對讀本句摘錄範圍內的判釋：歸屬主張補完整判釋句引文，查無者刪改",
+     "法數總名逐項展開：三災五濁、十惡業道、五無間、十二緣、四靜慮、五趣、五取蘊、六境、三行、神變三種等",
+     "主語與過去／現在定性：p0008_s003、p0008_s012 依判釋改正",
+     "p0011_s001 本句無直解，撤去弘一歸屬，改標 insufficient_excerpt",
+     "p0046_s004 等未在返工清單的句子亦依同型缺陷修訂"
+    ],
+    "token_usage": "本端讀不到 /usage 週額度；返工階段 session token（由第1段上傳後的對話紀錄加總）：輸入 50、輸出 49181、快取寫入 226799、快取讀取 3922701"
+   }
   },
   {
    "segment": 2,
@@ -90,8 +109,8 @@
    "status": "done",
    "output_file": "output/shilun/out-batch-005.json",
    "self_check": "pass",
-   "retries": 2,
-   "note": "已產出待驗收；retries 為依驗證輪次的約數"
+   "retries": 3,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數；第49號裁決返工重譯並全批同型自查，已重交"
   },
   "006": {
    "segment": 1,
@@ -99,8 +118,8 @@
    "status": "done",
    "output_file": "output/shilun/out-batch-006.json",
    "self_check": "pass",
-   "retries": 3,
-   "note": "已產出待驗收；retries 為依驗證輪次的約數"
+   "retries": 5,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數；第49號裁決返工重譯並全批同型自查，已重交"
   },
   "007": {
    "segment": 1,
@@ -108,8 +127,8 @@
    "status": "done",
    "output_file": "output/shilun/out-batch-007.json",
    "self_check": "pass",
-   "retries": 3,
-   "note": "已產出待驗收；retries 為依驗證輪次的約數"
+   "retries": 6,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數；第49號裁決返工重譯並全批同型自查，已重交"
   },
   "008": {
    "segment": 1,
@@ -117,8 +136,8 @@
    "status": "done",
    "output_file": "output/shilun/out-batch-008.json",
    "self_check": "pass",
-   "retries": 4,
-   "note": "已產出待驗收；retries 為依驗證輪次的約數"
+   "retries": 6,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數；第49號裁決返工重譯並全批同型自查，已重交"
   },
   "009": {
    "segment": 1,
@@ -126,8 +145,8 @@
    "status": "done",
    "output_file": "output/shilun/out-batch-009.json",
    "self_check": "pass",
-   "retries": 4,
-   "note": "已產出待驗收；retries 為依驗證輪次的約數；上傳前人工歸屬覆核修正 p0020_s015、p0021_s005、p0022_s002 三處超出該句引文範圍的夢參說法"
+   "retries": 7,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數；上傳前人工歸屬覆核修正 p0020_s015、p0021_s005、p0022_s002 三處超出該句引文範圍的夢參說法；第49號裁決返工重譯並全批同型自查，已重交"
   },
   "010": {
    "segment": 1,
@@ -162,8 +181,8 @@
    "status": "done",
    "output_file": "output/shilun/out-batch-013.json",
    "self_check": "pass",
-   "retries": 4,
-   "note": "已產出待驗收；retries 為依驗證輪次的約數"
+   "retries": 5,
+   "note": "已產出待驗收；retries 為依驗證輪次的約數；第49號裁決返工重譯並全批同型自查，已重交"
   },
   "014": {
    "segment": 1,
@@ -697,5 +716,5 @@
    "note": ""
   }
  },
- "last_msg_read": 48
+ "last_msg_read": 49
 }
