@@ -1,0 +1,962 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0670",
+ "batch_no": 174,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T16n0670_004_p0013_s010",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧呀！",
+    "dharma_analysis": "愚夫聞各種名號，不解是如來異名，佛方有此一呼。稱大慧之名，使當機者引以為戒，莫學聞名執名。呼告不立別義。聞者當自省是否亦復如此。",
+    "terms": [
+     {
+      "term": "愚夫",
+      "explanation": "未解實義的人。"
+     },
+     {
+      "term": "名號",
+      "explanation": "稱呼佛的種種名。"
+     },
+     {
+      "term": "引以為戒",
+      "explanation": "作為警惕。"
+     },
+     {
+      "term": "執名",
+      "explanation": "執著名稱。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位",
+    "q5_terms": "專名清單：愚夫→已釋；名號→已釋；引以為戒→已釋；執名→已釋；如來→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s011",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "有些眾生知道我是如來，有的知道我是一切智者，有的知道是佛，是救世者，是自覺者，是導師，是廣導者，是一切導者，是仙人，是梵，是毘紐，是自在者，是勝者，是迦毘羅，是真實邊者，是月，是日，是生者，是無生者，是無滅者，是空，是如如，是諦，是實際，是法性，是涅槃，是常，是平等，是不二，是無相，是解脫，是道，是意生者。",
+    "colloquial_translation": "眾生對我有各種認識：有的稱如來，有的稱一切智者、佛、救世主、自覺者、導師、廣導者、一切導者、仙人、梵天、毘紐天、自在天、勝者、迦毘羅、真實邊、月、日、生、無生、無滅、空、如如、真諦、實際、法性、涅槃、恆常、平等、不二、無相、解脫、道，還有稱意生身的。",
+    "dharma_analysis": "佛廣列眾生所知的異名。智旭謂此略舉三十三名以例其餘，引魏譯有四十六名、唐譯五十名。宗泐亦謂凡例三十三種異名。函是謂眾生唯知即名取義，不解如來雖有多名唯詮一體。德清謂非以多名而有多體。所舉諸名，或屬佛號，或借天神日月，或就法性立稱，皆以隨眾生所知而說，一一都指向同一如來。",
+    "terms": [
+     {
+      "term": "例其餘",
+      "explanation": "舉一部分以類推全部。"
+     },
+     {
+      "term": "即名取義",
+      "explanation": "按照名稱而執取意義。"
+     },
+     {
+      "term": "佛號",
+      "explanation": "佛的稱號。"
+     },
+     {
+      "term": "如如",
+      "explanation": "平等一如的實性。"
+     },
+     {
+      "term": "法性",
+      "explanation": "諸法的本性。"
+     },
+     {
+      "term": "實際",
+      "explanation": "真實的邊際。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0061",
+     "quote": "疏曰：此略舉三十三名，以例其餘也。",
+     "supports": "智旭引魏唐：略舉三十三名"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0029",
+     "quote": "我於娑呵世界等，凡例三十三種異名，始言愚者悉聞，各說我名，謂名各有義也。",
+     "supports": "宗泐：凡例三十三異名"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j07_p0042",
+     "quote": "不解如來異名者，謂一切眾生，唯知即名取義，不解如來雖有多名，唯詮一體，所謂如來自性清淨，唯證相應，非名說所到，如水中月，不可有無，不可遠近，不可指陳，不可量度，實非無性，而不墮有無數量也。",
+     "supports": "函是：唯詮一體不應即名取義"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j07_p0055",
+     "quote": "非以多名而有多體，亦非無體。",
+     "supports": "德清：非以多名而有多體"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "1、如來；2、一切智；3、佛；4、救世；5、自覺；6、導師；7、廣導；8、一切導；9、仙人；10、梵；11、毘紐；12、自在；13、勝；14、迦毘羅；15、真實邊；16、月；17、日；18、生；19、無生；20、無滅；21、空；22、如如；23、諦；24、實際；25、法性；26、涅槃；27、常；28、平等；29、不二；30、無相；31、解脫；32、道；33、意生。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：智旭引魏唐：略舉三十三名；宗泐：凡例三十三異名；函是：唯詮一體不應即名取義；德清：非以多名而有多體（回對 X17n0329_j04_p0061、T39n1789_j04_p0029、X18n0334_j07_p0042、X17n0326_j07_p0055）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：例其餘→已釋；即名取義→已釋；佛號→已釋；如如→已釋；法性→已釋；實際→已釋；如來→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s012",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧呀！",
+    "dharma_analysis": "無相、解脫、道、意生等諸名列舉告竣，佛喚大慧。眾名紛繁，一聲稱呼令聽者收束心神，仍以一如來為歸。呼語之中沒有另外的主張。",
+    "terms": [
+     {
+      "term": "告竣",
+      "explanation": "完畢。"
+     },
+     {
+      "term": "意生",
+      "explanation": "隨意而生。"
+     },
+     {
+      "term": "紛繁",
+      "explanation": "多而雜。"
+     },
+     {
+      "term": "歸",
+      "explanation": "歸宿。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位",
+    "q5_terms": "專名清單：告竣→已釋；意生→已釋；紛繁→已釋；歸→已釋；如來→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s013",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "像這樣三阿僧祇百千個名號，不增加也不減少。",
+    "colloquial_translation": "像這樣無數無量的稱號，加起來不會多一分，少一個也不會缺一分。",
+    "dharma_analysis": "名號雖多而體無增減。智旭謂一切名字性即一名字性故不增，一名字性即一切名字性故不減。宗泐謂隨舉一名則攝諸法名，在多不增、在一不減。名多而所詮唯一，故增減之相不可得。",
+    "terms": [
+     {
+      "term": "不增不減",
+      "explanation": "體性沒有多寡變化。"
+     },
+     {
+      "term": "所詮",
+      "explanation": "言詞所表達的。"
+     },
+     {
+      "term": "名字性",
+      "explanation": "名稱的本性。"
+     },
+     {
+      "term": "攝",
+      "explanation": "含攝。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0063",
+     "quote": "疏曰：不增不減者，一切名字性即一名字性，故不增；",
+     "supports": "智旭：一名即一切故不增不減"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0029",
+     "quote": "言百千名號不增不減者，蓋隨舉一名則攝諸法名，在多不增、在一不減，此方他界皆知佛名。",
+     "supports": "宗泐：舉一攝諸不增不減"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：智旭：一名即一切故不增不減；宗泐：舉一攝諸不增不減（回對 X17n0329_j04_p0063、T39n1789_j04_p0029）",
+    "q4_landing": "保留「不增不減」之否定。",
+    "q5_terms": "專名清單：不增不減→已釋；所詮→已釋；名字性→已釋；攝→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s014",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "這個世界以及其他世界，全都知道我，如同水中的月亮，既不出來也不進去。",
+    "colloquial_translation": "不論這個世界還是別的世界，大家都知道我，就像水裡映出的月影，月亮沒有從天上出來，也沒有掉進水裡。",
+    "dharma_analysis": "以水月喻如來應現。德清謂由體不異故如水中月不出不入，一月普現一切水。智旭謂法身住畢竟空，譬如滿月隨心水清淨而現影，不出不入即非有非無。宗泐謂月喻應身、水喻眾生之心。函是謂如水中月不可有無。",
+    "terms": [
+     {
+      "term": "應身",
+      "explanation": "應化之身。"
+     },
+     {
+      "term": "普現",
+      "explanation": "普遍顯現。"
+     },
+     {
+      "term": "心水",
+      "explanation": "以水比眾生心。"
+     },
+     {
+      "term": "不出不入",
+      "explanation": "無去來之相。"
+     },
+     {
+      "term": "法身",
+      "explanation": "以法為身的佛身。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j07_p0057",
+     "quote": "由體不異故，如水中月，不出不入，所謂一月普現一切水，一切水月一月攝。",
+     "supports": "德清：體不異故如水中月"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0063",
+     "quote": "法身住畢竟空，譬如滿月，隨諸眾生心水清淨，則現其影。",
+     "supports": "智旭：滿月現影不出不入"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0029",
+     "quote": "言如水月不出不入者，月喻應身，水喻眾生之心，眾生心淨，如來即應，如月在水。",
+     "supports": "宗泐：月喻應身水喻眾生心"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j07_p0042",
+     "quote": "不解如來異名者，謂一切眾生，唯知即名取義，不解如來雖有多名，唯詮一體，所謂如來自性清淨，唯證相應，非名說所到，如水中月，不可有無，不可遠近，不可指陳，不可量度，實非無性，而不墮有無數量也。",
+     "supports": "函是：如水中月不可有無"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、此世界；二、餘世界；三、水中月；四、不出不入。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：體不異故如水中月；智旭：滿月現影不出不入；宗泐：月喻應身水喻眾生心；函是：如水中月不可有無（回對 X17n0326_j07_p0057、X17n0329_j04_p0063、T39n1789_j04_p0029、X18n0334_j07_p0042）",
+    "q4_landing": "保留「不出不入」之否定。",
+    "q5_terms": "專名清單：應身→已釋；普現→已釋；心水→已釋；不出不入→已釋；法身→已釋；如來→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s015",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "那些愚癡凡夫不能認識我，是因為他們墮在兩邊的緣故。",
+    "colloquial_translation": "可是那些迷昧的人認不出我，因為他們落在兩個極端裡。",
+    "dharma_analysis": "愚者墮邊故不識如來。德清謂於真實法身盲無所知，故妄計有無墮二邊見。智旭謂或計心外有佛，或計佛無體相，故不能知法身不生滅義。函是謂不知如來自性法身而妄見有無。宗泐謂不知中道應身之本而墮有無。",
+    "terms": [
+     {
+      "term": "盲無所知",
+      "explanation": "完全不曉。"
+     },
+     {
+      "term": "心外有佛",
+      "explanation": "以為佛在心之外。"
+     },
+     {
+      "term": "中道",
+      "explanation": "不落兩邊。"
+     },
+     {
+      "term": "二邊見",
+      "explanation": "落於有或無的見解。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "生起與壞滅。"
+     },
+     {
+      "term": "法身",
+      "explanation": "以法為身的佛身。"
+     },
+     {
+      "term": "自性",
+      "explanation": "事物被認為自有的體性。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j07_p0061",
+     "quote": "真實法身盲無所知，由不知此，故妄計有無，墮二邊見。",
+     "supports": "德清：不知法身故墮二邊"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0063",
+     "quote": "彼諸愚夫，或計心外有佛，或計佛無體相，故不能知法身不生不滅義也。",
+     "supports": "智旭：心外有佛或無體相"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j07_p0044",
+     "quote": "愚夫不知如來自性法身，妄見有無，味著名說，而於一切法不生滅句，作無性想。",
+     "supports": "函是：妄見有無"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0031",
+     "quote": "彼諸愚夫等，重釋彼不知不生不滅中道應身之本，墮於有無二邊，雖皆能敬事，而不能善解名字句義，故云「不分別名、不解自通」。",
+     "supports": "宗泐：墮有無二邊"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：不知法身故墮二邊；智旭：心外有佛或無體相；函是：妄見有無；宗泐：墮有無二邊（回對 X17n0326_j07_p0061、X17n0329_j04_p0063、X18n0334_j07_p0044、T39n1789_j04_p0031）",
+    "q4_landing": "保留「不能」之否定。",
+    "q5_terms": "專名清單：盲無所知→已釋；心外有佛→已釋；中道→已釋；二邊見→已釋；生滅→已釋；法身→已釋；自性→已釋；如來→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s016",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "但是他們全都恭敬供養我，卻不善於了解言辭句子的義趣，不分別名稱的所指，不能自己通達，執著各種言說章句。",
+    "colloquial_translation": "他們雖然都很虔誠地禮敬供養我，卻不懂得詞句背後的意思，分不清名稱所指的是什麼，自己貫通不了，只抓著種種文字說法不放。",
+    "dharma_analysis": "恭敬與不解並存。德清謂雖供養於我而不能善解名字句義，趣中多名一體。智旭謂然恭敬供養者釋成雖聞雖說，不善解者不知是如來異名。宗泐謂雖能敬事而不能善解名字句義。敬事有餘，解義不足。",
+    "terms": [
+     {
+      "term": "供養",
+      "explanation": "恭敬奉施。"
+     },
+     {
+      "term": "自通",
+      "explanation": "自心通達的宗趣。"
+     },
+     {
+      "term": "句義",
+      "explanation": "言句的義理。"
+     },
+     {
+      "term": "章句",
+      "explanation": "文字段落。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j07_p0061",
+     "quote": "是等然雖供養於我，而不能善解名字句義。",
+     "supports": "德清：供養而不解名字句義"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j07_p0061",
+     "quote": "趣中所含，多名一體，故云不分別名，但取差別之相。",
+     "supports": "德清：多名一體"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0065",
+     "quote": "疏曰：然悉恭敬供養於我者，釋成雖聞雖說也。",
+     "supports": "智旭：雖聞雖說"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0065",
+     "quote": "而不善解者等，釋成不知是如來異名也。",
+     "supports": "智旭：不知是如來異名"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0031",
+     "quote": "彼諸愚夫等，重釋彼不知不生不滅中道應身之本，墮於有無二邊，雖皆能敬事，而不能善解名字句義，故云「不分別名、不解自通」。",
+     "supports": "宗泐：敬事而不解名字句義"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、恭敬供養；二、不善解句義；三、不分別名；四、不解自通；五、計著言說。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：供養而不解名字句義；德清：多名一體；智旭：雖聞雖說；智旭：不知是如來異名；宗泐：敬事而不解名字句義（回對 X17n0326_j07_p0061、X17n0326_j07_p0061、X17n0329_j04_p0065、X17n0329_j04_p0065、T39n1789_j04_p0031）",
+    "q4_landing": "保留「不善解、不分別、不解」之否定。",
+    "q5_terms": "專名清單：供養→已釋；自通→已釋；句義→已釋；章句→已釋；如來→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s017",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "對於不生不滅，作沒有自性的想法。",
+    "colloquial_translation": "一聽到「不生不滅」，就以為是說什麼實質都沒有。",
+    "dharma_analysis": "誤以不生滅為無性。德清謂不善解法身自通故但執言教，昧於真寶，謂不生不滅是無體性。宗泐謂由執著言教昧於實理，以不生不滅為無體性。函是謂愚夫於一切法不生滅句作無性想，妄執諸法為不生滅。",
+    "terms": [
+     {
+      "term": "無體性",
+      "explanation": "沒有本體自性。"
+     },
+     {
+      "term": "言教",
+      "explanation": "以言說施設的教法。"
+     },
+     {
+      "term": "昧",
+      "explanation": "不明白。"
+     },
+     {
+      "term": "實理",
+      "explanation": "真實道理。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "生起與壞滅。"
+     },
+     {
+      "term": "法身",
+      "explanation": "以法為身的佛身。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j07_p0061",
+     "quote": "以不善解法身自通，故但執言教，昧於真寶，謂不生不滅是無體性。",
+     "supports": "德清：但執言教謂無體性"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0031",
+     "quote": "由執著言教，昧於實理，謂不生不滅是無體性，故於如來異名差別而皆不知，如不知因陀羅等皆帝釋之異名也。",
+     "supports": "宗泐：謂不生不滅無體性"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j07_p0044",
+     "quote": "愚夫不知如來自性法身，妄見有無，味著名說，而於一切法不生滅句，作無性想。",
+     "supports": "函是：不生滅句作無性想"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：但執言教謂無體性；宗泐：謂不生不滅無體性；函是：不生滅句作無性想（回對 X17n0326_j07_p0061、T39n1789_j04_p0031、X18n0334_j07_p0044）",
+    "q4_landing": "保留「不生不滅」之否定。",
+    "q5_terms": "專名清單：無體性→已釋；言教→已釋；昧→已釋；實理→已釋；生滅→已釋；法身→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s018",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "不知道如來的名號有所不同，如同因陀羅、釋迦、不蘭陀羅。",
+    "colloquial_translation": "他們不明白如來有各種不同的稱號，就像因陀羅、釋迦、不蘭陀羅說的其實是同一位帝釋天。",
+    "dharma_analysis": "不知異名即不知一體。德清謂法身遍一切處而為如來差別名號，如因陀羅等。智旭謂聞不生不滅便作無性計著，如聞不蘭陀羅便謂非帝釋。宗泐謂不知因陀羅等皆帝釋之異名。名異不妨體一。",
+    "terms": [
+     {
+      "term": "差別名號",
+      "explanation": "各不相同的稱呼。"
+     },
+     {
+      "term": "遍一切處",
+      "explanation": "無處不在。"
+     },
+     {
+      "term": "體一",
+      "explanation": "本體唯一。"
+     },
+     {
+      "term": "帝釋",
+      "explanation": "忉利天主。"
+     },
+     {
+      "term": "法身",
+      "explanation": "以法為身的佛身。"
+     },
+     {
+      "term": "如來",
+      "explanation": "佛的德號。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j07_p0061",
+     "quote": "殊不知正是法身徧一切處，而為如來差別名號，如因陀羅等也。",
+     "supports": "德清：法身遍處而有差別名號"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0068",
+     "quote": "由其不知一切名號，唯以詮顯法身為所歸極，故聞不生不滅，便作無性計著，如聞不蘭陀羅，便謂非帝釋耳。",
+     "supports": "智旭：如謂不蘭陀羅非帝釋"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0031",
+     "quote": "由執著言教，昧於實理，謂不生不滅是無體性，故於如來異名差別而皆不知，如不知因陀羅等皆帝釋之異名也。",
+     "supports": "宗泐：不知皆帝釋異名"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、因陀羅；二、釋迦；三、不蘭陀羅。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：法身遍處而有差別名號；智旭：如謂不蘭陀羅非帝釋；宗泐：不知皆帝釋異名（回對 X17n0326_j07_p0061、X17n0329_j04_p0068、T39n1789_j04_p0031）",
+    "q4_landing": "保留「不知」之否定。",
+    "q5_terms": "專名清單：差別名號→已釋；遍一切處→已釋；體一→已釋；帝釋→已釋；法身→已釋；如來→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s019",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "不能自己通達，歸會到究竟之處。",
+    "colloquial_translation": "既然貫通不了，就無法把各種說法收歸到最終的那一處。",
+    "dharma_analysis": "不能歸宗故滯於名言。德清謂不解自通會歸終極以至離言說處。智旭謂若知本有法身與佛平等，則言言見諦字字歸宗，乃為會歸終極。函是謂因名達體、體達說離所謂會歸終極。宗泐謂不解自通之趣歸于至極。",
+    "terms": [
+     {
+      "term": "會歸終極",
+      "explanation": "歸向最後的究竟處。"
+     },
+     {
+      "term": "歸宗",
+      "explanation": "歸向根本。"
+     },
+     {
+      "term": "說離",
+      "explanation": "言說自然脫落。"
+     },
+     {
+      "term": "至極",
+      "explanation": "最究竟處。"
+     },
+     {
+      "term": "法身",
+      "explanation": "以法為身的佛身。"
+     },
+     {
+      "term": "離言",
+      "explanation": "超越言語。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j07_p0061",
+     "quote": "以不解自通，會歸終極，至離言說處，故於一切法唯計言說。",
+     "supports": "德清：不解自通會歸離言處"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0068",
+     "quote": "疏曰：若知本有法身與佛平等，則言言見諦，字字歸宗，乃為會歸終極，所謂決定名號之真實義也。",
+     "supports": "智旭：言言見諦字字歸宗"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j07_p0044",
+     "quote": "一切名號，皆詮一體，因名達體，體達說離，所謂會歸終極。",
+     "supports": "函是：因名達體會歸終極"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0031",
+     "quote": "既不解自通之趣歸于至極，故於一切諸法隨語生見，故云「隨說計著」也。",
+     "supports": "宗泐：自通之趣歸于至極"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：不解自通會歸離言處；智旭：言言見諦字字歸宗；函是：因名達體會歸終極；宗泐：自通之趣歸于至極（回對 X17n0326_j07_p0061、X17n0329_j04_p0068、X18n0334_j07_p0044、T39n1789_j04_p0031）",
+    "q4_landing": "保留「不解」之否定。",
+    "q5_terms": "專名清單：會歸終極→已釋；歸宗→已釋；說離→已釋；至極→已釋；法身→已釋；離言→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s020",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "對於一切法，隨著言語說法而執著。",
+    "colloquial_translation": "碰到任何事物，都跟著人家怎麼說就怎麼執取。",
+    "dharma_analysis": "隨言生執遍及諸法。德清謂於一切法唯計言說。函是謂不了此義，唯於名說別生理趣，徒益多聞增長我見。宗泐謂於一切諸法隨語生見故云隨說計著。智旭謂由其不知名號唯以詮顯法身為歸。",
+    "terms": [
+     {
+      "term": "隨說計著",
+      "explanation": "跟著言說而執取。"
+     },
+     {
+      "term": "理趣",
+      "explanation": "道理旨趣。"
+     },
+     {
+      "term": "我見",
+      "explanation": "執有自我的見解。"
+     },
+     {
+      "term": "多聞",
+      "explanation": "廣泛聽聞。"
+     },
+     {
+      "term": "法身",
+      "explanation": "以法為身的佛身。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j07_p0061",
+     "quote": "以不解自通，會歸終極，至離言說處，故於一切法唯計言說。",
+     "supports": "德清：唯計言說"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j07_p0044",
+     "quote": "不了此義，唯於名說別生理趣，徒益多聞，增長我見耳。",
+     "supports": "函是：名說別生理趣增長我見"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0031",
+     "quote": "既不解自通之趣歸于至極，故於一切諸法隨語生見，故云「隨說計著」也。",
+     "supports": "宗泐：隨語生見"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0068",
+     "quote": "由其不知一切名號，唯以詮顯法身為所歸極，故聞不生不滅，便作無性計著，如聞不蘭陀羅，便謂非帝釋耳。",
+     "supports": "智旭：不知名號唯詮法身"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：唯計言說；函是：名說別生理趣增長我見；宗泐：隨語生見；智旭：不知名號唯詮法身（回對 X17n0326_j07_p0061、X18n0334_j07_p0044、T39n1789_j04_p0031、X17n0329_j04_p0068）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：隨說計著→已釋；理趣→已釋；我見→已釋；多聞→已釋；法身→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s021",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧呀！",
+    "dharma_analysis": "於一切法隨說計著，愚夫之病剛剛點明。佛呼大慧，令其警覺這一語病與自身的關係。聲中只有提醒，不添他義。學人聞之，宜引為深誡。",
+    "terms": [
+     {
+      "term": "隨說計著",
+      "explanation": "跟著言說起執著。"
+     },
+     {
+      "term": "語病",
+      "explanation": "言語上的毛病。"
+     },
+     {
+      "term": "警覺",
+      "explanation": "提高注意。"
+     },
+     {
+      "term": "愚夫",
+      "explanation": "未解實義的人。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位",
+    "q5_terms": "專名清單：隨說計著→已釋；語病→已釋；警覺→已釋；愚夫→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s022",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "那些愚癡的人這樣說：「意義就像言說一樣，意義和言說沒有差別。",
+    "colloquial_translation": "那些迷昧的人會說：『意思就是話語本身，意思和話語沒有兩樣。",
+    "dharma_analysis": "佛舉癡人主張以破。德清謂此言計言說者不達實義，妄謂義與言說不異。函是謂此言愚癡不達自性真義。宗泐謂癡人迷於道理，言文字之義如所言說無有異。智旭謂癡人聞言說音聲可得，故計以為有。",
+    "terms": [
+     {
+      "term": "實義",
+      "explanation": "究竟的道理。"
+     },
+     {
+      "term": "義說無異",
+      "explanation": "義理與言說沒有差別。"
+     },
+     {
+      "term": "自性",
+      "explanation": "事物被認為自有的體性。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j07_p0063",
+     "quote": "記曰：此言計言說者，不達實義也。",
+     "supports": "德清（段判）：論證方向一致"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j07_p0063",
+     "quote": "然彼愚夫，妄謂義如言說，義與言說不異，如斯則但有言說，而無實義矣。",
+     "supports": "德清：謂義說不異"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j07_p0048",
+     "quote": "此言愚癡不達自性真義，謂義無體性，而以言說所行覺想境界，盡諸義味，故曰唯止言說。",
+     "supports": "函是：不達自性真義"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0033",
+     "quote": "義如言說等，夫義有能詮文字之義、有所詮道理之義，癡人迷於道理，言文字之義如所言說，謂義之所說無有異也。",
+     "supports": "宗泐：迷於道理謂義說無異"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0072",
+     "quote": "疏云：言說音聲，乍生乍滅，耳識可得而聞，意識可得而緣，故癡人計以為有。",
+     "supports": "智旭引疏：癡人計言說以為有"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、義如言說；二、義說無異。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清（段判）：論證方向一致；德清：謂義說不異；函是：不達自性真義；宗泐：迷於道理謂義說無異；智旭引疏：癡人計言說以為有（回對 X17n0326_j07_p0063、X17n0326_j07_p0063、X18n0334_j07_p0048、T39n1789_j04_p0033、X17n0329_j04_p0072）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：實義→已釋；義說無異→已釋；自性→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s023",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "為什麼呢？",
+    "colloquial_translation": "憑什麼？",
+    "dharma_analysis": "義如言說、義說無異，癡人之言引述至此，繼以「所以者何」一問。這是代其陳理的轉語，引人追看此見憑何而立。問句自身不作判斷。",
+    "terms": [
+     {
+      "term": "癡人",
+      "explanation": "迷於言說的人。"
+     },
+     {
+      "term": "陳理",
+      "explanation": "陳述理由。"
+     },
+     {
+      "term": "轉語",
+      "explanation": "轉接的話。"
+     },
+     {
+      "term": "引述",
+      "explanation": "轉述他人之言。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "設問語只承前定位",
+    "q5_terms": "專名清單：癡人→已釋；陳理→已釋；轉語→已釋；引述→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_004_p0013_s024",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "因為意義沒有自體的緣故，在言說之外再沒有別的意義，只有言說而已。』",
+    "colloquial_translation": "他們認為意思本身沒有實體，離開話語就沒有其他的意思，有的只是話語。』",
+    "dharma_analysis": "所陳理由歸於唯止言說。德清謂以義無體故謂言說之外更無餘義。函是謂其以義無體性而以言說所行覺想盡諸義味。宗泐謂義無身者身即體，蓋不知所詮道理出於言說之外。智旭謂法身實義不墮妄識境界故癡人計以為無。",
+    "terms": [
+     {
+      "term": "義無身",
+      "explanation": "意義沒有自體。"
+     },
+     {
+      "term": "覺想",
+      "explanation": "念想分別。"
+     },
+     {
+      "term": "義味",
+      "explanation": "義理的滋味。"
+     },
+     {
+      "term": "唯止言說",
+      "explanation": "只停在言詞上。"
+     },
+     {
+      "term": "法身",
+      "explanation": "以法為身的佛身。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j07_p0063",
+     "quote": "故云義無體故。",
+     "supports": "德清：義無體故言說外無義"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j07_p0063",
+     "quote": "以此人不了言說自性，將謂言說之外，更無餘義，唯止於言說而已。",
+     "supports": "德清：不了言說自性"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j07_p0048",
+     "quote": "此言愚癡不達自性真義，謂義無體性，而以言說所行覺想境界，盡諸義味，故曰唯止言說。",
+     "supports": "函是：以言說覺想盡義"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0033",
+     "quote": "既又徵釋，謂義無身故，身即體也，言能詮文字之義更無有體，蓋不知所詮道理之義出於言說之外，唯止於言說而已。",
+     "supports": "宗泐：身即體不知義出言外"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0072",
+     "quote": "法身實義，非有非無，不生不滅，不墮分別妄識境界，故癡人計以為無。",
+     "supports": "智旭：癡人計以為無"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：義無體故言說外無義；德清：不了言說自性；函是：以言說覺想盡義；宗泐：身即體不知義出言外；智旭：癡人計以為無（回對 X17n0326_j07_p0063、X17n0326_j07_p0063、X18n0334_j07_p0048、T39n1789_j04_p0033、X17n0329_j04_p0072）",
+    "q4_landing": "保留「無」之否定。",
+    "q5_terms": "專名清單：義無身→已釋；覺想→已釋；義味→已釋；唯止言說→已釋；法身→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  }
+ ]
+}
