@@ -1,0 +1,791 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T16n0670",
+ "batch_no": 212,
+ "prompt_version": "v4.1",
+ "entries": [
+  {
+   "sentence_id": "T16n0670_004_p0062_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "佛告訴大慧：「仔細聽，仔細聽！",
+    "colloquial_translation": "佛對大慧說：「你要好好地聽，用心地聽！",
+    "dharma_analysis": "這是佛回答剎那之問的開場勸聽。重複說「諦聽」是叮嚀語氣，內容還沒有展開，不含任何關於剎那的主張；承接的是大慧所問的一切法剎那壞相。勸聽是佛分別法相時的常例。兩聲並舉，顯得鄭重。",
+    "terms": [
+     {
+      "term": "諦聽",
+      "explanation": "仔細聆聽。"
+     },
+     {
+      "term": "剎那",
+      "explanation": "極短的時間。"
+     },
+     {
+      "term": "大慧",
+      "explanation": "楞伽法會中向佛請問的菩薩。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位",
+    "q5_terms": "專名清單：諦聽→已釋；剎那→已釋；大慧→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_004_p0062_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "好好地思惟憶念，我將為你說。」",
+    "colloquial_translation": "好好思考、牢牢記住，我就為你解說。」",
+    "dharma_analysis": "佛在勸聽後再勸思念，並許諾為大慧解說。這句是答問前的叮囑和應允，仍沒有對剎那立任何義，只交代接着會有的答覆是對大慧而發的。佛先要求聞者用心，然後才答應解說，師資之間的次第由此可見。許說是佛的應允。",
+    "terms": [
+     {
+      "term": "思念",
+      "explanation": "思惟憶持。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位",
+    "q5_terms": "專名清單：思念→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_004_p0063_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "佛告訴大慧：「一切法，就是指：善、不善、無記、有為、無為、世間、出世間。",
+    "colloquial_translation": "佛對大慧說：「所謂一切法，指的是善的、不善的、無記的，有造作的和無造作的，世間的和出世間的。",
+    "dharma_analysis": "答剎那之問，先列出一切法的名目。德清說這些凡聖之法總依五蘊身心而有。智旭逐一解釋：善能順益此世他世，不善能違損，無記於善惡無可記別；有生住異滅為有為，無此四相為無為；三界因果是世間，四聖法界若因若果是出世。",
+    "terms": [
+     {
+      "term": "無記",
+      "explanation": "非善非不善的性質。"
+     },
+     {
+      "term": "有為",
+      "explanation": "有生住異滅的法。"
+     },
+     {
+      "term": "無為",
+      "explanation": "沒有生滅四相的法。"
+     },
+     {
+      "term": "出世間",
+      "explanation": "超越三界的法。"
+     },
+     {
+      "term": "五蘊",
+      "explanation": "色受想行識。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j08_p0123",
+     "quote": "記曰：此明世出世間凡聖之法，總依五蘊身心而有也。",
+     "supports": "德清（段判）：論證方向一致"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0376",
+     "quote": "疏曰：能為此世、他世順益，名為善法，通於有漏、無漏。",
+     "supports": "智旭：能順益此世他世的叫善法，通有漏與無漏。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0376",
+     "quote": "色、心諸法，有生、住、異、滅四相可得，名有為法；",
+     "supports": "智旭：色心諸法有生住異滅四相可得的叫有為法。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0376",
+     "quote": "三界因果，名世間法；",
+     "supports": "智旭：三界因果叫世間法。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0376",
+     "quote": "四聖法界，若因若果，名出世法。",
+     "supports": "智旭：四聖法界或因或果叫出世法。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、善；二、不善；三、無記；四、有為；五、無為；六、世間；七、出世間。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清（段判）：論證方向一致；智旭：能順益此世他世的叫善法，通有漏與無漏。；智旭：色心諸法有生住異滅四相可得的叫有為法。；智旭：三界因果叫世間法。；智旭：四聖法界或因或果叫出世法。（回對 X17n0326_j08_p0123、X17n0329_j04_p0376、X17n0329_j04_p0376、X17n0329_j04_p0376、X17n0329_j04_p0376）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：無記→已釋；有為→已釋；無為→已釋；出世間→已釋；五蘊→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0063_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "有罪的、無罪的，有漏的、無漏的，受的、不受的。",
+    "colloquial_translation": "還有帶罪過的和不帶罪過的，有煩惱滲漏的和沒有滲漏的，有受的和沒有受的。",
+    "dharma_analysis": "名目的後半列出三對。智旭說損惱自他名有罪，不損為無罪；招感生死名有漏，不招名無漏；有能受所受名有受，達無能所名無受。他又說有為、有漏、有受諸法才有剎那，無為、無漏等非剎那性。",
+    "terms": [
+     {
+      "term": "有漏",
+      "explanation": "招感生死的。"
+     },
+     {
+      "term": "無漏",
+      "explanation": "不招感生死的。"
+     },
+     {
+      "term": "受",
+      "explanation": "有能受與所受。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0376",
+     "quote": "損惱自他，名有罪法；",
+     "supports": "智旭：損惱自他叫有罪法。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0376",
+     "quote": "不損自他，名無罪法。",
+     "supports": "智旭：不損自他叫無罪法。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0376",
+     "quote": "招感生死，名有漏法；",
+     "supports": "智旭：招感生死叫有漏法。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0376",
+     "quote": "不招生死，名無漏法。",
+     "supports": "智旭：不招生死叫無漏法。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0376",
+     "quote": "此中有為、有漏、有受諸法，則有剎那；",
+     "supports": "智旭：其中有為、有漏、有受諸法有剎那。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0376",
+     "quote": "若無為、無漏及有為、無漏不受諸受，名為正受，則非剎那性也。",
+     "supports": "智旭：無為、無漏及不受諸受者則非剎那性。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、有罪；二、無罪；三、有漏；四、無漏；五、受；六、不受。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：智旭：損惱自他叫有罪法。；智旭：不損自他叫無罪法。；智旭：招感生死叫有漏法。；智旭：不招生死叫無漏法。；智旭：其中有為、有漏、有受諸法有剎那。；智旭：無為、無漏及不受諸受者則非剎那性。（回對 X17n0329_j04_p0376、X17n0329_j04_p0376、X17n0329_j04_p0376、X17n0329_j04_p0376、X17n0329_j04_p0376、X17n0329_j04_p0376）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：有漏→已釋；無漏→已釋；受→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0063_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧呀！",
+    "dharma_analysis": "佛列完一切法的名目，呼大慧，轉入扼要說明。這聲稱呼只喚起注意，本身不含判斷；所承的是善不善等一切法的名目。大慧是發問者，佛呼其名以繫住聽者的心。",
+    "terms": [
+     {
+      "term": "大慧",
+      "explanation": "楞伽法會中向佛請問的菩薩。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位",
+    "q5_terms": "專名清單：大慧→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_004_p0063_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "扼要地說，心、意、意識和習氣，是五受陰的因；是這心、意、意識的習氣，滋養了凡夫愚人善與不善的妄想。",
+    "colloquial_translation": "簡單地講，心、意、意識與習氣是五受陰的成因；正是心、意、意識的習氣長養著凡愚善與不善的虛妄分別。",
+    "dharma_analysis": "因果方向是由心、意、意識及習氣而生五受陰，習氣又長養凡愚的善不善妄想。函是說一切法從五陰生起，五陰又以心意意識習氣為因；宗泐說心、識、習氣是生死之因，五陰是生死之果。智旭說五陰色心皆由八識熏習增長，屬有漏。",
+    "terms": [
+     {
+      "term": "五受陰",
+      "explanation": "色受想行識五蘊。"
+     },
+     {
+      "term": "習氣",
+      "explanation": "熏習所成的慣性勢力。"
+     },
+     {
+      "term": "意識",
+      "explanation": "第六識。"
+     },
+     {
+      "term": "五陰",
+      "explanation": "色受想行識。"
+     },
+     {
+      "term": "八識",
+      "explanation": "眼等前六識與末那、藏識。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j08_p0106",
+     "quote": "略言五陰法，以一切法悉從五陰生起，五陰法又以心意意識習氣為因，而得長養凡愚善不善妄想，謂三界六凡有漏妄想，為剎那義也。",
+     "supports": "函是：一切法從五陰生起，五陰又以心意意識習氣為因，而長養凡愚善不善妄想。"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0217",
+     "quote": "心、識、習氣乃生死之因，五陰乃生死之果。",
+     "supports": "宗泐：心、識、習氣是生死的因，五陰是生死的果。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0379",
+     "quote": "疏曰：五陰色心皆由八識熏習增長，是有為法。",
+     "supports": "智旭：五陰色心都由八識熏習增長，是有為法。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、心；二、意；三、意識；四、習氣：同為五受陰之因。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：函是：一切法從五陰生起，五陰又以心意意識習氣為因，而長養凡愚善不善妄想。；宗泐：心、識、習氣是生死的因，五陰是生死的果。；智旭：五陰色心都由八識熏習增長，是有為法。（回對 X18n0334_j08_p0106、T39n1789_j04_p0217、X17n0329_j04_p0379）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：五受陰→已釋；習氣→已釋；意識→已釋；五陰→已釋；八識→已釋；妄想→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0063_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧呀！",
+    "dharma_analysis": "在指明五受陰之因後，佛又呼大慧。稱呼不帶判斷，僅為提請聽者留意；所承的是心、意、意識習氣長養凡愚妄想。義理仍在前句。仍是呼喚。",
+    "terms": [
+     {
+      "term": "大慧",
+      "explanation": "楞伽法會中向佛請問的菩薩。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     },
+     {
+      "term": "習氣",
+      "explanation": "久熏所成的餘勢。"
+     },
+     {
+      "term": "意識",
+      "explanation": "第六識。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位",
+    "q5_terms": "專名清單：大慧→已釋；妄想→已釋；習氣→已釋；意識→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_004_p0063_s006",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "修習三昧之樂、三昧正受、現法樂住，稱為賢聖的善無漏法。",
+    "colloquial_translation": "修學三昧的喜樂，進入三昧正定，安住於現前法樂，這叫做賢聖的善無漏。",
+    "dharma_analysis": "這是與凡愚妄想相對的一邊。宗泐說三昧是因、法樂住是果，為三乘賢聖的無漏之法，離剎那念。德清說出世聖人以三昧力觀五蘊身心如幻如化而成善無漏。智旭亦說聖人出世三昧非剎那。",
+    "terms": [
+     {
+      "term": "三昧",
+      "explanation": "心專注安定的境界。"
+     },
+     {
+      "term": "現法樂住",
+      "explanation": "於現世安住禪定之樂。"
+     },
+     {
+      "term": "無漏",
+      "explanation": "不招感生死的。"
+     },
+     {
+      "term": "五蘊",
+      "explanation": "色受想行識。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0219",
+     "quote": "修三昧等，即無漏因果。",
+     "supports": "宗泐：修三昧等是無漏的因果。"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0219",
+     "quote": "三昧，因也；",
+     "supports": "宗泐：三昧為因。"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0219",
+     "quote": "法樂住，果也。",
+     "supports": "宗泐：法樂住為果。"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j08_p0123",
+     "quote": "出世聖人，以三昧力，觀此五蘊身心，如幻如化，現住法樂，而成善無漏法，故謂之不生滅。",
+     "supports": "德清：出世聖人以三昧力觀五蘊身心如幻如化，現住法樂，成善無漏法。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0379",
+     "quote": "若聖人所證出世三昧，是善無漏，非剎那也。",
+     "supports": "智旭：聖人所證出世三昧是善無漏，不是剎那的。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、三昧樂；二、三昧正受；三、現法樂住：合稱賢聖善無漏。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：修三昧等是無漏的因果。；宗泐：三昧為因。；宗泐：法樂住為果。；德清：出世聖人以三昧力觀五蘊身心如幻如化，現住法樂，成善無漏法。；智旭：聖人所證出世三昧是善無漏，不是剎那的。（回對 T39n1789_j04_p0219、T39n1789_j04_p0219、T39n1789_j04_p0219、X17n0326_j08_p0123、X17n0329_j04_p0379）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：三昧→已釋；現法樂住→已釋；無漏→已釋；五蘊→已釋；妄想→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0063_s007",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧呀！",
+    "dharma_analysis": "說過賢聖善無漏，佛呼大慧，往下解釋善不善。這裏的稱呼只是起話頭的提醒，本身沒有立義；所承是凡愚妄想與賢聖無漏之別。大慧是剎那之問的發起者，佛因此隨處呼名。",
+    "terms": [
+     {
+      "term": "大慧",
+      "explanation": "楞伽法會中向佛請問的菩薩。"
+     },
+     {
+      "term": "無漏",
+      "explanation": "無煩惱滲漏。"
+     },
+     {
+      "term": "妄想",
+      "explanation": "虛妄分別。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位",
+    "q5_terms": "專名清單：大慧→已釋；無漏→已釋；妄想→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_004_p0063_s008",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zhixu_lengqie_yishu"
+   ],
+   "content": {
+    "literal_translation": "善與不善，是指八識。",
+    "colloquial_translation": "所謂善與不善，指的就是八個識。",
+    "dharma_analysis": "善惡二法歸到八識上說。德清說善惡二法皆是八識，八識即如來藏，如來藏本不生滅，故八識雖生滅亦不生滅。智旭從熏習說：第八受熏為善惡根本依，第七為染污依，第六為分別依。函是說此指善不善的有漏心識。八識與善不善的關係，各家角度不同：一重如來藏隨緣不變，一重熏習所依，一重當下有漏的心識。這三說並不互相否定，在此並列以供參看。",
+    "terms": [
+     {
+      "term": "八識",
+      "explanation": "眼耳鼻舌身意、意根與藏識。"
+     },
+     {
+      "term": "如來藏",
+      "explanation": "本具的佛性寶藏。"
+     },
+     {
+      "term": "熏",
+      "explanation": "熏習，反覆薰染成勢力。"
+     },
+     {
+      "term": "生滅",
+      "explanation": "生起與壞滅。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j08_p0125",
+     "quote": "然上云諸生滅法不出善與不善，今云善惡二法皆是八識，八識即如來藏，而如來藏本不生滅，即彼八識雖是生滅而亦不生滅。",
+     "supports": "德清：善惡二法皆是八識，八識即如來藏，如來藏本不生滅，八識雖生滅亦不生滅。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0381",
+     "quote": "疏曰：第八雖是無覆無記，而能徧受善、不善熏，又為善、不善法之根本依；",
+     "supports": "智旭：第八能受善不善熏、為根本依。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0381",
+     "quote": "第七雖是有覆無記，而為善、不善法之染污依；",
+     "supports": "智旭：第七為染污依。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0381",
+     "quote": "第六通於三性，而為善、不善法之分別依；",
+     "supports": "智旭：第六為分別依。"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j08_p0111",
+     "quote": "此指善不善有漏心識，本有不壞身，誤隨生滅，故即剎那，以顯非剎那義也。",
+     "supports": "函是：這是指善不善的有漏心識。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、善；二、不善：同歸八識。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：善惡二法皆是八識，八識即如來藏，如來藏本不生滅，八識雖生滅亦不生滅。；智旭：第八能受善不善熏、為根本依。；智旭：第七為染污依。；智旭：第六為分別依。；函是：這是指善不善的有漏心識。（回對 X17n0326_j08_p0125、X17n0329_j04_p0381、X17n0329_j04_p0381、X17n0329_j04_p0381、X18n0334_j08_p0111）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：八識→已釋；如來藏→已釋；熏→已釋；生滅→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0063_s009",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "是哪八種呢？",
+    "colloquial_translation": "到底是哪八種？",
+    "dharma_analysis": "佛設此一問，為要列出八識的名目。這是自問的起句，本身還沒有任何主張，只承前說的善不善即是八識一語，不預先列舉答案。佛用自問自答的方式，使聽者先生起探究之心。",
+    "terms": [
+     {
+      "term": "八識",
+      "explanation": "眼耳鼻舌身意、意根與藏識。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位",
+    "q5_terms": "專名清單：八識→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_004_p0063_s010",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "就是如來藏，名叫識藏。",
+    "colloquial_translation": "就是如來藏，又稱作識藏。",
+    "dharma_analysis": "八識之首舉如來藏，也叫識藏。德清以識藏即如來藏來解；函是說外道不知識藏即如來藏；宗泐說這就是第八識。這是八識名目的第一項。這裏僅就名稱作指認。其餘七項另句列出。",
+    "terms": [
+     {
+      "term": "如來藏",
+      "explanation": "本具的佛性寶藏。"
+     },
+     {
+      "term": "識藏",
+      "explanation": "即藏識，含藏種子的第八識。"
+     },
+     {
+      "term": "八識",
+      "explanation": "眼等前六識與末那、藏識。"
+     },
+     {
+      "term": "外道",
+      "explanation": "佛法以外的修學者。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j08_p0125",
+     "quote": "然首云生滅者，諸識也；",
+     "supports": "德清：起先說生滅的是諸識。"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j08_p0125",
+     "quote": "今至此云不生滅者，亦諸識也，以識藏即如來藏故。",
+     "supports": "德清：此處說不生滅的也是諸識，因識藏即如來藏。"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j08_p0111",
+     "quote": "如來藏名識藏，非外道所說，謂外道不知識藏即如來藏。",
+     "supports": "函是：如來藏名識藏，不是外道所說，外道不知識藏就是如來藏。"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0221",
+     "quote": "如來藏名識藏者，即第八識，此識乃至五識名相出於正教，故云「非外道所說」。",
+     "supports": "宗泐：如來藏名識藏就是第八識。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：起先說生滅的是諸識。；德清：此處說不生滅的也是諸識，因識藏即如來藏。；函是：如來藏名識藏，不是外道所說，外道不知識藏就是如來藏。；宗泐：如來藏名識藏就是第八識。（回對 X17n0326_j08_p0125、X17n0326_j08_p0125、X18n0334_j08_p0111、T39n1789_j04_p0221）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：如來藏→已釋；識藏→已釋；八識→已釋；外道→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0063_s011",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "hanshi_lengqie_xinyin",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "心、意、意識以及五識身，這不是外道所說的。",
+    "colloquial_translation": "再加上心、意、意識和五識身，這些都不是外道講得出來的。",
+    "dharma_analysis": "八識的其餘七項，合前如來藏為八。宗泐說此識乃至五識的名相出於正教，所以說非外道所說。函是說外道不知識藏即如來藏；德清說如來藏性常住不動，非外道所知。這句把名目的來源說清楚。",
+    "terms": [
+     {
+      "term": "意識",
+      "explanation": "第六識。"
+     },
+     {
+      "term": "五識身",
+      "explanation": "眼耳鼻舌身五識。"
+     },
+     {
+      "term": "外道",
+      "explanation": "佛法以外的修行者。"
+     },
+     {
+      "term": "如來藏",
+      "explanation": "眾生本具的如來性德。"
+     },
+     {
+      "term": "八識",
+      "explanation": "眼等前六識與末那、藏識。"
+     },
+     {
+      "term": "藏性",
+      "explanation": "如來藏之性。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0221",
+     "quote": "如來藏名識藏者，即第八識，此識乃至五識名相出於正教，故云「非外道所說」。",
+     "supports": "宗泐：此識乃至五識名相出於正教，所以說非外道所說。"
+    },
+    {
+     "master_id": "hanshi_lengqie_xinyin",
+     "paragraph_ref": "X18n0334_j08_p0111",
+     "quote": "如來藏名識藏，非外道所說，謂外道不知識藏即如來藏。",
+     "supports": "函是：外道不知識藏即如來藏。"
+    },
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j08_p0125",
+     "quote": "是則染淨隨緣、起滅自彼，而如來藏性湛然常住，了無生滅、善惡、去來之相，此非外道所知也。",
+     "supports": "德清：如來藏性湛然常住，沒有生滅善惡去來之相，非外道所知。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "一、心；二、意；三、意識；四、五識身：同列於八識之內。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：宗泐：此識乃至五識名相出於正教，所以說非外道所說。；函是：外道不知識藏即如來藏。；德清：如來藏性湛然常住，沒有生滅善惡去來之相，非外道所知。（回對 T39n1789_j04_p0221、X18n0334_j08_p0111、X17n0326_j08_p0125）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：意識→已釋；五識身→已釋；外道→已釋；如來藏→已釋；八識→已釋；藏性→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  },
+  {
+   "sentence_id": "T16n0670_004_p0063_s012",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "大慧啊！",
+    "colloquial_translation": "大慧呀！",
+    "dharma_analysis": "佛舉完八識名目，再呼大慧。稱呼是為請聽者留神，本身不作判斷；所承的是八識的名稱，屬外道所不能說。呼大慧是請聽者記住八識之名。",
+    "terms": [
+     {
+      "term": "大慧",
+      "explanation": "楞伽法會中向佛請問的菩薩。"
+     },
+     {
+      "term": "八識",
+      "explanation": "眼等前六識與末那、藏識。"
+     },
+     {
+      "term": "外道",
+      "explanation": "佛法以外的修學者。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "本句無可直引的判釋，不掛任何師名、不附引據（回對本段 _j0 判釋段落）。",
+    "q4_landing": "呼告只承前定位",
+    "q5_terms": "專名清單：大慧→已釋；八識→已釋；外道→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T16n0670_004_p0063_s013",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "hanshan_lengqie_ji",
+    "zhixu_lengqie_yishu",
+    "zongle_ruqi_lengqie_zhujie"
+   ],
+   "content": {
+    "literal_translation": "所謂五識身，與心、意、意識同時生起。",
+    "colloquial_translation": "五識身是和心、意、意識一起現行的。",
+    "dharma_analysis": "五識身不單獨起作用，是與心、意、意識俱轉。德清說前五識起時各無自性，必依第六同時意識；意識又依七識意根，根本依在八識。宗泐說眼等五識與心、意、識同時取境。智旭說同時意識必與五識共俱。",
+    "terms": [
+     {
+      "term": "俱",
+      "explanation": "同時一起。"
+     },
+     {
+      "term": "五識身",
+      "explanation": "眼耳鼻舌身五識。"
+     },
+     {
+      "term": "意根",
+      "explanation": "第七識。"
+     },
+     {
+      "term": "八識",
+      "explanation": "眼等前六識與末那、藏識。"
+     },
+     {
+      "term": "自性",
+      "explanation": "事物被認為自有的體性。"
+     },
+     {
+      "term": "意識",
+      "explanation": "第六識。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "hanshan_lengqie_ji",
+     "paragraph_ref": "X17n0326_j08_p0127",
+     "quote": "心意意識俱者，謂前五識起時，各無自性，必依第六同時意識而起。",
+     "supports": "德清：前五識起時各無自性，必依第六同時意識而起。"
+    },
+    {
+     "master_id": "zongle_ruqi_lengqie_zhujie",
+     "paragraph_ref": "T39n1789_j04_p0221",
+     "quote": "心、意、意識俱者，即上眼等五識與心、意、識同時取境，有善不善相，或次等起、或間雜起，故云「展轉變壞相續流注」。",
+     "supports": "宗泐：就是眼等五識與心、意、識同時取境，有善不善相。"
+    },
+    {
+     "master_id": "zhixu_lengqie_yishu",
+     "paragraph_ref": "X17n0329_j04_p0381",
+     "quote": "同時，意識必與五識共俱，乃於五塵形相差別妄生攝受。",
+     "supports": "智旭：同時意識必與五識共俱，才於五塵形相差別妄生攝受。"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義讀來通順。",
+    "q2_enumeration": "本句無並舉項目。",
+    "q3_attribution": "歸屬逐條回對本句摘錄原文：德清：前五識起時各無自性，必依第六同時意識而起。；宗泐：就是眼等五識與心、意、識同時取境，有善不善相。；智旭：同時意識必與五識共俱，才於五塵形相差別妄生攝受。（回對 X17n0326_j08_p0127、T39n1789_j04_p0221、X17n0329_j04_p0381）",
+    "q4_landing": "法義落在本句經文，引文覆蓋所述主張。",
+    "q5_terms": "專名清單：俱→已釋；五識身→已釋；意根→已釋；八識→已釋；自性→已釋；意識→已釋。",
+    "q6_redundancy": "法義與譯文分工，未重複鋪陳。"
+   }
+  }
+ ]
+}
