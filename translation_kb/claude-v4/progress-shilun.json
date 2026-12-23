@@ -72,7 +72,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 600,
-   "status": "checkpoint",
+   "status": "rework_uploaded",
    "report": {
     "attribution_gate": [
      "掃描 600 句",
@@ -90,6 +90,21 @@
     ],
     "observation": "第3段多數 excerpt 為夢參講他處經文，未對上本句，故多數句不歸屬；建議 Muse 端檢查段落切分",
     "token_usage": "本端讀不到 /usage 週額度；session token 未於此精確加總"
+   },
+   "rework": {
+    "batches": [
+     "051",
+     "052",
+     "053",
+     "054",
+     "056",
+     "057",
+     "058"
+    ],
+    "verdict": "msg-052",
+    "validator": "七批 RESULT: PASS",
+    "attribution_gate": "重跑 掃 7 批；A/C 數見上傳報告",
+    "note": "返工複驗待 Muse 端裁決"
    }
   },
   {
@@ -753,5 +768,5 @@
    "note": ""
   }
  },
- "last_msg_read": 51
+ "last_msg_read": 52
 }
