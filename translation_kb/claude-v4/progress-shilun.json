@@ -2,7 +2,7 @@
  "sutra_id": "T13n0411",
  "sutra_name": "大乘大集地藏十輪經",
  "version_id": "v4_claude_1",
- "state": "awaiting_verdict",
+ "state": "completed",
  "current_segment": 4,
  "queue_note": "Claude 佇列：大乘大集地藏十輪經（第48號開工訊息觸發）→ 解深密經 → 妙法蓮華經；使用者 2026-12-23 12:36 決定 Ver2.108 落地後開始本經",
  "segments": [
@@ -116,7 +116,7 @@
    ],
    "batch_count": 12,
    "sentence_count": 343,
-   "status": "rework_uploaded",
+   "status": "passed",
    "report": {
     "attribution_gate": [
      "掃描 343 句",
@@ -169,7 +169,8 @@
      "閘門通過：無引據歸屬 0 句。"
     ],
     "note": "依 msg-056 只重譯 065：五力逐項、p0004_s007 否定方向；返工複驗待 Muse 端裁決"
-   }
+   },
+   "verdict": "msg-057"
   }
  ],
  "batches": {
@@ -822,5 +823,5 @@
    "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   }
  },
- "last_msg_read": 56
+ "last_msg_read": 57
 }
