@@ -20162,7 +20162,7 @@
       "sentence_id": "T13n0411_007_p0039_s001",
       "source_text": "時，眾會中復有無量百千俱胝那庾多聰慧有情，從座而起，頂禮佛足，合掌恭敬，而白佛言：「大德世尊！",
       "source_hash": "sha256:4c4f38b217ee",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20227,6 +20227,45 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "那時，集會之中又有無量百千俱胝那庾多具足聰慧的有情，從座位起身，頂禮佛的雙足，合起手掌恭敬地向佛稟白說：「大德世尊！",
+            "colloquial_translation": "這時候，法會裡又有數不清的聰明眾生站起來，向佛頂禮，合掌恭恭敬敬地說：「大德世尊啊！",
+            "dharma_analysis": "經文記發願者出場。人數以無量百千俱胝那庾多形容，極言其多；其特質是聰慧，能了知利害。起座、頂禮足、合掌、恭敬，是身業的敬儀，之後才以語業稟白。由儀式可見他們所發的誓願出於鄭重，不是隨口之言。稱佛為大德世尊，是呼佛作證。這些有情與前面懺悔、發問的會眾一樣，是在聞法之後主動上前表明心跡的人。",
+            "terms": [
+              {
+                "term": "俱胝",
+                "explanation": "千萬的數目。"
+              },
+              {
+                "term": "那庾多",
+                "explanation": "極大的數目。"
+              },
+              {
+                "term": "有情",
+                "explanation": "具心識、能感受苦樂並在生死中流轉的生命，此處指會中聰慧的聽眾。"
+              },
+              {
+                "term": "頂禮佛足",
+                "explanation": "以頭面接觸佛足的敬禮。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20234,7 +20273,7 @@
       "sentence_id": "T13n0411_007_p0039_s002",
       "source_text": "我等今者對世尊前，以至誠心發真誓願：『我等從今流轉生死，乃至未得法忍已來，於其中間，常願不處諸帝王位，常願不處諸宰官位，常願不處諸國師位，常願不處城邑、聚落、鎮邏長位，常願不處諸軍將位，常願不處諸商主位，常願不處一切祠祀寺觀主位，常願不處長者、居士、沙門主位，常願不處諸師長位，常願不處諸家長位，常願不處斷事者位，常願不處乃至一切富貴尊位。",
       "source_hash": "sha256:07379bc98f89",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20315,6 +20354,43 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "mengcan_shilun_jiangshu"
+          ],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "我們如今在世尊面前，以至誠的心發真實的誓願：『我們從今以後流轉生死，直到尚未證得法忍以前，在這期間，常常願意不居各種帝王之位，常常願意不居各種宰官之位，常常願意不居各種國師之位，常常願意不居城邑、聚落、鎮邏的首長之位，常常願意不居各種軍將之位，常常願意不居各種商主之位，常常願意不居一切祭祀寺觀的主事之位，常常願意不居長者、居士、沙門的主位，常常願意不居各種師長之位，常常願意不居各種家長之位，常常願意不居裁斷事務的人之位，常常願意不居乃至一切富貴尊榮之位。",
+            "colloquial_translation": "我們今天在世尊面前真心發誓：『從現在起在生死裡輪轉，只要還沒證得法忍，我們都不想當帝王，不想當宰官，不想當國師，不想當城鎮、村落、巡防的頭兒，不想當將軍，不想當大商人，不想當祠廟寺觀的主事，不想當長者、居士、出家人裡的領頭，不想當老師，不想當一家之主，不想當判案決事的人，總之一切有錢有勢的高位都不想當。",
+            "dharma_analysis": "這段誓願正文，以十二類尊位為對象：帝王、宰官、國師、城邑聚落鎮邏之長、軍將、商主、祠祀寺觀之主、長者居士沙門之主、師長、家長、斷事者，末以一切富貴尊位總收。時限是未得法忍以前，可知並非永棄一切職分，而是在智忍未成時避開易造重罪的處境。夢參指出一般人恰巧相反，多想來世做國王，此諸人卻希望別當國王、宰官、國師。",
+            "terms": [
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              },
+              {
+                "term": "鎮邏",
+                "explanation": "鎮守巡察。"
+              },
+              {
+                "term": "商主",
+                "explanation": "商旅的首領。"
+              },
+              {
+                "term": "祠祀",
+                "explanation": "祭祀鬼神的場所與儀式。"
+              },
+              {
+                "term": "沙門",
+                "explanation": "出家修道者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20322,7 +20398,7 @@
       "sentence_id": "T13n0411_007_p0039_s003",
       "source_text": "乃至未得法忍已來，我等若處如是諸位，則於佛法名惡因緣，造諸重罪，毀謗諸佛所說正法，觸惱諸佛出家弟子，必當挑壞眾生法眼，亦為斷滅三寶種性，亦為損惱無量有情；",
       "source_hash": "sha256:41d07074239b",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20387,6 +20463,45 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "直到尚未證得法忍以前，我們如果居於這些地位，那就對佛法而言成為惡的因緣，造作各種重罪，毀謗諸佛所說的正法，擾亂諸佛的出家弟子，必定會挑壞眾生的法眼，也是斷滅三寶的種性，也是損害惱亂無量有情；",
+            "colloquial_translation": "只要法忍還沒證到，我們要是坐上這些位子，就會在佛法上結下惡緣，犯下重罪，毀謗佛說的正法，惱亂佛的出家弟子，一定會弄瞎眾生看清佛法的眼睛，也會斷掉三寶的傳承，還會傷害無數的眾生；",
+            "dharma_analysis": "避位之由在此說明。居高位者權力在手，智忍未成時最易結惡緣。所舉過患有七：成為佛法中的惡因緣、造諸重罪、毀謗正法、觸惱出家弟子、挑壞眾生法眼、斷滅三寶種性，並損惱無量有情。前六者壞佛法，末者害眾生，故發願者寧可遠離其位。重點在省察自己，不是輕視世間職分。",
+            "terms": [
+              {
+                "term": "法眼",
+                "explanation": "眾生見法之明。"
+              },
+              {
+                "term": "三寶種性",
+                "explanation": "使佛法僧相續不絕的種子。"
+              },
+              {
+                "term": "觸惱",
+                "explanation": "冒犯擾亂。"
+              },
+              {
+                "term": "出家弟子",
+                "explanation": "捨俗依佛修行者。"
+              },
+              {
+                "term": "正法",
+                "explanation": "佛所說的真實教法。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "生起事物的主因與助緣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20394,7 +20509,7 @@
       "sentence_id": "T13n0411_007_p0039_s004",
       "source_text": "由是定當墮無間獄，輪轉惡趣難有出期。』",
       "source_hash": "sha256:ec9a1794eddf",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20459,6 +20574,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "因此一定會墮入無間地獄，輪轉於各種惡道，難有出離的時候。』",
+            "colloquial_translation": "這樣一來，註定要掉進無間地獄，在惡道裡轉來轉去，很難有出頭之日。』",
+            "dharma_analysis": "承上說明果報。若居高位而造重罪，結果是墮無間獄，之後輪轉惡趣，出期遙遠。經文用定當二字，表示因果確定不移。發願者正因看清這一層，才誓不居尊位。此處誓願之文至此收束，下接向佛祈請攝受。對現前的果報怖畏，正是修行起步的力量。",
+            "terms": [
+              {
+                "term": "無間獄",
+                "explanation": "受苦無有間斷的地獄。"
+              },
+              {
+                "term": "惡趣",
+                "explanation": "地獄、餓鬼、畜生等苦處。"
+              },
+              {
+                "term": "輪轉",
+                "explanation": "生死流轉。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20466,7 +20608,7 @@
       "sentence_id": "T13n0411_007_p0039_s005",
       "source_text": "唯願世尊！",
       "source_hash": "sha256:f37f161a9686",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20523,6 +20665,25 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "只願世尊！",
+            "colloquial_translation": "希望世尊！",
+            "dharma_analysis": "誓願既畢，轉向佛祈求。唯願是敬請之辭，表明自力之外仍盼佛加被。稱世尊以呼佛，為祈求哀愍攝受作開端。發願者知道誓願若無佛之攝受，恐難堅固，所以在此專心呼請，態度懇切。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20530,7 +20691,7 @@
       "sentence_id": "T13n0411_007_p0039_s006",
       "source_text": "哀愍攝受我等所發如是誓願。」",
       "source_hash": "sha256:7d792a6c1dc7",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20587,6 +20748,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "請哀憐攝受我們所發的這樣的誓願。」",
+            "colloquial_translation": "請您慈悲，接納我們發的這個誓願。」",
+            "dharma_analysis": "祈請至此完成。哀愍是求佛以悲心垂顧，攝受是求佛納受印可。所攝受的對象是如是誓願，即遠離諸尊位以免造重罪的決定。眾生發願而佛攝受，誓願便有所依止。整段由敬禮、立誓、陳由、示果至求攝受，次第分明。",
+            "terms": [
+              {
+                "term": "哀愍",
+                "explanation": "哀憐悲念。"
+              },
+              {
+                "term": "攝受",
+                "explanation": "接納護持。"
+              },
+              {
+                "term": "誓願",
+                "explanation": "立下的誓言願心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20594,7 +20782,7 @@
       "sentence_id": "T13n0411_007_p0040_s001",
       "source_text": "爾時，一切諸來大眾，天、龍、藥叉、健達縛、人、非人等，皆從座起，頂禮佛足，悲號感切涕淚交流，合掌恭敬而白佛言：「大德世尊！",
       "source_hash": "sha256:f7ecb01c185c",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20663,6 +20851,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "那時，一切前來的大眾，天、龍、藥叉、健達縛、人、非人等，都從座位起身，頂禮佛足，悲傷號泣、心有所感、涕淚交流，合起手掌恭敬地向佛稟白說：「大德世尊！",
+            "colloquial_translation": "這時候，所有來聽法的大眾——天神、龍、藥叉、健達縛、人和非人——全都站起來向佛頂禮，傷心痛哭，淚流滿面，合掌恭敬地說：「大德世尊啊！",
+            "dharma_analysis": "大眾齊起懺悔，場面浩大。與會者包括天、龍、藥叉、健達縛、人及非人，範圍遍及天龍鬼神與人類。悲號感切、涕淚交流是內心痛切的外現，非徒具儀式；頂禮合掌是身敬，白佛是語業。懺悔以真切的感傷為起點，之後才陳述所犯之罪，故此處先寫其情。",
+            "terms": [
+              {
+                "term": "藥叉",
+                "explanation": "勇健的鬼神。"
+              },
+              {
+                "term": "健達縛",
+                "explanation": "以香為食的天界樂神。"
+              },
+              {
+                "term": "非人",
+                "explanation": "人類以外的天龍鬼神等。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20670,7 +20893,7 @@
       "sentence_id": "T13n0411_007_p0040_s002",
       "source_text": "我等無始生死已來，愚癡、憍慢起諸惡業，或身惡業、或語惡業、或意惡業，自作教他，見聞隨喜。",
       "source_hash": "sha256:88136f692117",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20735,6 +20958,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "我們從無始生死以來，因愚癡、憍慢而起各種惡業，或是身的惡業，或是語的惡業，或是意的惡業，自己作、教他人作，看見或聽見他人作而隨喜。",
+            "colloquial_translation": "我們從沒有開頭的生死以來，因為愚癡和傲慢造了各種惡業：有身體做的、有嘴巴說的、有心裡想的；自己做，叫別人做，看到聽到別人做還跟著高興。",
+            "dharma_analysis": "懺悔者先陳所犯之罪。時間上推至無始，根由是愚癡與憍慢。惡業依身、語、意三門分列，造作方式又有自作、教他、見聞隨喜三種。合而觀之，罪的範圍極廣，親手所造之外，勸人作惡、心裡讚同他人作惡也在其內。如此周遍地陳說，懺悔才沒有遺漏。",
+            "terms": [
+              {
+                "term": "無始",
+                "explanation": "沒有起點。"
+              },
+              {
+                "term": "愚癡",
+                "explanation": "不明事理的迷暗。"
+              },
+              {
+                "term": "憍慢",
+                "explanation": "自恃高舉之心。"
+              },
+              {
+                "term": "隨喜",
+                "explanation": "對他人所作生歡喜贊同。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20742,7 +21000,7 @@
       "sentence_id": "T13n0411_007_p0040_s003",
       "source_text": "如是諸罪，今對佛前，皆深慚愧、發露懺悔，不敢覆藏，願悉除滅。",
       "source_hash": "sha256:3eb9940fb131",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20807,6 +21065,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "像這樣的各種罪過，如今在佛面前，都深深地慚愧、坦露懺悔，不敢遮掩隱藏，願意全部除滅。",
+            "colloquial_translation": "這些罪過，今天當著佛的面，我們全都深感慚愧，老老實實說出來懺悔，不敢隱瞞，只願能全部消除。",
+            "dharma_analysis": "大眾在此正行懺悔。所懺是上述諸罪；所對是現前之佛。深生慚愧是內心羞恥與敬畏，發露是陳說所犯，不敢覆藏是不作掩飾，願悉除滅是所求的結果。覆藏則罪增，發露則罪輕，故懺悔貴在坦誠。四者相續，成一完整的懺悔之相。",
+            "terms": [
+              {
+                "term": "慚愧",
+                "explanation": "內自羞恥、外畏譏嫌的心。"
+              },
+              {
+                "term": "發露",
+                "explanation": "坦白說出過失。"
+              },
+              {
+                "term": "覆藏",
+                "explanation": "遮蓋隱瞞。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20814,7 +21103,7 @@
       "sentence_id": "T13n0411_007_p0040_s004",
       "source_text": "從今以往永不復作，防護當來所有罪咎。",
       "source_hash": "sha256:3152b0f046d6",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20875,6 +21164,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "從今以後永遠不再重作，防護將來一切的罪過。",
+            "colloquial_translation": "從今往後再也不做了，也要小心守住，免得將來又犯。",
+            "dharma_analysis": "陳罪既畢，立誓斷相續。永不復作是斷除已犯之業的再起；防護當來是預先守護三業，使未起的過失不生。懺悔若只追悔過去而不防未來，尚不圓滿。此處兼顧過去與未來，正是由悔轉修的關鍵。",
+            "terms": [
+              {
+                "term": "罪咎",
+                "explanation": "罪過。"
+              },
+              {
+                "term": "防護",
+                "explanation": "守護防範。"
+              },
+              {
+                "term": "當來",
+                "explanation": "未來。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20882,7 +21202,7 @@
       "sentence_id": "T13n0411_007_p0040_s005",
       "source_text": "第二、第三亦如是說。",
       "source_hash": "sha256:f53eb66a7413",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20939,6 +21259,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "第二遍、第三遍也這樣陳說。",
+            "colloquial_translation": "同樣的話，又說了第二遍、第三遍。",
+            "dharma_analysis": "經文以敘事表明大眾重複三次陳懺。三說是佛教受戒、懺悔常用的作法，表示鄭重決定，非一時激動的言語。經文不重錄詞句，以亦如是說一語攝之，意在使讀者知道懺悔之辭反覆確認，心意堅定。",
+            "terms": [
+              {
+                "term": "如是",
+                "explanation": "如此。"
+              },
+              {
+                "term": "第二",
+                "explanation": "重說一次，至第二回。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20946,7 +21293,7 @@
       "sentence_id": "T13n0411_007_p0040_s006",
       "source_text": "我等至誠發真誓願：『從今乃至生死後際，於其中間，常願不逢諸惡知識，亦願不遇諸惡因緣，設當逢遇願不隨順，決定不造如前所說諸惡罪業，勿令我等長夜受苦。』",
       "source_hash": "sha256:68471e18884a",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21015,6 +21362,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "我們以至誠的心發真實誓願：『從今以後直到生死的末際，在這期間，常常願意不遇到各種惡知識，也願意不遇到各種惡因緣，假使遇到了，願意不順從，決定不造如前所說的各種惡罪業，不要讓我們長夜受苦。』",
+            "colloquial_translation": "我們真心發誓：『從現在起一直到生死輪迴的盡頭，在這段時間裡，希望永遠不碰上壞朋友，也不碰上壞的機緣；萬一碰上了，也絕不跟著走，決不再造前面講的那些惡業，免得自己長久受苦。』",
+            "dharma_analysis": "懺悔之後又立防護誓願。一求不逢惡知識，二求不遇惡因緣，三是假使逢遇亦不隨順，四是決定不造如前惡業。前二是避緣，後二是守心；即使環境不能全由己，仍可在自心作主。所懼在長夜受苦，可知誓願的目的在離苦。時限至生死後際，表示不限於一生。",
+            "terms": [
+              {
+                "term": "惡知識",
+                "explanation": "引人作惡的友伴。"
+              },
+              {
+                "term": "惡因緣",
+                "explanation": "助成惡行的條件。"
+              },
+              {
+                "term": "生死後際",
+                "explanation": "生死輪迴的盡頭。"
+              },
+              {
+                "term": "長夜",
+                "explanation": "喻生死中漫長的苦。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21022,7 +21404,7 @@
       "sentence_id": "T13n0411_007_p0040_s007",
       "source_text": "唯願世尊！",
       "source_hash": "sha256:f37f161a9686",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21079,6 +21461,25 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "只願世尊！",
+            "colloquial_translation": "希望世尊！",
+            "dharma_analysis": "大眾陳懺立誓之後，再次呼請佛陀。唯願表懇切的希求，世尊是所呼之尊。此一呼告承接誓願之辭，引出哀愍攝受的祈求。先呼而後請，語氣恭敬，顯出發願者仰賴佛的加護，不敢自以為足。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21086,7 +21487,7 @@
       "sentence_id": "T13n0411_007_p0040_s008",
       "source_text": "哀愍攝受我等所發如是誓願。」",
       "source_hash": "sha256:7d792a6c1dc7",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21147,6 +21548,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "請哀憐攝受我們所發的這樣的誓願。」",
+            "colloquial_translation": "請您慈悲，接受我們發下的這個誓願。」",
+            "dharma_analysis": "本句是大眾誓願的收尾。哀愍求佛悲念，攝受求佛納受護持。所發誓願即不逢惡緣、不造惡業的決定。佛若攝受，誓願便得護念而不易退失。由此可知修行一方面要自己立志，一方面要仰承佛力，兩者相資。",
+            "terms": [
+              {
+                "term": "哀愍",
+                "explanation": "哀憐悲念。"
+              },
+              {
+                "term": "攝受",
+                "explanation": "接納護持。"
+              },
+              {
+                "term": "誓願",
+                "explanation": "立下的誓言願心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21154,7 +21582,7 @@
       "sentence_id": "T13n0411_007_p0041_s001",
       "source_text": "爾時，世尊普告一切諸來大眾：「善哉，善哉！",
       "source_hash": "sha256:97afb4a5933d",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21215,6 +21643,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "那時，世尊普遍告訴一切前來的大眾：「好啊，好啊！",
+            "colloquial_translation": "這時候，世尊對所有來的大眾說：「很好，很好！",
+            "dharma_analysis": "佛對懺悔發願作出回應。普告表示遍及全體，非只對一二人。善哉重言，是深加讚許。佛先讚而後說法，肯定大眾能怖畏後苦而懺悔，為開示十種法作鋪墊。",
+            "terms": [
+              {
+                "term": "善哉",
+                "explanation": "讚歎稱許之辭。"
+              },
+              {
+                "term": "普告",
+                "explanation": "向在場一切大眾公開宣告，讓眾人同時聽聞佛的讚許與開示。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21222,7 +21681,7 @@
       "sentence_id": "T13n0411_007_p0041_s002",
       "source_text": "汝等乃能於後世苦，深見怖畏，發露懺悔。",
       "source_hash": "sha256:64768dd9bc9b",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21287,6 +21746,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "你們居然能夠對後世的苦深深看見而生怖畏，坦露懺悔。",
+            "colloquial_translation": "你們能清楚看到後世的苦而心生畏懼，把過失說出來懺悔。",
+            "dharma_analysis": "讚歎的內容有兩層。所讚有二：一是能見後世苦而深生怖畏，二是能發露懺悔。見苦是懺悔的因，怖畏是策勵的力量。多數人只顧眼前而不慮後果，能預見後苦者難得，故佛特加稱許。",
+            "terms": [
+              {
+                "term": "怖畏",
+                "explanation": "恐懼敬畏。"
+              },
+              {
+                "term": "發露",
+                "explanation": "坦白說出過失。"
+              },
+              {
+                "term": "後世苦",
+                "explanation": "來世所受的苦果。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21294,7 +21784,7 @@
       "sentence_id": "T13n0411_007_p0041_s003",
       "source_text": "汝等今者，欲度生死深廣瀑流，欲入無畏涅槃之城，發如是願。",
       "source_hash": "sha256:4fe50dd80845",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21359,6 +21849,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "你們如今，想要渡過生死深廣的瀑流，想要進入無所畏懼的涅槃之城，而發這樣的願。",
+            "colloquial_translation": "你們現在是想渡過又深又廣的生死急流，想走進沒有恐懼的涅槃之城，才發了這樣的願。",
+            "dharma_analysis": "佛點明大眾發願的志向。瀑流喻生死，深廣而急，難以超越；無畏涅槃城喻究竟安穩之處。渡流與入城，一是離苦，一是得樂。先前的懺悔與誓願由此志向而起，佛印可其方向正確，也為開示菩薩所修之法忍立根基。",
+            "terms": [
+              {
+                "term": "瀑流",
+                "explanation": "喻生死煩惱之急流。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "無畏",
+                "explanation": "無所恐懼。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21366,7 +21891,7 @@
       "sentence_id": "T13n0411_007_p0041_s004",
       "source_text": "諸善男子！",
       "source_hash": "sha256:7ad98099122a",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21427,6 +21952,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "各位善男子啊！",
+            "colloquial_translation": "善男子們！",
+            "dharma_analysis": "佛以善男子稱呼大眾，喚起注意，即將開示十種法。此稱指具善根、向法修學的人。呼告之後正說法要，顯示此事鄭重，聽者應攝心諦聽，不可散亂。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對具善根學佛者的稱呼。"
+              },
+              {
+                "term": "善根",
+                "explanation": "能生善法的根本。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21434,7 +21982,7 @@
       "sentence_id": "T13n0411_007_p0041_s005",
       "source_text": "有十種法，能令菩薩摩訶薩等，獲得無罪正路法忍。",
       "source_hash": "sha256:e63ac0fbeb08",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21506,6 +22054,35 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hongyi_shilun_dazhi"
+          ],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "有十種法，能使菩薩摩訶薩等，獲得沒有罪過的正路法忍。",
+            "colloquial_translation": "有十種方法，可以讓大菩薩們得到清淨無過、走在正路上的法忍。",
+            "dharma_analysis": "佛先總標十種法。十種法是能得之因；菩薩摩訶薩是修學的人；無罪正路法忍是所得之果。無罪是沒有過咎，正路是不偏離的道路，法忍是於法安住的智慧。弘一於此段判為佛為大眾說十種法，令菩薩得無罪正路法忍。前文大眾懺罪之後，佛示以得忍之路，使悔過之心有向上可修的內容。",
+            "terms": [
+              {
+                "term": "菩薩摩訶薩",
+                "explanation": "大菩薩。"
+              },
+              {
+                "term": "無罪正路",
+                "explanation": "沒有過失的正道。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21513,7 +22090,7 @@
       "sentence_id": "T13n0411_007_p0041_s006",
       "source_text": "何等為十？",
       "source_hash": "sha256:bd0af9c30b82",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21574,6 +22151,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "是哪十種呢？",
+            "colloquial_translation": "哪十種呢？",
+            "dharma_analysis": "佛自設問以引出所列條目。先舉數再問，是經中常見的說法次第，使聽者先知總數，預備受持。問答相續，條理分明，便於記誦。此問之後即逐一說明十種無罪正路法忍之因。",
+            "terms": [
+              {
+                "term": "法",
+                "explanation": "可受持修行的法門。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21581,7 +22181,7 @@
       "sentence_id": "T13n0411_007_p0041_s007",
       "source_text": "諸善男子！",
       "source_hash": "sha256:7ad98099122a",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21642,6 +22242,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "各位善男子啊！",
+            "colloquial_translation": "善男子們！",
+            "dharma_analysis": "佛在設問之後又呼善男子，再喚聽眾專注。兩度呼告，見開示之懇切。此時大眾剛發露懺悔、立下誓願，正是受法的時機，佛因而鄭重提起。聽法者應當收心，準備受持這十種法。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對具善根學佛者的稱呼。"
+              },
+              {
+                "term": "發露",
+                "explanation": "把所犯過失坦白說出。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21649,7 +22276,7 @@
       "sentence_id": "T13n0411_007_p0041_s008",
       "source_text": "若諸菩薩摩訶薩等，不著內身、不著外身、不著內外身，不著過去身、不著未來身、不著現在身，名第一法，能令菩薩摩訶薩等，獲得無罪正路法忍。",
       "source_hash": "sha256:f88b272a3355",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21718,6 +22345,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "如果各位菩薩摩訶薩等，不執著內身、不執著外身、不執著內外身，不執著過去身、不執著未來身、不執著現在身，這叫做第一法，能使菩薩摩訶薩等獲得無罪正路法忍。",
+            "colloquial_translation": "大菩薩如果不執著自己裡面的身、外面的身、內外合起來的身，也不執著過去、未來、現在的身，這就是第一種法，能讓大菩薩得到清淨無過的正路法忍。",
+            "dharma_analysis": "第一法：不著身。身分內、外、內外三類，又依過去、未來、現在三時分別，合為六種觀照對象。內身指自身，外身指他身及外物色身，內外身指兼觀二者；三時皆不著，是因身相無常、不可固執。離身執則我見減輕，忍智可生，故名第一法。",
+            "terms": [
+              {
+                "term": "內外身",
+                "explanation": "兼指自身與他身。"
+              },
+              {
+                "term": "不著",
+                "explanation": "不執取、不黏滯。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21725,7 +22379,7 @@
       "sentence_id": "T13n0411_007_p0042_s001",
       "source_text": "「又善男子！",
       "source_hash": "sha256:77174d6ef7d4",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21786,6 +22440,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "「再者，善男子啊！",
+            "colloquial_translation": "「另外，善男子啊！",
+            "dharma_analysis": "第一法說畢，佛再呼善男子，轉入第二法。又字表示次第遞進，各法同歸一果。呼告提醒聽者，所說項目雖結構相似，所觀之境已換，當各別留意。受屬五蘊之第二，所明即此。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對具善根學佛者的稱呼。"
+              },
+              {
+                "term": "又",
+                "explanation": "進一步列舉。"
+              },
+              {
+                "term": "五蘊",
+                "explanation": "色受想行識。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21793,7 +22474,7 @@
       "sentence_id": "T13n0411_007_p0042_s002",
       "source_text": "若諸菩薩摩訶薩等，不著內受、不著外受、不著內外受，不著過去受、不著未來受、不著現在受，名第二法，能令菩薩摩訶薩等，獲得無罪正路法忍。",
       "source_hash": "sha256:34a9d6bd91d0",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21858,6 +22539,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "如果各位菩薩摩訶薩等，不執著內受、不執著外受、不執著內外受，不執著過去受、不執著未來受、不執著現在受，這叫做第二法，能使菩薩摩訶薩等獲得無罪正路法忍。",
+            "colloquial_translation": "大菩薩如果不執著裡面的受、外面的受、內外合起來的受，也不執著過去、未來、現在的受，這就是第二種法，能讓大菩薩得到清淨無過的正路法忍。",
+            "dharma_analysis": "第二法：不著受。受是領納苦樂的心理作用，分內受、外受、內外受，並於過去、未來、現在三時皆不執取。人多貪樂受、厭苦受，因而造業；能知受之無常、不住，即不為所牽。故不著受亦能得法忍。身之後次觀受，是由色而入心。",
+            "terms": [
+              {
+                "term": "受",
+                "explanation": "領納苦樂的心理作用。"
+              },
+              {
+                "term": "內外",
+                "explanation": "兼指自身與他身兩面。"
+              },
+              {
+                "term": "不著",
+                "explanation": "不執取、不黏滯。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21865,7 +22577,7 @@
       "sentence_id": "T13n0411_007_p0043_s001",
       "source_text": "「又善男子！",
       "source_hash": "sha256:77174d6ef7d4",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21920,6 +22632,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "「再者，善男子啊！",
+            "colloquial_translation": "「另外，善男子啊！",
+            "dharma_analysis": "第二法說畢，佛再呼善男子，開示第三法。又字承上列舉，聽者依次受持。所觀由受轉到想，即心中取相的作用。佛逐一呼告，使修行次第清楚，不致混雜。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對具善根學佛者的稱呼。"
+              },
+              {
+                "term": "又",
+                "explanation": "進一步列舉。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21927,7 +22662,7 @@
       "sentence_id": "T13n0411_007_p0043_s002",
       "source_text": "若諸菩薩摩訶薩等，不著內想、不著外想、不著內外想，不著過去想、不著未來想、不著現在想，名第三法，能令菩薩摩訶薩等，獲得無罪正路法忍。",
       "source_hash": "sha256:17c63af58a23",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21992,6 +22727,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "如果各位菩薩摩訶薩等，不執著內想、不執著外想、不執著內外想，不執著過去想、不執著未來想、不執著現在想，這叫做第三法，能使菩薩摩訶薩等獲得無罪正路法忍。",
+            "colloquial_translation": "大菩薩如果不執著裡面的想、外面的想、內外合起來的想，也不執著過去、未來、現在的想，這就是第三種法，能讓大菩薩得到清淨無過的正路法忍。",
+            "dharma_analysis": "第三法：不著想。想是取相立名的作用，人依所取之相而分別好惡，執以為實。內想、外想、內外想，乃至三時之想，皆應知是因緣暫現，不可黏著。離想執，則分別漸息，心能安住於法，故為得忍之因。想心一起，便於境上安立名字，執名為實，煩惱隨之而生；菩薩於此覺察，故不隨想轉。",
+            "terms": [
+              {
+                "term": "想",
+                "explanation": "取相分別的心理作用。"
+              },
+              {
+                "term": "內外",
+                "explanation": "兼指自身與他身兩面。"
+              },
+              {
+                "term": "不著",
+                "explanation": "不執取、不黏滯。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "生起事物的主因與助緣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21999,7 +22769,7 @@
       "sentence_id": "T13n0411_007_p0044_s001",
       "source_text": "「又善男子！",
       "source_hash": "sha256:77174d6ef7d4",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22054,6 +22824,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "「再者，善男子啊！",
+            "colloquial_translation": "「另外，善男子啊！",
+            "dharma_analysis": "第三法說畢，佛再呼善男子，引出第四法。又字示其遞進。所觀由想轉到行，即造作的心行。呼告使聽者提起正念，因行蘊遷流微細，尤須留意分辨。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對具善根學佛者的稱呼。"
+              },
+              {
+                "term": "又",
+                "explanation": "進一步列舉。"
+              },
+              {
+                "term": "行蘊",
+                "explanation": "造作遷流的心行之蘊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22061,7 +22858,7 @@
       "sentence_id": "T13n0411_007_p0044_s002",
       "source_text": "若諸菩薩摩訶薩等，不著內行、不著外行、不著內外行，不著過去行、不著未來行、不著現在行，名第四法，能令菩薩摩訶薩等，獲得無罪正路法忍。",
       "source_hash": "sha256:9c9b7917969c",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22126,6 +22923,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "如果各位菩薩摩訶薩等，不執著內行、不執著外行、不執著內外行，不執著過去行、不執著未來行、不執著現在行，這叫做第四法，能使菩薩摩訶薩等獲得無罪正路法忍。",
+            "colloquial_translation": "大菩薩如果不執著裡面的行、外面的行、內外合起來的行，也不執著過去、未來、現在的行，這就是第四種法，能讓大菩薩得到清淨無過的正路法忍。",
+            "dharma_analysis": "第四法：不著行。行是造作遷流的心行，思與意志皆屬此蘊。內行、外行、內外行，及過去、未來、現在之行，剎那生滅，無可固守。若執行為我所作，便生我慢與業繫；不著則業輪漸息，得忍之路開。經中逐項列出內、外、內外與三世，是要行者遍觀造作心行，不留一處可以執取之地。",
+            "terms": [
+              {
+                "term": "行",
+                "explanation": "造作遷流的心理作用。"
+              },
+              {
+                "term": "內外",
+                "explanation": "兼指自身與他身兩面。"
+              },
+              {
+                "term": "不著",
+                "explanation": "不執取、不黏滯。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              },
+              {
+                "term": "生滅",
+                "explanation": "諸行剎那起現又壞謝的相狀，此處就菩薩不執著內外與三世諸行而說。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22133,7 +22965,7 @@
       "sentence_id": "T13n0411_007_p0045_s001",
       "source_text": "「又善男子！",
       "source_hash": "sha256:77174d6ef7d4",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22188,6 +23020,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "「再者，善男子啊！",
+            "colloquial_translation": "「另外，善男子啊！",
+            "dharma_analysis": "第四法說畢，佛再呼善男子，引出第五法。又字承接前四法，至此五蘊的觀照將圓。所觀是識，即了別的作用。呼告提醒聽者，識最易被認作真我，尤當審觀。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對具善根學佛者的稱呼。"
+              },
+              {
+                "term": "又",
+                "explanation": "進一步列舉。"
+              },
+              {
+                "term": "五法",
+                "explanation": "十法之前五法，即不著身、受、想、行、識。"
+              },
+              {
+                "term": "五蘊",
+                "explanation": "色受想行識。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22195,7 +23058,7 @@
       "sentence_id": "T13n0411_007_p0045_s002",
       "source_text": "若諸菩薩摩訶薩等，不著內識、不著外識、不著內外識，不著過去識、不著未來識、不著現在識，名第五法，能令菩薩摩訶薩等，獲得無罪正路法忍。",
       "source_hash": "sha256:f398caf46e55",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22260,6 +23123,45 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "如果各位菩薩摩訶薩等，不執著內識、不執著外識、不執著內外識，不執著過去識、不執著未來識、不執著現在識，這叫做第五法，能使菩薩摩訶薩等獲得無罪正路法忍。",
+            "colloquial_translation": "大菩薩如果不執著裡面的識、外面的識、內外合起來的識，也不執著過去、未來、現在的識，這就是第五種法，能讓大菩薩得到清淨無過的正路法忍。",
+            "dharma_analysis": "第五法：不著識。識是了別境界的主體，眾生常認識為我，執之最深。內識、外識、內外識及三時之識皆不著取，則能遠離我執的根本。至此色受想行識五蘊俱不著，合前身、受、想、行諸法，觀行周備，得無罪正路法忍。五法次第觀完，身心內外再無一蘊可執為我。",
+            "terms": [
+              {
+                "term": "識",
+                "explanation": "了別境界的心理作用。"
+              },
+              {
+                "term": "內外",
+                "explanation": "兼指自身與他身兩面。"
+              },
+              {
+                "term": "不著",
+                "explanation": "不執取、不黏滯。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              },
+              {
+                "term": "五法",
+                "explanation": "十法之前五法，即不著身、受、想、行、識。"
+              },
+              {
+                "term": "五蘊",
+                "explanation": "色受想行識。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22267,7 +23169,7 @@
       "sentence_id": "T13n0411_007_p0046_s001",
       "source_text": "「又善男子！",
       "source_hash": "sha256:77174d6ef7d4",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22322,6 +23224,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "「再者，善男子啊！",
+            "colloquial_translation": "「另外，善男子啊！",
+            "dharma_analysis": "五蘊五法既畢，佛又呼善男子，續說第六法。所觀由身心轉向世間處所，範圍放大。呼告提示聽眾，其下所論是對世界的取著，當另起正念受持。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對具善根學佛者的稱呼。"
+              },
+              {
+                "term": "五法",
+                "explanation": "十法之前五法，即不著身、受、想、行、識。"
+              },
+              {
+                "term": "五蘊",
+                "explanation": "色受想行識。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22329,7 +23258,7 @@
       "sentence_id": "T13n0411_007_p0046_s002",
       "source_text": "若諸菩薩摩訶薩等，不著此世，名第六法，能令菩薩摩訶薩等，獲得無罪正路法忍。",
       "source_hash": "sha256:b7f4c1f3d310",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22394,6 +23323,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "如果各位菩薩摩訶薩等，不執著此世，這叫做第六法，能使菩薩摩訶薩等獲得無罪正路法忍。",
+            "colloquial_translation": "大菩薩如果不執著眼前這一世，這就是第六種法，能讓大菩薩得到清淨無過、走在正路上的法忍。",
+            "dharma_analysis": "不著此世列為第六法。此世指現前所處的生命與世間，衣食、名位、親愛皆繫於此，最容易黏著。知其無常如寄，便不以現世得失動心。不著並非棄世不顧，而是受用而不執取。此心清淨，忍智得以現前，故能獲得無罪正路法忍。",
+            "terms": [
+              {
+                "term": "此世",
+                "explanation": "現前這一生的世間。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22401,7 +23353,7 @@
       "sentence_id": "T13n0411_007_p0047_s001",
       "source_text": "「又善男子！",
       "source_hash": "sha256:77174d6ef7d4",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22456,6 +23408,25 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "「再者，善男子啊！",
+            "colloquial_translation": "「另外，善男子啊！",
+            "dharma_analysis": "第六法說畢，佛再呼善男子，開示第七法。此世之後當觀他世，次第相接。呼告使聽者知道項目雖近，所離之著不同，應分別記取。一法一呼，次第井然。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對具善根學佛者的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22463,7 +23434,7 @@
       "sentence_id": "T13n0411_007_p0047_s002",
       "source_text": "若諸菩薩摩訶薩等，不著他世，名第七法，能令菩薩摩訶薩等，獲得無罪正路法忍。",
       "source_hash": "sha256:183f081569b7",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22528,6 +23499,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "如果各位菩薩摩訶薩等，不執著他世，這叫做第七法，能使菩薩摩訶薩等獲得無罪正路法忍。",
+            "colloquial_translation": "大菩薩如果不執著來世，這就是第七種法，能讓大菩薩得到清淨無過、走在正路上的法忍。",
+            "dharma_analysis": "第七法是不著他世。他世指死後受生之處。人厭現世之苦，往往希求來世福報，這仍是取著。修菩薩行者不以來生樂果為期，心無所求，方能安住於法。與前一法合觀，今生來生兩俱不著，其心平等。",
+            "terms": [
+              {
+                "term": "他世",
+                "explanation": "死後受生的來世。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22535,7 +23529,7 @@
       "sentence_id": "T13n0411_007_p0048_s001",
       "source_text": "「又善男子！",
       "source_hash": "sha256:77174d6ef7d4",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22590,6 +23584,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "「再者，善男子啊！",
+            "colloquial_translation": "「另外，善男子啊！",
+            "dharma_analysis": "佛又呼善男子，說第八法。其後三法依三界分列，由欲界起。呼告顯示進入新的一組所觀，聽者當留意三界高下的差別。欲界是眾生最熟悉的境地，故先舉之。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對具善根學佛者的稱呼。"
+              },
+              {
+                "term": "欲界",
+                "explanation": "三界中具諸欲樂的生處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22597,7 +23614,7 @@
       "sentence_id": "T13n0411_007_p0048_s002",
       "source_text": "若諸菩薩摩訶薩等，不著欲界，名第八法，能令菩薩摩訶薩等，獲得無罪正路法忍。",
       "source_hash": "sha256:02852edd47c7",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22662,6 +23679,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "如果各位菩薩摩訶薩等，不執著欲界，這叫做第八法，能使菩薩摩訶薩等獲得無罪正路法忍。",
+            "colloquial_translation": "大菩薩如果不執著欲界，這就是第八種法，能讓大菩薩得到清淨無過、走在正路上的法忍。",
+            "dharma_analysis": "第八法是不著欲界。欲界是飲食男女之欲未離的生處，凡夫沉溺其中，因欲造業。菩薩於欲知過，不起染著，故煩惱的勢力漸弱。心離欲縛，定慧可成，法忍由是而得。三界之中此最粗重，所以先離。",
+            "terms": [
+              {
+                "term": "欲界",
+                "explanation": "三界中具諸欲樂的生處。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22669,7 +23709,7 @@
       "sentence_id": "T13n0411_007_p0049_s001",
       "source_text": "「又善男子！",
       "source_hash": "sha256:77174d6ef7d4",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22724,6 +23764,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "「再者，善男子啊！",
+            "colloquial_translation": "「另外，善男子啊！",
+            "dharma_analysis": "欲界之著已說，佛再呼善男子，進說第九法。所離轉入色界，境界較欲界清淨。呼告提醒聽者，清淨的境界同樣不可貪著。清淨之樂最易令人安住不前，所以特為拈出。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對具善根學佛者的稱呼。"
+              },
+              {
+                "term": "色界",
+                "explanation": "離欲而有清淨色質的禪定天界。"
+              },
+              {
+                "term": "欲界",
+                "explanation": "三界中具諸欲樂的生處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22731,7 +23798,7 @@
       "sentence_id": "T13n0411_007_p0049_s002",
       "source_text": "若諸菩薩摩訶薩等，不著色界，名第九法，能令菩薩摩訶薩等，獲得無罪正路法忍。",
       "source_hash": "sha256:b20b3a589baa",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22796,6 +23863,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "如果各位菩薩摩訶薩等，不執著色界，這叫做第九法，能使菩薩摩訶薩等獲得無罪正路法忍。",
+            "colloquial_translation": "大菩薩如果不執著色界，這就是第九種法，能讓大菩薩得到清淨無過、走在正路上的法忍。",
+            "dharma_analysis": "第九法是不著色界。色界離欲而有清淨色身，是禪定所生之處。修定者得輕安喜樂，易生愛味，以為究竟。菩薩不住其中，知禪樂亦是有為，故不為所縛。能捨清淨之樂而不執，忍智更深。",
+            "terms": [
+              {
+                "term": "色界",
+                "explanation": "離欲而有清淨色質的禪定天界。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22803,7 +23893,7 @@
       "sentence_id": "T13n0411_007_p0050_s001",
       "source_text": "「又善男子！",
       "source_hash": "sha256:77174d6ef7d4",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22858,6 +23948,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "「再者，善男子啊！",
+            "colloquial_translation": "「另外，善男子啊！",
+            "dharma_analysis": "佛再呼善男子，將說最後一法。欲界、色界之後尚有無色界，十法至此圓滿。呼告鄭重，使聽者知道雖極微細的境界，也在所離之列。能離此著，方得究竟。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對具善根學佛者的稱呼。"
+              },
+              {
+                "term": "無色界",
+                "explanation": "無有色質、唯有心識的天界。"
+              },
+              {
+                "term": "色界",
+                "explanation": "離欲而有清淨色質的禪定天界。"
+              },
+              {
+                "term": "欲界",
+                "explanation": "三界中具諸欲樂的生處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22865,7 +23986,7 @@
       "sentence_id": "T13n0411_007_p0050_s002",
       "source_text": "若諸菩薩摩訶薩等，不著無色界，名第十法，能令菩薩摩訶薩等，獲得無罪正路法忍。",
       "source_hash": "sha256:016d628b2f4d",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22930,6 +24051,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "如果各位菩薩摩訶薩等，不執著無色界，這叫做第十法，能使菩薩摩訶薩等獲得無罪正路法忍。",
+            "colloquial_translation": "大菩薩如果連無色界也不執著，這就是第十種法，能讓大菩薩得到清淨無過、走在正路上的法忍。",
+            "dharma_analysis": "第十法是不著無色界。無色界沒有色質，唯有心識，是三界中最高之處，定心寂靜，修行者易認作涅槃。菩薩知其仍在生死，有期有盡，不於此停住。至此身、受、想、行、識、此世、他世、欲界、色界、無色界十處皆不取著，範圍由一身遍及三界兩世。十法是佛在大眾懺罪之後所開示。不著之義通貫十法，是得無罪正路法忍的共同要領。",
+            "terms": [
+              {
+                "term": "無色界",
+                "explanation": "無有色質、唯有心識的天界。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "滅除煩惱生死的寂滅境界。"
+              },
+              {
+                "term": "欲界",
+                "explanation": "三界中具諸欲樂的生處。"
+              },
+              {
+                "term": "色界",
+                "explanation": "離欲而有清淨色質的禪定天界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22937,7 +24093,7 @@
       "sentence_id": "T13n0411_007_p0051_s001",
       "source_text": "「諸善男子！",
       "source_hash": "sha256:1541642a284f",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22992,6 +24148,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "「各位善男子啊！",
+            "colloquial_translation": "「善男子們！",
+            "dharma_analysis": "十法逐條說完，佛普呼善男子，準備總結。稱諸善男子，是遍告全體。呼告之後收束名目與功德，使聽者總持不失。佛說法有起有結，於此作一收束，便於受持。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對具善根學佛者的稱呼。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成就的德能與利益。"
+              },
+              {
+                "term": "總持",
+                "explanation": "受持不忘、總攝諸法的陀羅尼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22999,7 +24182,7 @@
       "sentence_id": "T13n0411_007_p0051_s002",
       "source_text": "是名十法，能令菩薩摩訶薩等，獲得無罪正路法忍。」",
       "source_hash": "sha256:2926b5a531c8",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23067,6 +24250,49 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "這就叫做十法，能使菩薩摩訶薩等獲得無罪正路法忍。」",
+            "colloquial_translation": "這就是那十種法，能讓大菩薩得到清淨無過的正路法忍。」",
+            "dharma_analysis": "總結十法。所列為：不著身、不著受、不著想、不著行、不著識、不著此世、不著他世、不著欲界、不著色界、不著無色界，前五法各分內、外、內外與過去、未來、現在三時。十法同以不著為體，同以得忍為果。前面大眾懺悔過失，佛示以離著修忍之路，使悔過者有向上的方向。能持十法，則於法安住，不再造作過咎。",
+            "terms": [
+              {
+                "term": "十法",
+                "explanation": "本段所說的十種離著修法。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              },
+              {
+                "term": "無罪正路",
+                "explanation": "沒有過失的正道。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              },
+              {
+                "term": "欲界",
+                "explanation": "三界中具諸欲樂的生處。"
+              },
+              {
+                "term": "色界",
+                "explanation": "離欲而有清淨色質的禪定天界。"
+              },
+              {
+                "term": "無色界",
+                "explanation": "無有色質、唯有心識的天界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23074,7 +24300,7 @@
       "sentence_id": "T13n0411_007_p0052_s001",
       "source_text": "世尊為眾說此法時，於眾會中有七十二百千俱胝菩薩摩訶薩，同時證得無生法忍。",
       "source_hash": "sha256:ad1603bf115d",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23143,6 +24369,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "世尊為大眾宣說這個法的時候，在集會之中有七十二百千俱胝菩薩摩訶薩，同時證得無生法忍。",
+            "colloquial_translation": "佛說完這法的當下，法會裡有七十二百千俱胝位大菩薩，一起證得了無生法忍。",
+            "dharma_analysis": "經文記聞法得益。第一類是菩薩摩訶薩，數為七十二百千俱胝，所得是無生法忍，即通達諸法本不生滅而安住不動的智慧，於忍中最深。同時二字顯示法力普被。先聞不著十法，即時契入，可見法與根相應時，獲益迅速。後文依根器深淺，續記其餘大眾所得。數目之大，表示當機者眾，非少數上根獨得其益。",
+            "terms": [
+              {
+                "term": "無生法忍",
+                "explanation": "安住諸法不生之理的智慧。"
+              },
+              {
+                "term": "俱胝",
+                "explanation": "千萬的數目。"
+              },
+              {
+                "term": "百千",
+                "explanation": "十萬的數目。"
+              },
+              {
+                "term": "生滅",
+                "explanation": "一切法本來不生不滅的道理反面所指的起謝相，菩薩證忍時徹見其空。"
+              },
+              {
+                "term": "菩薩摩訶薩",
+                "explanation": "大菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23150,7 +24411,7 @@
       "sentence_id": "T13n0411_007_p0052_s002",
       "source_text": "復有八十四百千那庾多菩薩，證得隨順法忍。",
       "source_hash": "sha256:bbc68a86764f",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23207,6 +24468,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "另外還有數量達八十四百千那庾多的菩薩，他們都證得了隨順法忍。",
+            "colloquial_translation": "另外還有八十四百千那庾多位菩薩，證得了隨順法忍。",
+            "dharma_analysis": "次一類得益者亦是菩薩，數達八十四百千那庾多。隨順法忍是隨順法性而能忍可，尚未到無生忍的圓滿位。兩類菩薩所得有深淺，人數多寡亦異，證得淺位者更多。這顯示佛說一法，眾生各依根機得其分量，不必一律。隨順忍雖未究竟，已是向無生忍的進階。可見得益不論遲速，隨分皆有所獲。",
+            "terms": [
+              {
+                "term": "隨順法忍",
+                "explanation": "順著諸法空性安住不動的忍可智慧，位在證得無生忍之前的菩薩階位。"
+              },
+              {
+                "term": "那庾多",
+                "explanation": "極大的數目。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23214,7 +24498,7 @@
       "sentence_id": "T13n0411_007_p0052_s003",
       "source_text": "復有無量百千聲聞，乃至永斷一切煩惱，成阿羅漢。",
       "source_hash": "sha256:65b18c66c04f",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23275,6 +24559,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "又有無量百千聲聞，乃至永遠斷除一切煩惱，成就阿羅漢果。",
+            "colloquial_translation": "還有無數的聲聞弟子，直到把一切煩惱永遠斷盡，成了阿羅漢。",
+            "dharma_analysis": "聲聞一類，其數無量百千。所得是斷盡一切煩惱、成阿羅漢。經中以乃至二字略去中間位次，聲聞的位次依次為預流、一來、不還，末後是阿羅漢，聞法者自低位漸進至無學。可知此法雖為菩薩而說，聲聞聞之亦能斷惑證果，利益不限於一乘。煩惱既盡，生死的因也隨之止息。",
+            "terms": [
+              {
+                "term": "聲聞",
+                "explanation": "聞佛聲教而悟的聖者。"
+              },
+              {
+                "term": "阿羅漢",
+                "explanation": "斷盡煩惱的聲聞聖者。"
+              },
+              {
+                "term": "預流",
+                "explanation": "初入聖道的果位。"
+              },
+              {
+                "term": "一來",
+                "explanation": "再來人間一次的果位。"
+              },
+              {
+                "term": "不還",
+                "explanation": "不再還生欲界的果位。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23282,7 +24601,7 @@
       "sentence_id": "T13n0411_007_p0052_s004",
       "source_text": "復有百千那庾多眾生，先未發心，今發無上正等覺心，於如來智住不退地。",
       "source_hash": "sha256:985f5791b49c",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23347,6 +24666,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "又有百千那庾多眾生，原先沒有發心，如今發起無上正等覺心，在如來智上住於不退轉的地位。",
+            "colloquial_translation": "又有百千那庾多的眾生，本來沒發過心，現在發了要成佛的心，在佛的智慧上站穩了，不會再退。",
+            "dharma_analysis": "再一類是原未發心的眾生，聞法而發無上正等覺心，並於如來智住不退地。由未發心直至不退，其進步甚速。無上正等覺心即求佛果之心，是大乘的根本。不退者，於向佛智的道路上不復退墮。此類眾生本無大乘之志，因法而起，故知說法可以開發佛種。經文以百千那庾多記其數，可見受化之廣。",
+            "terms": [
+              {
+                "term": "無上正等覺心",
+                "explanation": "求成佛的覺悟之心。"
+              },
+              {
+                "term": "如來智",
+                "explanation": "佛的智慧。"
+              },
+              {
+                "term": "不退地",
+                "explanation": "修行不再退轉的位次。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "以成佛利生為歸趣的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23354,7 +24704,7 @@
       "sentence_id": "T13n0411_007_p0052_s005",
       "source_text": "復有無量、無數眾生，先未發心，於今乃發獨覺乘心。",
       "source_hash": "sha256:c37d6e1fd518",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23411,6 +24761,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "又有無量、無數的眾生，原先沒有發心，如今才發起獨覺乘的心。",
+            "colloquial_translation": "另外有無量無數的眾生，原本沒發過心，現在發了修獨覺乘的心。",
+            "dharma_analysis": "第五類是原未發心而發獨覺乘心的眾生。獨覺乘是觀因緣而自悟的修行路。同一法席之中，有人發大心，有人發獨覺心，各依所宜。佛法普利，不因根器不同而遺漏，使未入道者先有趣向解脫的志願，日後可更進。",
+            "terms": [
+              {
+                "term": "獨覺乘",
+                "explanation": "無師自觀因緣求解脫的法門。"
+              },
+              {
+                "term": "發心",
+                "explanation": "生起求道的志願。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "脫離煩惱生死的繫縛。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "生起事物的主因與助緣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23418,7 +24799,7 @@
       "sentence_id": "T13n0411_007_p0052_s006",
       "source_text": "復有無量、無數眾生，先未發心，於今乃發聲聞乘心。",
       "source_hash": "sha256:27793d0c0f87",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23475,6 +24856,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "又有無量、無數的眾生，原先沒有發心，如今才發起聲聞乘的心。",
+            "colloquial_translation": "還有無量無數的眾生，原本沒發過心，現在發了修聲聞乘的心。",
+            "dharma_analysis": "末後一類是發聲聞乘心的眾生，與前一類相對。聲聞乘聞教觀四諦而求出離。聞法者原無道心，今有出離之志，已是由迷向覺的轉機。合觀六類得益者，由無生忍、隨順忍、阿羅漢、不退地，到獨覺心、聲聞心，深淺有序，皆受此法利益。",
+            "terms": [
+              {
+                "term": "聲聞乘",
+                "explanation": "聞佛教法求解脫的法門。"
+              },
+              {
+                "term": "發心",
+                "explanation": "生起求道的志願。"
+              },
+              {
+                "term": "獨覺",
+                "explanation": "無師自觀因緣而悟的聖者。"
+              },
+              {
+                "term": "阿羅漢",
+                "explanation": "斷盡煩惱的聲聞聖者。"
+              },
+              {
+                "term": "四諦",
+                "explanation": "苦、集、滅、道四種真理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23482,7 +24898,7 @@
       "sentence_id": "T13n0411_007_p0053_s001",
       "source_text": "爾時，世尊復告大眾：「若諸有情，已得法忍，處剎帝利灌頂王位，受用種種勝大財業，及處種種富貴尊位，是我所許，非餘有情。」",
       "source_hash": "sha256:7ed6ed47faf7",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23547,6 +24963,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "那時，世尊又告訴大眾：「如果各類有情，已經得到法忍，處在剎帝利灌頂王的位子，受用各種殊勝廣大的財業，以及處在各種富貴尊位，是我所允許的，其餘的有情則不然。」",
+            "colloquial_translation": "這時候佛又對大眾說：「如果有眾生已經證得法忍，那他坐在灌頂國王的寶座上，享用豐厚的財富家業，或者身居各種富貴高位，是我准許的；沒得法忍的人就不在此列。」",
+            "dharma_analysis": "佛回應前面發願避位之辭，劃定得位的條件。已得法忍者，王位與富貴尊位皆可居，因其智忍已成，不為權勢所轉，不致毀法害僧。餘有情則非佛所許。剎帝利灌頂王是經王者受灌頂即位之稱。可見所重者在內德，不在身分之有無。前文發願者正因未得忍而願遠離尊位，兩者相應。",
+            "terms": [
+              {
+                "term": "剎帝利",
+                "explanation": "王族階級。"
+              },
+              {
+                "term": "灌頂王",
+                "explanation": "以灌頂儀式即位的國王。"
+              },
+              {
+                "term": "財業",
+                "explanation": "王位所受用的財富、產業與資具，此處指灌頂王享有的勝大資財。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23554,7 +25001,7 @@
       "sentence_id": "T13n0411_007_p0054_s001",
       "source_text": "金剛藏菩薩白佛言：「世尊！",
       "source_hash": "sha256:1c5badd3d513",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23609,6 +25056,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "金剛藏菩薩向佛稟白說：「世尊！",
+            "colloquial_translation": "金剛藏菩薩向佛說：「世尊啊！",
+            "dharma_analysis": "金剛藏菩薩起而請問，先呼世尊。佛方才判定唯已得法忍者可居王位，菩薩隨即代眾生設問。呼告是發問的開端，顯出恭敬。菩薩問法，多為利益後世眾生。",
+            "terms": [
+              {
+                "term": "金剛藏菩薩",
+                "explanation": "發問的大菩薩。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23616,7 +25090,7 @@
       "sentence_id": "T13n0411_007_p0054_s002",
       "source_text": "若諸有情，未得法忍，於剎帝利灌頂王位，受用種種勝大財業，及餘種種富貴尊位，定不許處？",
       "source_hash": "sha256:ef112773d222",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23677,6 +25151,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "如果各類有情，還沒有得到法忍，處在剎帝利灌頂王位，受用各種殊勝廣大的財業，以及其餘種種富貴尊位，一定不允許嗎？",
+            "colloquial_translation": "要是有眾生還沒證得法忍，那國王的寶座、豐厚的財富，還有其他種種富貴高位，是一律不准坐上去嗎？",
+            "dharma_analysis": "菩薩質疑得位的條件是否絕對。佛既許已得忍者，未得忍者是否一概不許？此問關係現實：世間掌權者多未證忍，若全部禁止，則治國無人；若不加限制，又恐害法。定字問的是有無例外，為佛分別開許的條件留出餘地。菩薩所慮在實際可行之道。",
+            "terms": [
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              },
+              {
+                "term": "剎帝利",
+                "explanation": "王族階級。"
+              },
+              {
+                "term": "灌頂王",
+                "explanation": "以灌頂儀式即位的國王。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23684,7 +25185,7 @@
       "sentence_id": "T13n0411_007_p0054_s003",
       "source_text": "為亦許耶？」",
       "source_hash": "sha256:2a7ede938ad9",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23741,6 +25242,25 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "還是也有允許的呢？」",
+            "colloquial_translation": "還是也有准許的呢？",
+            "dharma_analysis": "問句的後半，與前半合成兩端之問：定不許，抑或亦許。菩薩不預下斷語，請佛開示。此一問引出佛依行十善與否分別判定。呼告式短句收束問辭。",
+            "terms": [
+              {
+                "term": "亦許",
+                "explanation": "也給予允許。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23748,7 +25268,7 @@
       "sentence_id": "T13n0411_007_p0055_s001",
       "source_text": "世尊告曰：「若諸有情，未得法忍，有能受行十善業道，亦勸眾生令受學者，我亦聽許，處剎帝利灌頂王位，受用種種勝大財業，及餘種種富貴尊位。",
       "source_hash": "sha256:61e72e0bf49e",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23809,6 +25329,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "世尊告訴他說：「如果各類有情，還沒有得到法忍，但能受持奉行十善業道，也勸導眾生使他們受學，我也允許他處在剎帝利灌頂王位，受用各種殊勝廣大的財業，以及其餘種種富貴尊位。",
+            "colloquial_translation": "佛回答說：「如果有人雖然還沒證得法忍，但能身體力行十善，也勸眾生跟著學，那我也准許他當灌頂國王，享用豐厚的財富家業和各種富貴高位。",
+            "dharma_analysis": "佛開許第一種例外。雖未得忍，若能受行十善業道，又勸他人受學，亦可居王位。十善是不殺、不盜、不邪淫、不妄語、不兩舌、不惡口、不綺語、不貪、不瞋、不邪見。自行兼勸他，使權位成為行善的資具。所重在行持，非僅名位。佛的判定依於是否斷惡修善，使未證聖智的人仍有正當的路可走。",
+            "terms": [
+              {
+                "term": "十善業道",
+                "explanation": "離十惡的十種善行。"
+              },
+              {
+                "term": "受行",
+                "explanation": "領受教法並實際奉行，此處指未得法忍者能依十善業道修學。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23816,7 +25359,7 @@
       "sentence_id": "T13n0411_007_p0055_s002",
       "source_text": "若諸有情，未得法忍，亦不受行十善業道，及勸眾生令勤受學，以強勢力，處剎帝利灌頂王位，受用種種勝大財業，及處種種富貴尊位，名剎帝利旃荼羅王，及餘種種富貴尊位旃荼羅王。",
       "source_hash": "sha256:700afcc549b8",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23881,6 +25424,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "如果各類有情，還沒有得到法忍，也不受持奉行十善業道，不勸眾生精勤受學，而憑強大勢力，處在剎帝利灌頂王位，受用各種殊勝廣大的財業，以及處在種種富貴尊位，就叫做剎帝利旃荼羅王，以及其餘種種富貴尊位的旃荼羅王。",
+            "colloquial_translation": "如果有人沒證得法忍，又不奉行十善，也不勸眾生好好學，只靠著強大的權勢坐上灌頂王位，享用豐厚的財富家業和各種富貴高位，這種人就叫剎帝利旃荼羅王，以及其他各種高位上的旃荼羅王。",
+            "dharma_analysis": "佛判第二種人為旃荼羅王。其特徵是三者兼具：未得忍、不行十善也不勸他、憑強勢居位。旃荼羅本指印度最卑賤的屠者之屬，冠在王者之上，是說位雖尊而行卑。權勢不能抵消惡行，德行才定高下。此名為警策，使居上位者自省。經文以一切富貴尊位連類而言，可知不獨帝王，凡掌權者皆在其列。名位愈高，所造之業影響愈大，故責之也愈重。",
+            "terms": [
+              {
+                "term": "旃荼羅",
+                "explanation": "本指賤民屠夫，喻行卑惡者。"
+              },
+              {
+                "term": "勢力",
+                "explanation": "權位威勢。"
+              },
+              {
+                "term": "十善業道",
+                "explanation": "離十惡的十種善行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23888,7 +25458,7 @@
       "sentence_id": "T13n0411_007_p0055_s003",
       "source_text": "愚癡、憍慢、毀壞、擾亂、我甚深法，滅正法燈斷三寶種。",
       "source_hash": "sha256:4b2ffc475d8b",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23953,6 +25523,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "他們愚癡、憍慢，毀壞、擾亂我甚深的法，熄滅正法之燈，斷絕三寶種性。",
+            "colloquial_translation": "這種人又癡又傲，毀壞擾亂我這深奧的佛法，吹熄正法的明燈，斷掉佛法僧的傳承。",
+            "dharma_analysis": "說旃荼羅王之罪。根由是愚癡與憍慢，所作有三：毀亂甚深法、滅正法燈、斷三寶種。法燈喻正法照世之明，燈滅則眾生失引；三寶種斷則傳承不續。掌權者作惡，影響遠過常人，故佛特別嚴判。此四句自內心至果相，次第相連。",
+            "terms": [
+              {
+                "term": "正法燈",
+                "explanation": "喻照明世間的正法。"
+              },
+              {
+                "term": "三寶種",
+                "explanation": "使佛法僧相續的種子。"
+              },
+              {
+                "term": "憍慢",
+                "explanation": "自恃高舉。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23960,7 +25557,7 @@
       "sentence_id": "T13n0411_007_p0055_s004",
       "source_text": "於我出家諸弟子眾，種種惱亂捶拷刑罰，奪其衣鉢基業財產，退令還俗，課稅役使，繫閉牢獄，乃至斷命。",
       "source_hash": "sha256:0aced919cda8",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24025,6 +25622,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "對我出家的各位弟子大眾，種種惱亂、捶打拷問、施加刑罰，奪取他們的衣缽、基業、財產，逼令還俗，課稅役使，拘禁在牢獄，甚至斷送性命。",
+            "colloquial_translation": "他們對我的出家弟子百般騷擾、打罵用刑，搶走他們的衣缽、道場和財物，逼他們還俗，徵稅逼他們服勞役，關進大牢，甚至殺害他們。",
+            "dharma_analysis": "列舉迫害僧眾之行：惱亂、捶拷、刑罰、奪衣缽基業財產、退令還俗、課稅役使、繫閉牢獄、斷命。輕重由身心之擾乃至取命，層層加重。衣缽是出家人資身之具，基業是道場所依，奪之則修行無處。強令還俗更是斷其梵行。經文詳列，使掌權者知所當避，也使護法者明其所當護。",
+            "terms": [
+              {
+                "term": "捶拷",
+                "explanation": "鞭打拷問。"
+              },
+              {
+                "term": "衣鉢",
+                "explanation": "比丘的法衣與食器。"
+              },
+              {
+                "term": "課稅",
+                "explanation": "徵收賦稅。"
+              },
+              {
+                "term": "役使",
+                "explanation": "差使勞役。"
+              },
+              {
+                "term": "還俗",
+                "explanation": "捨僧身回到在家。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24032,7 +25664,7 @@
       "sentence_id": "T13n0411_007_p0055_s005",
       "source_text": "於我所說微妙法義，誹謗、輕毀、障蔽、隱沒，不令流布，奪窣堵波，及僧祇物。",
       "source_hash": "sha256:b24f38b8bc23",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24104,6 +25736,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "對於我所說的微妙法義，誹謗、輕毀、障礙遮蔽、隱沒，不讓它流傳，搶奪佛塔及僧團的財物。",
+            "colloquial_translation": "他們還毀謗輕慢我說的精妙法義，遮掩它、埋沒它，不讓它流傳，甚至搶奪佛塔和僧團的東西。",
+            "dharma_analysis": "迫害擴及法與寶物。對法是誹謗、輕毀、障蔽、隱沒、不令流布五事，使佛教不得傳播；對物是奪窣堵波與僧祇物。窣堵波是供奉舍利之塔，僧祇物是僧團共有資具。奪法塞慧命，奪物損道場，兩者皆斷佛法住世之緣。",
+            "terms": [
+              {
+                "term": "窣堵波",
+                "explanation": "供奉舍利的塔。"
+              },
+              {
+                "term": "僧祇物",
+                "explanation": "僧團共有的資財。"
+              },
+              {
+                "term": "流布",
+                "explanation": "使佛法傳播開來、廣為人知，此處指謗法者阻礙法義傳揚的行為。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24111,7 +25770,7 @@
       "sentence_id": "T13n0411_007_p0055_s006",
       "source_text": "如是諸人，皆當墜墮無間地獄，受諸劇苦輪轉惡趣，難有出期。」",
       "source_hash": "sha256:8763bb0463fe",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24172,6 +25831,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "像這樣的人們，都將墮落到無間地獄，承受各種劇苦，在惡道中輪轉，難有出離之期。」",
+            "colloquial_translation": "像這樣的人，都會掉進無間地獄受盡劇痛，在惡道裡打轉，很難熬出頭。」",
+            "dharma_analysis": "總判果報。前述迫害僧眾、毀謗正法、奪取寶物之人，同墮無間地獄，受諸劇苦，輪轉惡趣。皆當二字見因果確然。佛嚴示果報，意在止惡，使有權者知道濫用勢力的代價，及早回頭。",
+            "terms": [
+              {
+                "term": "無間地獄",
+                "explanation": "受苦連續不停、無有間歇的最重惡道，謗法奪僧物者將墮入其中。"
+              },
+              {
+                "term": "惡趣",
+                "explanation": "地獄、餓鬼、畜生等苦處。"
+              },
+              {
+                "term": "輪轉",
+                "explanation": "生死流轉。"
+              },
+              {
+                "term": "正法",
+                "explanation": "佛所說的真實教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24179,7 +25869,7 @@
       "sentence_id": "T13n0411_007_p0056_s001",
       "source_text": "時金剛藏菩薩復白佛言：「世尊！",
       "source_hash": "sha256:e9f8beb52843",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24234,6 +25924,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "這時金剛藏菩薩又向佛稟白說：「世尊！",
+            "colloquial_translation": "這時金剛藏菩薩又向佛說：「世尊啊！",
+            "dharma_analysis": "金剛藏菩薩聞旃荼羅王果報，再度請問。又字示前後兩問相承。菩薩以悲心代惡王求出路，先呼世尊以啟問端。前問未忍者可否居位，此問惡王可否得救。",
+            "terms": [
+              {
+                "term": "金剛藏菩薩",
+                "explanation": "發問的大菩薩。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24241,7 +25954,7 @@
       "sentence_id": "T13n0411_007_p0056_s002",
       "source_text": "若諸有情，未得法忍，亦不受行十善業道，及勸眾生令勤受學，以強勢力，處剎帝利灌頂王位，受用種種勝大財業，及餘種種富貴尊位。",
       "source_hash": "sha256:e74688bbd7f8",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24306,6 +26019,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "如果各類有情，還沒有得到法忍，也不受持奉行十善業道，不勸眾生精勤受學，憑強大勢力，處在剎帝利灌頂王位，受用各種殊勝廣大的財業，以及其餘種種富貴尊位。",
+            "colloquial_translation": "要是有眾生沒證得法忍，又不奉行十善，不勸眾生好好學，只憑強大權勢坐上灌頂王位，享用豐厚財富和各種富貴高位。",
+            "dharma_analysis": "菩薩先覆述所問對象，即前判為旃荼羅王者的條件：未得忍、不行十善、不勸學、恃強居位。覆述使問題界定清楚，佛的回答不致泛濫。下一句接問能否得救。這是依佛所判而追問出路，非為惡行辯解。菩薩不因其惡而棄之，仍欲知有無救度之道。其覆述詳盡，逐項照應佛前說的條件，使答問雙方所指同一類人。可見問法貴在明確。",
+            "terms": [
+              {
+                "term": "十善業道",
+                "explanation": "離十惡的十種善行。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              },
+              {
+                "term": "剎帝利",
+                "explanation": "王族階級。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24313,7 +26053,7 @@
       "sentence_id": "T13n0411_007_p0056_s003",
       "source_text": "頗有別緣得方便救，令其免墮無間地獄，及餘惡趣受諸苦不？」",
       "source_hash": "sha256:50c8dcca0c9d",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24378,6 +26118,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "可有別的因緣、方便可以救度，使他免於墮落無間地獄，以及不在其餘惡趣受各種苦嗎？」",
+            "colloquial_translation": "有沒有別的機緣和辦法能救他，讓他不至於掉進無間地獄，也不必在其他惡道受苦？」",
+            "dharma_analysis": "菩薩所問的重點在出路。佛前說惡王當墮無間地獄、輪轉惡趣，菩薩接問有無別緣方便可以救免。別緣指十善之外的因緣，方便指可行的辦法。問中兼舉無間與餘惡趣，求的是全面免苦。此問顯出大乘悲心不棄惡人。",
+            "terms": [
+              {
+                "term": "方便",
+                "explanation": "善巧的救度辦法。"
+              },
+              {
+                "term": "無間地獄",
+                "explanation": "罪報最重、苦受不間斷的惡道，此處問是否有方便能免墮其中。"
+              },
+              {
+                "term": "惡趣",
+                "explanation": "地獄、餓鬼、畜生等苦處。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "生起事物的主因與助緣。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "以成佛利生為歸趣的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24385,7 +26160,7 @@
       "sentence_id": "T13n0411_007_p0057_s001",
       "source_text": "世尊告曰：「亦有別緣得方便救。",
       "source_hash": "sha256:c43da6589946",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24449,6 +26224,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "世尊告訴他說：「也有別的因緣、方便可以救度。",
+            "colloquial_translation": "佛回答：「的確有別的機緣和辦法能救。",
+            "dharma_analysis": "佛明確肯定有救。亦有二字承問而答，先給結論，後列條件。這使聞法者知道雖犯前說之過，仍未絕望。出路在於別緣方便，即敬信三寶諸行。佛不立死局，是為引導惡王回心。答語簡短而意味明確。",
+            "terms": [
+              {
+                "term": "別緣",
+                "explanation": "另外的因緣條件。"
+              },
+              {
+                "term": "方便",
+                "explanation": "善巧的救度辦法。"
+              },
+              {
+                "term": "三寶",
+                "explanation": "佛、法、僧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24456,7 +26258,7 @@
       "sentence_id": "T13n0411_007_p0057_s002",
       "source_text": "謂有眾生處剎帝利灌頂王位，及餘種種富貴尊位，雖復未得成就法忍十善業道，而有信力尊敬三寶，於佛所說三乘相應諸出要法，下至一頌，終不謗毀、障蔽、隱沒、不令流布。",
       "source_hash": "sha256:843184020bd7",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24540,6 +26342,55 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hongyi_shilun_dazhi"
+          ],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "就是說有眾生處在剎帝利灌頂王位，以及其餘種種富貴尊位，雖然還沒有成就法忍與十善業道，卻有信心的力量，尊敬三寶，對佛所說與三乘相應的各種出離要法，哪怕只是一首偈頌，始終不毀謗、不障礙遮蔽、不隱沒、不使它不流傳。",
+            "colloquial_translation": "就是有的人坐在灌頂王位或其他富貴高位上，雖然還沒成就法忍，也沒做到十善，但心裡有信心，敬重佛法僧三寶；佛所說的三乘出離要法，哪怕只是一首偈子，也從不毀謗、不遮蓋、不埋沒、不阻擋它流傳。",
+            "dharma_analysis": "第一項救度之緣是信力與敬法。雖未成就法忍十善，但能尊敬三寶，且對三乘出要法下至一頌亦不謗毀、障蔽、隱沒、阻其流布。所要求者是起碼的信敬與不害法。弘一於此段判為或信三寶亦可為王。可知信敬三寶能成護身之因，不必具足深行，門路寬廣。下至一頌，極言護法的底線。",
+            "terms": [
+              {
+                "term": "出要法",
+                "explanation": "出離生死的要道法門。"
+              },
+              {
+                "term": "三乘",
+                "explanation": "聲聞、獨覺、大乘三種修行法門。"
+              },
+              {
+                "term": "信力",
+                "explanation": "對三寶深信不疑而產生的力量，能使在位者不謗毀佛所說法。"
+              },
+              {
+                "term": "頌",
+                "explanation": "以韻文偈句表述法義的短章，此處說下至一首短偈也不謗毀。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              },
+              {
+                "term": "三寶",
+                "explanation": "佛、法、僧。"
+              },
+              {
+                "term": "剎帝利",
+                "explanation": "印度四姓中的王族武士階級。"
+              },
+              {
+                "term": "十善業道",
+                "explanation": "身口意十種善行：不殺、不盜、不邪淫、不妄語、不兩舌、不惡口、不綺語、不貪、不瞋、不邪見。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24547,7 +26398,7 @@
       "sentence_id": "T13n0411_007_p0057_s003",
       "source_text": "於佛出家諸弟子眾，持戒、破戒、下至無戒剃除鬚髮被袈裟者，皆不惱亂、捶拷、謫罰，侵奪衣鉢、基業、財產，退令還俗、課稅役使、繫閉牢獄、乃至斷命，亦不侵奪窣堵波物及僧祇物，遮制摧伏諸暴惡人，不令惱亂諸出家眾，不令侵奪三寶財物。",
       "source_hash": "sha256:c8986a626914",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24623,6 +26474,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "對佛的各位出家弟子大眾，無論持戒的、破戒的，乃至沒有戒而只剃除鬚髮、披著袈裟的，一概不惱亂、不捶打拷問、不謫罰，不侵奪他們的衣缽、基業、財產，不逼令還俗、不課稅役使、不拘禁牢獄、乃至不斷其性命；也不侵奪佛塔的物品和僧團的財物；制止、摧伏各種暴惡的人，不讓他們惱亂諸出家眾，不讓他們侵奪三寶的財物。",
+            "colloquial_translation": "對佛的出家弟子，不管守戒的、破戒的，就算是沒有戒、只是剃了頭披著袈裟的，都不去騷擾、不捶打拷問、不懲處，不搶他們的衣缽、基業和財物，不逼他們還俗、不向他們徵稅派役、不關他們坐牢，更不奪他們性命；也不侵吞佛塔和僧團的財物；遇到兇暴的人，就制止壓服他們，不許他們欺擾僧人、搶奪三寶的東西。",
+            "dharma_analysis": "第二項是護僧護寶。對象涵蓋持戒、破戒乃至無戒而具僧相者，一律不加惱害，對應前說旃荼羅王的諸般迫害。所舉不為之事：惱亂、捶拷、謫罰、奪衣缽基業財產、退令還俗、課稅役使、繫閉牢獄、斷命、奪窣堵波物與僧祇物。更進一步要主動遮制暴惡之人。由消極不害到積極護持，層次分明。",
+            "terms": [
+              {
+                "term": "謫罰",
+                "explanation": "責罰。"
+              },
+              {
+                "term": "袈裟",
+                "explanation": "出家人的法衣。"
+              },
+              {
+                "term": "窣堵波",
+                "explanation": "供奉舍利的塔。"
+              },
+              {
+                "term": "僧祇物",
+                "explanation": "僧團共有的資財。"
+              },
+              {
+                "term": "遮制",
+                "explanation": "遏止約束。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24630,7 +26516,7 @@
       "sentence_id": "T13n0411_007_p0057_s004",
       "source_text": "於佛所說三乘相應諸出要法，恭敬聽受，既聽受已，精進修行，法隨法行。",
       "source_hash": "sha256:b06b1c2ac445",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24711,6 +26597,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "對佛所說與三乘相應的各種出離要法，恭敬聽受，聽受之後，精進修行，依法隨法而行。",
+            "colloquial_translation": "對佛所說的三乘出離要法，恭恭敬敬地聽受，聽完就努力實踐，依照正法一步步去做。",
+            "dharma_analysis": "第三項是聞法而行。先恭敬聽受，繼而精進修行，末後法隨法行。聽受是聞慧的入門，精進是持久用力，法隨法行是所行合於所聞的法。救度之緣不止於不毀謗，還要親自修學，使佛法在己身落實。掌權者能如此，惡業有轉機，亦能以身示眾。三乘要法皆在所受之列，不偏一乘。",
+            "terms": [
+              {
+                "term": "法隨法行",
+                "explanation": "依所聞正法而隨順實行。"
+              },
+              {
+                "term": "三乘",
+                "explanation": "聲聞、獨覺、大乘三種修行法門。"
+              },
+              {
+                "term": "精進",
+                "explanation": "勤勇不懈。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24718,7 +26631,7 @@
       "sentence_id": "T13n0411_007_p0057_s005",
       "source_text": "於我三乘賢聖弟子，恭敬供養、親近承事。",
       "source_hash": "sha256:7c88ed085f04",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24786,6 +26699,45 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "對佛的三乘賢聖弟子，恭敬供養、親近奉事。",
+            "colloquial_translation": "對佛門下聲聞、獨覺、大乘三類賢聖弟子，恭敬供養，親近侍奉。",
+            "dharma_analysis": "第四項是敬事賢聖。三乘賢聖弟子指聲聞、獨覺、菩薩中的賢位與聖位行者。恭敬是心的敬重，供養是資具的施與，親近承事是身的侍奉。親近善人，可以得聞正法、遠離惡友，先前旃荼羅王之惡多起於愚癡憍慢，此行正足以對治。恭敬三乘而不偏廢，也合前面不謗三乘之教。能尊賢者，自身亦漸向善。",
+            "terms": [
+              {
+                "term": "賢聖",
+                "explanation": "賢位與聖位的修行者。"
+              },
+              {
+                "term": "承事",
+                "explanation": "侍奉服事。"
+              },
+              {
+                "term": "三乘",
+                "explanation": "聲聞、獨覺、大乘三種修行法門。"
+              },
+              {
+                "term": "聲聞",
+                "explanation": "聞佛聲教而悟的聖者。"
+              },
+              {
+                "term": "正法",
+                "explanation": "佛所說的真實教法。"
+              },
+              {
+                "term": "獨覺",
+                "explanation": "無師自觀因緣而悟的聖者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24793,7 +26745,7 @@
       "sentence_id": "T13n0411_007_p0057_s006",
       "source_text": "於大乘中，誓願堅固，終無疑難退屈之心，亦常勸導安置眾生，令於大乘信受修學。",
       "source_hash": "sha256:df69a538d495",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24873,6 +26825,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "對於大乘，立下的誓願堅固，始終沒有懷疑、畏難、退縮屈服的心，也常常勸導、安置眾生，使他們對大乘信受修學。",
+            "colloquial_translation": "對大乘佛法發願堅定，從不懷疑、不怕難、不打退堂鼓；還常常勸導眾生、安置他們安住修學，讓大家相信並學習大乘。",
+            "dharma_analysis": "第五項是於大乘堅固。自身誓願不移，無疑、無難、無退屈；又能勸導他人信受修學。自利利他兼具。疑使人不入，難使人畏縮，退屈使人中廢，三者盡除，方稱堅固。居高位者若以大乘勸眾，影響尤廣，化惡為善的力量也更大。前四項偏重護法敬僧，此項進而發大心。",
+            "terms": [
+              {
+                "term": "誓願",
+                "explanation": "立下的誓言願心。"
+              },
+              {
+                "term": "退屈",
+                "explanation": "退縮自卑。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "以成佛利生為歸趣的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24880,7 +26859,7 @@
       "sentence_id": "T13n0411_007_p0057_s007",
       "source_text": "此剎帝利旃荼羅王，及餘種種富貴尊位旃荼羅王，過去諸佛皆共聽許，處帝王位，及餘種種富貴尊位。",
       "source_hash": "sha256:c949b3d28b35",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24948,6 +26927,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "這樣的剎帝利旃荼羅王，以及其餘種種富貴尊位的旃荼羅王，過去諸佛都一同聽許他們處在帝王之位，以及其餘種種富貴尊位。",
+            "colloquial_translation": "像這樣原本稱得上旃荼羅的國王和各種高位者，只要做到上面這些，過去諸佛都一致准許他們留在王位和富貴高位上。",
+            "dharma_analysis": "佛引過去諸佛為證。具上述諸行的旃荼羅王，諸佛共許其居位。名仍稱旃荼羅者，指其本未成就法忍十善的身分；所許者，是因信敬護法之行而得救。諸佛共許表明此理非一時之制。可見佛法不以一時之惡斷人出路，轉變全在行持。此句承上啟下，引出免墮之果。",
+            "terms": [
+              {
+                "term": "旃荼羅",
+                "explanation": "本指賤民屠夫，喻行卑惡者。"
+              },
+              {
+                "term": "過去諸佛",
+                "explanation": "往昔出世的佛。"
+              },
+              {
+                "term": "法忍",
+                "explanation": "於法理安住認可、心不動搖的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24955,7 +26961,7 @@
       "sentence_id": "T13n0411_007_p0057_s008",
       "source_text": "雖復受用種種國土、城邑、聚落、勝大財業，而得免墮無間地獄及餘惡趣。",
       "source_hash": "sha256:651aa52edaa7",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -25023,6 +27029,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "雖然又受用種種國土、城邑、聚落、殊勝廣大的財業，卻能免於墮落無間地獄及其餘惡趣。",
+            "colloquial_translation": "他們照樣享有國土、城市、村落和豐厚的財富，卻可以免除掉進無間地獄和其他惡道的下場。",
+            "dharma_analysis": "本句說得救的結果。受用國土城邑聚落及勝大財業，仍不失其富貴；而得免墮無間地獄與餘惡趣，正是菩薩所問的解脫。享用與免苦並舉，表明出路不在捨棄職位，而在改行護法。因緣變則果報變，前判定當墮者，今有轉機。",
+            "terms": [
+              {
+                "term": "聚落",
+                "explanation": "村落。"
+              },
+              {
+                "term": "財業",
+                "explanation": "國土城邑等富貴資財的總稱，此處指在位者受用而仍得免墮惡趣。"
+              },
+              {
+                "term": "惡趣",
+                "explanation": "地獄、餓鬼、畜生等苦處。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "脫離煩惱生死的繫縛。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "生起事物的主因與助緣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -25030,7 +27071,7 @@
       "sentence_id": "T13n0411_007_p0057_s009",
       "source_text": "我亦聽許，處帝王位，及餘種種富貴尊位，雖復受用種種國土、城邑、聚落，而得免墮無間地獄及諸惡趣。",
       "source_hash": "sha256:9530043a6610",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -25098,6 +27139,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "我也聽許他們處在帝王之位，以及其餘種種富貴尊位，雖然又受用種種國土、城邑、聚落，卻能免於墮落無間地獄及各種惡趣。」",
+            "colloquial_translation": "我同樣准許他們留在王位和各種富貴高位上，享用國土、城市和村落，而且能免掉無間地獄和各種惡道的苦果。」",
+            "dharma_analysis": "佛以自身之許與過去諸佛之許相應。我亦聽許四字，表明今佛同古佛一樣開此方便門。所許的內容重述：居帝王尊位、受用國土城邑聚落、免墮地獄惡趣。重說一遍使開許明確，聽者無疑。此段問答至此告一段落：旃荼羅王之名雖重，敬信三寶、護僧聞法、堅固大乘，即可轉其果報。",
+            "terms": [
+              {
+                "term": "聽許",
+                "explanation": "准許。"
+              },
+              {
+                "term": "惡趣",
+                "explanation": "地獄、餓鬼、畜生等苦處。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "以成佛利生為歸趣的教法。"
+              },
+              {
+                "term": "三寶",
+                "explanation": "佛、法、僧。"
+              },
+              {
+                "term": "方便",
+                "explanation": "善巧的方法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -25105,7 +27181,7 @@
       "sentence_id": "T13n0411_007_p0058_s001",
       "source_text": "「若諸有情，欲得懺悔除滅一切諸惡業障令無餘者，於我所說如是法門，當勤修學勿令廢忘。",
       "source_hash": "sha256:b02c10b1f3f3",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -25166,6 +27242,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "「如果各類有情，想要懺悔除滅一切惡業障，使它沒有殘餘，對於我所說的這樣的法門，應當精勤修學，不要讓它廢忘。",
+            "colloquial_translation": "「要是有眾生想透過懺悔把所有惡業障礙消除得一乾二淨，就應當努力學習我講的這些法門，不要荒廢、忘記。",
+            "dharma_analysis": "佛轉而普為有意懺悔者指示。目標是惡業障滅盡無餘，方法是勤學此法門、勿令廢忘。懺悔並非口說即了，須持續修學，使法不離心，業障方消。惡業障指過去惡業障礙修行的力量。勿令廢忘四字，重在恆常不斷。業障未盡，修學不可中輟，一曝十寒則前功易失。",
+            "terms": [
+              {
+                "term": "惡業障",
+                "explanation": "惡業所成、障礙修道的力量。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              },
+              {
+                "term": "法門",
+                "explanation": "入道的門徑。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -25173,7 +27276,7 @@
       "sentence_id": "T13n0411_007_p0058_s002",
       "source_text": "有能如此現前大眾，慚愧、懺悔諸惡業者，先世所造一切惡業，皆得銷滅無有遺餘。」",
       "source_hash": "sha256:7361942f7ba0",
-      "active_version_id": "v2_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -25249,6 +27352,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-23T19:26:03+08:00",
+          "content": {
+            "literal_translation": "有能如此在大眾面前慚愧、懺悔各種惡業的人，過去世所造的一切惡業，都能消滅，沒有遺留。」",
+            "colloquial_translation": "誰能這樣在大眾面前慚愧懺悔自己的惡業，過去世造的一切惡業都能清除乾淨。」",
+            "dharma_analysis": "佛指示懺悔須在大眾面前發露。能如此慚愧、懺悔諸惡業者，先世惡業皆得銷滅。慚是自省羞恥，愧是畏他譏嫌；二者為懺悔之根本。懺悔之力所以能滅業，在於改往修來、心意真切。此語兼慰與勸，令聞者發心。",
+            "terms": [
+              {
+                "term": "慚愧",
+                "explanation": "內自羞恥、外畏譏嫌的心。"
+              },
+              {
+                "term": "懺悔",
+                "explanation": "陳說過失、求改不再犯。"
+              },
+              {
+                "term": "先世",
+                "explanation": "前生。"
+              },
+              {
+                "term": "發露",
+                "explanation": "把所犯過失坦白說出。"
+              }
+            ]
+          }
         }
       ]
     }
