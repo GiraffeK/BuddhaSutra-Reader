@@ -2,7 +2,7 @@
  "sutra_id": "T16n0670",
  "sutra_name": "楞伽阿跋多羅寶經",
  "version_id": "v4_claude_1",
- "state": "awaiting_checkpoint",
+ "state": "completed",
  "current_segment": 12,
  "queue_note": "Claude 佇列：圓覺 → 維摩詰 → 楞伽（使用者 2026-12-20 07:50 定）；開工由維摩詰所說經全經組裝後的裁決訊息觸發，未收到開工訊息前不得處理本經任何批次",
  "segments": [
@@ -499,7 +499,7 @@
    ],
    "batch_count": 4,
    "sentence_count": 54,
-   "status": "checkpoint",
+   "status": "passed",
    "retry_report": {
     "超限批次": [],
     "歸屬閘門": "attribution_gate.py 掃 54 句：C 0、A 0、R 0，無引據歸屬 0 句",
@@ -507,7 +507,8 @@
     "自查": "逐句對主張與引文；偈頌與破計句核主語；改掉兩處復次句的預告語氣與一處「等」省略。法義未對注文做第二遍通查",
     "列舉異說": "p0083_s009 十種肉：函是作駝，智旭作蛇，並陳",
     "用量": "本端讀不到 /usage 週額度與 session token 數"
-   }
+   },
+   "verdict_msg": 47
   }
  ],
  "batches": {
@@ -2522,14 +2523,12 @@
    "retries": 0
   }
  },
- "last_msg_read": 46,
+ "last_msg_read": 47,
  "checkpoint": {
-  "state": "CHECKPOINT",
+  "state": "COMPLETED",
   "sutra": "lengqie",
   "segment": 12,
   "batches": "221-224",
-  "done": 4,
-  "failed": [],
-  "awaiting": "Muse 三層門驗收（全經最後一段）"
+  "awaiting": "等候使用者指示；下一部經待 Muse 推開工訊息"
  }
 }
