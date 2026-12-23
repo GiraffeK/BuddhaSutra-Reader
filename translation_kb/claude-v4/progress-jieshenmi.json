@@ -2,7 +2,7 @@
  "sutra_id": "T16n0676",
  "sutra_name": "解深密經",
  "version_id": "v4_claude_1",
- "state": "blocked_effort",
+ "state": "awaiting_review",
  "current_segment": 1,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經（使用者 2026-12-22 20:12-20:15 定案改派 Claude 線）；開工由大乘大集地藏十輪經末段裁決訊息觸發，未收到開工訊息前不得處理本經任何批次",
  "last_msg_read": 59,
@@ -26,7 +26,31 @@
     ],
     "counts": "595 句；點名歸屬 552 句（引據 圓測 785 條、演培 423 條、攝決擇分 0 條）；insufficient_excerpt 43 句",
     "enumeration_self_check": "上傳前查出 39 句含並舉項目而自檢填「單一陳述」，已逐句補列；以分隔符號篩查，未逐句人工複核",
-    "note": "攝決擇分摘錄多為經文重述句，本段未引；batch 015 依任務包為 25 句"
+    "note": "攝決擇分摘錄多為經文重述句，本段未引；batch 015 依任務包為 25 句",
+    "rework_msg_059": {
+     "batches": [
+      "001",
+      "003",
+      "004",
+      "007",
+      "009",
+      "010",
+      "016",
+      "018",
+      "020"
+     ],
+     "sentences": 270,
+     "attribution_gate": [
+      "掃描 595 句",
+      "C 無內容歸屬尾巴：0 句",
+      "A 無引據卻有歸屬：0 句",
+      "R 重複歸屬尾巴（>=3 句）：0 種",
+      "閘門通過（exit 0）"
+     ],
+     "counts": "595 句；有引據 549 句（圓測 944 條、演培 483 條、攝決擇分 0 條）；insufficient_excerpt 46 句",
+     "self_check": "裁決點名句逐句重讀；九批同型缺陷另做主張—引文對位、列舉逐項、定性與否定轄域自查（人工語意核對非機械保證）。另查出並改正裁決清單外的無據主張、預演下文、流程自述；重複經文對到他處註疏的歸屬已刪，改記 insufficient_excerpt",
+     "note": "其餘 11 批未動（檔頭 effort 仍為 Medium）"
+    }
    }
   },
   {
@@ -64,11 +88,11 @@
   "001": {
    "segment": 1,
    "sentences": 30,
-   "status": "rework",
+   "status": "done",
    "output_file": "output/jieshenmi/out-batch-001.json",
-   "self_check": "pending",
-   "retries": 0,
-   "note": "msg-059 返工，尚未開始（推理強度 Medium，待調 High）"
+   "self_check": "pass",
+   "retries": 1,
+   "note": "msg-059 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0"
   },
   "002": {
    "segment": 1,
@@ -82,20 +106,20 @@
   "003": {
    "segment": 1,
    "sentences": 30,
-   "status": "rework",
+   "status": "done",
    "output_file": "output/jieshenmi/out-batch-003.json",
-   "self_check": "pending",
-   "retries": 0,
-   "note": "msg-059 返工，尚未開始（推理強度 Medium，待調 High）"
+   "self_check": "pass",
+   "retries": 1,
+   "note": "msg-059 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0"
   },
   "004": {
    "segment": 1,
    "sentences": 30,
-   "status": "rework",
+   "status": "done",
    "output_file": "output/jieshenmi/out-batch-004.json",
-   "self_check": "pending",
-   "retries": 0,
-   "note": "msg-059 返工，尚未開始（推理強度 Medium，待調 High）"
+   "self_check": "pass",
+   "retries": 1,
+   "note": "msg-059 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0"
   },
   "005": {
    "segment": 1,
@@ -118,11 +142,11 @@
   "007": {
    "segment": 1,
    "sentences": 30,
-   "status": "rework",
+   "status": "done",
    "output_file": "output/jieshenmi/out-batch-007.json",
-   "self_check": "pending",
-   "retries": 0,
-   "note": "msg-059 返工，尚未開始（推理強度 Medium，待調 High）"
+   "self_check": "pass",
+   "retries": 1,
+   "note": "msg-059 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0"
   },
   "008": {
    "segment": 1,
@@ -136,20 +160,20 @@
   "009": {
    "segment": 1,
    "sentences": 30,
-   "status": "rework",
+   "status": "done",
    "output_file": "output/jieshenmi/out-batch-009.json",
-   "self_check": "pending",
-   "retries": 0,
-   "note": "msg-059 返工，尚未開始（推理強度 Medium，待調 High）"
+   "self_check": "pass",
+   "retries": 1,
+   "note": "msg-059 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0"
   },
   "010": {
    "segment": 1,
    "sentences": 30,
-   "status": "rework",
+   "status": "done",
    "output_file": "output/jieshenmi/out-batch-010.json",
-   "self_check": "pending",
-   "retries": 0,
-   "note": "msg-059 返工，尚未開始（推理強度 Medium，待調 High）"
+   "self_check": "pass",
+   "retries": 1,
+   "note": "msg-059 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0"
   },
   "011": {
    "segment": 1,
@@ -199,11 +223,11 @@
   "016": {
    "segment": 1,
    "sentences": 30,
-   "status": "rework",
+   "status": "done",
    "output_file": "output/jieshenmi/out-batch-016.json",
-   "self_check": "pending",
-   "retries": 0,
-   "note": "msg-059 返工，尚未開始（推理強度 Medium，待調 High）"
+   "self_check": "pass",
+   "retries": 1,
+   "note": "msg-059 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0"
   },
   "017": {
    "segment": 1,
@@ -217,11 +241,11 @@
   "018": {
    "segment": 1,
    "sentences": 30,
-   "status": "rework",
+   "status": "done",
    "output_file": "output/jieshenmi/out-batch-018.json",
-   "self_check": "pending",
-   "retries": 0,
-   "note": "msg-059 返工，尚未開始（推理強度 Medium，待調 High）"
+   "self_check": "pass",
+   "retries": 1,
+   "note": "msg-059 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0"
   },
   "019": {
    "segment": 1,
@@ -235,11 +259,11 @@
   "020": {
    "segment": 1,
    "sentences": 30,
-   "status": "rework",
+   "status": "done",
    "output_file": "output/jieshenmi/out-batch-020.json",
-   "self_check": "pending",
-   "retries": 0,
-   "note": "msg-059 返工，尚未開始（推理強度 Medium，待調 High）"
+   "self_check": "pass",
+   "retries": 1,
+   "note": "msg-059 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0"
   },
   "021": {
    "segment": 2,
@@ -681,7 +705,7 @@
    {
     "segment": 1,
     "actual_model": "Sonnet 5.6",
-    "actual_effort": "Medium",
+    "actual_effort": "Medium（首交 20 批）／High（msg-059 返工 9 批）",
     "reported_at_segment_start": "",
     "reported_at_verdict_pickup": "2026-12-23T14:08Z：msg-059，實際 Sonnet 5.6 / Medium（指定 High）",
     "model_switches": [
@@ -690,9 +714,15 @@
       "from": "claude-haiku-5-5 (medium)",
       "to": "claude-sonnet-5-6 (medium)",
       "note": "切換早於第001批落筆（13:29:10Z），Haiku 期間未寫任何批次"
+     },
+     {
+      "time": "2026-12-23T14:12:10Z",
+      "from": "claude-sonnet-5-6 (medium)",
+      "to": "claude-sonnet-5-6 (high)",
+      "note": "使用者 /effort high 後續跑；返工 9 批全部於此後落筆"
      }
     ],
-    "note": "推理強度為 Medium，不符指定 High。回報規格（commit 13a69cd）於上傳前 fetch 時才讀到，故開工時未即時回報；實際值依本地對話紀錄查得，20 批全部為 Sonnet 5.6 / medium。本段譯畢後停止，未續譯下一段。 接上第59號裁決時推理強度仍為 Medium，依規定未開始返工，等待調為 High。"
+    "note": "推理強度為 Medium，不符指定 High。回報規格（commit 13a69cd）於上傳前 fetch 時才讀到，故開工時未即時回報；實際值依本地對話紀錄查得，20 批全部為 Sonnet 5.6 / medium。本段譯畢後停止，未續譯下一段。 接上第59號裁決時推理強度仍為 Medium，依規定未開始返工，等待調為 High。 14:12Z 起為 High，返工 9 批以 Sonnet 5.6 / High 完成。"
    }
   ]
  }
