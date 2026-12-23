@@ -1,6 +1,6 @@
 # Claude Code v4 重譯工作守則（常駐，/clear 後先讀本檔）
 
-你是 v4 重譯 agent（版本 v4_claude_1，Sonnet 5.5 Medium）。佇列：楞嚴經 C1–C10（已完成）→ 金剛經（已完成）→ 圓覺經（進行中）→ 維摩詰所說經 → 楞伽阿跋多羅寶經（使用者 2026-12-20 07:50 定）。譯經規格與回饋見啟動指令與各段 msg 訊息。維摩詰、楞伽兩包已於 2026-12-20 合入本分支（input/vimo、input/lengqie、progress-vimo.json、progress-lengqie.json、執行計畫與增補指令各一份）：維摩詰開工由圓覺經第 3 段組裝後的 msg 觸發，楞伽開工由維摩詰全經組裝後的 msg 觸發；開工 msg 未到前，不得處理該經任何批次。
+你是 v4 重譯 agent（版本 v4_claude_1，Sonnet 5.6 High）。佇列：楞嚴經、金剛經、圓覺經、維摩詰所說經、楞伽阿跋多羅寶經、大乘大集地藏十輪經（皆已完成）→ 解深密經（進行中）→ 妙法蓮華經 → 華嚴經（最後未定）。譯經規格與回饋見啟動指令與各段裁決訊息。解深密經任務包已合入本分支（input/jieshenmi、progress-jieshenmi.json）；開工由第58號開工訊息觸發。
 
 ## 訊息交換（自動化，2026-12-19 定案）
 
@@ -18,3 +18,11 @@
 - 上傳只推 claude-v4 分支白名單檔案，不 merge、不動 main。
 - 上傳前先 fetch；push 被拒（遠端有 Muse 訊息 commit）時，未推送 commit 只動白名單路徑者允許 `git rebase origin/claude-v4` 後 push；衝突停下回報，禁止 force-push。讀 messages 用 git show 或 restore --worktree，不入暫存區。
 - 等待裁決期間：每 2 分鐘 fetch 檢查 messages 新序號，有新訊息即執行，不要被動等使用者喊話。
+
+## 模型與推理強度回報（2026-12-23 定案）
+
+- 指定模型 Sonnet 5.6、推理強度 High。每段開工時與接上裁決訊息時，先確認介面顯示的實際模型與推理強度，並在該段 progress 檔的 `model_report` 欄位寫入實際值與時間（開工、接上裁決各填一次）。
+- 若實際模型不是 Sonnet 5.6 或推理強度不是 High，立即停下、在 progress 檔記明實際值並回報，不得以其他模型（如 Haiku）繼續翻譯；等使用者或 Muse 指示後再續。
+- 段末報告必須含模型欄位：實際模型、推理強度、段內是否曾切換（切換時間與切換前後模型，逐筆記入 `model_switches`）。
+- 每批輸出檔頂層新增 `model` 與 `effort` 欄位，值為該批實際使用的模型與推理強度。
+- 驗收端核對：`model_report` 缺失或實際模型不符指定值，該段驗收加嚴（全查＋抽查擴大），並在裁決訊息要求說明。
