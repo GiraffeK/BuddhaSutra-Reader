@@ -3,7 +3,7 @@
  "sutra_name": "楞伽阿跋多羅寶經",
  "version_id": "v4_claude_1",
  "state": "awaiting_checkpoint",
- "current_segment": 9,
+ "current_segment": 10,
  "queue_note": "Claude 佇列：圓覺 → 維摩詰 → 楞伽（使用者 2026-12-20 07:50 定）；開工由維摩詰所說經全經組裝後的裁決訊息觸發，未收到開工訊息前不得處理本經任何批次",
  "segments": [
   {
@@ -306,7 +306,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "checkpoint",
+   "status": "passed",
    "retry_report": {
     "超限批次": [
      161,
@@ -359,7 +359,8 @@
     "自查": "程式核對：300 句 id 唯一、引文未點名／點名無引文 0、孤條名相 0、流程詞 0、亂碼字 0；引文與主張是否對位於起草時抽讀修訂，未逐句人工回對全部 300 句",
     "源文異常": "p0013_s089 原文「是故欲求義者…所謂善義」語段重出（譯文未重出）；S0065 註疏含「□□」缺字（未引）；p0007_s004 經文「法法自爾」與註疏「法法亦爾」不同",
     "用量": "本端讀不到 /usage 週額度與 session token 數"
-   }
+   },
+   "verdict_msg": 43
   },
   {
    "segment": 10,
@@ -369,7 +370,59 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "checkpoint",
+   "retry_report": {
+    "超限批次": [
+     181,
+     182,
+     183,
+     184,
+     185,
+     186,
+     187,
+     188,
+     189,
+     190,
+     191,
+     192,
+     193,
+     194,
+     195,
+     196,
+     197,
+     198,
+     199,
+     200
+    ],
+    "輪數": {
+     "181": 2,
+     "182": 3,
+     "183": 3,
+     "184": 2,
+     "185": 4,
+     "186": 7,
+     "187": 3,
+     "188": 5,
+     "189": 2,
+     "190": 2,
+     "191": 3,
+     "192": 2,
+     "193": 3,
+     "194": 4,
+     "195": 2,
+     "196": 2,
+     "197": 2,
+     "198": 2,
+     "199": 2,
+     "200": 3
+    },
+    "原因": "機器檢查仍在首跑後才發現：法義字數低於帶下限（尤其呼告句）、引文起訖須在單句內且出自本句摘錄、孤條名相、同批句首超限、點名無引文；另 lq195 首跑漏載程式庫。段末複查又改 183（源文異體字）、185／191（句首重複）、188（有引文未點名）、200（預演語、孤條名相）。輪數含段末修訂，為依紀錄回憶之約數",
+    "歸屬閘門": "attribution_gate.py 掃 300 句：A 無引據卻有歸屬 0、C 無內容歸屬尾巴 0、R 重複歸屬尾巴 0",
+    "無引據句": "51／300 句（呼告、承接、設問、引偈交代等），insufficient_excerpt，法義只承前定位",
+    "自查": "程式核對：300 句 id 唯一、引文未點名／點名無引文 0、孤條名相 0、流程詞 0、亂碼字 0；無引據句的預告語另以清單人工抽看；引文與主張是否對位於起草時逐句擬定，段末未逐句人工回對全部 300 句",
+    "源文異常": "p0026_s018 經文「涅槃方便不懷」，諸解皆作「不壞」，譯從不壞並於法義註明；註疏抄經有誤字（Z0146「諦無間」、Z0147「免馬」、Z0149「陰界人」、Z0153「永雖常無常」），未引作依據",
+    "用量": "本端讀不到 /usage 週額度與 session token 數"
+   }
   },
   {
    "segment": 11,
@@ -2020,182 +2073,182 @@
   "181": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-181.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "182": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-182.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "183": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-183.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "184": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-184.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "185": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-185.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "186": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-186.json",
+   "self_check": "pass",
+   "retries": 7,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "187": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-187.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "188": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-188.json",
+   "self_check": "pass",
+   "retries": 5,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "189": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-189.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "190": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-190.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "191": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-191.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "192": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-192.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "193": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-193.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "194": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-194.json",
+   "self_check": "pass",
+   "retries": 4,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "195": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-195.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "196": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-196.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "197": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-197.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "198": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-198.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "199": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-199.json",
+   "self_check": "pass",
+   "retries": 2,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "200": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/lengqie/out-batch-200.json",
+   "self_check": "pass",
+   "retries": 3,
+   "note": "超出每批重試 1 次上限；終版驗證 PASS"
   },
   "201": {
    "segment": 11,
@@ -2414,12 +2467,12 @@
    "note": ""
   }
  },
- "last_msg_read": 42,
+ "last_msg_read": 43,
  "checkpoint": {
   "state": "CHECKPOINT",
   "sutra": "lengqie",
-  "segment": 9,
-  "batches": "161-180",
+  "segment": 10,
+  "batches": "181-200",
   "done": 20,
   "failed": [],
   "awaiting": "Muse 三層門驗收"
