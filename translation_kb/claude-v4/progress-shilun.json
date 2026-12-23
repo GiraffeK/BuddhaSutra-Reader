@@ -116,7 +116,7 @@
    ],
    "batch_count": 12,
    "sentence_count": 343,
-   "status": "uploaded",
+   "status": "rework_uploaded",
    "report": {
     "attribution_gate": [
      "掃描 343 句",
@@ -134,6 +134,26 @@
     ],
     "observation": "msg-054 所言「543 句」與實際 343 句不符，本段以 343 句為準（061–071 各 30 句、072 13 句）",
     "token_usage": "本端讀不到 /usage 週額度；session token 未於此精確加總"
+   },
+   "rework": {
+    "batches": [
+     "064",
+     "065",
+     "069",
+     "070",
+     "071",
+     "072"
+    ],
+    "verdict": "msg-055",
+    "validator": "064、065、069、070、071、072 六批 RESULT: PASS；全段 12 批已重跑",
+    "attribution_gate": [
+     "掃描 343 句",
+     "C 0",
+     "A 0",
+     "R 0",
+     "閘門通過：無引據歸屬 0 句。"
+    ],
+    "note": "依 msg-055 返工：列舉漏釋、定性倒置、慷字、071 十善業道與 072 十惡逐項展開；返工複驗待 Muse 端裁決"
    }
   }
  ],
@@ -787,5 +807,5 @@
    "note": "已產出待驗收（本段 validator RESULT: PASS；歸屬閘門 A=0 C=0）"
   }
  },
- "last_msg_read": 54
+ "last_msg_read": 55
 }
