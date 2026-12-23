@@ -16313,7 +16313,7 @@
       "sentence_id": "T16n0676_002_p0042_s001",
       "source_text": "爾時，世尊欲重宣此義，而說頌曰：",
       "source_hash": "sha256:fef69da0caa7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16353,6 +16353,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "那時，世尊想要重新宣說這個義理，便說偈頌道：",
+            "colloquial_translation": "這時，世尊為了把這番道理再講一次，就用偈頌說道：",
+            "dharma_analysis": "「重宣此義」是就剛說過的無性密意，換用偈頌再說一遍；頌文句短而整齊，便於憶持。圓測指出這裡開始以頌重說，先總標頌意。演培亦云隨後兩頌是重說一切諸法皆無自性等的密意。",
+            "terms": [
+              {
+                "term": "重宣",
+                "explanation": "再次宣說。"
+              },
+              {
+                "term": "頌",
+                "explanation": "以整齊句式表達法義的偈。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16360,7 +16390,7 @@
       "sentence_id": "T16n0676_002_p0043_s001",
       "source_text": "「一切諸法皆無性，無生無滅本來寂，諸法自性恒涅槃。",
       "source_hash": "sha256:d5dbbe16f603",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16404,6 +16434,35 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "「一切諸法都沒有自性，沒有生、沒有滅、本來寂靜，諸法的自性恆常涅槃。",
+            "colloquial_translation": "「一切事物都沒有自性，沒有生起、沒有滅去、本來就寂靜，它們的本性一向就是涅槃。",
+            "dharma_analysis": "本頌重舉幾句密語：無性是沒有所執的自性，無生、無滅是沒有所執的生起與滅去，本來寂是原本寂靜，自性恆涅槃是本性常住寂滅。圓測指出經中所說無性等言，並非決定什麼自性都沒有，而是依三種無自性義說名無性。",
+            "terms": [
+              {
+                "term": "本來寂",
+                "explanation": "諸法自性本自寂滅，不待修治才空，戲論無從安立。"
+              },
+              {
+                "term": "自性涅槃",
+                "explanation": "本性即是寂滅。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16411,7 +16470,7 @@
       "sentence_id": "T16n0676_002_p0043_s002",
       "source_text": "誰有智言無密意？",
       "source_hash": "sha256:c9fe6af1e43d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16447,6 +16506,28 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "有哪一位具智者，會說這沒有密意呢？",
+            "colloquial_translation": "有智慧的人，誰會認為這些話背後沒有深一層的用意呢？",
+            "dharma_analysis": "這一句以反問作肯定：智者聽到這樣的言教，必知其中另有意趣，不會只照字面取義。圓測謂正因無性等言須依三無性理解，故作此問。演培亦云遍正覺者針對機宜說法，當有很深的秘密意趣。",
+            "terms": [
+              {
+                "term": "密意",
+                "explanation": "言語背後另有所指的深隱意趣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16454,7 +16535,7 @@
       "sentence_id": "T16n0676_002_p0043_s003",
       "source_text": "相生勝義無自性，如是我皆已顯示；",
       "source_hash": "sha256:cb9bfbf29803",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16494,6 +16575,47 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "相無自性、生無自性、勝義無自性，像這樣我都已經顯示了；",
+            "colloquial_translation": "相無自性、生無自性和勝義無自性這三層道理，我都已經像這樣講清楚了；",
+            "dharma_analysis": "本句點出解開密語的鑰匙：相無自性就遍計所執說，其相只由名言假立；生無自性就依他起說，它依緣而生、非自然生；勝義無自性就依他起非清淨所緣、圓成實由無性所顯說。圓測指出此約三無性正顯密意，即以相、生、勝義三種無性顯示前面無性等言的意思。",
+            "terms": [
+              {
+                "term": "相無自性",
+                "explanation": "遍計所執的相沒有自相。"
+              },
+              {
+                "term": "生無自性",
+                "explanation": "依他起沒有自然生的自性。"
+              },
+              {
+                "term": "勝義無自性",
+                "explanation": "就勝義諦而言，諸法沒有自性可得，是三無性之一。"
+              },
+              {
+                "term": "遍計所執",
+                "explanation": "依名言周遍計度而執取的自性，實無其體。"
+              },
+              {
+                "term": "依他起",
+                "explanation": "依因緣而生起的諸法。"
+              },
+              {
+                "term": "圓成實",
+                "explanation": "遠離遍計所執後所顯的圓滿真實性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16501,7 +16623,7 @@
       "sentence_id": "T16n0676_002_p0043_s004",
       "source_text": "若不知佛此密意，失壞正道不能往！",
       "source_hash": "sha256:e3141b34c84b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16545,6 +16667,48 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "倘若不了知佛的這個密意，就會失壞正道，不能前往！",
+            "colloquial_translation": "要是不懂佛這層深意，就會偏離正路，到不了目的地！",
+            "dharma_analysis": "本頌末句警示不解密意的過患。圓測謂不了知者失正道故，不能趣往無上菩提，並引無性攝論：強立本無為有是增益、強撥本有為無是損減，二邊轉起便失壞中道。演培則說不能往趣涅槃大道。",
+            "terms": [
+              {
+                "term": "增益",
+                "explanation": "把本無的執為有。"
+              },
+              {
+                "term": "損減",
+                "explanation": "把本有的撥為無。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              },
+              {
+                "term": "有為",
+                "explanation": "依因緣造作、有生滅的法。"
+              },
+              {
+                "term": "無為",
+                "explanation": "不由因緣造作、無生滅的法。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "佛的覺悟。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16552,7 +16716,7 @@
       "sentence_id": "T16n0676_002_p0043_s005",
       "source_text": "依諸淨道清淨者，惟依此一無第二，故於其中立一乘，非有情性無差別。",
       "source_hash": "sha256:3ccfb20109fb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16592,6 +16756,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "依各種清淨之道而得清淨的人，只依這一道，沒有第二道，所以就在其中建立一乘，並非有情的種性沒有差別。",
+            "colloquial_translation": "凡是靠清淨修行之道得到清淨的人，走的都是這同一條路，再沒有第二條，佛因此才說「一乘」；這不等於說眾生的根性毫無差別。",
+            "dharma_analysis": "本頌說一乘的密意：立一乘的理由在所依的道唯一，不在修道者根性齊一。圓測指出三乘人皆依無性無漏聖道各證涅槃，無第二道故說一乘，非彼三乘沒有差別。演培亦云依法無我性大道得清淨的三乘聖者唯此一道，並非有情根性沒有種種差別。末句的否定須完整保留。",
+            "terms": [
+              {
+                "term": "淨道",
+                "explanation": "能令清淨的聖道。"
+              },
+              {
+                "term": "一乘",
+                "explanation": "就同一所依之道而立的一乘。"
+              },
+              {
+                "term": "有情性",
+                "explanation": "眾生各自的種性根機，決定其修道趨向。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              },
+              {
+                "term": "無漏",
+                "explanation": "不帶煩惱雜染。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16599,7 +16801,7 @@
       "sentence_id": "T16n0676_002_p0043_s006",
       "source_text": "眾生界中無量生，惟度一身趣寂滅，大悲勇猛證涅槃，不捨眾生甚難得！",
       "source_hash": "sha256:58cb4f696564",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16639,6 +16841,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "眾生界中有無量眾生，有的只度自己一身而趣向寂滅；有的以大悲勇猛證得涅槃而不捨眾生，非常難得！",
+            "colloquial_translation": "眾生無量無數，有人只求自己解脫、走向寂滅；也有人懷著大悲心勇猛精進地證入涅槃，卻不丟下眾生，這實在太難得了！",
+            "dharma_analysis": "本頌用兩類人說明有情性有差別：一類只度自身、趣於寂滅；一類大悲勇猛、證涅槃而不捨眾生。圓測指出第二類是不定性人，身中具有佛種姓，故能勇猛精進證佛涅槃而不捨利益眾生之事，比定性人甚為難得。演培亦分趣寂的聲聞與迴心向大的大悲菩薩。",
+            "terms": [
+              {
+                "term": "趣寂",
+                "explanation": "只求個人寂滅而趣入。"
+              },
+              {
+                "term": "不定性",
+                "explanation": "種性未定、可迴心向大者。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16646,7 +16878,7 @@
       "sentence_id": "T16n0676_002_p0043_s007",
       "source_text": "微妙難思無漏界，於中解脫等無差，一切義成離惑苦，二種異說謂常樂。」",
       "source_hash": "sha256:4fc95b310dc5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16686,6 +16918,60 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "微妙難思的無漏界，其中的解脫平等沒有差別，一切義利成就，離開惑與苦，用兩種不同說法稱為常、樂。」",
+            "colloquial_translation": "那微妙、難以思量的無漏境界，裡面的解脫是一樣的、沒有高下；一切利益都圓滿了，煩惱和痛苦都遠離了，所以又分別稱它為「常」和「樂」。」",
+            "dharma_analysis": "本頌釋涅槃相。圓測以無漏界為涅槃體，離諸相故微妙難思；解脫身三乘無別，故言等無差，法身則唯如來有；一切義成是無為功德義利成就；離惑故說常，離苦故說樂。又引瑜伽，以清淨真如所顯、非緣生、無生滅明常，以勝義樂明樂。演培亦云惑業所生者無常，無漏界不由惑業生故常。",
+            "terms": [
+              {
+                "term": "無漏界",
+                "explanation": "涅槃之體。"
+              },
+              {
+                "term": "解脫身",
+                "explanation": "斷煩惱障所顯之身。"
+              },
+              {
+                "term": "常樂",
+                "explanation": "涅槃離惑故常、離苦故樂。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              },
+              {
+                "term": "真如",
+                "explanation": "諸法如實不變的真實性。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              },
+              {
+                "term": "無為",
+                "explanation": "不由因緣造作、無生滅的法。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的清淨真如之身。"
+              },
+              {
+                "term": "瑜伽",
+                "explanation": "相應的修行，也指瑜伽行派的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16693,7 +16979,7 @@
       "sentence_id": "T16n0676_002_p0044_s001",
       "source_text": "爾時，勝義生菩薩復白佛言：「世尊！",
       "source_hash": "sha256:84936bebd008",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16729,6 +17015,35 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "那時，勝義生菩薩又向佛稟白說：「世尊！",
+            "colloquial_translation": "這時，勝義生菩薩再次對佛說：「世尊！",
+            "dharma_analysis": "勝義生再度開口，先稱「世尊」以示恭敬。圓測科判此處起為菩薩領解受持分。此句只記陳白的舉動與稱呼，本身並沒有任何法義陳述。",
+            "terms": [
+              {
+                "term": "復白",
+                "explanation": "再度稟告。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "對佛的尊稱。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16736,7 +17051,7 @@
       "sentence_id": "T16n0676_002_p0044_s002",
       "source_text": "諸佛如來密意語言，甚奇！",
       "source_hash": "sha256:f2459fadc64d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16772,6 +17087,27 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "諸佛如來的密意語言，非常奇妙！",
+            "colloquial_translation": "諸佛如來那帶有深意的說法，實在太奇妙了！",
+            "dharma_analysis": "「甚奇」是對如來密意言教的讚歎：同樣的言句能隨意趣開示不同的法義，出乎尋常思量。圓測指出此屬讚教甚深的總讚，歎其功能希有。",
+            "terms": [
+              {
+                "term": "密意語言",
+                "explanation": "帶有深隱意趣的言教。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16779,7 +17115,7 @@
       "sentence_id": "T16n0676_002_p0044_s003",
       "source_text": "希有！",
       "source_hash": "sha256:c21ea2df514b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16815,6 +17151,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世間少有！",
+            "colloquial_translation": "真是難得一見啊！",
+            "dharma_analysis": "「希有」承接上一聲讚歎，言這樣的密意言教世間罕得聽聞。圓測以此節為初總讚歎，稱歎言教功能希有。二字短而重，表聞法者的由衷敬歎。",
+            "terms": [
+              {
+                "term": "希有",
+                "explanation": "少有難得。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16822,7 +17179,7 @@
       "sentence_id": "T16n0676_002_p0044_s004",
       "source_text": "乃至微妙最微妙！",
       "source_hash": "sha256:9ce8c99155a5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16858,6 +17215,31 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "以至於微妙而又最微妙！",
+            "colloquial_translation": "甚至可說微妙到了極點！",
+            "dharma_analysis": "「微妙」言其理精細，非粗淺心智所能及。圓測於微妙、甚深、難通達三者依次配超過凡夫、二乘、菩薩三位，則微妙是超凡夫境；另解可配超過聲聞境，或超過第一僧祇位菩薩境。",
+            "terms": [
+              {
+                "term": "微妙",
+                "explanation": "精細深妙。"
+              },
+              {
+                "term": "僧祇",
+                "explanation": "菩薩修行的無數劫。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16865,7 +17247,7 @@
       "sentence_id": "T16n0676_002_p0044_s005",
       "source_text": "甚深最甚深！",
       "source_hash": "sha256:e3a00772eade",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16901,6 +17283,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "甚深而又最甚深！",
+            "colloquial_translation": "深奧到了最深的地步！",
+            "dharma_analysis": "「甚深」言其義難以窮底。圓測依次配釋，甚深超過二乘之境；另解可配超過緣覺境，或超過第二僧祇位菩薩境。重言「最甚深」，是讚到深處無以復加。",
+            "terms": [
+              {
+                "term": "甚深",
+                "explanation": "義理深遠難測。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16908,7 +17311,7 @@
       "sentence_id": "T16n0676_002_p0044_s006",
       "source_text": "難通達最難通達！",
       "source_hash": "sha256:9558adb2ed94",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16944,6 +17347,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "難以通達而又最難通達！",
+            "colloquial_translation": "難懂到了最難參透的程度！",
+            "dharma_analysis": "「難通達」言其不易親證了悟。圓測依次配釋，難通達超過菩薩之境；另解亦配菩薩位，或超過第三僧祇位菩薩境。疊言「最」字，歎其通達之難。",
+            "terms": [
+              {
+                "term": "通達",
+                "explanation": "透徹了悟。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16951,7 +17375,7 @@
       "sentence_id": "T16n0676_002_p0045_s001",
       "source_text": "「如是我今領解世尊所說義者：若於分別所行遍計所執相所依行相中，假名安立以為色蘊，或自性相、或差別相；",
       "source_hash": "sha256:5eaddaa1e94c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17001,6 +17425,60 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "「像這樣，我現在領解世尊所說義理的是：倘若在分別所行、遍計所執相所依的行相之中，假名安立為色蘊，或是自性相，或是差別相；",
+            "colloquial_translation": "「我現在對世尊所講道理的領會是這樣的：在分別心所攀緣、被虛妄執著所依附的那些因緣現象上，用假名把它立為「色蘊」，或者說它的自體相，或者說它的種種差別相；",
+            "dharma_analysis": "本句領解遍計所執相。圓測釋分別為能遍計的心、心所；所行是其所緣境；行相有見分、相分與有為依他諸說，以總說依他者為勝。在此上假名立色蘊：總相出體叫自性相，有漏無漏、可見不可見等叫差別相。演培亦云由能分別心於行相上執有實自性，即遍計所執相。句末以分號相續，蘊的生滅等項仍屬同一領解。",
+            "terms": [
+              {
+                "term": "分別所行",
+                "explanation": "分別心所攀緣的境。"
+              },
+              {
+                "term": "行相",
+                "explanation": "因緣生滅的諸法。"
+              },
+              {
+                "term": "假名安立",
+                "explanation": "依名言施設。"
+              },
+              {
+                "term": "自性相",
+                "explanation": "約總體說的相。"
+              },
+              {
+                "term": "差別相",
+                "explanation": "約別義說的相。"
+              },
+              {
+                "term": "遍計所執",
+                "explanation": "依名言周遍計度而執取的自性，實無其體。"
+              },
+              {
+                "term": "有為",
+                "explanation": "依因緣造作、有生滅的法。"
+              },
+              {
+                "term": "無漏",
+                "explanation": "不帶煩惱雜染。"
+              },
+              {
+                "term": "蘊",
+                "explanation": "色、受、想、行、識等聚合。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17008,7 +17486,7 @@
       "sentence_id": "T16n0676_002_p0045_s002",
       "source_text": "假名安立為色蘊生、為色蘊滅，及為色蘊永斷、遍知，或自性相、或差別相，是名遍計所執相。",
       "source_hash": "sha256:6770e6208b18",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17054,6 +17532,39 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "假名安立為色蘊的生、色蘊的滅，以及色蘊的永斷、遍知，或是自性相，或是差別相，這叫做遍計所執相。",
+            "colloquial_translation": "又用假名立它為「色蘊生起」、「色蘊滅去」，以及「色蘊的永遠斷除」和「對色蘊的徹底了知」，或說其自體，或說其差別——這些就叫遍計所執相。",
+            "dharma_analysis": "本句續列色蘊上假立的四事。圓測謂未有而有名生，已有還無名滅；染污色蘊名永斷，不染色蘊名遍知，另解以集義邊為永斷、苦諦義邊為遍知。總辨者為自性，剎那與一期生滅、見修所斷等分別者為差別。依名言這樣安立而執取的，名遍計所執相。可見所執不限於色蘊的體，連其生滅斷知的名相也在其內。",
+            "terms": [
+              {
+                "term": "永斷",
+                "explanation": "煩惱種子被聖道徹底斷盡，不再現行。"
+              },
+              {
+                "term": "遍知",
+                "explanation": "周遍如實了知。"
+              },
+              {
+                "term": "遍計所執",
+                "explanation": "依名言周遍計度而執取的自性，實無其體。"
+              },
+              {
+                "term": "蘊",
+                "explanation": "色、受、想、行、識等聚合。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17061,7 +17572,7 @@
       "sentence_id": "T16n0676_002_p0045_s003",
       "source_text": "世尊依此施設諸法相無自性性。",
       "source_hash": "sha256:61addc6020bd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17097,6 +17608,39 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世尊依這一點施設諸法的相無自性性。",
+            "colloquial_translation": "世尊正是依這一點，安立了「諸法相無自性性」。",
+            "dharma_analysis": "這句把所領解的教法收歸一句：依遍計所執相安立相無自性性，因其相只由名言假立。圓測判此為依所執性說相無性。「依此」的「此」，即指上面假名安立的色蘊諸相。",
+            "terms": [
+              {
+                "term": "施設",
+                "explanation": "建立言教。"
+              },
+              {
+                "term": "相無自性性",
+                "explanation": "就遍計所執相說的無自性。"
+              },
+              {
+                "term": "遍計所執",
+                "explanation": "依名言周遍計度而執取的自性，實無其體。"
+              },
+              {
+                "term": "蘊",
+                "explanation": "色、受、想、行、識等聚合。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17104,7 +17648,7 @@
       "sentence_id": "T16n0676_002_p0045_s004",
       "source_text": "若即分別所行遍計所執相所依行相，是名依他起相。",
       "source_hash": "sha256:d84547cb41b1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17140,6 +17684,44 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "倘若就是分別所行、遍計所執相所依的行相，這叫做依他起相。",
+            "colloquial_translation": "至於分別心所攀緣、讓虛妄執著有所依附的那些因緣現象本身，就叫依他起相。",
+            "dharma_analysis": "本句指出被假名依附的那個行相自身就是依他起相。分別所行指分別心的所緣，遍計所執相所依指它是名言執取的依托，行相是因緣生滅的諸法。圓測謂此明所執所依即是依他起。演培亦云三自性以依他起為中心，於此起遍計執即流轉生死，通達其無實便證圓成實。前者是迷，後者是悟，同依一法。",
+            "terms": [
+              {
+                "term": "分別所行",
+                "explanation": "分別心所攀緣的境。"
+              },
+              {
+                "term": "行相",
+                "explanation": "因緣生滅的諸法。"
+              },
+              {
+                "term": "遍計所執",
+                "explanation": "依名言周遍計度而執取的自性，實無其體。"
+              },
+              {
+                "term": "依他起",
+                "explanation": "依因緣而生起的諸法。"
+              },
+              {
+                "term": "圓成實",
+                "explanation": "遠離遍計所執後所顯的圓滿真實性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17147,7 +17729,7 @@
       "sentence_id": "T16n0676_002_p0045_s005",
       "source_text": "世尊依此施設諸法生無自性性，及一分勝義無自性性。",
       "source_hash": "sha256:77f3db3c5982",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17183,6 +17765,39 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世尊依這一點施設諸法的生無自性性，以及一部分勝義無自性性。",
+            "colloquial_translation": "世尊依這一點，安立了諸法的「生無自性性」，以及一部分的「勝義無自性性」。",
+            "dharma_analysis": "依他起上安立兩種無性：它依緣而生、非自然生，故說生無自性；它又不是清淨智所緣的勝義，故說一分勝義無自性。圓測判此為依依他起辨無性。",
+            "terms": [
+              {
+                "term": "生無自性性",
+                "explanation": "就依他起緣生說的無自性。"
+              },
+              {
+                "term": "一分",
+                "explanation": "其中的一部分，指局部而非全體。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              },
+              {
+                "term": "依他起",
+                "explanation": "依因緣而生起的諸法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17190,7 +17805,7 @@
       "sentence_id": "T16n0676_002_p0045_s006",
       "source_text": "如是我今領解世尊所說義者：若即於此分別所行遍計所執相所依行相中，由遍計所執相不成實故，即此自性無自性性法無我真如清淨所緣，是名圓成實相。",
       "source_hash": "sha256:be3443761e44",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17230,6 +17845,48 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "像這樣，我現在領解世尊所說義理的是：倘若就在這分別所行、遍計所執相所依的行相中，由於遍計所執相不成實的緣故，就這自性無自性性、法無我真如、清淨所緣，叫做圓成實相。",
+            "colloquial_translation": "我現在的領會又是這樣：就在分別心所緣、虛妄執著所依附的現象之中，因為那虛妄執取的相根本不成立，由此顯出的無自性、法無我的真如，也就是清淨智的所緣，便叫圓成實相。",
+            "dharma_analysis": "本句領解圓成實相，仍就依他起上說。圓測謂於所執所依的依他起上遣除所執，無性所顯的法無我性名圓成實。句中幾個名目指同一事：自性無自性性是就所執自性之無而顯，法無我指諸法無所執的我性，真如是其如實不變，清淨所緣是清淨智所緣境。演培亦云通達依他無實、見諸法真性，就證圓成實。",
+            "terms": [
+              {
+                "term": "法無我",
+                "explanation": "諸法沒有所執的實自性。"
+              },
+              {
+                "term": "清淨所緣",
+                "explanation": "清淨智慧所緣的境界，即真如法性。"
+              },
+              {
+                "term": "依他起",
+                "explanation": "依因緣而生起的諸法。"
+              },
+              {
+                "term": "圓成實",
+                "explanation": "遠離遍計所執後所顯的圓滿真實性。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              },
+              {
+                "term": "真如",
+                "explanation": "諸法如實不變的真實性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17237,7 +17894,7 @@
       "sentence_id": "T16n0676_002_p0045_s007",
       "source_text": "世尊依此施設一分勝義無自性性。",
       "source_hash": "sha256:eb9298e2c458",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17273,6 +17930,35 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世尊依這一點施設一部分勝義無自性性。",
+            "colloquial_translation": "世尊就依這一點，安立另一部分的「勝義無自性性」。",
+            "dharma_analysis": "圓成實由無性所顯，又是清淨所緣的勝義，故於此立另一分勝義無自性性。圓測判此為依圓成實說一分勝義無性。「一分」表示勝義無性另有依他起一邊。",
+            "terms": [
+              {
+                "term": "勝義無自性性",
+                "explanation": "圓成實相就勝義說無自性的性質，三無自性性之一。"
+              },
+              {
+                "term": "依他起",
+                "explanation": "依因緣而生起的諸法。"
+              },
+              {
+                "term": "圓成實",
+                "explanation": "遠離遍計所執後所顯的圓滿真實性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17280,7 +17966,7 @@
       "sentence_id": "T16n0676_002_p0045_s008",
       "source_text": "如於色蘊，如是，於餘蘊皆應廣說；",
       "source_hash": "sha256:92c1f3d5191b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17316,6 +18002,43 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "就如對色蘊那樣，對其餘諸蘊也都應當像這樣詳細地說；",
+            "colloquial_translation": "色蘊是這樣講的，其餘幾蘊也都要照樣一一講開；",
+            "dharma_analysis": "色蘊一例既明，其餘受、想、行、識四蘊準例推廣：各就其行相立依他起，就名言假立立遍計所執，就所執不成實顯圓成實，並依次安立三種無性。圓測判此為類推諸科之初的類餘蘊。",
+            "terms": [
+              {
+                "term": "餘蘊",
+                "explanation": "色蘊以外的受、想、行、識四蘊。"
+              },
+              {
+                "term": "廣說",
+                "explanation": "照前例詳細宣說。"
+              },
+              {
+                "term": "遍計所執",
+                "explanation": "依名言周遍計度而執取的自性，實無其體。"
+              },
+              {
+                "term": "依他起",
+                "explanation": "依因緣而生起的諸法。"
+              },
+              {
+                "term": "圓成實",
+                "explanation": "遠離遍計所執後所顯的圓滿真實性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17323,7 +18046,7 @@
       "sentence_id": "T16n0676_002_p0045_s009",
       "source_text": "如於諸蘊如是，於十二處，一一處中皆應廣說；",
       "source_hash": "sha256:117072029be3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17359,6 +18082,47 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "如同對諸蘊那樣，對十二處也應當在每一處中都詳細地說；",
+            "colloquial_translation": "就像對五蘊那樣，對十二處的每一處，也要一一照樣講開；",
+            "dharma_analysis": "類推的範圍由蘊擴到處。十二處即眼、耳、鼻、舌、身、意六內處，與色、聲、香、味、觸、法六外處；每一處都可照色蘊之例，分辨遍計所執、依他起、圓成實三相及其三種無性，不可籠統一言帶過；執內處為我、外處為我所的依托，也由此一一簡別。圓測判此為類十二處領解無性，准上應知。",
+            "terms": [
+              {
+                "term": "十二處",
+                "explanation": "六根與六境。"
+              },
+              {
+                "term": "處",
+                "explanation": "生長心識的門戶。"
+              },
+              {
+                "term": "遍計所執",
+                "explanation": "依名言周遍計度而執取的自性，實無其體。"
+              },
+              {
+                "term": "依他起",
+                "explanation": "依因緣而生起的諸法。"
+              },
+              {
+                "term": "圓成實",
+                "explanation": "遠離遍計所執後所顯的圓滿真實性。"
+              },
+              {
+                "term": "蘊",
+                "explanation": "色、受、想、行、識等聚合。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17366,7 +18130,7 @@
       "sentence_id": "T16n0676_002_p0045_s010",
       "source_text": "於十二有支，一一支中皆應廣說；",
       "source_hash": "sha256:48d96dc10850",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17402,6 +18166,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "對十二有支，在每一支中都應當詳細地說；",
+            "colloquial_translation": "十二緣起的每一支，也都要照樣一一講開；",
+            "dharma_analysis": "十二有支是無明、行、識、名色、六處、觸、受、愛、取、有、生、老死。流轉的每一環節同樣有依名言所執的相、依緣而起的事與無執所顯的真性。圓測判此為類十二支領解無性。",
+            "terms": [
+              {
+                "term": "十二有支",
+                "explanation": "構成有情生死流轉的十二緣起支分。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17409,7 +18194,7 @@
       "sentence_id": "T16n0676_002_p0045_s011",
       "source_text": "於四種食，一一食中皆應廣說；",
       "source_hash": "sha256:1e0d71bba50d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17445,6 +18230,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "對四種食，在每一食中都應當詳細地說；",
+            "colloquial_translation": "四種食的每一種，也都要照樣一一講開；",
+            "dharma_analysis": "四種食是段食、觸食、意思食、識食，都能資益長養有情的身命。它們同屬因緣法，名言假立與真實性的分別，照色蘊之例可知。圓測判此為類四食領解無性。段食是分段的飲食，觸食由觸所生，意思食是思的希望，識食是識的執持。",
+            "terms": [
+              {
+                "term": "四食",
+                "explanation": "段食、觸食、意思食、識食四種資養。"
+              },
+              {
+                "term": "蘊",
+                "explanation": "色、受、想、行、識等聚合。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17452,7 +18262,7 @@
       "sentence_id": "T16n0676_002_p0045_s012",
       "source_text": "於六界、十八界，一一界中皆應廣說。",
       "source_hash": "sha256:c9ac06387c6b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17488,6 +18298,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "對六界、十八界，在每一界中都應當詳細地說。",
+            "colloquial_translation": "六界和十八界的每一界，也都要照樣一一講開。",
+            "dharma_analysis": "界有種類、因性之義。六界是地、水、火、風、空、識；十八界是眼、耳、鼻、舌、身、意六根界，色、聲、香、味、觸、法六境界，以及眼識至意識六識界。前者舉六類成分，後者就根、境、識的和合細分。每一界都依例分別三相三無性。圓測判此為類六界及十八界，並謂六界即地水火風及空、識。",
+            "terms": [
+              {
+                "term": "六界",
+                "explanation": "地、水、火、風、空、識。"
+              },
+              {
+                "term": "十八界",
+                "explanation": "六根、六境、六識。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17495,7 +18330,7 @@
       "sentence_id": "T16n0676_002_p0046_s001",
       "source_text": "「如是我今領解世尊所說義者：若於分別所行遍計所執相所依行相中，假名安立以為苦諦、苦諦遍知，或自性相、或差別相，是名遍計所執相。",
       "source_hash": "sha256:e07d65e3accc",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17537,6 +18372,39 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "「像這樣，我現在領解世尊所說義理的是：倘若在分別所行、遍計所執相所依的行相中，假名安立為苦諦、苦諦遍知，或是自性相，或是差別相，這叫做遍計所執相。",
+            "colloquial_translation": "「我現在的領會是這樣的：在分別心所緣、虛妄執著所依附的現象上，用假名立為「苦諦」和「對苦諦的遍知」，或說其自體，或說其差別，這就叫遍計所執相。",
+            "dharma_analysis": "本句把同一架構用到四諦（苦、集、滅、道）之首。圓測謂逼迫名苦是苦諦自性，三苦（苦苦、壞苦、行苦）、八苦（生、老、病、死、愛別離、怨憎會、求不得、五取蘊苦）等是苦的差別；知苦諦自相為遍知自性，知苦的差別為遍知差別。這些依名言假立而執取的，即遍計所執相。",
+            "terms": [
+              {
+                "term": "苦諦",
+                "explanation": "生死逼迫這一事實。"
+              },
+              {
+                "term": "苦諦遍知",
+                "explanation": "周遍了知苦諦。"
+              },
+              {
+                "term": "遍計所執",
+                "explanation": "依名言周遍計度而執取的自性，實無其體。"
+              },
+              {
+                "term": "蘊",
+                "explanation": "色、受、想、行、識等聚合。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17544,7 +18412,7 @@
       "sentence_id": "T16n0676_002_p0046_s002",
       "source_text": "世尊依此施設諸法相無自性性。",
       "source_hash": "sha256:61addc6020bd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17580,6 +18448,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世尊依這一點施設諸法的相無自性性。",
+            "colloquial_translation": "世尊依這一點，安立了諸法的相無自性性。",
+            "dharma_analysis": "就苦諦說，名言假立的苦諦相並非由自相成立，故依此立相無自性性。演培指出這一段是領解四真諦上所建立的三性三無性。此句所施設的正是其中依遍計所執的一種無性。",
+            "terms": [
+              {
+                "term": "相無自性性",
+                "explanation": "就遍計所執相說的無自性。"
+              },
+              {
+                "term": "遍計所執",
+                "explanation": "依名言周遍計度而執取的自性，實無其體。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17587,7 +18480,7 @@
       "sentence_id": "T16n0676_002_p0046_s003",
       "source_text": "若即分別所行遍計所執相所依行相，是名依他起相。",
       "source_hash": "sha256:d84547cb41b1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17623,6 +18516,35 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "倘若就是分別所行、遍計所執相所依的行相，這叫做依他起相。",
+            "colloquial_translation": "至於分別心所攀緣、讓虛妄執著依附的現象本身，就叫依他起相。",
+            "dharma_analysis": "本句就苦諦指認依他起相，也就是假名所依的事體。分別所行是分別心的所緣；遍計所執相所依，指假名與執取依它而起；行相是因緣生起的逼迫諸法。名言假立的部分屬遍計所執，被假立的因緣事體屬依他起，兩者不可混同：遣除前者並不撥無後者。演培指出此段在四真諦上建立三性三無性。",
+            "terms": [
+              {
+                "term": "依他起相",
+                "explanation": "因緣所生法的相。"
+              },
+              {
+                "term": "行相",
+                "explanation": "因緣生滅的諸法。"
+              },
+              {
+                "term": "遍計所執",
+                "explanation": "依名言周遍計度而執取的自性，實無其體。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17630,7 +18552,7 @@
       "sentence_id": "T16n0676_002_p0046_s004",
       "source_text": "世尊依此施設諸法生無自性性，及一分勝義無自性性。",
       "source_hash": "sha256:77f3db3c5982",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17666,6 +18588,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世尊依這一點施設諸法的生無自性性，以及一部分勝義無自性性。",
+            "colloquial_translation": "世尊依這一點，安立了諸法的生無自性性，以及一部分勝義無自性性。",
+            "dharma_analysis": "苦諦的因緣事體依緣而生、非自然生，立生無自性性；它不是清淨智所緣的勝義，立一分勝義無自性性。演培謂此段是在四諦上領解三性三無性。",
+            "terms": [
+              {
+                "term": "生無自性性",
+                "explanation": "就依他起緣生說的無自性。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17673,7 +18620,7 @@
       "sentence_id": "T16n0676_002_p0046_s005",
       "source_text": "如是我今領解世尊所說義者：若即於此分別所行遍計所執相所依行相中，由遍計所執相不成實故，即此自性無自性性法無我真如清淨所緣，是名圓成實相。",
       "source_hash": "sha256:be3443761e44",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17709,6 +18656,41 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "像這樣，我現在領解世尊所說義理的是：倘若就在這分別所行、遍計所執相所依的行相中，由於遍計所執相不成實的緣故，就這自性無自性性、法無我真如、清淨所緣，叫做圓成實相。",
+            "colloquial_translation": "我現在的領會是這樣：就在分別心所緣、虛妄執著所依附的現象之中，因為那虛妄執取的相根本不成立，由此顯出的無自性、法無我的真如，也就是清淨智的所緣，便叫圓成實相。",
+            "dharma_analysis": "本句就苦諦指認圓成實相：名言所立的苦諦相不成實，就在苦諦因緣事體上遣除這一所執，所顯的真性即圓成實。自性無自性性就所執自性之無而言；法無我指諸法沒有所執的我性；真如是如實不變之性；清淨所緣是清淨智所緣的境。四個名目同指一事，並非另有一物。換言之，圓成實是在原處顯出的。",
+            "terms": [
+              {
+                "term": "圓成實相",
+                "explanation": "遠離所執後所顯的圓滿真實相。"
+              },
+              {
+                "term": "法無我",
+                "explanation": "諸法沒有所執的實自性。"
+              },
+              {
+                "term": "清淨所緣",
+                "explanation": "清淨智慧所緣的境界，即真如法性。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              },
+              {
+                "term": "真如",
+                "explanation": "諸法如實不變的真實性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17716,7 +18698,7 @@
       "sentence_id": "T16n0676_002_p0046_s006",
       "source_text": "世尊依此施設一分勝義無自性性。",
       "source_hash": "sha256:eb9298e2c458",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17752,6 +18734,35 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世尊依這一點施設一部分勝義無自性性。",
+            "colloquial_translation": "世尊就依這一點，安立一部分的「勝義無自性性」。",
+            "dharma_analysis": "苦諦上所顯的圓成實，由無性所顯又是勝義，故依它立一分勝義無自性性。演培指出此段屬四真諦上所建立的三性三無性。所依之法仍是前面所顯的真性。",
+            "terms": [
+              {
+                "term": "勝義無自性性",
+                "explanation": "圓成實相就勝義說無自性的性質，三無自性性之一。"
+              },
+              {
+                "term": "一分",
+                "explanation": "其中的一部分，指局部而非全體。"
+              },
+              {
+                "term": "圓成實",
+                "explanation": "遠離遍計所執後所顯的圓滿真實性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17759,7 +18770,7 @@
       "sentence_id": "T16n0676_002_p0046_s007",
       "source_text": "如於苦諦如是，於餘諦皆應廣說。",
       "source_hash": "sha256:d942aa842297",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17795,6 +18806,47 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "就如對苦諦那樣，對其餘諸諦也都應當詳細地說。",
+            "colloquial_translation": "苦諦是這樣講的，其餘幾諦也都要照樣一一講開。",
+            "dharma_analysis": "苦諦一例既明，其餘集諦、滅諦、道諦準例推廣：各就其事分別遍計所執、依他起、圓成實三相，並依次安立三種無自性性，不必另立一套說法。演培亦總指此處是就四真諦建立三性三無性。",
+            "terms": [
+              {
+                "term": "餘諦",
+                "explanation": "苦諦以外的集、滅、道三諦。"
+              },
+              {
+                "term": "廣說",
+                "explanation": "照前例詳細宣說。"
+              },
+              {
+                "term": "遍計所執",
+                "explanation": "依名言周遍計度而執取的自性，實無其體。"
+              },
+              {
+                "term": "依他起",
+                "explanation": "依因緣而生起的諸法。"
+              },
+              {
+                "term": "圓成實",
+                "explanation": "遠離遍計所執後所顯的圓滿真實性。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17802,7 +18854,7 @@
       "sentence_id": "T16n0676_002_p0046_s008",
       "source_text": "如於聖諦如是，於諸念住、正斷、神足、根、力、覺支、道支中，一一皆應廣說。",
       "source_hash": "sha256:9ab245fd45a6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17842,6 +18894,43 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "就如對聖諦那樣，對諸念住、正斷、神足、根、力、覺支、道支，每一項也都應當詳細地說。",
+            "colloquial_translation": "四聖諦是這樣講，念住、正斷、神足、根、力、覺支和道支裡的每一項，也都要照樣一一講開。",
+            "dharma_analysis": "類推再擴到三十七道品：四念住是身、受、心、法念住；四正斷是斷已生惡、防未生惡、生未生善、增已生善；四神足是欲、勤、心、觀；五根與五力同為信、精進、念、定、慧；七覺支是念、擇法、精進、喜、輕安、定、捨；八道支是正見、正思惟、正語、正業、正命、正精進、正念、正定。演培謂此是道品上的三性三無性。",
+            "terms": [
+              {
+                "term": "念住",
+                "explanation": "令念安住的觀法。"
+              },
+              {
+                "term": "正斷",
+                "explanation": "正勤斷惡修善。"
+              },
+              {
+                "term": "神足",
+                "explanation": "引發神通的定。"
+              },
+              {
+                "term": "覺支",
+                "explanation": "七覺支，覺悟的七種支分：念、擇法、精進、喜、輕安、定、捨。"
+              },
+              {
+                "term": "道支",
+                "explanation": "八聖道的支分：正見、正思惟、正語、正業、正命、正精進、正念、正定。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17849,7 +18938,7 @@
       "sentence_id": "T16n0676_002_p0047_s001",
       "source_text": "「如是我今領解世尊所說義者：若於分別所行遍計所執相所依行相中，假名安立以為正定，及為正定能治所治，若正修未生令生，生已堅住不忘，倍修增長廣大，或自性相、或差別相，是名遍計所執相。",
       "source_hash": "sha256:d23cd3df8bbc",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17885,6 +18974,39 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "「像這樣，我現在領解世尊所說義理的是：倘若在分別所行、遍計所執相所依的行相中，假名安立為正定，以及正定的能治、所治，若正確修習，未生起的令它生起，已生起的堅住不忘，倍加修習、增長、廣大，或是自性相，或是差別相，這叫做遍計所執相。",
+            "colloquial_translation": "「我現在的領會是這樣的：在分別心所緣、虛妄執著所依附的現象上，用假名立為「正定」，以及正定所用的對治和所要對治的東西，乃至正確修習時使它從無到有、生起後穩固不忘、更加勤修使之增長擴大，或說其自體，或說其差別，這些就叫遍計所執相。",
+            "dharma_analysis": "本句就道支末項正定示例。假名所立的有：正定本身；能治即用來對治散亂的法，所治即被對治的散亂等；修習的功用是未生者令生、生已者堅住不忘、倍修令增長廣大；又各分自性相與差別相。依名言假立而執取的這些相，都屬遍計所執。演培指出此屬道品上的三性三無性。",
+            "terms": [
+              {
+                "term": "正定",
+                "explanation": "與正見相應的禪定，心專注一境不散亂。"
+              },
+              {
+                "term": "能治",
+                "explanation": "能對治煩惱與所知障的聖道法。"
+              },
+              {
+                "term": "所治",
+                "explanation": "被對治的過患。"
+              },
+              {
+                "term": "遍計所執",
+                "explanation": "依名言周遍計度而執取的自性，實無其體。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17892,7 +19014,7 @@
       "sentence_id": "T16n0676_002_p0047_s002",
       "source_text": "世尊依此施設諸法相無自性性。",
       "source_hash": "sha256:61addc6020bd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17928,6 +19050,25 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世尊依這一點施設諸法的相無自性性。",
+            "colloquial_translation": "世尊依這一點，安立了諸法的相無自性性。",
+            "dharma_analysis": "就正定而言，名言假立的正定、能治所治諸相並非由自相成立，世尊即依此安立相無自性性。所無的是所執的自相，不是修定這件事。名相可遣，定行仍在。",
+            "terms": [
+              {
+                "term": "相無自性性",
+                "explanation": "就遍計所執相說的無自性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17935,7 +19076,7 @@
       "sentence_id": "T16n0676_002_p0047_s003",
       "source_text": "若即分別所行遍計所執相所依行相，是名依他起相。",
       "source_hash": "sha256:d84547cb41b1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17975,6 +19116,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "倘若就是分別所行、遍計所執相所依的行相，這叫做依他起相。",
+            "colloquial_translation": "至於分別心所攀緣、讓虛妄執著依附的現象本身，就叫依他起相。",
+            "dharma_analysis": "本句就正定指認依他起相。分別所行是分別心的所緣；遍計所執相所依，是說假名與執取依它而起；行相是因緣生起的定心與相應諸法。正定的修習有因緣有次第，這緣生的一面屬依他起，不可隨名言所執一併撥除。依他起相與遍計所執相的分界，在一是因緣所生、一是名言所立；遣名言之執，不壞因緣之事。",
+            "terms": [
+              {
+                "term": "依他起相",
+                "explanation": "因緣所生法的相。"
+              },
+              {
+                "term": "行相",
+                "explanation": "因緣生滅的諸法。"
+              },
+              {
+                "term": "遍計所執",
+                "explanation": "依名言周遍計度而執取的自性，實無其體。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17982,7 +19150,7 @@
       "sentence_id": "T16n0676_002_p0047_s004",
       "source_text": "世尊依此施設諸法生無自性性，及一分勝義無自性性。",
       "source_hash": "sha256:77f3db3c5982",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18018,6 +19186,37 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世尊依這一點施設諸法的生無自性性，以及一部分勝義無自性性。",
+            "colloquial_translation": "世尊依這一點，安立了諸法的生無自性性，以及一部分勝義無自性性。",
+            "dharma_analysis": "正定的緣生事體依因緣起、非自然生，故立生無自性性；它又不是清淨智所緣的勝義，故立一分勝義無自性性。一事之上兼得兩種無性。",
+            "terms": [
+              {
+                "term": "生無自性性",
+                "explanation": "就依他起緣生說的無自性。"
+              },
+              {
+                "term": "一分",
+                "explanation": "其中的一部分，指局部而非全體。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              },
+              {
+                "term": "緣起",
+                "explanation": "依因緣而生起。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18025,7 +19224,7 @@
       "sentence_id": "T16n0676_002_p0047_s005",
       "source_text": "如是我今領解世尊所說義者：若即於此分別所行遍計所執相所依行相中，由遍計所執相不成實故，即此自性無自性性法無我真如清淨所緣，是名圓成實相。",
       "source_hash": "sha256:be3443761e44",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18065,6 +19264,37 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "像這樣，我現在領解世尊所說義理的是：倘若就在這分別所行、遍計所執相所依的行相中，由於遍計所執相不成實的緣故，就這自性無自性性、法無我真如、清淨所緣，叫做圓成實相。",
+            "colloquial_translation": "我現在的領會又是這樣：就在分別心所緣、虛妄執著所依附的現象之中，因為那虛妄執取的相根本不成立，由此顯出的無自性、法無我的真如，也就是清淨智的所緣，便叫圓成實相。",
+            "dharma_analysis": "本句就正定指認圓成實相：名言所執的正定相既不成實，就在緣生的定法上遣除所執，顯出的真性即圓成實。自性無自性性、法無我、真如、清淨所緣四名同指此性：分別就所執之無、無我、不變易與清淨智境而立。這樣看來，圓成實並不是在定法之外另覓一物，只是定法上所執既空所顯的實性。",
+            "terms": [
+              {
+                "term": "圓成實相",
+                "explanation": "遠離所執後所顯的圓滿真實相。"
+              },
+              {
+                "term": "清淨所緣",
+                "explanation": "清淨智慧所緣的境界，即真如法性。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              },
+              {
+                "term": "真如",
+                "explanation": "諸法如實不變的真實性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18072,7 +19302,7 @@
       "sentence_id": "T16n0676_002_p0047_s006",
       "source_text": "世尊依此施設諸法一分勝義無自性性。",
       "source_hash": "sha256:032dce89679e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18108,6 +19338,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世尊依這一點施設諸法的一部分勝義無自性性。",
+            "colloquial_translation": "世尊就依這一點，安立諸法的另一部分勝義無自性性。",
+            "dharma_analysis": "依圓成實安立無性，至此道品一段的三性三無性領解完足。圓測判此為施設無性，理路准上可知。所依即道品諸法上顯出的圓成實性。道理相同，不另舉文。",
+            "terms": [
+              {
+                "term": "勝義無自性性",
+                "explanation": "圓成實相就勝義說無自性的性質，三無自性性之一。"
+              },
+              {
+                "term": "圓成實",
+                "explanation": "遠離遍計所執後所顯的圓滿真實性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18115,7 +19370,7 @@
       "sentence_id": "T16n0676_002_p0048_s001",
       "source_text": "「世尊！",
       "source_hash": "sha256:79860f4c7fc2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18151,6 +19406,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世尊啊！",
+            "colloquial_translation": "敬愛的世尊啊！",
+            "dharma_analysis": "勝義生稱呼世尊，另起一段陳白。圓測科判此下以譬喻重顯所領解的義理。此句僅為稱呼，沒有法義陳述。稱呼中含恭敬請法之意。語氣至誠。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "對佛的尊稱。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18158,7 +19438,7 @@
       "sentence_id": "T16n0676_002_p0048_s002",
       "source_text": "譬如毘濕縛藥，一切散藥、仙藥方中，皆應安處。",
       "source_hash": "sha256:8bb419a7b218",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18198,6 +19478,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "譬如毘濕縛藥，在一切散藥、仙藥的方劑中，都應當放置。",
+            "colloquial_translation": "好比毘濕縛藥，任何散藥、仙藥的方子裡，都應該把它加進去。",
+            "dharma_analysis": "第一喻以藥為喻。圓測指出毘濕縛藥功能甚多而此方無名，故不翻；置於諸藥之中，合諸藥草皆有神驗。演培亦云研末者稱散藥、靈丹之類稱仙藥，加入此藥則功效更大。喻意在一藥能助一切方，不是取代諸藥。",
+            "terms": [
+              {
+                "term": "毘濕縛藥",
+                "explanation": "印度藥名，能增諸藥功效。"
+              },
+              {
+                "term": "散藥",
+                "explanation": "研成細末的藥。"
+              },
+              {
+                "term": "仙藥",
+                "explanation": "靈丹一類的藥。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18205,7 +19515,7 @@
       "sentence_id": "T16n0676_002_p0048_s003",
       "source_text": "如是，世尊！",
       "source_hash": "sha256:6183ddcd6bbf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18241,6 +19551,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "像這樣，世尊！",
+            "colloquial_translation": "世尊，道理也是這樣！",
+            "dharma_analysis": "「如是」把上面的藥喻引向所喻之法，並再稱世尊。圓測判此下是舉法以同於喻。此句只作合喻的提起，不含法義陳述。承前啟後，語意簡要。",
+            "terms": [
+              {
+                "term": "如是",
+                "explanation": "像這樣，承喻合法之詞。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18248,7 +19579,7 @@
       "sentence_id": "T16n0676_002_p0048_s004",
       "source_text": "依此諸法皆無自性、無生、無滅、本來寂靜、自性涅槃，無自性性了義言教，遍於一切不了義經，皆應安處。",
       "source_hash": "sha256:65ad226151ef",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18288,6 +19619,44 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "依這一切諸法都沒有自性、不生、不滅、本來寂靜、自性涅槃的無自性性了義言教，在一切不了義經中，都應當安置。",
+            "colloquial_translation": "同樣，以一切法無自性、無生、無滅、本來寂靜、自性涅槃來宣說無自性性的這套了義教，應該貫注到所有不了義的經典裡去。",
+            "dharma_analysis": "本句合藥喻。圓測指出把無性等言安置於一切不了義經中，即可了知彼經密意。演培辨了義有就文句、就意義兩面：此無性言教文句上不了義、意義上是了義；以了義教解釋不了義教，後者也成了義，並非不了義者全不可取。所安置的是無自性、無生、無滅、本來寂靜、自性涅槃的密意。",
+            "terms": [
+              {
+                "term": "了義",
+                "explanation": "意義究竟、無須另作解釋。"
+              },
+              {
+                "term": "不了義",
+                "explanation": "言有未盡、須依他教解釋。"
+              },
+              {
+                "term": "安置",
+                "explanation": "放入其中作解釋。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18295,7 +19664,7 @@
       "sentence_id": "T16n0676_002_p0049_s001",
       "source_text": "「世尊！",
       "source_hash": "sha256:79860f4c7fc2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18331,6 +19700,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世尊啊！",
+            "colloquial_translation": "敬愛的世尊啊！",
+            "dharma_analysis": "再稱世尊，另舉一喻。圓測科判此處起為彩畫地之喻。此句僅是稱呼，本身沒有法義陳述，作用在提起下一番陳白。稱呼中含恭敬之意。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "對佛的尊稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18338,7 +19728,7 @@
       "sentence_id": "T16n0676_002_p0049_s002",
       "source_text": "如彩畫地，遍於一切彩畫事業皆同一味，或青、或黃、或赤、或白，復能顯發彩畫事業。",
       "source_hash": "sha256:eba65d453897",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18378,6 +19768,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "譬如彩畫的底子，遍於一切彩畫事業都是同一味，或青、或黃、或赤、或白，又能顯發彩畫事業。",
+            "colloquial_translation": "好比作畫的底子，所有的彩繪都鋪在同一種底上，不論畫青、畫黃、畫紅、畫白，底子都一樣，而且能把畫面襯托出來。",
+            "dharma_analysis": "第二喻取畫地。圓測指出畫地遍於一切眾像事業，使它們同一地味，又能顯發一切彩畫。青、黃、赤、白是種種不同的畫色，地則無異；一面是同一味，一面是顯發。演培以彩畫地喻了義經，彩畫事業喻不了義經。底一畫異，是此喻的要點。",
+            "terms": [
+              {
+                "term": "彩畫地",
+                "explanation": "作畫所用的底子。"
+              },
+              {
+                "term": "一味",
+                "explanation": "性質平等無別。"
+              },
+              {
+                "term": "顯發",
+                "explanation": "襯托使之明顯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18385,7 +19805,7 @@
       "sentence_id": "T16n0676_002_p0049_s003",
       "source_text": "如是，世尊！",
       "source_hash": "sha256:6183ddcd6bbf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18421,6 +19841,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "像這樣，世尊！",
+            "colloquial_translation": "世尊，道理也是這樣！",
+            "dharma_analysis": "以「如是」合上面的畫地喻。圓測判此為舉法同喻。此句只引出合法，再稱世尊以致敬，沒有另外的法義陳述。稱呼中含恭敬之意。語氣至誠。",
+            "terms": [
+              {
+                "term": "如是",
+                "explanation": "像這樣，承喻合法之詞。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18428,7 +19869,7 @@
       "sentence_id": "T16n0676_002_p0049_s004",
       "source_text": "依此諸法皆無自性廣說乃至自性涅槃，無自性性了義言教，遍於一切不了義經，皆同一味，復能顯發彼諸經中所不了義。",
       "source_hash": "sha256:3718da078108",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18468,6 +19909,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti",
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "依這一切諸法都沒有自性，廣說乃至自性涅槃的無自性性了義言教，遍於一切不了義經，都是同一味，又能顯發那些經中未曾說盡的意義。",
+            "colloquial_translation": "同樣，宣說一切法無自性、乃至自性涅槃的這套了義教，貫通在所有不了義經裡，味道是一樣的，而且能把那些經裡沒有說透的意思顯發出來。",
+            "dharma_analysis": "本句合畫地喻。所依言教的全文是一切法無自性、無生、無滅、本來寂靜、自性涅槃；它遍於不了義經而同一味，有如畫地；又能顯發彼經未了之義，有如襯出畫色。演培以畫地喻了義、畫事喻不了義，法喻相合。圓測謂此文可知。",
+            "terms": [
+              {
+                "term": "無自性性",
+                "explanation": "沒有所執自性的道理。"
+              },
+              {
+                "term": "所不了義",
+                "explanation": "經中未說盡、未明白的義理。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18475,7 +19946,7 @@
       "sentence_id": "T16n0676_002_p0050_s001",
       "source_text": "「世尊！",
       "source_hash": "sha256:79860f4c7fc2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18511,6 +19982,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世尊啊！",
+            "colloquial_translation": "敬愛的世尊啊！",
+            "dharma_analysis": "再稱世尊，又起一喻。圓測科判此下為熟酥勝味之喻。此句僅是稱呼，不帶法義陳述，只是把聽者的心引向新的一喻。稱呼中含恭敬之意。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "對佛的尊稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18518,7 +20010,7 @@
       "sentence_id": "T16n0676_002_p0050_s002",
       "source_text": "譬如一切成熟珍羞諸餅果內，投之熟酥，更生勝味。",
       "source_hash": "sha256:be68642ce947",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18558,6 +20050,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "譬如在一切做成的珍饈、諸種餅果裡面，投入熟酥，就更生出殊勝的味道。",
+            "colloquial_translation": "好比各種精美的食物和糕餅果點，只要加上一點熟酥，滋味就更上一層。",
+            "dharma_analysis": "第三喻取熟酥。圓測判此為喻文。演培謂珍饈是山珍海味一類美食，餅果是麵食糖果之類，本已鮮美，投以熟酥更生勝味。所投者少而所增者大，原味並未廢去。喻意重在增益其味。",
+            "terms": [
+              {
+                "term": "熟酥",
+                "explanation": "由乳精製的油脂。"
+              },
+              {
+                "term": "珍羞",
+                "explanation": "珍美的食物。"
+              },
+              {
+                "term": "餅果",
+                "explanation": "餅餌與果品，飲食供養之物。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18565,7 +20087,7 @@
       "sentence_id": "T16n0676_002_p0050_s003",
       "source_text": "如是，世尊！",
       "source_hash": "sha256:6183ddcd6bbf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18601,6 +20123,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "像這樣，世尊！",
+            "colloquial_translation": "世尊，道理也是這樣！",
+            "dharma_analysis": "以「如是」把熟酥之喻合到教法上。圓測判此為舉法同喻。此句僅作合喻的引語，連同稱呼，沒有獨立的法義。稱呼中含恭敬之意。語氣至誠。",
+            "terms": [
+              {
+                "term": "如是",
+                "explanation": "像這樣，承喻合法之詞。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18608,7 +20151,7 @@
       "sentence_id": "T16n0676_002_p0050_s004",
       "source_text": "依此諸法皆無自性，廣說乃至自性涅槃，無自性性了義言教，置於一切不了義經，生勝歡喜。",
       "source_hash": "sha256:64872e2594b5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18644,6 +20187,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "依這一切諸法都沒有自性，廣說乃至自性涅槃的無自性性了義言教，放入一切不了義經中，便生起殊勝的歡喜。",
+            "colloquial_translation": "同樣，把一切法無自性、乃至自性涅槃的這套了義教放進所有不了義經裡去讀，就會生起格外的歡喜。",
+            "dharma_analysis": "本句合熟酥喻：所置的言教是一切法無自性、無生、無滅、本來寂靜、自性涅槃。演培謂了義教如熟酥，不了義教如珍饈果品；不了義經有時看不出意思，甚至令人厭倦，以了義教解釋、領悟其深義，便得無上法味而生勝歡喜。",
+            "terms": [
+              {
+                "term": "勝歡喜",
+                "explanation": "殊勝的法喜。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18651,7 +20224,7 @@
       "sentence_id": "T16n0676_002_p0051_s001",
       "source_text": "「世尊！",
       "source_hash": "sha256:79860f4c7fc2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18687,6 +20260,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "世尊啊！",
+            "colloquial_translation": "敬愛的世尊啊！",
+            "dharma_analysis": "又稱世尊，舉最後一番譬喻。圓測科判此處為虛空一味之喻。此句只是稱呼，本身沒有法義陳述，為下一段陳白作提起。稱呼中含恭敬之意。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "對佛的尊稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18694,7 +20288,7 @@
       "sentence_id": "T16n0676_002_p0051_s002",
       "source_text": "譬如虛空遍一切處，皆同一味，不障一切所作事業。",
       "source_hash": "sha256:428bf3d3f095",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18734,6 +20328,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "譬如虛空遍一切處，都是同一味，不障礙一切所作的事業。",
+            "colloquial_translation": "好比虛空遍布一切地方，處處一樣，也不妨礙任何事情的進行。",
+            "dharma_analysis": "第四喻取虛空，含遍、一味、不障三義。圓測判此為喻文。演培謂草木生長、人物往來、一切作業在虛空中都無障礙，虛空不但不障，且能含受容納。一味是虛空自身無差別，不礙其中事業各別。",
+            "terms": [
+              {
+                "term": "虛空",
+                "explanation": "無礙遍在的空間。"
+              },
+              {
+                "term": "一味",
+                "explanation": "平等無差別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18741,7 +20361,7 @@
       "sentence_id": "T16n0676_002_p0051_s003",
       "source_text": "如是，世尊！",
       "source_hash": "sha256:6183ddcd6bbf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18777,6 +20397,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "像這樣，世尊！",
+            "colloquial_translation": "世尊，道理也是這樣！",
+            "dharma_analysis": "以「如是」合虛空喻。圓測判此為舉法同喻。此句僅引出合法並稱世尊，沒有另外的法義陳述。稱呼中含恭敬之意。這是合喻常用的起語。",
+            "terms": [
+              {
+                "term": "如是",
+                "explanation": "像這樣，承喻合法之詞。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18784,7 +20425,7 @@
       "sentence_id": "T16n0676_002_p0051_s004",
       "source_text": "依此諸法皆無自性廣說乃至自性涅槃，無自性性了義言教，遍於一切不了義經，皆同一味，不障一切聲聞、獨覺及諸大乘所修事業。」",
       "source_hash": "sha256:dafbcc245995",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18824,6 +20465,44 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "依這一切諸法都沒有自性，廣說乃至自性涅槃的無自性性了義言教，遍於一切不了義經都是同一味，不障礙一切聲聞、獨覺以及諸大乘所修的事業。」",
+            "colloquial_translation": "同樣，一切法無自性、乃至自性涅槃的這套了義教，遍及所有不了義經，味道一致，也不妨礙聲聞、獨覺和各類大乘行者各自的修行。」",
+            "dharma_analysis": "本句合虛空喻：所依言教是一切法無自性、無生、無滅、本來寂靜、自性涅槃。圓測謂此教遍不了義經皆同一無性味，不障三乘事業。演培以虛空喻了義教、所作事業喻不了義教，並謂根本上佛法和合一味，三乘同以法無我得解脫，故不障聲聞、獨覺與諸大乘的修行。",
+            "terms": [
+              {
+                "term": "聲聞",
+                "explanation": "聞佛聲教而修的行者。"
+              },
+              {
+                "term": "獨覺",
+                "explanation": "無師自悟的行者。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "求無上菩提的法門與行者。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18831,7 +20510,7 @@
       "sentence_id": "T16n0676_002_p0051_s005",
       "source_text": "說是語已。",
       "source_hash": "sha256:7482568f2e2f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18867,6 +20546,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "說完這些話之後。",
+            "colloquial_translation": "勝義生把這番話說完以後。",
+            "dharma_analysis": "「說是語已」是經家的敘述語，表示勝義生的陳白和譬喻到此說完，下面輪到世尊回應。此句只交代言說的終結，沒有法義陳述。這是敘事轉換的標誌。",
+            "terms": [
+              {
+                "term": "是語",
+                "explanation": "上面所說的話。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18874,7 +20576,7 @@
       "sentence_id": "T16n0676_002_p0052_s001",
       "source_text": "爾時，世尊歎勝義生菩薩曰：「善哉，善哉！",
       "source_hash": "sha256:3b283493c9f8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18910,6 +20612,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "那時，世尊讚歎勝義生菩薩說：「善哉！善哉！",
+            "colloquial_translation": "這時，世尊稱讚勝義生菩薩說：「好啊！好啊！",
+            "dharma_analysis": "重言「善哉」是深加讚許，肯定勝義生所陳合於佛意。圓測判此為如來勸持中的總讚善哉。演培亦云此是如來的印可。連說兩聲，見其嘉許之重。",
+            "terms": [
+              {
+                "term": "善哉",
+                "explanation": "讚許之詞。"
+              },
+              {
+                "term": "印可",
+                "explanation": "認可所說合理。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18917,7 +20649,7 @@
       "sentence_id": "T16n0676_002_p0052_s002",
       "source_text": "善男子！",
       "source_hash": "sha256:a75defd3adf2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18953,6 +20685,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "善男子啊！",
+            "colloquial_translation": "善良的人啊！",
+            "dharma_analysis": "世尊稱勝義生為善男子，是呼其名而加嘉許，使他留意佛的印可。此句只是稱呼，沒有法義陳述。稱呼本身含有嘉許其善根之意。語氣親切。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對修善男子的稱呼。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18960,7 +20715,7 @@
       "sentence_id": "T16n0676_002_p0052_s003",
       "source_text": "汝今乃能善解如來所說甚深密意言義；",
       "source_hash": "sha256:c9192260e749",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18996,6 +20751,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "你今天竟能善加理解如來所說甚深密意的言辭與義理；",
+            "colloquial_translation": "你現在竟能這樣好地領會如來那深有用意的言辭和道理；",
+            "dharma_analysis": "世尊所許的是勝義生既解其言、又解其義：言是能詮的教說，義是所詮的意趣，兩者都屬甚深密意。圓測判此為讚其領解深義。演培亦云佛以此讚頌所解的深義。「乃能」二字見嘉許之意，謂其能解甚不容易。",
+            "terms": [
+              {
+                "term": "言義",
+                "explanation": "言辭與其義理。"
+              },
+              {
+                "term": "密意",
+                "explanation": "深隱的意趣。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19003,7 +20788,7 @@
       "sentence_id": "T16n0676_002_p0052_s004",
       "source_text": "復於此義善作譬喻，所謂世間毘濕縛藥，雜彩畫地，熟酥，虛空。",
       "source_hash": "sha256:5cd7a490b14f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19051,6 +20836,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "又對這個義理善巧地作了譬喻，就是所說的世間毘濕縛藥、雜彩畫地、熟酥、虛空。",
+            "colloquial_translation": "你還能用很好的比喻來說明這個道理，也就是毘濕縛藥、作彩畫的底子、熟酥和虛空這幾樣。",
+            "dharma_analysis": "世尊點名所許的四喻：毘濕縛藥喻一法能助一切方；雜彩畫地喻同一底味而能顯發眾色；熟酥喻投入少許便增勝味；虛空喻遍一切處、一味而不障事業。四者同喻無自性性的了義言教。圓測判此為讚能作喻，演培亦同。",
+            "terms": [
+              {
+                "term": "毘濕縛藥",
+                "explanation": "印度藥名，能增諸藥功效。"
+              },
+              {
+                "term": "熟酥",
+                "explanation": "乳製的油脂。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19058,7 +20873,7 @@
       "sentence_id": "T16n0676_002_p0052_s005",
       "source_text": "勝義生！",
       "source_hash": "sha256:3645ccae513c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19090,6 +20905,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "勝義生啊！",
+            "colloquial_translation": "勝義生菩薩啊！",
+            "dharma_analysis": "世尊直呼勝義生之名，使其凝神諦聽。圓測科判此下為印可勸持。此句只是呼名，本身沒有任何法義陳述。呼名之中含有攝受之意。師資之間由此相應。",
+            "terms": [
+              {
+                "term": "勝義生",
+                "explanation": "發問菩薩之名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19097,7 +20933,7 @@
       "sentence_id": "T16n0676_002_p0052_s006",
       "source_text": "如是，如是！",
       "source_hash": "sha256:6c610ad718b9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19129,6 +20965,35 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "正是如此，正是如此！",
+            "colloquial_translation": "對，正是這樣，一點不錯！",
+            "dharma_analysis": "重言「如是」是佛的印可：勝義生所領解的合於實義。圓測判此屬印可勸持。兩次重說，表示認可得十分肯定。語氣懇切而確定。無所保留。",
+            "terms": [
+              {
+                "term": "如是",
+                "explanation": "正是這樣。"
+              },
+              {
+                "term": "印可",
+                "explanation": "認可所說合理。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19136,7 +21001,7 @@
       "sentence_id": "T16n0676_002_p0052_s007",
       "source_text": "更無有異！",
       "source_hash": "sha256:9111a05ce49d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19168,6 +21033,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "再沒有別的不同！",
+            "colloquial_translation": "再沒有其他說法可以改動了！",
+            "dharma_analysis": "「更無有異」是對上一句印可的加重：所說與實義相符，不容另作別解。圓測判此段為印可勸持。此句以否定語表肯定。是肯定之中的加重。",
+            "terms": [
+              {
+                "term": "更無有異",
+                "explanation": "再無不同。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19175,7 +21061,7 @@
       "sentence_id": "T16n0676_002_p0052_s008",
       "source_text": "如是，如是！",
       "source_hash": "sha256:6c610ad718b9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19211,6 +21097,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "正是如此，正是如此！",
+            "colloquial_translation": "確實是這樣，確實是這樣！",
+            "dharma_analysis": "再次重言「如是」，前後兩度印可，見佛許可之堅定。圓測判此屬印可勸持。這一聲重申，使聽眾於所陳的領解不生猶豫。印可之意至此極明。",
+            "terms": [
+              {
+                "term": "如是",
+                "explanation": "正是這樣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19218,7 +21125,7 @@
       "sentence_id": "T16n0676_002_p0052_s009",
       "source_text": "汝應受持。」",
       "source_hash": "sha256:c1e77a567ea4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19261,6 +21168,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "你應當領受持守。」",
+            "colloquial_translation": "你應該好好領受、牢記奉行。」",
+            "dharma_analysis": "印可之後繼以勸持：所解既正，就當受之於心、持而不失。圓測判此段為印可勸持。「應」字是勸勉之詞，囑其保任所解。語中兼含付囑之意。",
+            "terms": [
+              {
+                "term": "受持",
+                "explanation": "領受而持守不忘。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19268,7 +21196,7 @@
       "sentence_id": "T16n0676_002_p0053_s001",
       "source_text": "爾時勝義生菩薩復白佛言：「世尊！",
       "source_hash": "sha256:c63ec513f5cc",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19304,6 +21232,40 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "那時，勝義生菩薩又向佛稟白說：「世尊！",
+            "colloquial_translation": "這時，勝義生菩薩又對佛說：「世尊！",
+            "dharma_analysis": "勝義生再度陳白，先稱世尊。圓測科判此下入校量嘆勝分，先是菩薩請問。演培亦謂勝義生聽三無自性言教、了解教相次第，故陳白求佛印證。",
+            "terms": [
+              {
+                "term": "復白",
+                "explanation": "再度稟告。"
+              },
+              {
+                "term": "校量",
+                "explanation": "比較衡量。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19311,7 +21273,7 @@
       "sentence_id": "T16n0676_002_p0053_s002",
       "source_text": "初於一時在婆羅痆斯仙人墮處，施鹿林中，惟為發趣聲聞乘者，以四諦相轉正法輪。",
       "source_hash": "sha256:d0d72f1d9e1f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19351,6 +21313,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "最初在一個時候，於婆羅痆斯仙人墮處的施鹿林中，只為發心趣向聲聞乘的人，以四諦相轉正法輪。",
+            "colloquial_translation": "起初有一段時間，您在婆羅痆斯城附近、仙人墮處的施鹿林裡，專為志在聲聞乘的人，用苦集滅道四諦的內容轉動正法之輪。",
+            "dharma_analysis": "本句陳初時教：時為「初於一時」，處在婆羅痆斯仙人墮處施鹿林，所化唯聲聞乘，法是苦、集、滅、道四諦。圓測引大婆沙：昔五百仙人飛行至此退墮，故名墮處；國王以林施鹿，故名施鹿林；所轉即三周十二行相法輪。演培亦謂此是四諦正法輪。",
+            "terms": [
+              {
+                "term": "仙人墮處",
+                "explanation": "傳說仙人失通墮落之地。"
+              },
+              {
+                "term": "施鹿林",
+                "explanation": "鹿野苑。"
+              },
+              {
+                "term": "法輪",
+                "explanation": "佛所轉的正法。"
+              },
+              {
+                "term": "聲聞乘",
+                "explanation": "聞聲悟道的法門。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19358,7 +21354,7 @@
       "sentence_id": "T16n0676_002_p0053_s003",
       "source_text": "雖是甚奇、甚為希有，一切世間諸天、人等，先無有能如法轉者。",
       "source_hash": "sha256:0f5844c7e261",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19394,6 +21390,27 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "雖然這是非常奇妙、極為稀有，一切世間的諸天、人等，先前沒有能如法轉它的。",
+            "colloquial_translation": "這法輪雖然極其奇妙難得，世間的天神和人類，從前沒有一個能照這樣轉動它。",
+            "dharma_analysis": "本句先許初時法輪的殊勝：甚奇、希有，且前此世間天人無能如法轉者。演培亦云除大覺釋尊之外，一切諸天世間沒有誰能轉如此四諦正法輪。所讚在能轉者唯佛。甚奇就法義之殊勝言，希有就其難得值遇言。",
+            "terms": [
+              {
+                "term": "如法轉",
+                "explanation": "依正法如實宣說。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19401,7 +21418,7 @@
       "sentence_id": "T16n0676_002_p0053_s004",
       "source_text": "而於彼時所轉法輪，有上、有容，是未了義，是諸諍論安足處所。",
       "source_hash": "sha256:1b9e13e5f48c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19441,6 +21458,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "可是在那時所轉的法輪，是有上、有容的，是未了義，是種種諍論安足的處所。",
+            "colloquial_translation": "但是當時轉的法輪，之上還有更勝的教、還容得了批駁，意義沒有說到究竟，因此成為各種爭論落腳的地方。",
+            "dharma_analysis": "本句出其不足：有上是另有更勝之教，有容是容受他人攻難，未了義是意義未盡，諍論安足是為諸部所依以起諍。圓測謂此隱空說有，只顯生死涅槃因果與人空，未顯法空，故有上有容，為二十部諍論依處。演培亦云可容批評補充。",
+            "terms": [
+              {
+                "term": "有上",
+                "explanation": "之上尚有更勝。"
+              },
+              {
+                "term": "有容",
+                "explanation": "容受攻難。"
+              },
+              {
+                "term": "未了義",
+                "explanation": "義未究竟。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19448,7 +21499,7 @@
       "sentence_id": "T16n0676_002_p0054_s001",
       "source_text": "「世尊！",
       "source_hash": "sha256:79860f4c7fc2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19480,6 +21531,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "「世尊啊！",
+            "colloquial_translation": "「敬愛的世尊啊！",
+            "dharma_analysis": "再稱世尊，轉入第二時的陳述。圓測科判此處起為無相法輪。此句僅是稱呼，沒有法義陳述。語氣至誠恭敬。請法者禮敬如初。三時分述，次第井然。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "對佛的尊稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19487,7 +21559,7 @@
       "sentence_id": "T16n0676_002_p0054_s002",
       "source_text": "在昔第二時中，惟為發趣修大乘者，依一切法皆無自性、無生、無滅、本來寂靜、自性涅槃，以隱密相轉正法輪。",
       "source_hash": "sha256:f785e37af43c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19527,6 +21599,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "在過去的第二時中，只為發心趣修大乘的人，依一切法都沒有自性、不生、不滅、本來寂靜、自性涅槃，以隱密相轉正法輪。",
+            "colloquial_translation": "後來在第二個時期，您專為志在修學大乘的人，依據一切法無自性、無生無滅、本來寂靜、自性涅槃的道理，用含蓄隱密的方式轉動正法之輪。",
+            "dharma_analysis": "本句陳第二時教：所化唯發趣大乘者，所依是一切法無自性、無生、無滅、本來寂靜、自性涅槃，說法方式是隱密相。圓測指出初法輪隱空說有，第二隱有說空，隱密亦名祕密，即大般若之教。演培亦謂此依性空之理轉般若正法輪。",
+            "terms": [
+              {
+                "term": "隱密相",
+                "explanation": "含而未顯的說法方式。"
+              },
+              {
+                "term": "趣修",
+                "explanation": "發心趣向修學。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              },
+              {
+                "term": "般若",
+                "explanation": "照見諸法真實的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19534,7 +21644,7 @@
       "sentence_id": "T16n0676_002_p0054_s003",
       "source_text": "雖更甚奇、甚為希有，而於彼時所轉法輪，亦是有上、有所容受，猶未了義，是諸諍論安足處所。",
       "source_hash": "sha256:0c12b7fb5c47",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19574,6 +21684,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "雖然更加非常奇妙、極為稀有，可是在那時所轉的法輪，也是有上、有所容受，仍然不是了義，是種種諍論安足的處所。",
+            "colloquial_translation": "這比起先前又更奇妙難得，但那時轉的法輪仍有更勝的教在上、仍容得了批駁，還不是究竟之說，所以同樣成為爭論的依據。",
+            "dharma_analysis": "本句較量第二時：勝於初時故更甚奇、希有，仍有上、有容、未了義、為諍論所依。圓測謂般若說無相而不分別三無自性及三自性有無，對第三時故未了。演培亦舉唯識、成實兩宗說其不了的理由不同：一約唯對大乘，一約通化三乘。",
+            "terms": [
+              {
+                "term": "有所容受",
+                "explanation": "容受攻難與補充。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              },
+              {
+                "term": "般若",
+                "explanation": "照見諸法真實的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19581,7 +21721,7 @@
       "sentence_id": "T16n0676_002_p0055_s001",
       "source_text": "「世尊！",
       "source_hash": "sha256:79860f4c7fc2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19613,6 +21753,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "「世尊啊！",
+            "colloquial_translation": "「敬愛的世尊啊！",
+            "dharma_analysis": "三度稱世尊，轉入第三時的陳述。圓測科判此處為了義大乘的開端。此句僅是稱呼，沒有法義陳述。語氣至誠恭敬。禮敬之意始終不懈。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "對佛的尊稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19620,7 +21781,7 @@
       "sentence_id": "T16n0676_002_p0055_s002",
       "source_text": "於今第三時中，普為發趣一切乘者，依一切法皆無自性、無生、無滅、本來寂靜、自性涅槃、無自性性，以顯了相轉正法輪。",
       "source_hash": "sha256:d088ba2b3c1c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19667,6 +21828,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "在現今第三時中，普遍為發心趣向一切乘的人，依一切法都沒有自性、不生、不滅、本來寂靜、自性涅槃、無自性性，以顯了相轉正法輪。",
+            "colloquial_translation": "如今到了第三個時期，您普遍為趣向各種乘的人，依據一切法無自性、無生無滅、本來寂靜、自性涅槃以及無自性性的道理，明明白白地轉動正法之輪。",
+            "dharma_analysis": "本句陳第三時教：所化普及一切乘，所依於前時諸句外明舉無自性性，說法方式是顯了相。圓測謂無自性性即三種無性，亦即三性，具顯有性與無性，三乘由分別二空三性各證自果。演培謂二、三時教義相同，只在隱密與顯了，並謂三時次第不可執為固定。",
+            "terms": [
+              {
+                "term": "顯了相",
+                "explanation": "明白開顯的說法方式。"
+              },
+              {
+                "term": "一切乘",
+                "explanation": "聲聞、獨覺、大乘諸乘。"
+              },
+              {
+                "term": "無自性",
+                "explanation": "沒有所執的自性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19674,7 +21865,7 @@
       "sentence_id": "T16n0676_002_p0055_s003",
       "source_text": "第一甚奇、最為希有。",
       "source_hash": "sha256:0a1f65cbe73b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19710,6 +21901,27 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "第一非常奇妙、最為稀有。",
+            "colloquial_translation": "這才是最奇妙、最難得的。",
+            "dharma_analysis": "此句以「第一」「最為」讚第三時法輪，語氣勝過前兩度的讚歎。圓測引真諦記：第一了義是法輪最希有，無更過此理者。兩重讚語，並舉最勝與難得。",
+            "terms": [
+              {
+                "term": "第一",
+                "explanation": "最勝無過。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19717,7 +21929,7 @@
       "sentence_id": "T16n0676_002_p0055_s004",
       "source_text": "于今世尊所轉法輪無上無容，是真了義，非諸諍論安足處所。",
       "source_hash": "sha256:4ac0b879158e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19759,6 +21971,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "於今世尊所轉的法輪，無上、無容，是真正的了義，不是種種諍論安足的處所。",
+            "colloquial_translation": "世尊現在轉的這個法輪，沒有比它更高的，也容不下駁難，是真正究竟的教法，不會成為爭論的依據。",
+            "dharma_analysis": "本句四項與前兩時相反：無上是更無過勝，無容是無後勝可容、無後破可容，真了義是意義究竟，非諍論安足是不為諍端所依。圓測謂具顯有無故了義，又謂了與不了不在所詮淺深，而在具足顯示或隱而不顯。演培亦云此時有別於前兩時的有上有容。",
+            "terms": [
+              {
+                "term": "無上",
+                "explanation": "沒有更勝者。"
+              },
+              {
+                "term": "無容",
+                "explanation": "不容更勝與攻破。"
+              },
+              {
+                "term": "真了義",
+                "explanation": "真實究竟的意義。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19766,7 +22008,7 @@
       "sentence_id": "T16n0676_002_p0056_s001",
       "source_text": "「世尊！",
       "source_hash": "sha256:79860f4c7fc2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19798,6 +22040,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "「世尊啊！",
+            "colloquial_translation": "「敬愛的世尊啊！",
+            "dharma_analysis": "勝義生陳三時教已，又稱世尊。此句僅是稱呼，沒有法義陳述；語氣上由陳述自解轉為向佛請益。語氣至誠恭敬。由陳述轉入請問。請益之心可見。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "對佛的尊稱。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19805,7 +22070,7 @@
       "sentence_id": "T16n0676_002_p0056_s002",
       "source_text": "若善男子或善女人，於此如來依一切法皆無自性、無生、無滅、本來寂靜、自性涅槃，所說甚深了義言教，聞已信解、書寫、護持、供養、流布、受誦、修習、如理思惟，以其修相發起加行，生幾所福？」",
       "source_hash": "sha256:8eda427de2df",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19852,6 +22117,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "倘若善男子或善女人，對如來依一切法都沒有自性、不生、不滅、本來寂靜、自性涅槃所說的甚深了義言教，聽聞後信解、書寫、護持、供養、流布、受誦、修習、如理思惟，以其修相發起加行，能生多少福德？」",
+            "colloquial_translation": "假使有善男子或善女人，對如來依一切法無自性、無生無滅、本來寂靜、自性涅槃所講的這套深奧究竟的教法，聽了能信受理解，又抄寫、保護、供養、傳播、誦讀、溫習、依理思考，並照著修行的要領下功夫，會得到多少福德呢？」",
+            "dharma_analysis": "本句問依了義教起法行的福量。所舉法行：聞已信解是聽後明義而信；書寫即抄經；護持是保護不使毀壞；供養是恭敬尊重；流布是傳播不絕；受誦是讀誦經文；修習是溫習不忘；如理思惟是依經義審諦思量；加行是依所思躬行。圓測判此正問依教起十法行生福多少；演培亦逐項作解。",
+            "terms": [
+              {
+                "term": "十法行",
+                "explanation": "受持經法的十種行持。"
+              },
+              {
+                "term": "加行",
+                "explanation": "依修相精勤實踐。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19859,7 +22150,7 @@
       "sentence_id": "T16n0676_002_p0056_s003",
       "source_text": "說是語已。",
       "source_hash": "sha256:7482568f2e2f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19891,6 +22182,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "說完這些話之後。",
+            "colloquial_translation": "勝義生把這番請問說完以後。",
+            "dharma_analysis": "「說是語已」是經家敘事之詞，表示勝義生的請問到此結束，接下來是世尊作答的時刻。此句只記言說的終了，沒有法義陳述。這是敘述語的收束。",
+            "terms": [
+              {
+                "term": "是語",
+                "explanation": "上面所說的話。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19898,7 +22212,7 @@
       "sentence_id": "T16n0676_002_p0057_s001",
       "source_text": "爾時，世尊告勝義生菩薩曰：「勝義生！",
       "source_hash": "sha256:2464bfaa5248",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19934,6 +22248,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "那時，世尊告訴勝義生菩薩說：「勝義生！",
+            "colloquial_translation": "這時，世尊對勝義生菩薩說：「勝義生啊！",
+            "dharma_analysis": "世尊呼名作答。圓測科判此下為如來正說，先歎勝許說。此句僅是敘告與呼名，沒有法義陳述。呼名表示對機而說。稱名而告，語意親切和婉。",
+            "terms": [
+              {
+                "term": "勝義生",
+                "explanation": "發問菩薩之名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19941,7 +22276,7 @@
       "sentence_id": "T16n0676_002_p0057_s002",
       "source_text": "是善男子或善女人，其所生福無量無數難可喻知，吾今為汝略說少分。",
       "source_hash": "sha256:0dc1a353c06f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19977,6 +22312,28 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "這善男子或善女人，他所生的福德無量無數，難以用譬喻使人知曉，我現在為你略說一小部分。",
+            "colloquial_translation": "這樣的善男子、善女人所生的福德多得沒有限量、數也數不清，很難打比方讓人明白，我現在只給你簡單說一點點。",
+            "dharma_analysis": "本句先總讚福德之多：無量是不可度量，無數是不可計數，難可喻知是譬喻所不能盡；繼而許為略說少分，即所說不過其中一小部分。圓測判此為歎勝許說。演培亦謂此是如來的答文。可知下面的比較只是舉其大略。雖只略說，已足見其量之大。",
+            "terms": [
+              {
+                "term": "少分",
+                "explanation": "一小部分。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19984,7 +22341,7 @@
       "sentence_id": "T16n0676_002_p0057_s003",
       "source_text": "如爪上土比大地土，百分不及一，千分不及一，百千分不及一，數算、計喻、鄔波尼殺曇分亦不及一。",
       "source_hash": "sha256:b2640a372d21",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20030,6 +22387,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "如指甲上的土比起大地的土，百分之中不及一分，千分不及一，百千分不及一，數分、算分、計分、喻分、鄔波尼殺曇分也不及一分。",
+            "colloquial_translation": "就像指甲上沾的那點土比起整個大地的土：百分之一都比不上，千分、十萬分之一都比不上，用數、算、計、喻乃至最大的極數來比，也比不上一分。",
+            "dharma_analysis": "本句是校量的第一喻。百分、千分、百千分按數遞增；數分、算分、計分、喻分分別以數目、算法、校計、譬喻衡量；鄔波尼殺曇分指數的極限。圓測列為八分，謂梵語僧佉云數、伽拏那云算、迦羅云計、烏波摩云喻、鄔波尼煞曇云極。演培亦分八分，謂前三可知。",
+            "terms": [
+              {
+                "term": "百千",
+                "explanation": "十萬。"
+              },
+              {
+                "term": "鄔波尼殺曇",
+                "explanation": "意譯為極，指數之極。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20037,7 +22420,7 @@
       "sentence_id": "T16n0676_002_p0057_s004",
       "source_text": "或如牛跡中水比四大海水，百分不及一，廣說乃至鄔波尼殺曇分亦不及一。",
       "source_hash": "sha256:c7db83f8b468",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20073,6 +22456,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "或如牛蹄印中的水比起四大海水，百分不及一，廣說直到鄔波尼殺曇分也不及一分。",
+            "colloquial_translation": "又像牛腳印裡的那點水比起四大海的水：百分之一都比不上，一路比到最大的極數，也還是比不上一分。",
+            "dharma_analysis": "本句是第二喻：牛跡之水喻所少，四大海水喻所多。「廣說乃至」所省的中間項是千分、百千分、數分、算分、計分、喻分，連同首尾的百分與鄔波尼殺曇分，仍是八分。圓測判此為牛跡少水喻，准前可知。一滴之於滄海，懸殊可知。",
+            "terms": [
+              {
+                "term": "牛跡",
+                "explanation": "牛蹄踏出的小坑。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20080,7 +22484,7 @@
       "sentence_id": "T16n0676_002_p0057_s005",
       "source_text": "如是，於諸不了義經，聞已信解、廣說乃至以其修相發起加行所獲功德，比此所說了義經教，聞已信解所集功德，廣說乃至以其修相發起加行所集功德，百分不及一，廣說乃至鄔波尼殺曇分亦不及一。」",
       "source_hash": "sha256:9c3ac80b8b34",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20116,6 +22520,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "同樣，對種種不了義經，聽聞後信解，廣說直到以其修相發起加行所獲得的功德，比起對這裡所說的了義經教聽聞後信解所積集的功德，廣說直到以其修相發起加行所積集的功德，百分不及一，廣說直到鄔波尼殺曇分也不及一分。」",
+            "colloquial_translation": "同樣的道理，依那些不了義經，從聽聞信解一直到照著修行要領下功夫所得的功德，比起依這裡所說的了義經教，從聽聞信解一直到下功夫實修所積的功德，百分之一都比不上，一路比到極數也比不上一分。」",
+            "dharma_analysis": "本句以喻合法：不了義經的功德如爪土牛水，了義經教的功德如大地海水。兩邊「廣說乃至」所省的法行是書寫、護持、供養、流布、受誦、修習、如理思惟；校量中所省的是千分、百千分、數分、算分、計分、喻分。圓測謂此依前二喻校量聞二經所獲功德的勝劣。",
+            "terms": [
+              {
+                "term": "不了義經",
+                "explanation": "意義未究竟的經。"
+              },
+              {
+                "term": "了義經教",
+                "explanation": "意義究竟的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20123,7 +22552,7 @@
       "sentence_id": "T16n0676_002_p0057_s006",
       "source_text": "說是語已。",
       "source_hash": "sha256:7482568f2e2f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20155,6 +22584,25 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "說完這些話之後。",
+            "colloquial_translation": "世尊把這番校量說完以後。",
+            "dharma_analysis": "此句是敘事的轉接語，表示世尊以兩個譬喻校量福德的言說到此完畢，又輪到發問者開口。經家僅記言說的終結，沒有法義陳述。這是敘事轉換的標誌。",
+            "terms": [
+              {
+                "term": "是語",
+                "explanation": "上面所說的話。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20162,7 +22610,7 @@
       "sentence_id": "T16n0676_002_p0058_s001",
       "source_text": "爾時，勝義生菩薩復白佛言：「世尊！",
       "source_hash": "sha256:84936bebd008",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20198,6 +22646,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "那時，勝義生菩薩又向佛稟白說：「世尊！",
+            "colloquial_translation": "這時，勝義生菩薩再次對佛說：「世尊！",
+            "dharma_analysis": "勝義生再稱世尊以請。圓測科判此下為依教奉持分，先是菩薩請問。此句僅記陳白與稱呼，沒有法義陳述。語氣恭敬。求教之意甚誠。語簡而敬。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "對佛的尊稱。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20205,7 +22678,7 @@
       "sentence_id": "T16n0676_002_p0058_s002",
       "source_text": "於是解深密法門中，當何名此教？",
       "source_hash": "sha256:a873a35d26bd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20241,6 +22714,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "在這解深密法門之中，應當用什麼名稱來稱呼這一教法？",
+            "colloquial_translation": "這部解開深意的法門裡，這套教法該叫什麼名字呢？",
+            "dharma_analysis": "此問教名。圓測指出請問有二事，先問教名。演培亦云法門前已詳說，而能詮之教當名為何，當機者未知，故特請示。所問在能詮的名稱。",
+            "terms": [
+              {
+                "term": "法門",
+                "explanation": "引人入道的教法。"
+              },
+              {
+                "term": "能詮教",
+                "explanation": "能表達義理的言教。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20248,7 +22747,7 @@
       "sentence_id": "T16n0676_002_p0058_s003",
       "source_text": "我當云何奉持？」",
       "source_hash": "sha256:e894add48df1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20280,6 +22779,28 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "我應當怎樣奉持？」",
+            "colloquial_translation": "我又該怎樣遵奉受持呢？」",
+            "dharma_analysis": "此問奉持。圓測指出請問二事的另一事即是奉持。演培亦云讀誦者應怎樣奉持，故一併請示。問名之後問持法，名與行兼顧。所問在行持的方式。",
+            "terms": [
+              {
+                "term": "奉持",
+                "explanation": "恭敬受持。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20287,7 +22808,7 @@
       "sentence_id": "T16n0676_002_p0059_s001",
       "source_text": "佛告勝義生菩薩曰：「善男子！",
       "source_hash": "sha256:c78eb064a7bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20323,6 +22844,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "佛告訴勝義生菩薩說：「善男子啊！",
+            "colloquial_translation": "佛對勝義生菩薩說：「善良的人啊！",
+            "dharma_analysis": "佛呼勝義生為善男子而作答。圓測科判此下為如來正答。此句僅是敘告與稱呼，沒有法義陳述。稱呼中含有嘉許之意。語意親切。答語由此開始。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對修善男子的稱呼。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20330,7 +22876,7 @@
       "sentence_id": "T16n0676_002_p0059_s002",
       "source_text": "此名勝義了義之教；",
       "source_hash": "sha256:d5f4b900b1c7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20369,6 +22915,28 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "這叫做勝義了義之教；",
+            "colloquial_translation": "它的名字叫「勝義了義」的教法；",
+            "dharma_analysis": "世尊為此法立名：勝義指聖智所證的最勝真實，了義指義理究竟、不須另作解釋。圓測指出此為如來依問作答，名此教為勝義了義之教。演培亦云前面四品合名勝義了義，不可因品名不同而割裂。",
+            "terms": [
+              {
+                "term": "勝義了義之教",
+                "explanation": "宣說究竟勝義的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20376,7 +22944,7 @@
       "sentence_id": "T16n0676_002_p0059_s003",
       "source_text": "於此勝義了義之教，汝當奉持。」",
       "source_hash": "sha256:1d51ad4e3129",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20412,6 +22980,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "對這勝義了義之教，你應當奉持。」",
+            "colloquial_translation": "這套勝義了義的教法，你要好好遵奉受持。」",
+            "dharma_analysis": "立名之後繼以囑咐：依這個名稱受持此教。「奉」是恭敬承順，「持」是執持不失。圓測指出依如是名汝當奉持，名與持法一併作了答覆。名既立，行有所依。名與行由此相應，不可徒知其名而不奉行。",
+            "terms": [
+              {
+                "term": "奉持",
+                "explanation": "恭敬受持。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20419,7 +23008,7 @@
       "sentence_id": "T16n0676_002_p0060_s001",
       "source_text": "說此勝義了義教時，於大會中，有六百千眾生發阿耨多羅三藐三菩提心；",
       "source_hash": "sha256:c4d603f15aab",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20468,6 +23057,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "說這勝義了義教的時候，在大會之中，有六百千眾生發起阿耨多羅三藐三菩提心；",
+            "colloquial_translation": "佛宣說這套勝義了義教法的時候，法會中有六十萬眾生發起了求證無上正等正覺的心；",
+            "dharma_analysis": "本句起記聞法勝益，先是發心：六百千即六十萬眾生發無上菩提心。阿耨多羅三藐三菩提意為無上正等正覺。圓測指出此為四種勝益中第一發心勝利。演培亦云這是眾生所得之益，只是發心，尚未斷惑見諦。益中先舉發心，以其為大乘之始。",
+            "terms": [
+              {
+                "term": "阿耨多羅三藐三菩提",
+                "explanation": "無上正等正覺。"
+              },
+              {
+                "term": "六百千",
+                "explanation": "六十萬。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20475,7 +23090,7 @@
       "sentence_id": "T16n0676_002_p0060_s002",
       "source_text": "三百千聲聞遠塵離垢，於諸法中得法眼淨；",
       "source_hash": "sha256:1e34d5ae39c3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20511,6 +23126,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "三百千聲聞遠離塵、垢，在諸法中得法眼清淨；",
+            "colloquial_translation": "三十萬聲聞弟子遠離了塵垢，對諸法生起清淨的法眼；",
+            "dharma_analysis": "第二益屬聲聞：三百千即三十萬。圓測分遠塵離垢、得法眼淨二益。演培引婆沙，遠塵是遠離隨眠，離垢是離纏垢；又云塵約煩惱現行、垢約種子；於四聖諦生見道的清淨法眼，證得初果。",
+            "terms": [
+              {
+                "term": "遠塵離垢",
+                "explanation": "遠離煩惱塵垢，於四聖諦得清淨法眼。"
+              },
+              {
+                "term": "法眼淨",
+                "explanation": "見四聖諦的清淨智眼。"
+              },
+              {
+                "term": "種子",
+                "explanation": "識中能生起後果的功能。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20518,7 +23163,7 @@
       "sentence_id": "T16n0676_002_p0060_s003",
       "source_text": "一百五十千聲聞永盡諸漏心得解脫；",
       "source_hash": "sha256:4ac03d396c23",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20560,6 +23205,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "一百五十千聲聞永遠滅盡一切漏，心得到解脫；",
+            "colloquial_translation": "十五萬聲聞把一切煩惱漏徹底斷盡，內心獲得解脫；",
+            "dharma_analysis": "第三益仍屬聲聞而更深：一百五十千即十五萬。漏是煩惱的別名。圓測指出永盡諸漏得慧解脫，永離定障得心解脫。演培亦云漏以愛與無明為主，永離愛漏得心解脫，永盡無明漏得慧解脫，即現證阿羅漢果。",
+            "terms": [
+              {
+                "term": "漏",
+                "explanation": "煩惱的別名。"
+              },
+              {
+                "term": "心解脫",
+                "explanation": "心離貪愛等繫縛。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20567,7 +23238,7 @@
       "sentence_id": "T16n0676_002_p0060_s004",
       "source_text": "七十五千菩薩得無生法忍。",
       "source_hash": "sha256:2ae180fd9c03",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20621,6 +23292,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "七萬五千位菩薩證得了無生法忍。",
+            "colloquial_translation": "另有七萬五千菩薩證得了無生法忍。",
+            "dharma_analysis": "第四益屬菩薩：七十五千即七萬五千。忍是印可，於諸法無生之理決定安住，名無生法忍。圓測指出其位次有兩說：一約初地已上，一約八地已上。演培亦云忍是以銳利智慧明見諸法無生而生決定見解。",
+            "terms": [
+              {
+                "term": "無生法忍",
+                "explanation": "安住於諸法不生之理的智忍。"
+              },
+              {
+                "term": "忍",
+                "explanation": "印可安住。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20628,7 +23325,7 @@
       "sentence_id": "T16n0676_002_p0061_s001",
       "source_text": "解深密經卷第二",
       "source_hash": "sha256:3452371ad84c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20664,6 +23361,25 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T06:51:41+08:00",
+          "content": {
+            "literal_translation": "第二卷：《解深密經》",
+            "colloquial_translation": "《解深密經》第二卷。",
+            "dharma_analysis": "這是本經第二卷的卷題，標出經名與卷次，作為全卷的標目。卷題本身不屬說法內容，不含需要解說的法義。本行僅供編次。卷次承前。",
+            "terms": [
+              {
+                "term": "卷第二",
+                "explanation": "全經分卷中的第二卷。"
+              }
+            ]
+          }
         }
       ]
     }
