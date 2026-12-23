@@ -27,7 +27,7 @@
 
 - **push 被拒（non-fast-forward）固定做法**：Muse 的訊息 commit 會使遠端領先。Claude Code 上傳前先 `git fetch origin claude-v4`；本地未推送 commit 只動白名單路徑時，允許 `git rebase origin/claude-v4` 後 push（只動自己的未推送 commit，不改遠端歷史、不碰 messages/）。rebase 衝突 → 停下回報，禁止 force-push、禁止自行解衝突。
 - **讀 messages**：用 `git show origin/claude-v4:<路徑>` 讀，或 `git restore --source=origin/claude-v4 --worktree -- translation_kb/claude-v4/messages` 只同步工作區；不要用會入暫存區的 checkout 方式。
-- **等待裁決期間主動檢查**：段末上傳後不要被動停等使用者喊話——以等待迴圈定期檢查新訊息：每 2 分鐘 `git fetch origin claude-v4` 並比對 messages 最新序號與 last_msg_read，有新訊息即讀取執行；迴圈可連續跑（如 sleep 120 迴圈），直到收到裁決或使用者介入。session 結束前把 last_msg_read 與等待狀態寫入 progress 檔並 commit（隨下次上傳一併推送即可，本地先存）。
+- **等待裁決不限時輪循（使用者 2026-12-24 定案，取代先前 2 分鐘輪詢與各裁決訊息的 3 小時上限）**：段末上傳後不要被動停等使用者喊話——以單一背景 shell 迴圈等待：`bash translation_kb/claude-v4/scripts/wait_for_verdict.sh claude-v4 translation_kb/claude-v4/messages msg <last_msg_read>`，每 60 秒 `git fetch origin claude-v4` 比對 messages 最新序號與 last_msg_read；等待不耗 token，就一直輪循、不用停止，不設上限、不逾時停下；迴圈回傳 FOUND 後才讀取新裁決執行。等待期間不生成文字、嚴禁逐輪模型輪詢。session 結束前把 last_msg_read 與等待狀態寫入 progress 檔並 commit（隨下次上傳一併推送即可，本地先存）。
 
 ## 修訂（2026-12-20，佇列擴充）
 

@@ -7,7 +7,7 @@
 - 開工前（含 /clear 或新 session 後）：先 `git fetch origin claude-v4`，同步 `translation_kb/claude-v4/messages/`，讀 `PROTOCOL.md` 與序號最大的 `msg-*.md`。
 - 讀過的序號記入對應 progress 檔的 `last_msg_read`；只執行比它新的訊息。狀態都在檔案裡，/clear 不影響。
 - 裁決通過 → 照訊息回饋續跑下一段；返工 → 照清單修訂重新上傳。段首停點已全面取消（使用者 2026-12-20 08:03 定案）：所有段整段譯完段末上傳、段末驗收，段首批於段末全查（圓覺 S1 段首批已上傳者，併入 S1 段末裁決）。
-- **/clear 自動化（使用者 2026-12-20 08:04 定案）**：每段結束（上傳整段後）的報告須附一行「建議 /clear」＋續跑貼文（讀本檔與 PROTOCOL.md、fetch、讀最新裁決訊息、照裁決續跑、等待時保持回合存活每 2 分鐘輪詢）；使用者未 /clear 時照常依最新裁決訊息續跑、不停等（/clear 是乾淨習慣，非硬需求）。
+- **/clear 自動化（使用者 2026-12-20 08:04 定案）**：每段結束（上傳整段後）的報告須附一行「建議 /clear」＋續跑貼文（讀本檔與 PROTOCOL.md、fetch、讀最新裁決訊息、照裁決續跑、等待時以零額度 shell 迴圈不限時輪循）；使用者未 /clear 時照常依最新裁決訊息續跑、不停等（/clear 是乾淨習慣，非硬需求）。
 - 段末上傳（白名單：output/ 對應經目錄＋progress 檔）後停下，等下一則 msg；不要自行譯下一段。
 
 ## 紀律（歷段定案，摘要）
@@ -17,7 +17,7 @@
 - 法義禁流程自述；呼告不預演下文；句首逐句換構。
 - 上傳只推 claude-v4 分支白名單檔案，不 merge、不動 main。
 - 上傳前先 fetch；push 被拒（遠端有 Muse 訊息 commit）時，未推送 commit 只動白名單路徑者允許 `git rebase origin/claude-v4` 後 push；衝突停下回報，禁止 force-push。讀 messages 用 git show 或 restore --worktree，不入暫存區。
-- 等待裁決期間：每 2 分鐘 fetch 檢查 messages 新序號，有新訊息即執行，不要被動等使用者喊話。
+- **等待裁決不限時（使用者 2026-12-24 定案）**：段末上傳後以單一背景 shell 迴圈等待——`bash translation_kb/claude-v4/scripts/wait_for_verdict.sh claude-v4 translation_kb/claude-v4/messages msg <last_msg_read>`，每 60 秒 git fetch 檢查新序號；等待不耗 token，就一直輪循、不用停止，不設 3 小時或任何上限、不逾時停下；找到新裁決（FOUND）才讀取執行。等待期間不生成文字、不逐輪模型輪詢，不要被動等使用者喊話。
 
 ## 模型與推理強度回報（2026-12-23 定案）
 
