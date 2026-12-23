@@ -2,9 +2,10 @@
  "sutra_id": "T16n0676",
  "sutra_name": "解深密經",
  "version_id": "v4_claude_1",
- "state": "not_started",
- "current_segment": null,
+ "state": "awaiting_review",
+ "current_segment": 1,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經（使用者 2026-12-22 20:12-20:15 定案改派 Claude 線）；開工由大乘大集地藏十輪經末段裁決訊息觸發，未收到開工訊息前不得處理本經任何批次",
+ "last_msg_read": 58,
  "segments": [
   {
    "segment": 1,
@@ -14,7 +15,19 @@
    ],
    "batch_count": 20,
    "sentence_count": 595,
-   "status": "pending"
+   "status": "checkpoint",
+   "report": {
+    "attribution_gate": [
+     "掃描 595 句",
+     "C 無內容歸屬尾巴：0 句",
+     "A 無引據卻有歸屬：0 句",
+     "R 重複歸屬尾巴（>=3 句）：0 種",
+     "閘門通過（exit 0）"
+    ],
+    "counts": "595 句；點名歸屬 552 句（引據 圓測 785 條、演培 423 條、攝決擇分 0 條）；insufficient_excerpt 43 句",
+    "enumeration_self_check": "上傳前查出 39 句含並舉項目而自檢填「單一陳述」，已逐句補列；以分隔符號篩查，未逐句人工複核",
+    "note": "攝決擇分摘錄多為經文重述句，本段未引；batch 015 依任務包為 25 句"
+   }
   },
   {
    "segment": 2,
@@ -51,182 +64,182 @@
   "001": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-001.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "002": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-002.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "003": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-003.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "004": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-004.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "005": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-005.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "006": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-006.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "007": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-007.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "008": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-008.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "009": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-009.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "010": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-010.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "011": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-011.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "012": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-012.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "013": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-013.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "014": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-014.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "015": {
    "segment": 1,
    "sentences": 25,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-015.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "016": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-016.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "017": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-017.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "018": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-018.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "019": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-019.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "020": {
    "segment": 1,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-020.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收；歸屬閘門 A=0 C=0"
   },
   "021": {
    "segment": 2,
@@ -661,18 +674,25 @@
    "note": ""
   }
  },
- "last_msg_read": 57,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
   "segments": [
    {
     "segment": 1,
-    "actual_model": "",
-    "actual_effort": "",
+    "actual_model": "Sonnet 5.6",
+    "actual_effort": "Medium",
     "reported_at_segment_start": "",
     "reported_at_verdict_pickup": "",
-    "model_switches": []
+    "model_switches": [
+     {
+      "time": "2026-12-23T13:25:45Z",
+      "from": "claude-haiku-5-5 (medium)",
+      "to": "claude-sonnet-5-6 (medium)",
+      "note": "切換早於第001批落筆（13:29:10Z），Haiku 期間未寫任何批次"
+     }
+    ],
+    "note": "推理強度為 Medium，不符指定 High。回報規格（commit 13a69cd）於上傳前 fetch 時才讀到，故開工時未即時回報；實際值依本地對話紀錄查得，20 批全部為 Sonnet 5.6 / medium。本段譯畢後停止，未續譯下一段。"
    }
   ]
  }
