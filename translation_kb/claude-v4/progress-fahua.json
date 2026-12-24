@@ -3,9 +3,9 @@
  "sutra_name": "妙法蓮華經",
  "version_id": "v4_claude_1",
  "state": "awaiting_review",
- "current_segment": 3,
+ "current_segment": 4,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經 → 妙法蓮華經（使用者 2026-12-22 裁示法華改給 Claude 線；2026-12-24 12:02 裁示維持 Sonnet 5.6 High 建包推送開工）；開工由第67號開工訊息觸發，未收到開工訊息前不得處理本經任何批次",
- "last_msg_read": 73,
+ "last_msg_read": 74,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -32,6 +32,12 @@
     "actual_model": "Sonnet 5.6",
     "actual_effort": "High",
     "reported_at_segment_start": "msg-072 接上時依本地對話紀錄查得 claude-sonnet-5-6 / high，與指定相符；本項於第3段落筆前寫入"
+   },
+   {
+    "segment": 4,
+    "actual_model": "Sonnet 5.6",
+    "actual_effort": "High",
+    "reported_at_segment_start": "msg-074 接上時依本地對話紀錄查得 claude-sonnet-5-6 / high，與指定相符；本項於段末上傳時寫入"
    }
   ]
  },
@@ -311,7 +317,57 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "checkpoint",
+   "report": {
+    "actual_model": "Sonnet 5.6 / High（裁決接手時與上傳前各查一次本地對話紀錄，相符）",
+    "attribution_gate": [
+     "掃描 1200 句（第1至4段合併）",
+     "C 無內容歸屬尾巴：0 句",
+     "A 無引據卻有歸屬：0 句",
+     "R 重複歸屬尾巴（>=3 句）：0 種",
+     "閘門通過（exit 0）"
+    ],
+    "counts": "300 句；點名歸屬 187 句、無引據歸屬 0 句；引據 316 條（逐字回對本句摘錄 316/316）；insufficient_excerpt 113 句",
+    "per_batch": {
+     "061": "點名歸屬 14 句／無引據歸屬 0 句／引據 28 條／insufficient 1 句",
+     "062": "點名歸屬 14 句／無引據歸屬 0 句／引據 35 條／insufficient 1 句",
+     "063": "點名歸屬 14 句／無引據歸屬 0 句／引據 34 條／insufficient 1 句",
+     "064": "點名歸屬 11 句／無引據歸屬 0 句／引據 19 條／insufficient 4 句",
+     "065": "點名歸屬 8 句／無引據歸屬 0 句／引據 11 條／insufficient 7 句",
+     "066": "點名歸屬 13 句／無引據歸屬 0 句／引據 20 條／insufficient 2 句",
+     "067": "點名歸屬 11 句／無引據歸屬 0 句／引據 16 條／insufficient 4 句",
+     "068": "點名歸屬 8 句／無引據歸屬 0 句／引據 8 條／insufficient 7 句",
+     "069": "點名歸屬 8 句／無引據歸屬 0 句／引據 8 條／insufficient 7 句",
+     "070": "點名歸屬 10 句／無引據歸屬 0 句／引據 12 條／insufficient 5 句",
+     "071": "點名歸屬 10 句／無引據歸屬 0 句／引據 18 條／insufficient 5 句",
+     "072": "點名歸屬 14 句／無引據歸屬 0 句／引據 25 條／insufficient 1 句",
+     "073": "點名歸屬 8 句／無引據歸屬 0 句／引據 17 條／insufficient 7 句",
+     "074": "點名歸屬 10 句／無引據歸屬 0 句／引據 18 條／insufficient 5 句",
+     "075": "點名歸屬 11 句／無引據歸屬 0 句／引據 16 條／insufficient 4 句",
+     "076": "點名歸屬 10 句／無引據歸屬 0 句／引據 16 條／insufficient 5 句",
+     "077": "點名歸屬 6 句／無引據歸屬 0 句／引據 7 條／insufficient 9 句",
+     "078": "點名歸屬 1 句／無引據歸屬 0 句／引據 1 條／insufficient 14 句",
+     "079": "點名歸屬 4 句／無引據歸屬 0 句／引據 5 條／insufficient 11 句",
+     "080": "點名歸屬 2 句／無引據歸屬 0 句／引據 2 條／insufficient 13 句"
+    },
+    "gate_blind_spot": "歸屬閘門認不出全稱點名；點名與引據逐師對齊由本地建檔腳本檢查，主張與引文對位為逐條目視回對",
+    "feedback_applied": "法數總名首次出現逐項窮舉並釋義；成對判釋引文能拆者只取本句一半，不能拆者主張只述本句一半；法義用到的名相立條且詞形見於經文或法義；呼告句法義只述稱呼恭敬；無逐句引據不掛大師歸屬；科判條目僅在所標範圍與本句相合時引用",
+    "first_occurrence_enumerated": [
+     "061：四見、二涅槃",
+     "062：四如意足、智斷、七覺八正",
+     "064：三苦",
+     "066：十二處、十八界",
+     "067：四正勤、六通、觀練熏修、四無畏",
+     "072：三草二木、十號、五眼、三智、三密",
+     "073：三慧",
+     "074：三有",
+     "075：五乘",
+     "076：四微",
+     "080：四惡道"
+    ],
+    "self_found": "上傳前自查另改：自動補釋誤命中詞中字（遺漏、須菩提、名與實相、長行一致）已改寫；076 第4句引文收窄到本句一半、079 第9句引文去掉鄰句一半；兩處呼告句法義去掉預告或回顧；只列組名的法數名相補逐項釋義；15 條名相詞形改為經文或法義所見字樣",
+    "limits": "法數首見以數詞樣式掃描加目視核對，可能有遺漏；無逐句判釋可引的句子不掛大師歸屬，故 insufficient_excerpt 句數偏多（授記品偈頌段尤甚）；069 第3/10/11句、070 第1句、075 第10句所引判釋句一句內分配多偈，無法拆分，引文含鄰句部分而法義只述本句部分"
+   }
   },
   {
    "segment": 5,
@@ -938,182 +994,182 @@
   "061": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "062": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "063": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "064": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "065": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "066": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "067": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "068": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "069": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "070": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "071": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "072": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "073": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "074": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "075": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "076": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "077": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "078": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "079": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "080": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
+   "status": "done",
    "output_file": null,
-   "self_check": "pending",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "081": {
    "segment": 5,
