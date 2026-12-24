@@ -5,7 +5,7 @@
  "state": "awaiting_review",
  "current_segment": 8,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經 → 妙法蓮華經（使用者 2026-12-22 裁示法華改給 Claude 線；2026-12-24 12:02 裁示維持 Sonnet 5.6 High 建包推送開工）；開工由第67號開工訊息觸發，未收到開工訊息前不得處理本經任何批次",
- "last_msg_read": 82,
+ "last_msg_read": 83,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -65,7 +65,8 @@
     "segment": 8,
     "actual_model": "Sonnet 5.6",
     "actual_effort": "High",
-    "reported_at_segment_start": "msg-082 開工時依本地對話紀錄查得 claude-sonnet-5-6 / high（2026-12-24T11:11Z），與指定相符；上傳前 11:32Z 再查相符；本項於段末上傳時寫入"
+    "reported_at_segment_start": "msg-082 開工時依本地對話紀錄查得 claude-sonnet-5-6 / high（2026-12-24T11:11Z），與指定相符；上傳前 11:32Z 再查相符；本項於段末上傳時寫入",
+    "reported_at_verdict_pickup_083": "msg-083：實際 Sonnet 5.6 / High（2026-12-24T11:50Z 依本地對話紀錄查得，上傳前 11:52Z 再查相符），與指定相符；本項於返工上傳時寫入"
    }
   ]
  },
@@ -784,7 +785,49 @@
     "self_found": "上傳前自查另改：刪改預述下文的句子約60處；145批第5句撤偈文分科定位引據；144批第12句、153批第13句、158批第5與9句直譯改正；160批第12句撤不屬本句摘錄的引據；143批第2句、146批第4句名相寫法改依經文",
     "limits": "多數呼告句及不少敘事句初稿低於字數下限，以追加一兩句無歸屬的觀察補足，其中有屬套語或引申者，未逐句重審；偈頌與分偈科判處多不掛大師歸屬，insufficient_excerpt 句數偏多（144批15句全無引據）；部分名相見於法義或引文而不見於本句經文；法數首見以數詞樣式掃描加目視核對，可能有遺漏",
     "alignment_selfcheck": "引據 181 條以句文與引文並列方式目視回對一遍（看引文是否就本句而發），另以腳本查逐字、品範圍、引文前最近點名註家；少數引據在法義中以轉述呈現而非直引；142批第15句、143批第1與2句共引同一段合譬文，157批第1至3句共引同一句，請覆核；目視未逐條重讀引文所在段落全文",
-    "characterisation_selfcheck": "引據定性於上述目視回對時一併看過，另逐句對讀300句直譯與經文；屬目視判斷，非機械驗證"
+    "characterisation_selfcheck": "引據定性於上述目視回對時一併看過，另逐句對讀300句直譯與經文；屬目視判斷，非機械驗證",
+    "rework_msg_083": {
+     "actual_model": "Sonnet 5.6 / High",
+     "batches": [
+      "141",
+      "151",
+      "154",
+      "156",
+      "160"
+     ],
+     "attribution_gate": [
+      "掃描 2400 句（第1至8段合併）",
+      "C 無內容歸屬尾巴：0 句",
+      "A 無引據卻有歸屬：0 句",
+      "R 重複歸屬尾巴（>=3 句）：0 種",
+      "閘門通過"
+     ],
+     "counts_rework_batches": "75 句；點名歸屬 32 句、無引據歸屬 0 句；引據 51 條（逐字回對本句摘錄 51/51）；insufficient_excerpt 43 句",
+     "counts_segment8": "300 句；點名歸屬 120 句、無引據歸屬 0 句；引據 181 條（逐字回對本句摘錄 181/181）；insufficient_excerpt 180 句",
+     "verdict_items_fixed": [
+      "141 p0014_s004：改為呵人者自設問，刪佛設問之說；直譯、白話同步",
+      "151 p0039_s001（151批第4句）：改為安住諸座者是釋迦牟尼佛之分身諸佛，名相同步",
+      "151 p0039_s004（151批第7句）：刪「四益」詞條與法義引四益處，改釋本地、眷屬",
+      "154 p0048_s014：直譯、白話改懇請語氣，法義、名相同步",
+      "156 p0053_s003：改「三請既畢，復言一次是為重請」，刪四請之說",
+      "160 p0062_s015：撤吉藏總判引據與歸屬，改無歸屬闡釋；本句摘錄查無逐句判語"
+     ],
+     "self_check_other": [
+      "160批第1句：撤智顗段內分科引據，改引吉藏逐語判釋三條（見其父來／求索治病／與藥不肯服）",
+      "160批第4句：撤吉藏「初欲唱滅者」分段判語引據；第12句：撤智顗「自惟孤露下」分科引據",
+      "160批第10句：原引蕅益「四依菩薩」一條，四依名目摘錄未列，改引同段「遣使者……舍利、經教」一條",
+      "151批第13句：原述「以四德配」誤對經文四力（智慧另為總標果智），改正並補引；名相逐項釋四德",
+      "154批第8句：刪「前說佛久已化眾」之無據說法",
+      "151批第2、5、6句刪預述下文語；154批第3、15句刪重複句；154批第5、7句與156批第5句補名相（疑情、畢法性三昧）"
+     ],
+     "kept_borderline": [
+      "160批第13句：吉藏引據在「其父聞子」下第十二譬之分科段內，主張只用「故稱歸也」一義，判為對位本句，保留",
+      "156批第2句：吉藏「佛心實為誠」原就首次誡語而發，本句字句相同，保留",
+      "154批第12句：法義依裁決示例提及下接「願為解說」"
+     ],
+     "alignment_selfcheck": "五批每條引據調出所在整段註文逐條回對判釋對象；屬目視判斷，非機械驗證",
+     "characterisation_selfcheck": "五批逐句核對說話者、定性、經文計數與法數詞；除裁決6句外另改上列各項"
+    }
    }
   },
   {
@@ -2095,8 +2138,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-141.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-082 續跑第8段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-083 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "142": {
    "segment": 8,
@@ -2185,8 +2228,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-151.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-082 續跑第8段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-083 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "152": {
    "segment": 8,
@@ -2212,8 +2255,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-154.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-082 續跑第8段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-083 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "155": {
    "segment": 8,
@@ -2230,8 +2273,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-156.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-082 續跑第8段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-083 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "157": {
    "segment": 8,
@@ -2266,8 +2309,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-160.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-082 續跑第8段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-083 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "161": {
    "segment": 9,
