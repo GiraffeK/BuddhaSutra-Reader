@@ -5,7 +5,7 @@
  "state": "awaiting_review",
  "current_segment": 2,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經 → 妙法蓮華經（使用者 2026-12-22 裁示法華改給 Claude 線；2026-12-24 12:02 裁示維持 Sonnet 5.6 High 建包推送開工）；開工由第67號開工訊息觸發，未收到開工訊息前不得處理本經任何批次",
- "last_msg_read": 70,
+ "last_msg_read": 71,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -24,7 +24,8 @@
     "segment": 2,
     "actual_model": "Sonnet 5.6",
     "actual_effort": "High",
-    "reported_at_segment_start": "msg-070 接上時依本地對話紀錄查得 claude-sonnet-5-6 / high，與指定相符；本項於第2段落筆前寫入"
+    "reported_at_segment_start": "msg-070 接上時依本地對話紀錄查得 claude-sonnet-5-6 / high，與指定相符；本項於第2段落筆前寫入",
+    "reported_at_verdict_pickup_071": "msg-071：實際 Sonnet 5.6 / High（依本地對話紀錄查得），與指定相符；本項於返工落筆前寫入"
    }
   ]
  },
@@ -173,7 +174,35 @@
     "list_source": "036 的三十二相、八十種好、十八不共法名目依《大智度論》卷88、89（CBETA 線上本）列舉，各項白話釋語為譯者所加；非本句摘錄所出，名相條未點該書名",
     "self_check": "逐批建檔檢查（字數帶、引文在本句摘錄、引號完整、全稱點名、名相）全過；引據主張逐條與引文並列目視回對；呼告、承接句無逐句判釋者不掛歸屬；名相條無「舍利弗」誤切「舍利」（030 p0062_s046 的「舍利」指遺骨，屬起塔語境）",
     "judgement_calls": "請驗收裁量：037 第15句（吉藏「述其往因」，分科式短引）、039 第5句（吉藏「總結菩薩眾」，呼告型承結句掛逐句短判）、037 第12句（智顗引文出於他品論「聞佛柔軟音」一語）、040 第6句（智顗通釋小劫之語）。另多條吉藏引文帶「某某下，第幾」分科開頭，主張只取其後的判釋內容",
-    "limits": "法義有為達字數下限而補的短句，義理增量有限；偈頌多句摘錄內僅有整段科判，記 insufficient_excerpt。第1段 006、008、013 批名相條或法義提及三十二相而未列舉（已通過批次，未動）"
+    "limits": "法義有為達字數下限而補的短句，義理增量有限；偈頌多句摘錄內僅有整段科判，記 insufficient_excerpt。第1段 006、008、013 批名相條或法義提及三十二相而未列舉（已通過批次，未動）",
+    "rework_msg_071": {
+     "actual_model": "Sonnet 5.6 / High（返工落筆前與上傳前各查一次本地對話紀錄，相符）",
+     "batches": [
+      "029",
+      "030",
+      "031",
+      "033",
+      "037"
+     ],
+     "attribution_gate": [
+      "掃描 600 句（第1、2段合併）",
+      "C 無內容歸屬尾巴：0 句",
+      "A 無引據卻有歸屬：0 句",
+      "R 重複歸屬尾巴（>=3 句）：0 種",
+      "閘門通過（exit 0）"
+     ],
+     "counts": "返工 5 批 75 句：點名歸屬 62 句、無引據歸屬 0 句、引據 96 條、insufficient_excerpt 13 句；全段 300 句：點名歸屬 196 句、引據 320 條（逐字回對本句摘錄 320/320）、insufficient_excerpt 104 句",
+     "per_batch": {
+      "029": "點名歸屬 13 句／無引據歸屬 0 句／引據 22 條／insufficient 2 句",
+      "030": "點名歸屬 13 句／無引據歸屬 0 句／引據 20 條／insufficient 2 句",
+      "031": "點名歸屬 13 句／無引據歸屬 0 句／引據 17 條／insufficient 2 句",
+      "033": "點名歸屬 13 句／無引據歸屬 0 句／引據 24 條／insufficient 2 句",
+      "037": "點名歸屬 10 句／無引據歸屬 0 句／引據 13 條／insufficient 5 句"
+     },
+     "ruled_sentences": "裁決 7 句已改：029 p0062_s036 刪段位總判歸屬；030 p0062_s045 刪科判歸屬並補車𤦲、馬腦、玫瑰等名相；031 p0062_s052 四一逐項釋；031 p0062_s053 刪三行半科判、五塵逐項釋；031 p0062_s058 三惑、二死逐項釋並補無住；033 p0062_s091 通論改用逐偈判釋並補中道；037 p0006_s015 九界逐項列舉",
+     "self_found": "返工批內自查另改：跨句科判與他處通論的引據移除或換成逐句判釋；預演下文的語句刪除；主張與引文不符者改寫（029、031 各有）；法數名相逐項釋義（五欲、三惡道、五陰、四乘、七寶、三藏等）；「等」省略改為列舉；033 p0062_s088 的引據範圍加寬，使引文本身帶出所解經句",
+     "not_touched": "未列入返工的 15 批依指示未改動；輕微 128 句依裁決由組裝端修復"
+    }
    }
   },
   {
@@ -536,8 +565,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-029.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-071 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "030": {
    "segment": 2,
@@ -545,8 +574,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-030.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-071 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "031": {
    "segment": 2,
@@ -554,8 +583,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-031.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-071 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "032": {
    "segment": 2,
@@ -572,8 +601,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-033.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-071 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "034": {
    "segment": 2,
@@ -608,8 +637,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-037.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-071 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "038": {
    "segment": 2,
