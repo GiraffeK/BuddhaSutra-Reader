@@ -1,6 +1,6 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.131";
+const APP_VERSION = "Ver2.132";
 // Ver2.131：妙法蓮華經第12段組裝（Claude v4 99句，段末驗收過58／輕微41／不過0，虛構歸屬0、列舉漏釋0、定性倒置0，輕微41句Muse端修，累計法華 V4 3,399句全經完成；只寫V4槽，V3槽不動）；Ver2.130：妙法蓮華經第11段組裝（Claude v4 300句，初驗過212／輕微79／不過9，虛構歸屬1、定性倒置1判返工六批，返工複驗90句過71／輕微19／不過0，虛構歸屬0，未退批抽查210句不過14句無據補句與輕微85句Muse端刪改，名相循環94條改寫，舊批修復12處一併上線，累計法華 V4 3,300句；只寫V4槽，V3槽不動）；Ver2.129：妙法蓮華經第10段組裝（Claude v4 300句，初驗過229／輕微66／不過5，虛構歸屬2、列舉漏釋1、定性倒置1判返工五批，返工複驗75句過52／輕微23／不過0，虛構歸屬0，有效輕微71句Muse端修，累計法華 V4 3,000句；只寫V4槽，V3槽不動）；Ver2.128：妙法蓮華經第9段組裝（Claude v4 300句，初驗過242／輕微50／不過8，虛構歸屬2、列舉漏釋2、其他4判返工四批，返工複驗60句過51／輕微9／不過0，虛構歸屬0，有效輕微56句與名相循環133條Muse端修，累計法華 V4 2,700句；只寫V4槽，V3槽不動）；Ver2.127：妙法蓮華經第8段組裝（Claude v4 300句，初驗聯集不過6，虛構歸屬1、列舉漏釋1、定性倒置3判返工五批，返工複驗75句過60／輕微14／不過1列舉，虛構歸屬0，有效輕微35句與不過1句、名相循環123條Muse端修，累計法華 V4 2,400句；只寫V4槽，V3槽不動）；Ver2.126：妙法蓮華經第7段組裝（Claude v4 300句，初驗過231／輕微63／不過6，虛構歸屬3、誤譯3判返工五批，返工複驗75句過67／輕微8／不過0，虛構歸屬0，有效輕微55句Muse端修，累計法華 V4 2,100句；只寫V4槽，V3槽不動）；Ver2.125：妙法蓮華經第6段組裝（Claude v4 300句，初驗過220／輕微79／不過1，虛構歸屬1判返工第113批，返工複驗15句過12／輕微3／不過0，虛構歸屬0，輕微79句Muse端修，累計法華 V4 1,800句；只寫V4槽，V3槽不動）；Ver2.124：妙法蓮華經第5段組裝（Claude v4 300句，初驗過243／輕微47／不過10，虛構歸屬5、列舉漏釋1判返工九批，返工複驗135句過118／輕微17／不過0，虛構歸屬0，有效輕微39句Muse端修，累計法華 V4 1,500句；只寫V4槽，V3槽不動）；Ver2.123：妙法蓮華經第4段組裝（Claude v4 300句，初驗過189／輕微108／不過3，虛構歸屬2、列舉漏釋1判返工三批，返工複驗45句過44／輕微1／不過0，虛構歸屬0，有效輕微109句Muse端修，累計法華 V4 1,200句；只寫V4槽，V3槽不動）；Ver2.122：妙法蓮華經第3段組裝（Claude v4 300句，初驗過178／輕微116／不過6，虛構歸屬5、列舉漏釋1判返工四批，返工複驗60句過28／輕微31／不過1，虛構歸屬0、列舉1句組裝端補十二入十八界逐項釋義，有效輕微121句與名相循環41條Muse端修，累計法華 V4 900句；只寫V4槽，V3槽不動）；Ver2.121：妙法蓮華經第2段組裝（Claude v4 300句，初驗過165／輕微128／不過7，虛構歸屬4、列舉漏釋3判返工五批，返工複驗75句過51／輕微24／不過0，虛構歸屬0、列舉漏釋0、定性倒置0，有效輕微107句與名相循環116條、白話相似24句Muse端修，累計法華 V4 600句；只寫V4槽，V3槽不動）；Ver2.120：妙法蓮華經第1段組裝（Claude v4 300句，初驗過133／輕微148／不過19判返工七批，返工複驗不過2再返工第013、018批，第二次複驗過26／輕微4／不過0，虛構歸屬0、列舉漏釋0、定性倒置0，有效輕微132句Muse端修，累計法華 V4 300句；只寫V4槽，V3槽不動）；Ver2.119：解深密經第4段組裝（Claude v4 224句，段末驗收 過151／輕微72／不過1，虛構歸屬0、列舉漏釋0、定性倒置1未達返工門檻，輕微72句與不過1句Muse端修，累計解深密 V4 1,984句全經完成；只寫V4槽，V3槽不動）；Ver2.118：解深密經第3段組裝（Claude v4 577句，初驗過301／輕微272／不過4判返工第053批，返工複驗過21／輕微9／不過0虛構歸屬0，其餘不過3句與「惰」字形2句Muse端修，累計解深密 V4 1,760句；只寫V4槽，V3槽不動）；Ver2.117：解深密經第2段組裝（Claude v4 588句，初驗過309／輕微278／不過1判返工第036批，返工複驗通過虛構歸屬0，卷題2句Muse端修，累計解深密 V4 1,183句；只寫V4槽，V3槽不動）；Ver2.116：大乘大集地藏十輪經第二次抽查修復（列舉口徑依使用者2026-12-23裁決改為本經第一次出現窮舉即可：41句不過重裁降級22、維持19，全經87總名首次未窮舉21個，V4槽修復46句含定性2、其他1、輕微25，待核2句不臆造未改；SQA T98守衛改第一次出現窮舉口徑；V3槽不動）；Ver2.115：解深密經第1段組裝（Claude v4 595句，初驗過300／輕微273／不過22判返工九批，返工複驗270句過127／輕微143／不過0，虛構歸屬0、列舉漏釋0、定性倒置0，卷題4句與SQA T13/T14處置Muse端修，累計解深密 V4 595句；列舉新口徑：法數總名本經第一次出現窮舉，後續只用總名）；Ver2.113：大乘大集地藏十輪經擴大全查修復組裝（抽查240句不過15句觸發第1、3、4段擴大全查：缺陷55句＋輕微70項、第2段不過1句＋輕微13句、十三垢同型4句、列舉守衛全掃補齊30句，V4槽共修復166句，虛構歸屬0；新增SQA T98列舉守衛，法數總名逐項展開全掃2,143句；V3槽不動）；Ver2.112：大乘大集地藏十輪經第4段組裝（Claude v4 343句，段末驗收 過207/輕微121/不過15，虛構歸屬0、列舉漏釋12、定性倒置3判返工六批、返工複驗改動16句 過11/輕微3/不過2再返工第065批、再複驗改動2句 過2/輕微0/不過0，Muse修復組裝，累計十輪 V4 2,143句全經完成）；Ver2.111：大乘大集地藏十輪經第3段組裝（Claude v4 600句，段末驗收 過294/輕微295/不過11，虛構歸屬2、定性倒置5判返工七批、返工複驗改動16句 過6/輕微10/不過0，Muse修復組裝，累計十輪 V4 1,800句）；Ver2.110：大乘大集地藏十輪經第2段組裝（Claude v4 600句，段末驗收 過456/輕微142/不過2，虛構歸屬0、列舉漏釋2、定性倒置0，Muse修復組裝，累計十輪 V4 1,200句）；Ver2.109：大乘大集地藏十輪經第1段組裝（Claude v4 600句，段末驗收 過370/輕微218/不過12，虛構歸屬4、列舉漏釋6、定性倒置2判返工六批、返工複驗改動89句 過36/輕微53/不過0，Muse修復組裝，累計十輪 V4 600句）；Ver2.108：楞伽阿跋多羅寶經第12段組裝（Claude v4 54句，段末驗收 過23/輕微31/不過0，虛構歸屬0，Muse修復組裝，累計楞伽 V4 3,354句全經完成）；Ver2.107：楞伽阿跋多羅寶經第11段組裝（Claude v4 300句，段末驗收 過103/輕微196/不過1，虛構歸屬0，Muse修復組裝，累計楞伽 V4 3,300句）；Ver2.106：楞伽阿跋多羅寶經第10段組裝（Claude v4 300句，段末驗收 過100/輕微194/不過6，虛構歸屬0、定性倒置6判返工四批、返工複驗 過5/輕微13/不過0，Muse修復組裝，累計楞伽 V4 3,000句）；Ver2.105：楞伽阿跋多羅寶經第9段組裝（Claude v4 300句，段末驗收 過163/輕微137/不過0，虛構歸屬0，Muse修復組裝，累計楞伽 V4 2,700句）；Ver2.104：楞伽阿跋多羅寶經第8段組裝（Claude v4 300句，段末驗收 過81/輕微216/不過3，虛構歸屬3判返工三批、返工複驗 過4/輕微11/不過0，Muse修復組裝，累計楞伽 V4 2,400句）；Ver2.103：楞伽阿跋多羅寶經第7段組裝（Claude v4 300句，段末驗收 過93/輕微205/不過2，虛構歸屬2判返工二批、返工複驗 過11/輕微16/不過0，Muse修復組裝，累計楞伽 V4 2,100句）；Ver2.102：解深密經 V3 修訂全經完成合併推送（1,984 句全數修訂；T16n0676 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.101：金剛般若波羅蜜經 V3 修訂完成合併推送（459/460 句修訂、1 句判過未改；T08n0235 移出 SUTRA_REVISION_ACTIVE、加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」，ACTIVE 集合為空）；Ver2.100：大佛頂首楞嚴經 V3 修訂完成合併推送（序文 54＋輕微 1,301 句修訂，過 535 句判過未改；T19n0945 移出 SUTRA_REVISION_ACTIVE、加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.99：大乘大集地藏十輪經 V3 修訂全經完成合併推送（2,139 句修訂、4 句判過未改；T13n0411 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.98：楞伽阿跋多羅寶經第6段組裝（Claude v4 300句，段末驗收 過45/輕微251/不過4，虛構歸屬4判返工四批、返工複驗 過5/輕微33/不過0，Muse修復組裝）；Ver2.97：楞伽阿跋多羅寶經第5段組裝（Claude v4 300句，段末驗收 過32/輕微259/不過9，虛構歸屬2判返工二批、返工複驗通過，Muse修復組裝）；Ver2.96：楞伽阿跋多羅寶經第4段組裝（Claude v4 300句，段末驗收 過88/輕微211/不過1，虛構歸屬0，Muse修復組裝）；Ver2.95：楞伽阿跋多羅寶經第3段組裝（Claude v4 300句，段末驗收 過78/輕微219/不過3，虛構歸屬2判返工一批、返工複驗通過，Muse修復組裝）；Ver2.94：楞伽阿跋多羅寶經第2段組裝（Claude v4 300句，段末驗收 過185/輕微107/不過8，虛構歸屬1＋定性倒置2判返工三批、返工複驗通過，Muse修復組裝）；Ver2.93：楞伽阿跋多羅寶經第1段組裝（Claude v4 300句，段末驗收 過185/輕微111/不過4，虛構歸屬0，Muse修復組裝）；Ver2.92：楞伽阿跋多羅寶經 V3 修訂全經完成合併推送（第 1–12 批 hold 累積 3,321 句修訂、33 句判過未改；T16n0670 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.91：梵網經菩薩戒本 V3 修訂全經完成合併推送（第 1–2 批 hold 累積 411 句修訂、17 句判過未改；T24n1484 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.90：大乘起信論 V3 修訂全經完成合併推送（第 1–2 批 hold 累積 591 句全數修訂；T32n1666 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.89：勝鬘師子吼一乘大方便方廣經 V3 修訂全經完成合併推送（第 1–2 批 hold 累積 587 句全數修訂；T12n0353 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.88：藥師琉璃光如來本願功德經 V3 修訂全經完成合併推送（220 句修訂、7 句判過未改；T14n0450 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.87：佛說阿彌陀經 V3 修訂全經完成合併推送（116 句全數修訂；T12n0366 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.86：佛說無量壽經 V3 修訂全經完成合併推送（第 1–3 批 hold 累積 717 句修訂、9 句判過未改；T12n0360 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.85：AI 翻譯標頭列新增「‹ 上一句」（下一句左邊，不跨卷、卷首停用，朗讀接續對稱下一句；手機標題短稱改「譯文」＋按鈕內距收緊維持單列；使用者 2026-12-22 11:40 截圖交代）；Ver2.84：法華經 V3 修訂全經完成合併推送（第 1–12 批 hold 累積 3,399 句全數修訂；T09n0262 移出 SUTRA_REVISION_ACTIVE、加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.83：版本標籤依各經修訂狀態（使用者 2026-12-21 15:35 回報華嚴經誤標「V3 舊版・修訂中」；15:39–15:40 裁示：V3 已用新品質譯好覆蓋舊版者直接標「V3」、V4 直接標「V4」）；新增 SUTRA_V3_REVISION_DONE 名單（初值華嚴經 T10n0279，與含心經的 SUTRA_REVISION_DONE 語意不同）；Ver2.82：法華經 V3 修訂開始（SUTRA_REVISION_ACTIVE 加入 T09n0262）；譯文提示行改全經顯示同一原句「譯文依古註譯出，修訂中，僅供參考，請以原文為準」（使用者 2026-12-21 15:09＋15:16：提醒讀者 AI 譯文未經大和尚驗證、難以保證 100% 正確、讀者須小心謹慎；不分狀態）；Ver2.81：華嚴經 V3 修訂全經完成合併推送（第 9–92 批 hold 累積 25,081 句；全經 27,495 句位中 27,482 句修訂、13 句判過未改；SUTRA_REVISION T10n0279 翻 DONE，修訂中提示撤下）；Ver2.80：舊版 Safari 相容修復（splitTextForTts 移除 lookbehind、隨讀勾選高亮改 class 切換；阿護 2026-12-21 巡檢發現）；Ver2.79：譯文提示文案改版（使用者 2026-12-21 核准：依古大德註疏譯出、持續修訂中、僅供參考、義理以經文與註疏原文為準）；Ver2.78：占察善惡業報經第2段組裝（Neon Gemini v4 291句，全經741句完成，段末驗收 過162/輕微128/不過1）；Ver2.77：占察善惡業報經第1段組裝（Neon Gemini v4 450句，段末驗收 過272/輕微177/不過1）；Ver2.76：六祖大師法寶壇經第4段組裝（Neon Gemini v4 152句，全經1,502句完成，段末驗收 過28/輕微124/不過0）；Ver2.75：維摩詰所說經第7段對帳修正（第27號補充對帳取嚴 3 句重寫：p0093_s007 三毒實相定性＋能入其中立條、p0096_s003 如斯之惡四項涵蓋、p0100_s001 迹本兩層；計數定案 過13/輕微42/不過7）；Ver2.74：維摩詰所說經第7段組裝（Claude v4 62句，全經1,862句完成，段末驗收 過19/輕微39/不過4，Muse修復組裝）；Ver2.73：維摩詰所說經第6段組裝（Claude v4 300句，返工複驗 過4/輕微12/不過0，Muse修復組裝）；Ver2.72：維摩詰所說經 S5 組裝（Claude v4 300 句，返工複驗 過3/輕微287/不過10，Muse 修復組裝）；Ver2.71：六祖壇經第3段組裝（Neon Gemini v4 450 句，段末驗收 過218/輕微232/不過0）；Ver2.69：六祖壇經 T2 組裝（Neon Gemini v4 450 句，段末驗收 過217/輕微233/不過0）；Ver2.68：受持經句效果改版（撤三重光暈，改金字流光掃過出處行文字；使用者 2026-12-20 18:43 定案）；Ver2.67：維摩詰所說經 S4 組裝（Claude v4 300 句，段末驗收 過0/輕微280/不過20）；Ver2.66：受持經句呼吸光暈第二次加強（背光暈＋字光三層 28px＋字色呼吸，opacity 0.85↔1；使用者 2026-12-20 18:04 回報 Ver2.65「還是不明顯」）；Ver2.65：受持經句呼吸光暈加強（峰值雙層 20px、低點微光、opacity 0.88↔1）；Ver2.64：維摩詰所說經 S3 組裝（Claude v4 300 句，段末驗收 過1/輕微295/不過4）；Ver2.64：祈請受持經句呼吸光暈（prayerBreathe 3 秒明暗往返，祈請頁＋首頁祈請卡共用，reduced-motion 停用；使用者 2026-12-20 截圖要求）
 // Ver2.62：維摩詰所說經 S2 組裝（Claude v4 300 句：p0040_s003–p0058_s035；段末驗收 過0/輕微290/不過10 修訂套用；維摩 v4 累計 600 句，S3 維持 v2 待續譯；組裝只寫 V4 槽，V3 槽不動；自動化模式 2026-12-20）
 // Ver2.58：版本切換器標籤修復（槽位身分改以 version_id 世代為準 slotGeneration；v3 槽內容修訂至 v4 標準後 prompt_version 如實標 v4.1，舊邏輯誤標「V4 修訂版」致楞嚴 2,455 句雙 V4 按鈕；SQA 新增 T94 標籤唯一性守衛）
@@ -9444,7 +9444,26 @@ function isCommJuanManualHoldActive(hold, masterId, sentenceId, fascicle) {
   );
 }
 
+// Ver2.132：靜態註疏卷次是否已由索引確認存在。索引已載入時，未列入 local_juans 的
+// 大師/卷次不再逐卷試抓靜態檔（華嚴法藏/李通玄/續法等無靜態檔，跨卷搜尋逐卷 404
+// 是長時間停在載入畫面的主因之一）；索引未載入時維持試抓，避免誤殺。
+function commStaticJuanKnown(masterId, juan) {
+  if (!_commIndexCache) return true;
+  const local = _commIndexCache.local_juans?.[masterId];
+  return Array.isArray(local) && local.includes(Number(juan));
+}
+
+// Ver2.132：跨卷切換防來回跳（華嚴無對齊地圖走啟發式：載卷 A 對齊判切卷 B、
+// 載卷 B 又判切回 A，畫面反覆回到載入中）。同一句＋同一註疏已到過的卷次不回切，
+// 且自動切卷最多兩次；達上限即停在本卷以本卷命中落點，不再搜尋。
+function shouldAllowCommJuanSwitch(trail, targetJuan) {
+  if (!trail) return true;
+  if (trail.juans.has(Number(targetJuan))) return false;
+  return trail.switches < 2;
+}
+
 const _githubXmlDocCache = new Map();
+const _githubJuanParaCache = new Map();
 function extractJuanFromXmlP5aClient(xmlText, targetJuan, workCode) {
   // 同一部註疏跨卷搜尋會逐卷呼叫本函式；XML 只解析一次並快取，避免多卷註疏重複解析整份文件
   let cached = _githubXmlDocCache.get(workCode);
@@ -9534,25 +9553,31 @@ continue;
 
 async function fetchCommentaryFromGitHubClient(masterMeta, targetJuan) {
   const cbetaId = (masterMeta?.cbeta_id || "").trim();
-  const m = cbetaId.match(/^([A-Z]+)(\d+)n\d+[A-Za-z]?$/);
-  if (!m) {
-    throw new Error(`無法推導 CBETA GitHub 路徑：${cbetaId}`);
-  }
-  const canon = m[1];
-  const vol = `${m[1]}${m[2]}`;
-  const url = `https://raw.githubusercontent.com/cbeta-git/xml-p5a/master/${canon}/${vol}/${cbetaId}.xml`;
-
-  let xmlText = _githubXmlCache.get(cbetaId);
-  if (!xmlText) {
-    const res = await fetch(url);
-    if (!res.ok) throw new Error(`從 CBETA GitHub 下載失敗（HTTP ${res.status}）`);
-    xmlText = await res.text();
-    _githubXmlCache.set(cbetaId, xmlText);
-  }
-
+  // Ver2.132：CBETA 分冊檔（如續法《華嚴經疏論纂要》120卷分 B03/B04/B05 三檔，
+  // B03 僅卷1–46）依 cbeta_parts 逐檔找目標卷；單檔註疏維持原路徑。
+  const partIds = Array.isArray(masterMeta?.cbeta_parts) && masterMeta.cbeta_parts.length
+    ? masterMeta.cbeta_parts : [cbetaId];
   const workCode = masterMeta.primary_work || cbetaId;
-  let paragraphs = extractJuanFromXmlP5aClient(xmlText, targetJuan, workCode);
+  let paragraphs = _githubJuanParaCache.get(`${cbetaId}:${targetJuan}`) || [];
   let actualJuan = targetJuan;
+  let xmlText = "";
+  let usedPartId = cbetaId;
+  for (const partId of partIds) {
+    if (paragraphs.length) break;
+    const m = String(partId).match(/^([A-Z]+)(\d+)n\d+[A-Za-z]?$/);
+    if (!m) throw new Error(`無法推導 CBETA GitHub 路徑：${partId}`);
+    let partXml = _githubXmlCache.get(partId);
+    if (!partXml) {
+      const url = `https://raw.githubusercontent.com/cbeta-git/xml-p5a/master/${m[1]}/${m[1]}${m[2]}/${partId}.xml`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`從 CBETA GitHub 下載失敗（HTTP ${res.status}）`);
+      partXml = await res.text();
+      _githubXmlCache.set(partId, partXml);
+    }
+    xmlText = partXml;
+    usedPartId = partId;
+    paragraphs = extractJuanFromXmlP5aClient(partXml, targetJuan, workCode);
+  }
   if (!paragraphs.length) {
     // CBETA 卷次 milestone 可能缺號（如淨源疏注缺卷 21–40）或登記總卷數與 XML 不符
     // （如憨山綱要 XML 僅 44 卷）：改取最接近的實際存在卷次，避免整部註疏載入失敗
@@ -9573,10 +9598,11 @@ async function fetchCommentaryFromGitHubClient(masterMeta, targetJuan) {
   if (!paragraphs.length) {
     throw new Error(`CBETA (${cbetaId}) 查無第 ${targetJuan} 卷內容`);
   }
+  _githubJuanParaCache.set(`${cbetaId}:${actualJuan}`, paragraphs);
 
   return {
     schema_version: "1.0",
-    source: `CBETA GitHub xml-p5a (${cbetaId}.xml)`,
+    source: `CBETA GitHub xml-p5a (${usedPartId}.xml)`,
     master: masterMeta,
     master_id: masterMeta.master_id,
     work: workCode,
@@ -9612,7 +9638,17 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
   els.commMasterTitle.textContent = masterMeta
     ? `${masterMeta.dynasty}・${masterMeta.name.split("（")[0]} ${masterMeta.work_title}`
     : "古大德註疏全文";
-  els.commAlignBadge.textContent = "載入全文中...";
+  // Ver2.132：載入開始即同步卷次選單至本次目標估計，不殘留上一部註疏/上一卷的卷次
+  // （錄影實測：下載卷 8 時選單仍顯示卷 17、載入卷 14 前仍顯示卷 1，誤導使用者）。
+  if (masterMeta) {
+    const _estJuan = explicitJuan !== null
+      ? explicitJuan
+      : resolveClientCommentaryJuan(masterMeta, state.currentFascicle, state.bundle?.fascicle_count || 1, _commIndexCache);
+    renderCommJuanControlsFor(Number(masterMeta.total_juans) || 1, _estJuan, _commIndexCache?.local_juans?.[masterId] || []);
+    els.commAlignBadge.textContent = `載入卷 ${_estJuan} 全文中...`;
+  } else {
+    els.commAlignBadge.textContent = "載入全文中...";
+  }
   els.commAlignBadge.className = "align-badge hold";
   els.commFullBody.innerHTML = `
     <div class="empty-state" style="padding:24px;">
@@ -9672,9 +9708,11 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
       const localEntries = state.bundle?.commentaries?.[masterId] || [];
       data = {
         master: masterMeta,
-        juan: state.currentFascicle,
+        juan: explicitJuan !== null ? explicitJuan : state.currentFascicle,
         total_juans: Number(masterMeta.total_juans) || 1,
-        local_juans: [state.currentFascicle],
+        // Ver2.132：無精選段落時不得標記本卷為本地已有（舊版卷次選單誤顯 ✓）
+        local_juans: localEntries.length ? [state.currentFascicle] : [],
+        local_only_selected: true,
         fetched_from_cbeta: false,
         paragraphs: localEntries.map((e, i) => ({
           index: i + 1,
@@ -9695,7 +9733,9 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
       const localJuans = commIndex.local_juans?.[masterId] || [];
 
       // Tier 1：優先讀取已打包在 Firebase Hosting 的靜態註疏 JSON
+      // Ver2.132：索引確認無此靜態卷時跳過試抓，直接走 CBETA（免逐卷 404 等待）
       try {
+        if (!commStaticJuanKnown(masterId, targetJuan)) throw new Error("no static juan");
         const res = await fetch(`./data/commentaries/${masterId}/${juanStr}.json?v=${encodeURIComponent(APP_VERSION)}`, { cache: "no-cache" });
         if (res.ok) {
           data = await res.json();
@@ -9758,6 +9798,18 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
   state.commMatchedPhrase = null;
   renderCommJuanControls();
   renderCommFullBody();
+  // Ver2.132：空段落是終態不是載入中——舊版對齊函式直接 return，徽章永遠停在
+  // 「載入全文中...」配「此卷暫無註疏段落」（續法卷 40 截圖、圓瑛卷二以後同型）。
+  if (!data.paragraphs?.length) {
+    els.commAlignBadge.textContent = "本卷無註疏段落";
+    els.commAlignBadge.className = "align-badge hold";
+    els.prevCommJuanBtn.disabled = true;
+    els.nextCommJuanBtn.disabled = true;
+    if (data.local_only_selected) {
+      els.commFullBody.innerHTML = `<div class="empty-state" style="padding:20px;">本站僅收錄${escapeHtml(masterMeta?.work_title || "此註疏")}卷一精選，本卷無對應段落，請切換其他註疏。</div>`;
+    }
+    return;
+  }
 
   // Ver2.10：對齊目標只認快照句；期間選取若被捲動同步改動，一律回復快照句再對齊
   if (alignTargetId && state.activeSentenceId !== alignTargetId) {
@@ -9789,9 +9841,11 @@ async function loadCommentaryFulltext(masterId, explicitJuan = null, opts = {}) 
 
 function renderCommJuanControls() {
   if (!state.commFull) return;
-  const total = state.commFull.total_juans || 1;
-  const cur = state.commFull.juan || 1;
-  const localSet = new Set(state.commFull.local_juans || []);
+  renderCommJuanControlsFor(state.commFull.total_juans || 1, state.commFull.juan || 1, state.commFull.local_juans || []);
+}
+
+function renderCommJuanControlsFor(total, cur, localJuans) {
+  const localSet = new Set(localJuans || []);
   els.commJuanSelect.innerHTML = "";
   for (let i = 1; i <= total; i++) {
     const opt = document.createElement("option");
@@ -9931,7 +9985,10 @@ function findBestCommentaryMatch(textOrTexts, startCursorIdx = 0, parasOverride 
   const startNext4 = clean.slice(4, 8);
   const contig6 = clean.slice(0, 6);
   const contig8 = clean.slice(0, 8);
-  const GENERIC_OPENINGS = ["是菩薩應", "若佛子", "諸佛子", "善男子", "善女人", "是菩薩", "爾時世尊", "爾時佛", "如是我聞", "佛告", "世尊"];
+  // Ver2.132：通用開頭擴充（華嚴卷55「若諸菩薩安住此心」僅以「若諸菩薩」4字
+  // 誤配演義鈔卷47涅槃經一子地段——此類開頭全經遍布，不得作錨定鑰匙）
+  const GENERIC_OPENINGS = ["是菩薩應", "若佛子", "諸佛子", "善男子", "善女人", "是菩薩", "爾時世尊", "爾時佛", "如是我聞", "佛告", "世尊",
+    "若諸菩薩", "若菩薩", "諸菩薩", "菩薩摩訶薩", "若善男子", "若善女人", "爾時", "佛子", "云何", "是名", "所謂", "復次", "若有", "一切諸佛", "諸佛"];
   const genericOpening = GENERIC_OPENINGS.some((g) => clean.startsWith(g));
   const paraHits = normParas.map((text) => {
     const covered = new Set();
@@ -10016,7 +10073,18 @@ function findBestCommentaryMatch(textOrTexts, startCursorIdx = 0, parasOverride 
     }
   }
 
-  return { idx: bestIdx, phrase: paraHits[bestIdx].longest, len: best.cov, len3: best.cov3, hasStart: best.hasStart, hasStartStrong: best.hasStartStrong, paragraph: paras[bestIdx] };
+  return { idx: bestIdx, phrase: paraHits[bestIdx].longest, len: best.cov, len3: best.cov3, hasStart: best.hasStart, hasStartStrong: best.hasStartStrong, longestLen: paraHits[bestIdx].longestLen, genericOpening, paragraph: paras[bestIdx] };
+}
+
+// Ver2.132：啟發式命中信心門檻——常用詞短語（如「若諸菩薩」）在註疏中遍布，
+// 僅短語命中＋分散覆蓋湊數不是對位證據。信心不足時顯示無對應，不硬配誤導讀者。
+function commHitIsConfident(hit) {
+  if (!hit) return false;
+  if (hit.hasStartStrong) return true;
+  if (hit.len >= 12) return true;
+  if (hit.len >= 10 && (hit.longestLen || 0) >= 6) return true;
+  if (hit.len >= 8 && (hit.longestLen || 0) >= 6 && !hit.genericOpening) return true;
+  return false;
 }
 
 function buildSilentCommentaryRefForSentences(sentenceTexts, cursorHint = null) {
@@ -10024,7 +10092,8 @@ function buildSilentCommentaryRefForSentences(sentenceTexts, cursorHint = null) 
     return { commentaries: [], matchedIdx: null };
   }
   const baseCursor = cursorHint !== null && cursorHint !== undefined ? cursorHint : state.commCursorIdx;
-  const hit = findBestCommentaryMatch(sentenceTexts, baseCursor);
+  const _rawHit = findBestCommentaryMatch(sentenceTexts, baseCursor);
+  const hit = commHitIsConfident(_rawHit) ? _rawHit : null;
   let targetPara = hit?.paragraph || null;
   let matchedIdx = hit ? hit.idx : null;
 
@@ -10077,6 +10146,7 @@ async function fetchCommentaryJuanParagraphs(masterMeta, juan) {
   if (_commJuanParaCache.has(key)) return _commJuanParaCache.get(key);
   let paras = null;
   try {
+    if (!commStaticJuanKnown(masterMeta.master_id, juan)) throw new Error("no static juan");
     const juanStr = String(juan).padStart(3, "0");
     const res = await fetch(`./data/commentaries/${masterMeta.master_id}/${juanStr}.json?v=${encodeURIComponent(APP_VERSION)}`, { cache: "no-cache" });
     if (res.ok) {
@@ -10223,7 +10293,14 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
   // Ver1.92 品級預設：句落入覆寫段（如普門品段）且未手動選過註疏時，先改選該段預設註疏
   // （普門品段→《會義》），新註疏載入完成會自行對齊本句，不再以舊註疏落點。
   if (await applyChapterCommentaryDefault(sentenceId)) return;
-  if (!state.commFull || !state.commFull.paragraphs?.length) return;
+  if (!state.commFull || !state.commFull.paragraphs?.length) {
+    // Ver2.132：空段落終態徽章，不停留在載入中
+    if (state.commFull) {
+      els.commAlignBadge.textContent = "本卷無註疏段落";
+      els.commAlignBadge.className = "align-badge hold";
+    }
+    return;
+  }
 
   // Ver2.13：品級對齊（align_mode chapter，如圓測補篇、弘一十輪大旨）改為地圖未命中時的
   // fallback——補篇已有確定性對齊地圖（品八 282 句），地圖定錨優先於品級對照；
@@ -10360,9 +10437,10 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
         });
         candidateJuans = Array.from(candSet).sort((a, b) => Math.abs(a - anchor) - Math.abs(b - anchor));
       }
-      for (const j of candidateJuans) {
-        const paras = await fetchCommentaryJuanParagraphs(masterMeta, j);
-        if (state.activeSentenceId !== sentenceId) return;
+      // Ver2.132：候選卷次平行抓取（舊版逐卷 await，華嚴大部頭註疏窗口十餘卷串行等待）
+      const _candResults = await Promise.all(candidateJuans.map(async (j) => [j, await fetchCommentaryJuanParagraphs(masterMeta, j)]));
+      if (state.activeSentenceId !== sentenceId) return;
+      for (const [j, paras] of _candResults) {
         if (paras?.length) {
           parasByJuan[j] = paras;
           counts[j] = paras.length;
@@ -10482,8 +10560,16 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
           }
         }
       }
+      // Ver2.132：跨卷切換防來回跳——已到過的卷次不回切、自動切卷最多兩次
+      const _trailKey = `${sentenceId}|${masterMeta.master_id}`;
+      if (!state._commSwitchTrail || state._commSwitchTrail.key !== _trailKey) {
+        state._commSwitchTrail = { key: _trailKey, juans: new Set(), switches: 0 };
+      }
+      state._commSwitchTrail.juans.add(curJuan);
       if (
         bestOther &&
+        shouldAllowCommJuanSwitch(state._commSwitchTrail, bestOther.juan) &&
+        (commHitIsConfident(bestOther.hit) || (bestOther.forceSwitch && bestOther.hit.len >= 6)) &&
         (bestOther.forceSwitch ||
           !hit ||
           bestOther.hit.len >= hit.len + (hit.len < 8 ? 2 : 3) ||
@@ -10493,6 +10579,8 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
           // Ver2.08：跟隨卷命中不弱於本卷（len 差 ≤2）且位置偏差更小 → 切到跟隨卷（卷次跟隨經文卷次）
           (bestOther.juan === followJuan && hit && bestOther.hit.len >= hit.len - 2 && bestOther.dev < curDev))
       ) {
+        state._commSwitchTrail.switches += 1;
+        state._commSwitchTrail.juans.add(bestOther.juan);
         await loadCommentaryFulltext(masterMeta.master_id, bestOther.juan);
         return;
       }
@@ -10500,7 +10588,9 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
       _commCrossJuanBusy = false;
       const _pending = _commAlignPendingId;
       _commAlignPendingId = null;
-      if (_pending && _pending === state.activeSentenceId) {
+      // Ver2.132：待對齊句與剛搜尋完的句相同時不重跑（舊版切卷載入的對齊又登記
+      // 待對齊，搜尋結束再跑一次全候選搜尋，是來回跳與長時間載入的放大器）
+      if (_pending && _pending !== sentenceId && _pending === state.activeSentenceId) {
         setTimeout(() => {
           if (state.activeSentenceId === _pending) alignCommentaryToSentence(_pending, opts);
         }, 0);
@@ -10509,7 +10599,7 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
     if (state.activeSentenceId !== sentenceId) return;
   }
 
-  if (hit) {
+  if (hit && commHitIsConfident(hit)) {
     state.commCursorIdx = hit.idx;
     state.commAlignedIdx = hit.idx;
     state.commMatchedPhrase = hit.phrase;
@@ -10517,6 +10607,13 @@ async function alignCommentaryToSentence(sentenceId, opts = {}) {
     els.commAlignBadge.textContent = `第${hit.idx + 1}段・引「${hit.phrase}」`;
     els.commAlignBadge.className = "align-badge match";
     lockCommSelection(900); // Ver2.10：對齊捲動穩定前快照續效，捲動同步不得改選取
+    return;
+  }
+  if (hit) {
+    // Ver2.132：弱命中（常用詞短語/分散覆蓋）不硬配——保留原位置，徽章明示無對應
+    els.commAlignBadge.textContent = "未找到對應段落";
+    els.commAlignBadge.className = "align-badge hold";
+    lockCommSelection(900);
     return;
   }
 
