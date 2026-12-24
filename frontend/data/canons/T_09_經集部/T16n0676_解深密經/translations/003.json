@@ -120,7 +120,7 @@
             "terms": [
               {
                 "term": "三藏法師",
-                "explanation": "通達經、律、論三藏的譯經法師，如玄奘。"
+                "explanation": "通曉經、律、論三藏的譯經法師，如玄奘。"
               },
               {
                 "term": "詔",
@@ -4078,7 +4078,7 @@
               },
               {
                 "term": "所緣",
-                "explanation": "所認取的境。"
+                "explanation": "心識所攀緣、所認識的對象境界。"
               }
             ]
           }
@@ -15934,7 +15934,7 @@
             "terms": [
               {
                 "term": "有情",
-                "explanation": "有情識的眾生，含識的生命體。"
+                "explanation": "有情識的生命眾生，如人天等。"
               },
               {
                 "term": "平等平等",
@@ -17933,7 +17933,7 @@
               },
               {
                 "term": "普攝",
-                "explanation": "普遍含攝，統攝一切而不遺。"
+                "explanation": "普遍涵攝、總括一切而不遺漏。"
               },
               {
                 "term": "雜染",
@@ -19329,7 +19329,7 @@
               },
               {
                 "term": "普攝",
-                "explanation": "普遍含攝，統攝一切而不遺。"
+                "explanation": "普遍涵攝、總括一切而不遺漏。"
               }
             ]
           }
@@ -19959,7 +19959,7 @@
               },
               {
                 "term": "普攝",
-                "explanation": "普遍含攝，統攝一切而不遺。"
+                "explanation": "普遍涵攝、總括一切而不遺漏。"
               }
             ]
           }
@@ -21779,7 +21779,7 @@
               },
               {
                 "term": "普攝",
-                "explanation": "普遍含攝，統攝一切而不遺。"
+                "explanation": "普遍涵攝、總括一切而不遺漏。"
               },
               {
                 "term": "瑜伽",
@@ -21921,7 +21921,7 @@
             "terms": [
               {
                 "term": "聞所成慧",
-                "explanation": "由聽聞教法而成的智慧。"
+                "explanation": "由聽聞正法所成就的智慧，三慧之首。"
               },
               {
                 "term": "思所成慧",
@@ -22068,7 +22068,7 @@
             "terms": [
               {
                 "term": "聞所成慧",
-                "explanation": "由聽聞而成的智慧。"
+                "explanation": "由聽聞正法所成就的智慧，三慧之首。"
               },
               {
                 "term": "善意趣",
@@ -24840,7 +24840,7 @@
             "terms": [
               {
                 "term": "加行",
-                "explanation": "加功用行，為證果而勤加修習。"
+                "explanation": "加功用行，為證果而勤加修習的努力。"
               },
               {
                 "term": "相",
@@ -30605,7 +30605,7 @@
               },
               {
                 "term": "加行",
-                "explanation": "加功用行，為證果而勤加修習。"
+                "explanation": "加功用行，為證果而勤加修習的努力。"
               },
               {
                 "term": "究竟",
@@ -33970,7 +33970,7 @@
               },
               {
                 "term": "所知障",
-                "explanation": "障礙如實了知所知境的障。"
+                "explanation": "覆蔽所知境、障礙菩提智慧的煩惱障礙。"
               },
               {
                 "term": "如來地",
@@ -35207,7 +35207,7 @@
               },
               {
                 "term": "所緣",
-                "explanation": "心所緣取的對象。"
+                "explanation": "心識所攀緣、所認識的對象境界。"
               }
             ]
           }
@@ -36243,7 +36243,7 @@
       "sentence_id": "T16n0676_003_p0121_s004",
       "source_text": "三者、善知心出；",
       "source_hash": "sha256:680b4c0ae18b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36279,6 +36279,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第三、善於了知心的出離；",
+            "colloquial_translation": "第三項是清楚心怎樣從束縛中超脫出來；",
+            "dharma_analysis": "六處中第三為心出。圓測判此段為依數列名。演培以為菩薩若能以善巧智如實了知心生、心住等六處，便能引發所有廣大威德。出是就繫縛而言：心有所繫，方有可出；故此項在生與住之後，轉向解脫一面，使所知之心不只明其起與安，也明其脫縛之路。六名次第相承，出居第三，下啟增減與方便。",
+            "terms": [
+              {
+                "term": "善知心出",
+                "explanation": "善於了知心從繫縛中超出。"
+              },
+              {
+                "term": "心出",
+                "explanation": "心從煩惱繫縛中出離、獲得自在的狀態。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36286,7 +36312,7 @@
       "sentence_id": "T16n0676_003_p0121_s005",
       "source_text": "四者、善知心增；",
       "source_hash": "sha256:21d586610086",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36322,6 +36348,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第四、善於了知心的增長；",
+            "colloquial_translation": "第四項是清楚心怎樣得到增長；",
+            "dharma_analysis": "第四列心增。圓測判此段為依數列名。演培云菩薩以善巧智如實了知六處，就能引發菩薩所有的廣大威德，心增即其一處。增是向上一面的變化：能對治之心勢力轉盛，是修行進境的所在；與次項減相對成雙，一長一損，合觀方知修治的成效。此項與出相接，先知脫縛，次知能治之力如何增盛。",
+            "terms": [
+              {
+                "term": "善知心增",
+                "explanation": "修止觀時能覺察心念轉盛、定力增長的情形。"
+              },
+              {
+                "term": "心增",
+                "explanation": "修行中心力、定慧逐漸增長強盛。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36329,7 +36381,7 @@
       "sentence_id": "T16n0676_003_p0121_s006",
       "source_text": "五者、善知心減；",
       "source_hash": "sha256:aa24f8b48187",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36365,6 +36417,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第五、善於了知心的損減；",
+            "colloquial_translation": "第五項是清楚心怎樣逐漸衰減；",
+            "dharma_analysis": "第五列心減。圓測判此段為依數列名。演培以心生、心住等六處為廣大威德的依處，能如實了知即能引發。減與前項增相反而相成：所對治的雜染衰退，正是能治增盛的另一面；只知增而不知減，則不能辨煩惱是否真正消薄，故佛並列兩項，使行者兩邊照察，不偏於一端。二者合看，修治之功方有憑據。",
+            "terms": [
+              {
+                "term": "善知心減",
+                "explanation": "修止觀時能覺察心念轉弱、定力減退的情形。"
+              },
+              {
+                "term": "心減",
+                "explanation": "所對治的雜染心衰退損減。"
+              },
+              {
+                "term": "雜染",
+                "explanation": "煩惱、業與生死等染污法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36372,7 +36454,7 @@
       "sentence_id": "T16n0676_003_p0121_s007",
       "source_text": "六者、善知方便。",
       "source_hash": "sha256:185042fadd1b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36408,6 +36490,33 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti",
+            "yoga_she_jueze"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第六、善於了知方便。",
+            "colloquial_translation": "第六項是清楚修行所用的善巧方法。",
+            "dharma_analysis": "六處末項為方便，經文下段以「加行」解之，指解脫、勝處與遍處或修或遣。圓測判此段為依數列名。演培云以善巧智如實了知心生、心住等六處，就能引發菩薩所有廣大威德。前五項皆就心之狀態立名，末項轉就用功的方法立名：知心之後，須知所用之行，六處至此具足。六名一一舉畢，以下逐項問答。",
+            "terms": [
+              {
+                "term": "善知方便",
+                "explanation": "善於了知加行的方法。"
+              },
+              {
+                "term": "解脫勝處遍處",
+                "explanation": "三類由定心轉變境相的修法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36415,7 +36524,7 @@
       "sentence_id": "T16n0676_003_p0122_s001",
       "source_text": "「云何善知心生？",
       "source_hash": "sha256:71f19eca9a43",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36457,6 +36566,31 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「什麼叫做善於了知心的生起呢？",
+            "colloquial_translation": "「那麼，怎樣才算清楚心是如何生起的呢？",
+            "dharma_analysis": "佛自設問，起釋六處之首。圓測判自下第三次第別釋，此為第一釋善知心生，先問後答；又釋善知是能知智，心生是所知心。此句僅是發問，沒有答義，作用在提起下文。",
+            "terms": [
+              {
+                "term": "善知",
+                "explanation": "能了知的智。"
+              },
+              {
+                "term": "心生",
+                "explanation": "所了知的生起之心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36464,7 +36598,7 @@
       "sentence_id": "T16n0676_003_p0122_s002",
       "source_text": "謂如實知十六行心生起差別，是名善知心生。",
       "source_hash": "sha256:279f149031f7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36500,6 +36634,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "就是如實了知十六種心行生起的差別，這叫做善於了知心的生起。",
+            "colloquial_translation": "答案是：確實地認清心以十六種方式生起時彼此的不同，這樣就叫清楚心的生起。",
+            "dharma_analysis": "此為總答。圓測判自下第二正答，先總答、後別釋，此即總答。演培云生是生起，即心正在現行活動；有十六行心的生起差別，能以善巧智如實了知，名善知心生。此處先舉十六行的總數，名目隨後別舉。",
+            "terms": [
+              {
+                "term": "十六行心生起差別",
+                "explanation": "不可覺知堅住器識生、種種行相所緣識生、小相所緣識生、大相所緣識生、無量相所緣識生、微細相所緣識生、邊際相所緣識生、無相識生、苦俱行識生、雜受俱行識生、喜俱行識生、樂俱行識生、不苦不樂俱行識生、染污俱行識生、善俱行識生、無記俱行識生。"
+              },
+              {
+                "term": "心生",
+                "explanation": "心正在現行活動。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36507,7 +36667,7 @@
       "sentence_id": "T16n0676_003_p0122_s003",
       "source_text": "十六行心生起差別者：一者、不可覺知堅住器識生，謂阿陀那識；",
       "source_hash": "sha256:aa8b56cfb351",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36559,6 +36719,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "所謂十六種心行生起的差別是：第一、不可覺知、堅固安住、變現器世間的識生起，就是阿陀那識；",
+            "colloquial_translation": "這十六種是：第一種是難以察覺、穩定持續、能變現外在世界的識生起，也就是執持根身種子的阿陀那識；",
+            "dharma_analysis": "十六心之首為阿陀那識。圓測於「不可覺知」列兩釋：一云第八識能緣行相不可覺知，恒相續結故名堅住，執持器世間故名器識；一云共相果外器世間，不可覺知自變他變差別之相。又謂阿陀那此云執持，有執持根、執持種子、執持結生相續三義。演培解不可覺知是能緣行相與所緣對象都難可了知，堅住約安定穩固說。",
+            "terms": [
+              {
+                "term": "阿陀那識",
+                "explanation": "執持根身種子的根本識。"
+              },
+              {
+                "term": "器識",
+                "explanation": "變現器世間的識。"
+              },
+              {
+                "term": "不可覺知",
+                "explanation": "行相與所緣難以了知。"
+              },
+              {
+                "term": "堅住",
+                "explanation": "安定穩固而相續。"
+              },
+              {
+                "term": "種子",
+                "explanation": "識中能生起後果的功能。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36566,7 +36764,7 @@
       "sentence_id": "T16n0676_003_p0122_s004",
       "source_text": "二者、種種行相所緣識生，謂頓取一切色等境界分別意識，及頓取內外境界覺受，或頓於一念瞬息須臾，現入多定，見多佛土，見多如來，分別意識；",
       "source_hash": "sha256:1b702d940590",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36624,6 +36822,48 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第二、具有多種行相與多種所緣的識生起，就是一下子攝取一切色等境界的分別意識，以及一下子攝取內外境界的覺受，或者在一念、一瞬、一息、片刻之間，頓然現入許多禪定，看見許多佛土，看見許多如來的分別意識；",
+            "colloquial_translation": "第二種是認取方式多樣、認取對象多樣的識：能同時抓取色聲等一切對象的分別意識，能同時抓取身內身外境界的感受，乃至在一剎那間進入多種禪定、看到眾多佛國與眾多如來的那種意識；",
+            "dharma_analysis": "第二心就意識的頓取說。圓測判此為第二無漏意識，謂後得無漏自在力故，或於一念頃現入多定見多佛土；並設問一念如何能入多定，答以諸佛菩薩神力難思，又解非實一念入一切定。演培云行相是能緣見分、所緣是相分；頓取是一剎那中徧緣諸境；後半約無漏識說，地上菩薩由後得無漏自在力而有此能。",
+            "terms": [
+              {
+                "term": "行相",
+                "explanation": "能緣的見分作用。"
+              },
+              {
+                "term": "所緣",
+                "explanation": "心識所攀緣、所認識的對象境界。"
+              },
+              {
+                "term": "頓取",
+                "explanation": "一剎那中普緣諸境。"
+              },
+              {
+                "term": "覺受",
+                "explanation": "身心所領受。"
+              },
+              {
+                "term": "須臾",
+                "explanation": "短暫的時刻。"
+              },
+              {
+                "term": "無漏",
+                "explanation": "不帶煩惱雜染。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36631,7 +36871,7 @@
       "sentence_id": "T16n0676_003_p0122_s005",
       "source_text": "三者、小相所緣識生，謂欲界繫識；",
       "source_hash": "sha256:72bb59e3d944",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36673,6 +36913,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第三、以狹小相為所緣的識生起，就是繫屬欲界的識；",
+            "colloquial_translation": "第三種是認取狹小對象的識，也就是屬於欲界層次的識；",
+            "dharma_analysis": "第三心就欲界立名。圓測判此顯第三心，以下五相並約第八阿賴耶識說；引瑜伽論五十一云阿賴耶識於欲界中緣狹小執受境，又引雜論以欲界下劣故名小。演培亦指此為欲界所繫的第八阿賴耶識，唯緣狹小的執受境。小是就所緣境界的範圍而言，非就識體有大小；隨界繫不同而所緣有廣狹。",
+            "terms": [
+              {
+                "term": "小相",
+                "explanation": "欲界狹小的境相。"
+              },
+              {
+                "term": "欲界繫識",
+                "explanation": "被欲界煩惱所繫縛、仍在欲界受生的心識。"
+              },
+              {
+                "term": "阿賴耶",
+                "explanation": "含藏種子、攝受執持身體的根本識。"
+              },
+              {
+                "term": "瑜伽",
+                "explanation": "相應的修行，也指瑜伽行派的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36680,7 +36954,7 @@
       "sentence_id": "T16n0676_003_p0122_s006",
       "source_text": "四者、大相所緣識生，謂色界繫識；",
       "source_hash": "sha256:614cead2cbd1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36722,6 +36996,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第四、以廣大相為所緣的識生起，就是繫屬色界的識；",
+            "colloquial_translation": "第四種是認取廣大對象的識，也就是屬於色界層次的識；",
+            "dharma_analysis": "第四心對色界。圓測引瑜伽論云阿賴耶識於色界中緣廣大執受境、了別廣大執受所緣，又引雜集論以色界增上故名大。演培云大相即色界的境相，阿賴耶識在色界中緣廣大執受境。此與前項相較，一狹一廣，皆以所繫之界判別所緣之量，識仍是同一根本識。所舉仍是第八識一聚，只因界地不同而說之。",
+            "terms": [
+              {
+                "term": "大相",
+                "explanation": "色界廣大的境相。"
+              },
+              {
+                "term": "色界繫識",
+                "explanation": "被色界煩惱所繫縛、仍在色界受生的心識。"
+              },
+              {
+                "term": "阿賴耶",
+                "explanation": "含藏種子、攝受執持身體的根本識。"
+              },
+              {
+                "term": "瑜伽",
+                "explanation": "相應的修行，也指瑜伽行派的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36729,7 +37037,7 @@
       "sentence_id": "T16n0676_003_p0122_s007",
       "source_text": "五者、無量相所緣識生，謂空、識、無邊處繫識；",
       "source_hash": "sha256:49c4c7051ac8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36769,6 +37077,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第五、以無量相為所緣的識生起，就是繫屬空無邊處、識無邊處的識；",
+            "colloquial_translation": "第五種是認取無邊際對象的識，也就是屬於空無邊處和識無邊處這兩層定地的識；",
+            "dharma_analysis": "第五心進入無色界前二處。圓測引瑜伽論云阿賴耶識於空無邊處、識無邊處緣無量執受境、了別無量執受所緣，雜集論云此二處無邊際故名無量。演培亦云無量相即空、識二處所有之相，是無邊無際的。經文「空、識、無邊處」即二處合舉，所緣因定境而廣無涯際。由一二界的有限，至此轉為無邊。",
+            "terms": [
+              {
+                "term": "無量相",
+                "explanation": "無邊際的境相。"
+              },
+              {
+                "term": "空無邊處",
+                "explanation": "觀虛空無邊的定地。"
+              },
+              {
+                "term": "識無邊處",
+                "explanation": "觀識無邊的定地。"
+              },
+              {
+                "term": "阿賴耶",
+                "explanation": "含藏種子、攝受執持身體的根本識。"
+              },
+              {
+                "term": "瑜伽",
+                "explanation": "相應的修行，也指瑜伽行派的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36776,7 +37122,7 @@
       "sentence_id": "T16n0676_003_p0122_s008",
       "source_text": "六者、微細相所緣識生，謂無所有處繫識；",
       "source_hash": "sha256:b8167140dbb9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36812,6 +37158,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第六、以微細相為所緣的識生起，就是繫屬無所有處的識；",
+            "colloquial_translation": "第六種是認取極細微對象的識，也就是屬於無所有處定地的識；",
+            "dharma_analysis": "第六心屬無所有處。圓測引瑜伽論云阿賴耶識於無所有處緣微細執受境、了別微細執受所緣。演培云此處中相超過一切有所有的相，所以是微細的，阿賴耶識在此就緣這微細的執受境。由廣大無量轉入微細，是就定地漸深而所緣漸細言；相愈微，識的了別愈不易察。此項承前項而更深一層，定境愈高而相愈隱。",
+            "terms": [
+              {
+                "term": "微細相",
+                "explanation": "超過有所有之相的細相。"
+              },
+              {
+                "term": "無所有處",
+                "explanation": "觀一切無所有的定地。"
+              },
+              {
+                "term": "阿賴耶",
+                "explanation": "含藏種子、攝受執持身體的根本識。"
+              },
+              {
+                "term": "瑜伽",
+                "explanation": "相應的修行，也指瑜伽行派的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36819,7 +37199,7 @@
       "sentence_id": "T16n0676_003_p0122_s009",
       "source_text": "七者、邊際相所緣識生，謂非想非非想處繫識；",
       "source_hash": "sha256:e8640bf146b5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36861,6 +37241,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第七、以邊際相為所緣的識生起，就是繫屬非想非非想處的識；",
+            "colloquial_translation": "第七種是認取位於最邊緣之對象的識，也就是屬於非想非非想處的識；",
+            "dharma_analysis": "第七心為三界之頂。圓測云第七心於三界中最是後邊故名邊際，引瑜伽論說阿賴耶識於非非想處緣極微細執受境；又謂顯揚十七釋上五相亦同瑜伽，或可五相隨其所應通於六識。演培亦云此處中相為三界相的最後邊，故名邊際相，阿賴耶識緣最極微細的執受境。三界之中，再無超過此相的所緣。",
+            "terms": [
+              {
+                "term": "邊際相",
+                "explanation": "三界之相最後邊者。"
+              },
+              {
+                "term": "非想非非想處",
+                "explanation": "無色界最高的定地。"
+              },
+              {
+                "term": "阿賴耶",
+                "explanation": "含藏種子、攝受執持身體的根本識。"
+              },
+              {
+                "term": "瑜伽",
+                "explanation": "相應的修行，也指瑜伽行派的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36868,7 +37282,7 @@
       "sentence_id": "T16n0676_003_p0122_s010",
       "source_text": "八者、無相識生，謂出世識及緣滅識；",
       "source_hash": "sha256:58f0c26fd623",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36914,6 +37328,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第八、沒有相的識生起，就是出世間的識，以及緣取滅諦的識；",
+            "colloquial_translation": "第八種是離開一切相的識，也就是超出世間的識和以寂滅為對象的識；",
+            "dharma_analysis": "第八心超出前面界繫諸識。圓測謂出世識是無漏道諦相應識，遠離有漏戲論相故名無相，通無漏八種淨識；緣滅識是緣滅諦識，通無漏八識及有漏意識。演培亦云出世識通於無漏八種淨識、非唯指一識，緣滅識通於無漏八識及有漏意識。兩家範圍一致；緣滅識中兼攝有漏意識，故不可一概視為無漏。",
+            "terms": [
+              {
+                "term": "無相識",
+                "explanation": "遠離有漏戲論相的識。"
+              },
+              {
+                "term": "出世識",
+                "explanation": "與出世間智相應的無漏識。"
+              },
+              {
+                "term": "緣滅識",
+                "explanation": "以滅諦、涅槃寂滅為所緣對象的心識。"
+              },
+              {
+                "term": "戲論",
+                "explanation": "無益而增長分別的言說與思想。"
+              },
+              {
+                "term": "無漏",
+                "explanation": "不帶煩惱雜染。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36921,7 +37373,7 @@
       "sentence_id": "T16n0676_003_p0122_s011",
       "source_text": "九者、苦俱行識生，謂地獄識；",
       "source_hash": "sha256:0f27a7a5ae82",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -36963,6 +37415,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第九、與苦受一起運行的識生起，就是地獄的識；",
+            "colloquial_translation": "第九種是總伴隨著痛苦的識，也就是地獄眾生的識；",
+            "dharma_analysis": "以下轉就受的相應分類。圓測謂第九心指那落迦全部及一分鬼、傍生中純受苦處，引深密經云苦相應識如惡道識。演培云即地獄所有的轉識，地獄眾生時時受極苦，認識生起即與苦相應。二家範圍寬狹有別：圓測兼及鬼畜純苦之處，演培舉地獄為言。受相既純是苦，故列在雜受之前。",
+            "terms": [
+              {
+                "term": "苦俱行識",
+                "explanation": "與苦受一起生起的識。"
+              },
+              {
+                "term": "地獄",
+                "explanation": "受苦最重的惡道。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -36970,7 +37448,7 @@
       "sentence_id": "T16n0676_003_p0122_s012",
       "source_text": "十者、雜受俱行識生，謂欲行識；",
       "source_hash": "sha256:81899d059964",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37006,6 +37484,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第十、與混雜的感受一起運行的識生起，就是欲界的識；",
+            "colloquial_translation": "第十種是苦樂感受交雜相伴的識，也就是欲界眾生的識；",
+            "dharma_analysis": "第十心就欲界雜受說。圓測謂人中、欲界天及一分鬼、傍生中的轉識，與苦、樂等受相雜俱轉，深密經作欲界識。演培云欲界七轉識時而與苦受、樂受、不苦不樂受相應，三受相雜俱轉，故名雜受。與前項純苦相對，雜受正見欲界苦樂交錯的實況。不同於地獄之一向受苦。",
+            "terms": [
+              {
+                "term": "雜受俱行識",
+                "explanation": "與多種感受交雜生起的識。"
+              },
+              {
+                "term": "欲行識",
+                "explanation": "在欲界中活動、緣欲界境界而轉的心識。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37013,7 +37517,7 @@
       "sentence_id": "T16n0676_003_p0122_s013",
       "source_text": "十一、喜俱行識生，謂初二靜慮識；",
       "source_hash": "sha256:75609c674956",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37055,6 +37559,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "十一、與喜受一起運行的識生起，就是初禪和二禪的識；",
+            "colloquial_translation": "第十一種是伴隨喜悅的識，也就是初禪、二禪中的識；",
+            "dharma_analysis": "第十一心。圓測謂初二定喜受相應，大小乘共許；大乘依同體義分亦有樂受，此經為分五受差別故且說喜受。演培亦云此二地本來也有樂受，因本經分五受差別，且說喜受俱行。受相由苦、雜而轉為喜，定心漸趨勝妙。",
+            "terms": [
+              {
+                "term": "喜俱行識",
+                "explanation": "與喜受一起生起的識。"
+              },
+              {
+                "term": "靜慮",
+                "explanation": "禪定。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37062,7 +37592,7 @@
       "sentence_id": "T16n0676_003_p0122_s014",
       "source_text": "十二、樂俱行識生，謂第三靜慮識；",
       "source_hash": "sha256:9838f5f01aa1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37098,6 +37628,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "十二、與樂受一起運行的識生起，就是第三靜慮的識；",
+            "colloquial_translation": "第十二種是伴隨安樂的識，也就是第三禪中的識；",
+            "dharma_analysis": "第十二心。圓測引瑜伽論云下三靜慮一向樂受，深密經則以第三禪識為樂相應識。演培云第三靜慮名離喜妙樂地，所以唯有樂受與之相應。此處離喜而樂，與初二靜慮以喜受為名者次第有別。",
+            "terms": [
+              {
+                "term": "樂俱行識",
+                "explanation": "與樂受一起生起的識。"
+              },
+              {
+                "term": "靜慮",
+                "explanation": "禪定。"
+              },
+              {
+                "term": "瑜伽",
+                "explanation": "相應的修行，也指瑜伽行派的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37105,7 +37665,7 @@
       "sentence_id": "T16n0676_003_p0122_s015",
       "source_text": "十三、不苦不樂俱行識生，謂從第四靜慮乃至非想非非想處識；",
       "source_hash": "sha256:40300d7466b0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37141,6 +37701,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "十三、與不苦不樂受一起運行的識生起，就是從第四靜慮直到非想非非想處的識；",
+            "colloquial_translation": "第十三種是不苦不樂、平靜中性的識，涵蓋第四禪以上直到最高定地的識；",
+            "dharma_analysis": "第十三心。圓測謂第四靜慮已上諸地一向唯與捨受相應，通有漏無漏的第六意識及第七、八識。演培謂即色界第四靜慮及無色界空、識、無所有、非想非非想處諸識，唯有捨受。經文「乃至」即攝空無邊、識無邊、無所有三處。",
+            "terms": [
+              {
+                "term": "不苦不樂俱行識",
+                "explanation": "與捨受一起生起的識。"
+              },
+              {
+                "term": "靜慮",
+                "explanation": "禪定。"
+              },
+              {
+                "term": "無漏",
+                "explanation": "不帶煩惱雜染。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37148,7 +37738,7 @@
       "sentence_id": "T16n0676_003_p0122_s016",
       "source_text": "十四、染污俱行識生，謂諸煩惱及隨煩惱相應識；",
       "source_hash": "sha256:7f0e2f22b1e6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37184,6 +37774,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "十四、與染污一起運行的識生起，就是與各種煩惱和隨煩惱相應的識；",
+            "colloquial_translation": "第十四種是帶著污染的識，也就是和根本煩惱、附屬煩惱相伴而起的識；",
+            "dharma_analysis": "第十四心改就染淨性質分類。圓測謂與根本六煩惱及二十隨煩惱相應的有漏七識。演培云即與貪等六根本煩惱以及小、中、大隨煩惱相應的有漏七識；本、隨煩惱是染污法，與之相應的心識亦名染污。第八識不在其列。",
+            "terms": [
+              {
+                "term": "染污俱行識",
+                "explanation": "與煩惱相應的識。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "貪等根本惑。"
+              },
+              {
+                "term": "隨煩惱",
+                "explanation": "隨根本惑而起的惑。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37191,7 +37811,7 @@
       "sentence_id": "T16n0676_003_p0122_s017",
       "source_text": "十五、善俱行識生，謂信等相應識；",
       "source_hash": "sha256:9f56c902b541",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37227,6 +37847,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "十五、與善一起運行的識生起，就是與信等善法相應的識；",
+            "colloquial_translation": "第十五種是帶著善性的識，也就是和信心等善的心理作用相伴的識；",
+            "dharma_analysis": "第十五心。圓測謂與信等十一善法相應的有漏六識及無漏八識。演培舉十一善法為信、慚、愧、無貪、無瞋、無癡、勤、輕安、不放逸、行捨、不害，與之相應的識屬善性。經言「信等」即攝此諸法。",
+            "terms": [
+              {
+                "term": "善俱行識",
+                "explanation": "與善法相應的識。"
+              },
+              {
+                "term": "信等",
+                "explanation": "信、慚、愧、無貪、無瞋、無癡、勤、輕安、不放逸、行捨、不害。"
+              },
+              {
+                "term": "無漏",
+                "explanation": "不帶煩惱雜染。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37234,7 +37884,7 @@
       "sentence_id": "T16n0676_003_p0122_s018",
       "source_text": "十六、無記俱行識生，謂彼俱不相應識。",
       "source_hash": "sha256:6fb15fe25696",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37270,6 +37920,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "十六、與無記一起運行的識生起，就是與上述染污和善都不相應的識。",
+            "colloquial_translation": "第十六種是既非善也非染污的中性識，也就是和前兩類都不相應的識。",
+            "dharma_analysis": "第十六心。圓測謂不與善、染相應的有漏六識及第八識。演培亦云即與染污與善都不相應的有漏六識及第八識；無記是就善不善的損益義中不可記別而立名。至此十六心行生起差別列舉完畢。",
+            "terms": [
+              {
+                "term": "無記俱行識",
+                "explanation": "非善非染的識。"
+              },
+              {
+                "term": "無記",
+                "explanation": "不可記別為善或不善。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37277,7 +37953,7 @@
       "sentence_id": "T16n0676_003_p0123_s001",
       "source_text": "「云何善知心住？",
       "source_hash": "sha256:aca488d3d236",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37313,6 +37989,28 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「什麼叫做善於了知心的安住呢？",
+            "colloquial_translation": "「那麼，怎樣才算清楚心是如何安住的呢？",
+            "dharma_analysis": "佛設問轉入第二處。圓測判此為第二善知心住，先問後答，善知者能知智、心住者所知心。演培云住是安住不散亂，或是依住能為受用居處。此句僅是發問。",
+            "terms": [
+              {
+                "term": "心住",
+                "explanation": "心安住或依住之處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37320,7 +38018,7 @@
       "sentence_id": "T16n0676_003_p0123_s002",
       "source_text": "謂如實知了別真如。",
       "source_hash": "sha256:b816c7307546",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37360,6 +38058,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "就是如實了知那了別真如。",
+            "colloquial_translation": "就是確實認清「一切行唯是識性」這一了別真如。",
+            "dharma_analysis": "答心住。圓測兩說：一謂如實知無分別智相應之心了別真如、依如而住；一謂七真如中唯識真如即能觀智名了別真如，非實性如。演培以了別真如為「一切行唯是識性」。",
+            "terms": [
+              {
+                "term": "了別真如",
+                "explanation": "諸行唯識的真如；圓測後說指能觀智。"
+              },
+              {
+                "term": "真如",
+                "explanation": "諸法如實不變的真實性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37367,7 +38091,7 @@
       "sentence_id": "T16n0676_003_p0124_s001",
       "source_text": "「云何善知心出？",
       "source_hash": "sha256:a1d3df2bb06c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37403,6 +38127,28 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「什麼叫做善於了知心的出離呢？",
+            "colloquial_translation": "「那麼，怎樣才算清楚心是如何超脫的呢？",
+            "dharma_analysis": "佛設問第三處。圓測判此為第三善知心出，先問後答，此即問也。演培釋出為出離繫縛之意。此句僅是發問，出離的對象留待答文。問者所求，在心由何處脫離。",
+            "terms": [
+              {
+                "term": "心出",
+                "explanation": "心從煩惱繫縛中出離、獲得自在的狀態。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37410,7 +38156,7 @@
       "sentence_id": "T16n0676_003_p0124_s002",
       "source_text": "謂如實知出二種縛：所謂相縛及麁重縛。",
       "source_hash": "sha256:48fc1de959c7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37446,6 +38192,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "就是如實了知從兩種繫縛中出離：所謂相的繫縛與麁重的繫縛。",
+            "colloquial_translation": "就是確實認清心要從兩重束縛中脫出：一是被境相纏住的束縛，一是身心沉重不自在的束縛。",
+            "dharma_analysis": "答出離所指為二縛。圓測云如實知無分別智相應之心出二種縛。演培喻相縛、粗重縛如兩根繩子牢固繫縛眾生，使之不得出離。相縛就所緣相的拘礙言，麁重縛就染法熏習所致的沉重言，二者一外一內。",
+            "terms": [
+              {
+                "term": "相縛",
+                "explanation": "被所緣相拘礙的繫縛。"
+              },
+              {
+                "term": "麁重縛",
+                "explanation": "沉重無堪任性的繫縛。"
+              },
+              {
+                "term": "二種縛",
+                "explanation": "相縛與麁重縛。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37453,7 +38229,7 @@
       "sentence_id": "T16n0676_003_p0124_s003",
       "source_text": "此能善知，應令其心從如是出。",
       "source_hash": "sha256:a35aa4bbf04c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37489,6 +38265,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "對此能善加了知，就應當讓自己的心從這樣的繫縛中超出。",
+            "colloquial_translation": "認清了這一點，便要使心從那樣的束縛中解脫出來。",
+            "dharma_analysis": "知而後出。圓測云此能知心既善知已，應令無分別智相應之心從二縛出。演培云通達真勝義性後，能總觀自內雜染，了知外為相縛、內為粗重縛所縛，應令無分別智相應之心從中超出。善知不止於認得，更含使心實際出離。",
+            "terms": [
+              {
+                "term": "從如是出",
+                "explanation": "從二種繫縛中超出。"
+              },
+              {
+                "term": "無分別智",
+                "explanation": "不起能所分別的智。"
+              },
+              {
+                "term": "勝義",
+                "explanation": "聖智所證的最殊勝真實。"
+              },
+              {
+                "term": "雜染",
+                "explanation": "煩惱、業與生死等染污法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37496,7 +38306,7 @@
       "sentence_id": "T16n0676_003_p0125_s001",
       "source_text": "「云何善知心增？",
       "source_hash": "sha256:53f8220807f5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37532,6 +38342,28 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「什麼叫做善於了知心的增長呢？",
+            "colloquial_translation": "「那麼，怎樣才算清楚心是如何增長的呢？",
+            "dharma_analysis": "佛設問第四處。圓測判此為第四善知心增，先問後答，此即問也。演培云增謂增長，使所修成為上品法名為增長。此句僅是發問，增長的內容在答中。",
+            "terms": [
+              {
+                "term": "心增",
+                "explanation": "修行中心力、定慧逐漸增長強盛。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37539,7 +38371,7 @@
       "sentence_id": "T16n0676_003_p0125_s002",
       "source_text": "謂如實知能治相縛、麁重縛心，彼增長時，彼積集時，亦得增長，亦得積集，名善知增。",
       "source_hash": "sha256:8123751a8397",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37591,6 +38423,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "就是如實了知：能對治相縛和麁重縛的心，在它增長的時候、在它積集的時候，也隨著增長、也隨著積集，這叫做善於了知心的增長。",
+            "colloquial_translation": "就是確實認清：那能破除兩重束縛的心，力量成長、累積的時候，相應的功德也跟著成長、累積；清楚這一點就叫清楚心的增長。",
+            "dharma_analysis": "答增長之義。圓測云能治二縛心增長積集時，能治縛心相應慧等亦得增長積集；辨二者差別有兩說：一云現行轉增名增長、熏成種子名積集；一云初增長時名增長、數數重起名積集。演培以能治道勢力增盛名增長、本有種子亦增，攝植習氣名積集、新熏種子亦集。",
+            "terms": [
+              {
+                "term": "能治",
+                "explanation": "能對治二縛的心。"
+              },
+              {
+                "term": "增長",
+                "explanation": "現行或本有種子轉盛。"
+              },
+              {
+                "term": "積集",
+                "explanation": "熏習累積成種。"
+              },
+              {
+                "term": "種子",
+                "explanation": "識中能生起後果的功能。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37598,7 +38464,7 @@
       "sentence_id": "T16n0676_003_p0126_s001",
       "source_text": "「云何善知心減？",
       "source_hash": "sha256:e261f8d5648a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37634,6 +38500,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「什麼叫做善於了知心的損減呢？",
+            "colloquial_translation": "「那麼，怎樣才算清楚心是如何減損的呢？",
+            "dharma_analysis": "佛設問第五處。圓測判此為第五善知心減，先問後答，此即問也。演培云減謂損減，使雜染漸次成為下品。此句僅是發問，減者所指待答中說明。",
+            "terms": [
+              {
+                "term": "心減",
+                "explanation": "所對治雜染心的損減。"
+              },
+              {
+                "term": "雜染",
+                "explanation": "煩惱、業與生死等染污法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37641,7 +38533,7 @@
       "sentence_id": "T16n0676_003_p0126_s002",
       "source_text": "謂如實知彼所對治相，及麁重所雜染心，彼衰退時，彼損減時，此亦衰退，此亦損減，名善知減。",
       "source_hash": "sha256:ad1838f572db",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37681,6 +38573,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "就是如實了知那些所對治的相，以及被麁重所雜染的心，在它衰退的時候、在它損減的時候，這心也隨著衰退、也隨著損減，這叫做善於了知心的損減。",
+            "colloquial_translation": "就是確實認清：需要破除的境相，和被沉重習氣染污的心，一旦衰弱、減少，跟它相應的作用也跟著衰弱、減少；明白這一點就叫清楚心的損減。",
+            "dharma_analysis": "答損減之義。圓測云如實知所治二縛所雜染心衰退損減之時，彼雜染心相應的見等亦復衰損；衰退與損減的差別，反上文增長積集應知。演培以所雜染心為阿賴耶識，一方為雜染法所熏習，一方執持所有雜染種子；二縛的現行衰退損減，種子也隨之衰損。",
+            "terms": [
+              {
+                "term": "所對治相",
+                "explanation": "應被對治的相縛。"
+              },
+              {
+                "term": "所雜染心",
+                "explanation": "被相與麁重染污的心。"
+              },
+              {
+                "term": "阿賴耶",
+                "explanation": "含藏種子、攝受執持身體的根本識。"
+              },
+              {
+                "term": "衰退損減",
+                "explanation": "勢力轉弱、漸次減少。"
+              },
+              {
+                "term": "種子",
+                "explanation": "識中能生起後果的功能。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37688,7 +38618,7 @@
       "sentence_id": "T16n0676_003_p0127_s001",
       "source_text": "「云何善知方便？",
       "source_hash": "sha256:ce4a33710c57",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37724,6 +38654,27 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「什麼叫做善於了知方便呢？",
+            "colloquial_translation": "「那麼，怎樣才算清楚修行的善巧方法呢？",
+            "dharma_analysis": "佛設問最末一處。圓測判此為第六善知方便，先問後答，此即問也。此句僅是發問，沒有答義，方便所指待下文說明。前五處就心的生住出增減立問，此處轉問用功之法。",
+            "terms": [
+              {
+                "term": "方便",
+                "explanation": "趣向所求的善巧加行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37731,7 +38682,7 @@
       "sentence_id": "T16n0676_003_p0127_s002",
       "source_text": "謂如實知解脫、勝處、及與遍處，或修或遣。",
       "source_hash": "sha256:d420d37b0c80",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37781,6 +38732,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "就是如實了知解脫、勝處，以及遍處，或者修習，或者除遣。",
+            "colloquial_translation": "就是確實認清八解脫、八勝處和十遍處這三類禪修法，知道怎樣修成，也知道怎樣除去。",
+            "dharma_analysis": "答方便之目。圓測云如實知八解脫、八勝處、十遍處，修習此三科功德，或能除遣彼三科障，由此方便發起神通及無諍等功德。演培以方便為加行；其釋或修或遣，是於所緣起堅強勝解而不起執，隨復除遣，使後後勝解愈明淨。兩家於「遣」的所指不同，一就障、一就所起勝解境。",
+            "terms": [
+              {
+                "term": "八解脫",
+                "explanation": "內有色想外觀色、內無色想外觀色、淨背捨身作證、空無邊處、識無邊處、無所有處、非想非非想處、滅受想處八解脫。"
+              },
+              {
+                "term": "八勝處",
+                "explanation": "內有色相外觀色少、內有色相外觀色多、內無色相外觀色少、內無色相外觀色多四者，及內無色相外觀色青、黃、赤、白。"
+              },
+              {
+                "term": "十遍處",
+                "explanation": "青、黃、赤、白、地、水、火、風、空、識十者遍一切處。"
+              },
+              {
+                "term": "或修或遣",
+                "explanation": "止觀中或修習成就所緣境相，或除遣捨離境相。"
+              },
+              {
+                "term": "緣起",
+                "explanation": "依因緣而生起。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37788,7 +38777,7 @@
       "sentence_id": "T16n0676_003_p0128_s001",
       "source_text": "「善男子！",
       "source_hash": "sha256:838b38a80795",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37820,6 +38809,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「善男子啊！",
+            "colloquial_translation": "「善良的人啊！",
+            "dharma_analysis": "佛呼慈氏為善男子，將作總結。圓測判此下是第二總結。此句僅是稱呼，沒有法義陳述；作用在收束六處之說，提起聽者聽取結語，語氣親切鄭重。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對修善男子的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37827,7 +38837,7 @@
       "sentence_id": "T16n0676_003_p0128_s002",
       "source_text": "如是菩薩，於諸菩薩廣大威德，或已引發、或當引發、或現引發。」",
       "source_hash": "sha256:6bfb835323c7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37863,6 +38873,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "菩薩就是這樣，對於諸菩薩的廣大威德，或者已經引發、或者將要引發、或者現在引發。」",
+            "colloquial_translation": "通達六處的菩薩，便是這樣把菩薩廣大的威神功德發揮出來的：過去的已經發出，未來的將要發出，現在的正在發出。」",
+            "dharma_analysis": "此總結六處之效。圓測云善知六處菩薩知六處故，於六通等廣大威德，過去世已能引發、未來世當能引發、現在世能現引發。演培亦約三世釋，並反顯不能如實了知六處者，不能引發菩薩的廣大威德。經以三世並舉，見此理於一切時皆然。",
+            "terms": [
+              {
+                "term": "廣大威德",
+                "explanation": "廣大的威神功德，即六神通等。"
+              },
+              {
+                "term": "六通",
+                "explanation": "天眼、天耳、他心、宿命、神境、漏盡六種神通。"
+              },
+              {
+                "term": "已當現",
+                "explanation": "過去、未來、現在三世。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37870,7 +38910,7 @@
       "sentence_id": "T16n0676_003_p0129_s001",
       "source_text": "慈氏菩薩復白佛言：「世尊！",
       "source_hash": "sha256:946bc8d7461a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37906,6 +38946,35 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "慈氏菩薩又對佛說：「世尊！",
+            "colloquial_translation": "彌勒菩薩再向佛陀請問說：「敬愛的世尊啊！",
+            "dharma_analysis": "慈氏另起一問。圓測判自下第十八於無餘依滅受門，先問後答。此句僅是敘述發問與呼告佛陀，沒有法義陳述；話題由威德引發轉到涅槃中受的滅盡。",
+            "terms": [
+              {
+                "term": "慈氏菩薩",
+                "explanation": "彌勒菩薩，本品請法者。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "對佛的尊稱。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37913,7 +38982,7 @@
       "sentence_id": "T16n0676_003_p0129_s002",
       "source_text": "如世尊說：『於無餘依涅槃界中，一切諸受無餘永滅。』",
       "source_hash": "sha256:ef9f2c0ed950",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37953,6 +39022,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "正如世尊所說：『在無餘依涅槃界裡面，一切的受都毫無剩餘地永遠滅盡。』",
+            "colloquial_translation": "您曾經開示過：『進入沒有殘餘依身的涅槃境界時，所有的感受都徹底永遠止息了。』",
+            "dharma_analysis": "慈氏先舉佛之舊教。圓測判此為詰問，先舉所問教、後正發問辭。演培辨無餘依對有餘依說：煩惱斷而果報身尚在為有餘依，煩惱斷盡、果報身亦滅，了無所餘為無餘依。經言諸受永滅，正就後者而言。",
+            "terms": [
+              {
+                "term": "無餘依涅槃界",
+                "explanation": "煩惱與果報身俱滅的涅槃。"
+              },
+              {
+                "term": "受",
+                "explanation": "領納苦樂等的心理作用。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37960,7 +39059,7 @@
       "sentence_id": "T16n0676_003_p0129_s003",
       "source_text": "何等諸受於此永滅？」",
       "source_hash": "sha256:af44b85a9b33",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -37996,6 +39095,28 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "到底是哪些受在這裡永遠滅盡呢？」",
+            "colloquial_translation": "那麼，究竟是哪一些感受在那裡永遠止息呢？」",
+            "dharma_analysis": "慈氏正發問端。圓測判此段先舉所問教、後正發問辭。演培以為當機者於諸受究是何受永滅尚不大了然，故請佛開示。此句僅是發問，諸受的類別待答中分辨。",
+            "terms": [
+              {
+                "term": "永滅",
+                "explanation": "永遠滅盡不再生起。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38003,7 +39124,7 @@
       "sentence_id": "T16n0676_003_p0130_s001",
       "source_text": "「善男子！",
       "source_hash": "sha256:838b38a80795",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38035,6 +39156,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「善男子啊！",
+            "colloquial_translation": "「善良的人啊！",
+            "dharma_analysis": "佛呼慈氏為善男子而作答。圓測判自下第二如來正說，分依問正說與「是故」下的總結兩段。此句僅是稱呼，沒有法義陳述，語氣親切鄭重，答語由此開端。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對修善男子的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38042,7 +39184,7 @@
       "sentence_id": "T16n0676_003_p0130_s002",
       "source_text": "以要言之，有二種受無餘永滅。",
       "source_hash": "sha256:021afd3e7e9d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38078,6 +39220,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "概括扼要地說，有兩種受毫無剩餘地永遠滅盡。",
+            "colloquial_translation": "簡單扼要地講，徹底永遠止息的感受可歸為兩類。",
+            "dharma_analysis": "佛先標數略答。圓測判此為標數略答，其後方以問答廣釋。演培云永滅諸受說來雖多，切要言之不出兩種：屬內身所有的即所依麁重受，屬外器所有的即彼果境界受。以二攝多，綱目便於分判。",
+            "terms": [
+              {
+                "term": "所依麁重受",
+                "explanation": "內身所有而為所依的受。"
+              },
+              {
+                "term": "彼果境界受",
+                "explanation": "緣外境而起的受。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38085,7 +39253,7 @@
       "sentence_id": "T16n0676_003_p0130_s003",
       "source_text": "何等為二？",
       "source_hash": "sha256:78d676721f3f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38121,6 +39289,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "是哪兩種呢？",
+            "colloquial_translation": "這兩類是什麼呢？",
+            "dharma_analysis": "佛自設問以引出二受之名。圓測判此下第二問答廣釋，先問後答，此即問也。此句僅是發問，沒有法義判定，作用在承上標數、啟下列名。",
+            "terms": [
+              {
+                "term": "二種",
+                "explanation": "上舉兩類受。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38128,7 +39317,7 @@
       "sentence_id": "T16n0676_003_p0130_s004",
       "source_text": "一者、所依麁重受；",
       "source_hash": "sha256:0fdba69999c5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38182,6 +39371,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第一、所依麁重受；",
+            "colloquial_translation": "第一類是：作為依止、帶著沉重習氣的感受；",
+            "dharma_analysis": "二受之首。圓測於二受別相列三說：一云有漏受依六根生、從根得名稱為所依，二障種麁重所隨故言麁重；一云所依麁重受即種子受；一云依內六根、緣內身中六根及境，以所依根及能隨法立名。圓測且依第三。演培以此為屬於內身所有的諸受。前二說或從根、或從種子立名，著眼各異，而皆以此受為能依、能生之一方。",
+            "terms": [
+              {
+                "term": "所依麁重受",
+                "explanation": "依根而起、麁重所隨的受。"
+              },
+              {
+                "term": "麁重",
+                "explanation": "煩惱、所知二障的種子習氣。"
+              },
+              {
+                "term": "種子",
+                "explanation": "識中能生起後果的功能。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38189,7 +39408,7 @@
       "sentence_id": "T16n0676_003_p0130_s005",
       "source_text": "二者、彼果境界受。",
       "source_hash": "sha256:cef0694c0ff2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38225,6 +39444,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第二、那果境界受。",
+            "colloquial_translation": "第二類是：以它的果報、也就是外在境界為對象的感受。",
+            "dharma_analysis": "二受之次。圓測列三說：一云外六境由內六根勢引生，故說六境名彼果，緣彼而生之受名彼果境界受；一云即現行受，由種子受所生；一云外六境能與六根為增上果，此受依內六根、緣外六境，從境得名。三說中依第三。演培以此為屬於外器所有的諸受。與上項相對：前者就所依立名，此項就根所引發之境立名。",
+            "terms": [
+              {
+                "term": "彼果境界受",
+                "explanation": "緣根之果即外境而起的受。"
+              },
+              {
+                "term": "增上果",
+                "explanation": "由增上力所得的果。"
+              },
+              {
+                "term": "種子",
+                "explanation": "識中能生起後果的功能。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38232,7 +39481,7 @@
       "sentence_id": "T16n0676_003_p0130_s006",
       "source_text": "所依麁重受，當知有四種：一者、有色所依受；",
       "source_hash": "sha256:51d4ed8e61ec",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38268,6 +39517,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "所依麁重受，應當知道有四種：第一、有色所依受；",
+            "colloquial_translation": "作為依止的那類感受又分四種：頭一種是以有形色的身體為依靠的感受；",
+            "dharma_analysis": "四種之首。圓測判此下次第別釋，先釋所依麁重受、後釋彼果境界受；前者又分標章舉數、依數列名、逐難重釋三節，此為標章舉數。演培云所依受分四種，有色所依受即五識相應的身受，以別別依於色身而有；身是色法故名有色，此身為身受所依。以五受配之，身受唯有苦與樂，另有說指欲、色二界所有的受。",
+            "terms": [
+              {
+                "term": "有色所依受",
+                "explanation": "依色身而起的受。"
+              },
+              {
+                "term": "四種所依麁重受",
+                "explanation": "有色所依受、無色所依受、果已成滿麁重受、果未成滿麁重受。"
+              },
+              {
+                "term": "五識身",
+                "explanation": "眼耳鼻舌身五識。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38275,7 +39554,7 @@
       "sentence_id": "T16n0676_003_p0130_s007",
       "source_text": "二者、無色所依受；",
       "source_hash": "sha256:42c0048fdf48",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38311,6 +39590,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第二、無色所依受；",
+            "colloquial_translation": "第二種是不依形色、只以內心為依靠的感受；",
+            "dharma_analysis": "次列無色所依受。圓測於四受謂亦有三說，初師大同第三故不別敘：所列第二師以有色所依受為欲、色界受種子，無色所依受為無色界受種子；第三說以二者為五識身相應受與意識相應受，即身、心二受，且以第三為正。演培云即意識相應的心受，唯依內心而起憂、喜、苦、樂、捨五受。",
+            "terms": [
+              {
+                "term": "無色所依受",
+                "explanation": "依內心意識而起的受。"
+              },
+              {
+                "term": "五受",
+                "explanation": "憂、喜、苦、樂、捨五種感受。"
+              },
+              {
+                "term": "種子",
+                "explanation": "識中能生起後果的功能。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38318,7 +39627,7 @@
       "sentence_id": "T16n0676_003_p0130_s008",
       "source_text": "三者、果已成滿麁重受；",
       "source_hash": "sha256:55d7aa4c64f8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38354,6 +39663,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第三、果已成滿麁重受；",
+            "colloquial_translation": "第三種是果報已經成熟、正在身上的感受；",
+            "dharma_analysis": "第三就果之已成說。圓測列前師以此為現與果種子，正義則謂過去無明、行等所生現在果受。演培亦云由過去無明、行所生的現在果受，已與果故名果已成滿。此與下一項未成滿相對，一在現果、一在來因，時分不同而名目分立。經名之中復加麁重二字，示其仍在所依麁重受之列。",
+            "terms": [
+              {
+                "term": "果已成滿",
+                "explanation": "已經給予果報。"
+              },
+              {
+                "term": "無明行",
+                "explanation": "十二緣起中的過去二支。"
+              },
+              {
+                "term": "種子",
+                "explanation": "識中能生起後果的功能。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38361,7 +39700,7 @@
       "sentence_id": "T16n0676_003_p0130_s009",
       "source_text": "四者、果未成滿麁重受。",
       "source_hash": "sha256:12a52a82c6df",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38397,6 +39736,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第四、果未成滿麁重受。",
+            "colloquial_translation": "第四種是果報還沒成熟、屬於未來之因的感受。",
+            "dharma_analysis": "第四就果之未成說。圓測列前師以此為未與果受種子，正義則謂業、煩惱相應能感未來因受。演培云由現在的煩惱、業，能感未來的因受，未與果故名果未成滿。四種至此列完：前二約所依分色心，後二約果分已未。合前三項即為經所標四種所依麁重受。佛以已成、未成相對，使現受與來因一併列入。",
+            "terms": [
+              {
+                "term": "果未成滿",
+                "explanation": "尚未給予果報。"
+              },
+              {
+                "term": "因受",
+                "explanation": "能感後果的受。"
+              },
+              {
+                "term": "種子",
+                "explanation": "識中能生起後果的功能。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38404,7 +39773,7 @@
       "sentence_id": "T16n0676_003_p0130_s010",
       "source_text": "果已成滿受者，謂現在受。",
       "source_hash": "sha256:dc5eb33558bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38440,6 +39809,28 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "果已成滿的受，就是現在的受。",
+            "colloquial_translation": "所謂果報已經成熟的感受，指的就是眼前這一生正在領受的感受。",
+            "dharma_analysis": "佛逐難重釋。圓測云初是宿業所得現在果受。演培亦云前者是現在果受、後者是未來因受。經以「現在受」三字點明果已成滿的所指，即由往昔之業招得、今世身心上實受的苦樂，非尚在造因階段者。",
+            "terms": [
+              {
+                "term": "現在受",
+                "explanation": "現世正在領受的果報受。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38447,7 +39838,7 @@
       "sentence_id": "T16n0676_003_p0130_s011",
       "source_text": "果未成滿受者，謂未來因受。",
       "source_hash": "sha256:44514d1dee4f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38483,6 +39874,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "果未成滿的受，就是作為未來之因的受。",
+            "colloquial_translation": "所謂果報尚未成熟的感受，指的是會招致將來果報、作為種因的感受。",
+            "dharma_analysis": "次釋未成滿。圓測云後是能感未來異熟的業煩惱相應受，為未來果之因，故言未來因受。演培亦云由現在煩惱與業能感未來，未與果故。此受現雖生起，其果尚在後世，故就其感果的功能而名因受。",
+            "terms": [
+              {
+                "term": "未來因受",
+                "explanation": "能招感未來果報的受。"
+              },
+              {
+                "term": "異熟",
+                "explanation": "由過去業因所感、異時成熟的果報。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38490,7 +39907,7 @@
       "sentence_id": "T16n0676_003_p0130_s012",
       "source_text": "彼果境界受，亦有四種：一者、依持受；",
       "source_hash": "sha256:23309ab68b8d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38526,6 +39943,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti",
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "那果境界受，也有四種：第一、依持受；",
+            "colloquial_translation": "以外境為對象的那類感受，同樣分四種：頭一種是緣著所依託的世界而起的感受；",
+            "dharma_analysis": "佛轉列彼果境界受的四種。演培云依持受是緣器世界的受，以器世界為一切之所依持。圓測釋下文「領受共有」時，亦指器世界受即經中所說的依持受。器世間為眾生身命之所託，故四種之中首舉此項。經文先總標彼果境界受有四，再逐一列出名目，與所依受四種的列法相同。",
+            "terms": [
+              {
+                "term": "依持受",
+                "explanation": "緣所依持的器世界而起的受。"
+              },
+              {
+                "term": "四種彼果境界受",
+                "explanation": "依持受、資具受、受用受、顧戀受。"
+              },
+              {
+                "term": "器世界",
+                "explanation": "有情所依止的外在世間。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38533,7 +39980,7 @@
       "sentence_id": "T16n0676_003_p0130_s013",
       "source_text": "二者、資具受；",
       "source_hash": "sha256:42d40159301a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38569,6 +40016,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第二、資具受；",
+            "colloquial_translation": "第二種是緣著生活用具而起的感受；",
+            "dharma_analysis": "次列資具受。圓測列三說：一云四受皆現行，資具受謂緣資生具受；一云緣衣、藥等受；一云如其次第，次緣衣、藥等。演培云是緣飲食等的受，以飲食等為資生所需的資具。諸說所舉物類略異，皆指維持生命的用具。此項與依持受一近一遠，皆為外緣所生。所資之物雖異，皆屬養身之具。",
+            "terms": [
+              {
+                "term": "資具受",
+                "explanation": "緣資生用具而起的受。"
+              },
+              {
+                "term": "資生具",
+                "explanation": "衣食藥物等生活所需。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38576,7 +40049,7 @@
       "sentence_id": "T16n0676_003_p0130_s014",
       "source_text": "三者、受用受；",
       "source_hash": "sha256:d3d132f5cafb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38612,6 +40085,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第三、受用受；",
+            "colloquial_translation": "第三種是在實際享用時生起的感受；",
+            "dharma_analysis": "第三列受用受。圓測三說：一云親受用衣、食等受，與前二項同緣現境；一云即是合說依持、資具二種受；一云如次第言則緣現在。演培云是緣苦、樂等的受，因依器界受用資具而有苦樂感受的不同。諸說或就所受之物、或就受用之時、或就苦樂之別立義。名同而所指因說有別，今並存。",
+            "terms": [
+              {
+                "term": "受用受",
+                "explanation": "親身受用時生起的受。"
+              },
+              {
+                "term": "現境",
+                "explanation": "眼前現前呈現、正在緣念的境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38619,7 +40118,7 @@
       "sentence_id": "T16n0676_003_p0130_s015",
       "source_text": "四者、顧戀受。",
       "source_hash": "sha256:5797e2f585d8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38655,6 +40154,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第四、顧戀受。",
+            "colloquial_translation": "第四種是回頭眷戀時生起的感受。",
+            "dharma_analysis": "四種之末。圓測三說：一云顧戀受謂緣過去前三境所生受；一云即顧財物受；一云如次第言則後緣過去。演培云是與貪相應的受，因貪而顧戀已有的財物。前三多緣現前，此項追念既往，故與貪愛最近。四種彼果境界受至此列舉完畢。前二繫於現前，後一繫於既往，次第井然。",
+            "terms": [
+              {
+                "term": "顧戀受",
+                "explanation": "眷戀所受境物而起的受。"
+              },
+              {
+                "term": "貪相應",
+                "explanation": "與貪心一起生起。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38662,7 +40187,7 @@
       "sentence_id": "T16n0676_003_p0130_s016",
       "source_text": "於有餘依涅槃界中，果未成滿受一切已滅，領彼對治明觸生受，領受共有。",
       "source_hash": "sha256:c153ff88d8f2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38720,6 +40245,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "在有餘依涅槃界中，果未成滿的受一切都已經滅除，只領受對治無明觸的明觸所生受，以及領受眾所共有的受。",
+            "colloquial_translation": "在還留有依身的涅槃境界裡，未來才會成熟的感受已經全部斷除，仍在領受的是斷惑智慧相應的感受，以及與大眾共同受用世界的感受。",
+            "dharma_analysis": "此說有餘依位中受的滅與未滅。圓測有多釋，此舉首說：未來果的業、煩惱及相應受於金剛心時已斷滅；領彼對治明觸生受是盡、無生智相應的無漏受；領受共有是共有器世界受。演培云此簡別無明觸所生受；器世間由無數有情共受用，故阿羅漢仍有。",
+            "terms": [
+              {
+                "term": "有餘依涅槃界",
+                "explanation": "煩惱斷盡而果報身尚在的涅槃。"
+              },
+              {
+                "term": "明觸生受",
+                "explanation": "與明相應的觸所引生的感受，不生貪著。"
+              },
+              {
+                "term": "領受共有",
+                "explanation": "領受眾生共同受用的器世間。"
+              },
+              {
+                "term": "無漏",
+                "explanation": "不帶煩惱雜染。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38727,7 +40286,7 @@
       "sentence_id": "T16n0676_003_p0130_s017",
       "source_text": "或復彼果已成滿受。",
       "source_hash": "sha256:3cf69f017e47",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38763,6 +40322,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "或者還有那果報已經成滿的受。",
+            "colloquial_translation": "有時也還領受過去業果已經成熟的那種感受。",
+            "dharma_analysis": "補說尚存之受。圓測首說云已成滿受中通有麁重、無麁重，無學身中但有無麁重受，故言「或」。演培云阿羅漢過去業所感果報身仍在，饑渴等苦不免，故領受彼果已成滿受。",
+            "terms": [
+              {
+                "term": "無學",
+                "explanation": "已無所應學的聖者。"
+              },
+              {
+                "term": "已成滿受",
+                "explanation": "果報已熟的現受。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38770,7 +40355,7 @@
       "sentence_id": "T16n0676_003_p0130_s018",
       "source_text": "又二種受，一切已滅。",
       "source_hash": "sha256:eae7d893ee98",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38806,6 +40391,28 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "另外那兩種受，一切都已經滅除。",
+            "colloquial_translation": "再說，前面那兩大類感受，已經全部斷盡。",
+            "dharma_analysis": "總說二受之滅。圓測首說云所依麁重受、彼果境界受皆已除斷。演培亦云二受所有的差別諸受悉皆已滅，名一切滅。此以兩大類統攝，下句方別出所餘。",
+            "terms": [
+              {
+                "term": "二種受",
+                "explanation": "所依麁重受與彼果境界受。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38813,7 +40420,7 @@
       "sentence_id": "T16n0676_003_p0130_s019",
       "source_text": "唯現領受，明觸生受。",
       "source_hash": "sha256:1daf43602364",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38861,6 +40468,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "只是現前還領受明觸所生的受。",
+            "colloquial_translation": "唯一還在領納的，是由清明智慧相觸而生的感受。",
+            "dharma_analysis": "別出所留。圓測首說云此據漏盡所有諸受，皆名明觸所生之受。演培云指無學身中漏盡所有的諸受，為無漏受，都是明觸所生。與前句「一切已滅」合讀，滅者為有漏，留者為明觸所生。",
+            "terms": [
+              {
+                "term": "明觸生受",
+                "explanation": "與明相應的觸所引生的感受，不生貪著。"
+              },
+              {
+                "term": "漏盡",
+                "explanation": "煩惱永盡。"
+              },
+              {
+                "term": "無漏",
+                "explanation": "不帶煩惱雜染。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38868,7 +40505,7 @@
       "sentence_id": "T16n0676_003_p0130_s020",
       "source_text": "於無餘依涅槃界中般涅槃時，此亦永滅。",
       "source_hash": "sha256:63bdef9f852b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38904,6 +40541,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "到了在無餘依涅槃界中入般涅槃的時候，這個受也永遠滅盡。",
+            "colloquial_translation": "等到進入不留任何依身的涅槃境界時，連這一份感受也永遠止息了。",
+            "dharma_analysis": "此明無餘位中所餘亦滅。圓測云無餘依中此明觸生受亦滅，或可如上所說共有受等亦滅。演培云有餘依中未滅的明觸受、共有受、彼果已成滿受等，一入無餘依涅槃界般涅槃時，就一切永滅。",
+            "terms": [
+              {
+                "term": "般涅槃",
+                "explanation": "圓滿寂滅。"
+              },
+              {
+                "term": "無餘依",
+                "explanation": "依身亦盡、無所剩餘。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38911,7 +40578,7 @@
       "sentence_id": "T16n0676_003_p0130_s021",
       "source_text": "是故說言於無餘依涅槃界中，一切諸受無餘永滅。」",
       "source_hash": "sha256:7cc18a422f34",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38947,6 +40614,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "所以才說，在無餘依涅槃界裡面，一切的受都毫無剩餘地永遠滅盡。」",
+            "colloquial_translation": "正因如此，佛曾說：進入無餘依涅槃，所有感受徹底永遠止息。」",
+            "dharma_analysis": "回結所引舊教。圓測判此為第二總結。演培亦云有餘依中所未滅的諸受至般涅槃時一切永滅，所以說一切諸受無餘永滅。首尾相應：慈氏舉教發問，佛以二類八受分判後，仍歸結於原句。",
+            "terms": [
+              {
+                "term": "無餘永滅",
+                "explanation": "毫無殘留地永遠滅盡。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38954,7 +40647,7 @@
       "sentence_id": "T16n0676_003_p0131_s001",
       "source_text": "爾時，世尊說是語已，復告慈氏菩薩曰：「善哉，善哉！",
       "source_hash": "sha256:dc1c53aac087",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -38990,6 +40683,28 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "那時，世尊說完了這番話，又告訴慈氏菩薩說：「好啊，好啊！",
+            "colloquial_translation": "佛陀講完這些之後，又對彌勒菩薩讚歎說：「太好了，太好了！",
+            "dharma_analysis": "長行將盡，佛轉為讚歎。圓測判廣說中分初廣辨止觀相、後結歎勸學，自下為第二結歎勸學。此句僅是敘述與讚語，沒有法義陳述。演培云這是讚歎當機者請問有益。",
+            "terms": [
+              {
+                "term": "善哉",
+                "explanation": "讚歎稱善之辭。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -38997,7 +40712,7 @@
       "sentence_id": "T16n0676_003_p0131_s002",
       "source_text": "善男子！",
       "source_hash": "sha256:a75defd3adf2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39029,6 +40744,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「善男子啊！",
+            "colloquial_translation": "「善良的人啊！",
+            "dharma_analysis": "佛又喚善男子，將以讚歎與勸勉收束全品所說。圓測判此段為歎問有益與顯佛同說。此句僅是稱呼，沒有法義陳述，語氣親切而鄭重，提起聽者留心。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對修善男子的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39036,7 +40772,7 @@
       "sentence_id": "T16n0676_003_p0131_s003",
       "source_text": "汝今善能依止圓滿最極清淨妙瑜伽道，請問如來。",
       "source_hash": "sha256:e4d6ddf45264",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39072,6 +40808,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "你現在善能依止圓滿、最極清淨的微妙瑜伽道，向如來請問。",
+            "colloquial_translation": "你如今很能憑藉這條圓滿、清淨到極點的妙修行道路，來向佛陀提出問題。",
+            "dharma_analysis": "佛讚當機所依之道。圓測判此為歎問有益。演培約四義釋此道：圓滿對二乘聖道但斷煩惱障而不斷所知障；最極謂超過一切餘道；清淨簡別有漏；妙謂甚深難可測度。讚其能問，所問正契修行的要道。",
+            "terms": [
+              {
+                "term": "圓滿最極清淨妙瑜伽道",
+                "explanation": "止觀雙運至圓滿、至極、清淨、微妙四義具足的修道。"
+              },
+              {
+                "term": "瑜伽",
+                "explanation": "相應的修行，指止觀之道。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39079,7 +40841,7 @@
       "sentence_id": "T16n0676_003_p0131_s004",
       "source_text": "汝於瑜伽，已得決定，最極善巧。",
       "source_hash": "sha256:d270455eb364",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39115,6 +40877,40 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "你對於瑜伽，已經得到確定的、最極的善巧。",
+            "colloquial_translation": "在這條修行道路上，你已經把握得十分堅定，熟練到了極處。",
+            "dharma_analysis": "佛印可慈氏的造詣。圓測總判此二句為歎問有益，後文方顯諸佛同說。演培云修此瑜伽道的聖者證得事邊際所緣境界，即能對此妙道發起最極善巧決定之心，故說已得決定最極善巧。",
+            "terms": [
+              {
+                "term": "決定",
+                "explanation": "確定不移。"
+              },
+              {
+                "term": "善巧",
+                "explanation": "通達熟練。"
+              },
+              {
+                "term": "事邊際",
+                "explanation": "窮盡諸法事相的所緣境。"
+              },
+              {
+                "term": "瑜伽",
+                "explanation": "相應的修行，也指瑜伽行派的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39122,7 +40918,7 @@
       "sentence_id": "T16n0676_003_p0131_s005",
       "source_text": "吾已為汝宣說圓滿最極清淨妙瑜伽道，所有一切過去、未來正等覺者，已說、當說皆亦如是。",
       "source_hash": "sha256:3cbebed99138",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39164,6 +40960,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "我已經為你宣說圓滿、最極清淨的微妙瑜伽道；一切過去、未來的正等覺者，凡是已經說過的和將要說的，也全都像這樣。",
+            "colloquial_translation": "這條圓滿清淨的妙修行道路，我已經為你講明了；不論過去諸佛曾經講的，或未來諸佛將要講的，內容都是如此。",
+            "dharma_analysis": "此顯諸佛同說。圓測云所說止觀妙道非唯我說，三世諸佛同說此義。演培亦云不特是我一佛這樣宣說，十方三世一切諸佛都作此說。佛舉過去、未來以配現在，使聽者知此道非一時一佛之私說，而為諸佛共軌，勸信之意甚明。既是諸佛同說，聞者可安心依修。",
+            "terms": [
+              {
+                "term": "正等覺者",
+                "explanation": "正確平等覺悟的佛。"
+              },
+              {
+                "term": "三世",
+                "explanation": "過去、現在、未來。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39171,7 +40993,7 @@
       "sentence_id": "T16n0676_003_p0131_s006",
       "source_text": "諸善男子、若善女人，皆應依此勇猛精進，當正修學！」",
       "source_hash": "sha256:227eb739f890",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39207,6 +41029,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "諸位善男子、善女人，全都應當依止這個道，勇猛精進，應當正確地修學！」",
+            "colloquial_translation": "一切有善根的男女，都該依著這條道路奮發努力，如實地修習！」",
+            "dharma_analysis": "佛以勸修結束長行。圓測判此為勸物修學。演培亦云此下是結勸修學。所勸對象由當機一人擴至諸善男子、善女人，可見此道不限於地上大士；勸中兼舉勇猛、精進與正修三端，勇猛言其氣，正修言其軌。",
+            "terms": [
+              {
+                "term": "勇猛精進",
+                "explanation": "奮發不懈。"
+              },
+              {
+                "term": "正修學",
+                "explanation": "依正理而修習。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39214,7 +41062,7 @@
       "sentence_id": "T16n0676_003_p0132_s001",
       "source_text": "爾時，世尊欲重宣此義，而說頌曰：",
       "source_hash": "sha256:fef69da0caa7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39250,6 +41098,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "那時，世尊想要重新宣說這個義理，就說了一首偈頌：",
+            "colloquial_translation": "這時佛陀為了把前面的意思再講一遍，便用詩偈的形式說道：",
+            "dharma_analysis": "長行既畢，轉入重頌。圓測判此品初釋止觀、後依教奉持，正釋中又分長行與重頌，此為以頌重說中的發起頌文。此句僅是敘述，沒有法義陳述。",
+            "terms": [
+              {
+                "term": "重宣",
+                "explanation": "再次宣說。"
+              },
+              {
+                "term": "頌",
+                "explanation": "偈頌，以韻語攝義。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39257,7 +41130,7 @@
       "sentence_id": "T16n0676_003_p0133_s001",
       "source_text": "「於法假立瑜伽中，若行放逸失大義；",
       "source_hash": "sha256:4abe4fe8a790",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39297,6 +41170,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「對於依假名安立的法，在瑜伽之中，如果行事放逸，就會失去重大的利益；",
+            "colloquial_translation": "「面對佛以名言施設的教法和修行道路，倘若散漫懈怠，便會錯失最大的好處；",
+            "dharma_analysis": "首頌先舉失。圓測云顯依法瑜伽違順得失：於十二部教假安立法所說瑜伽止觀道中若行放逸，失大義大涅槃果。演培亦云若菩薩於此教、道行有放逸，就失去重大的義利，即大涅槃果。法假安立點明教法是依言施設。",
+            "terms": [
+              {
+                "term": "法假立",
+                "explanation": "依名言施設的教法。"
+              },
+              {
+                "term": "放逸",
+                "explanation": "縱逸不勤。"
+              },
+              {
+                "term": "大義",
+                "explanation": "大涅槃果。"
+              },
+              {
+                "term": "瑜伽",
+                "explanation": "相應的修行，指止觀之道。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39304,7 +41215,7 @@
       "sentence_id": "T16n0676_003_p0133_s002",
       "source_text": "依止此法及瑜伽，若正修行得大覺。",
       "source_hash": "sha256:281e97a81df4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39340,6 +41251,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "依止這法以及瑜伽，如果正確修行，就得到大覺悟。",
+            "colloquial_translation": "倘若依靠這教法和修行道路如實用功，便能獲得至高的覺悟。",
+            "dharma_analysis": "前舉失，此舉得。圓測云若依此教及依止觀正修行，得大菩提。演培亦云能依之而正修行就可以證得大覺，即大菩提果。兩句一失一得，所依同為教與道二者，差別只在行之放逸與正修；涅槃與菩提分屬兩頌，合而為二果。",
+            "terms": [
+              {
+                "term": "大覺",
+                "explanation": "大菩提果。"
+              },
+              {
+                "term": "正修行",
+                "explanation": "依理如實修習。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "佛的覺悟。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39347,7 +41292,7 @@
       "sentence_id": "T16n0676_003_p0133_s003",
       "source_text": "見有所得求免離，若謂此見為得法，慈氏彼去瑜伽遠，譬如大地與虛空。",
       "source_hash": "sha256:8c20355573cb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39389,6 +41334,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "見到有所得，而想求得免脫遠離；如果認為這種見解就是得法，慈氏啊，那樣的人離瑜伽很遙遠，就像大地與虛空一樣。",
+            "colloquial_translation": "抱著「我有所獲得」的看法去求解脫，還以為這看法本身就是得了法，彌勒啊，這種人離真正的修行之路，遠得像地面到天空。",
+            "dharma_analysis": "此頌明有所得之失。圓測謂依止觀推尋見有所得，若執此見為所得法，免生死難而去瑜伽遠，如大地之與虛空；又引思益經說以心分別則諸法皆邪，並云今經於諸喻但舉初喻。演培亦云如此執著，求解脫不特很難，且亦無有是處。",
+            "terms": [
+              {
+                "term": "有所得",
+                "explanation": "執有實法可得。"
+              },
+              {
+                "term": "去瑜伽遠",
+                "explanation": "與相應之道相距甚遠。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39396,7 +41367,7 @@
       "sentence_id": "T16n0676_003_p0133_s004",
       "source_text": "利生堅固而不作，悟已勤修利有情，智者作此窮劫量，便得最上離染喜。",
       "source_hash": "sha256:e3a5a0d7ad5b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39442,6 +41413,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "堅固地利益眾生而不起造作分別；悟了這個道理以後，勤修利樂有情的事業，智者這樣做盡劫數之量，便得到最上的離染喜樂。",
+            "colloquial_translation": "恆常堅定地利益眾生，心裡卻不存「我在利益他」的念頭；領悟這一點後勤懇地為眾生做事，智者長久如此直到無數劫，就獲得最高的清淨喜悅。",
+            "dharma_analysis": "此頌明化生離染之德。圓測謂菩薩大悲堅固，利益眾生而不作我能利益、彼是所利之念，無有能所；悟此理者勤修利有情事乃至窮劫，得最上離染喜樂。演培亦云從大悲出發利益眾生，自他能所一切皆泯。不作者，不是不做利生之事，而是不起能所分別。",
+            "terms": [
+              {
+                "term": "不作",
+                "explanation": "不起能利所利的分別。"
+              },
+              {
+                "term": "能所",
+                "explanation": "能利益者與所利益者。"
+              },
+              {
+                "term": "離染喜",
+                "explanation": "遠離貪染執著後生起的輕安喜樂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39449,7 +41450,7 @@
       "sentence_id": "T16n0676_003_p0133_s005",
       "source_text": "若人為欲而說法，彼名捨欲還取欲，愚癡得法無價寶，反更遊行而乞匃。",
       "source_hash": "sha256:7abd015103bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39491,6 +41492,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "如果有人為了貪欲而宣說佛法，這叫做捨棄了欲又回頭攝取欲；愚癡的人得到佛法這樣的無價之寶，反而還四處遊走去乞討。",
+            "colloquial_translation": "要是有人為了私欲去講法，那等於剛丟開欲望又把它撿回來；糊塗人拿到了佛法這件無價珍寶，卻反倒到處去當乞丐。",
+            "dharma_analysis": "此頌明為欲說法之失。圓測兩解：一謂為求名聞利養為人說法，言中說法名為捨欲、心貪名利名還取欲，得無價法寶而反求世間名利；又解若人為欲取空而說法，名捨有還復著空，不解教意反生空執。演培亦約名聞利養釋之，喻如癡人得寶反向街頭乞食。",
+            "terms": [
+              {
+                "term": "捨欲取欲",
+                "explanation": "表面捨欲而實取名利。"
+              },
+              {
+                "term": "無價寶",
+                "explanation": "正法。"
+              },
+              {
+                "term": "乞匃",
+                "explanation": "乞討。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39498,7 +41529,7 @@
       "sentence_id": "T16n0676_003_p0133_s006",
       "source_text": "於諍諠雜戲論著，應捨發起上精進，為度諸天及世間，於此瑜伽汝當學！」",
       "source_hash": "sha256:e977ed50a28d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39534,6 +41565,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "對於諍論、喧鬧、雜染的戲論與執著，應當捨棄，發起上等的精進；為了度脫諸天和世間眾生，你應當修學這瑜伽！」",
+            "colloquial_translation": "爭辯、吵嚷、無益的言談和執著，都要放下，鼓起最強的勤勇；為了救度天上人間的眾生，你該好好修習這條道路！」",
+            "dharma_analysis": "末頌勸捨著利生。圓測判此為捨著利生德：應捨諍論諠雜戲論，發起增上勇猛精進，為度世間而勤修止觀。演培亦云利他行者於諍論、諠雜、戲論取著應完全捨而不執，發起精進去修妙瑜伽道，若不捨一切執著，難成就自己的功作。重頌至此收束。",
+            "terms": [
+              {
+                "term": "諍諠雜戲論",
+                "explanation": "爭論喧雜與無益言說。"
+              },
+              {
+                "term": "上精進",
+                "explanation": "增上勇猛的勤行。"
+              },
+              {
+                "term": "戲論",
+                "explanation": "無益而增長分別的言說與思想。"
+              },
+              {
+                "term": "瑜伽",
+                "explanation": "相應的修行，也指瑜伽行派的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39541,7 +41606,7 @@
       "sentence_id": "T16n0676_003_p0134_s001",
       "source_text": "爾時，慈氏菩薩復白佛言：「世尊！",
       "source_hash": "sha256:e3f5a019f3c3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39577,6 +41642,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "那時，慈氏菩薩又對佛說：「世尊！",
+            "colloquial_translation": "這時彌勒菩薩再向佛陀請問：「敬愛的世尊啊！",
+            "dharma_analysis": "慈氏最後一次啟請。圓測判自下第三依教奉持分，先問後答，此即慈氏請問如來。此句僅是敘述與呼告，沒有法義陳述。此下由修行轉到受持之事。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "對佛的尊稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39584,7 +41670,7 @@
       "sentence_id": "T16n0676_003_p0134_s002",
       "source_text": "於是解深密法門中，當何名此教？",
       "source_hash": "sha256:a873a35d26bd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39620,6 +41706,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "在這解深密法門當中，應當給這個教法取什麼名稱呢？",
+            "colloquial_translation": "這部闡明深密的法門裡，您所說的教導該叫什麼名字呢？",
+            "dharma_analysis": "慈氏問教名。圓測云問有二意，一問教名、二問奉持，此為其一。演培云慈氏雖已明瞭所詮教義，而能詮教名未明，故特請示。此句僅是發問，名稱待佛開示。",
+            "terms": [
+              {
+                "term": "解深密法門",
+                "explanation": "開解佛所說甚深隱密義理的教法門徑。"
+              },
+              {
+                "term": "能詮",
+                "explanation": "能表達義理的名言。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39627,7 +41739,7 @@
       "sentence_id": "T16n0676_003_p0134_s003",
       "source_text": "我當云何奉持？」",
       "source_hash": "sha256:e894add48df1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39659,6 +41771,28 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "我應當怎樣受持奉行呢？」",
+            "colloquial_translation": "我又該依照什麼方式來接受和實踐它呢？」",
+            "dharma_analysis": "慈氏續問奉持之法。圓測判此為二問中的第二問。演培亦云怎樣奉持這教法尚未明白，故特請示。此句僅是發問，語意承上，由名而及行。",
+            "terms": [
+              {
+                "term": "奉持",
+                "explanation": "恭敬受持而行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39666,7 +41800,7 @@
       "sentence_id": "T16n0676_003_p0135_s001",
       "source_text": "佛告慈氏菩薩曰：「善男子！",
       "source_hash": "sha256:2a7f67a8c397",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39698,6 +41832,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "佛告訴慈氏菩薩說：「善男子啊！",
+            "colloquial_translation": "佛陀回答彌勒菩薩：「善良的人啊！",
+            "dharma_analysis": "佛答其問。圓測判自下第二對問正答，先正答二問，後歎教勝利。此句僅是敘述與稱呼，沒有法義陳述，語氣親切鄭重。下文隨即舉出教名與奉持之法。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對修善男子的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39705,7 +41860,7 @@
       "sentence_id": "T16n0676_003_p0135_s002",
       "source_text": "此名瑜伽了義之教，於此瑜伽了義之教汝當奉持。」",
       "source_hash": "sha256:7e3762b7f1a5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39741,6 +41896,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "這個叫做瑜伽了義的教法，對於這瑜伽了義之教，你應當受持奉行。」",
+            "colloquial_translation": "這套教導名為「瑜伽了義之教」，你要依著這個瑜伽了義教去領受實踐。」",
+            "dharma_analysis": "一答兼答二問。圓測判此為正答二問。演培云佛一方告訴他叫做什麼教名，一方又指示他如何奉持。了義者，義理究竟明了，不須另作別解；名既以瑜伽了義立，奉持即依此名而行，名與行合一。",
+            "terms": [
+              {
+                "term": "瑜伽了義之教",
+                "explanation": "明了究竟的止觀教法。"
+              },
+              {
+                "term": "了義",
+                "explanation": "義理究竟明了。"
+              },
+              {
+                "term": "瑜伽",
+                "explanation": "相應的修行，指止觀之道。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39748,7 +41933,7 @@
       "sentence_id": "T16n0676_003_p0136_s001",
       "source_text": "說此瑜伽了義教時，於大會中，有六百千眾生，發阿耨多羅三藐三菩提心；",
       "source_hash": "sha256:d63753d9fe06",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39791,6 +41976,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "宣說這瑜伽了義之教的時候，在大會中有六十萬眾生發起了無上正等正覺之心；",
+            "colloquial_translation": "佛陀講完這瑜伽了義教時，法會裡有六十萬名眾生立下了求無上覺悟的大志；",
+            "dharma_analysis": "以下明聞教勝益。圓測判此為歎教勝利，列四種：發菩提心、遠塵離垢得法眼淨、諸漏永盡心得解脫、獲得廣大瑜伽作意。演培亦云聞法者中眾生、聲聞、菩薩各得勝利，此第一為眾生所得的發心勝利。六百千即六十萬。可見正教一宣，聞者發心之廣。",
+            "terms": [
+              {
+                "term": "發阿耨多羅三藐三菩提心",
+                "explanation": "發起求無上覺的心。"
+              },
+              {
+                "term": "歎教勝利",
+                "explanation": "讚歎聞教所得利益。"
+              },
+              {
+                "term": "瑜伽",
+                "explanation": "相應的修行，也指瑜伽行派的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39798,7 +42013,7 @@
       "sentence_id": "T16n0676_003_p0136_s002",
       "source_text": "三百千聲聞，遠塵離垢，於諸法中，得法眼淨；",
       "source_hash": "sha256:96ca5996db41",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39841,6 +42056,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "三十萬聲聞遠離塵垢，在一切法上得到法眼清淨；",
+            "colloquial_translation": "另有三十萬名聲聞遠離了煩惱的塵垢，對諸法生起清淨的法眼；",
+            "dharma_analysis": "第二勝利屬聲聞。圓測判此為遠塵離垢得法眼淨。演培云有約三十萬聲聞聽聞了義教後，遠離現行煩惱的塵、除去煩惱種子的垢，而得法眼淨，即見四聖諦。塵約現行、垢約種子，兩字各有所指。",
+            "terms": [
+              {
+                "term": "遠塵離垢",
+                "explanation": "遠離煩惱現行與種子。"
+              },
+              {
+                "term": "法眼淨",
+                "explanation": "清淨見四諦之眼。"
+              },
+              {
+                "term": "種子",
+                "explanation": "識中能生起後果的功能。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39848,7 +42093,7 @@
       "sentence_id": "T16n0676_003_p0136_s003",
       "source_text": "一百五十千聲聞，諸漏永盡，心得解脫；",
       "source_hash": "sha256:4bd9f0481068",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39891,6 +42136,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "十五萬聲聞諸漏永遠滅盡，心得解脫；",
+            "colloquial_translation": "又有十五萬名聲聞把一切煩惱永遠斷盡，心獲得了解脫；",
+            "dharma_analysis": "第三勝利亦屬聲聞而位更高。圓測判此為諸漏永盡心得解脫，云此三利如前已釋。演培云漏是煩惱的別名，主要是愛與無明：永盡愛漏得心解脫，永盡無明漏得慧解脫。此與前項同為聲聞，而深淺不同：前得見道，此則漏盡。",
+            "terms": [
+              {
+                "term": "漏",
+                "explanation": "煩惱的別名。"
+              },
+              {
+                "term": "心解脫",
+                "explanation": "斷除貪愛煩惱後，心獲得自在解脫。"
+              },
+              {
+                "term": "慧解脫",
+                "explanation": "斷無明而慧得解脫。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39898,7 +42173,7 @@
       "sentence_id": "T16n0676_003_p0136_s004",
       "source_text": "七十五千菩薩，獲得廣大瑜伽作意。",
       "source_hash": "sha256:4610c25c1492",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39941,6 +42216,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "七萬五千菩薩獲得廣大的瑜伽作意。",
+            "colloquial_translation": "還有七萬五千位菩薩得到了廣大的止觀用心。",
+            "dharma_analysis": "第四勝利屬菩薩。圓測云人法二空名廣大，止觀二道名瑜伽，菩薩獲得緣二空性的止觀作意；又對照諸論所列果利，謂此瑜伽作意義當無生法忍。演培亦云廣大指人法二空說，瑜伽即止觀二道。",
+            "terms": [
+              {
+                "term": "廣大瑜伽作意",
+                "explanation": "緣人法二空的止觀作意。"
+              },
+              {
+                "term": "作意",
+                "explanation": "使心注意所緣。"
+              },
+              {
+                "term": "無生法忍",
+                "explanation": "安住於諸法不生之理的智忍。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -39948,7 +42253,7 @@
       "sentence_id": "T16n0676_003_p0137_s001",
       "source_text": "解深密經卷第三",
       "source_hash": "sha256:909a6b2fddaa",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -39980,6 +42285,25 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "《解深密經》第三卷到此。",
+            "colloquial_translation": "以上是《解深密經》的第三卷。",
+            "dharma_analysis": "此為卷三的尾題，標明本卷到此終了。它不是佛所說法的內容，沒有法義陳述；作用在分卷記次，使讀誦受持者知道章段的起訖。經名「解深密」意謂解釋甚深密意。",
+            "terms": [
+              {
+                "term": "解深密經",
+                "explanation": "開解甚深隱密義理的大乘經典，玄奘譯。"
+              }
+            ]
+          }
         }
       ]
     }
