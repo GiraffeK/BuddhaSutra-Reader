@@ -5,7 +5,7 @@
  "state": "awaiting_review",
  "current_segment": 9,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經 → 妙法蓮華經（使用者 2026-12-22 裁示法華改給 Claude 線；2026-12-24 12:02 裁示維持 Sonnet 5.6 High 建包推送開工）；開工由第67號開工訊息觸發，未收到開工訊息前不得處理本經任何批次",
- "last_msg_read": 84,
+ "last_msg_read": 85,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -72,7 +72,8 @@
     "segment": 9,
     "actual_model": "Sonnet 5.6",
     "actual_effort": "High",
-    "reported_at_segment_start": "msg-084 開工時依本地對話紀錄查得 claude-sonnet-5-6 / high（2026-12-24T11:57Z），與指定相符；上傳前 12:19Z 再查相符；本項於段末上傳時寫入"
+    "reported_at_segment_start": "msg-084 開工時依本地對話紀錄查得 claude-sonnet-5-6 / high（2026-12-24T11:57Z），與指定相符；上傳前 12:19Z 再查相符；本項於段末上傳時寫入",
+    "reported_at_verdict_pickup_085": "msg-085：實際 claude-sonnet-5-6 / high（2026-12-24T12:33Z 依本地對話紀錄查得，上傳前 12:39Z 再查相符），與指定相符；本項於返工上傳時寫入"
    }
   ]
  },
@@ -885,7 +886,46 @@
     "self_found": "上傳前自查另改：改寫預述下文或下句的法義約40句；建檔器自動補名相有字面誤配（「遺漏」之漏解作煩惱、「一人一事」配到人一、善男子與如是等非本句名相），第161至180批已排除並重建；其他無著落名相刪改十餘條；180批第15句把《法華論》語誤作蕅益自語之行文已改為引述；162批第5句與169批第14句直譯改正；171批一度建檔失敗未出檔，已補建",
     "limits": "不少句初稿低於字數下限，以追加無歸屬的觀察補足，其中有屬引申或套語者，未逐句重審；偈頌處多不掛大師歸屬，insufficient_excerpt 句數偏多；直譯逐句通讀過，白話未另行整段通讀；法數首見以數詞樣式掃描加目視核對，可能有遺漏",
     "alignment_selfcheck": "引據 133 條以句文與引文並列方式目視回對一遍（長引文僅看首尾；其後177批第13句補引1條），另以腳本查逐字、品範圍；少數引據在法義中以轉述呈現而非直引；未逐條重讀引文所在段落全文",
-    "characterisation_selfcheck": "引據定性於上述目視回對時一併看過，另逐句對讀300句直譯與經文；屬目視判斷，非機械驗證"
+    "characterisation_selfcheck": "引據定性於上述目視回對時一併看過，另逐句對讀300句直譯與經文；屬目視判斷，非機械驗證",
+    "rework_msg_085": {
+     "actual_model": "Sonnet 5.6 / High",
+     "batches": [
+      "171",
+      "174",
+      "177",
+      "179"
+     ],
+     "attribution_gate": [
+      "掃描 2700 句（第1至9段合併）",
+      "C 無內容歸屬尾巴：0 句",
+      "A 無引據卻有歸屬：0 句",
+      "R 重複歸屬尾巴（>=3 句）：0 種",
+      "閘門通過"
+     ],
+     "counts_rework_batches": "60 句；點名歸屬 9 句、無引據歸屬 0 句；引據 12 條（逐字回對本句摘錄 12/12）；insufficient_excerpt 51 句",
+     "counts_segment9": "300 句；點名歸屬 91 句、無引據歸屬 0 句；引據 129 條（逐字回對本句摘錄 129/129）；insufficient_excerpt 209 句",
+     "verdict_items_fixed": [
+      "171 p0008_s006：法義窮舉八解脫八項，名相立條",
+      "174 p0023_s008：有頂天改為三界最高之天（非想非非想處），法義刪色界之頂、色究竟處",
+      "174 p0023_s012：引據改為 X32n0616#3286 四個判釋段（含「能聞內外，即天耳」），法義照引文用語；「聽之而不著」註明語出前偈；有頂天同改",
+      "177 p0026_s023：有頂改三界最高處，法義改「直達三界之頂」並修層次敘述",
+      "179 p0030_s006：有頂改正；刪智顗身根章整段引據（含前句肉身用半句及全章總判），本句摘錄無其他逐句判語，改無歸屬闡釋",
+      "179 p0032_s004：有頂改正，蕅益引據保留",
+      "179 p0033_s003：法義列四辨、名相補義辨與樂說辨，引文補至樂說辨句（見 verdict_item_7_note）",
+      "179 p0032_s006：刪蕅益總判引據與「圓現」語及名相，只就未得無漏而清淨常體已能映現立論"
+     ],
+     "verdict_item_7_note": "裁決示例以「諸所說法隨義趣皆與實相不相違背」配樂說辨；吉藏 T34n1721#3277 原文為「『三千大千世界』下，第四、知機，即是樂說辨也」，樂說辨屬其後知機之文，不配本句任何一語。依引據規則照原文寫：本句三語配法、義、辭三辨，樂說辨註明繫於知機一段。請裁示是否另有依據",
+     "self_check_other": [
+      "171批第15句：蕅益引據為「自往、分座、勸他」三事總判，屬總判掛單句，撤引據與歸屬，名位詞條一併刪",
+      "177批第12句：六根首次列名補齊；第13句補「今持經人隨分有之」",
+      "179批第3句：彌樓山名相刪「七金山之一」（未窮舉之法數）",
+      "179批第5句：「世間六道」改「世間眾生」（本句前文未列六道）",
+      "179批第8句：改寫巢狀引號一句"
+     ],
+     "same_error_outside_returned_batches": "有頂誤釋「色界最高天」另見第173批第7句（p0018_s002）、第175批第9句（p0024_s010）名相。裁決限定只重交四批，未改，請組裝時一併修或指示重交",
+     "alignment_selfcheck": "四批改動句的引據調出引文與法義並列目視回對；屬目視判斷，非機械驗證",
+     "characterisation_selfcheck": "四批通讀法義與名相，查有頂界別、總判掛單句、引文與主張對位、法數詞（以數詞樣式掃描加目視）；未重新逐句比對直譯與白話"
+    }
    }
   },
   {
@@ -2456,8 +2496,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-171.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-085 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "172": {
    "segment": 9,
@@ -2483,8 +2523,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-174.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-085 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "175": {
    "segment": 9,
@@ -2510,8 +2550,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-177.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-085 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "178": {
    "segment": 9,
@@ -2528,8 +2568,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-179.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-085 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "180": {
    "segment": 9,
