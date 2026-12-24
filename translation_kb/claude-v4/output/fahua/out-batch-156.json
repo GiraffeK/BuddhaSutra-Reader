@@ -1,0 +1,578 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T09n0262",
+ "batch_no": 156,
+ "prompt_version": "v4.2",
+ "model": "Sonnet 5.6",
+ "effort": "High",
+ "entries": [
+  {
+   "sentence_id": "T09n0262_005_p0052_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "ouyi_fahua_huiyi",
+    "jizang_fahua_yishu"
+   ],
+   "content": {
+    "literal_translation": "你們應當相信理解如來誠實真切的話。」",
+    "colloquial_translation": "你們要相信、要領會如來誠實不虛的話。」",
+    "dharma_analysis": "佛將開壽量，先誡聽者信解誠諦之語。蕅益智旭《妙法蓮華經台宗會義》釋「誠諦」云：「誠是忠誠，諦是審實，不欺於物，言則詣真。」吉藏《法華義疏》分信與解：「勸始行者令信，深悟者令解。」",
+    "terms": [
+     {
+      "term": "信解",
+      "explanation": "相信而又理解。"
+     },
+     {
+      "term": "誠諦",
+      "explanation": "忠誠審實。"
+     },
+     {
+      "term": "始行",
+      "explanation": "初入修行者。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "ouyi_fahua_huiyi",
+     "paragraph_ref": "X32n0616#2906",
+     "quote": "誠是忠誠，諦是審實，不欺於物，言則詣真。",
+     "supports": "蕅益智旭《妙法蓮華經台宗會義》：解誠諦二字"
+    },
+    {
+     "master_id": "jizang_fahua_yishu",
+     "paragraph_ref": "T34n1721#3074",
+     "quote": "勸信解者，勸始行者令信，深悟者令解。",
+     "supports": "吉藏《法華義疏》：解勸信解對始行與深悟"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「汝等當信解如來誠諦之語」。",
+    "q3_attribution": "蕅益智旭《妙法蓮華經台宗會義》引句回對 X32n0616#2906「誠是忠誠，諦是審實，不欺於物，言則詣真。」；吉藏《法華義疏》引句回對 T34n1721#3074「勸信解者，勸始行者令信，深悟者令解。」。",
+    "q4_landing": "法義落在「等當信解如來誠諦之語。」」，未引入後文。",
+    "q5_terms": "專名清單：信解→已釋；誠諦→已釋；始行→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T09n0262_005_p0052_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jizang_fahua_yishu"
+   ],
+   "content": {
+    "literal_translation": "又告訴大眾：「你們應當相信理解如來誠實真切的話。」",
+    "colloquial_translation": "佛又對大家說：「你們要相信、要領會如來誠實不虛的話。」",
+    "dharma_analysis": "同一誡語再度宣說。吉藏《法華義疏》分說「誠」「諦」二字：「佛心實為誠，所明壽量事實為諦。」說者之心真實，所說之事亦真實，兩者俱足，故聞者可以放心信受。重說一次，誡意益切。",
+    "terms": [
+     {
+      "term": "誠",
+      "explanation": "說者之心真實。"
+     },
+     {
+      "term": "諦",
+      "explanation": "所說之事真實。"
+     },
+     {
+      "term": "信解",
+      "explanation": "相信而又理解。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jizang_fahua_yishu",
+     "paragraph_ref": "T34n1721#3074",
+     "quote": "佛心實為誠，所明壽量事實為諦。",
+     "supports": "吉藏《法華義疏》：解佛心實為誠、事實為諦"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「復告大眾」；2「汝等當信解如來誠諦之語」。",
+    "q3_attribution": "吉藏《法華義疏》引句回對 T34n1721#3074「佛心實為誠，所明壽量事實為諦。」。",
+    "q4_landing": "法義落在「等當信解如來誠諦之語。」」，未引入後文。",
+    "q5_terms": "專名清單：誠→已釋；諦→已釋；信解→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T09n0262_005_p0052_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "jizang_fahua_yishu"
+   ],
+   "content": {
+    "literal_translation": "又再告訴各位大眾：「你們應當相信理解如來誠實真切的話。」",
+    "colloquial_translation": "佛第三次對大眾說：「你們要相信、要領會如來誠實不虛的話。」",
+    "dharma_analysis": "佛三度誡信。吉藏《法華義疏》明其所以：「「為尊重法故慇懃至三」。又受法者有三根，是故三說。」一誡不足而至於三，所重在法；聽者根性有別，反覆叮嚀使各得其受。三度之言，字句全同。",
+    "terms": [
+     {
+      "term": "三根",
+      "explanation": "上、中、下三種根器。"
+     },
+     {
+      "term": "慇懃",
+      "explanation": "懇切周到。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "jizang_fahua_yishu",
+     "paragraph_ref": "T34n1721#3074",
+     "quote": "所以三勸令信者，《智度論》第百卷云「為尊重法故慇懃至三」。又受法者有三根，是故三說。",
+     "supports": "吉藏《法華義疏》：解尊重法故慇懃至三、三根故三說"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「又復告諸大眾」；2「汝等當信解如來誠諦之語」。",
+    "q3_attribution": "吉藏《法華義疏》引句回對 T34n1721#3074「所以三勸令信者，《智度論》第百卷云「為尊重法故慇懃至三」。又受法者有三根，是故三說。」。",
+    "q4_landing": "法義落在「等當信解如來誠諦之語。」」，未引入後文。",
+    "q5_terms": "專名清單：三根→已釋；慇懃→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T09n0262_005_p0053_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "這時菩薩大眾，以彌勒為首，合掌稟告佛說：「世尊！",
+    "colloquial_translation": "這時大菩薩們由彌勒帶頭，合掌對佛說：「世尊！",
+    "dharma_analysis": "大眾受誡之後，以彌勒為首合掌啟白。彌勒先前發問，今仍代眾陳詞；合掌呼「世尊」，以恭敬之儀承佛三誡。受誡與啟請相接，次第井然。",
+    "terms": [
+     {
+      "term": "上首",
+      "explanation": "領頭者。"
+     },
+     {
+      "term": "合掌",
+      "explanation": "雙手合十致敬。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「是時菩薩大眾」；2「彌勒為首」；3「合掌白佛言」；4「世尊」。",
+    "q3_attribution": "本句所附註疏段落（T34n1718#672、T34n1718#673、T34n1718#674、X32n0616#2907、X32n0616#2908、X32n0616#2909、T34n1721#830、T34n1721#831、T34n1721#832）未見直接判釋此句者，不掛任何歸屬。",
+    "q4_landing": "法義落在「首，合掌白佛言：「世尊！」，未引入後文。",
+    "q5_terms": "專名清單：上首→已釋；合掌→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T09n0262_005_p0053_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "ouyi_fahua_huiyi"
+   ],
+   "content": {
+    "literal_translation": "但願您宣說它，我們一定相信接受佛的話。」",
+    "colloquial_translation": "懇請您講出來，我們一定相信並接受佛的話。」",
+    "dharma_analysis": "菩薩應誡請說，並表信受之誠。蕅益智旭《妙法蓮華經台宗會義》云：「菩薩既秉誠誡，不敢致疑，說必信受也。」前之疑情至此轉為專心信受，請說的條件已具。大眾所求專一在聞法。",
+    "terms": [
+     {
+      "term": "唯願",
+      "explanation": "只願、懇請。"
+     },
+     {
+      "term": "信受",
+      "explanation": "相信領受。"
+     },
+     {
+      "term": "菩薩",
+      "explanation": "發求佛道之心、自利利他的修行者。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "ouyi_fahua_huiyi",
+     "paragraph_ref": "X32n0616#2909",
+     "quote": "菩薩既秉誠誡，不敢致疑，說必信受也。",
+     "supports": "蕅益智旭《妙法蓮華經台宗會義》：解秉誡不敢致疑故說必信受"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「唯願說之」；2「我等當信受佛語」。",
+    "q3_attribution": "蕅益智旭《妙法蓮華經台宗會義》引句回對 X32n0616#2909「菩薩既秉誠誡，不敢致疑，說必信受也。」。",
+    "q4_landing": "法義落在「說之，我等當信受佛語。」」，未引入後文。",
+    "q5_terms": "專名清單：唯願→已釋；信受→已釋；菩薩→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T09n0262_005_p0053_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "像這樣稟告三次以後，又說：「但願您宣說它，我們一定相信接受佛的話。」",
+    "colloquial_translation": "這樣請求了三遍以後，他們又說：「懇請您講出來，我們一定相信並接受佛的話。」",
+    "dharma_analysis": "菩薩三請之後復重請。請說而至於再三、復加一言，見其求法心切；所許「當信受佛語」一如前言，前後一致。請者之誠，於此可見。至此四請既畢。眾人求聞之心始終不退。求法者的懇切，在反覆啟請中表露無遺。",
+    "terms": [
+     {
+      "term": "三白",
+      "explanation": "稟告三次。"
+     },
+     {
+      "term": "信受",
+      "explanation": "相信領受。"
+     },
+     {
+      "term": "菩薩",
+      "explanation": "發求佛道之心、自利利他的修行者。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「如是三白已」；2「復言」；3「唯願說之」；4「我等當信受佛語」。",
+    "q3_attribution": "本句所附註疏段落（T34n1718#735、T34n1718#736、T34n1718#737、X32n0616#2907、X32n0616#2908、X32n0616#2909、T34n1721#1079、T34n1721#1080、T34n1721#1081）未見直接判釋此句者，不掛任何歸屬。",
+    "q4_landing": "法義落在「說之，我等當信受佛語。」」，未引入後文。",
+    "q5_terms": "專名清單：三白→已釋；信受→已釋；菩薩→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T09n0262_005_p0054_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "zhiyi_fahua_wenju",
+    "jizang_fahua_yishu"
+   ],
+   "content": {
+    "literal_translation": "那時世尊知道各位菩薩再三請求不停，就告訴他們說：「你們仔細聽，如來祕密神通的力量。",
+    "colloquial_translation": "這時世尊知道菩薩們一再請求、不肯罷休，就對他們說：「你們好好聽著，這是如來祕密神通的力量。",
+    "dharma_analysis": "佛知三請不止，命諦聽而標所說：如來祕密神通之力。智顗《妙法蓮華經文句》云：「一身即三身名為「祕」，三身即一身名為「密」」。吉藏《法華義疏》云：「昔未曾說稱之為祕，所祕之法甚深故名為密」。二家分別就身與法解祕密。",
+    "terms": [
+     {
+      "term": "諦聽",
+      "explanation": "仔細聽。"
+     },
+     {
+      "term": "祕密",
+      "explanation": "深密而昔所未宣。"
+     },
+     {
+      "term": "神通之力",
+      "explanation": "佛自在的作用。"
+     },
+     {
+      "term": "三身",
+      "explanation": "法身、報身、應身。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "zhiyi_fahua_wenju",
+     "paragraph_ref": "T34n1718#1009",
+     "quote": "「祕密」者，一身即三身名為「祕」，三身即一身名為「密」，又昔所不說名為「祕」，唯佛自知名為「密」。",
+     "supports": "智顗《妙法蓮華經文句》：解祕密為一身三身相即"
+    },
+    {
+     "master_id": "jizang_fahua_yishu",
+     "paragraph_ref": "T34n1721#3076",
+     "quote": "昔未曾說稱之為祕，所祕之法甚深故名為密，實長示短因為神通，令物反本還源稱之為力。",
+     "supports": "吉藏《法華義疏》：解未曾說為祕、甚深為密"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「爾時世尊知諸菩薩三請不止」；2「而告之言」；3「汝等諦聽」；4「如來祕密神通之力」。",
+    "q3_attribution": "智顗《妙法蓮華經文句》引句回對 T34n1718#1009「「祕密」者，一身即三身名為「祕」，三身即一身名為「密」，又昔所不說名為「祕」，唯佛自知名為「密」。」；吉藏《法華義疏》引句回對 T34n1721#3076「昔未曾說稱之為祕，所祕之法甚深故名為密，實長示短因為神通，令物反本還源稱之為力。」。",
+    "q4_landing": "法義落在「諦聽，如來祕密神通之力。」，未引入後文。",
+    "q5_terms": "專名清單：諦聽→已釋；祕密→已釋；神通之力→已釋；三身→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T09n0262_005_p0054_s002",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "ouyi_fahua_huiyi"
+   ],
+   "content": {
+    "literal_translation": "一切世間的天、人以及阿修羅，都認為：『現在的釋迦牟尼佛，走出釋迦族的王宮，離伽耶城不遠，坐在道場上，得到阿耨多羅三藐三菩提。』",
+    "colloquial_translation": "世間所有的天神、人類和阿修羅，都以為：「如今的釋迦牟尼佛，是出了釋迦族的王宮，在離伽耶城不遠的地方坐上道場，才成就無上正等正覺的。」",
+    "dharma_analysis": "佛舉世間通常之見：天、人、阿修羅皆謂今佛近始成道。蕅益智旭《妙法蓮華經台宗會義》分此文之意：「二云、一切世間天、人及阿修羅，是出能迷之眾；」「三云、皆謂今釋迦等，是出其迷遠之情謂也。」眾人唯見出宮成道，故不知久遠。",
+    "terms": [
+     {
+      "term": "阿修羅",
+      "explanation": "好瞋鬥的非天。"
+     },
+     {
+      "term": "道場",
+      "explanation": "佛成道之處。"
+     },
+     {
+      "term": "伽耶城",
+      "explanation": "佛成道處附近的古印度城鎮。"
+     },
+     {
+      "term": "迷遠",
+      "explanation": "不識久遠之本。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "ouyi_fahua_huiyi",
+     "paragraph_ref": "X32n0616#2918",
+     "quote": "二云、一切世間天、人及阿修羅，是出能迷之眾；三云、皆謂今釋迦等，是出其迷遠之情謂也。",
+     "supports": "蕅益智旭《妙法蓮華經台宗會義》：解能迷之眾與迷遠之情謂"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "所謂之事逐項：出釋氏宮、去伽耶城不遠、坐於道場、得無上菩提，譯文一一列出。",
+    "q3_attribution": "蕅益智旭《妙法蓮華經台宗會義》引句回對 X32n0616#2918「二云、一切世間天、人及阿修羅，是出能迷之眾；三云、皆謂今釋迦等，是出其迷遠之情謂也。」。",
+    "q4_landing": "法義落在「得阿耨多羅三藐三菩提。』」，未引入後文。",
+    "q5_terms": "專名清單：阿修羅→已釋；道場→已釋；伽耶城→已釋；迷遠→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T09n0262_005_p0054_s003",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "然而，善男子！",
+    "colloquial_translation": "可是，善男子啊！",
+    "dharma_analysis": "「然」字承上反轉：世人所謂如彼，佛今所言不同。先呼「善男子」，提醒聽者專注。實情與眾人所見並不相同。聽者宜細察之。一字轉折，新舊兩種見解由此判然。",
+    "terms": [
+     {
+      "term": "然",
+      "explanation": "然而，轉折之辭。"
+     },
+     {
+      "term": "善男子",
+      "explanation": "佛對善良修行男子的稱呼。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「然」；2「善男子」。",
+    "q3_attribution": "本句所附註疏段落（T34n1718#1008、T34n1718#1009、T34n1718#1010、X32n0616#2920、X32n0616#2921、X32n0616#2922、T34n1721#3075、T34n1721#3076、T34n1721#3077）未見直接判釋此句者，不掛任何歸屬。",
+    "q4_landing": "法義落在「然，善男子！」，未引入後文。",
+    "q5_terms": "專名清單：然→已釋；善男子→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T09n0262_005_p0054_s004",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "ouyi_fahua_huiyi"
+   ],
+   "content": {
+    "literal_translation": "我實際上成佛以來，已經有無量無邊百千萬億那由他劫。",
+    "colloquial_translation": "事實上，我成佛到現在，已經過了無量無邊百千萬億那由他劫。",
+    "dharma_analysis": "佛直說久遠：實成佛已來無量無邊百千萬億那由他劫。蕅益智旭《妙法蓮華經台宗會義》云：「成佛甚大久，遠則伽耶，近謂即破。」一「實」字與世人所見相對，近成之執由此而破。",
+    "terms": [
+     {
+      "term": "那由他",
+      "explanation": "極大的數目單位。"
+     },
+     {
+      "term": "劫",
+      "explanation": "極長的時間單位。"
+     },
+     {
+      "term": "實成",
+      "explanation": "真實成就。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "ouyi_fahua_huiyi",
+     "paragraph_ref": "X32n0616#2922",
+     "quote": "成佛甚大久，遠則伽耶，近謂即破。",
+     "supports": "蕅益智旭《妙法蓮華經台宗會義》：解成佛久遠則伽耶近謂即破"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「我實成佛已來無量無邊百千萬億那由他劫」。",
+    "q3_attribution": "蕅益智旭《妙法蓮華經台宗會義》引句回對 X32n0616#2922「成佛甚大久，遠則伽耶，近謂即破。」。",
+    "q4_landing": "法義落在「量無邊百千萬億那由他劫。」，未引入後文。",
+    "q5_terms": "專名清單：那由他→已釋；劫→已釋；實成→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T09n0262_005_p0054_s005",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "譬如五百千萬億那由他阿僧祇個三千大千世界，假使有人把它們磨成微塵，經過東方五百千萬億那由他阿僧祇個國土才放下一粒微塵，像這樣往東走，直到把這些微塵放完。",
+    "colloquial_translation": "打個比方：把五百千萬億那由他阿僧祇個大千世界，全部磨成極細的灰塵，拿著往東走，每經過五百千萬億那由他阿僧祇個國土才丟下一粒，就這樣一直往東，直到灰塵丟完為止。",
+    "dharma_analysis": "佛設塵數之譬以顯久遠：先取五百千萬億那由他阿僧祇大千世界末為微塵，復以同數之國為一步而下一塵，盡塵而止。兩重極大之數相乘，所指之界已非言語所能稱量，用以比況成佛以來的時間。佛以此使聽者就數量上體會久遠之義。",
+    "terms": [
+     {
+      "term": "三千大千世界",
+      "explanation": "一佛所化的廣大世界。"
+     },
+     {
+      "term": "微塵",
+      "explanation": "極細的物質微粒。"
+     },
+     {
+      "term": "阿僧祇",
+      "explanation": "無數，極大的數目。"
+     },
+     {
+      "term": "那由他",
+      "explanation": "極大的數目單位。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "譬中逐項：取大千世界末為微塵、過若干國下一塵、如是東行、盡是微塵，譯文一一譯出。",
+    "q3_attribution": "本句所附註疏段落（T34n1718#754、T34n1718#755、T34n1718#756、X32n0616#2924、X32n0616#2925、X32n0616#2926、T34n1721#2358、T34n1721#2359、T34n1721#2360）未見直接判釋此句者，不掛任何歸屬。",
+    "q4_landing": "法義落在「塵，如是東行，盡是微塵。」，未引入後文。",
+    "q5_terms": "專名清單：三千大千世界→已釋；微塵→已釋；阿僧祇→已釋；那由他→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T09n0262_005_p0054_s006",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "各位善男子！",
+    "colloquial_translation": "各位善男子啊！",
+    "dharma_analysis": "佛設譬之後呼「諸善男子」，轉而向聽者發問。呼告在此，使聽者由聞譬而思量，自己參與推求。呼名之後，便以一問相詢。問中帶有誘導思惟之意。",
+    "terms": [
+     {
+      "term": "善男子",
+      "explanation": "佛對善良修行男子的稱呼。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「諸善男子」。",
+    "q3_attribution": "本句所附註疏段落（T34n1718#898、T34n1718#899、T34n1718#900、X32n0616#2801、X32n0616#2802、X32n0616#2803、T34n1721#2902、T34n1721#2903、T34n1721#2904）未見直接判釋此句者，不掛任何歸屬。",
+    "q4_landing": "法義落在「諸善男子！」，未引入後文。",
+    "q5_terms": "專名清單：善男子→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T09n0262_005_p0054_s007",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "你們的意思怎麼樣？",
+    "colloquial_translation": "你們認為怎麼樣？",
+    "dharma_analysis": "佛以「於意云何」徵問聽者所見。經中欲令聽者自思，常用此語發端。聽者由此預備作答。此是佛說法的啟發之方。以問相啟，聽者不只是耳受，亦須用心思量。",
+    "terms": [
+     {
+      "term": "於意云何",
+      "explanation": "你認為怎樣。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句僅一語：「於意云何」。",
+    "q3_attribution": "本句所附註疏段落（T34n1718#675、T34n1718#676、T34n1718#677、X32n0616#2924、X32n0616#2925、X32n0616#2926、T34n1721#1864、T34n1721#1865、T34n1721#1866）未見直接判釋此句者，不掛任何歸屬。",
+    "q4_landing": "法義落在「於意云何？」，未引入後文。",
+    "q5_terms": "專名清單：於意云何→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   },
+   "insufficient_excerpt": true
+  },
+  {
+   "sentence_id": "T09n0262_005_p0054_s008",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [
+    "ouyi_fahua_huiyi"
+   ],
+   "content": {
+    "literal_translation": "這些世界，能不能用思惟計算，知道它們的數目呢？」",
+    "colloquial_translation": "這麼多的世界，有辦法靠思考和計算弄清楚到底有多少嗎？」",
+    "dharma_analysis": "問諸世界之數可否思惟校計。蕅益智旭《妙法蓮華經台宗會義》云：「直爾下塵之界尚不可說，況下塵不下塵界豈可說耶？」僅下塵之界已不可知，何況連未下塵者合計；問中已見答案。",
+    "terms": [
+     {
+      "term": "思惟校計",
+      "explanation": "思量計算。"
+     },
+     {
+      "term": "下塵",
+      "explanation": "放下微塵。"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "master_id": "ouyi_fahua_huiyi",
+     "paragraph_ref": "X32n0616#2926",
+     "quote": "直爾下塵之界尚不可說，況下塵不下塵界豈可說耶？",
+     "supports": "蕅益智旭《妙法蓮華經台宗會義》：解下塵之界尚不可說何況合計"
+    }
+   ],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「是諸世界」；2「可得思惟校計知其數不」。",
+    "q3_attribution": "蕅益智旭《妙法蓮華經台宗會義》引句回對 X32n0616#2926「直爾下塵之界尚不可說，況下塵不下塵界豈可說耶？」。",
+    "q4_landing": "法義落在「可得思惟校計知其數不？」」，未引入後文。",
+    "q5_terms": "專名清單：思惟校計→已釋；下塵→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   }
+  },
+  {
+   "sentence_id": "T09n0262_005_p0055_s001",
+   "version_id": "v4_claude_1",
+   "referenced_masters": [],
+   "content": {
+    "literal_translation": "彌勒菩薩等都稟告佛說：「世尊！",
+    "colloquial_translation": "彌勒菩薩他們一起回答佛說：「世尊！",
+    "dharma_analysis": "彌勒等同聲作答。問者前此代眾請法，此時代眾奉答；「俱白」見所見一致，先呼「世尊」。答話以敬稱起首，不失禮儀。同聲奉答，可知在會大菩薩所見無異。代眾作答，言辭簡要而恭謹。",
+    "terms": [
+     {
+      "term": "俱白",
+      "explanation": "一同稟告。"
+     },
+     {
+      "term": "彌勒",
+      "explanation": "賢劫中次當成佛的菩薩。"
+     },
+     {
+      "term": "菩薩",
+      "explanation": "發求佛道之心、自利利他的修行者。"
+     }
+    ]
+   },
+   "citations": [],
+   "self_check": {
+    "q1_read_aloud": "直譯、白話、法義已通讀。",
+    "q2_enumeration": "經句分句逐項：1「彌勒菩薩等俱白佛言」；2「世尊」。",
+    "q3_attribution": "本句所附註疏段落（T34n1718#857、T34n1718#858、T34n1718#859、X32n0616#2927、X32n0616#2928、X32n0616#2929、T34n1721#3080、T34n1721#3081、T34n1721#3082）未見直接判釋此句者，不掛任何歸屬。",
+    "q4_landing": "法義落在「菩薩等俱白佛言：「世尊！」，未引入後文。",
+    "q5_terms": "專名清單：俱白→已釋；彌勒→已釋；菩薩→已釋。",
+    "q6_redundancy": "譯文達經文語義，法義另述定位與義理。"
+   },
+   "insufficient_excerpt": true
+  }
+ ]
+}
