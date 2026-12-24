@@ -7,7 +7,7 @@
       "sentence_id": "T09n0262_002_p0001_s001",
       "source_text": "妙法蓮華經卷第二",
       "source_hash": "sha256:a8d3fd07d739",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34,6 +34,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "妙法蓮華經第二卷。",
+            "colloquial_translation": "《妙法蓮華經》第二卷由此開始。",
+            "dharma_analysis": "此為卷首經題，標示第二卷的起始，與卷尾題相對，屬傳寫體例的題署，不涉經文義理。版本：「第」字【博】本作「之」，依底本作「第」。",
+            "terms": [
+              {
+                "term": "妙法蓮華經",
+                "explanation": "本經經題。"
+              },
+              {
+                "term": "卷第二",
+                "explanation": "卷次。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41,7 +64,7 @@
       "sentence_id": "T09n0262_002_p0002_s001",
       "source_text": "後秦龜茲國三藏法師鳩摩羅什奉詔譯",
       "source_hash": "sha256:94055645bab2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -72,6 +95,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_fahua_wenju"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "後秦時代龜茲國的三藏法師鳩摩羅什，奉皇帝詔命翻譯。",
+            "colloquial_translation": "這部經是後秦時期，來自龜茲國、精通三藏的法師鳩摩羅什，奉朝廷詔令譯出的。",
+            "dharma_analysis": "此為譯者題署。智顗《妙法蓮華經文句》謂鳩摩羅什此翻童壽，是龜茲國人，於偽秦弘始八年夏在草堂寺譯此《妙法蓮華》，命僧叡講之。「三藏法師」指通達經、律、論三藏者。版本：【博】本無此行。",
+            "terms": [
+              {
+                "term": "後秦",
+                "explanation": "十六國時期姚氏政權。"
+              },
+              {
+                "term": "龜茲",
+                "explanation": "西域古國名。"
+              },
+              {
+                "term": "三藏法師",
+                "explanation": "精通經、律、論各類聖典的出家譯經者。"
+              },
+              {
+                "term": "詔譯",
+                "explanation": "奉皇帝命令翻譯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -79,7 +135,7 @@
       "sentence_id": "T09n0262_002_p0003_s001",
       "source_text": "譬喻品第三",
       "source_hash": "sha256:e9a17afa506c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -111,6 +167,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "第三品，譬喻品。",
+            "colloquial_translation": "本經第三品，品名叫「譬喻」。",
+            "dharma_analysis": "此為品題。蕅益智旭《妙法蓮華經台宗會義》釋「譬喻」二字：譬是比況，喻是曉訓，托此比彼、寄淺訓深。版本：【宋】【元】【宮】本作「妙法蓮華經譬喻品第三」。",
+            "terms": [
+              {
+                "term": "譬喻",
+                "explanation": "借事相比以曉訓其理。"
+              },
+              {
+                "term": "品",
+                "explanation": "經中的章節。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -118,7 +199,7 @@
       "sentence_id": "T09n0262_002_p0004_s001",
       "source_text": "爾時舍利弗踊躍歡喜，即起合掌，瞻仰尊顏而白佛言：「今從世尊聞此法音，心懷勇躍，得未曾有。",
       "source_hash": "sha256:8f9d6d6930d5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -150,6 +231,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "那時舍利弗高興得跳躍歡喜，隨即起身合掌，仰望世尊尊貴的容顏而對佛說：「今天從世尊這裡聽到這法音，心中歡喜雀躍，得到從未有過的體驗。",
+            "colloquial_translation": "這時舍利弗歡喜得幾乎跳起來，立刻起身合掌，抬頭望著佛的尊容，對佛說：「今天聽到世尊這番法音，我心裡歡喜雀躍，是從來沒有過的。",
+            "dharma_analysis": "身子領解。蕅益智旭《妙法蓮華經台宗會義》謂踊躍歡喜敘其內解，合掌瞻仰敘其外儀；即起合掌者表解權，昔權實為二如掌不合，今解權即實如二掌合；瞻仰尊顏表解實。版本：「勇」字諸本作「踊」。",
+            "terms": [
+              {
+                "term": "踊躍",
+                "explanation": "歡喜得跳躍起來。"
+              },
+              {
+                "term": "瞻仰",
+                "explanation": "仰視禮敬。"
+              },
+              {
+                "term": "尊顏",
+                "explanation": "佛的容顏。"
+              },
+              {
+                "term": "法音",
+                "explanation": "佛說法的聲音。"
+              },
+              {
+                "term": "權實",
+                "explanation": "權是為適應眾生根機而暫時權設的方便教法，實是究竟真實的一乘實理；權為入實之門，實為權所歸趣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -157,7 +275,7 @@
       "sentence_id": "T09n0262_002_p0004_s002",
       "source_text": "所以者何？",
       "source_hash": "sha256:44e1f92edcc6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -181,6 +299,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "為什麼呢？",
+            "colloquial_translation": "這是為什麼呢？",
+            "dharma_analysis": "身子自設問語。承前起立合掌、瞻仰尊顏而白佛，言今聞法音、心懷勇躍、得未曾有；歡喜既已表白，此處自問「所以者何」，是要親自交代這份歡喜何以而生。設問不待佛答，仍由自己接續陳述，語氣由稱慶轉入自述，顯其歡喜背後另有曲折待陳。",
+            "terms": [
+              {
+                "term": "所以者何",
+                "explanation": "何以如此的設問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -188,7 +325,7 @@
       "sentence_id": "T09n0262_002_p0004_s003",
       "source_text": "我昔從佛聞如是法，見諸菩薩授記作佛，而我等不豫斯事，甚自感傷，失於如來無量知見。",
       "source_hash": "sha256:896f15b0b622",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -220,6 +357,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "我過去從佛聽聞這樣的法，看見各位菩薩接受授記將來作佛，而我們沒能參與這件事，非常自己感到傷痛，認為失去了如來無量的知見。",
+            "colloquial_translation": "我以前聽佛講過類似的法，親眼看到諸位菩薩得到成佛的授記，我們卻沒有份，心裡十分難過，覺得自己失掉了如來無限的智慧見地。",
+            "dharma_analysis": "追述昔日之悲。吉藏《法華義疏》謂既失偶於同朋，又喪果於無量，何苦如之，所以傷歎。蕅益智旭《妙法蓮華經台宗會義》謂身去佛遠故無身喜，甚自感傷故無意喜。版本：「授」諸本作「受」，「豫」作「預」。",
+            "terms": [
+              {
+                "term": "授記",
+                "explanation": "預言將來成佛。"
+              },
+              {
+                "term": "知見",
+                "explanation": "智慧的了知與照見。"
+              },
+              {
+                "term": "豫",
+                "explanation": "參與。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -227,7 +394,7 @@
       "sentence_id": "T09n0262_002_p0004_s004",
       "source_text": "世尊！",
       "source_hash": "sha256:fd4b778ef6bf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -250,6 +417,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "世尊啊！",
+            "colloquial_translation": "佛陀啊！",
+            "dharma_analysis": "身子呼佛。追述舊事之後，以一聲「世尊」轉入下文自陳昔日獨處思惟之狀。此句唯是呼召，語中含敬，別無法義可陳。下語即述昔事。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -257,7 +443,7 @@
       "sentence_id": "T09n0262_002_p0004_s005",
       "source_text": "我常獨處山林樹下，若坐若行，每作是念：『我等同入法性，云何如來以小乘法而見濟度？",
       "source_hash": "sha256:95c2e7dfde10",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -289,6 +475,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "我常常獨自住在山林樹下，不論坐著或行走，每每這樣想：『我們同樣進入法性，為什麼如來用小乘法來救度我們？",
+            "colloquial_translation": "我常常一個人待在山林樹下，不管坐著還是走著，心裡總在想：『我們和菩薩一樣都證入了法性，為什麼佛偏偏用小乘法來度我們呢？",
+            "dharma_analysis": "陳昔疑。蕅益智旭《妙法蓮華經台宗會義》謂山林樹下是思念之所，若坐若行是思念之儀。吉藏《法華義疏》謂「同入法性」而以小乘濟度，此於理生疑。版本：「常」字【元】本作「嘗」。",
+            "terms": [
+              {
+                "term": "法性",
+                "explanation": "諸法本具的理體。"
+              },
+              {
+                "term": "小乘",
+                "explanation": "以自身解脫為目標的教法。"
+              },
+              {
+                "term": "濟度",
+                "explanation": "救度。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -296,7 +512,7 @@
       "sentence_id": "T09n0262_002_p0004_s006",
       "source_text": "是我等咎，非世尊也。",
       "source_hash": "sha256:4cd12242d980",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -320,6 +536,28 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "zhiyi_fahua_wenju"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "這是我們的過失，不是世尊的緣故。",
+            "colloquial_translation": "錯在我們自己，並不是世尊的問題。",
+            "dharma_analysis": "引咎自歸。吉藏《法華義疏》謂向不審思妄咎於佛，今三復尋究失在於我。智顗《妙法蓮華經文句》謂由我迷權、由我惑實，非關理教與佛偏，追述昔非仰謝如來。版本：「是」字【博】本作「然」。",
+            "terms": [
+              {
+                "term": "咎",
+                "explanation": "過失、罪責。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -327,7 +565,7 @@
       "sentence_id": "T09n0262_002_p0004_s007",
       "source_text": "所以者何？",
       "source_hash": "sha256:44e1f92edcc6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -350,6 +588,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "為什麼呢？",
+            "colloquial_translation": "原因在哪裡呢？",
+            "dharma_analysis": "再設問語。承前引咎自歸、明言過失在己而不在世尊，身子於此自問「所以者何」，是要把歸咎的理由說個分明，不讓自責停在空言。自述仍由自己接續，語氣由認咎轉入申理，顯其反省有理由，前面的自責並非一時情緒，而是思量已久的結論。",
+            "terms": [
+              {
+                "term": "所以者何",
+                "explanation": "何以如此的設問。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -357,7 +614,7 @@
       "sentence_id": "T09n0262_002_p0004_s008",
       "source_text": "若我等待說所因成就阿耨多羅三藐三菩提者，必以大乘而得度脫。",
       "source_hash": "sha256:f3042d4c1d20",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -389,6 +646,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "zhiyi_fahua_wenju"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "如果我們等待佛宣說成就無上正等正覺之因，一定會依大乘而得到度脫。",
+            "colloquial_translation": "如果當時我們耐心等待佛講出成就無上正覺的根本因由，就一定能依大乘得到解脫。",
+            "dharma_analysis": "自責不解實。吉藏《法華義疏》謂「所因」指學地所修諸行，六度即布施、持戒、忍辱、精進、禪定、智慧，皆是成極果之因；若待此說，如來必用大乘以濟苦海。智顗《妙法蓮華經文句》謂「不待說所因」者，自責不解實也。過不在佛未說。",
+            "terms": [
+              {
+                "term": "所因",
+                "explanation": "成佛所依之因。"
+              },
+              {
+                "term": "阿耨多羅三藐三菩提",
+                "explanation": "無上正等正覺。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "普度眾生、以成佛為目標的教法。"
+              },
+              {
+                "term": "六度",
+                "explanation": "布施、持戒、忍辱、精進、禪定、智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -396,7 +687,7 @@
       "sentence_id": "T09n0262_002_p0004_s009",
       "source_text": "然我等不解方便隨宜所說，初聞佛法，遇便信受、思惟、取證。』",
       "source_hash": "sha256:156666633869",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -424,6 +715,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "然而我們不懂佛隨順適宜所說的方便，剛聽到佛法，一遇上就信受、思惟、取得果證。』",
+            "colloquial_translation": "可是我們不明白佛是隨機設教的方便，一聽到佛法，立刻就信以為究竟，思量之後便取了果位。』",
+            "dharma_analysis": "明自取於小。吉藏《法華義疏》謂由我不解故自取小，咎在己、過非佛。蕅益智旭《妙法蓮華經台宗會義》謂信受初說故無口喜，思惟取證偏真涅槃、違遠如來常樂法身故無身喜。自取之由於此備述。",
+            "terms": [
+              {
+                "term": "方便隨宜",
+                "explanation": "順應根機的權設。"
+              },
+              {
+                "term": "取證",
+                "explanation": "取得果位。"
+              },
+              {
+                "term": "偏真",
+                "explanation": "偏於空理的真諦。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱寂滅的解脫境地。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的真實法性之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -431,7 +760,7 @@
       "sentence_id": "T09n0262_002_p0004_s010",
       "source_text": "世尊！",
       "source_hash": "sha256:fd4b778ef6bf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -454,6 +783,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "世尊啊！",
+            "colloquial_translation": "佛陀啊！",
+            "dharma_analysis": "身子領解已畢長行的前段敘述，此處再稱「世尊」呼告佛陀，作為轉而陳述自己內心轉變的開端，語氣恭敬而懇切，請佛垂聽其所感所思。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "為世所尊，對佛的尊稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -461,7 +809,7 @@
       "sentence_id": "T09n0262_002_p0004_s011",
       "source_text": "我從昔來，終日竟夜每自剋責，而今從佛聞所未聞未曾有法，斷諸疑悔，身意泰然，快得安隱。",
       "source_hash": "sha256:59952b556f4f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -493,6 +841,55 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "我自往昔以來，整天整夜常常自己深切責備自己，而今天從佛那裡聽到從來沒有聽過的未曾有法，斷除了各種疑惑和懊悔，身心安泰舒暢，痛快地得到安穩。",
+            "colloquial_translation": "我從前整天整夜老是責怪自己，可是今天聽佛講了從沒聽過的道理，種種疑惑懊悔一下子都斷了，身心舒坦，踏實安穩。",
+            "dharma_analysis": "身子對比領悟前後。蕅益智旭《妙法蓮華經台宗會義》謂此牒前引咎自歸，名自剋責。又顯今日歡喜遍及身、口、意。至於昔所未聞，是因三藏但聞偏真，通教但聞即真。別教但聞出二邊之中道，未聞方便即是真實，故稱未曾有法。",
+            "terms": [
+              {
+                "term": "剋責",
+                "explanation": "嚴厲自責。"
+              },
+              {
+                "term": "未曾有法",
+                "explanation": "從來沒有聽聞過的教法。"
+              },
+              {
+                "term": "疑悔",
+                "explanation": "心裡對所聞教法拿不定主意、反覆猜測，又為過去的自責懊惱所纏，兩種不安互相牽動，使修行不得安穩。"
+              },
+              {
+                "term": "泰然",
+                "explanation": "安定舒泰。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧教法。"
+              },
+              {
+                "term": "別教",
+                "explanation": "天台四教之一，別於藏、通二教，專為菩薩說歷別修證、次第斷惑的教法。"
+              },
+              {
+                "term": "二邊",
+                "explanation": "空、有等相對的兩極偏執。"
+              },
+              {
+                "term": "中道",
+                "explanation": "離於二邊偏執、契合實相的道理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -500,7 +897,7 @@
       "sentence_id": "T09n0262_002_p0004_s012",
       "source_text": "今日乃知真是佛子，從佛口生，從法化生，得佛法分。」",
       "source_hash": "sha256:07db9f717863",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -536,6 +933,56 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "今天才知道自己真是佛的兒子，是從佛的口中出生，從正法中化育而生，得到了佛法中的一份。」",
+            "colloquial_translation": "到今天我才明白，自己真正是佛的孩子，從佛的言教中出生，由正法化育成長，分得了佛法。」",
+            "dharma_analysis": "身子自認真佛子。吉藏《法華義疏》謂此對小乘佛子並非真子而言，今悟解一乘、堪能紹繼佛種，始為真佛子；又分三慧釋之：從佛口生為聞慧，從法化生為思慧，得佛法分為修慧。蕅益智旭《妙法蓮華經台宗會義》則謂身子初證阿羅漢時亦稱佛子，然昔但在權不名真，今日乃真，此約對待義。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "承繼佛法的弟子。"
+              },
+              {
+                "term": "聞慧",
+                "explanation": "由聽聞教法而生的智慧。"
+              },
+              {
+                "term": "思慧",
+                "explanation": "由思惟義理而生的智慧。"
+              },
+              {
+                "term": "修慧",
+                "explanation": "由實際修習而生的智慧。"
+              },
+              {
+                "term": "法化生",
+                "explanation": "不是由父母血肉所生，而是聽聞、思惟正法之後，慧命由此養成，如同在法中重新出生。"
+              },
+              {
+                "term": "一乘",
+                "explanation": "唯一成佛的教法。"
+              },
+              {
+                "term": "阿羅漢",
+                "explanation": "斷盡煩惱、不再受生死的聖者。"
+              },
+              {
+                "term": "小乘",
+                "explanation": "以自求解脫為主的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -543,7 +990,7 @@
       "sentence_id": "T09n0262_002_p0005_s001",
       "source_text": "爾時舍利弗欲重宣此義，而說偈言：",
       "source_hash": "sha256:d2949fad012b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -571,6 +1018,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "那時舍利弗想要重新宣說這番意思，於是用偈頌說道：",
+            "colloquial_translation": "這時舍利弗想把剛才的意思再講一遍，就用偈頌說：",
+            "dharma_analysis": "此為承接語。身子以長行陳述領悟之後，轉用偈頌重述同一意思；經文以此句標明下文改以韻語申說，以便聽者記持所陳的歡喜與悔悟。",
+            "terms": [
+              {
+                "term": "重宣",
+                "explanation": "再次宣說。"
+              },
+              {
+                "term": "偈",
+                "explanation": "佛經中的韻文體。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -578,7 +1048,7 @@
       "sentence_id": "T09n0262_002_p0006_s001",
       "source_text": "「我聞是法音，得所未曾有，心懷大歡喜，疑網皆已除。",
       "source_hash": "sha256:952e3f7130bd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -610,6 +1080,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：「我聽到這法音，得到從來沒有過的體驗，心中懷著大歡喜，疑惑的羅網全都已經除去。",
+            "colloquial_translation": "偈頌說：「我聽到佛的說法聲，感受到前所未有的喜悅，心裡歡喜極了，像網一樣纏著我的疑惑全消除了。",
+            "dharma_analysis": "偈頌首陳聞法之喜。蕅益智旭《妙法蓮華經台宗會義》謂「我聞」即是親從佛聞，雙標身口；「得未曾有」則是標意。所聞、所得與歡喜相連，疑惑如網，至此一時盡除，故生大歡喜。",
+            "terms": [
+              {
+                "term": "法音",
+                "explanation": "佛說法的聲音。"
+              },
+              {
+                "term": "疑網",
+                "explanation": "疑惑如羅網纏縛。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -617,7 +1112,7 @@
       "sentence_id": "T09n0262_002_p0006_s002",
       "source_text": "昔來蒙佛教，不失於大乘，佛音甚希有，能除眾生惱，我已得漏盡，聞亦除憂惱。",
       "source_hash": "sha256:a92492190443",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -645,6 +1140,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：往昔以來承蒙佛的教化，沒有失去大乘，佛的聲音非常稀有，能除去眾生的煩惱，我已經得到漏盡，聽聞之後也除去了憂惱。",
+            "colloquial_translation": "偈頌說：我一向受佛的教導，從沒有失掉大乘；佛的聲音實在難得，能解除眾生的苦惱。我煩惱早已斷盡，聽了這番話，連憂愁也沒了。",
+            "dharma_analysis": "轉述昔失今得。蕅益智旭《妙法蓮華經台宗會義》謂不失大乘釋身喜，佛音希有釋口喜，漏盡除惱釋意喜，且昔元不失，由己迷故妄謂失耳。吉藏《法華義疏》亦謂昔所得即是大乘，昔說大因為小果，今悟小果即是大因，故不失於大乘。",
+            "terms": [
+              {
+                "term": "漏盡",
+                "explanation": "煩惱斷盡。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "成佛度眾生的教法。"
+              },
+              {
+                "term": "憂惱",
+                "explanation": "心被愁苦纏住、放不下，遇事煩悶不安，難以自在。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -652,7 +1177,7 @@
       "sentence_id": "T09n0262_002_p0006_s003",
       "source_text": "我處於山谷，或在林樹下，若坐若經行，常思惟是事，嗚呼深自責，云何而自欺？",
       "source_hash": "sha256:79a97cb04d4a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -680,6 +1205,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：我住在山谷之中，或在林間樹下，有時端坐有時經行，經常思惟這件事，唉呀深深責備自己，為什麼要自己欺瞞自己？",
+            "colloquial_translation": "偈頌說：我在山谷裡、在樹林下，或坐或走動的時候，老是想著這件事，痛切地責備自己：怎麼會這樣自己騙自己呢？",
+            "dharma_analysis": "追述往日獨處自責之狀。身子在山林之間，坐與經行皆思此事，自責之深，稱為自欺：所欺者非他人，正是自己。版本：「林樹」【大】本作「樹林」，義同，依底本取「林樹」，本句所述正是獨處時的追悔。",
+            "terms": [
+              {
+                "term": "經行",
+                "explanation": "在一定處往返徐行以調身心。"
+              },
+              {
+                "term": "嗚呼",
+                "explanation": "悲歎之詞。"
+              },
+              {
+                "term": "自欺",
+                "explanation": "自己欺瞞自己。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -687,7 +1239,7 @@
       "sentence_id": "T09n0262_002_p0006_s004",
       "source_text": "我等亦佛子，同入無漏法，不能於未來，演說無上道。",
       "source_hash": "sha256:125403fff2bc",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -715,6 +1267,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：我們也是佛的兒子，同樣證入無漏的法性，卻不能在未來的時候，演說無上的佛道。",
+            "colloquial_translation": "偈頌說：我們一樣是佛的孩子，同樣進入了沒有煩惱滲漏的法，卻沒有能力在將來宣講最高的佛道。",
+            "dharma_analysis": "陳述所失之一。蕅益智旭《妙法蓮華經台宗會義》謂「無漏法」即長文所稱法性，指偏真涅槃，不漏落生死，故名無漏。吉藏《法華義疏》謂此處辨失上弘之德：不能於未來演說無上道。",
+            "terms": [
+              {
+                "term": "無漏",
+                "explanation": "不漏落於生死煩惱。"
+              },
+              {
+                "term": "無上道",
+                "explanation": "最高的佛道。"
+              },
+              {
+                "term": "法性",
+                "explanation": "一切事物本來如是的真實面目，不因人的分別好惡而增減，是修行者證入之後所見的實相。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱寂滅的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -722,7 +1308,7 @@
       "sentence_id": "T09n0262_002_p0006_s005",
       "source_text": "金色三十二，十力諸解脫，同共一法中，而不得此事；",
       "source_hash": "sha256:7ff70aa5d5e2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -753,6 +1339,47 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：金色身與三十二相，十力與各種解脫，同樣處在一法之中，卻得不到這些功德；",
+            "colloquial_translation": "偈頌說：佛那金色莊嚴的三十二相、十種智力和種種解脫，明明同在一個法裡，我卻一樣也沒得到；",
+            "dharma_analysis": "舉佛德自傷。吉藏《法華義疏》謂此二行明失自德果。前偈與後偈分舉佛小乘、大乘的生身與法身。「同共一法中」或指同一佛法，或指同一法性。舉同是為顯悔之深：所入相同而所得有異，是故生悔。",
+            "terms": [
+              {
+                "term": "三十二相",
+                "explanation": "一、足下安平（腳底平整，立地無隙）；二、足下千輻輪（腳底現千輻輪紋）；三、手足指長（指比常人修長）；四、手足柔軟（手腳柔勝身體他處）；五、足跟廣滿（腳跟寬廣圓滿）；六、手足指縵網（指間有薄網相連）；七、足趺高平（腳背高而平，與腳跟相稱）；八、伊泥延鹿腨（小腿纖勻如鹿王）；九、平住手摩膝（直立時雙手過膝）；十、陰藏相（男根隱藏如象馬王）；十一、身縱廣等（身高與兩臂張開相等）；十二、一孔一毛生（每一毛孔生一青毛，右旋）；十三、毛上向（體毛皆向上右旋）；十四、金色相（膚色金黃，勝於閻浮檀金）；十五、身光面一丈（身光四面各照一丈）；十六、皮薄細滑（皮膚細膩，不沾塵垢）；十七、七處滿（兩足、兩手、兩肩、頸項七處豐滿）；十八、兩腋下滿（腋下豐實不凹）；十九、上身如師子（上半身威嚴如獅子）；二十、身廣端直（身軀寬廣挺直）；二十一、肩圓好（雙肩圓滿端好）；二十二、四十齒（具四十顆牙齒）；二十三、齒白齊密（牙齒潔白整齊、根深）；二十四、四牙白大（四顆犬齒最白最大）；二十五、頰如師子（兩頰方滿如獅子）；二十六、味中上味（咽喉津液使食物皆成上味）；二十七、廣長舌（舌大而軟薄，可覆面至髮際）；二十八、梵音深遠（聲音清遠如妙音鳥）；二十九、眼如金精（眼色清澈明淨）；三十、眼睫如牛王（睫毛齊整如牛王）；三十一、眉間白毫（眉間有柔軟白毛）；三十二、頂髻肉成（頭頂隆起如髻）。"
+              },
+              {
+                "term": "十力",
+                "explanation": "如來所具的十種智力。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "脫離束縛的自在境界。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的真實法性之身。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "以成佛度眾生為宗的教法。"
+              },
+              {
+                "term": "小乘",
+                "explanation": "以自求解脫為主的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -760,7 +1387,7 @@
       "sentence_id": "T09n0262_002_p0006_s006",
       "source_text": "八十種妙好，十八不共法，如是等功德，而我皆已失。",
       "source_hash": "sha256:87b6f71f411a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -787,6 +1414,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：八十種微妙的好相，十八種不與他人共有的法，像這樣等等的功德，而我都已經失去了。",
+            "colloquial_translation": "偈頌說：八十種細微的好相、十八種佛獨有的德能，諸如此類的功德，我全都錯過了。",
+            "dharma_analysis": "續舉佛德。吉藏《法華義疏》謂前偈舉三十二相為外、十力為內，略歎佛內外二德；此偈舉八十種好（即八十種妙好）為外、十八不共法為內，廣歎內外之德，兩偈以廣略相配，所以不同。身子歷數佛德而歎己皆失。",
+            "terms": [
+              {
+                "term": "八十種好",
+                "explanation": "一、無見頂（頭頂高顯無人能見）；二、鼻直高好孔不現（鼻梁挺直、鼻孔不露）；三、眉如初生月（眉彎如新月、色青紺）；四、耳輪埵成（耳廓圓垂）；五、身堅實如那羅延（身體強固如大力神）；六、骨際如鉤鎖（骨節扣合如鎖）；七、身一時迴如象王（轉身時全身同轉）；八、足去地四寸而印文現（離地行走而足紋印地）；九、爪如赤銅（指甲紅潤有光）；十、膝骨圓好（膝蓋堅實圓滿）；十一、身淨潔（身體潔淨）；十二、身柔軟（身體柔和）；十三、身不曲（身形不傴僂）；十四、指長纖圓（手指修長圓潤）；十五、指文莊嚴（指紋端麗）；十六、脈深（血脈深隱）；十七、踝不現（腳踝不突出）；十八、身潤澤（身色光潤）；十九、身自持不逶迤（身姿端正不歪）；二十、身滿足（身形圓滿無缺）；二十一、識滿足（心識圓滿）；二十二、容儀備足（威儀具足）；二十三、住處安無能動（安住不可動搖）；二十四、威震一切（威德懾服眾生）；二十五、一切樂觀（人人樂於瞻仰）；二十六、面不大長（臉形長短適中）；二十七、容貌不撓色（容貌端正不變色）；二十八、面具足滿（面容豐滿）；二十九、脣如頻婆果色（嘴唇紅潤如果實）；三十、音響深（聲音深遠）；三十一、臍深圓好（肚臍深而圓）；三十二、毛右旋（毛向右旋）；三十三、手足滿（手足豐滿）；三十四、手足如意（手足運用自如）；三十五、手文明直（掌紋清晰端直）；三十六、手文長（掌紋修長）；三十七、手文不斷（掌紋連續）；三十八、惡心見者和悅（懷惡意者見之轉為和悅）；三十九、面廣姝（面部寬廣美好）；四十、面淨滿如月（面容明淨如滿月）；四十一、隨意和悅與語（順眾生心意和顏而言）；四十二、毛孔出香氣（毛孔散香）；四十三、口出無上香（口出最上妙香）；四十四、儀容如師子（儀態威猛如獅）；四十五、進止如象王（舉止穩重如象）；四十六、行法如鵝王（步行從容如鵝王）；四十七、頭如摩陀羅果（頭形圓整如果實）；四十八、聲分具足（聲音各種品質齊備）；四十九、牙利（牙齒銳利）；五十、舌色赤（舌色紅潤）；五十一、舌薄（舌形薄）；五十二、毛紅色（體毛紅潤）；五十三、毛潔淨（體毛潔淨）；五十四、廣長眼（眼目寬長）；五十五、孔門相具足（諸竅之相完備）；五十六、手足赤白如蓮華（手足紅白如蓮花）；五十七、臍不出（肚臍不凸）；五十八、腹不現（腹部不突出）；五十九、細腹（腹部纖細）；六十、身不傾動（身體不傾不搖）；六十一、身持重（舉身莊重）；六十二、身分大（身體各部寬大）；六十三、身長（身形高長）；六十四、手足淨潔軟澤（手足潔淨柔潤）；六十五、邊光各一丈（周身光明各照一丈）；六十六、光照身而行（行走時光明隨身）；六十七、等視眾生（平等看待眾生）；六十八、不輕眾生（不輕慢眾生）；六十九、隨音聲不過不減（發聲應機恰好）；七十、說法不差（說法無差錯）；七十一、隨語言為說法（以眾生各自的語言說法）；七十二、一發音報眾聲（一音回應眾多提問）；七十三、次第因緣說法（依次第、有緣由而說）；七十四、眾生不能盡觀相（其相看之不盡）；七十五、觀者無厭足（觀看者永不厭倦）；七十六、髮長好（頭髮長美）；七十七、髮不亂（頭髮齊整）；七十八、髮旋好（髮旋端好）；七十九、髮色如青珠（髮色青潤如寶珠）；八十、手足有德相（手足具吉祥之相）。"
+              },
+              {
+                "term": "十八不共法",
+                "explanation": "一、身無失（身業無過失）；二、口無失（言語無過失）；三、念無失（憶念不忘失）；四、無異想（對眾生無差別分別之想）；五、無不定心（心常在定）；六、無不知已捨心（捨置任何事皆先已明察）；七、欲無減（度生之願不減）；八、精進無減（勤勇不退）；九、念無減（正念不退）；十、慧無減（智慧不退）；十一、解脫無減（解脫不退）；十二、解脫知見無減（了知解脫的智見不退）；十三、身業隨智慧行（一切身行以智慧為導）；十四、口業隨智慧行（一切言語以智慧為導）；十五、意業隨智慧行（一切心念以智慧為導）；十六、知過去世無礙（通達過去）；十七、知未來世無礙（通達未來）；十八、知現在世無礙（通達現在）。"
+              },
+              {
+                "term": "三十二相",
+                "explanation": "佛身三十二種莊嚴相好，前句已逐項窮舉釋義。"
+              },
+              {
+                "term": "十力",
+                "explanation": "如來所具的十種智力，前文已逐項窮舉。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -794,7 +1454,7 @@
       "sentence_id": "T09n0262_002_p0006_s007",
       "source_text": "我獨經行時，見佛在大眾，名聞滿十方，廣饒益眾生。",
       "source_hash": "sha256:a4e038af141b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -821,6 +1481,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：我獨自經行的時候，看見佛在大眾之中，名聲傳遍十方，廣泛地饒益眾生。",
+            "colloquial_translation": "偈頌說：我一個人走動靜修時，看到佛身處大眾當中，聲名傳遍四面八方，利益了無數眾生。",
+            "dharma_analysis": "由見聞而興悔。吉藏《法華義疏》謂此下頌在會中見聞而生悔，前偈明失於德果，此明失名聞果，「名聞滿十方」即指名聞之果。身子目睹佛的廣利，反照己身所缺，獨行之靜與在會之盛相對。",
+            "terms": [
+              {
+                "term": "經行",
+                "explanation": "在一定處往返徐行。"
+              },
+              {
+                "term": "名聞",
+                "explanation": "名聲。"
+              },
+              {
+                "term": "饒益",
+                "explanation": "給予利益。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -828,7 +1517,7 @@
       "sentence_id": "T09n0262_002_p0006_s008",
       "source_text": "自惟失此利，我為自欺誑。",
       "source_hash": "sha256:6b642ea0c14d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -851,6 +1540,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：我自己思量失去了這樣的利益，是我自己欺騙了自己。",
+            "colloquial_translation": "偈頌說：想想自己錯失了這份利益，真是自己騙了自己啊。",
+            "dharma_analysis": "身子就所見所思作自傷之語：自忖失去前述功德利益，歸因於自己迷誤而自欺，語意在自責而非怨尤他人，是對先前所陳失落之情的結歎。",
+            "terms": [
+              {
+                "term": "自惟",
+                "explanation": "自己思量。"
+              },
+              {
+                "term": "自欺誑",
+                "explanation": "自己欺騙自己。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成的德性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -858,7 +1574,7 @@
       "sentence_id": "T09n0262_002_p0006_s009",
       "source_text": "我常於日夜，每思惟是事，欲以問世尊，為失為不失？",
       "source_hash": "sha256:a0b3a79d895a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -882,6 +1598,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：我常常在日夜之中，每每思惟這件事，想要拿來請問世尊，究竟是失去了呢，還是沒有失去？",
+            "colloquial_translation": "偈頌說：我日日夜夜老是在想這件事，很想請教世尊：我到底是失掉了，還是沒有失掉？",
+            "dharma_analysis": "由悔生疑：身子日夜思惟，疑自己究竟失了大乘、還是未失，故欲請問世尊。蕅益智旭《妙法蓮華經台宗會義》謂「日夜」若作表法解，日即涅槃，夜即生死；又凡夫生死與二乘涅槃同名為夜，中道法性乃名為日。版本：「常」【元】本作「嘗」，義為曾經，依底本取「常」。",
+            "terms": [
+              {
+                "term": "日夜",
+                "explanation": "白晝與黑夜。"
+              },
+              {
+                "term": "為失為不失",
+                "explanation": "究竟失去或未失。"
+              },
+              {
+                "term": "二乘",
+                "explanation": "聲聞與緣覺。"
+              },
+              {
+                "term": "中道",
+                "explanation": "離二邊的實相之理。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱寂滅的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -889,7 +1642,7 @@
       "sentence_id": "T09n0262_002_p0006_s010",
       "source_text": "我常見世尊，稱讚諸菩薩，以是於日夜，籌量如此事。",
       "source_hash": "sha256:3934bd1023d4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -916,6 +1669,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：我常常看見世尊，稱讚各位菩薩，因此在日夜之間，籌算衡量這樣的事。",
+            "colloquial_translation": "偈頌說：我常看到世尊讚歎那些菩薩，所以白天黑夜都在掂量這件事。",
+            "dharma_analysis": "見讚菩薩而起疑。吉藏《法華義疏》謂見佛讚揚菩薩，身子心生希冀，未知自己是永住聲聞，抑或亦成菩薩，故日夜籌量此事。版本：「此」【宋】【元】【明】【宮】本作「是」，義同。",
+            "terms": [
+              {
+                "term": "籌量",
+                "explanation": "反覆思量衡度。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "聲聞",
+                "explanation": "聞佛聲教而證果的弟子。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -923,7 +1705,7 @@
       "sentence_id": "T09n0262_002_p0006_s011",
       "source_text": "今聞佛音聲，隨宜而說法，無漏難思議，令眾至道場。",
       "source_hash": "sha256:6fced28af17f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -955,6 +1737,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：如今聽到佛的音聲，隨順適宜而演說法要，這無漏之法難以思議，能使大眾到達道場。」",
+            "colloquial_translation": "偈頌說：現在聽到佛開口，看對象的需要來說法；那清淨無漏的道理不可思議，能引領眾人走到成佛的地方。」",
+            "dharma_analysis": "聞教而疑悔得除。吉藏《法華義疏》謂三乘無漏就教而言各住本果，考其實則同歸成佛；今說無漏乃令同歸道場，故不可思議。蕅益智旭《妙法蓮華經台宗會義》謂無漏難思議，是中道法性不漏落二邊之故。版本：「至」【宮】本作「生」，依底本取「至」。",
+            "terms": [
+              {
+                "term": "道場",
+                "explanation": "成佛之處。"
+              },
+              {
+                "term": "隨宜",
+                "explanation": "順應根機所宜。"
+              },
+              {
+                "term": "無漏",
+                "explanation": "不漏落二邊煩惱。"
+              },
+              {
+                "term": "難思議",
+                "explanation": "非思量言議所及。"
+              },
+              {
+                "term": "三乘",
+                "explanation": "聲聞、緣覺、菩薩三種修行法門。"
+              },
+              {
+                "term": "二邊",
+                "explanation": "空、有等相對的兩極偏執；不漏落二邊即不墮於任一偏。"
+              },
+              {
+                "term": "中道",
+                "explanation": "離於二邊偏執、契合實相的道理，此指中道法性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -962,7 +1790,7 @@
       "sentence_id": "T09n0262_002_p0006_s012",
       "source_text": "我本著邪見，為諸梵志師，世尊知我心，拔邪說涅槃。",
       "source_hash": "sha256:a2c53a4ca4df",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -994,6 +1822,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_fahua_wenju"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：我原本執著邪見，做各位梵志的老師，世尊知道我的心意，拔除邪見而為我宣說涅槃。",
+            "colloquial_translation": "偈頌說：我本來抱著錯誤的見解，還當了許多修行人的老師；世尊看透我的心，幫我拔掉邪見，告訴我什麼是涅槃。",
+            "dharma_analysis": "追述昔日入道因緣。智顗《妙法蓮華經文句》謂邪見是凡夫所執著，入法性則是二乘所著，兩者俱不聞法。身子自陳曾抱邪見為人師，蒙佛知其心而拔除邪見、示以涅槃，是所述聞法前的舊貌。",
+            "terms": [
+              {
+                "term": "邪見",
+                "explanation": "否定因果、違背正理的錯誤見解。"
+              },
+              {
+                "term": "梵志",
+                "explanation": "志求清淨的婆羅門修行者。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱寂滅的境界。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "事物生起的主因與助緣。"
+              },
+              {
+                "term": "二乘",
+                "explanation": "聲聞與緣覺二種修行者，志在自證解脫。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1001,7 +1866,7 @@
       "sentence_id": "T09n0262_002_p0006_s013",
       "source_text": "我悉除邪見，於空法得證，爾時心自謂，得至於滅度；",
       "source_hash": "sha256:625b9fcb8116",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1028,6 +1893,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：我完全除去了邪見，在空的法理上得到證悟，那時心中自己認為，已經到達了滅度；",
+            "colloquial_translation": "偈頌說：我把邪見全部清除了，親身體證了「空」的道理；當時心裡自以為，這就已經到了解脫的終點。",
+            "dharma_analysis": "身子述昔日小乘之悟：邪見既已除盡，於空法有所證得，當時遂自以為已到滅度。偈中「心自謂」三字點明這一認定出於自己的判斷，只是自以為然而已，並非經佛印定的究竟之果。",
+            "terms": [
+              {
+                "term": "空法",
+                "explanation": "諸法無自性的道理。"
+              },
+              {
+                "term": "得證",
+                "explanation": "親身證得。"
+              },
+              {
+                "term": "滅度",
+                "explanation": "滅除煩惱、度脫生死。"
+              },
+              {
+                "term": "小乘",
+                "explanation": "以自求解脫為主的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1035,7 +1931,7 @@
       "sentence_id": "T09n0262_002_p0006_s014",
       "source_text": "而今乃自覺，非是實滅度。",
       "source_hash": "sha256:dad0c1fb2f07",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1063,6 +1959,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：然而如今才自己覺悟，那並不是真實的滅度。",
+            "colloquial_translation": "偈頌說：直到現在我才醒悟過來，那根本不是真正的解脫。",
+            "dharma_analysis": "翻昔執今悟。吉藏《法華義疏》謂上來序執迷，此句陳得悟。蕅益智旭《妙法蓮華經台宗會義》謂舊時但斷見思、出分段生死，尚有無明及變易生死在，所以不是真實滅度。",
+            "terms": [
+              {
+                "term": "覺",
+                "explanation": "從迷惑中醒轉過來，看清先前所證並非究竟，知道還有更深的真理要走。"
+              },
+              {
+                "term": "見思",
+                "explanation": "見惑與思惑兩類煩惱。"
+              },
+              {
+                "term": "分段",
+                "explanation": "分段生死，有形壽分限的生死。"
+              },
+              {
+                "term": "變易",
+                "explanation": "變易生死，聖者心識微細遷變的生死。"
+              },
+              {
+                "term": "無明",
+                "explanation": "根本的愚癡。"
+              },
+              {
+                "term": "滅度",
+                "explanation": "度脫生死，即入涅槃。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1070,7 +2008,7 @@
       "sentence_id": "T09n0262_002_p0006_s015",
       "source_text": "若得作佛時，具三十二相，天人夜叉眾，龍神等恭敬，是時乃可謂，永盡滅無餘。",
       "source_hash": "sha256:474465f2ea7b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1105,6 +2043,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：如果能夠成佛的時候，具足三十二相，天、人、夜叉眾，龍神等都恭敬供養，到那時候才可以說，是永遠滅盡、再無殘餘。",
+            "colloquial_translation": "偈頌說：要等到我將來成了佛，身上具備三十二相，受到天上人間、夜叉、龍神等眾生的恭敬，到那時才能說，煩惱生死永遠滅盡、一點不剩。",
+            "dharma_analysis": "舉真滅之時。吉藏《法華義疏》謂既知昔滅未到極處，即知當來之極果有在。蕅益智旭《妙法蓮華經台宗會義》謂若得作佛，轉九界無常五蘊而證常樂五蘊，是時五住究盡、二死永亡，方為真滅。九界即佛界以外的九種境界。",
+            "terms": [
+              {
+                "term": "夜叉",
+                "explanation": "勇健捷疾的鬼神。"
+              },
+              {
+                "term": "龍神",
+                "explanation": "護持佛法的龍族與天神等非人眾生，常在佛成道、說法時現身恭敬供養。"
+              },
+              {
+                "term": "九界",
+                "explanation": "地獄（受極苦處）、餓鬼（常受飢渴）、畜生（禽獸蟲魚）、阿修羅（好瞋鬥的非天）、人（人間）、天（天界）、聲聞（聞佛聲教證果者）、緣覺（觀因緣自悟者）、菩薩（自利利他的求道者）。"
+              },
+              {
+                "term": "五蘊",
+                "explanation": "色（物質形相）、受（感受）、想（取像）、行（造作）、識（了別）。"
+              },
+              {
+                "term": "二死",
+                "explanation": "分段生死（壽命形體有限量的生死）、變易生死（心識微細遷變的生死）。"
+              },
+              {
+                "term": "五住",
+                "explanation": "五住地惑：見一處住地、欲愛住地、色愛住地、有愛住地、無明住地，煩惱根本所住之處；究盡即斷盡無餘。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1112,7 +2092,7 @@
       "sentence_id": "T09n0262_002_p0006_s016",
       "source_text": "佛於大眾中，說我當作佛，聞如是法音，疑悔悉已除。",
       "source_hash": "sha256:cb60327f844d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1139,6 +2119,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：佛在大眾當中，宣說我將來會成佛，我聽到這樣的法音，疑惑和懊悔全都已經消除。",
+            "colloquial_translation": "偈頌說：佛當著大家的面，說我將來一定成佛；聽到這番話，我的疑惑和悔恨一下子全沒了。",
+            "dharma_analysis": "述得記之喜。蕅益智旭《妙法蓮華經台宗會義》謂說我作佛是結口之歡喜，疑悔盡除是結意之歡喜。身子由佛親口宣說而心中釋然，前此因失大乘之利而生的悔與疑至此俱盡，代之以確信。",
+            "terms": [
+              {
+                "term": "作佛",
+                "explanation": "成就佛果。"
+              },
+              {
+                "term": "法音",
+                "explanation": "佛說法的聲音。"
+              },
+              {
+                "term": "疑悔",
+                "explanation": "一邊懷疑自己能否成佛，一邊為過去的自責與錯失懊惱，心緒因此不得安寧。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "以成佛度眾生為宗的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1146,7 +2159,7 @@
       "sentence_id": "T09n0262_002_p0006_s017",
       "source_text": "初聞佛所說，心中大驚疑，將非魔作佛，惱亂我心耶？",
       "source_hash": "sha256:8d01b55a7fad",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1174,6 +2187,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：起初聽到佛所說的話，心裡非常震驚疑惑，莫非是魔假扮作佛，來擾亂我的心嗎？",
+            "colloquial_translation": "偈頌說：剛開始聽到佛那些話的時候，我心裡又驚又疑：該不會是魔假裝成佛，故意來擾亂我吧？",
+            "dharma_analysis": "追述初聞時的驚疑。蕅益智旭《妙法蓮華經台宗會義》謂此顯身子不僅在方等時生疑、般若時生悔，於本經中初聞略開三顯一，一時仍自驚悔，故有三番勸請。所疑在佛說是否出於魔擾。",
+            "terms": [
+              {
+                "term": "驚疑",
+                "explanation": "忽然聽到出乎意料的話，心頭一震，隨即猜測這話是否可信、說話者是否真實。"
+              },
+              {
+                "term": "魔",
+                "explanation": "障礙修道、惱亂人心者。"
+              },
+              {
+                "term": "開三顯一",
+                "explanation": "開除三乘的執著、顯示一佛乘。"
+              },
+              {
+                "term": "方等",
+                "explanation": "此指大小乘並說的教法階段。"
+              },
+              {
+                "term": "般若",
+                "explanation": "此指廣說空慧的教法階段。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1181,7 +2231,7 @@
       "sentence_id": "T09n0262_002_p0006_s018",
       "source_text": "佛以種種緣、譬喻巧言說，其心安如海，我聞疑網斷。",
       "source_hash": "sha256:e6df02db13c8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1209,6 +2259,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：佛用種種因緣、譬喻，巧妙地解說，佛的心安穩如大海，我聽了之後疑惑的羅網就斷除了。",
+            "colloquial_translation": "偈頌說：佛用各式各樣的因緣和比喻，巧妙地講解，祂內心安定得像大海一樣；我聽完，纏住我的疑網就斷開了。",
+            "dharma_analysis": "釋疑網斷之由。吉藏《法華義疏》釋「其心安如海」：虛妄詐偽者必心神閃爍不定，今佛安定恬靜，如山之安、如海之曠，身子由此知道所聞並非魔說，故疑惑得以斷除，不再動搖。",
+            "terms": [
+              {
+                "term": "因緣",
+                "explanation": "事物生起的主因與助緣。"
+              },
+              {
+                "term": "譬喻",
+                "explanation": "以事相比況而曉訓道理。"
+              },
+              {
+                "term": "疑網",
+                "explanation": "疑惑如羅網纏縛。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1216,7 +2295,7 @@
       "sentence_id": "T09n0262_002_p0006_s019",
       "source_text": "佛說過去世，無量滅度佛，安住方便中，亦皆說是法。",
       "source_hash": "sha256:61679a5e8b7d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1243,6 +2322,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：佛說過去世之中，無量已經滅度的佛，安住在方便當中，也全都宣說這個法。",
+            "colloquial_translation": "偈頌說：佛告訴我們，過去無數已經入滅的諸佛，運用種種善巧方法，也都一樣宣講這個道理。",
+            "dharma_analysis": "引過去佛為證。身子轉述佛所說過去諸佛的事例：無量已滅度的佛皆安住於方便而說此法，以此印證今佛所說並非獨出新奇，而與往昔諸佛一致，亦是身子疑網得斷的一項重要依據。",
+            "terms": [
+              {
+                "term": "過去世",
+                "explanation": "已經過去的時代。"
+              },
+              {
+                "term": "方便",
+                "explanation": "隨機施教的善巧手段。"
+              },
+              {
+                "term": "滅度佛",
+                "explanation": "已入滅的佛。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1250,7 +2356,7 @@
       "sentence_id": "T09n0262_002_p0006_s020",
       "source_text": "現在未來佛，其數無有量，亦以諸方便，演說如是法。",
       "source_hash": "sha256:c5c57032fbca",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1277,6 +2383,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：現在和未來的佛，數目多得無法計量，也用種種方便，演說這樣的法。",
+            "colloquial_translation": "偈頌說：現在的佛和未來的佛，多到數不清，也同樣用各種善巧的方法，來宣講這個道理。",
+            "dharma_analysis": "引現在、未來佛為證。與上偈合看，過去、現在、未來三世諸佛皆以方便演說此法，身子以此確知今日世尊所說是諸佛共同的說法方式，無可再疑；所謂「無有量」者，言諸佛之數不可計算。",
+            "terms": [
+              {
+                "term": "三世",
+                "explanation": "過去、現在、未來。"
+              },
+              {
+                "term": "演說",
+                "explanation": "敷陳宣說。"
+              },
+              {
+                "term": "方便",
+                "explanation": "隨機施教的善巧手段。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1284,7 +2417,7 @@
       "sentence_id": "T09n0262_002_p0006_s021",
       "source_text": "如今者世尊，從生及出家、得道轉法輪，亦以方便說。",
       "source_hash": "sha256:1ea0c76a78c5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1312,6 +2445,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：就像如今的世尊，從降生到出家、得道、轉動法輪，也都是用方便來宣說的。",
+            "colloquial_translation": "偈頌說：就拿現在的世尊來說，從出生、出家、成道到開始說法，也一樣是運用方便善巧來開示的。",
+            "dharma_analysis": "由三世諸佛歸到今佛。身子舉世尊自身的行跡：由降生、出家、得道而轉法輪，一生的化導亦依方便而說。以此與他佛相印，顯今佛的說法次第與諸佛同軌，非出魔擾；今佛現在目前，所述最為切近。",
+            "terms": [
+              {
+                "term": "轉法輪",
+                "explanation": "佛宣說教法。"
+              },
+              {
+                "term": "得道",
+                "explanation": "成就佛道。"
+              },
+              {
+                "term": "從生",
+                "explanation": "自降生以來。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1319,7 +2483,7 @@
       "sentence_id": "T09n0262_002_p0006_s022",
       "source_text": "世尊說實道，波旬無此事，以是我定知，非是魔作佛。",
       "source_hash": "sha256:ccdcd9d2c6f9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1350,6 +2514,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：世尊宣說的是真實的道理，波旬不會做這樣的事，因此我確定知道，並不是魔假扮作佛。",
+            "colloquial_translation": "偈頌說：世尊講的是真實的道理，魔王根本說不出這樣的話；所以我可以斷定，眼前絕不是魔冒充的佛。",
+            "dharma_analysis": "結辨邪正。吉藏《法華義疏》謂此偈結於邪正，目的在令當時大眾認識一乘是佛說而非魔說；上半明佛有實道、魔無實道，即是判有無。身子以所聞之實，定知非魔。",
+            "terms": [
+              {
+                "term": "波旬",
+                "explanation": "欲界魔王的名號。"
+              },
+              {
+                "term": "實道",
+                "explanation": "佛親證之後所宣說、能引導眾生離苦得究竟解脫的真實教法，不是權宜安慰之言。"
+              },
+              {
+                "term": "邪正",
+                "explanation": "分辨何者是引人偏離解脫的錯誤見解與做法，何者是契合實相、導向成佛的正確方向。"
+              },
+              {
+                "term": "一乘",
+                "explanation": "唯一成佛的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1357,7 +2554,7 @@
       "sentence_id": "T09n0262_002_p0006_s023",
       "source_text": "我墮疑網故，謂是魔所為，聞佛柔軟音，深遠甚微妙，演暢清淨法。",
       "source_hash": "sha256:d825aaee16a6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1393,6 +2590,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：我從前落在疑惑的羅網裡，以為這是魔所做的事，聽到佛柔和的聲音，深遠而非常微妙，演說宣暢清淨的法，",
+            "colloquial_translation": "偈頌說：我因為陷在疑惑裡，還以為是魔在搞鬼；等聽到佛那柔和的聲音，深遠又微妙，清楚地講出清淨的道理，",
+            "dharma_analysis": "身子自悔前疑而述聞法之益。吉藏《法華義疏》謂前半偈是身子引過歸己而自悔責。後半偈言所聞的佛音柔和、深遠而微妙，演說宣暢清淨之法，身子的疑惑由此得以轉解。版本：「音」【敦】本作「故」，依底本取「音」。",
+            "terms": [
+              {
+                "term": "柔軟音",
+                "explanation": "和順柔雅的音聲。"
+              },
+              {
+                "term": "演暢",
+                "explanation": "宣說開暢。"
+              },
+              {
+                "term": "清淨法",
+                "explanation": "遠離垢染的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1400,7 +2626,7 @@
       "sentence_id": "T09n0262_002_p0006_s024",
       "source_text": "我心大歡喜，疑悔永已盡，安住實智中。",
       "source_hash": "sha256:61c1245675ed",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1432,6 +2658,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：我心裡非常歡喜，疑惑懊悔永遠地消除盡了，安住在真實的智慧當中。",
+            "colloquial_translation": "偈頌說：我滿心歡喜，疑惑和悔恨從此徹底消失，穩穩地安住在真實的智慧裡。",
+            "dharma_analysis": "身子結述聞法後的心境：歡喜盈滿其心，疑惑懊悔永遠滅盡，所安住者是真實的智慧。上面所陳的驚疑與自責至此一併收束，語氣由疑惑不安轉為確信安定，由此可見聞法解疑之益。",
+            "terms": [
+              {
+                "term": "實智",
+                "explanation": "通達諸法實相的智慧。"
+              },
+              {
+                "term": "安住",
+                "explanation": "安穩地住立不動。"
+              },
+              {
+                "term": "永已盡",
+                "explanation": "永遠消除淨盡。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1439,7 +2692,7 @@
       "sentence_id": "T09n0262_002_p0006_s025",
       "source_text": "我定當作佛，為天人所敬，轉無上法輪，教化諸菩薩。」",
       "source_hash": "sha256:1077527a1a3b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1475,6 +2728,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：我必定將會成佛，受到天和人的尊敬，轉動無上的法輪，教化各位菩薩。」",
+            "colloquial_translation": "偈頌說：我將來一定成佛，受天上人間的敬仰，轉動至高無上的法輪，教導引領眾菩薩。」",
+            "dharma_analysis": "偈末結成佛之信。蕅益智旭《妙法蓮華經台宗會義》謂此但頌「得佛法分」一句，而身口意三喜並成：天人所敬即身之成就，轉無上輪即口之成就，教化菩薩即意之成就，以此總結領解。",
+            "terms": [
+              {
+                "term": "無上法輪",
+                "explanation": "最高的佛法教化。"
+              },
+              {
+                "term": "天人所敬",
+                "explanation": "成佛後德行圓滿，天界與人間的眾生都自然敬仰、禮拜供養。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1482,7 +2764,7 @@
       "sentence_id": "T09n0262_002_p0007_s001",
       "source_text": "爾時佛告舍利弗：「吾今於天、人、沙門、婆羅門等大眾中說，我昔曾於二萬億佛所，為無上道故，常教化汝，汝亦長夜隨我受學。",
       "source_hash": "sha256:2ea6831fae79",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1522,6 +2804,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "那時佛告訴舍利弗：「我如今在天、人、沙門、婆羅門等大眾中宣說，我往昔曾經在二萬億佛的處所，為了無上道的緣故，常常教化你，你也在長夜之中跟隨我受持學習。",
+            "colloquial_translation": "這時佛對舍利弗說：「我現在當著天上人間、出家修行人、婆羅門這些大眾的面告訴你：過去在二萬億尊佛那裡，我為了讓你求得無上的佛道，一直在教導你，你也在漫長的生死迷夢裡跟著我學習。",
+            "dharma_analysis": "如來述成身子領解。吉藏《法華義疏》謂「我昔曾於二萬億佛所」是述其往因。蕅益智旭《妙法蓮華經台宗會義》釋「長夜」為昔雖受大化而未破無明，在惑暗心中隨佛受學。經文舉天、人、沙門、婆羅門諸大眾作證。版本：「無上」【宋】本作「求佛」，依底本取「無上」。",
+            "terms": [
+              {
+                "term": "沙門",
+                "explanation": "出家修道者。"
+              },
+              {
+                "term": "婆羅門",
+                "explanation": "印度的祭司階層，此亦指其修行者。"
+              },
+              {
+                "term": "無上道",
+                "explanation": "最高的佛道。"
+              },
+              {
+                "term": "長夜",
+                "explanation": "無明未破的漫長生死。"
+              },
+              {
+                "term": "受學",
+                "explanation": "接受教導而學習。"
+              },
+              {
+                "term": "無明",
+                "explanation": "不明白實相的根本迷暗，煩惱生起之源。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1529,7 +2853,7 @@
       "sentence_id": "T09n0262_002_p0007_s002",
       "source_text": "我以方便引導汝故，生我法中。",
       "source_hash": "sha256:5250d2714ecd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1561,6 +2885,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "我用方便引導你的緣故，使你出生在我的教法之中。",
+            "colloquial_translation": "我用善巧的辦法引導你，所以你才能投身到我的教法裡來。」",
+            "dharma_analysis": "述昔引導之緣。吉藏《法華義疏》謂前明於二萬億佛所教化，此釋身子得就釋迦佛法受學之義。蕅益智旭《妙法蓮華經台宗會義》釋「生我法中」有二意：一是昔以大化、今生大解，二是權以小引、令證小果。版本：「導」【博】本作「道」，義通引導，依底本取「導」。",
+            "terms": [
+              {
+                "term": "方便",
+                "explanation": "隨機施教的善巧手段。"
+              },
+              {
+                "term": "引導",
+                "explanation": "帶領使趨向正道。"
+              },
+              {
+                "term": "法中",
+                "explanation": "佛的教法之內。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1568,7 +2922,7 @@
       "sentence_id": "T09n0262_002_p0007_s003",
       "source_text": "舍利弗！",
       "source_hash": "sha256:4c5d61d793d5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1591,6 +2945,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "舍利弗啊！",
+            "colloquial_translation": "舍利弗，聽我說！",
+            "dharma_analysis": "承上所述往昔受學與引導的因緣，如來再呼身子之名，喚其留心。前面說的是二萬億佛所的教化與生入我法之中的由來，時地既遠；此一聲呼喚把言說收回當下對面的人，使身子從追述中醒轉，專意聽受。呼名而不稱號，語氣親切而鄭重，也把所說之事落到他一人身上。",
+            "terms": [
+              {
+                "term": "舍利弗",
+                "explanation": "佛弟子中智慧第一者。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "事物生起的主因與助緣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1598,7 +2975,7 @@
       "sentence_id": "T09n0262_002_p0007_s004",
       "source_text": "我昔教汝志願佛道，汝今悉忘，而便自謂已得滅度。",
       "source_hash": "sha256:ec7e14916fb7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1630,6 +3007,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_fahua_wenju"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "我往昔教導你立志發願求佛道，你如今全都忘記了，於是自己認為已經得到了滅度。",
+            "colloquial_translation": "我從前教你立下求佛道的志願，你現在全忘光了，還以為自己已經解脫到頭了。",
+            "dharma_analysis": "辨中途取小。智顗《妙法蓮華經文句》謂此是中途廢大習小，名為中途悉忘；「而便自謂已得滅度」即是如今悉忘；由忘大願而習小，致有憂悔，而其得聞法並非虛妄。身子所忘者是大願，所自謂者是小果之滅。",
+            "terms": [
+              {
+                "term": "志願佛道",
+                "explanation": "早年立下心願，不以個人解脫為終點，而要修行圓滿、成就無上覺悟以度眾生。"
+              },
+              {
+                "term": "悉忘",
+                "explanation": "全部忘記。"
+              },
+              {
+                "term": "滅度",
+                "explanation": "滅除煩惱、度脫生死。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1637,7 +3043,7 @@
       "sentence_id": "T09n0262_002_p0007_s005",
       "source_text": "我今還欲令汝憶念本願所行道故，為諸聲聞說是大乘經，名妙法蓮華，教菩薩法，佛所護念。",
       "source_hash": "sha256:f78102ff5bff",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1673,6 +3079,47 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_fahua_wenju"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "我現在又想要使你憶念起本來的願望與所修行的道，因此為各位聲聞宣說這部大乘經，名叫《妙法蓮華》，是教導菩薩的法，為佛所護持憶念。",
+            "colloquial_translation": "現在我又想讓你回想起當初的誓願和走過的修行路，所以才為聲聞弟子們講這部大乘經典，經名叫《妙法蓮華》，是教導菩薩的法門，一向受諸佛愛護。",
+            "dharma_analysis": "述還為說大。智顗《妙法蓮華經文句》謂令憶念本願，即是述其得解不虛；先施權教以成其中途小善，後顯真實以遂其本願大心。所說者雖對聲聞，其法實為教菩薩法、佛所護念，故使身子重續本願。",
+            "terms": [
+              {
+                "term": "本願",
+                "explanation": "最初所立的誓願。"
+              },
+              {
+                "term": "聲聞",
+                "explanation": "聞佛聲教而證果的弟子。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "成佛度眾生的教法。"
+              },
+              {
+                "term": "護念",
+                "explanation": "諸佛以慈悲心守護這部經與受持者，使正法不致斷絕、修行者不致退失。"
+              },
+              {
+                "term": "妙法蓮華",
+                "explanation": "本經經題。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1680,7 +3127,7 @@
       "sentence_id": "T09n0262_002_p0008_s001",
       "source_text": "「舍利弗！",
       "source_hash": "sha256:c1e982126836",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1703,6 +3150,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "「舍利弗啊！",
+            "colloquial_translation": "「舍利弗，聽我說！",
+            "dharma_analysis": "述成既竟，如來又一次呼喚身子，令其收攝心念、專注聽受。此呼承接前文憶念本願之意，作為另起一段言說的開端，語氣鄭重而親切。",
+            "terms": [
+              {
+                "term": "舍利弗",
+                "explanation": "佛弟子中智慧第一者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1710,7 +3176,7 @@
       "sentence_id": "T09n0262_002_p0008_s002",
       "source_text": "汝於未來世，過無量無邊不可思議劫，供養若干千萬億佛，奉持正法，具足菩薩所行之道，當得作佛，號曰華光如來、應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊。",
       "source_hash": "sha256:de25753406cf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1786,6 +3252,91 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "你在未來的時代，經過無量無邊、不可思議的劫數，供養若干千萬億佛，奉持正法，具足菩薩所修行的道，將得以成佛，名號叫華光如來、應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊。",
+            "colloquial_translation": "你在將來，經歷無法計算、難以想像的漫長劫數，供養千萬億尊佛，持守正法，圓滿菩薩該修的一切道行，終會成佛，佛號是華光如來，又稱應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊。",
+            "dharma_analysis": "授身子成佛之記。蕅益智旭《妙法蓮華經台宗會義》釋別號「華光」：覩佛放光說《法華經》最先得記，故獲此名；又華表福德、光表智慧；華為緣因佛性、光為了因佛性，諸教皆論福慧與緣了，此處唯取圓教之義。經中先言歷劫供佛、奉持正法、具足菩薩道，次列名號，可見成佛果位以長劫因行為據，非無因而得，亦見授記之詞鄭重。",
+            "terms": [
+              {
+                "term": "如來",
+                "explanation": "乘真如之道而來者。"
+              },
+              {
+                "term": "應供",
+                "explanation": "堪受人天供養。"
+              },
+              {
+                "term": "正遍知",
+                "explanation": "正確而普遍地覺知一切法。"
+              },
+              {
+                "term": "明行足",
+                "explanation": "智慧與修行圓滿。"
+              },
+              {
+                "term": "善逝",
+                "explanation": "善巧地到達涅槃彼岸。"
+              },
+              {
+                "term": "世間解",
+                "explanation": "通曉世間一切事理。"
+              },
+              {
+                "term": "無上士",
+                "explanation": "無人能超越的大士。"
+              },
+              {
+                "term": "調御丈夫",
+                "explanation": "能調伏引導眾生者。"
+              },
+              {
+                "term": "天人師",
+                "explanation": "佛的十號之一：不僅教導人間，也為天界眾生指引離苦得樂、趨向解脫的路。"
+              },
+              {
+                "term": "佛",
+                "explanation": "覺者。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "為世所尊重者。"
+              },
+              {
+                "term": "劫",
+                "explanation": "極長的時間單位。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "授記",
+                "explanation": "佛預記某人將來成佛及其名號、國土、劫數。"
+              },
+              {
+                "term": "圓教",
+                "explanation": "天台四教之一，圓滿融攝、直顯實相、一切法即佛法的教法。"
+              },
+              {
+                "term": "緣因佛性",
+                "explanation": "藉修行助緣而顯發的佛性因。"
+              },
+              {
+                "term": "了因佛性",
+                "explanation": "藉智慧照了而顯發的佛性因。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1793,7 +3344,7 @@
       "sentence_id": "T09n0262_002_p0008_s003",
       "source_text": "國名離垢，其土平正，清淨嚴飾，安隱豐樂，天人熾盛。",
       "source_hash": "sha256:a5c39638df32",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1833,6 +3384,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "國土名叫離垢，那裡土地平坦端正，清淨莊嚴華美，安穩豐饒快樂，天與人繁盛眾多。",
+            "colloquial_translation": "他的國土叫「離垢」，地面平整方正，清淨又莊嚴，居民安穩富足、生活快樂，天上人間的眾生非常興旺。",
+            "dharma_analysis": "明國土之果。吉藏《法華義疏》謂身子今悟一乘，離凡聖二垢，故成佛時土名離垢；離刀兵劫故安穩，離飢餓劫故豐樂，離疾病劫故熾盛。蕅益智旭《妙法蓮華經台宗會義》謂無高下曰平，無偏衺曰正。",
+            "terms": [
+              {
+                "term": "離垢",
+                "explanation": "國土清淨莊嚴，沒有煩惱習氣與穢惡之相，象徵佛土遠離一切染污。"
+              },
+              {
+                "term": "熾盛",
+                "explanation": "人口眾多興旺。"
+              },
+              {
+                "term": "刀兵劫",
+                "explanation": "戰亂災厄。"
+              },
+              {
+                "term": "飢餓劫",
+                "explanation": "饑荒災厄。"
+              },
+              {
+                "term": "疾病劫",
+                "explanation": "瘟疫災厄。"
+              },
+              {
+                "term": "一乘",
+                "explanation": "唯一成佛的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1840,7 +3433,7 @@
       "sentence_id": "T09n0262_002_p0008_s004",
       "source_text": "琉璃為地，有八交道，黃金為繩以界其側。",
       "source_hash": "sha256:255398d75895",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1872,6 +3465,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "以琉璃作為土地，有八條交會的道路，用黃金做成繩索來界分道路的兩側。",
+            "colloquial_translation": "那裡的地面是琉璃鋪成的，有通達八方的大道，路兩旁用黃金繩子作分界。",
+            "dharma_analysis": "別明地與道的莊嚴，吉藏科判以由廣至狹三層定位。承前國名離垢、其土平正清淨，此處進而寫實地相：琉璃為地，地面通透無塵，與離垢之名相應；八交道通達八方，往來無礙；黃金為繩界分道側，使道路分明有序。地淨、道通、界嚴，三者同顯其土清淨莊嚴而不雜亂。",
+            "terms": [
+              {
+                "term": "琉璃",
+                "explanation": "青色寶石。"
+              },
+              {
+                "term": "八交道",
+                "explanation": "向八方交會通達的道路。"
+              },
+              {
+                "term": "界",
+                "explanation": "劃分邊界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1879,7 +3501,7 @@
       "sentence_id": "T09n0262_002_p0008_s005",
       "source_text": "其傍各有七寶行樹，常有華菓。",
       "source_hash": "sha256:4342e6d0c639",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1907,6 +3529,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "道路旁邊各有七寶構成的成行樹木，經常開花結果。",
+            "colloquial_translation": "每條道路兩旁都有一排排七寶樹，花果恆常不斷。",
+            "dharma_analysis": "續述道旁莊嚴。寶樹成行列於道側，花果恆常不絕，非隨時節凋落，以見其土物象常豐、清淨莊嚴的氣象。版本：「菓」諸本作「果」，字形異寫而義同，依底本作「菓」，讀音與義皆無別。",
+            "terms": [
+              {
+                "term": "七寶",
+                "explanation": "金、銀、琉璃、玻瓈、硨磲、赤珠、瑪瑙。"
+              },
+              {
+                "term": "行樹",
+                "explanation": "成行排列的樹。"
+              },
+              {
+                "term": "華菓",
+                "explanation": "花與果實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1914,7 +3563,7 @@
       "sentence_id": "T09n0262_002_p0008_s006",
       "source_text": "華光如來亦以三乘教化眾生。",
       "source_hash": "sha256:3705721401ad",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1942,6 +3591,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "華光如來也用三乘的教法來教化眾生。",
+            "colloquial_translation": "華光佛同樣也用三乘的法門來教導眾生。",
+            "dharma_analysis": "明教門之果。蕅益智旭《妙法蓮華經台宗會義》謂經言「亦以」，是準同釋迦佛；大約凡聖同居土中，不論淨土穢土，施設三乘者多，純說一乘者少。華光之土雖清淨，仍以三乘化眾。",
+            "terms": [
+              {
+                "term": "三乘",
+                "explanation": "聲聞、緣覺、菩薩三種教法。"
+              },
+              {
+                "term": "教化",
+                "explanation": "佛依眾生根機宣說法門，引導他們改惡向善、逐步斷惑證真，而非只傳授知識。"
+              },
+              {
+                "term": "凡聖同居土",
+                "explanation": "凡夫與聖者共住的國土。"
+              },
+              {
+                "term": "一乘",
+                "explanation": "唯一成佛的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1949,7 +3631,7 @@
       "sentence_id": "T09n0262_002_p0009_s001",
       "source_text": "「舍利弗！",
       "source_hash": "sha256:c1e982126836",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1972,6 +3654,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "「舍利弗啊！",
+            "colloquial_translation": "「舍利弗，聽我說！",
+            "dharma_analysis": "敘說國土與教化之後，如來復呼身子，引其注意，以便繼續聽受。此處呼名置於所述莊嚴與教化之後，語氣上另作提起，使聽者重新專注。",
+            "terms": [
+              {
+                "term": "舍利弗",
+                "explanation": "佛弟子中智慧第一者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1979,7 +3680,7 @@
       "sentence_id": "T09n0262_002_p0009_s002",
       "source_text": "彼佛出時，雖非惡世，以本願故，說三乘法。",
       "source_hash": "sha256:9d2051961445",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2007,6 +3708,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "那尊佛出世的時候，雖然不是惡濁的世代，但因為本來的願力，宣說三乘的教法。",
+            "colloquial_translation": "那尊佛出現的時代並不是惡濁亂世，可是由於他往昔發過的願，仍然講說三乘法門。",
+            "dharma_analysis": "釋淨土說三之疑。吉藏《法華義疏》謂釋迦出於穢土故說三乘，身子以本願故說三乘，各有其所以。蕅益智旭《妙法蓮華經台宗會義》引經說：舍利弗曾行菩薩道，因婆羅門乞眼而退時，願成佛日開三乘法。",
+            "terms": [
+              {
+                "term": "惡世",
+                "explanation": "五濁盛行的時代。"
+              },
+              {
+                "term": "本願",
+                "explanation": "往昔所立的誓願。"
+              },
+              {
+                "term": "三乘",
+                "explanation": "聲聞、緣覺、菩薩三種教法。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2014,7 +3749,7 @@
       "sentence_id": "T09n0262_002_p0009_s003",
       "source_text": "其劫名大寶莊嚴。",
       "source_hash": "sha256:ad99de379497",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2041,6 +3776,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "那個劫的名稱叫做大寶莊嚴。",
+            "colloquial_translation": "那個時代的劫名，稱為「大寶莊嚴」。",
+            "dharma_analysis": "明時節之果，經文於國土之後另舉其劫名。「劫」是極長的時間單位，其名「大寶莊嚴」，以寶為稱，與所說國土的清淨莊嚴相承接，本句唯舉其名。",
+            "terms": [
+              {
+                "term": "劫",
+                "explanation": "極長的時間單位。"
+              },
+              {
+                "term": "大寶莊嚴",
+                "explanation": "華光佛之世的劫名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2048,7 +3806,7 @@
       "sentence_id": "T09n0262_002_p0009_s004",
       "source_text": "何故名曰大寶莊嚴？",
       "source_hash": "sha256:8d4f71be788e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2075,6 +3833,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "是什麼緣故把它叫做大寶莊嚴呢？",
+            "colloquial_translation": "為什麼要稱它是「大寶莊嚴」呢？",
+            "dharma_analysis": "就劫名自設一問。如來舉出名稱之後，隨即追問立名的緣由，藉問語引起聽者的思索，也使下面的解說有所依託而出，屬自問自答的敘述方式。",
+            "terms": [
+              {
+                "term": "何故",
+                "explanation": "什麼緣故。"
+              },
+              {
+                "term": "大寶莊嚴",
+                "explanation": "華光佛之世的劫名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2082,7 +3863,7 @@
       "sentence_id": "T09n0262_002_p0009_s005",
       "source_text": "其國中以菩薩為大寶故。",
       "source_hash": "sha256:27b8bbddfe50",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2109,6 +3890,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "是因為那個國土之中把菩薩當作偉大寶物的緣故。",
+            "colloquial_translation": "因為在那個國家裡，菩薩就是最珍貴的大寶。",
+            "dharma_analysis": "答立名之由。劫名中的「大寶」並非指金銀珠寶等器物，而是指國中的菩薩；以菩薩為寶，故稱其劫為大寶莊嚴，所重在菩薩而不在器物，可見其土的莊嚴以人為本。",
+            "terms": [
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "大寶",
+                "explanation": "此指菩薩為國之寶：國土以菩薩眾多莊嚴為最珍貴者，非指金銀珠寶等器物。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2116,7 +3920,7 @@
       "sentence_id": "T09n0262_002_p0009_s006",
       "source_text": "彼諸菩薩，無量無邊，不可思議，算數譬喻所不能及，非佛智力無能知者。",
       "source_hash": "sha256:b653f1aa83ad",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2151,6 +3955,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "那些菩薩，數量無量無邊，不可思議，是算數和譬喻都無法達到的，除非具有佛的智慧力量，否則沒有能夠知道的。",
+            "colloquial_translation": "那裡的菩薩多到無邊無際，難以想像，怎麼算、怎麼比喻都說不清，只有佛的智慧才能知道有多少。",
+            "dharma_analysis": "極言菩薩數量之多。上文說以菩薩為大寶，此句便從數目上形容：無量無邊、超出算數與譬喻的範圍，唯佛智能知。以能知者之唯一，反顯其數不可窮盡，亦見其國以菩薩為寶的富足。",
+            "terms": [
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "算數譬喻",
+                "explanation": "用計算和打比方來表示。"
+              },
+              {
+                "term": "佛智力",
+                "explanation": "佛圓滿覺悟所具的了知能力，能徹見眾生數量、根機與因緣，非凡夫算計比喻所能及。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2158,7 +3989,7 @@
       "sentence_id": "T09n0262_002_p0009_s007",
       "source_text": "若欲行時，寶華承足。",
       "source_hash": "sha256:5fe1d488b445",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2185,6 +4016,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "如果想要行走的時候，就有寶蓮花承托著腳。",
+            "colloquial_translation": "他們想走路的時候，自然就有寶花托住雙腳。",
+            "dharma_analysis": "此句轉就菩薩的行步言之：舉足之際即有寶花承托，寫其福德感得的莊嚴景象，與國土之寶相互映照，這仍是承前對那國中菩薩的讚歎。",
+            "terms": [
+              {
+                "term": "寶華",
+                "explanation": "寶物所成的蓮花。"
+              },
+              {
+                "term": "承足",
+                "explanation": "行走時寶蓮花自然出現在腳下托住雙腳，是佛土清淨莊嚴、行者福德所感的瑞相。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2192,7 +4050,7 @@
       "sentence_id": "T09n0262_002_p0009_s008",
       "source_text": "此諸菩薩，非初發意，皆久殖德本，於無量百千萬億佛所淨修梵行，恒為諸佛之所稱歎。",
       "source_hash": "sha256:54d5b33f555d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2227,6 +4085,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "這些菩薩，不是剛開始發心的人，全都長久以來種植功德根本，在無量百千萬億尊佛的處所清淨地修習梵行，經常受到諸佛的稱讚歎美。",
+            "colloquial_translation": "這些菩薩可不是剛剛發心修行的，他們老早就長期積累善根，在無數億尊佛那裡修持清淨的行持，一向受到諸佛誇讚。",
+            "dharma_analysis": "歎菩薩的修行久遠。經文先否定其為初發心者，再舉三事：久植德本、於無量佛所淨修梵行、常為諸佛稱歎，由因行之久說明其德之深。版本：「殖」諸本作「植」，義同種植，依底本作「殖」。",
+            "terms": [
+              {
+                "term": "初發意",
+                "explanation": "剛發起求道之心。"
+              },
+              {
+                "term": "德本",
+                "explanation": "功德的根本善根。"
+              },
+              {
+                "term": "梵行",
+                "explanation": "清淨的修行。"
+              },
+              {
+                "term": "稱歎",
+                "explanation": "諸佛公開肯定其長久修行與功德，讚許他們堪受大法、將成佛道。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2234,7 +4127,7 @@
       "sentence_id": "T09n0262_002_p0009_s009",
       "source_text": "常修佛慧，具大神通，善知一切諸法之門，質直無偽，志念堅固。",
       "source_hash": "sha256:f04b0f959a22",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2273,6 +4166,45 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "經常修習佛的智慧，具足廣大神通，善於了知一切諸法的門徑，品質正直而沒有虛偽，志向念頭堅定牢固。",
+            "colloquial_translation": "他們一直修學佛的智慧，有很大的神通，熟悉進入各種法義的門路，為人正直不虛假，心志十分堅定。",
+            "dharma_analysis": "續歎菩薩內德：慧、神通、知法、心行與志願五者並舉。以修佛慧為首，故其神通與善知法門皆有所本；質直與堅固則言其心地。版本：「固」【宋】本作「因」，依底本取「固」。",
+            "terms": [
+              {
+                "term": "佛慧",
+                "explanation": "佛所證的圓滿智慧，能照見諸法實相並善巧度化眾生，是菩薩長久修學的目標。"
+              },
+              {
+                "term": "神通",
+                "explanation": "不可思議的通達力用。"
+              },
+              {
+                "term": "法門",
+                "explanation": "通達諸法的門徑。"
+              },
+              {
+                "term": "質直",
+                "explanation": "心性坦白正直，不彎曲造作、不懷虛偽，聽法修行時能如實領受。"
+              },
+              {
+                "term": "志念",
+                "explanation": "心中所立的目標與念念不忘的持守，遇境不動搖，推動修行持續向前。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2280,7 +4212,7 @@
       "sentence_id": "T09n0262_002_p0009_s010",
       "source_text": "如是菩薩，充滿其國。",
       "source_hash": "sha256:eb54fa0fe6f9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2307,6 +4239,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "像這樣的菩薩，充滿了他的國土。",
+            "colloquial_translation": "這樣的菩薩遍布在那個國家裡。",
+            "dharma_analysis": "結菩薩之眾。吉藏《法華義疏》謂此句總結菩薩眾。前面分別述其數量之多、行步之莊嚴與德行之深，至此以「如是」二字收攝，言其國中盡是此類菩薩。",
+            "terms": [
+              {
+                "term": "如是",
+                "explanation": "像這樣。"
+              },
+              {
+                "term": "充滿",
+                "explanation": "遍布其中。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2314,7 +4275,7 @@
       "sentence_id": "T09n0262_002_p0010_s001",
       "source_text": "「舍利弗！",
       "source_hash": "sha256:c1e982126836",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2337,6 +4298,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "「舍利弗啊！",
+            "colloquial_translation": "「舍利弗，聽我說！",
+            "dharma_analysis": "敘完國中菩薩之後，如來再呼身子之名，以引其注意，繼續聽受。呼告置於前後兩段敘述之間，起到承接與提醒的作用，語氣親切懇至。",
+            "terms": [
+              {
+                "term": "舍利弗",
+                "explanation": "佛弟子中智慧第一者。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2344,7 +4328,7 @@
       "sentence_id": "T09n0262_002_p0010_s002",
       "source_text": "華光佛壽十二小劫，除為王子未作佛時。",
       "source_hash": "sha256:4d9c97187b0d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2376,6 +4360,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "華光佛的壽命是十二小劫，扣除作王子尚未成佛的時期。",
+            "colloquial_translation": "華光佛的壽命有十二小劫，這還不算他當王子、沒有成佛的那段日子。",
+            "dharma_analysis": "明壽命之果。吉藏《法華義疏》謂如釋迦佛道俗合論則年八十，若論佛壽但有五十，今亦如此。蕅益智旭《妙法蓮華經台宗會義》謂十二小劫直論時節，淨土無小三災，並非以刀兵、疾疫、饑饉名劫。",
+            "terms": [
+              {
+                "term": "小劫",
+                "explanation": "劫的較小分段，仍是極長的時間量，經中用以計量佛壽等長時。"
+              },
+              {
+                "term": "小三災",
+                "explanation": "刀兵災（戰爭殺傷）、疾疫災（疫病流行）、饑饉災（糧食匱乏）三種災厄。"
+              },
+              {
+                "term": "華光佛",
+                "explanation": "身子未來成佛之號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2383,7 +4397,7 @@
       "sentence_id": "T09n0262_002_p0010_s003",
       "source_text": "其國人民，壽八小劫。",
       "source_hash": "sha256:c203ad5cedc7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2411,6 +4425,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "他國中的人民，壽命是八小劫。",
+            "colloquial_translation": "那個國家的百姓，壽命有八小劫。",
+            "dharma_analysis": "舉國人之壽與佛壽相次而言。佛壽十二小劫，人民八小劫，兩數並列，使所述國土的久長安樂更為具體，國人壽命之長亦是其國清淨安隱的一種表現。",
+            "terms": [
+              {
+                "term": "人民",
+                "explanation": "國中的百姓。"
+              },
+              {
+                "term": "小劫",
+                "explanation": "經中計時的長久單位。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2418,7 +4455,7 @@
       "sentence_id": "T09n0262_002_p0010_s004",
       "source_text": "華光如來過十二小劫，授堅滿菩薩阿耨多羅三藐三菩提記。",
       "source_hash": "sha256:a8b141f1a699",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2450,6 +4487,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "華光如來經過十二小劫，授予堅滿菩薩無上正等正覺的預記。",
+            "colloquial_translation": "華光佛過了十二小劫之後，預言堅滿菩薩將會證得無上的覺悟。",
+            "dharma_analysis": "明紹繼之果，吉藏科判以此定位。吉藏《法華義疏》實謂華光雖沒而堅滿續興，佛佛相次，以此勸悅往生者之心。蕅益智旭《妙法蓮華經台宗會義》釋其名：志念堅固、善知一切法門，故名堅滿。受記者繼華光之後，化事得以不絕。",
+            "terms": [
+              {
+                "term": "阿耨多羅三藐三菩提",
+                "explanation": "無上正等正覺。"
+              },
+              {
+                "term": "記",
+                "explanation": "對未來成佛的預言。"
+              },
+              {
+                "term": "堅滿",
+                "explanation": "繼華光之後成佛的菩薩名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2457,7 +4524,7 @@
       "sentence_id": "T09n0262_002_p0010_s005",
       "source_text": "告諸比丘：『是堅滿菩薩次當作佛，號曰華足安行多陀阿伽度、阿羅訶、三藐三佛陀，其佛國土亦復如是。』",
       "source_hash": "sha256:dc6f436b3784",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2498,6 +4565,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "告訴各位比丘說：『這位堅滿菩薩將依次成佛，名號叫做華足安行多陀阿伽度、阿羅訶、三藐三佛陀，他的佛國土也像這樣。』",
+            "colloquial_translation": "並對比丘們說：『這位堅滿菩薩是下一位成佛的，佛號是華足安行如來、應供、正遍知，他的佛國情況也和這裡一樣。』",
+            "dharma_analysis": "記堅滿的佛號與國土。吉藏《法華義疏》謂「華足安行」即寶華承足、安詳而行；「其佛國土亦復如是」顯雖有異佛興世而淨土不改。蕅益智旭《妙法蓮華經台宗會義》亦謂行時寶華承足，故名華足。版本：【博】本僅作「華足」，無「安行」二字，依底本保留。",
+            "terms": [
+              {
+                "term": "比丘",
+                "explanation": "出家受具足戒的男子。"
+              },
+              {
+                "term": "華足安行",
+                "explanation": "堅滿成佛後的佛號。"
+              },
+              {
+                "term": "多陀阿伽度",
+                "explanation": "如來。"
+              },
+              {
+                "term": "阿羅訶",
+                "explanation": "應供，堪受供養。"
+              },
+              {
+                "term": "三藐三佛陀",
+                "explanation": "正遍知。"
+              },
+              {
+                "term": "如是",
+                "explanation": "如同前述華光佛國土的莊嚴，指堅滿成佛後國土亦同樣清淨莊嚴。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2505,7 +4614,7 @@
       "sentence_id": "T09n0262_002_p0011_s001",
       "source_text": "「舍利弗！",
       "source_hash": "sha256:c1e982126836",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2528,6 +4637,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "「舍利弗啊！",
+            "colloquial_translation": "「舍利弗，聽我說！",
+            "dharma_analysis": "記說堅滿之事完畢，如來又呼身子之名，使其留心。此一呼喚仍是對受記當機者而發，語意懇切，承上而啟下文的敘述，示其鄭重其事。",
+            "terms": [
+              {
+                "term": "舍利弗",
+                "explanation": "佛弟子中智慧第一者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2535,7 +4663,7 @@
       "sentence_id": "T09n0262_002_p0011_s002",
       "source_text": "是華光佛滅度之後，正法住世三十二小劫，像法住世亦三十二小劫。」",
       "source_hash": "sha256:28b3f4cce575",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2571,6 +4699,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "這位華光佛滅度之後，正法住在世間三十二小劫，像法住在世間也是三十二小劫。」",
+            "colloquial_translation": "華光佛入滅以後，正法在世上流傳三十二小劫，像法也在世上流傳三十二小劫。」",
+            "dharma_analysis": "明住持之果。吉藏《法華義疏》謂佛雖去世而法儀未改者為正法時，去世久遠、道化訛替者為像法時。經文以兩個三十二小劫分舉兩時，佛壽盡後法仍長住。版本：「住」字【博】本少一處，義無改異。",
+            "terms": [
+              {
+                "term": "正法",
+                "explanation": "佛滅後法儀未改的時期。"
+              },
+              {
+                "term": "像法",
+                "explanation": "佛滅久遠、道化訛替的時期。"
+              },
+              {
+                "term": "滅度",
+                "explanation": "佛入涅槃。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2578,7 +4735,7 @@
       "sentence_id": "T09n0262_002_p0012_s001",
       "source_text": "爾時世尊欲重宣此義，而說偈言：",
       "source_hash": "sha256:884f79468225",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2605,6 +4762,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "那時世尊想要重新宣說這番意思，於是用偈頌說道：",
+            "colloquial_translation": "這時佛想把剛才的話再講一遍，就用偈頌說：",
+            "dharma_analysis": "此為承接語。長行敘述授記及其國土、壽量、法住之後，世尊改以韻文重宣，以便聽者憶持；經文以此句標明文體的轉換，由散文敘述轉為偈頌。",
+            "terms": [
+              {
+                "term": "重宣",
+                "explanation": "再次宣說。"
+              },
+              {
+                "term": "偈",
+                "explanation": "佛經中的韻文體。"
+              },
+              {
+                "term": "授記",
+                "explanation": "佛預記某人將來成佛及其名號、國土、劫數。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2612,7 +4796,7 @@
       "sentence_id": "T09n0262_002_p0013_s001",
       "source_text": "「舍利弗來世，成佛普智尊，號名曰華光，當度無量眾。",
       "source_hash": "sha256:0154d3b1534c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2643,6 +4827,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：「舍利弗在未來世，將成為普遍智慧的世尊佛，名號叫做華光，將會度化無量的眾生。",
+            "colloquial_translation": "偈頌說：「舍利弗在將來，會成為智慧普遍圓滿的佛，佛號華光，要度化無數的眾生。",
+            "dharma_analysis": "偈頌重述授記的要點：時在來世、果為普智之尊、號曰華光、化度無量。四句依次舉時、位、名、用，與長行所記相應，而以偈語括其要旨，便於聽者持誦記憶，也突出度生無量之用。",
+            "terms": [
+              {
+                "term": "來世",
+                "explanation": "未來的時代。"
+              },
+              {
+                "term": "普智尊",
+                "explanation": "具普遍智慧的世尊。"
+              },
+              {
+                "term": "度",
+                "explanation": "使脫離生死苦海。"
+              },
+              {
+                "term": "授記",
+                "explanation": "佛預記某人將來成佛及其名號、國土、劫數。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2650,7 +4865,7 @@
       "sentence_id": "T09n0262_002_p0013_s002",
       "source_text": "供養無數佛，具足菩薩行，十力等功德，證於無上道。",
       "source_hash": "sha256:d1ea94996508",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2687,6 +4902,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：供養無數的佛，具足菩薩的修行，以及十力等功德，證得無上的佛道。",
+            "colloquial_translation": "偈頌說：供養過無數尊佛，圓滿菩薩的道行，成就十力等種種功德，證得最高的佛道。",
+            "dharma_analysis": "頌成佛的因與果：供佛、具菩薩行是因，十力等功德與無上道是果。版本：「力」【博】本作「刃」，揆之文義，佛德有「十力」之名，應依底本取「力」，於義方通，若作「刃」字則與下文功德之義不相屬。",
+            "terms": [
+              {
+                "term": "菩薩行",
+                "explanation": "發願成佛者為利益眾生所修的種種實踐，包括布施、持戒、忍辱、精進、禪定、智慧等波羅蜜。"
+              },
+              {
+                "term": "十力",
+                "explanation": "如來所具的十種智力。"
+              },
+              {
+                "term": "無上道",
+                "explanation": "最高的佛道。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成的德性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2694,7 +4940,7 @@
       "sentence_id": "T09n0262_002_p0013_s003",
       "source_text": "過無量劫已，劫名大寶嚴，世界名離垢，清淨無瑕穢。",
       "source_hash": "sha256:245ab63b207c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2725,6 +4971,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：經過無量劫之後，那個劫名叫大寶嚴，世界名叫離垢，清淨沒有瑕疵污穢。",
+            "colloquial_translation": "偈頌說：經過無數劫以後，會有一個叫「大寶嚴」的時代，那時的世界叫「離垢」，清淨得沒有半點污點。",
+            "dharma_analysis": "偈頌述時節與國土。身子成佛在無量劫之後，劫以「大寶嚴」為名，世界以「離垢」為號，「清淨無瑕穢」一句正好說明離垢之義。四句先言時節，後言處所與其相狀，次第分明，與長行所述相應。",
+            "terms": [
+              {
+                "term": "劫",
+                "explanation": "極長的時間單位。"
+              },
+              {
+                "term": "大寶嚴",
+                "explanation": "即大寶莊嚴，華光佛之世的劫名。"
+              },
+              {
+                "term": "瑕穢",
+                "explanation": "如同美玉上的斑點與污物，比喻國土中任何不清淨、不莊嚴的缺陷。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2732,7 +5005,7 @@
       "sentence_id": "T09n0262_002_p0013_s004",
       "source_text": "以琉璃為地，金繩界其道，七寶雜色樹，常有華菓實。",
       "source_hash": "sha256:c37fa4ee3d4c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2763,6 +5036,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：用琉璃作為土地，金色的繩子界分道路，有七寶和各種顏色的樹，經常開花結出果實。",
+            "colloquial_translation": "偈頌說：地面用琉璃鋪成，道路以黃金繩子分界，種著七寶裝飾的彩色寶樹，花果恆常不斷。",
+            "dharma_analysis": "續頌國土的莊嚴：地面以琉璃鋪成，道路以金繩為界，樹木雜有七寶之色，花果恆常不絕。偈語由地、道而及於樹，逐層鋪陳，寫其國土清淨富麗、物象長盛。版本：「菓」諸本作「果」，字形異寫而義同。",
+            "terms": [
+              {
+                "term": "琉璃",
+                "explanation": "青色寶石。"
+              },
+              {
+                "term": "七寶",
+                "explanation": "金、銀、琉璃、玻瓈、硨磲、赤珠、瑪瑙。"
+              },
+              {
+                "term": "雜色",
+                "explanation": "多種顏色交錯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2770,7 +5070,7 @@
       "sentence_id": "T09n0262_002_p0013_s005",
       "source_text": "彼國諸菩薩，志念常堅固，神通波羅蜜，皆已悉具足。",
       "source_hash": "sha256:af4a8d460255",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2801,6 +5101,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：那個國家的各位菩薩，志向和念頭常常堅固不動，神通和波羅蜜，都已經全部具足。",
+            "colloquial_translation": "偈頌說：那裡的菩薩們，心志一直堅定不移，種種神通和到彼岸的修行法門，全都圓滿具備。",
+            "dharma_analysis": "頌眷屬菩薩之德。「志念常堅固」言其用心不退，「神通波羅蜜」言其力用與修行，「皆已悉具足」則表示諸德圓滿齊備。以此可知那國中的菩薩並非初修之人，所述重在內德的充實。",
+            "terms": [
+              {
+                "term": "志念",
+                "explanation": "立定的成佛目標時時記在心上，不因境界變化而退轉，是菩薩修行不退的根基。"
+              },
+              {
+                "term": "神通",
+                "explanation": "不可思議的通達力用。"
+              },
+              {
+                "term": "波羅蜜",
+                "explanation": "到彼岸的修行法門。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2808,7 +5139,7 @@
       "sentence_id": "T09n0262_002_p0013_s006",
       "source_text": "於無數佛所，善學菩薩道，如是等大士，華光佛所化。",
       "source_hash": "sha256:2cba7e95fd07",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2839,6 +5170,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：他們在無數佛的處所，善於學習菩薩的道行，像這樣的許多大士，是華光佛所教化的。",
+            "colloquial_translation": "偈頌說：他們曾在無數尊佛那裡好好修學菩薩之道，這樣的一群大菩薩，都是華光佛教導出來的。",
+            "dharma_analysis": "頌菩薩的過去修學與今世受化。先說他們在無數佛所善學菩薩之道，再歸到現在為華光佛所教化。因地修學深厚，所依之師又是佛陀，兩相配合，故稱之為大士，以見其非常人可比。",
+            "terms": [
+              {
+                "term": "大士",
+                "explanation": "菩薩的尊稱。"
+              },
+              {
+                "term": "菩薩道",
+                "explanation": "從發菩提心到成佛之間，自利利他、福慧雙修的完整修行道路。"
+              },
+              {
+                "term": "所化",
+                "explanation": "所教化的對象。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2846,7 +5204,7 @@
       "sentence_id": "T09n0262_002_p0013_s007",
       "source_text": "佛為王子時，棄國捨世榮，於最末後身，出家成佛道。",
       "source_hash": "sha256:53637d1bf36a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2878,6 +5236,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：佛當王子的時候，捨棄國家、拋卻世間榮華，在最後一生之身，出家成就了佛道。",
+            "colloquial_translation": "偈頌說：華光佛還是王子時，就放下王位和世間的榮華，在最後這一生出家，證得了佛果。",
+            "dharma_analysis": "頌佛成道的行跡：身為王子而棄國捨榮，於最後一生出家成道。此偈依出身、捨離、後身、成佛四事，扼述其一生的關鍵轉折，顯示王位榮華皆非所戀，唯以成就佛道為其歸宿，可為修行者取法。",
+            "terms": [
+              {
+                "term": "最末後身",
+                "explanation": "生死輪迴中最後一次受身。"
+              },
+              {
+                "term": "世榮",
+                "explanation": "王位、財富、名聲等世間人所羨慕的榮耀享受，終究無常，不能帶來究竟解脫。"
+              },
+              {
+                "term": "佛道",
+                "explanation": "由發心修行、圓滿福慧到證得無上覺悟的成佛之路與其果證。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2885,7 +5270,7 @@
       "sentence_id": "T09n0262_002_p0013_s008",
       "source_text": "華光佛住世，壽十二小劫，其國人民眾，壽命八小劫。",
       "source_hash": "sha256:98cf6d7e81c3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2913,6 +5298,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_fahua_wenju"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：華光佛住在世間，壽命是十二小劫；他國中的人民大眾，壽命是八小劫。",
+            "colloquial_translation": "偈頌說：華光佛在世的壽命是十二小劫，他國裡的百姓，壽命是八小劫。",
+            "dharma_analysis": "頌佛與人民之壽。智顗《妙法蓮華經文句》論小劫通義、作背景謂：此等小劫直是時節之數，並非以三災毀滅外物而稱為小劫。偈文以十二、八兩數相次，分舉教主與所化眾生的壽量，使淨土久長之相清楚可見。",
+            "terms": [
+              {
+                "term": "小劫",
+                "explanation": "劫的較小分段，仍是極長的時間量。"
+              },
+              {
+                "term": "住世",
+                "explanation": "佛示現於人間說法度眾的一生期間，壽命雖有定數，其教化利益遍及當世眾生。"
+              },
+              {
+                "term": "三災",
+                "explanation": "刀兵災（戰爭殺傷）、疾疫災（疫病流行）、饑饉災（糧食匱乏）。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2920,7 +5334,7 @@
       "sentence_id": "T09n0262_002_p0013_s009",
       "source_text": "佛滅度之後，正法住於世，三十二小劫，廣度諸眾生。",
       "source_hash": "sha256:7ef5221564e2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2948,6 +5362,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：佛滅度以後，正法住留在世上，三十二小劫之久，廣泛地度化許多眾生。",
+            "colloquial_translation": "偈頌說：佛入滅之後，正法還會在世間流傳三十二小劫，繼續廣度無數眾生。",
+            "dharma_analysis": "頌正法住世。蕅益智旭《妙法蓮華經台宗會義》謂正法住時有教、有行、有果，與佛在世沒有差異，所以說廣度眾生。佛身雖然滅度，而教法的化益仍然延續不斷，眾生依之可以得度。",
+            "terms": [
+              {
+                "term": "正法",
+                "explanation": "佛滅後法儀未改的時期。"
+              },
+              {
+                "term": "滅度",
+                "explanation": "佛入涅槃。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2955,7 +5394,7 @@
       "sentence_id": "T09n0262_002_p0013_s010",
       "source_text": "正法滅盡已，像法三十二，舍利廣流布，天人普供養。",
       "source_hash": "sha256:53a9a3bf401d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2987,6 +5426,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：正法滅盡以後，像法住世三十二小劫，佛的舍利廣泛流傳分布，天人普遍地供養。",
+            "colloquial_translation": "偈頌說：正法消失以後，像法又延續三十二小劫，佛的舍利到處流傳，天上人間都虔誠供養。",
+            "dharma_analysis": "頌像法與舍利。蕅益智旭《妙法蓮華經台宗會義》謂像法轉時有教有行而證果者稀少，但以舍利普作佛事，所以名為像法。舍利廣為流布，使天人在佛滅久遠之後仍有供養依止之處。",
+            "terms": [
+              {
+                "term": "像法",
+                "explanation": "佛滅久遠、與正法相似的時期。"
+              },
+              {
+                "term": "舍利",
+                "explanation": "佛身火化後所遺的靈骨。"
+              },
+              {
+                "term": "供養",
+                "explanation": "以資具或恭敬心奉事。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2994,7 +5462,7 @@
       "sentence_id": "T09n0262_002_p0013_s011",
       "source_text": "華光佛所為，其事皆如是，其兩足聖尊，最勝無倫匹。",
       "source_hash": "sha256:e509de1c6399",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3025,6 +5493,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：華光佛所成辦的事業，一切都是像這樣，那位福慧具足的聖者至尊，最為殊勝無人能及。",
+            "colloquial_translation": "偈頌說：華光佛的種種事跡就是如此，這位最尊貴的聖者，超勝得沒有誰能比得上。",
+            "dharma_analysis": "總結上述所頌：華光佛的事跡皆如前面所說，再以「兩足聖尊」「最勝無倫匹」讚歎其佛德。此偈把時節、國土、眷屬、壽命與住持諸事收攝一處，作為授記偈文的歸結，言其尊勝無人能比。",
+            "terms": [
+              {
+                "term": "兩足聖尊",
+                "explanation": "佛的尊號。兩足有二解：一指福德、智慧兩者具足；二指人天兩類眾生中最尊。本句直譯取福慧具足義。"
+              },
+              {
+                "term": "無倫匹",
+                "explanation": "沒有可比擬的。"
+              },
+              {
+                "term": "授記",
+                "explanation": "佛預記某人將來成佛及其名號、國土、劫數。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3032,7 +5527,7 @@
       "sentence_id": "T09n0262_002_p0013_s012",
       "source_text": "彼即是汝身，宜應自欣慶。」",
       "source_hash": "sha256:7ba5a07e244e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3059,6 +5554,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：那位華光佛就是你的自身，你理應為自己欣喜慶幸。」",
+            "colloquial_translation": "偈頌說：那位佛就是你自己啊，你應當為自己高興慶幸才對。」",
+            "dharma_analysis": "偈末以直指作結：前面遠述未來成佛的種種事相，至此歸到身子本人，直言「彼即是汝身」，因而勸他自生欣慶。所授記的果位與受記的當機者，在這一句中明白相合，語意親切懇至。",
+            "terms": [
+              {
+                "term": "彼",
+                "explanation": "指華光佛。"
+              },
+              {
+                "term": "欣慶",
+                "explanation": "得知自己將成佛後由衷歡喜，並慶幸長久修行終得授記、心願可成。"
+              },
+              {
+                "term": "授記",
+                "explanation": "佛預記某人將來成佛及其名號、國土、劫數。"
+              },
+              {
+                "term": "直指",
+                "explanation": "不繞遠說、直接指明：彼佛即是汝身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3066,7 +5592,7 @@
       "sentence_id": "T09n0262_002_p0014_s001",
       "source_text": "爾時四部眾，比丘、比丘尼、優婆塞、優婆夷，天、龍、夜叉、乾闥婆、阿修羅、迦樓羅、緊那羅、摩睺羅伽等大眾，見舍利弗於佛前受阿耨多羅三藐三菩提記，心大歡喜，踊躍無量，各各脫身所著上衣、以供養佛。",
       "source_hash": "sha256:43cc20527d4a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3150,6 +5676,89 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "那時四部大眾，即比丘、比丘尼、優婆塞、優婆夷，以及天、龍、夜叉、乾闥婆、阿修羅、迦樓羅、緊那羅、摩睺羅伽等大眾，看見舍利弗在佛面前接受無上正等正覺的授記，心中大為歡喜，踊躍無量，各自脫下身上所穿的上衣，用來供養佛。",
+            "colloquial_translation": "這時出家、在家的四眾弟子，還有天神、龍、夜叉、乾闥婆、阿修羅、迦樓羅、緊那羅、摩睺羅伽等大批聽眾，看到舍利弗當著佛的面得到成佛的預記，個個歡喜雀躍，紛紛脫下身上的外衣獻給佛。",
+            "dharma_analysis": "此下敘大眾隨喜供養。經文先列與會大眾：出家、在家的四部眾，與天、龍、夜叉、乾闥婆、阿修羅、迦樓羅、緊那羅、摩睺羅伽八部；次述歡喜的因緣，即親眼見到身子在佛前接受授記；後述其心行：心大歡喜、踊躍無量，各各脫下所著上衣供養佛。以身外之物的布施表達內心之喜，可見隨喜之深；他人得記而大眾同慶，正是隨喜的相狀。",
+            "terms": [
+              {
+                "term": "四部眾",
+                "explanation": "比丘、比丘尼、優婆塞、優婆夷。"
+              },
+              {
+                "term": "比丘",
+                "explanation": "受具足戒的出家男子。"
+              },
+              {
+                "term": "比丘尼",
+                "explanation": "受具足戒的出家女子。"
+              },
+              {
+                "term": "優婆塞",
+                "explanation": "在家受持佛法的男子。"
+              },
+              {
+                "term": "優婆夷",
+                "explanation": "在家受持佛法的女子。"
+              },
+              {
+                "term": "天",
+                "explanation": "六道之一的天道眾生，福報較大、壽命較長，居於欲界、色界、無色界諸天，仍未出輪迴。"
+              },
+              {
+                "term": "龍",
+                "explanation": "司水的神類。"
+              },
+              {
+                "term": "夜叉",
+                "explanation": "勇健的鬼神。"
+              },
+              {
+                "term": "乾闥婆",
+                "explanation": "天界樂神。"
+              },
+              {
+                "term": "阿修羅",
+                "explanation": "好瞋鬥的非天。"
+              },
+              {
+                "term": "迦樓羅",
+                "explanation": "金翅鳥。"
+              },
+              {
+                "term": "緊那羅",
+                "explanation": "似人非人的歌神。"
+              },
+              {
+                "term": "摩睺羅伽",
+                "explanation": "大蟒神。"
+              },
+              {
+                "term": "授記",
+                "explanation": "佛預記某人將來成佛及其名號、國土、劫數。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "事物生起的主因與助緣。"
+              },
+              {
+                "term": "隨喜",
+                "explanation": "見他人得益而心生歡喜，隨順其善。"
+              },
+              {
+                "term": "上衣",
+                "explanation": "身上所穿的外衣，此指大眾脫下供佛之衣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3157,7 +5766,7 @@
       "sentence_id": "T09n0262_002_p0014_s002",
       "source_text": "釋提桓因、梵天王等，與無數天子，亦以天妙衣、天曼陀羅華、摩訶曼陀羅華等，供養於佛——所散天衣，住虛空中，而自迴轉；",
       "source_hash": "sha256:ad70ed060d2e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3197,6 +5806,56 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "釋提桓因、梵天王等天眾，與無數的天子，也用天上的妙衣、天界的曼陀羅花、大曼陀羅花等，供養佛——他們所散出的天衣，停留在虛空之中，而自己迴旋轉動；",
+            "colloquial_translation": "帝釋天、大梵天王等，帶著無數天子，也用天上的美妙衣服、曼陀羅花、大曼陀羅花等供養佛——撒出的天衣停在半空中，自己緩緩旋轉；",
+            "dharma_analysis": "敘諸天供養。吉藏《法華義疏》謂「衣住虛空中」表示心離於有，「而自迴轉」表示不停於空、心亦離空，既不染著空有，便得解入一乘。蕅益智旭《妙法蓮華經台宗會義》謂住空而自迴轉，表因果、依正、自他悉依法性自然而轉。經文所舉供養之物以天衣、天花為主，皆隨供養者之身分而設。",
+            "terms": [
+              {
+                "term": "釋提桓因",
+                "explanation": "帝釋天，忉利天主。"
+              },
+              {
+                "term": "梵天王",
+                "explanation": "色界梵天之主。"
+              },
+              {
+                "term": "天子",
+                "explanation": "天界的眾生。"
+              },
+              {
+                "term": "天曼陀羅華",
+                "explanation": "天上的適意花。"
+              },
+              {
+                "term": "摩訶曼陀羅華",
+                "explanation": "大適意花。"
+              },
+              {
+                "term": "一乘",
+                "explanation": "唯一成佛的教法。"
+              },
+              {
+                "term": "天妙衣",
+                "explanation": "天界微妙殊勝的衣物，供養之具。"
+              },
+              {
+                "term": "天衣",
+                "explanation": "天人所著、所散供佛的衣物。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3204,7 +5863,7 @@
       "sentence_id": "T09n0262_002_p0014_s003",
       "source_text": "諸天伎樂百千萬種，於虛空中一時俱作，雨眾天華——而作是言：「佛昔於波羅㮈初轉法輪，今乃復轉無上最大法輪。」",
       "source_hash": "sha256:a41175aa3921",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3240,6 +5899,55 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "各種天上的伎樂百千萬種，在虛空中同時一起奏起，降下許多天花——並說出這樣的話：「佛往昔在波羅㮈最初轉動法輪，如今又再轉動無上最大的法輪。」",
+            "colloquial_translation": "天上百千萬種樂聲在空中齊響，紛紛灑下天花——天人們說：「佛過去在波羅奈城第一次宣講佛法，今天又再宣講最崇高、最偉大的佛法。」",
+            "dharma_analysis": "諸天以音樂、天花供養，並稱歎前後兩番法輪。蕅益智旭《妙法蓮華經台宗會義》謂：先領昔日施權，次領今日顯實。今法純明圓理，故言無上，不同兼但對帶之教猶有其上；絕待無外，故名最大，能開諸教若大若小，俱成一大。",
+            "terms": [
+              {
+                "term": "伎樂",
+                "explanation": "天界的音樂歌舞。"
+              },
+              {
+                "term": "波羅㮈",
+                "explanation": "中印度古城，鹿野苑所在。"
+              },
+              {
+                "term": "初轉法輪",
+                "explanation": "佛成道後第一次說法。"
+              },
+              {
+                "term": "施權",
+                "explanation": "施設方便之教。"
+              },
+              {
+                "term": "顯實",
+                "explanation": "顯示一乘真實。"
+              },
+              {
+                "term": "圓理",
+                "explanation": "圓滿無缺、融攝一切的真實之理，非偏於一邊。"
+              },
+              {
+                "term": "絕待",
+                "explanation": "超越相對對待、無可與之相對者。"
+              },
+              {
+                "term": "兼但對帶",
+                "explanation": "兼含方便與真實、仍帶相對對待的教法；蕅益原語。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3247,7 +5955,7 @@
       "sentence_id": "T09n0262_002_p0015_s001",
       "source_text": "爾時諸天子欲重宣此義，而說偈言：",
       "source_hash": "sha256:b7d621934230",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3274,6 +5982,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "那時各位天子想要重新宣說這番意思，於是用偈頌說道：",
+            "colloquial_translation": "這時天子們想把剛才的話再講一遍，就用偈頌說：",
+            "dharma_analysis": "此為承接語。諸天在長行中發言稱歎之後，想以韻文重申其意，使聽者便於憶持；經文以「欲重宣此義」標明下文是就同一內容作偈頌複述。",
+            "terms": [
+              {
+                "term": "天子",
+                "explanation": "天界的眾生。"
+              },
+              {
+                "term": "偈",
+                "explanation": "佛經中的韻文體。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3281,7 +6012,7 @@
       "sentence_id": "T09n0262_002_p0016_s001",
       "source_text": "「昔於波羅㮈，轉四諦法輪，分別說諸法，五眾之生滅。",
       "source_hash": "sha256:2ace8232911c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3318,6 +6049,43 @@
               {
                 "term": "分別說諸法",
                 "explanation": "分別宣說種種法門，指初轉時隨眾生根機分別說四諦等法。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T14:43:53+08:00",
+          "content": {
+            "literal_translation": "偈：「往昔在波羅㮈，轉動四諦的法輪，分別解說諸法，也就是五眾的生起與滅去。",
+            "colloquial_translation": "偈頌說：「從前在波羅奈城，佛轉起四聖諦的法輪，一一分析諸法，講說五蘊的生和滅。",
+            "dharma_analysis": "偈頌追述初轉法輪。蕅益智旭《妙法蓮華經台宗會義》謂「五眾」即五陰，陰是苦諦；由集的緣故而有生，生必歸於滅，生滅既滅名為滅諦；能滅苦集者名為道諦。此是以四諦解說當年所轉法輪的內容。",
+            "terms": [
+              {
+                "term": "四諦",
+                "explanation": "苦、集、滅、道四種真理。"
+              },
+              {
+                "term": "五眾",
+                "explanation": "色（物質形相）、受（感受）、想（取像分別）、行（造作遷流）、識（了別），即五陰、五蘊。"
+              },
+              {
+                "term": "法輪",
+                "explanation": "佛所說的教法。"
+              },
+              {
+                "term": "轉法輪",
+                "explanation": "宣說佛法。"
+              },
+              {
+                "term": "五陰",
+                "explanation": "即五眾、五蘊：色、受、想、行、識五者積聚成身心。"
               }
             ]
           }
