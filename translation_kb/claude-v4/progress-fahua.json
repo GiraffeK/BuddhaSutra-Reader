@@ -5,7 +5,7 @@
  "state": "awaiting_review",
  "current_segment": 4,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經 → 妙法蓮華經（使用者 2026-12-22 裁示法華改給 Claude 線；2026-12-24 12:02 裁示維持 Sonnet 5.6 High 建包推送開工）；開工由第67號開工訊息觸發，未收到開工訊息前不得處理本經任何批次",
- "last_msg_read": 74,
+ "last_msg_read": 75,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -37,7 +37,8 @@
     "segment": 4,
     "actual_model": "Sonnet 5.6",
     "actual_effort": "High",
-    "reported_at_segment_start": "msg-074 接上時依本地對話紀錄查得 claude-sonnet-5-6 / high，與指定相符；本項於段末上傳時寫入"
+    "reported_at_segment_start": "msg-074 接上時依本地對話紀錄查得 claude-sonnet-5-6 / high，與指定相符；本項於段末上傳時寫入",
+    "reported_at_verdict_pickup_075": "msg-075：實際 Sonnet 5.6 / High（依本地對話紀錄查得），與指定相符；本項於返工上傳時寫入"
    }
   ]
  },
@@ -366,7 +367,39 @@
      "080：四惡道"
     ],
     "self_found": "上傳前自查另改：自動補釋誤命中詞中字（遺漏、須菩提、名與實相、長行一致）已改寫；076 第4句引文收窄到本句一半、079 第9句引文去掉鄰句一半；兩處呼告句法義去掉預告或回顧；只列組名的法數名相補逐項釋義；15 條名相詞形改為經文或法義所見字樣",
-    "limits": "法數首見以數詞樣式掃描加目視核對，可能有遺漏；無逐句判釋可引的句子不掛大師歸屬，故 insufficient_excerpt 句數偏多（授記品偈頌段尤甚）；069 第3/10/11句、070 第1句、075 第10句所引判釋句一句內分配多偈，無法拆分，引文含鄰句部分而法義只述本句部分"
+    "limits": "法數首見以數詞樣式掃描加目視核對，可能有遺漏；無逐句判釋可引的句子不掛大師歸屬，故 insufficient_excerpt 句數偏多（授記品偈頌段尤甚）；069 第3/10/11句、070 第1句、075 第10句所引判釋句一句內分配多偈，無法拆分，引文含鄰句部分而法義只述本句部分",
+    "rework_msg_075": {
+     "actual_model": "Sonnet 5.6 / High（裁決接手時與上傳前各查一次本地對話紀錄，相符）",
+     "batches": [
+      "065",
+      "066",
+      "073"
+     ],
+     "attribution_gate": [
+      "掃描 1200 句（第1至4段合併）",
+      "C 無內容歸屬尾巴：0 句",
+      "A 無引據卻有歸屬：0 句",
+      "R 重複歸屬尾巴（>=3 句）：0 種",
+      "閘門通過（exit 0）"
+     ],
+     "counts": "第4段 300 句；點名歸屬 185 句、無引據歸屬 0 句；引據 315 條（逐字回對本句摘錄 315/315）；insufficient_excerpt 115 句",
+     "per_batch": {
+      "065": "點名歸屬 7 句／無引據歸屬 0 句／引據 10 條／insufficient 8 句",
+      "066": "點名歸屬 12 句／無引據歸屬 0 句／引據 18 條／insufficient 3 句",
+      "073": "點名歸屬 8 句／無引據歸屬 0 句／引據 19 條／insufficient 7 句"
+     },
+     "flagged_fixed": [
+      "065 p0045_s017：刪智顗化城喻品通論引文與歸屬，法義自述、不掛歸屬；刪「約人開三顯一」名相（原釋誤作開除三乘）",
+      "066 p0046_s008：刪智顗方便品通論引文與歸屬，法義自述本句息利遍他國之義",
+      "073 p0007_s006：七方便逐項列人、天、聲聞、緣覺、三藏菩薩、通教菩薩、別教菩薩並各釋一語，補七方便名相條；蕅益引據回對原文保留"
+     ],
+     "self_found": "三批同型自查另改：066 第6句刪跨兩句的智顗科判引文與歸屬；073 第2句四法、三法、二法逐項列釋並補對應引據；073 第8句刪吉藏論品來意的通論引文（後段引本句為證）；065 第8句三不求逐項列釋；065 第5句、073 第9句刪呼告承接句內預示下文的字句",
+     "alignment_selfcheck": "三批引據逐條回對存在、對位、支持三門：刪通論引文2條、跨兩句科判引文1條、後段引本句為證引文1條；其餘主張與引文相符",
+     "characterisation_selfcheck": "三批點名歸屬逐句目視核對引文定性，定性倒置 0",
+     "verdict_revision": "msg-075 以 e92e58a 改版後的文字為準（63d60ea 為初版）",
+     "not_cited_input_alignment": "吉藏 j54.8 對位 065 p0045_s017、j1037.50 對位 066 p0046_s008，但兩條未列在該句的摘錄內，故未引",
+     "observed_outside_scope": "保留批次另有「開」字誤釋為「開除」者：012 p0023_s005、034 p0062_s100、037 p0006_s017、064 p0043_s013 的名相條；未改動"
+    }
    }
   },
   {
@@ -1033,8 +1066,8 @@
    "status": "done",
    "output_file": null,
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-075 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "066": {
    "segment": 4,
@@ -1042,8 +1075,8 @@
    "status": "done",
    "output_file": null,
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-075 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "067": {
    "segment": 4,
@@ -1105,8 +1138,8 @@
    "status": "done",
    "output_file": null,
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-074 續跑第4段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-075 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "074": {
    "segment": 4,
