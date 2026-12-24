@@ -7,7 +7,7 @@
       "sentence_id": "T16n0676_005_p0001_s001",
       "source_text": "解深密經卷第五",
       "source_hash": "sha256:d3e2c901a9cd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -43,6 +43,25 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "《解深密經》第五卷。",
+            "colloquial_translation": "這裡開始是《解深密經》的第五卷。",
+            "dharma_analysis": "此為卷五的首題，標明下文屬第五卷。它不是佛所說法的內容，沒有法義陳述；作用在分卷記次，使讀誦受持者知道新卷從此開始。經名與前卷相同，卷次遞進。",
+            "terms": [
+              {
+                "term": "解深密經",
+                "explanation": "開解甚深隱密義理的大乘經典，玄奘譯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -50,7 +69,7 @@
       "sentence_id": "T16n0676_005_p0002_s001",
       "source_text": "大唐三藏法師玄奘奉詔譯",
       "source_hash": "sha256:badbc827ee0e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -86,6 +105,29 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "大唐三藏法師玄奘遵奉皇帝詔命翻譯。",
+            "colloquial_translation": "本卷由唐朝的三藏法師玄奘，奉朝廷詔令譯成漢文。",
+            "dharma_analysis": "此為卷首的譯者題署，記朝代、譯師身分與奉詔翻譯的緣由，不屬經文所詮的法義。三藏指經、律、論三類聖典，法師通曉三藏故有此稱。題署使讀者知道譯本的出處與傳承。本卷譯文由此而起。",
+            "terms": [
+              {
+                "term": "三藏法師",
+                "explanation": "通曉經、律、論三藏的譯經法師，如玄奘。"
+              },
+              {
+                "term": "奉詔譯",
+                "explanation": "受皇帝詔命翻譯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -93,7 +135,7 @@
       "sentence_id": "T16n0676_005_p0003_s001",
       "source_text": "如來成所作事品第八",
       "source_hash": "sha256:293615f746ee",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -129,6 +171,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "〈如來成所作事品〉第八。",
+            "colloquial_translation": "這是第八品，講如來成辦所應作的事業。",
+            "dharma_analysis": "此為品題，標示本品所說是如來利益有情、成辦所作的事業。圓測科一品內分為兩分：先是問答正說，後是依教奉持。演培指出本品的問法代表是曼殊室利。品題只立名目，義理由以下問答開展。",
+            "terms": [
+              {
+                "term": "如來成所作事",
+                "explanation": "如來成辦利生事業、示現種種化相。"
+              },
+              {
+                "term": "品",
+                "explanation": "經中的章段。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -136,7 +204,7 @@
       "sentence_id": "T16n0676_005_p0004_s001",
       "source_text": "爾時，曼殊室利菩薩摩訶薩請問佛言：「世尊！",
       "source_hash": "sha256:16aacac38531",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -172,6 +240,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "那時，曼殊室利大菩薩向佛請問道：「世尊啊！",
+            "colloquial_translation": "這時，曼殊室利菩薩摩訶薩向佛請教說：「世尊！",
+            "dharma_analysis": "本品發問者是曼殊室利。圓測引真諦師：心恒寂靜，於怨親中平等利益，不為損惱，名為吉祥。演培說此名又譯妙德、妙首、妙智、妙吉祥等，其特長在般若妙智，是與會的十大上首之一。",
+            "terms": [
+              {
+                "term": "曼殊室利",
+                "explanation": "文殊師利，意為妙吉祥。"
+              },
+              {
+                "term": "摩訶薩",
+                "explanation": "大有情、大士。"
+              },
+              {
+                "term": "般若",
+                "explanation": "照見諸法真實的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -179,7 +277,7 @@
       "sentence_id": "T16n0676_005_p0004_s002",
       "source_text": "如佛所說如來法身，如來法身有何等相？」",
       "source_hash": "sha256:7e71ec8f18e9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -215,6 +313,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "正如佛所說的如來法身，如來法身具有什麼樣的相狀？」",
+            "colloquial_translation": "佛曾經講到如來的法身，那麼如來法身到底是什麼樣子呢？」",
+            "dharma_analysis": "曼殊室利所問是如來法身之相。圓測科此為本品第一問答，分別法身之相。演培說曼殊室利在討論悟理與修行時靜聽，待這些問題結束，覺得佛果的認識尤為重要，才提出此問。所問不在法身之名，而在其相。",
+            "terms": [
+              {
+                "term": "法身",
+                "explanation": "如來以真如法性為體之身。"
+              },
+              {
+                "term": "相",
+                "explanation": "體相、性狀。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -222,7 +346,7 @@
       "sentence_id": "T16n0676_005_p0005_s001",
       "source_text": "佛告曼殊室利菩薩曰：「善男子！",
       "source_hash": "sha256:47eb82ba211f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -258,6 +382,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "佛告訴曼殊室利菩薩說：「善男子！",
+            "colloquial_translation": "佛回答曼殊室利菩薩道：「善男子啊！",
+            "dharma_analysis": "佛應法身之問而呼「善男子」。圓測判世尊正說自此開始，依其分節，「佛告」等語是標明說者與聽者。一聲呼喚之後，方就所問之相開示。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "佛對請法者的敬稱。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的清淨真如之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -265,7 +414,7 @@
       "sentence_id": "T16n0676_005_p0005_s002",
       "source_text": "若於諸地波羅蜜多，善修出離，轉依成滿，是名如來法身之相。",
       "source_hash": "sha256:4e74c8a3c194",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -311,6 +460,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "如果在諸地的波羅蜜多上善加修習出離，轉依達到成滿，這就叫做如來法身之相。",
+            "colloquial_translation": "菩薩在十地中好好修習各種波羅蜜多而得出離，使所依的轉化徹底圓滿，這就是如來法身的樣子。",
+            "dharma_analysis": "法身之相由修因顯果而說。圓測解「善修出離」為修六度而出離惑業；「轉依」依《攝大乘》指真實義顯現；「成滿」別於因位的圓滿，是果位的成就。演培說善修十波羅蜜多能出煩惱、所知二障，完成福、慧二德，證菩提、涅槃兩種轉依，其成滿相即法身之相。",
+            "terms": [
+              {
+                "term": "善修出離",
+                "explanation": "善修六度而出離煩惱業障、證轉依。"
+              },
+              {
+                "term": "轉依成滿",
+                "explanation": "轉捨染依、轉得淨依而圓滿成就。"
+              },
+              {
+                "term": "法身之相",
+                "explanation": "法身的體相特徵，非相而相。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "佛的覺悟。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -318,7 +505,7 @@
       "sentence_id": "T16n0676_005_p0005_s003",
       "source_text": "當知此相，二因緣故不可思議：無戲論故，無所為故。",
       "source_hash": "sha256:dc8be0dd4521",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -364,6 +551,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "應當知道這個相，由於兩種因緣而不可思議：因為沒有戲論，因為沒有造作。",
+            "colloquial_translation": "要知道法身的這個樣子，有兩個原因使它超出思議：一是它超脫一切虛妄的言說分別，二是它並非造作而成。",
+            "dharma_analysis": "不可思議有兩因：無戲論、無所為。圓測解戲論為有無等四謗以及常無常等種種戲論，所為是生滅等有為與業煩惱的造作；法身離此二者，故名不思議。演培說法身悲智圓滿、如智不二，凡情聖解不可測度；諸佛證之，一切圓滿而更無所為，但非槁木死灰，仍為度生現起化身。",
+            "terms": [
+              {
+                "term": "戲論",
+                "explanation": "虛妄的分別與言說。"
+              },
+              {
+                "term": "無所為",
+                "explanation": "非造作所成。"
+              },
+              {
+                "term": "不可思議",
+                "explanation": "超出尋思與言說。"
+              },
+              {
+                "term": "有為",
+                "explanation": "依因緣造作、有生滅的法。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的清淨真如之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -371,7 +596,7 @@
       "sentence_id": "T16n0676_005_p0005_s004",
       "source_text": "而諸眾生計著戲論，有所為故。」",
       "source_hash": "sha256:4a39e3853579",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -407,6 +632,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "但是眾生執著戲論，又有所造作的緣故。」",
+            "colloquial_translation": "而眾生卻一味執著虛妄的言說分別，總是落在有造作的境地裡。」",
+            "dharma_analysis": "此句從反面對照：法身無戲論、無所為，眾生卻執著戲論、落在有為。圓測科此為謬執有失：有情無始以來由無知而計著法身，起有無等戲論或生滅等有為相，因此不證法身。演培說病根在計著虛妄分別的戲論，以及錯認實有自性的有所為。",
+            "terms": [
+              {
+                "term": "計著",
+                "explanation": "執著。"
+              },
+              {
+                "term": "有所為",
+                "explanation": "有生滅造作。"
+              },
+              {
+                "term": "戲論",
+                "explanation": "無益而增長分別的言說與思想。"
+              },
+              {
+                "term": "有為",
+                "explanation": "依因緣造作、有生滅的法。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的清淨真如之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -414,7 +677,7 @@
       "sentence_id": "T16n0676_005_p0006_s001",
       "source_text": "「世尊！",
       "source_hash": "sha256:79860f4c7fc2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -446,6 +709,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「世尊啊！",
+            "colloquial_translation": "「我的世尊！",
+            "dharma_analysis": "法身之相說畢，曼殊室利再呼「世尊」，另起一番問答。圓測以此下別開一段，先有菩薩之問，後有如來之答。同一尊號反覆出現，是本品分辨問端的標記。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的清淨真如之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -453,7 +741,7 @@
       "sentence_id": "T16n0676_005_p0006_s002",
       "source_text": "聲聞、獨覺所得轉依，名法身不？」",
       "source_hash": "sha256:ed72fc2c9a30",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -493,6 +781,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "聲聞、獨覺所獲得的轉依，可以稱為法身嗎？」",
+            "colloquial_translation": "聲聞和獨覺所得到的轉依，能不能也叫做法身呢？」",
+            "dharma_analysis": "問題由法身推及二乘：二乘聖者也有轉依，是否同名法身。圓測解此是問二乘斷煩惱障所得的無為能否名法身。演培說從轉依方面看，三乘同有所捨、所得，似無不同，曼殊室利因此請佛分別。",
+            "terms": [
+              {
+                "term": "聲聞",
+                "explanation": "聞佛聲教而修的聖者。"
+              },
+              {
+                "term": "獨覺",
+                "explanation": "不依他教而自悟的聖者。"
+              },
+              {
+                "term": "轉依",
+                "explanation": "轉捨染依、轉得淨依。"
+              },
+              {
+                "term": "無為",
+                "explanation": "不由因緣造作、無生滅的法。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的清淨真如之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -500,7 +826,7 @@
       "sentence_id": "T16n0676_005_p0007_s001",
       "source_text": "「善男子！",
       "source_hash": "sha256:838b38a80795",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -532,6 +858,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「善男子啊！",
+            "colloquial_translation": "佛說：「善男子！",
+            "dharma_analysis": "佛先呼「善男子」以承二乘轉依之問。圓測判此下為如來正答。一聲呼喚把問答兩端接合起來，提示聽者以下所言是佛的裁斷。呼名不改而話題承前。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "佛對請法者的敬稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -539,7 +886,7 @@
       "sentence_id": "T16n0676_005_p0007_s002",
       "source_text": "不名法身。」",
       "source_hash": "sha256:830aca3e9006",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -575,6 +922,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "不稱為法身。」",
+            "colloquial_translation": "不能叫做法身。」",
+            "dharma_analysis": "佛直下否定：二乘的轉依不名法身。圓測釋其理由：二乘雖證涅槃，仍不名法身，因為不是功德法所依止的緣故。演培亦說佛與二乘同得轉依，而法身唯佛方可證得。",
+            "terms": [
+              {
+                "term": "法身",
+                "explanation": "無量功德法所依止之身。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -582,7 +955,7 @@
       "sentence_id": "T16n0676_005_p0008_s001",
       "source_text": "「世尊！",
       "source_hash": "sha256:79860f4c7fc2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -618,6 +991,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「世尊啊！",
+            "colloquial_translation": "「那麼，世尊！",
+            "dharma_analysis": "佛既答「不名法身」，曼殊室利復呼「世尊」追問。圓測以這番再問為菩薩的徵詰；演培說既不名法身，便須問其所得當名什麼。追問起於正名的需要。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的清淨真如之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -625,7 +1024,7 @@
       "sentence_id": "T16n0676_005_p0008_s002",
       "source_text": "當名何身？」",
       "source_hash": "sha256:7674779696f7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -661,6 +1060,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "應當稱為什麼身呢？」",
+            "colloquial_translation": "那應該叫它什麼身？」",
+            "dharma_analysis": "否定舊名之後，尚須立新名：二乘所得既非法身，當以何身稱之。演培述此問為：不名法身，其所得轉依應當名為什麼；又解「身」的意思是聚。所問即是二乘功德聚的名稱。",
+            "terms": [
+              {
+                "term": "身",
+                "explanation": "聚集、所依之體。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的清淨真如之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -668,7 +1092,7 @@
       "sentence_id": "T16n0676_005_p0009_s001",
       "source_text": "「善男子！",
       "source_hash": "sha256:838b38a80795",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -704,6 +1128,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「賢善的男子啊！",
+            "colloquial_translation": "佛答道：「善男子！",
+            "dharma_analysis": "曼殊室利既提出徵問，佛仍呼「善男子」而後作答。演培疏文接敘曼殊室利又以此事請問世尊。佛的這聲呼喚是回應徵問的起首，稱呼不變，所答則針對新的問端。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "佛對請法者的敬稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -711,7 +1156,7 @@
       "sentence_id": "T16n0676_005_p0009_s002",
       "source_text": "名解脫身。",
       "source_hash": "sha256:b5c7a968270e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -747,6 +1192,40 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "稱為解脫身。",
+            "colloquial_translation": "這叫做解脫身。",
+            "dharma_analysis": "佛為二乘所得立名「解脫身」。圓測解：能解脫煩惱繫縛，故名解脫身。演培說佛法身是無量大功德聚，解脫身是無漏五分法聚，即戒、定、慧、解脫、解脫知見；不名法身，是因缺大悲願力與無量清淨功德。",
+            "terms": [
+              {
+                "term": "解脫身",
+                "explanation": "解脫煩惱繫縛所得之身。"
+              },
+              {
+                "term": "五分法",
+                "explanation": "戒、定、慧、解脫、解脫知見。"
+              },
+              {
+                "term": "無漏",
+                "explanation": "不帶煩惱雜染。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的清淨真如之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -754,7 +1233,7 @@
       "sentence_id": "T16n0676_005_p0009_s003",
       "source_text": "由解脫身故，說一切聲聞、獨覺與諸如來平等平等；",
       "source_hash": "sha256:9d000a89fd89",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -794,6 +1273,44 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "由於解脫身的緣故，說一切聲聞、獨覺與諸位如來平等平等；",
+            "colloquial_translation": "就解脫身來說，所有聲聞、獨覺和一切如來是完全平等的；",
+            "dharma_analysis": "平等的根據在解脫身。圓測解：二乘與如來所斷煩惱無別，所得擇滅亦無別；依大乘，是於一真如上假立擇滅。又記有說此「身」通攝智、斷及五分法身，而以前說為正。演培說三乘同破人我執、同證我空、同斷煩惱障、同出離生死，故經中常說三乘平等。",
+            "terms": [
+              {
+                "term": "平等平等",
+                "explanation": "完全沒有差別。"
+              },
+              {
+                "term": "擇滅",
+                "explanation": "由智慧簡擇斷惑所得的寂滅。"
+              },
+              {
+                "term": "解脫身",
+                "explanation": "解脫煩惱繫縛所得之身。"
+              },
+              {
+                "term": "真如",
+                "explanation": "諸法如實不變的真實性。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的清淨真如之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -801,7 +1318,7 @@
       "sentence_id": "T16n0676_005_p0009_s004",
       "source_text": "由法身故，說有差別。",
       "source_hash": "sha256:f67c57bb21b8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -837,6 +1354,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "因為法身的緣故，說彼此有所差別。",
+            "colloquial_translation": "但就法身來說，就有高下之別了。",
+            "dharma_analysis": "與上句相對：就解脫身說三乘無別，就法身說則有差別。圓測解此先標其義：如來斷二障故，能為無量功德所依而有差別。演培說如來具法身而二乘不具，由這法身的有無說三乘差別。",
+            "terms": [
+              {
+                "term": "法身",
+                "explanation": "無量功德所依之身。"
+              },
+              {
+                "term": "差別",
+                "explanation": "彼此不同。"
+              },
+              {
+                "term": "解脫身",
+                "explanation": "斷除煩惱而得解脫之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -844,7 +1391,7 @@
       "sentence_id": "T16n0676_005_p0009_s005",
       "source_text": "如來法身有差別故，無量功德最勝差別，算數譬喻所不能及。」",
       "source_hash": "sha256:7fc0af22b2c7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -884,6 +1431,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "因為如來法身有差別的緣故，無量功德有最為殊勝的差別，是算數和譬喻所不能達到的。」",
+            "colloquial_translation": "如來的法身不同於二乘，所以在無量功德上有極其殊勝的差異，用數字計算或打比方都說不盡。」",
+            "dharma_analysis": "差別落在功德上。圓測引《攝大乘》：解脫身唯名遠離煩惱障縛，如人脫枷鎖而無殊勝自在；法身解脫煩惱、所知二障及習氣，為力、無畏等功德所莊嚴。又引大唐三藏會通：解脫體無差別，而習氣斷盡與否有異。演培說雖恆河沙數譬喻亦不能及。",
+            "terms": [
+              {
+                "term": "算數譬喻",
+                "explanation": "以數目計算或以比喻形容。"
+              },
+              {
+                "term": "習氣",
+                "explanation": "煩惱殘留的勢分。"
+              },
+              {
+                "term": "法身",
+                "explanation": "無量功德所依之身。"
+              },
+              {
+                "term": "解脫身",
+                "explanation": "斷除煩惱而得解脫之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -891,7 +1472,7 @@
       "sentence_id": "T16n0676_005_p0010_s001",
       "source_text": "曼殊室利菩薩復白佛言：「世尊！",
       "source_hash": "sha256:24ce3e07681d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -927,6 +1508,28 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "曼殊室利菩薩又對佛說道：「世尊啊！",
+            "colloquial_translation": "曼殊室利菩薩接著又請示佛陀：「世尊！",
+            "dharma_analysis": "前段問答已竟，曼殊室利重又啟白。圓測科判此處另起一段問答，先問後答；演培說曼殊室利特又把新的問題提出來請示佛陀。稱「世尊」而後發問，沿用同一請法儀軌。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -934,7 +1537,7 @@
       "sentence_id": "T16n0676_005_p0010_s002",
       "source_text": "我當云何應知如來生起之相？」",
       "source_hash": "sha256:f9f9c3fa0a92",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -970,6 +1573,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "我應當怎樣來了知如來生起之相呢？」",
+            "colloquial_translation": "我該怎樣理解如來出現於世的樣子呢？」",
+            "dharma_analysis": "所問是如來「生起之相」。法身常住，何以又說如來有生起，正須分辨。圓測指此是請問化身之相；演培說當如來化身現起之時，由怎樣的因緣生起、其相如何，故有此問。",
+            "terms": [
+              {
+                "term": "生起之相",
+                "explanation": "如來現起的相狀。"
+              },
+              {
+                "term": "化身",
+                "explanation": "如來隨類示現之身。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的清淨真如之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -977,7 +1610,7 @@
       "sentence_id": "T16n0676_005_p0011_s001",
       "source_text": "佛告曼殊室利菩薩曰：「善男子！",
       "source_hash": "sha256:47eb82ba211f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1013,6 +1646,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "佛告訴曼殊室利菩薩道：「善男子！",
+            "colloquial_translation": "佛回答曼殊室利菩薩說：「善男子啊！",
+            "dharma_analysis": "佛應生起之問而呼「善男子」。圓測判此下為如來正答。這一呼喚承接問端，使答語有所歸屬，也提示聽者以下是佛就現起之相所作的開示。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "佛對請法者的敬稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1020,7 +1674,7 @@
       "sentence_id": "T16n0676_005_p0011_s002",
       "source_text": "一切如來化身作業，如世界起一切種類；",
       "source_hash": "sha256:14b8ba4cb721",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1060,6 +1714,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "一切如來化身所作的事業，就像世界生起一切種類一樣；",
+            "colloquial_translation": "所有如來透過化身所做的種種事業，好比世界上生出各式各樣的事物；",
+            "dharma_analysis": "佛以世界為喻明化身作業的生起。圓測解：譬如世界由種種業起種種事以攝持眾生，如來化身亦由種種行的無量功德莊嚴攝持眾生。演培說化身作業由法身無量功德合集所現，正如世界非由某一眾生的業力所起，化身也非某一種功德所現。",
+            "terms": [
+              {
+                "term": "化身",
+                "explanation": "如來隨類示現之身。"
+              },
+              {
+                "term": "作業",
+                "explanation": "如來所作的利生事業與示現。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的清淨真如之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1067,7 +1751,7 @@
       "sentence_id": "T16n0676_005_p0011_s003",
       "source_text": "如來功德眾所莊嚴，住持為相。",
       "source_hash": "sha256:105f22b91860",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1107,6 +1791,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "由如來功德的聚合所莊嚴，以住持作為它的相。",
+            "colloquial_translation": "化身是由如來種種功德匯聚裝飾而成的，以住持世間作為它的樣貌。",
+            "dharma_analysis": "化身之相由功德莊嚴而成，以住持為相。圓測解由昔日所修種種因願，起諸如來種種作業。演培說如來由無量清淨功德眾所莊嚴，隨順眾生住持世間，即是化身之相；天上人間隨類示現，都為眾多功德所莊嚴。",
+            "terms": [
+              {
+                "term": "功德眾",
+                "explanation": "功德的聚合。"
+              },
+              {
+                "term": "住持",
+                "explanation": "安住任持、維繫不壞的作用。"
+              },
+              {
+                "term": "莊嚴",
+                "explanation": "以功德嚴飾。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1114,7 +1828,7 @@
       "sentence_id": "T16n0676_005_p0011_s004",
       "source_text": "當知化身相有生起，法身之相無有生起。」",
       "source_hash": "sha256:d30eb2d7812b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1154,6 +1868,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "應當知道，化身之相有生起，法身之相沒有生起。」",
+            "colloquial_translation": "要明白：化身的樣子是有出現、有生起的；法身的樣子則沒有所謂生起。」",
+            "dharma_analysis": "佛在此劃清分際。圓測解：化身是因緣所起，故有生起相；真如法體是常，故沒有生起相。演培說轉依成滿的法身常住不變，不可說有生起之相；若說法身相有生起，便落入顛倒戲論的妄見。兩者絕不可混為一談。",
+            "terms": [
+              {
+                "term": "化身相",
+                "explanation": "如來化身示現的相狀，如入胎誕生等。"
+              },
+              {
+                "term": "法身之相",
+                "explanation": "法身的體相特徵，非相而相。"
+              },
+              {
+                "term": "無有生起",
+                "explanation": "常住而非因緣所起。"
+              },
+              {
+                "term": "真如",
+                "explanation": "諸法如實不變的真實性。"
+              },
+              {
+                "term": "戲論",
+                "explanation": "無益而增長分別的言說與思想。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1161,7 +1913,7 @@
       "sentence_id": "T16n0676_005_p0012_s001",
       "source_text": "曼殊室利菩薩復白佛言：「世尊！",
       "source_hash": "sha256:24ce3e07681d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1197,6 +1949,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "曼殊室利菩薩又向佛啟白說：「世尊啊！",
+            "colloquial_translation": "曼殊室利又恭敬地向佛說道：「世尊！",
+            "dharma_analysis": "生起之問既答，曼殊室利再啟話端。圓測科判化身相一段之中尚有次第，此處轉入下一節的發問。稱尊而問，體例與前相同。問端由此更新。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1204,7 +1977,7 @@
       "sentence_id": "T16n0676_005_p0012_s002",
       "source_text": "云何應知示現化身方便善巧？」",
       "source_hash": "sha256:0f321c5c8c90",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1244,6 +2017,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "應當怎樣了知示現化身的方便善巧呢？」",
+            "colloquial_translation": "如來顯現化身的那套善巧方法，該怎樣認識呢？」",
+            "dharma_analysis": "所問是如來示現化身的方便善巧。圓測指其義如《佛地論》第七：成所作智起三業化，稱順機宜故名善巧，加行不斷故名方便。演培說所要知道的是：方便善巧示現化身時，其次第的狀態如何。",
+            "terms": [
+              {
+                "term": "方便善巧",
+                "explanation": "稱順機宜、加行不斷的化度方法。"
+              },
+              {
+                "term": "示現",
+                "explanation": "顯現給有情看。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1251,7 +2050,7 @@
       "sentence_id": "T16n0676_005_p0013_s001",
       "source_text": "佛告曼殊室利菩薩曰：「善男子！",
       "source_hash": "sha256:47eb82ba211f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1287,6 +2086,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "佛向曼殊室利菩薩開示道：「善男子！",
+            "colloquial_translation": "佛答覆曼殊室利菩薩說：「善男子！",
+            "dharma_analysis": "佛應示現之問，再呼「善男子」。圓測判此下為如來正答。這一聲呼喚之後，答語即就示現的事相鋪陳；稱呼未改，所答已由生起之相轉到示現的善巧。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "佛對請法者的敬稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1294,7 +2114,7 @@
       "sentence_id": "T16n0676_005_p0013_s002",
       "source_text": "遍於一切三千大千佛國土中，或眾推許增上王家，或眾推許大福田家，同時入胎、誕生、長大、受欲、出家、示行苦行、捨苦行已成等正覺，次第示現。",
       "source_hash": "sha256:0fe00b5e2fc4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1338,6 +2158,56 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "遍於一切三千大千佛國土之中，或在眾人所推崇的最尊勝王族之家，或在眾人所推崇的大福田之家，同時入胎、誕生、長大、受欲、出家、示現修行苦行、捨棄苦行之後成就等正覺，依次示現。",
+            "colloquial_translation": "在所有三千大千佛國土裡，如來或生在大家公認最尊貴的王族，或生在大家公認堪為福田的人家，同時示現入胎、出生、長大、享受欲樂、出家、修苦行、放下苦行而成就正覺，一一依次顯現。",
+            "dharma_analysis": "化處遍及一切三千大千佛土；生處王家指剎帝利，福田家指婆羅門。所舉化相依次為：入胎（降神母胎）、誕生（從母出生）、長大（年歲增長、學習技藝）、受欲（隨順世法、處於宮中）、出家（離宮求道）、示行苦行、捨苦行後成等正覺。圓測說本經唯舉七相，兼取諸經的住天、住胎、轉法輪、入涅槃，合十一相解釋；演培則歸為八相：覩史多天死沒、入胎誕生（入胎與誕生合為一相）、長大受欲（長大與受欲合為一相）、出家、行苦行、成等正覺、轉法輪、般涅槃。兩家開合不同。",
+            "terms": [
+              {
+                "term": "三千大千佛國土",
+                "explanation": "一佛所化的世界。"
+              },
+              {
+                "term": "增上王家",
+                "explanation": "勢力尊勝的王族，即剎帝利。"
+              },
+              {
+                "term": "大福田家",
+                "explanation": "世間共許為福田之家，即婆羅門。"
+              },
+              {
+                "term": "入胎",
+                "explanation": "降神母胎。"
+              },
+              {
+                "term": "誕生",
+                "explanation": "出生於世。"
+              },
+              {
+                "term": "受欲",
+                "explanation": "示受世間欲樂。"
+              },
+              {
+                "term": "等正覺",
+                "explanation": "佛的無上正等正覺，圓滿覺悟。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1345,7 +2215,7 @@
       "sentence_id": "T16n0676_005_p0013_s003",
       "source_text": "是名如來示現化身方便善巧。」",
       "source_hash": "sha256:3003abb084e6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1381,6 +2251,36 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "這就叫做如來示現化身的方便善巧。」",
+            "colloquial_translation": "這就是如來顯現化身時所用的善巧方法。」",
+            "dharma_analysis": "此句總結上述示現。入胎以至成道的種種相狀，是如來稱順世間所作的化度方便，屬化身之事，而非法身有生有起。圓測於此只說結文可知；演培以化身普現的八相為如來的一種方便善巧。",
+            "terms": [
+              {
+                "term": "方便善巧",
+                "explanation": "稱順機宜的化度方法。"
+              },
+              {
+                "term": "化身",
+                "explanation": "如來隨類示現之身。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的清淨真如之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1388,7 +2288,7 @@
       "sentence_id": "T16n0676_005_p0014_s001",
       "source_text": "曼殊室利菩薩復白佛言：「世尊！",
       "source_hash": "sha256:24ce3e07681d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1424,6 +2324,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "曼殊室利菩薩又向佛稟白道：「世尊啊！",
+            "colloquial_translation": "曼殊室利菩薩再次向佛開口：「世尊！",
+            "dharma_analysis": "示現善巧既已說畢，曼殊室利又啟新問。圓測科判化身相中尚有一節，本句即轉入其發問的起首。尊號依舊而所問已換，聽者可由此分段。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1431,7 +2352,7 @@
       "sentence_id": "T16n0676_005_p0014_s002",
       "source_text": "凡有幾種，一切如來身所住持言音差別？",
       "source_hash": "sha256:4832206ed514",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1467,6 +2388,31 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "一切如來身所住持的言音差別，總共有幾種呢？",
+            "colloquial_translation": "諸佛如來身所攝持發出的種種言教，一共可以分成幾類呢？",
+            "dharma_analysis": "所問是如來言音的差別數目。「如來身所住持」言此言音由佛身任持宣流。演培說如來住世不但有身相，也有言教，而利益眾生主要靠說法善巧的言教，曼殊室利因此轉問言教的類別。",
+            "terms": [
+              {
+                "term": "言音",
+                "explanation": "如來說法的語言音聲。"
+              },
+              {
+                "term": "如來身所住持",
+                "explanation": "由如來身所任持、所攝受的言音教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1474,7 +2420,7 @@
       "sentence_id": "T16n0676_005_p0014_s003",
       "source_text": "由此言音所化有情，未成熟者令其成熟，已成熟者緣此為境速得解脫？」",
       "source_hash": "sha256:48f4a7645e45",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1514,6 +2460,40 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "由這言音，所教化的有情，還沒有成熟的使他成熟，已經成熟的緣取這個作為對境而快速得到解脫呢？」",
+            "colloquial_translation": "透過這些言教，受教的眾生裡善根還沒成熟的能夠成熟起來，已經成熟的能以它為觀照對象而很快解脫——這樣的言教有哪幾類呢？」",
+            "dharma_analysis": "言音的功用分就兩類根機而說：未熟者令成熟，已熟者緣之而速脫。圓測疏舉《佛地經》成所作智的三句義，即令入聖教、成熟、解脫；又引《佛地經論》：先現神通令生信，名為引生令入聖教，次令調順有所堪能，名為成熟。演培說以如來言音為所緣境，作如法合理的思惟觀察，藉正聞熏習引生出世種子性而得解脫。所緣的是言音教法。",
+            "terms": [
+              {
+                "term": "成熟",
+                "explanation": "善根調熟、堪能受道。"
+              },
+              {
+                "term": "緣此為境",
+                "explanation": "以此言音為所觀對境。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "離繫縛而得自在。"
+              },
+              {
+                "term": "種子",
+                "explanation": "識中能生起後果的功能。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1521,7 +2501,7 @@
       "sentence_id": "T16n0676_005_p0015_s001",
       "source_text": "佛告曼殊室利菩薩曰：「善男子！",
       "source_hash": "sha256:47eb82ba211f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1557,6 +2537,25 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "佛告訴曼殊室利菩薩說：「善男子！",
+            "colloquial_translation": "佛回答曼殊室利菩薩道：「善男子啊！",
+            "dharma_analysis": "佛應言音差別之問而呼「善男子」，是答辭的起首。此句只表明說者、聽者與稱呼，尚未及於所問的內容；聽法者由此知道以下是佛對曼殊室利此問的回覆。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "佛對請法者的敬稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1564,7 +2563,7 @@
       "sentence_id": "T16n0676_005_p0015_s002",
       "source_text": "如來言音略有三種：一者、契經；",
       "source_hash": "sha256:cba3a0c2042d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1604,6 +2603,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "如來的言音大略有三種：第一、契經；",
+            "colloquial_translation": "如來的言教大致分為三類：第一類是契經；",
+            "dharma_analysis": "如來言音三種，即契經、調伏、本母，相當於三藏中的經藏、律藏、論藏。首舉契經，梵語修多羅。演培解「契」有契理、契機二義：合乎諸法理體而不失體，合乎眾生機宜而不失用。圓測疏解為既順正理，又與眾生根器相稱，故名契經；又引《佛地經論》以能貫能攝釋「經」，謂佛聖教貫穿、攝持所應攝義及所化眾生。",
+            "terms": [
+              {
+                "term": "契經",
+                "explanation": "上契諸佛之理、下契眾生之機的經教，梵語修多羅。"
+              },
+              {
+                "term": "三藏",
+                "explanation": "經藏、律藏、論藏。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1611,7 +2636,7 @@
       "sentence_id": "T16n0676_005_p0015_s003",
       "source_text": "二者、調伏；",
       "source_hash": "sha256:b284275fee8f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1647,6 +2672,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第二、調伏；",
+            "colloquial_translation": "第二類是調伏；",
+            "dharma_analysis": "第二種是調伏，梵語毘奈耶，即三藏中的律藏。圓測疏解為由諸清淨律儀調伏七惡，或調伏六根，故名調伏；又引《善見論》：凡能調伏身語業者為調伏義。演培解「調」為依律儀調練身、口、意三業，「伏」為依律儀滅除身、口、意的諸非，合言之即依戒律止一切惡、行一切善。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "以律儀調練、滅除身語意的過非，梵語毘奈耶。"
+              },
+              {
+                "term": "律儀",
+                "explanation": "防護身語的戒行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1654,7 +2705,7 @@
       "sentence_id": "T16n0676_005_p0015_s004",
       "source_text": "三者、本母。」",
       "source_hash": "sha256:b54307d13fa5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1686,6 +2737,28 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第三、本母。」",
+            "colloquial_translation": "第三類是本母。」",
+            "dharma_analysis": "第三種是本母，梵語摩怛理迦，即三藏中的論藏。圓測疏解：由此能生一切法之根本，及能顯示諸法，故名本母；又如字母能生諸字。演培說種種辨別叫做本，產生義理名為母；諸佛子所造論典與辨別義理的佛經，能明是非、辨邪正者，都名本母。三類合起來，即是如來言音所攝的教法。",
+            "terms": [
+              {
+                "term": "本母",
+                "explanation": "能生義理、辨別法相的論議教典，梵語摩怛理迦。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1693,7 +2766,7 @@
       "sentence_id": "T16n0676_005_p0016_s001",
       "source_text": "「世尊！",
       "source_hash": "sha256:79860f4c7fc2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1725,6 +2798,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「世尊啊！",
+            "colloquial_translation": "「世尊，請容我再問！",
+            "dharma_analysis": "佛僅舉三種名目，義猶未詳，曼殊室利再呼「世尊」以請。演培指前一番只是對言音差別作簡略的問答。此呼是由略名轉求詳義的轉折。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1732,7 +2826,7 @@
       "sentence_id": "T16n0676_005_p0016_s002",
       "source_text": "云何契經？",
       "source_hash": "sha256:ea3da934cdf1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1764,6 +2858,32 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti",
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "什麼是契經呢？",
+            "colloquial_translation": "怎樣的教說叫做契經呢？",
+            "dharma_analysis": "三名之中先問契經，「云何」是請求界定之辭。演培解此名為梵語修多羅，中國譯為契經，或簡稱經；圓測疏以順正理、稱根器解其得名。所問是何種教說可當此名。",
+            "terms": [
+              {
+                "term": "契經",
+                "explanation": "契理契機的經教。"
+              },
+              {
+                "term": "云何",
+                "explanation": "什麼是、怎樣是。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1771,7 +2891,7 @@
       "sentence_id": "T16n0676_005_p0016_s003",
       "source_text": "云何調伏？",
       "source_hash": "sha256:4493fb07e4a4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1803,6 +2923,28 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti",
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "什麼是調伏呢？",
+            "colloquial_translation": "什麼樣的教說叫做調伏呢？",
+            "dharma_analysis": "次問調伏。此名在教法分類中屬律藏，所問是它得名的緣由與所攝內容。演培舉梵語毘奈耶，譯為調伏，或簡譯滅；圓測疏以清淨律儀調伏諸惡解之。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "律藏教法，梵語毘奈耶。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1810,7 +2952,7 @@
       "sentence_id": "T16n0676_005_p0016_s004",
       "source_text": "云何本母？」",
       "source_hash": "sha256:973ad42549d7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1842,6 +2984,28 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti",
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "什麼是本母呢？」",
+            "colloquial_translation": "什麼樣的教說叫做本母呢？」",
+            "dharma_analysis": "末問本母，三問至此齊備。演培指本母即三藏中的論藏；圓測疏說由此能生一切法之根本並顯示諸法，所以得名。三問依所標次第發出。",
+            "terms": [
+              {
+                "term": "本母",
+                "explanation": "論藏教法，梵語摩怛理迦。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1849,7 +3013,7 @@
       "sentence_id": "T16n0676_005_p0017_s001",
       "source_text": "「曼殊室利！",
       "source_hash": "sha256:9a423ba012c8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1881,6 +3045,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「曼殊室利啊！",
+            "colloquial_translation": "佛答道：「曼殊室利！",
+            "dharma_analysis": "佛此處不稱「善男子」而直呼其名，以答契經、調伏、本母三問。演培指其後經文總顯契經的差別；一聲呼名，即是廣釋的起首，聽者的注意由略標轉向詳說。",
+            "terms": [
+              {
+                "term": "曼殊室利",
+                "explanation": "文殊師利，意為妙吉祥。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1888,7 +3073,7 @@
       "sentence_id": "T16n0676_005_p0017_s002",
       "source_text": "若於是處，我依攝事顯示諸法，是名契經。",
       "source_hash": "sha256:1674fd516118",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1943,6 +3128,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "如果在這樣的地方，我依攝事顯示諸法，這就叫做契經。",
+            "colloquial_translation": "凡是我依著能統攝法義的事項來開示諸法的教說，就叫做契經。",
+            "dharma_analysis": "契經的界定在「依攝事顯示諸法」。圓測疏解「是處」為以契經為處，「我」指如來自己，「事」指所攝的體事，謂契經須由攝事乃能通達諸法。演培解依攝事即依契經中所攝諸事，於言音差別之處依之顯示一切法，所以名為契經。",
+            "terms": [
+              {
+                "term": "攝事",
+                "explanation": "統攝法義的事項。"
+              },
+              {
+                "term": "是處",
+                "explanation": "指契經這一言教之處。"
+              },
+              {
+                "term": "諸法",
+                "explanation": "一切法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1950,7 +3165,7 @@
       "sentence_id": "T16n0676_005_p0017_s003",
       "source_text": "謂依四事，或依九事，或復依於二十九事。",
       "source_hash": "sha256:80bbfef82e46",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1997,6 +3212,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "就是依四事，或者依九事，或者又依二十九事。",
+            "colloquial_translation": "也就是或者依四種事項，或者依九種事項，或者依二十九種事項來開示。",
+            "dharma_analysis": "所依的攝事有三種開合：四事、九事、二十九事，廣略不同。圓測疏謂所攝事共有此三種；演培亦說所攝諸事，或說四事，或說九事，或說二十九事。三者是同一契經攝法的不同分法。",
+            "terms": [
+              {
+                "term": "四事",
+                "explanation": "聽聞事、歸趣事、修學事、菩提事。"
+              },
+              {
+                "term": "九事",
+                "explanation": "施設有情事、彼所受用事、彼生起事、彼生已住事、彼染淨事、彼差別事、能宣說事、所宣說事、諸眾會事。"
+              },
+              {
+                "term": "二十九事",
+                "explanation": "攝諸行事、彼次第隨轉事、作補特伽羅想流轉因事、作法想流轉因事、繫念於所緣事、勤精進事、心安住事、現法樂住事、超一切苦緣方便事、彼遍知事、修依處事、作證事、修習事、令彼堅固事、彼行相事、彼所緣事、已斷未斷觀察善巧事、彼散亂事、彼不散亂事、不散亂依處事、不棄修習劬勞加行事、修習勝利事、彼堅牢事、攝聖行事、攝聖品眷屬事、通達真實事、證得涅槃事、於善說法毘奈耶中世間正見超昇一切外道所得正見頂事、即於此不修退事。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2004,7 +3249,7 @@
       "sentence_id": "T16n0676_005_p0018_s001",
       "source_text": "「云何四事？",
       "source_hash": "sha256:14d49c17b5ef",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2036,6 +3281,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「什麼是四事呢？",
+            "colloquial_translation": "「那四件事是哪些呢？",
+            "dharma_analysis": "承「依四事」而自設問端，徵列其名。圓測疏把解釋四事分為請問與答示兩步，此即第一步請問。以問答宣說，使所攝之事的名目分明。",
+            "terms": [
+              {
+                "term": "四事",
+                "explanation": "聽聞事、歸趣事、修學事、菩提事。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2043,7 +3309,7 @@
       "sentence_id": "T16n0676_005_p0018_s002",
       "source_text": "一者、聽聞事；",
       "source_hash": "sha256:c06f9a7b707e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2092,6 +3358,39 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第一、聽聞事；",
+            "colloquial_translation": "第一是聽聞的事項；",
+            "dharma_analysis": "四事之首是聽聞事。演培解：依如來言音多聞出世間最清淨法界等流的正法，由多聞熏習，從所聞聖典文義中獲得聞所成慧；此中聽聞也攝由聞而思的思所成慧，因依所聞教法於自心如理思惟，便生抉擇法義之慧。以聽聞教法與如理觀察為因緣，通達實相的無分別智方可引生，故列在最先。",
+            "terms": [
+              {
+                "term": "聽聞事",
+                "explanation": "聞受正法一類的事項。"
+              },
+              {
+                "term": "聞所成慧",
+                "explanation": "由聽聞正法所成就的智慧，三慧之首。"
+              },
+              {
+                "term": "思所成慧",
+                "explanation": "由如理思惟所成就的智慧。"
+              },
+              {
+                "term": "法界",
+                "explanation": "一切法的界域，也指清淨真如。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2099,7 +3398,7 @@
       "sentence_id": "T16n0676_005_p0018_s003",
       "source_text": "二者、歸趣事；",
       "source_hash": "sha256:5f9af90d0998",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2154,6 +3453,35 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第二、歸趣事；",
+            "colloquial_translation": "第二是歸依與趣向的事項；",
+            "dharma_analysis": "第二是歸趣事。演培解「歸」為歸依佛、法、僧三寶，三寶是世間明燈、苦海舟航；「趣」為趣向究竟的無餘涅槃。歸依三寶是信心的功能，趣向涅槃是願心的功能，而信願二心由聽聞、思惟三寶功德與涅槃安隱而生起，故承聽聞事之後名為歸趣事。前一事得其聞，此事立其志向。",
+            "terms": [
+              {
+                "term": "歸趣事",
+                "explanation": "歸依三寶、趣向涅槃一類的事項。"
+              },
+              {
+                "term": "三寶",
+                "explanation": "佛寶、法寶、僧寶。"
+              },
+              {
+                "term": "無餘涅槃",
+                "explanation": "依身亦盡的究竟涅槃。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2161,7 +3489,7 @@
       "sentence_id": "T16n0676_005_p0018_s004",
       "source_text": "三者、修學事；",
       "source_hash": "sha256:3340538d0aca",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2210,6 +3538,35 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第三、修學事；",
+            "colloquial_translation": "第三是修習學處的事項；",
+            "dharma_analysis": "第三是修學事。演培說僅僅歸依三寶、發願趣向，尚不能達到所求目的，必須依佛所指路線認真修學、切實實行。佛子應學之事雖多，根本扼要不出戒、定、慧三學：由戒生定，因定發慧；如是精勤而修，可得修所成慧，即與定心相應、觀察修習所得的智慧。這一事重在由聞思進入實修。",
+            "terms": [
+              {
+                "term": "修學事",
+                "explanation": "依三學實地修習一類的事項。"
+              },
+              {
+                "term": "三學",
+                "explanation": "戒學、定學、慧學。"
+              },
+              {
+                "term": "修所成慧",
+                "explanation": "與定心相應修習所得的智慧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2217,7 +3574,7 @@
       "sentence_id": "T16n0676_005_p0018_s005",
       "source_text": "四者、菩提事。",
       "source_hash": "sha256:c9279e0af5af",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2260,6 +3617,35 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第四、菩提事。",
+            "colloquial_translation": "第四是成就菩提的事項。",
+            "dharma_analysis": "第四是菩提事。演培解：修學者完成前三事，具足聞、思、修三慧，便能趣修菩提分法；由此因緣，當來可證最高無上的佛果，圓滿福足與慧足，成為兩足尊，所以名為菩提事。四事由聞法起信，由信願而修學，由修學而證果，次第相承，以菩提為歸結。前三事是能修，此事是所趣之果。",
+            "terms": [
+              {
+                "term": "菩提事",
+                "explanation": "趣修菩提分法、證得佛果一類的事項。"
+              },
+              {
+                "term": "菩提分法",
+                "explanation": "資助覺悟的修行法門。"
+              },
+              {
+                "term": "兩足尊",
+                "explanation": "福德與智慧圓滿的佛。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2267,7 +3653,7 @@
       "sentence_id": "T16n0676_005_p0019_s001",
       "source_text": "「云何九事？",
       "source_hash": "sha256:db508eb86a90",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2299,6 +3685,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「什麼是九事呢？",
+            "colloquial_translation": "「那九件事又是哪些呢？",
+            "dharma_analysis": "「云何九事」徵問前面所舉三種開合中的第二種。圓測疏把依次解釋分為釋四事、釋九事、釋二十九事，此處由第一段轉入第二段。問而後列，體例與四事相同。",
+            "terms": [
+              {
+                "term": "九事",
+                "explanation": "施設有情事、彼所受用事、彼生起事、彼生已住事、彼染淨事、彼差別事、能宣說事、所宣說事、諸眾會事。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2306,7 +3713,7 @@
       "sentence_id": "T16n0676_005_p0019_s002",
       "source_text": "一者、施設有情事；",
       "source_hash": "sha256:01c0e6386063",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2342,6 +3749,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第一、施設有情事；",
+            "colloquial_translation": "第一是安立「有情」的事項；",
+            "dharma_analysis": "九事之首是施設有情事。圓測疏引論以五取蘊解「有情」之事。演培解：現實世間唯是正報的有情與依報的器界，而以有情為本；有情這一生命現象以什麼組合、應怎樣施設，是宗教與哲學共同討論的問題，佛法則以名色或五蘊等的和合施設有情。先立生命主體，其餘諸事依之而論。",
+            "terms": [
+              {
+                "term": "施設",
+                "explanation": "依因緣安立名言。"
+              },
+              {
+                "term": "有情",
+                "explanation": "有情識的生命眾生，如人天等。"
+              },
+              {
+                "term": "五取蘊",
+                "explanation": "色取蘊、受取蘊、想取蘊、行取蘊、識取蘊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2349,7 +3786,7 @@
       "sentence_id": "T16n0676_005_p0019_s003",
       "source_text": "二者、彼所受用事；",
       "source_hash": "sha256:9b059d76b332",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2385,6 +3822,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第二、彼所受用事；",
+            "colloquial_translation": "第二是有情所受用的事項；",
+            "dharma_analysis": "第二是所受用事，「彼」指有情的生命。圓測疏引論以十二處解受用之事，根與境俱在其中。演培解：有生命即有能受用的六根，有能受用的六根，就有所受用的六塵；這所受用的六塵，《攝大乘論》名為彼所受識，與此處所說意義相當。兩家寬狹有別，一舉十二處，一重在所受用的境。",
+            "terms": [
+              {
+                "term": "所受用事",
+                "explanation": "有情所受用、所享受的境界事項。"
+              },
+              {
+                "term": "十二處",
+                "explanation": "眼、耳、鼻、舌、身、意六內處與色、聲、香、味、觸、法六外處。"
+              },
+              {
+                "term": "六塵",
+                "explanation": "色、聲、香、味、觸、法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2392,7 +3859,7 @@
       "sentence_id": "T16n0676_005_p0019_s004",
       "source_text": "三者、彼生起事；",
       "source_hash": "sha256:e489c1f61157",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2428,6 +3895,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第三、彼生起事；",
+            "colloquial_translation": "第三是有情如何生起的事項；",
+            "dharma_analysis": "第三是生起事，所論為有情生命怎樣生起。圓測疏引論以十二緣生解之。演培對舉上帝或梵天所生、無因自然而有、由猿猴進化諸說，指佛法認為是緣起有，即無明緣行等十二因緣，並引經「此有故彼有，此生故彼生」；生生不已的現象由惑、業、苦的緣起鈎鎖所成。所問不在生命之有無，而在其生起的因緣。",
+            "terms": [
+              {
+                "term": "生起事",
+                "explanation": "有情生命生起的事項。"
+              },
+              {
+                "term": "十二緣生",
+                "explanation": "無明、行、識、名色、六處、觸、受、愛、取、有、生、老死十二支。"
+              },
+              {
+                "term": "緣起",
+                "explanation": "依因緣而生起。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2435,7 +3932,7 @@
       "sentence_id": "T16n0676_005_p0019_s005",
       "source_text": "四者、彼生已住事；",
       "source_hash": "sha256:a22104ae6784",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2471,6 +3968,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第四、彼生已住事；",
+            "colloquial_translation": "第四是有情出生之後如何存續的事項；",
+            "dharma_analysis": "第四是生已住事。生命生起之後，除非立刻夭亡，總要在世間住一段時期，所依為何便是此事所論。圓測疏引論以四食解之。演培引經「一切眾生皆依食住」，由食維持生命的活力，生命才得安住世間；否則立刻崩潰，不得再住。前一事說怎樣生，此事說生後怎樣住。住世所資即是食，故以食說此事。",
+            "terms": [
+              {
+                "term": "生已住事",
+                "explanation": "有情生後存續的事項。"
+              },
+              {
+                "term": "四食",
+                "explanation": "段食、觸食、意思食、識食。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2478,7 +4001,7 @@
       "sentence_id": "T16n0676_005_p0019_s006",
       "source_text": "五者、彼染淨事；",
       "source_hash": "sha256:c68b0417726e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2514,6 +4037,48 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第五、彼染淨事；",
+            "colloquial_translation": "第五是有情雜染與清淨的事項；",
+            "dharma_analysis": "第五是染淨事，染就生死流轉一邊說，淨就涅槃還滅一邊說。圓測疏引論以四聖諦解之。演培配屬：苦、集屬染，由惑業的雜染感受生死流轉之苦，即惑、業、苦三雜染；道、滅屬淨，由修無漏聖道而證涅槃還滅的清淨。流轉與還滅兩面都為契經所攝。所治與所得由此兩相對舉。",
+            "terms": [
+              {
+                "term": "染淨事",
+                "explanation": "生死雜染與涅槃清淨的事項。"
+              },
+              {
+                "term": "四聖諦",
+                "explanation": "苦諦、集諦、滅諦、道諦。"
+              },
+              {
+                "term": "還滅",
+                "explanation": "滅除流轉而歸寂靜。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱永寂的解脫境地。"
+              },
+              {
+                "term": "無漏",
+                "explanation": "不帶煩惱雜染。"
+              },
+              {
+                "term": "雜染",
+                "explanation": "煩惱、業與生死等染污法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2521,7 +4086,7 @@
       "sentence_id": "T16n0676_005_p0019_s007",
       "source_text": "六者、彼差別事；",
       "source_hash": "sha256:3681abfe8ac2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2557,6 +4122,44 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第六、彼差別事；",
+            "colloquial_translation": "第六是有情及相關界域種種差別的事項；",
+            "dharma_analysis": "第六是差別事。圓測疏引論以無量界解之。演培引太虛大師說五種差別：一有情界；二器世界；三法界，即蘊等法為有情、器界所依；四調伏界，即究竟證得聖果者；五調伏方便界，即能順向調伏的賢位與加行位。所舉雖廣，都就「界」的種類分別。與前面就生命說的諸事相比，此事著眼於分類。",
+            "terms": [
+              {
+                "term": "差別事",
+                "explanation": "有情與界域種類差別的事項。"
+              },
+              {
+                "term": "無量界",
+                "explanation": "數量無邊的各類界。"
+              },
+              {
+                "term": "調伏界",
+                "explanation": "究竟證得聖果者。"
+              },
+              {
+                "term": "法界",
+                "explanation": "一切法的界域，也指清淨真如。"
+              },
+              {
+                "term": "蘊",
+                "explanation": "色、受、想、行、識等聚合。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2564,7 +4167,7 @@
       "sentence_id": "T16n0676_005_p0019_s008",
       "source_text": "七者、能宣說事；",
       "source_hash": "sha256:9944d89eeb93",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2603,6 +4206,32 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第七、能宣說事；",
+            "colloquial_translation": "第七是能說法者的事項；",
+            "dharma_analysis": "第七是能宣說事，指說法的人。圓測疏引論以佛及諸佛弟子為能宣說者。演培說佛為法本，唯有證到究竟極果的佛陀，方堪稱真正的能宣說者，假使世間無佛出世，根本就沒有佛法。兩家寬狹不同：一兼弟子，一以佛為本。此事就能說之人立名，與所說之法相對。無說法者，下一項所說之法便無所從出。",
+            "terms": [
+              {
+                "term": "能宣說事",
+                "explanation": "宣說教法者的事項。"
+              },
+              {
+                "term": "法本",
+                "explanation": "教法的根本依據，契經等三種言音。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2610,7 +4239,7 @@
       "sentence_id": "T16n0676_005_p0019_s009",
       "source_text": "八者、所宣說事；",
       "source_hash": "sha256:988996df060d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2653,6 +4282,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第八、所宣說事；",
+            "colloquial_translation": "第八是所宣說教法的事項；",
+            "dharma_analysis": "第八是所宣說事，指被宣說出來的法。圓測疏引論以四念住等菩提分法解之。演培說所說法雖多，歸納起來不外三藏等教典，了解這些教典，便知所宣說的教法是什麼。一家舉所說的修行法門，一家舉攝法的教典，角度不同。前一事就人說，此事就法說。一切能說之言，皆以此所說為內容。",
+            "terms": [
+              {
+                "term": "所宣說事",
+                "explanation": "所說教法的事項。"
+              },
+              {
+                "term": "四念住",
+                "explanation": "身念住、受念住、心念住、法念住。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "佛的覺悟。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2660,7 +4319,7 @@
       "sentence_id": "T16n0676_005_p0019_s010",
       "source_text": "九者、諸眾會事。",
       "source_hash": "sha256:8db83be36aa4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2696,6 +4355,36 @@
             }
           ],
           "citation_type": "逐句判釋"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "第九、諸眾會事。",
+            "colloquial_translation": "第九是各類大眾集會的事項。",
+            "dharma_analysis": "第九是諸眾會事。演培解「眾」為群眾、「會」為聚會，佛每開法會，無量群眾聚於一處共同聞法，通常說比丘、比丘尼、優婆塞、優婆夷四眾。圓測疏引論舉八眾：剎帝利、婆羅門、長者、沙門、四大天王、三十三天、焰摩天、梵天眾，前四在人趣，後四在天趣。九事至此列畢。",
+            "terms": [
+              {
+                "term": "諸眾會事",
+                "explanation": "聞法大眾集會的事項。"
+              },
+              {
+                "term": "八眾",
+                "explanation": "剎帝利眾、婆羅門眾、長者眾、沙門眾、四大天王眾、三十三天眾、焰摩天眾、梵天眾。"
+              },
+              {
+                "term": "四眾",
+                "explanation": "比丘、比丘尼、優婆塞、優婆夷。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2703,7 +4392,7 @@
       "sentence_id": "T16n0676_005_p0020_s001",
       "source_text": "「云何名為二十九事？",
       "source_hash": "sha256:50380d609cdb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2735,6 +4424,27 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "「什麼稱為二十九事呢？",
+            "colloquial_translation": "「那所謂的二十九事又是哪些呢？",
+            "dharma_analysis": "九事既畢，再徵第三種開合的名目。圓測疏把解釋二十九事分為請問與答示兩步，此即請問。「名為」二字表明所問是各事的名稱。問端至此轉入最廣的一類。",
+            "terms": [
+              {
+                "term": "二十九事",
+                "explanation": "契經所攝諸事的最廣分法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2742,7 +4452,7 @@
       "sentence_id": "T16n0676_005_p0020_s002",
       "source_text": "謂依雜染品有：攝諸行事，彼次第隨轉事，即於是中作補特伽羅想已，於當來世流轉因事，作是想已，於當來世流轉因事。",
       "source_hash": "sha256:c3c981469d6e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2804,6 +4514,56 @@
             }
           ],
           "citation_type": "總議"
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "yuance_jieshenmi_shu",
+            "yanpei_jieshenmi_yuti"
+          ],
+          "created_at": "2026-12-24T08:01:52+08:00",
+          "content": {
+            "literal_translation": "就是依雜染品而有：攝諸行事，它次第隨轉事，就在這當中作了補特伽羅想之後、在未來世流轉的因事，作了這樣的想之後、在未來世流轉的因事。",
+            "colloquial_translation": "就是依屬於雜染的部分來說，有這幾件事：總攝一切有為行的事；這些行按次第流轉的事；在其中執為自我之後，成為來世流轉之因的事；作了那樣的實有想之後，成為來世流轉之因的事。",
+            "dharma_analysis": "二十九事先依雜染品舉四事。圓測疏科為說五蘊、說緣生、說我法二執。演培解：攝諸行事是以五蘊總攝有為雜染諸行；次第隨轉事指十二因緣相續；作補特伽羅想是把五蘊看作實在自我，起惑造業而為流轉因；末事「作是想」，演培所引作「作法想」，謂把隨轉的緣起法看作自性實有，同樣成為流轉之因。",
+            "terms": [
+              {
+                "term": "雜染品",
+                "explanation": "屬染污流轉的一類。"
+              },
+              {
+                "term": "攝諸行事",
+                "explanation": "總攝一切有為諸行的事項，契經所攝。"
+              },
+              {
+                "term": "彼次第隨轉事",
+                "explanation": "諸行依因緣次第流轉生滅的事項。"
+              },
+              {
+                "term": "補特伽羅",
+                "explanation": "數取趣，指有情自我。"
+              },
+              {
+                "term": "流轉因",
+                "explanation": "招感未來生死的原因。"
+              },
+              {
+                "term": "有為",
+                "explanation": "依因緣造作、有生滅的法。"
+              },
+              {
+                "term": "蘊",
+                "explanation": "色、受、想、行、識等聚合。"
+              },
+              {
+                "term": "緣起",
+                "explanation": "依因緣而生起。"
+              }
+            ]
+          }
         }
       ]
     },
