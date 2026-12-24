@@ -7,7 +7,7 @@
       "sentence_id": "T09n0262_005_p0001_s001",
       "source_text": "妙法蓮華經卷第五",
       "source_hash": "sha256:e0171216725e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30,6 +30,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "《妙法蓮華經》經卷第五",
+            "colloquial_translation": "《妙法蓮華經》第五卷",
+            "dharma_analysis": "這是卷次題記，標明《妙法蓮華經》第五卷。分卷是經本流通的體例，便於持誦翻檢，經義仍前後一貫。題記只記經名卷數，不含教義內容，照實譯出即可。",
+            "terms": [
+              {
+                "term": "卷第五",
+                "explanation": "全經分冊中編號為5的一冊。"
+              },
+              {
+                "term": "妙法蓮華經",
+                "explanation": "本經的全名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37,7 +60,7 @@
       "sentence_id": "T09n0262_005_p0002_s001",
       "source_text": "後秦龜茲國三藏法師鳩摩羅什奉詔譯",
       "source_hash": "sha256:94055645bab2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -68,6 +91,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "後秦時代龜茲國的三藏法師鳩摩羅什，奉皇帝詔命翻譯。",
+            "colloquial_translation": "本經由後秦時期、來自龜茲國的三藏法師鳩摩羅什，奉朝廷的詔令譯出。",
+            "dharma_analysis": "譯者題署：時代為後秦，譯師出身龜茲，稱號為三藏法師，翻譯出於朝廷詔命。此行記本經漢譯的來歷，是經本的署名文字，不屬經文所說的內容。讀經者由此可知本譯本出自何人之手。",
+            "terms": [
+              {
+                "term": "後秦",
+                "explanation": "十六國時期姚氏所建的政權。"
+              },
+              {
+                "term": "龜茲",
+                "explanation": "西域古國。"
+              },
+              {
+                "term": "三藏法師",
+                "explanation": "通曉經律論典籍的出家弘法者。"
+              },
+              {
+                "term": "鳩摩羅什",
+                "explanation": "本經的漢譯者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -75,7 +129,7 @@
       "sentence_id": "T09n0262_005_p0003_s001",
       "source_text": "安樂行品第十四",
       "source_hash": "sha256:0871ab8cd175",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -104,6 +158,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "安樂行這一品，排列第十四",
+            "colloquial_translation": "第十四品：安樂行品",
+            "dharma_analysis": "本品題名「安樂行」。蕅益智旭《妙法蓮華經台宗會義》依事相解之：「身無危險故安，心無憂惱故樂，身安心樂故能進于弘經口業之行也。」在惡世中弘經，須先安住身心，方能持久進行，故以此三字名品。",
+            "terms": [
+              {
+                "term": "安樂行",
+                "explanation": "身心安樂而弘經的行法。"
+              },
+              {
+                "term": "口業",
+                "explanation": "言語方面的行為。"
+              },
+              {
+                "term": "品",
+                "explanation": "經中的章節。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -111,7 +194,7 @@
       "sentence_id": "T09n0262_005_p0004_s001",
       "source_text": "爾時文殊師利法王子菩薩摩訶薩白佛言：「世尊！",
       "source_hash": "sha256:c4658f68dd0a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -138,6 +221,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "那時文殊師利法王子菩薩大士稟告佛說：「世尊！",
+            "colloquial_translation": "這時文殊師利法王子——這位大菩薩——向佛請問說：「世尊！",
+            "dharma_analysis": "文殊出而啟問。經文具稱「法王子菩薩摩訶薩」，見其位望之高。勸持品諸菩薩發誓弘經之後，文殊以「世尊」一呼開始向佛陳白。一白一呼，恭敬請示之儀具見，開出本品的問答。",
+            "terms": [
+              {
+                "term": "文殊師利",
+                "explanation": "以智慧著稱的大菩薩。"
+              },
+              {
+                "term": "法王子",
+                "explanation": "佛的法子，能紹佛位的菩薩。"
+              },
+              {
+                "term": "摩訶薩",
+                "explanation": "大菩薩。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -145,7 +259,7 @@
       "sentence_id": "T09n0262_005_p0004_s002",
       "source_text": "是諸菩薩，甚為難有，敬順佛故，發大誓願，於後惡世，護持讀說是法華經。",
       "source_hash": "sha256:3bd2abca3587",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -177,6 +291,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "這些菩薩，非常難得稀有，因為恭敬順從佛的緣故，發下宏大的誓願，在後來的惡世之中，守護、受持、讀誦、宣說這部《法華經》。",
+            "colloquial_translation": "這些菩薩實在太難能可貴了！他們因為敬順佛的心意，立下這麼大的誓願，要在以後那個污濁的世道裡守護、受持、讀誦、講說這部《法華經》。",
+            "dharma_analysis": "文殊先稱歎勸持品中發願的菩薩：其難有之處，在敬順佛意而發大願，願於惡世護、持、讀、說此經。語氣謙敬而懇切；所歎護、持、讀、說四事，都是弘經的要目。文殊身為大菩薩而如此推重他人之願，可見此事之難能。",
+            "terms": [
+              {
+                "term": "難有",
+                "explanation": "極為希有、世間少見難遇"
+              },
+              {
+                "term": "惡世",
+                "explanation": "五濁熾盛的世代。"
+              },
+              {
+                "term": "護持",
+                "explanation": "維繫經教流傳，並依之修行不懈。"
+              },
+              {
+                "term": "是法華經",
+                "explanation": "這部《法華經》。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -184,7 +333,7 @@
       "sentence_id": "T09n0262_005_p0004_s003",
       "source_text": "世尊！",
       "source_hash": "sha256:fd4b778ef6bf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -207,6 +356,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "世尊啊！",
+            "colloquial_translation": "佛陀啊！",
+            "dharma_analysis": "文殊稱歎發願菩薩之後，再呼「世尊」。重呼尊號，使語意另起一層；所呼的是當前說法的本師，恭敬鄭重之意見於稱謂，亦是恭請佛垂聽的表示。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號，為世間所尊重。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -214,7 +386,7 @@
       "sentence_id": "T09n0262_005_p0004_s004",
       "source_text": "菩薩摩訶薩於後惡世，云何能說是經？」",
       "source_hash": "sha256:66efe8e259b0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -242,6 +414,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "菩薩大士在後來的惡世之中，怎麼樣才能夠宣說這部經呢？」",
+            "colloquial_translation": "這些大菩薩在以後那個污濁的世道裡，要怎樣做才能講說這部經呢？」",
+            "dharma_analysis": "文殊所問在「云何」二字：惡世弘經之難，前品菩薩已自言之；以何方法而能宣說此經，尚待佛示。此問由發願轉到行法，是本品的發端。問句中「後惡世」三字點明時節，是全問的要害。",
+            "terms": [
+              {
+                "term": "摩訶薩",
+                "explanation": "大菩薩。"
+              },
+              {
+                "term": "云何",
+                "explanation": "怎麼樣。"
+              },
+              {
+                "term": "能說是經",
+                "explanation": "能夠宣講這部經。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -249,7 +452,7 @@
       "sentence_id": "T09n0262_005_p0005_s001",
       "source_text": "佛告文殊師利：「若菩薩摩訶薩，於後惡世欲說是經，當安住四法。",
       "source_hash": "sha256:d9ad5a92773f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -277,6 +480,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "佛告訴文殊師利：「如果菩薩大士在後來的惡世想要宣說這部經，應當安住在四種法上。",
+            "colloquial_translation": "佛對文殊師利說：「如果有大菩薩想在以後的污濁世道裡講說這部經，就應該在四件事上站穩腳跟。",
+            "dharma_analysis": "佛總標弘經之方：安住四法。欲於後惡世說此經者，先須在這四法上立定腳跟；「安住」意謂心常住其中而不動搖。有所依止，方能於惡世說經而不退失。經文此處但舉「四法」之數。",
+            "terms": [
+              {
+                "term": "四法",
+                "explanation": "身安樂行、口安樂行、意安樂行、誓願安樂行。"
+              },
+              {
+                "term": "安住",
+                "explanation": "安穩地住於其中。"
+              },
+              {
+                "term": "文殊師利",
+                "explanation": "以智慧著稱的大菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -284,7 +514,7 @@
       "sentence_id": "T09n0262_005_p0005_s002",
       "source_text": "一者、安住菩薩行處及親近處，能為眾生演說是經。",
       "source_hash": "sha256:a8ee6d8f4a90",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -313,6 +543,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "第一、安住在菩薩的行處以及親近處，能夠為眾生演說這部經。",
+            "colloquial_translation": "第一，安穩地住在菩薩的「行處」和「親近處」上，這樣就能為眾生講說這部經了。",
+            "dharma_analysis": "四法之首分「行處」「親近處」兩項。蕅益智旭《妙法蓮華經台宗會義》謂：「詣理略說名行處，即約正行；附事廣說名親近處，即約助行。」吉藏《法華義疏》則云：「修行之人已入於理而履行之，名為行處；雖未入理親而近之，名為近處。」一就理事廣略言，一就入理與未入言。",
+            "terms": [
+              {
+                "term": "行處",
+                "explanation": "菩薩心行所住的境地。"
+              },
+              {
+                "term": "親近處",
+                "explanation": "菩薩所應親近修習之處。"
+              },
+              {
+                "term": "正行",
+                "explanation": "主要的修行。"
+              },
+              {
+                "term": "助行",
+                "explanation": "輔助正行的修行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -320,7 +584,7 @@
       "sentence_id": "T09n0262_005_p0006_s001",
       "source_text": "「文殊師利！",
       "source_hash": "sha256:d76b0a9f972d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -343,6 +607,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "「文殊師利呀！",
+            "colloquial_translation": "「文殊師利啊！",
+            "dharma_analysis": "佛再呼文殊之名。先總標而後呼名詳說，使聽者知所當注意；所問者為文殊，所教者則是一切欲於惡世弘經的菩薩。呼名之中亦見親切之意。",
+            "terms": [
+              {
+                "term": "文殊師利",
+                "explanation": "以智慧著稱的大菩薩。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -350,7 +637,7 @@
       "sentence_id": "T09n0262_005_p0006_s002",
       "source_text": "云何名菩薩摩訶薩行處？",
       "source_hash": "sha256:76066fe4aa3f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -373,6 +660,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "什麼叫做菩薩大士的行處呢？",
+            "colloquial_translation": "什麼是大菩薩的「行處」呢？",
+            "dharma_analysis": "佛自設問，先釋「行處」。標名之後設問，是經中解釋法相的常式；問者亦是答者，意在使聽者先知所釋為何事，然後聞其內容。所問者限於「行處」一項。",
+            "terms": [
+              {
+                "term": "行處",
+                "explanation": "菩薩心行所住的境地。"
+              },
+              {
+                "term": "摩訶薩",
+                "explanation": "大菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -380,7 +690,7 @@
       "sentence_id": "T09n0262_005_p0006_s003",
       "source_text": "若菩薩摩訶薩住忍辱地，柔和善順而不卒暴，心亦不驚；",
       "source_hash": "sha256:950ea1d9d211",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -412,6 +722,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "如果菩薩大士安住在忍辱的境地，性情柔和、善良溫順而不急躁粗暴，內心也不驚慌；",
+            "colloquial_translation": "大菩薩能安住在忍辱的境界上，為人柔和善順，遇事不急躁、不衝動，心裡也不會驚慌；",
+            "dharma_analysis": "吉藏《法華義疏》以三業分之：「柔和其言不逆誤物，謂口忍也」；「雖刀杖加之而身不妄動，以不加報故是身忍」；至於心不驚，則「亦不起一念嗔心，謂意忍也」。蕅益智旭《妙法蓮華經台宗會義》另就位次言：「經云住忍辱地，即住二空、四忍地也。柔和即伏忍，善順等即順忍。」",
+            "terms": [
+              {
+                "term": "忍辱地",
+                "explanation": "以忍辱為安住之地。"
+              },
+              {
+                "term": "卒暴",
+                "explanation": "急躁粗暴。"
+              },
+              {
+                "term": "二空",
+                "explanation": "生空、法空。"
+              },
+              {
+                "term": "四忍",
+                "explanation": "伏忍、順忍、無生忍、寂滅忍。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -419,7 +763,7 @@
       "sentence_id": "T09n0262_005_p0006_s004",
       "source_text": "又復於法無所行，而觀諸法如實相，亦不行不分別，是名菩薩摩訶薩行處。",
       "source_hash": "sha256:abfb0ea5409f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -451,6 +795,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_fahua_wenju",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "又再對一切法無所行，而觀察諸法如實的相狀，也不行、不分別，這叫做菩薩大士的行處。",
+            "colloquial_translation": "而且在一切法上都不執著造作，只如實觀照諸法的真實相貌，也不執著、不分別，這就叫作大菩薩的「行處」。",
+            "dharma_analysis": "行處之二在觀慧：於法無所行而觀實相，並此亦不行不分別。智顗《妙法蓮華經文句》就三諦云：「「於法無所行」等者，即安中諦，能忍二邊，故云無所行。正住中道故云「觀實相」，亦不得中實，故云「不分別」。」蕅益智旭《妙法蓮華經台宗會義》就四忍配之：「又復於法無所行，而觀諸法如實相，即無生忍。亦不行不分別，即寂滅忍。」",
+            "terms": [
+              {
+                "term": "如實相",
+                "explanation": "一切法的真實相狀。"
+              },
+              {
+                "term": "三諦",
+                "explanation": "空諦（諸法無自性）、假諦（因緣假名施設）、中諦（非空非假的中道之理）三者。"
+              },
+              {
+                "term": "中諦",
+                "explanation": "非空非假、中道之理。"
+              },
+              {
+                "term": "二邊",
+                "explanation": "空、有等相對的兩端。"
+              },
+              {
+                "term": "無生忍",
+                "explanation": "安住諸法不生之理。"
+              },
+              {
+                "term": "中道",
+                "explanation": "離二邊的實相之理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -458,7 +844,7 @@
       "sentence_id": "T09n0262_005_p0006_s005",
       "source_text": "云何名菩薩摩訶薩親近處？",
       "source_hash": "sha256:da2cf0663b7d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -481,6 +867,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "什麼叫做菩薩大士的親近處呢？",
+            "colloquial_translation": "那麼，什麼是大菩薩的「親近處」呢？",
+            "dharma_analysis": "行處既明，佛再設問以釋親近處。行處就心行之理而說，親近處則落到日用交往與身心修習上，下手之處更為具體。問法與前一問相同，兩處各自成段。",
+            "terms": [
+              {
+                "term": "親近處",
+                "explanation": "菩薩所應親近修習之處。"
+              },
+              {
+                "term": "摩訶薩",
+                "explanation": "大菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -488,7 +897,7 @@
       "sentence_id": "T09n0262_005_p0006_s006",
       "source_text": "菩薩摩訶薩不親近國王、王子、大臣、官長，不親近諸外道梵志、尼揵子等，及造世俗文筆、讚詠外書，及路伽耶陀、逆路伽耶陀者；",
       "source_hash": "sha256:ad9c9543815a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -537,6 +946,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "菩薩大士不親近國王、王子、大臣、官長，不親近各類外道、梵志、尼揵子等，以及撰作世俗詩文、讚詠外道典籍的人，和路伽耶陀、逆路伽耶陀的人；",
+            "colloquial_translation": "大菩薩不去攀附國王、王子、大臣和官員，也不親近各種外道、婆羅門修行者、尼揵子之類的人，以及寫世俗文章、歌頌外道書籍的人，還有信奉路伽耶陀、逆路伽耶陀學說的人；",
+            "dharma_analysis": "所當遠離的第一類是權勢，第二類是邪人邪法。吉藏《法華義疏》明其用意：「一、不近國王，謂離憍慢緣。二、不近外道，謂離邪見緣。」蕅益智旭《妙法蓮華經台宗會義》釋其名目：「梵志，亦云淨裔，在家事梵者也。尼犍，此翻離繫，出家外道之通名也。路伽耶陀，亦云韋陀，西域外道典籍，依于愛見而為答釋者也。逆者，徵問之謂」。",
+            "terms": [
+              {
+                "term": "梵志",
+                "explanation": "事奉梵天的婆羅門修行者。"
+              },
+              {
+                "term": "尼揵子",
+                "explanation": "印度離繫派的外道修行者。"
+              },
+              {
+                "term": "路伽耶陀",
+                "explanation": "順世的外道論。"
+              },
+              {
+                "term": "逆路伽耶陀",
+                "explanation": "與之相違而興問難的外道論。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -544,7 +987,7 @@
       "sentence_id": "T09n0262_005_p0006_s007",
       "source_text": "亦不親近諸有兇戲、相扠相撲，及那羅等種種變現之戲；",
       "source_hash": "sha256:68201d7c29fd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -576,6 +1019,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "也不親近各種凶險的嬉戲、互相扠打摔撲，以及那羅等各種變化表演的戲耍；",
+            "colloquial_translation": "也不去接近那些打打鬧鬧的危險遊戲、拳打摔跤，還有那羅之類變幻花樣的雜耍表演；",
+            "dharma_analysis": "第三類是凶戲與幻戲。蕅益智旭《妙法蓮華經台宗會義》云：「那羅，此云力，即捔力戲也。不親近者，恐散逸故。」角力、撲打與變幻表演，熱鬧炫目，觀之最易使心浮動，於安忍習觀皆有妨礙，故菩薩遠之。",
+            "terms": [
+              {
+                "term": "相扠相撲",
+                "explanation": "相互扠打、摔角。"
+              },
+              {
+                "term": "那羅",
+                "explanation": "以角力或幻術表演的伎人。"
+              },
+              {
+                "term": "散逸",
+                "explanation": "心意放逸散亂。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -583,7 +1059,7 @@
       "sentence_id": "T09n0262_005_p0006_s008",
       "source_text": "又不親近旃陀羅，及畜猪羊鷄狗，畋獵漁捕諸惡律儀。",
       "source_hash": "sha256:9ede60afff66",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -615,6 +1091,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "又不親近旃陀羅，以及畜養豬羊雞狗、打獵捕魚等各種惡律儀（以惡業為常行者）。",
+            "colloquial_translation": "也不親近屠殺為業的旃陀羅，以及養豬、養羊、養雞、養狗，打獵、捕魚這些以傷害生命為生的人。",
+            "dharma_analysis": "第四類是以殺害為業者。蕅益智旭《妙法蓮華經台宗會義》明其害：「近旃陀羅，令人無慈。」吉藏《法華義疏》釋其名：「「旃陀」者，此云可畏，亦云惡；「羅」者，下姓也。」菩薩以慈悲為行，久處殺業之中，慈心易損。",
+            "terms": [
+              {
+                "term": "旃陀羅",
+                "explanation": "古印度以屠殺為業的最下階層。"
+              },
+              {
+                "term": "惡律儀",
+                "explanation": "以惡業為常行的生活方式。"
+              },
+              {
+                "term": "畋獵",
+                "explanation": "打獵。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -622,7 +1132,7 @@
       "sentence_id": "T09n0262_005_p0006_s009",
       "source_text": "如是人等，或時來者，則為說法，無所悕望。",
       "source_hash": "sha256:e9ddb05c706b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -650,6 +1160,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "像這樣的人等，有時前來的話，就為他們宣說正法，而不存任何期望貪求。",
+            "colloquial_translation": "這類人如果自己找上門來，就給他們講法，但不圖任何好處。",
+            "dharma_analysis": "不親近並非棄而不度。前列諸人若自來求法，菩薩仍為說之，所戒的是主動攀緣與有所貪圖。「無所悕望」四字，使說法不落於利養名聞；遠其緣而不絕其化，分寸在此。「或時來者」與「則為說法」相承，來則應之。",
+            "terms": [
+              {
+                "term": "如是人等",
+                "explanation": "上面所舉的各類人。"
+              },
+              {
+                "term": "無所悕望",
+                "explanation": "不貪圖任何回報。"
+              },
+              {
+                "term": "利養名聞",
+                "explanation": "利益供養與名聲。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -657,7 +1198,7 @@
       "sentence_id": "T09n0262_005_p0006_s010",
       "source_text": "又不親近求聲聞比丘、比丘尼、優婆塞、優婆夷，亦不問訊。",
       "source_hash": "sha256:94cdebfd5b9e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -690,6 +1231,48 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "又不親近求取聲聞道的比丘、比丘尼、優婆塞、優婆夷，也不前去問訊。",
+            "colloquial_translation": "也不親近那些只求聲聞果位的出家男女和在家男女信眾，也不特地去向他們問候。",
+            "dharma_analysis": "第五類是求聲聞的四眾。蕅益智旭《妙法蓮華經台宗會義》明其故：「近二乘人，令人遠菩提」。吉藏《法華義疏》亦謂初行菩薩觀照未圓，恐染小法：「故令意形宜隔、行止勿共。」所防者是退大向小，非輕賤其人。經文列舉出家與在家四眾，凡以聲聞為期者皆在其中；「亦不問訊」更就禮儀往來言之。",
+            "terms": [
+              {
+                "term": "求聲聞",
+                "explanation": "以聲聞果為目標。"
+              },
+              {
+                "term": "問訊",
+                "explanation": "致敬問候。"
+              },
+              {
+                "term": "二乘",
+                "explanation": "聲聞、緣覺。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "佛的覺悟。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "四眾",
+                "explanation": "比丘、比丘尼、優婆塞、優婆夷。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -697,7 +1280,7 @@
       "sentence_id": "T09n0262_005_p0006_s011",
       "source_text": "若於房中，若經行處，若在講堂中，不共住止。",
       "source_hash": "sha256:310c146a43cc",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -725,6 +1308,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "無論在房舍之中，或者在經行的地方，或者在講堂裡面，都不和他們共同居住停留。",
+            "colloquial_translation": "不管是在住房裡、在散步修行的地方，還是在講堂中，都不跟他們住在一起、待在一起。",
+            "dharma_analysis": "承上遠離求聲聞的四眾，列出具體場合：房中、經行處、講堂。起居、行步、聽講三類處所皆「不共住止」，所避的是朝夕相處所生的熏習；日常相染，較一時的交談影響更深。句中「若」字連舉三處，即一切共處的場合。",
+            "terms": [
+              {
+                "term": "經行處",
+                "explanation": "來回行走以調身攝心的地方。"
+              },
+              {
+                "term": "講堂",
+                "explanation": "講說經法的堂舍。"
+              },
+              {
+                "term": "住止",
+                "explanation": "居住停留。"
+              },
+              {
+                "term": "聲聞",
+                "explanation": "聽聞佛的言教、修四諦而求證果的弟子。"
+              },
+              {
+                "term": "四眾",
+                "explanation": "比丘、比丘尼、優婆塞、優婆夷。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -732,7 +1350,7 @@
       "sentence_id": "T09n0262_005_p0006_s012",
       "source_text": "或時來者，隨宜說法，無所悕求。",
       "source_hash": "sha256:cbc282d571a9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -760,6 +1378,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "如果有時他們前來，就隨著各人所宜為他們說法，沒有任何希望貪求。",
+            "colloquial_translation": "要是他們主動找上門來，就看各人的情況給他們講法，但絲毫不圖什麼回報。",
+            "dharma_analysis": "遠離之中仍不捨化導。來者隨宜說之，說而無求。吉藏《法華義疏》釋云：「「或時來者隨宜說法無所希求」者，若有機感即為說法，不為名利無所希求也。」說與不說視其機感，不以己之利害為轉移。",
+            "terms": [
+              {
+                "term": "隨宜",
+                "explanation": "順應各人根機。"
+              },
+              {
+                "term": "機感",
+                "explanation": "眾生根機感發而求法。"
+              },
+              {
+                "term": "悕求",
+                "explanation": "希望貪求。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -767,7 +1414,7 @@
       "sentence_id": "T09n0262_005_p0007_s001",
       "source_text": "「文殊師利！",
       "source_hash": "sha256:d76b0a9f972d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -790,6 +1437,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "「文殊師利呀！",
+            "colloquial_translation": "「文殊師利啊！",
+            "dharma_analysis": "佛又呼文殊之名。前一類應遠之人說畢，另起一段時先喚其名，提示聽者另行留意。呼名簡短，而語意的段落由此分明。經中凡遇條目轉換，多有這樣的稱呼。",
+            "terms": [
+              {
+                "term": "文殊師利",
+                "explanation": "以智慧著稱的大菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -797,7 +1463,7 @@
       "sentence_id": "T09n0262_005_p0007_s002",
       "source_text": "又菩薩摩訶薩不應於女人身，取能生欲想相而為說法，亦不樂見。",
       "source_hash": "sha256:942babdc44b6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -825,6 +1491,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "另外，菩薩大士不應該對女人的身體，攀取能生起愛欲念頭的形相來為她說法，也不樂於相見。",
+            "colloquial_translation": "還有，大菩薩給女人說法時，不應該盯著她身上那些會引起欲念的地方看，也不要喜歡跟她們見面。",
+            "dharma_analysis": "所戒在「取相」：說法本身無過，過在說法之時心取可生欲想的形相。蕅益智旭《妙法蓮華經台宗會義》明其害云：「欲想最能殺，害菩提心故。」菩薩以菩提心為命，故於此嚴加防護，乃至不樂相見。",
+            "terms": [
+              {
+                "term": "取相",
+                "explanation": "心中執取外在的形相。"
+              },
+              {
+                "term": "欲想",
+                "explanation": "愛欲的念頭。"
+              },
+              {
+                "term": "菩提心",
+                "explanation": "求無上覺悟的心。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -832,7 +1531,7 @@
       "sentence_id": "T09n0262_005_p0007_s003",
       "source_text": "若入他家，不與小女、處女、寡女等共語。",
       "source_hash": "sha256:6f716b487fe1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -864,6 +1563,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "如果進入別人的家裡，不和小女孩、未嫁女子、寡婦等交談。",
+            "colloquial_translation": "到別人家中時，不跟年幼的女孩、還沒出嫁的女子和寡居的婦人攀談。",
+            "dharma_analysis": "由說法時的心念轉到入俗家的言行。所舉小女、處女、寡女三類，皆易招世人猜疑。吉藏《法華義疏》分別其名：「五歲已還名小女，許嫁為處女。又云立志不嫁為處女。」不與共語，既是自防，也是避嫌。",
+            "terms": [
+              {
+                "term": "處女",
+                "explanation": "許嫁或立志不嫁的女子。"
+              },
+              {
+                "term": "寡女",
+                "explanation": "喪夫的婦人。"
+              },
+              {
+                "term": "他家",
+                "explanation": "在家人的住處。"
+              },
+              {
+                "term": "小女",
+                "explanation": "五歲以下幼女（吉藏）。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -871,7 +1603,7 @@
       "sentence_id": "T09n0262_005_p0007_s004",
       "source_text": "亦復不近五種不男之人以為親厚，不獨入他家，若有因緣須獨入時，但一心念佛。",
       "source_hash": "sha256:ada8000803ad",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -899,6 +1631,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu",
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "也不再親近五種不男的人、與他們結為深交，不獨自進入別人家中，如果有緣故必須獨自進入的時候，只是一心念佛。",
+            "colloquial_translation": "也不跟五種性徵不全的人結交深厚；不一個人到別人家裡去，萬一有事非得單獨進去不可，就專心念佛。",
+            "dharma_analysis": "此句有二戒：一是不親近五種不男，二是不獨入他家。吉藏《法華義疏》引律列五種：「一、生不能男；二、半月不能男；三、妬不能男；四、精不能男；五、病不能男。」至於必須獨入時的對治，蕅益智旭《妙法蓮華經台宗會義》云：「獨入他家，恐招危害。一心念佛，障難悉除。」",
+            "terms": [
+              {
+                "term": "五種不男",
+                "explanation": "生、半月、妬、精、病五類男根功能不全者。"
+              },
+              {
+                "term": "親厚",
+                "explanation": "親近深交。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "必須如此的事由。"
+              },
+              {
+                "term": "念佛",
+                "explanation": "憶念佛的功德。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -906,7 +1672,7 @@
       "sentence_id": "T09n0262_005_p0007_s005",
       "source_text": "若為女人說法，不露齒笑，不現胸臆，乃至為法猶不親厚，況復餘事。",
       "source_hash": "sha256:9f9348f49c89",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -938,6 +1704,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "如果為女人說法，不露出牙齒嬉笑，不袒露胸部，乃至為了正法尚且不深相親近，何況是其他的事。",
+            "colloquial_translation": "給女人講法的時候，不咧嘴露齒地笑，不敞開衣襟露出胸膛；即使是為了傳法，也不跟她走得太近，其他的事情就更不用說了。",
+            "dharma_analysis": "就說法時的威儀立戒：不露齒笑、不現胸臆。末以「乃至為法猶不親厚，況復餘事」舉重以例輕，為法之正事尚且有節，餘事可知。蕅益智旭《妙法蓮華經台宗會義》引律中遮嫌之制而總之曰：「皆是遠嫌避疑，勿令增他不善心也。」",
+            "terms": [
+              {
+                "term": "胸臆",
+                "explanation": "胸部。"
+              },
+              {
+                "term": "威儀",
+                "explanation": "合於規範的舉止。"
+              },
+              {
+                "term": "遠嫌避疑",
+                "explanation": "避開招人猜疑的情形。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -945,7 +1740,7 @@
       "sentence_id": "T09n0262_005_p0007_s006",
       "source_text": "不樂畜年少弟子、沙彌、小兒，亦不樂與同師。",
       "source_hash": "sha256:5d9234e56080",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -973,6 +1768,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "不樂於蓄養年少的弟子、沙彌和小孩，也不樂意和他們同一位師長。",
+            "colloquial_translation": "不喜歡收留年紀輕的徒弟、小沙彌和孩童在身邊，也不願意和他們拜在同一位老師門下。",
+            "dharma_analysis": "所戒及於年少者。蕅益智旭《妙法蓮華經台宗會義》明其故：「少年之人習性未定，自畜則妨修正業，同師則嬈亂請益故也。」初心弘經之人定力未固，多所牽累則難以專修；非嫌棄後學，乃量己之力。",
+            "terms": [
+              {
+                "term": "畜",
+                "explanation": "收養在身邊。"
+              },
+              {
+                "term": "沙彌",
+                "explanation": "受十戒而未受具足戒的出家男子。"
+              },
+              {
+                "term": "請益",
+                "explanation": "向師長請教。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -980,7 +1804,7 @@
       "sentence_id": "T09n0262_005_p0007_s007",
       "source_text": "常好坐禪，在於閑處，修攝其心。",
       "source_hash": "sha256:c11557686b3d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1008,6 +1832,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "經常喜好坐禪，居住在清閒寂靜的地方，修習收攝自己的心。",
+            "colloquial_translation": "平常喜歡靜坐禪修，住在清靜的地方，好好收攝、調理自己的心。",
+            "dharma_analysis": "前面所說多是應遠離者，此舉所應親近者：坐禪、閑處、攝心。蕅益智旭《妙法蓮華經台宗會義》於「修攝其心」一句云：「修攝其心是修定要門，謂呵五欲、棄五蓋、調五事也。」遠緣而後可以靜心，靜心方能安忍。",
+            "terms": [
+              {
+                "term": "坐禪",
+                "explanation": "端坐修習禪定。"
+              },
+              {
+                "term": "五欲",
+                "explanation": "色、聲、香、味、觸。"
+              },
+              {
+                "term": "五蓋",
+                "explanation": "貪欲、瞋恚、睡眠、掉悔、疑惑。"
+              },
+              {
+                "term": "五事",
+                "explanation": "調食、調眠、調身、調息、調心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1015,7 +1872,7 @@
       "sentence_id": "T09n0262_005_p0007_s008",
       "source_text": "文殊師利！",
       "source_hash": "sha256:bf04d6f84c3c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1038,6 +1895,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "文殊師利呀！",
+            "colloquial_translation": "文殊師利啊！",
+            "dharma_analysis": "佛呼名以結前語。呼喚之後總括上文，指明以上所說屬何項目，使聽者得其綱領。一呼之間，語氣親切鄭重。佛對問法者始終一一照應。",
+            "terms": [
+              {
+                "term": "文殊師利",
+                "explanation": "以智慧著稱的大菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1045,7 +1921,7 @@
       "sentence_id": "T09n0262_005_p0007_s009",
       "source_text": "是名初親近處。」",
       "source_hash": "sha256:978b69d7ed73",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1073,6 +1949,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "這叫做第一種親近處。」",
+            "colloquial_translation": "以上就是第一種「親近處」。」",
+            "dharma_analysis": "總結遠離諸緣與修定之事，名為「初親近處」。蕅益智旭《妙法蓮華經台宗會義》謂：「以此戒定二門為前方便，是故結云初親近處。」遠離諸緣屬戒，坐禪攝心屬定，二者為下手的根基。",
+            "terms": [
+              {
+                "term": "初親近處",
+                "explanation": "第一類所應親近修習之處。"
+              },
+              {
+                "term": "戒定",
+                "explanation": "守持律儀並專注禪修。"
+              },
+              {
+                "term": "前方便",
+                "explanation": "正修之前的預備功夫。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1080,7 +1985,7 @@
       "sentence_id": "T09n0262_005_p0008_s001",
       "source_text": "「復次，菩薩摩訶薩觀一切法空，如實相，不顛倒、不動、不退、不轉，如虛空，無所有性。",
       "source_hash": "sha256:d724ac51153c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1113,6 +2018,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "zhiyi_fahua_wenju"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "「再者，菩薩大士觀察一切諸法皆空，是如實的相狀，不顛倒、不動搖、不退失、不流轉，有如虛空，沒有固有的自性。",
+            "colloquial_translation": "「其次，大菩薩要觀照一切事物都是空的，那就是它們的真實相貌：沒有顛倒，不會動搖，不會退失，不隨之流轉，就像虛空一樣，沒有任何固定不變的本性。",
+            "dharma_analysis": "第二親近處轉到觀法：所觀是一切法，所見是空、是如實相。蕅益智旭《妙法蓮華經台宗會義》釋首句云：「觀者，中道觀智也。一切法者，十法界境也。空者，不思議第一義諦也。」智顗《妙法蓮華經文句》釋末兩句云：「「如虛空」者，但有名字，字不可得，中道觀智亦但有字，求不可得。「無所有性」者，無自、他、共、無因等性也。」能觀之智與所觀之境，俱無固定可執的自性。",
+            "terms": [
+              {
+                "term": "十法界",
+                "explanation": "地獄、餓鬼、畜生、阿修羅、人、天、聲聞、緣覺、菩薩、佛十種境界。"
+              },
+              {
+                "term": "第一義諦",
+                "explanation": "最究竟的真理。"
+              },
+              {
+                "term": "中道觀智",
+                "explanation": "不落兩邊的觀照智慧。"
+              },
+              {
+                "term": "自、他、共、無因",
+                "explanation": "就諸法生起所作的四種推求。"
+              },
+              {
+                "term": "實相",
+                "explanation": "諸法真實不虛的相狀。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1120,7 +2063,7 @@
       "sentence_id": "T09n0262_005_p0008_s002",
       "source_text": "一切語言道斷，不生、不出、不起，無名、無相，實無所有，無量、無邊，無礙、無障，但以因緣有，從顛倒生故說。",
       "source_hash": "sha256:e47e0c5d2c55",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1152,6 +2095,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "一切語言的道路都斷絕了，不生、不出、不起，沒有名稱、沒有形相，實在沒有任何固定之物可得，沒有限量、沒有邊際，沒有阻礙、沒有遮障，只是因為因緣而有，從顛倒而生起，所以才有種種言說。",
+            "colloquial_translation": "這境界是語言說不到的：不生、不出、不起，沒有名字，沒有相狀，實在找不到什麼固定的東西，無法計量、沒有邊際，沒有阻隔、沒有遮擋；萬事萬物只是依因緣而有，又由於眾生的顛倒認識而生起，所以才拿來加以言說。",
+            "dharma_analysis": "先以多重否定顯空義，再以「因緣有」「顛倒生」說世間諸法何以可言。蕅益智旭《妙法蓮華經台宗會義》釋首句：「一切語言道斷者，離四句，絕百非，故不可思議也。」吉藏《法華義疏》則判末三句別為一段：「「但以因緣有」者，第二、明因緣世諦觀。前明真諦、後明世諦者，示實相為本、諸法為末。」空非斷無，因緣假有宛然可說。",
+            "terms": [
+              {
+                "term": "語言道斷",
+                "explanation": "言語所不能及。"
+              },
+              {
+                "term": "四句",
+                "explanation": "有、無、亦有亦無、非有非無四種判斷。"
+              },
+              {
+                "term": "百非",
+                "explanation": "由四句衍生的一切否定。"
+              },
+              {
+                "term": "世諦",
+                "explanation": "世俗層面的真理。"
+              },
+              {
+                "term": "顛倒",
+                "explanation": "違背事理的錯誤認識。"
+              },
+              {
+                "term": "實相",
+                "explanation": "諸法真實不虛的相狀。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "事物生起的主因與助緣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1159,7 +2148,7 @@
       "sentence_id": "T09n0262_005_p0008_s003",
       "source_text": "常樂觀如是法相，是名菩薩摩訶薩第二親近處。」",
       "source_hash": "sha256:5e949de84be8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1187,6 +2176,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "恆常樂於觀察像這樣的諸法相狀，這叫做菩薩大士的第二種親近處。」",
+            "colloquial_translation": "經常樂意這樣去觀照一切事物的真相，這就叫作大菩薩的第二種「親近處」。」",
+            "dharma_analysis": "總結觀法為第二親近處。「常樂觀」見其非偶一思惟，而是以之為常行。蕅益智旭《妙法蓮華經台宗會義》謂：「故菩薩常樂觀之，觀涅槃是真諦，生死是俗諦，涅槃生死所依之體即非涅槃生死，是中諦也。」前一親近處重在遠緣修定，此則重在觀慧。",
+            "terms": [
+              {
+                "term": "法相",
+                "explanation": "一切現象呈現的形貌與性質"
+              },
+              {
+                "term": "真諦、俗諦、中諦",
+                "explanation": "空、假、中三層道理。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "寂滅解脫。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1194,7 +2216,7 @@
       "sentence_id": "T09n0262_005_p0009_s001",
       "source_text": "爾時世尊欲重宣此義，而說偈言：",
       "source_hash": "sha256:884f79468225",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1221,6 +2243,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "那時世尊想要把這個道理重新宣說一遍，便說出偈頌道：",
+            "colloquial_translation": "這時世尊想把前面的意思再講一次，於是用詩偈的形式說道：",
+            "dharma_analysis": "長行說畢行處與親近處，佛以偈頌重宣。偈文整齊易誦，所含戒、定、慧諸事得以反覆申明，便於初學者記持。偈頌之體，音節齊整。易誦易記。",
+            "terms": [
+              {
+                "term": "重宣",
+                "explanation": "再一次宣說。"
+              },
+              {
+                "term": "偈",
+                "explanation": "佛經中的詩頌。"
+              },
+              {
+                "term": "長行",
+                "explanation": "經中的散文敘述。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1228,7 +2277,7 @@
       "sentence_id": "T09n0262_005_p0010_s001",
       "source_text": "「若有菩薩，於後惡世，無怖畏心，欲說是經，應入行處，及親近處。",
       "source_hash": "sha256:b1c60e86d123",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1260,6 +2309,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "偈頌：「如果有菩薩，在後來的惡世之中，懷著無所畏懼的心，想要宣說這部經，應當進入行處以及親近處。",
+            "colloquial_translation": "偈中說：「如果有菩薩想在以後的污濁世道裡，毫不畏懼地講說這部經，就應當先安住在「行處」和「親近處」上。",
+            "dharma_analysis": "偈首總標：弘經的時節是後惡世，心態是「無怖畏」，方法是「入行處及親近處」。無畏不是逞勇，而是有所依處而後不懼；二處即是弘經者立身的根本。偈中先舉時世之惡，再舉菩薩之心，末指所當入處。",
+            "terms": [
+              {
+                "term": "無怖畏心",
+                "explanation": "沒有恐懼的心。"
+              },
+              {
+                "term": "行處",
+                "explanation": "菩薩心行所住的境地。"
+              },
+              {
+                "term": "親近處",
+                "explanation": "菩薩所應親近修習之處。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1267,7 +2347,7 @@
       "sentence_id": "T09n0262_005_p0010_s002",
       "source_text": "常離國王，及國王子、大臣官長，兇險戲者，及旃陀羅、外道梵志。",
       "source_hash": "sha256:cfe7982a2c15",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1298,6 +2378,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_fahua_wenju"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "常常遠離國王，以及國王的兒子、大臣和官長，做凶險嬉戲的人，以及旃陀羅、外道和梵志。",
+            "colloquial_translation": "要經常避開國王、王子、大臣官員，避開玩危險把戲的人、以屠宰為業的旃陀羅，以及外道和婆羅門修行者。",
+            "dharma_analysis": "偈頌所應遠離者，先舉權勢，次及戲者、惡業與外道。智顗《妙法蓮華經文句》就「常離國王」一句說比丘親近王者易招嫌謗：「有此十事，一切臣民謂是比丘所作，作此謗比丘，即謗法亦謗佛，故佛不令親近王也。」",
+            "terms": [
+              {
+                "term": "旃陀羅",
+                "explanation": "古印度以屠殺為業的最下階層。"
+              },
+              {
+                "term": "梵志",
+                "explanation": "事奉梵天的婆羅門修行者。"
+              },
+              {
+                "term": "十事",
+                "explanation": "親近王者招謗的十件事：陰謀王命、王誅大臣、典藏亡寶、宮人懷妊、王身中毒、大臣諍競、二國交兵、王悋不施民、歛民物、多疾疫。"
+              },
+              {
+                "term": "比丘",
+                "explanation": "出家受具足戒的男子。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1305,7 +2418,7 @@
       "sentence_id": "T09n0262_005_p0010_s003",
       "source_text": "亦不親近，增上慢人，貪著小乘、三藏學者，破戒比丘，名字羅漢，及比丘尼，好戲笑者，深著五欲，求現滅度，諸優婆夷，皆勿親近。",
       "source_hash": "sha256:b25f346d4e49",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1354,6 +2467,56 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "也不要親近懷增上慢的人、貪著小乘三藏的學者，破戒的比丘、徒有其名的阿羅漢，以及喜好戲笑的比丘尼，深深貪著五欲、希求現世滅度的各位優婆夷，全都不要親近。",
+            "colloquial_translation": "也不要接近那些自以為了不起的人、死守小乘的三藏學者、破了戒的比丘、有名無實的阿羅漢，以及愛嬉笑打鬧的比丘尼；那些沉迷於五欲享受、只求現世解脫的在家女信眾，也都不要親近。",
+            "dharma_analysis": "此偈所舉偏重佛門之內的人。蕅益智旭《妙法蓮華經台宗會義》一一釋之：「增上慢人，謂坐禪得小輕安，妄謂有所證得者也。貪著小乘三藏學者，謂專圖名相口耳學問，不肯觀心修證者也。名字羅漢，謂假名阿練若也。」又謂「求現滅度，謂但求小乘果證，無大慈悲者也。」吉藏《法華義疏》則分愛見二類：「深著五欲謂起愛人，求現滅度謂起見人」。",
+            "terms": [
+              {
+                "term": "增上慢",
+                "explanation": "未得謂得的傲慢。"
+              },
+              {
+                "term": "名字羅漢",
+                "explanation": "有羅漢之名而無其實。"
+              },
+              {
+                "term": "現滅度",
+                "explanation": "求於現世即入涅槃。"
+              },
+              {
+                "term": "愛、見",
+                "explanation": "貪愛與偏見兩類煩惱。"
+              },
+              {
+                "term": "優婆夷",
+                "explanation": "在家女信眾。"
+              },
+              {
+                "term": "小乘",
+                "explanation": "以自求解脫為主的教法。"
+              },
+              {
+                "term": "觀心",
+                "explanation": "就自心修觀以會經義的解釋方式。"
+              },
+              {
+                "term": "三藏",
+                "explanation": "經藏、律藏、論藏三類佛典。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1361,7 +2524,7 @@
       "sentence_id": "T09n0262_005_p0010_s004",
       "source_text": "若是人等，以好心來，到菩薩所，為聞佛道。",
       "source_hash": "sha256:88fb276e3a20",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1388,6 +2551,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "如果這些人等，以善好的心意前來，到菩薩所在之處，為了聽聞佛道。",
+            "colloquial_translation": "要是這些人懷著善意，主動來到菩薩這裡，想要聽聞成佛之道。",
+            "dharma_analysis": "遠離諸人並非永拒。若彼以好心來，為聞佛道而至，則情形不同。偈文以「好心」與「聞佛道」兩項為前提：來意善、所求正，菩薩即當接引。偈句簡短，而分別邪正的界線已在其中。",
+            "terms": [
+              {
+                "term": "好心",
+                "explanation": "善良的心意。"
+              },
+              {
+                "term": "佛道",
+                "explanation": "通向究竟覺悟、成就佛果的修行路。"
+              },
+              {
+                "term": "菩薩所",
+                "explanation": "覺有情修行安住的地方。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1395,7 +2585,7 @@
       "sentence_id": "T09n0262_005_p0010_s005",
       "source_text": "菩薩則以，無所畏心，不懷悕望，而為說法。",
       "source_hash": "sha256:85238d744105",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1422,6 +2612,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "菩薩就以無所畏懼的心，不懷任何期望貪求，而為他們說法。",
+            "colloquial_translation": "菩薩就應當坦然無畏，也不指望得到什麼好處，好好地給他們講法。",
+            "dharma_analysis": "承上明說法的心地有二：無所畏、不悕望。無畏則不因對方身分而有所迴避，不悕望則不因利養而有所曲從；兩者具足，說法方能清淨。偈文所示，是既不拒人，亦不攀求。心無此二累，言自平正。",
+            "terms": [
+              {
+                "term": "無所畏心",
+                "explanation": "沒有畏懼的心。"
+              },
+              {
+                "term": "悕望",
+                "explanation": "希望得到回報。"
+              },
+              {
+                "term": "利養",
+                "explanation": "因名聞而得的財物供奉與利益"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1429,7 +2646,7 @@
       "sentence_id": "T09n0262_005_p0010_s006",
       "source_text": "寡女處女，及諸不男，皆勿親近，以為親厚。",
       "source_hash": "sha256:b343392269c9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1461,6 +2678,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "寡婦、未嫁女子，以及各類不男的人，全都不要親近、和他們結為深交。",
+            "colloquial_translation": "寡居的婦人、未出嫁的女子，還有各種性徵不全的人，都不要去親近、跟他們交情太深。",
+            "dharma_analysis": "偈重述遠嫌之戒：寡女、處女、不男三類，皆不可親近而為親厚。所戒重在「親厚」二字，即避免私交深密而招致譏嫌、妨礙修行。「皆勿」二字，語意決定，不留餘地。此等戒條，多為避免世人猜疑而設。",
+            "terms": [
+              {
+                "term": "寡女",
+                "explanation": "喪夫的婦人。"
+              },
+              {
+                "term": "處女",
+                "explanation": "未嫁的女子。"
+              },
+              {
+                "term": "不男",
+                "explanation": "男根功能不全的人。"
+              },
+              {
+                "term": "親厚",
+                "explanation": "親近深交。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1468,7 +2716,7 @@
       "sentence_id": "T09n0262_005_p0010_s007",
       "source_text": "亦莫親近，屠兒魁膾，畋獵漁捕，為利殺害，販肉自活，衒賣女色，如是之人，皆勿親近。",
       "source_hash": "sha256:a1429d3ae4cf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1500,6 +2748,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "也不要親近屠夫和劊子手、打獵捕魚、為了利益而殺害生命、靠販賣肉類維生、販賣女色的人，像這樣的人，全都不要親近。",
+            "colloquial_translation": "也不要接近屠戶和行刑的劊子手、打獵捕魚的人、為了賺錢而殺生、賣肉過活的人，以及以女色做買賣的人；這一類人都不要親近。",
+            "dharma_analysis": "舉以惡業謀生者：屠、獵、漁、販肉、衒賣女色。共同之處在「為利」而害生、敗德；與之習近，慈心與戒行皆易受損，故偈文以「皆勿親近」作結。經文一一舉名，使初學者臨事不致含糊。",
+            "terms": [
+              {
+                "term": "魁膾",
+                "explanation": "劊子手、宰殺者。"
+              },
+              {
+                "term": "畋獵",
+                "explanation": "打獵。"
+              },
+              {
+                "term": "衒賣女色",
+                "explanation": "以女色招攬牟利。"
+              },
+              {
+                "term": "販肉自活",
+                "explanation": "靠賣肉維生。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1507,7 +2786,7 @@
       "sentence_id": "T09n0262_005_p0010_s008",
       "source_text": "兇險相撲，種種嬉戲，諸婬女等，盡勿親近。",
       "source_hash": "sha256:6d379b3b7805",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1534,6 +2813,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "凶險的摔撲、種種嬉戲，各類淫女等人，全都不要親近。",
+            "colloquial_translation": "危險的摔跤搏鬥、各式各樣的玩樂把戲，還有娼妓之類的人，都不要去接近。",
+            "dharma_analysis": "此偈所舉是易使心意放逸之事：兇險相撲、諸般嬉戲與婬女。觀聽習近則心隨境轉，與前面所說安住忍辱、修攝其心的要求相違。「盡勿親近」之「盡」字，言無一可以通融。語氣斬截。",
+            "terms": [
+              {
+                "term": "相撲",
+                "explanation": "兩人角力摔撲。"
+              },
+              {
+                "term": "嬉戲",
+                "explanation": "遊樂玩耍。"
+              },
+              {
+                "term": "婬女",
+                "explanation": "以色事人的女子。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1541,7 +2847,7 @@
       "sentence_id": "T09n0262_005_p0010_s009",
       "source_text": "莫獨屏處，為女說法，若說法時，無得戲笑。",
       "source_hash": "sha256:2a431a9abb60",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1569,6 +2875,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "不要單獨在隱蔽的地方，為女人說法；如果說法的時候，不可以嬉笑。",
+            "colloquial_translation": "不可以獨自在僻靜遮蔽的地方給女人講法；講法的時候，也不可以嘻嘻哈哈。",
+            "dharma_analysis": "就為女人說法立兩條規矩：處所上不可獨在屏處，威儀上不得戲笑。一防人之疑，一防己之放逸；說法是莊嚴之事，當以端正行之。兩事雖細，一有疏忽即足以招致譏嫌。不可輕忽。",
+            "terms": [
+              {
+                "term": "屏處",
+                "explanation": "隱蔽無人的地方。"
+              },
+              {
+                "term": "戲笑",
+                "explanation": "嬉笑調弄。"
+              },
+              {
+                "term": "威儀",
+                "explanation": "合於規範的舉止。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1576,7 +2909,7 @@
       "sentence_id": "T09n0262_005_p0010_s010",
       "source_text": "入里乞食，將一比丘，若無比丘，一心念佛。",
       "source_hash": "sha256:ba44735bad93",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1603,6 +2936,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "進入村里乞食時，帶領一位比丘同行；如果沒有比丘同行，就一心念佛。",
+            "colloquial_translation": "到村子裡托缽乞食時，要找一位比丘作伴；萬一沒有比丘可以同行，就專心念佛。",
+            "dharma_analysis": "乞食須入俗家，故示防護之法：有伴則結伴，無伴則念佛。前者藉外緣以相護，後者以內心自持；兩者次第分明，有比丘時仍以結伴為先。二法雖殊，用意同在使心不散逸、行無可議。",
+            "terms": [
+              {
+                "term": "乞食",
+                "explanation": "沿門托缽求食。"
+              },
+              {
+                "term": "將",
+                "explanation": "帶領、偕同。"
+              },
+              {
+                "term": "念佛",
+                "explanation": "憶念佛的功德。"
+              },
+              {
+                "term": "比丘",
+                "explanation": "出家受具足戒的男子。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1610,7 +2974,7 @@
       "sentence_id": "T09n0262_005_p0010_s011",
       "source_text": "是則名為，行處近處，以此二處，能安樂說。",
       "source_hash": "sha256:7cc9f498b619",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1639,6 +3003,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "這就叫做行處和親近處，憑藉這兩處，能夠安穩快樂地宣說。",
+            "colloquial_translation": "上面所說的就是「行處」和「親近處」；有了這兩方面作依靠，就能身心安樂地講說佛法。",
+            "dharma_analysis": "偈文至此作一小結：「行處近處」之功用在「能安樂說」，即點出「安樂行」之名義。吉藏《法華義疏》於「二處」有辨：「今謂不爾，離上十緣通得是行近二處方便，是故名為二處也。」",
+            "terms": [
+              {
+                "term": "安樂說",
+                "explanation": "在身心舒泰、無所逼惱中從容講法。"
+              },
+              {
+                "term": "十緣",
+                "explanation": "所應遠離的憍慢、邪見、散亂、惡業、小乘、染愛、無志、譏嫌、生他愛、自生染愛十類緣。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1646,7 +3039,7 @@
       "sentence_id": "T09n0262_005_p0010_s012",
       "source_text": "又復不行，上中下法，有為無為，實不實法，亦不分別，是男是女。",
       "source_hash": "sha256:67dc4a538a4a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1679,6 +3072,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "再者不取著上、中、下等法，有為和無為，真實和不真實的法，也不分別是男是女。",
+            "colloquial_translation": "而且不執著於上等、中等、下等的法，不執著有為或無為、實在或不實在，也不去分別對方是男是女。",
+            "dharma_analysis": "由事相戒行轉到空觀。蕅益智旭《妙法蓮華經台宗會義》釋首句：「別教名上法，通教名中法，藏教名下法，咸開入圓，無復藏通別法可得，故不行也。」吉藏《法華義疏》另作一解：「今謂即以三乘為三品也。」二說所指有異，而同歸於不取著高下。",
+            "terms": [
+              {
+                "term": "有為、無為",
+                "explanation": "因緣造作與非造作的法。"
+              },
+              {
+                "term": "藏教",
+                "explanation": "說四諦、十二因緣，偏於自度的教法。"
+              },
+              {
+                "term": "通教",
+                "explanation": "通於聲聞、緣覺、菩薩三乘的教法。"
+              },
+              {
+                "term": "別教",
+                "explanation": "專為菩薩說歷劫修行、次第進修的教法。"
+              },
+              {
+                "term": "圓教",
+                "explanation": "圓融無礙、即心即佛的教法。"
+              },
+              {
+                "term": "三品",
+                "explanation": "上、中、下三等。"
+              },
+              {
+                "term": "三乘",
+                "explanation": "聲聞、緣覺、菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1686,7 +3125,7 @@
       "sentence_id": "T09n0262_005_p0010_s013",
       "source_text": "不得諸法，不知不見，是則名為，菩薩行處。",
       "source_hash": "sha256:5cc8369e0ec2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1714,6 +3153,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "不取得諸法，不去知、不去見，這就叫做菩薩的行處。",
+            "colloquial_translation": "對一切法不抓取、不起認知分別、不執為所見，這就叫作菩薩的「行處」。",
+            "dharma_analysis": "以「不得」「不知不見」結說行處。蕅益智旭《妙法蓮華經台宗會義》釋云：「不得諸法者，常自寂滅相故。不知不見者，遠離能取所取戲論相故。」非是昏然無知，乃離能知所知的對立。",
+            "terms": [
+              {
+                "term": "寂滅相",
+                "explanation": "諸法本來寂靜的相狀。"
+              },
+              {
+                "term": "能取、所取",
+                "explanation": "能認取的心與所認取的境。"
+              },
+              {
+                "term": "戲論",
+                "explanation": "無益於解脫的虛妄言說。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1721,7 +3189,7 @@
       "sentence_id": "T09n0262_005_p0010_s014",
       "source_text": "一切諸法，空無所有，無有常住，亦無起滅，是名智者，所親近處。",
       "source_hash": "sha256:eda894c80dce",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1749,6 +3217,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "一切諸法，空無所有，沒有常住不變，也沒有生起和滅去，這叫做有智慧者所親近的地方。",
+            "colloquial_translation": "一切事物都是空的、沒有實在的東西，沒有永恆不變的，也沒有真正的生起與消滅，這就是有智慧的人所親近的境界。",
+            "dharma_analysis": "此偈略說空親近處。蕅益智旭《妙法蓮華經台宗會義》謂：「無有常住，遮於真諦。亦無起滅，遮於俗諦。真俗雙遮，正顯中道，言略意周矣。」不落常住一邊，亦不落起滅一邊，是智者心之所依。",
+            "terms": [
+              {
+                "term": "遮",
+                "explanation": "否定、破除。"
+              },
+              {
+                "term": "真諦、俗諦",
+                "explanation": "勝義空理與世俗假有。"
+              },
+              {
+                "term": "中道",
+                "explanation": "不落兩邊的正理。"
+              },
+              {
+                "term": "智者",
+                "explanation": "有智慧的人。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1756,7 +3257,7 @@
       "sentence_id": "T09n0262_005_p0010_s015",
       "source_text": "顛倒分別，諸法有無，是實非實，是生非生。",
       "source_hash": "sha256:7f9873cfb47e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1784,6 +3285,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "顛倒分別，認為諸法或有或無，是真實或不真實，是有生起或沒有生起。",
+            "colloquial_translation": "由於顛倒錯亂的分別，人們才認為事物是有或是無、是實或是虛、是有生或是無生。",
+            "dharma_analysis": "世間有無、實與非實、生與非生的對立，出於顛倒分別。蕅益智旭《妙法蓮華經台宗會義》謂此數句所承的長行文意是：「此頌從顛倒生，故說以為所觀之境」。此判兼及下三句，非本句專釋。知其由顛倒而起，即以之為觀察的對象，不隨之取著。",
+            "terms": [
+              {
+                "term": "顛倒分別",
+                "explanation": "違背事理的虛妄分別。"
+              },
+              {
+                "term": "是生非生",
+                "explanation": "有生起與沒有生起。"
+              },
+              {
+                "term": "所觀之境",
+                "explanation": "觀照的對象。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1791,7 +3321,7 @@
       "sentence_id": "T09n0262_005_p0010_s016",
       "source_text": "在於閑處，修攝其心，安住不動，如須彌山。",
       "source_hash": "sha256:bfc141d4b470",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1819,6 +3349,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "偈頌：身處清閒寂靜之地，修習收攝自己的心，安穩地住著而不動搖，好像須彌山一樣。",
+            "colloquial_translation": "偈中說：住在清靜的地方，好好收攝、調理自己的心，定定地安住，毫不動搖，就像須彌山那樣穩固。",
+            "dharma_analysis": "此偈述定：閑處是修定之地，攝心是修定之功，「安住不動，如須彌山」則是定力成就的相狀。以山為喻，取其高大厚重、風吹不動，正與上句「修攝其心」相承：先能收心，而後能安住。",
+            "terms": [
+              {
+                "term": "修攝",
+                "explanation": "調伏身心使之收斂專注。"
+              },
+              {
+                "term": "須彌山",
+                "explanation": "佛教世界中央的最高大山。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1826,7 +3379,7 @@
       "sentence_id": "T09n0262_005_p0010_s017",
       "source_text": "觀一切法，皆無所有，猶如虛空，無有堅固。",
       "source_hash": "sha256:8a54d986fd07",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1854,6 +3407,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "觀察一切諸法，全都是無所有的，好像虛空一樣，沒有任何堅固實在之處。",
+            "colloquial_translation": "觀照一切事物，它們其實都沒有實在的自體，就像虛空一樣，沒有一樣是堅固不壞的。",
+            "dharma_analysis": "由定而觀。所觀是「一切法」，所見是「無所有」「無有堅固」，以虛空為喻。前句以須彌山喻心之不動，此句以虛空喻法之不實；一實一虛，各有所指：能觀之心當穩，所觀之法本空。",
+            "terms": [
+              {
+                "term": "無所有",
+                "explanation": "沒有實在自性可得。"
+              },
+              {
+                "term": "虛空",
+                "explanation": "空無所有的空間。"
+              },
+              {
+                "term": "堅固",
+                "explanation": "牢固實在。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1861,7 +3441,7 @@
       "sentence_id": "T09n0262_005_p0010_s018",
       "source_text": "不生不出，不動不退，常住一相，是名近處。",
       "source_hash": "sha256:cf96121e0baa",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1889,6 +3469,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "不生起也不出現，不動搖也不退轉，恆常安住於唯一的真實相狀，這叫做親近處。",
+            "colloquial_translation": "沒有生起，沒有出現，不會動搖，也不會退失，永遠安住在同一個真實相貌之中；這就叫作「親近處」。",
+            "dharma_analysis": "上偈言空，此偈言「常住一相」。蕅益智旭《妙法蓮華經台宗會義》設問：前既言無有常住，何以此處又言常住；答曰：「今一切法皆無所有，則無起無滅，當體常住，故名一相。一相即實相，實相即諸法而非諸法」。所破者是與起滅相對的常住，所立者是諸法本然的實相。",
+            "terms": [
+              {
+                "term": "一相",
+                "explanation": "唯一的真實相狀，即實相。"
+              },
+              {
+                "term": "不出",
+                "explanation": "不顯現於外、安住不動"
+              },
+              {
+                "term": "當體",
+                "explanation": "事物自身。"
+              },
+              {
+                "term": "實相",
+                "explanation": "諸法真實不虛的相狀。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1896,7 +3509,7 @@
       "sentence_id": "T09n0262_005_p0010_s019",
       "source_text": "若有比丘，於我滅後，入是行處、及親近處，說斯經時，無有怯弱。",
       "source_hash": "sha256:d596a852a2e8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1925,6 +3538,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "如果有比丘，在我滅度以後，進入這樣的行處以及親近處，宣說這部經的時候，就沒有怯弱。",
+            "colloquial_translation": "如果有比丘在我入滅以後，能安住在上面所說的行處和親近處，那麼他講說這部經時，就不會膽怯退縮。",
+            "dharma_analysis": "偈文標明行成之相：入於二處者，說經時「無有怯弱」。蕅益智旭《妙法蓮華經台宗會義》釋其所以：「事成則外儀無失，理成則內心無滯，故無怯弱也。」行處偏於理、親近處偏於事，兩者俱成，則內外無所虧欠。",
+            "terms": [
+              {
+                "term": "怯弱",
+                "explanation": "膽量不足，遇事畏縮退避。"
+              },
+              {
+                "term": "外儀",
+                "explanation": "外在的威儀舉止。"
+              },
+              {
+                "term": "滯",
+                "explanation": "執礙不通。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1932,7 +3574,7 @@
       "sentence_id": "T09n0262_005_p0010_s020",
       "source_text": "菩薩有時，入於靜室，以正憶念，隨義觀法。",
       "source_hash": "sha256:9d9991ea4561",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1961,6 +3603,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "菩薩有時候進入寂靜的房室，以正確的憶念，隨順著義理觀察諸法。",
+            "colloquial_translation": "菩薩有時走進清靜的房間，端正心念，順著經中的道理去觀照一切事物。",
+            "dharma_analysis": "述弘經者的靜中功夫：入靜室、正憶念、隨義觀法。說法之外須有修觀，否則所說無本。蕅益智旭《妙法蓮華經台宗會義》謂此下釋安樂之因：「因修禪定，止於過惡，得人無我，外則不損。因修智慧，離諸取著，得法無我，內無顛倒。」",
+            "terms": [
+              {
+                "term": "靜室",
+                "explanation": "遠離喧鬧可供禪修的房間。"
+              },
+              {
+                "term": "正憶念",
+                "explanation": "正確地憶持思惟。"
+              },
+              {
+                "term": "人無我、法無我",
+                "explanation": "人與法皆無固定自我。"
+              },
+              {
+                "term": "禪定",
+                "explanation": "靜慮專注的修行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1968,7 +3643,7 @@
       "sentence_id": "T09n0262_005_p0010_s021",
       "source_text": "從禪定起，為諸國王、王子臣民、婆羅門等，開化演暢，說斯經典，其心安隱，無有怯弱。",
       "source_hash": "sha256:bc38ce0513b0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1997,6 +3672,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "從禪定中起來以後，為各位國王、王子、臣子百姓、婆羅門等人，開導教化、宣揚闡發，演說這部經典，他的心安穩自在，沒有怯弱。",
+            "colloquial_translation": "從禪定中出來之後，他就為國王、王子、大臣百姓和婆羅門等人開示教化，宣講這部經典，內心安穩踏實，一點也不膽怯。",
+            "dharma_analysis": "由靜而動：出定之後廣為王臣百姓說經。前戒常離國王，是不主動攀附；此言出定為說，是應機弘法，二者並不相違。蕅益智旭《妙法蓮華經台宗會義》結上文云：「是以心不怯弱，不怯弱名安樂也。」定慧為本，故臨大眾而心安。",
+            "terms": [
+              {
+                "term": "禪定",
+                "explanation": "心專注寂靜的狀態。"
+              },
+              {
+                "term": "開化演暢",
+                "explanation": "開導教化、宣揚闡發。"
+              },
+              {
+                "term": "婆羅門",
+                "explanation": "古印度祭司種姓。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2004,7 +3708,7 @@
       "sentence_id": "T09n0262_005_p0010_s022",
       "source_text": "文殊師利！",
       "source_hash": "sha256:bf04d6f84c3c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2028,6 +3732,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "文殊師利呀！",
+            "colloquial_translation": "文殊師利啊！",
+            "dharma_analysis": "偈中呼文殊之名以作結束之語。長行與偈頌皆以文殊為對告者，一聲呼名，提起其注意，將所說歸結於一法。經中偈末多有此類呼告，語短而意在叮嚀。",
+            "terms": [
+              {
+                "term": "文殊師利",
+                "explanation": "以智慧著稱的大菩薩。"
+              },
+              {
+                "term": "對告",
+                "explanation": "佛說法時所面對的聽者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2035,7 +3762,7 @@
       "sentence_id": "T09n0262_005_p0010_s023",
       "source_text": "是名菩薩，安住初法，能於後世，說法華經。",
       "source_hash": "sha256:11f99375af60",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2063,6 +3790,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "這叫做菩薩安住在第一種法上，能夠在後來的世代，宣說《法華經》。",
+            "colloquial_translation": "這就是菩薩安住於第一法的情形；做到這樣，就能在以後的時代講說《法華經》了。",
+            "dharma_analysis": "偈末總結四法之初，即身安樂行：安住此法，方能於後世說經。行處、親近處兩項所開列的戒行、定心、觀慧，都收在「初法」之中。「能於後世」一語，回應文殊起初所問惡世弘經的方法。",
+            "terms": [
+              {
+                "term": "初法",
+                "explanation": "四安樂行中的第一種，即身安樂行。"
+              },
+              {
+                "term": "後世",
+                "explanation": "後來的時代。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2070,7 +3820,7 @@
       "sentence_id": "T09n0262_005_p0011_s001",
       "source_text": "「又，文殊師利！",
       "source_hash": "sha256:fcdeed4c5cd5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2098,6 +3848,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "「再者，文殊師利呀！",
+            "colloquial_translation": "「還有，文殊師利啊！",
+            "dharma_analysis": "佛又呼文殊，以「又」字另起一法。前說第一法既畢，呼名在前，以清段落。段落分明。所呼仍是發問之人。以「又」字相接，語氣親切如前。",
+            "terms": [
+              {
+                "term": "文殊師利",
+                "explanation": "以智慧著稱的大菩薩。"
+              },
+              {
+                "term": "又",
+                "explanation": "另外、再者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2105,7 +3878,7 @@
       "sentence_id": "T09n0262_005_p0011_s002",
       "source_text": "如來滅後，於末法中欲說是經，應住安樂行。",
       "source_hash": "sha256:5fa6d8c332bb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2133,6 +3906,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "如來滅度以後，在末法時期之中想要宣說這部經，應當安住在安樂行上。",
+            "colloquial_translation": "如來入滅之後，到了末法時代，想講說這部經的人，應該安住在「安樂行」上。",
+            "dharma_analysis": "時節標為「末法」，所作是「欲說是經」，所須是「住安樂行」。此下就言說一面立行，即四法中的口安樂行：弘經主要藉言語，故口業尤須謹慎。經文先言時、次言願、後言所住，條理清楚。",
+            "terms": [
+              {
+                "term": "末法",
+                "explanation": "佛滅後教法衰微的時期。"
+              },
+              {
+                "term": "安樂行",
+                "explanation": "身心安樂而弘經的行法。"
+              },
+              {
+                "term": "口安樂行",
+                "explanation": "在言語方面所修的安樂行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2140,7 +3940,7 @@
       "sentence_id": "T09n0262_005_p0011_s003",
       "source_text": "若口宣說、若讀經時，不樂說人及經典過。",
       "source_hash": "sha256:a2d45faa0065",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2169,6 +3969,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "無論口中宣說，或者誦讀經典的時候，都不喜歡述說別人以及經典的過失。",
+            "colloquial_translation": "不管是開口說法，還是讀誦經文的時候，都不喜歡去講別人的不是，也不挑其他經典的毛病。",
+            "dharma_analysis": "口行首戒：不說人過、經過。蕅益智旭《妙法蓮華經台宗會義》謂：「一切經典皆是如來方便隨宜所說，如食石蜜，中邊皆甜，安得有過？」吉藏《法華義疏》亦云：「不說經典過者，如來說法淺深隨機終歸一道，不得執大呵小、執小呵大，如《百喻經》說有二弟子互打師兩脚，即其事也。」",
+            "terms": [
+              {
+                "term": "經典過",
+                "explanation": "指摘其他經典的短處。"
+              },
+              {
+                "term": "石蜜",
+                "explanation": "冰糖一類的甜食。"
+              },
+              {
+                "term": "隨宜",
+                "explanation": "順應眾生根機。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2176,7 +4010,7 @@
       "sentence_id": "T09n0262_005_p0011_s004",
       "source_text": "亦不輕慢諸餘法師，不說他人好惡、長短。",
       "source_hash": "sha256:d932ccb9e165",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2205,6 +4039,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "也不輕視怠慢其他的各位法師，不談論別人的好壞、長處短處。",
+            "colloquial_translation": "也不看不起其他的說法師，不去議論別人的好壞優劣。",
+            "dharma_analysis": "第二戒及於同為法師者。蕅益智旭《妙法蓮華經台宗會義》明不輕慢之要：「不倚圓而蔑偏，不重實而輕權。」吉藏《法華義疏》謂：「弘小乘者名為餘師，當起愍惻不應輕之。」不說好惡長短，則無由生彼此高下之爭。",
+            "terms": [
+              {
+                "term": "餘法師",
+                "explanation": "其他說法的人。"
+              },
+              {
+                "term": "圓、偏",
+                "explanation": "圓滿之教與偏於一面之教。"
+              },
+              {
+                "term": "實、權",
+                "explanation": "真實之法與方便之法。"
+              },
+              {
+                "term": "小乘",
+                "explanation": "以自求解脫為主的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2212,7 +4080,7 @@
       "sentence_id": "T09n0262_005_p0011_s005",
       "source_text": "於聲聞人，亦不稱名說其過惡，亦不稱名讚歎其美，又亦不生怨嫌之心。",
       "source_hash": "sha256:49e594ac9d3e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2245,6 +4113,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "對於聲聞乘的人，也不指名述說他們的過錯惡行，也不指名讚歎他們的長處，又也不生起怨恨嫌惡的心。",
+            "colloquial_translation": "對於修聲聞道的人，既不點名批評他們的缺失，也不點名稱讚他們的好處，心裡更不對他們懷怨恨、嫌棄。",
+            "dharma_analysis": "對聲聞人毀譽俱止，並戒怨嫌。蕅益智旭《妙法蓮華經台宗會義》云：「於聲聞人等者，根性不定。若歎二乘，或令彼退大取小。若毀呰二乘，或令彼大小俱失，兩無所取也。」吉藏《法華義疏》亦云指名說過則生其瞋心，稱歎則增其執見。不說之外，心中亦不存怨嫌，方是根本清淨。",
+            "terms": [
+              {
+                "term": "稱名",
+                "explanation": "指名道姓地說。"
+              },
+              {
+                "term": "聲聞人",
+                "explanation": "修聲聞道求自度的人。"
+              },
+              {
+                "term": "怨嫌",
+                "explanation": "心懷瞋恨、厭惡排斥他人"
+              },
+              {
+                "term": "二乘",
+                "explanation": "聲聞、緣覺。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2252,7 +4154,7 @@
       "sentence_id": "T09n0262_005_p0011_s006",
       "source_text": "善修如是安樂心故，諸有聽者不逆其意，有所難問，不以小乘法答，但以大乘而為解說，令得一切種智。」",
       "source_hash": "sha256:71b7981dc0f3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2281,6 +4183,52 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "因為善於修習這樣的安樂心的緣故，各位聽法的人不會違逆他的意思；有人提出疑難詢問時，不用小乘法來回答，只用大乘法為他解說，使他獲得一切種智。」",
+            "colloquial_translation": "由於他把這種安樂心修得很好，聽法的人都不會跟他唱反調；如果有人提出疑難問題，他不拿小乘的道理作答，只用大乘佛法給人講解，讓對方能得到佛的圓滿智慧。」",
+            "dharma_analysis": "總明口行之果與答問之法：善修安樂心，則聽者不逆；遇難問，但以大乘解說，歸趣在「一切種智」。蕅益智旭《妙法蓮華經台宗會義》謂：「若見無大機而為說小，則令得方便益；若不見無大而為說小，則恐妨其大緣。」又言始行者未能鑒機，「但可說大乘法也」。吉藏《法華義疏》則云，若須答小乘義，亦當方便誘引，終令入大。",
+            "terms": [
+              {
+                "term": "難問",
+                "explanation": "提出疑難詢問。"
+              },
+              {
+                "term": "一切種智",
+                "explanation": "佛所具的遍知一切的智慧。"
+              },
+              {
+                "term": "大機",
+                "explanation": "堪受大乘的根機。"
+              },
+              {
+                "term": "鑒機",
+                "explanation": "觀察眾生根機。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧教法。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "以成佛度眾生為宗的教法。"
+              },
+              {
+                "term": "小乘",
+                "explanation": "以自求解脫為主的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2288,7 +4236,7 @@
       "sentence_id": "T09n0262_005_p0012_s001",
       "source_text": "爾時世尊欲重宣此義，而說偈言：",
       "source_hash": "sha256:884f79468225",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2315,6 +4263,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "那時世尊想要把這個道理重新宣說一遍，便說出偈頌道：",
+            "colloquial_translation": "這時世尊想把前面的意思再講一次，於是用詩偈的形式說道：",
+            "dharma_analysis": "口安樂行的長行說畢，佛又以偈重宣。偈文重申弘經者的言語法式與所應遠離的過失，使聽者反覆受持，不致遺忘。詩偈句式整齊，便於誦持。",
+            "terms": [
+              {
+                "term": "重宣",
+                "explanation": "再一次宣說。"
+              },
+              {
+                "term": "偈",
+                "explanation": "佛經中的詩頌。"
+              },
+              {
+                "term": "法式",
+                "explanation": "應遵行的方式。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2322,7 +4297,7 @@
       "sentence_id": "T09n0262_005_p0013_s001",
       "source_text": "「菩薩常樂，安隱說法，於清淨地，而施床座。",
       "source_hash": "sha256:6ea38b65f7ee",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2350,6 +4325,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "「菩薩經常歡喜安穩地宣說正法，在清淨的地方，鋪設法座，",
+            "colloquial_translation": "「菩薩總是歡歡喜喜、安詳穩當地講說佛法，選一塊乾淨的地方，擺好說法的座位，",
+            "dharma_analysis": "偈文從說法的心境與場所說起：安隱說法、清淨地、施床座。蕅益智旭《妙法蓮華經台宗會義》配以如來室、座：「安隱說法，欲令前人得安隱道及安隱果，即入如來室也。於清淨地而施牀座，即坐如來座也。」",
+            "terms": [
+              {
+                "term": "安隱說法",
+                "explanation": "令聽者得安穩的說法。"
+              },
+              {
+                "term": "床座",
+                "explanation": "說法時所坐之座。"
+              },
+              {
+                "term": "如來室",
+                "explanation": "大慈悲心。"
+              },
+              {
+                "term": "如來座",
+                "explanation": "一切法空。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2357,7 +4365,7 @@
       "sentence_id": "T09n0262_005_p0013_s002",
       "source_text": "以油塗身，澡浴塵穢，著新淨衣，內外俱淨，安處法座，隨問為說。",
       "source_hash": "sha256:43fb36853920",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2385,6 +4393,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "用油塗抹身體，沐浴洗淨塵垢污穢，穿上新的潔淨衣服，身內身外都清淨，安坐在法座上，隨著提問為人解說。",
+            "colloquial_translation": "身上抹好香油，沐浴洗掉塵垢污穢，換上乾淨的新衣，裡裡外外都清清爽爽，然後安坐在法座上，有人發問就為他講解。",
+            "dharma_analysis": "說法前的準備：塗身、澡浴、著淨衣，既而安處法座、隨問為說。所謂「內外俱淨」，不獨衣服形體，心地亦當清淨。蕅益智旭《妙法蓮華經台宗會義》云：「以油塗身四句，即著如來衣也。」身外的潔淨，正與內心的柔和忍辱相表裡。",
+            "terms": [
+              {
+                "term": "塵穢",
+                "explanation": "世間污垢雜染，障礙清淨。"
+              },
+              {
+                "term": "如來衣",
+                "explanation": "柔和忍辱之心。"
+              },
+              {
+                "term": "法座",
+                "explanation": "說法者所坐的高座。"
+              },
+              {
+                "term": "隨問為說",
+                "explanation": "順著所問而解答。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2392,7 +4433,7 @@
       "sentence_id": "T09n0262_005_p0013_s003",
       "source_text": "若有比丘，及比丘尼，諸優婆塞，及優婆夷，國王王子、群臣士民，以微妙義，和顏為說。",
       "source_hash": "sha256:1162a58544cd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2420,6 +4461,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "如果有比丘，以及比丘尼，各位優婆塞，以及優婆夷，國王、王子，群臣、士人百姓，就用微妙的義理，和顏悅色地為他們解說。",
+            "colloquial_translation": "不管來的是比丘、比丘尼、在家男女信眾，還是國王、王子、大臣、讀書人和平民百姓，菩薩都和顏悅色地把精妙的道理講給他們聽。",
+            "dharma_analysis": "聽法之眾列舉出家、在家與王臣士民，上下貴賤皆在其中。所說者是「微妙義」，所持之態是「和顏」。前戒不主動親近國王大臣，此則來聽者一體為說；說法不揀身分，唯以義理與和悅之色相待。",
+            "terms": [
+              {
+                "term": "優婆塞",
+                "explanation": "在家男信眾。"
+              },
+              {
+                "term": "優婆夷",
+                "explanation": "在家女信眾。"
+              },
+              {
+                "term": "士民",
+                "explanation": "士人與百姓。"
+              },
+              {
+                "term": "和顏",
+                "explanation": "和悅的臉色。"
+              },
+              {
+                "term": "微妙義",
+                "explanation": "深奧精妙的道理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2427,7 +4503,7 @@
       "sentence_id": "T09n0262_005_p0013_s004",
       "source_text": "若有難問，隨義而答，因緣譬喻，敷演分別。",
       "source_hash": "sha256:b6d130422aec",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2455,6 +4531,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "如果有提出疑難詢問的，就順著義理來回答，用因緣、譬喻，鋪陳演說、分別解析。",
+            "colloquial_translation": "要是有人提出質疑問難，就依著道理回答，再舉因緣故事、打比方，詳細地鋪開來講解分析。",
+            "dharma_analysis": "答難之法：隨義而答，輔以因緣、譬喻。蕅益智旭《妙法蓮華經台宗會義》云：「但依于義，不譚人好惡也。」又分別所問：「隨義答者有二：一可答，二不可答。」依義作答則不陷於爭勝，譬喻因緣則使深理易於領會。",
+            "terms": [
+              {
+                "term": "難問",
+                "explanation": "提出疑難詢問。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "說明事理由來的故事。"
+              },
+              {
+                "term": "敷演",
+                "explanation": "鋪陳演說。"
+              },
+              {
+                "term": "分別",
+                "explanation": "分析解說。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2462,7 +4571,7 @@
       "sentence_id": "T09n0262_005_p0013_s005",
       "source_text": "以是方便，皆使發心，漸漸增益，入於佛道。",
       "source_hash": "sha256:56c74ecb6692",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2490,6 +4599,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "用這些善巧方便，使他們都發起道心，逐漸增長進益，進入佛道。",
+            "colloquial_translation": "菩薩用這些善巧的方法，讓聽法的人都生起向道的心，一步步進步，最後走進成佛之道。",
+            "dharma_analysis": "說法的歸趣：使聞者發心、漸增、入佛道。蕅益智旭《妙法蓮華經台宗會義》就不說人過而言其效：「若樂說人及經典過，生人毒念；今不說過，故使發心入於佛道，佛道從喜生也。」令聽者歡喜，是入道的助緣。",
+            "terms": [
+              {
+                "term": "方便",
+                "explanation": "善巧的方法。"
+              },
+              {
+                "term": "發心",
+                "explanation": "發起求道之心。"
+              },
+              {
+                "term": "增益",
+                "explanation": "增長進步。"
+              },
+              {
+                "term": "毒念",
+                "explanation": "怨恨惱害的念頭。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2497,7 +4639,7 @@
       "sentence_id": "T09n0262_005_p0013_s006",
       "source_text": "除嬾惰意，及懈怠想，離諸憂惱，慈心說法。",
       "source_hash": "sha256:b74cb7334acd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2526,6 +4668,40 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "除去懶惰的心意，以及鬆懈怠惰的念頭，遠離各種憂愁煩惱，以慈悲心宣說正法。",
+            "colloquial_translation": "把偷懶的念頭和鬆懈的想法都除掉，拋開種種憂愁煩惱，用一顆慈愛的心去講法。",
+            "dharma_analysis": "所除者懶惰、懈怠與憂惱，所存者慈心。蕅益智旭《妙法蓮華經台宗會義》明其相因：「怨嫌心起，則懈懶憂惱。今慈心說法，則精進歡悅也。」吉藏《法華義疏》分別二者：「都不肯說為嬾惰，數數停息為懈怠。」",
+            "terms": [
+              {
+                "term": "嬾惰",
+                "explanation": "不肯用力。"
+              },
+              {
+                "term": "懈怠",
+                "explanation": "時作時止、不能精進。"
+              },
+              {
+                "term": "憂惱",
+                "explanation": "內心愁苦焦慮不得安寧。"
+              },
+              {
+                "term": "慈心",
+                "explanation": "與人安樂之心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2533,7 +4709,7 @@
       "sentence_id": "T09n0262_005_p0013_s007",
       "source_text": "晝夜常說，無上道教，以諸因緣、無量譬喻，開示眾生，咸令歡喜。",
       "source_hash": "sha256:8328a75fdc72",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2561,6 +4737,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "日夜常常宣說無上佛道的教法，用各種因緣、無量的譬喻，開導指示眾生，使他們全都歡喜。",
+            "colloquial_translation": "白天黑夜經常講說至高無上的佛道，藉著種種因緣故事和數不清的比喻來啟發眾生，讓大家都滿心歡喜。",
+            "dharma_analysis": "說法之勤與內容：晝夜常說、無上道教、因緣譬喻。所說之法以「無上道」為宗，與長行「但以大乘而為解說」之意相應；雖藉種種因緣、無量譬喻，歸趣唯在佛道。聞者因之歡喜，則受教有基。",
+            "terms": [
+              {
+                "term": "無上道教",
+                "explanation": "最高佛道的教法。"
+              },
+              {
+                "term": "開示",
+                "explanation": "佛為眾生揭示真理、引導悟入"
+              },
+              {
+                "term": "譬喻",
+                "explanation": "用比喻說明道理。"
+              },
+              {
+                "term": "大乘",
+                "explanation": "度一切眾生成佛的教法。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "說明事理由來的故事。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2568,7 +4779,7 @@
       "sentence_id": "T09n0262_005_p0013_s008",
       "source_text": "衣服臥具，飲食醫藥，而於其中，無所悕望。",
       "source_hash": "sha256:1c9f20d12633",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2596,6 +4807,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "衣服、臥具，飲食、醫藥，對於這些東西，沒有任何希求貪望。",
+            "colloquial_translation": "至於衣服、床褥、吃的喝的、治病的藥，對這些供養一概不存任何指望。",
+            "dharma_analysis": "所舉衣服、臥具、飲食、醫藥，是出家人日常所需的資具。說法者於此「無所悕望」，不以法換利。需用雖不可缺，心中不存貪求，所說方能純一為法。「而於其中」四字，是說雖受供養，心不住於供養。",
+            "terms": [
+              {
+                "term": "臥具",
+                "explanation": "寢臥用的被褥。"
+              },
+              {
+                "term": "悕望",
+                "explanation": "希望得到。"
+              },
+              {
+                "term": "資具",
+                "explanation": "維持生活的用品。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2603,7 +4841,7 @@
       "sentence_id": "T09n0262_005_p0013_s009",
       "source_text": "但一心念，說法因緣，願成佛道，令眾亦爾。",
       "source_hash": "sha256:270312792423",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2632,6 +4870,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "只是一心念著說法的緣由，願自己成就佛道，使大眾也同樣如此。",
+            "colloquial_translation": "心裡只專注一件事：我為什麼要說法——但願自己成佛，也讓大家都能成佛。",
+            "dharma_analysis": "心念所歸唯在說法因緣：自成佛道，亦令眾生同得成就，與長行「令得一切種智」之語相應。「但一心念」者，不雜他想；自利利他並為一願，故於衣食供養無暇分心。偈中以「願」字收束，可知說法本於誓願。",
+            "terms": [
+              {
+                "term": "說法因緣",
+                "explanation": "說法的緣由與目的。"
+              },
+              {
+                "term": "一切種智",
+                "explanation": "佛所具的遍知一切的智慧。"
+              },
+              {
+                "term": "令眾亦爾",
+                "explanation": "使眾生也同樣成就。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2639,7 +4904,7 @@
       "sentence_id": "T09n0262_005_p0013_s010",
       "source_text": "是則大利，安樂供養。",
       "source_hash": "sha256:bc813f4c2166",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2667,6 +4932,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "這就是最大的利益，是安樂的供養。",
+            "colloquial_translation": "這才是最大的好處，也是讓人身心安樂的供養。",
+            "dharma_analysis": "承上所願，指明何者為「大利」：以法利人、自他同向佛道，勝於衣食資具之得。如是說法，即是以法為供養，施者受者俱得安樂。偈句簡短，是對前面數偈的總括。",
+            "terms": [
+              {
+                "term": "大利",
+                "explanation": "無上殊勝的益處，能惠及眾生。"
+              },
+              {
+                "term": "安樂供養",
+                "explanation": "使身心舒泰的奉獻禮敬。"
+              },
+              {
+                "term": "如是",
+                "explanation": "如此、像這樣；指前後文所述的內容。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2674,7 +4966,7 @@
       "sentence_id": "T09n0262_005_p0013_s011",
       "source_text": "我滅度後，若有比丘，能演說斯，妙法華經。",
       "source_hash": "sha256:3222c8cbb7b9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2702,6 +4994,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "我滅度以後，如果有比丘，能夠演說這部《妙法華經》，",
+            "colloquial_translation": "我入滅之後，如果有哪位比丘能夠講說這部《妙法蓮華經》，",
+            "dharma_analysis": "偈文標出所指之人與時：佛滅度以後，能演說此經的比丘。能說此經是其行，時在滅後則其事不易。經中先舉時節、人物與所說之法，語意簡明；「斯妙法華經」明所說即是本經。偈文由此起頭，述說經比丘所得。",
+            "terms": [
+              {
+                "term": "滅度",
+                "explanation": "佛入涅槃。"
+              },
+              {
+                "term": "演說",
+                "explanation": "宣講解說。"
+              },
+              {
+                "term": "妙法華經",
+                "explanation": "開權顯實、會三歸一的本經"
+              },
+              {
+                "term": "比丘",
+                "explanation": "出家受具足戒的男子。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2709,7 +5032,7 @@
       "sentence_id": "T09n0262_005_p0013_s012",
       "source_text": "心無嫉恚，諸惱障礙，亦無憂愁，及罵詈者，又無怖畏加刀杖等，亦無擯出，安住忍故。",
       "source_hash": "sha256:b4b46af60d23",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2737,6 +5060,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "心中沒有嫉妒瞋恚、各種煩惱障礙，也沒有憂愁，以及辱罵他的人，又沒有恐怖畏懼、拿刀杖加害等事，也不會被驅逐出去，這是因為安住於忍辱的緣故。",
+            "colloquial_translation": "他心裡沒有嫉妒和怨怒，沒有種種煩惱的牽絆，沒有憂愁；也沒有人罵他，不必害怕有人動刀動棍，更不會被趕走，這都是由於他安住在忍辱之中。",
+            "dharma_analysis": "所列先內後外：內心無嫉妒瞋恚、煩惱障礙與憂愁，外境亦無罵詈、恐怖、刀杖與擯出，而總歸於「安住忍故」。心能安忍，則內不生惱；偈末「安住忍故」一句，統攝以上諸事的緣由。",
+            "terms": [
+              {
+                "term": "嫉恚",
+                "explanation": "嫉妒瞋恨。"
+              },
+              {
+                "term": "諸惱障礙",
+                "explanation": "各種煩惱所成的障礙。"
+              },
+              {
+                "term": "擯出",
+                "explanation": "驅逐排斥。"
+              },
+              {
+                "term": "忍",
+                "explanation": "安忍不動之心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2744,7 +5098,7 @@
       "sentence_id": "T09n0262_005_p0013_s013",
       "source_text": "智者如是，善修其心，能住安樂，如我上說。",
       "source_hash": "sha256:d33ddf540b14",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2772,6 +5126,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "有智慧的人像這樣，善於修養自己的心，能夠安住於安樂之中，就像我前面所說的一樣。",
+            "colloquial_translation": "有智慧的人能像這樣好好修養內心，就能安住在身心安樂的境界，正如我上面講過的那樣。",
+            "dharma_analysis": "總結口安樂的修法：關鍵在「善修其心」，心善修則能住安樂。「智者如是」統指依上述方法而行的人；「如我上說」回指佛在前面所陳的行法，使聽者知所依循，不必另求。全句以自修其心為本，不就他人是非立論。",
+            "terms": [
+              {
+                "term": "智者",
+                "explanation": "有智慧的人。"
+              },
+              {
+                "term": "善修其心",
+                "explanation": "善於調理修養自心。"
+              },
+              {
+                "term": "安樂",
+                "explanation": "身心安穩無惱。"
+              },
+              {
+                "term": "如是",
+                "explanation": "如此、像這樣；指前後文所述的內容。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2779,7 +5164,7 @@
       "sentence_id": "T09n0262_005_p0013_s014",
       "source_text": "其人功德，千萬億劫，算數譬喻，說不能盡。",
       "source_hash": "sha256:bd5a4f1ef390",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2806,6 +5191,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "這個人的功德，經過千萬億劫，用計算、用譬喻，都不能說得完。",
+            "colloquial_translation": "這樣的人所具有的功德，就算花上千萬億劫，用數字去算、用比喻去說，也講不完。",
+            "dharma_analysis": "讚歎行成者的功德無量：時經千萬億劫，算數譬喻皆不能盡。能依安樂行弘經，其益非言語所能稱量，以此勸人修習。「其人」即能住安樂行的弘經者。數語極言其多而不舉定數，語勢甚盛。",
+            "terms": [
+              {
+                "term": "功德",
+                "explanation": "善行所成的殊勝德能。"
+              },
+              {
+                "term": "劫",
+                "explanation": "極長的時間單位。"
+              },
+              {
+                "term": "算數譬喻",
+                "explanation": "計算與比喻。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2813,7 +5225,7 @@
       "sentence_id": "T09n0262_005_p0014_s001",
       "source_text": "「又，文殊師利！",
       "source_hash": "sha256:fcdeed4c5cd5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2834,6 +5246,29 @@
               {
                 "term": "文殊師利",
                 "explanation": "佛說法時呼喚的當機菩薩名，此處呼名標示解說轉入下一法。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T19:25:42+08:00",
+          "content": {
+            "literal_translation": "「再者，文殊師利呀！",
+            "colloquial_translation": "「還有，文殊師利啊！",
+            "dharma_analysis": "佛再呼文殊之名，以「又」字另啟一段。口安樂行的長行與偈頌說畢，呼名以示轉入別事，聽者由此知所分界。語氣和前數次呼告一致。",
+            "terms": [
+              {
+                "term": "文殊師利",
+                "explanation": "以智慧著稱的大菩薩。"
+              },
+              {
+                "term": "又",
+                "explanation": "另外、再者。"
               }
             ]
           }
