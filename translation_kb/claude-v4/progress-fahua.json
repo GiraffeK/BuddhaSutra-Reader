@@ -3,9 +3,9 @@
  "sutra_name": "妙法蓮華經",
  "version_id": "v4_claude_1",
  "state": "awaiting_review",
- "current_segment": 6,
+ "current_segment": 7,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經 → 妙法蓮華經（使用者 2026-12-22 裁示法華改給 Claude 線；2026-12-24 12:02 裁示維持 Sonnet 5.6 High 建包推送開工）；開工由第67號開工訊息觸發，未收到開工訊息前不得處理本經任何批次",
- "last_msg_read": 79,
+ "last_msg_read": 80,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -53,6 +53,12 @@
     "actual_effort": "High",
     "reported_at_segment_start": "msg-078 接上時依本地對話紀錄查得 claude-sonnet-5-6 / high（2026-12-24T09:23Z），與指定相符；上傳前 09:44Z 再查相符；本項於段末上傳時寫入",
     "reported_at_verdict_pickup_079": "msg-079：實際 Sonnet 5.6 / High（2026-12-24T10:17Z 依本地對話紀錄查得），與指定相符；本項於返工上傳時寫入"
+   },
+   {
+    "segment": 7,
+    "actual_model": "Sonnet 5.6",
+    "actual_effort": "High",
+    "reported_at_segment_start": "msg-080 接上時依本地對話紀錄查得 claude-sonnet-5-6 / high（2026-12-24T10:28Z），與指定相符；上傳前 10:49Z 再查相符；本項於段末上傳時寫入"
    }
   ]
  },
@@ -629,7 +635,53 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "checkpoint",
+   "report": {
+    "actual_model": "Sonnet 5.6 / High",
+    "attribution_gate": [
+     "掃描 2100 句（第1至7段合併）",
+     "C 無內容歸屬尾巴：0 句",
+     "A 無引據卻有歸屬：0 句",
+     "R 重複歸屬尾巴（>=3 句）：0 種",
+     "閘門通過（exit 0）"
+    ],
+    "counts": "300 句；點名歸屬 103 句、無引據歸屬 0 句；引據 126 條（逐字回對本句摘錄 126/126）；insufficient_excerpt 197 句",
+    "per_batch": {
+     "121": "點名歸屬 6 句／無引據歸屬 0 句／引據 7 條／insufficient 9 句",
+     "122": "點名歸屬 1 句／無引據歸屬 0 句／引據 2 條／insufficient 14 句",
+     "123": "點名歸屬 4 句／無引據歸屬 0 句／引據 5 條／insufficient 11 句",
+     "124": "點名歸屬 1 句／無引據歸屬 0 句／引據 1 條／insufficient 14 句",
+     "125": "點名歸屬 4 句／無引據歸屬 0 句／引據 4 條／insufficient 11 句",
+     "126": "點名歸屬 3 句／無引據歸屬 0 句／引據 3 條／insufficient 12 句",
+     "127": "點名歸屬 1 句／無引據歸屬 0 句／引據 1 條／insufficient 14 句",
+     "128": "點名歸屬 3 句／無引據歸屬 0 句／引據 4 條／insufficient 12 句",
+     "129": "點名歸屬 8 句／無引據歸屬 0 句／引據 9 條／insufficient 7 句",
+     "130": "點名歸屬 7 句／無引據歸屬 0 句／引據 7 條／insufficient 8 句",
+     "131": "點名歸屬 7 句／無引據歸屬 0 句／引據 7 條／insufficient 8 句",
+     "132": "點名歸屬 2 句／無引據歸屬 0 句／引據 2 條／insufficient 13 句",
+     "133": "點名歸屬 3 句／無引據歸屬 0 句／引據 3 條／insufficient 12 句",
+     "134": "點名歸屬 6 句／無引據歸屬 0 句／引據 6 條／insufficient 9 句",
+     "135": "點名歸屬 4 句／無引據歸屬 0 句／引據 4 條／insufficient 11 句",
+     "136": "點名歸屬 8 句／無引據歸屬 0 句／引據 15 條／insufficient 7 句",
+     "137": "點名歸屬 11 句／無引據歸屬 0 句／引據 14 條／insufficient 4 句",
+     "138": "點名歸屬 7 句／無引據歸屬 0 句／引據 10 條／insufficient 8 句",
+     "139": "點名歸屬 8 句／無引據歸屬 0 句／引據 12 條／insufficient 7 句",
+     "140": "點名歸屬 9 句／無引據歸屬 0 句／引據 10 條／insufficient 6 句"
+    },
+    "gate_blind_spot": "歸屬閘門認不出全稱點名；點名與引據逐師對齊由本地建檔腳本檢查",
+    "feedback_applied": "科判與分偈引文僅作定位並標明分段（124批第8句、136批第4與12句、140批第12句）；名相取自本句經文或法義用語；法義欄不寫版本異文註記；刪去預告後文的句子；呼告句白話不添經句所無之語",
+    "first_occurrence_enumerated": [
+     "126：三身、十二部經",
+     "131：五障、八相",
+     "136：二空、四忍",
+     "137：五蓋、五種不男、十法界",
+     "138：親近王者十事、十緣"
+    ],
+    "self_found": "上傳前自查另改：132第6句撤品名解引據（非就本句而發）、139第1句撤分偈通論引據；123/124/126–131/133/137 等處刪去預告後文或推測語；138「十緣」釋義改依所引吉藏的十緣；自動補釋誤命中詞中字（遺漏、人一）已排除",
+    "limits": "約半數句子初稿低於字數下限，以追加一兩句無歸屬的觀察補足，其中或有可視為引申或推測者，未逐句重審；本段偈頌多、摘錄多為牒文與科判，不掛大師歸屬，insufficient_excerpt 句數偏多；名相有不見於本句而見於法義者；法數首見以數詞樣式掃描加目視核對，可能有遺漏；八十種好於第036批首見，本段未再窮舉",
+    "alignment_selfcheck": "引據 126 條以句文與引文並列方式目視回對一遍（看引文是否就本句而發），另以腳本查逐字、品範圍、引文前最近點名註家；121批第14句所引吉藏「皆坐師子座」與經句「各於此座結加趺坐」字面不同而事相同，請覆核；目視未逐條重讀引文所在段落全文",
+    "characterisation_selfcheck": "引據定性於上述目視回對時一併看過，未見倒置；屬目視判斷，非機械驗證"
+   }
   },
   {
    "segment": 8,
@@ -1766,182 +1818,182 @@
   "121": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-121.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "122": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-122.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "123": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-123.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "124": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-124.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "125": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-125.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "126": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-126.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "127": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-127.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "128": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-128.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "129": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-129.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "130": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-130.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "131": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-131.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "132": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-132.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "133": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-133.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "134": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-134.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "135": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-135.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "136": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-136.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "137": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-137.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "138": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-138.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "139": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-139.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "140": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-140.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-080 續跑第7段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "141": {
    "segment": 8,
