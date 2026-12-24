@@ -3,9 +3,9 @@
  "sutra_name": "解深密經",
  "version_id": "v4_claude_1",
  "state": "awaiting_review",
- "current_segment": 3,
+ "current_segment": 4,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經（使用者 2026-12-22 20:12-20:15 定案改派 Claude 線）；開工由大乘大集地藏十輪經末段裁決訊息觸發，未收到開工訊息前不得處理本經任何批次",
- "last_msg_read": 64,
+ "last_msg_read": 65,
  "segments": [
   {
    "segment": 1,
@@ -101,7 +101,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 577,
-   "status": "checkpoint",
+   "status": "accepted",
    "report": {
     "attribution_gate": [
      "掃描 1760 句（第1、2、3段合掃）",
@@ -129,7 +129,7 @@
      "self_check": "退回句 p0055_s001（第27句）改為兩家並陳：圓測引無性攝論作遍計唯增益、依他增損俱無、圓成唯損減；演培作遍計只生增益執、依他只生損減執；兩家各引原文逐點支持。其餘 29 句對照本批全部摘錄逐句重讀（點名主張與引文是否相反或錯位、兩家是否混掛、說數與配屬）：第2、3、29、30句把自撰推論接在某家之後易讀成該家說法，改寫；第6句刪原引文沒有的品名「瑜伽菩薩忍品」；第24句刪無依據的「能取所取」解釋並改白話「不憑藉任何對境」；第5句補解漏掉的常作尸羅與受學一切學處；第12句刪自添的果報語並修「就就」錯字；第26、28句刪無依據的收束語；第1、23句改寫措辭；第4、5、6、12、13、15、25、27、28、29句補引文。均為人工語意核對，非機械保證"
     }
    },
-   "verdict": "msg-064 返工（過301／輕微272／不過4，只退第053批）"
+   "verdict": "msg-065 通過（第053批返工複驗過21／輕微9／不過0；全段初驗過301／輕微272／不過4）"
   },
   {
    "segment": 4,
@@ -139,7 +139,19 @@
    ],
    "batch_count": 8,
    "sentence_count": 224,
-   "status": "pending"
+   "status": "checkpoint",
+   "report": {
+    "attribution_gate": [
+     "掃描 1984 句（第1至4段合掃）",
+     "C 無內容歸屬尾巴：0 句 → []",
+     "A 無引據卻有歸屬：0 句 → []",
+     "R 重複歸屬尾巴（>=3 句）：0 種",
+     "閘門通過：無引據歸屬 0 句。"
+    ],
+    "counts": "224 句；有引據 224 句（引據 742 條：圓測 328、演培 321、攝決擇分 93）；insufficient_excerpt 0 句",
+    "self_check": "上傳前以腳本篩查（列 N 說齊列、引句錯位、否定詞、引句過短、重複引句）後，將 224 句法義對照所引引文逐句重讀，有疑處回查摘錄全文並改正：刪去接在某家之後的自撰推論與湊字贅句；補引支持點名主張的原句（如第 061 批外道、第 062 批長短相待喻與隨釋、第 063 批二因四喻、第 064 批地堅水濕與總別、第 065 批海慧經與欲界滅定時限、第 066 批第一解二緣、第 067 批不必羨慕與聖者定律儀、第 068 批智弱者先生淨土）；刪去引句不支持的圓測主張（第 068 批第1句）；修第 065 批第15句複查中一度寫成「無依止」的倒置為「無為依止」。限度：未對每句的全部摘錄通讀；直譯、白話本輪未逐句重讀；均為人工語意核對，非機械保證",
+    "note": "本段為解深密經最後一段。刪去贅句後低於法義字數下限者，補以簡短的名相或文句說明，少數資訊量低"
+   }
   }
  ],
  "batches": {
@@ -686,74 +698,74 @@
   "061": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-061.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0；insufficient 0"
   },
   "062": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-062.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0；insufficient 0"
   },
   "063": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-063.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0；insufficient 0"
   },
   "064": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-064.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0；insufficient 0"
   },
   "065": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-065.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0；insufficient 0"
   },
   "066": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-066.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0；insufficient 0"
   },
   "067": {
    "segment": 4,
    "sentences": 30,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-067.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0；insufficient 0"
   },
   "068": {
    "segment": 4,
    "sentences": 14,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/jieshenmi/out-batch-068.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0；insufficient 0"
   }
  },
  "model_report": {
@@ -799,6 +811,15 @@
     "reported_at_verdict_pickup": "2026-12-23T22:48Z：msg-063，實際 Sonnet 5.6 / High；2026-12-23T23:41Z：msg-064，實際 Sonnet 5.6 / High",
     "model_switches": [],
     "note": "第041至060批全部以 Sonnet 5.6 / High 產出（依本地對話紀錄）；2026-12-23T23:25Z 段末查核同為 Sonnet 5.6 / High，無模型切換"
+   },
+   {
+    "segment": 4,
+    "actual_model": "Sonnet 5.6",
+    "actual_effort": "High",
+    "reported_at_segment_start": "2026-12-24T00:00Z：實際 Sonnet 5.6 / High（依本地對話紀錄）",
+    "reported_at_verdict_pickup": "2026-12-24T00:00Z：msg-065，實際 Sonnet 5.6 / High",
+    "model_switches": [],
+    "note": "第061至068批全部以 Sonnet 5.6 / High 產出（依本地對話紀錄）；2026-12-24T00:25Z 段末查核同為 Sonnet 5.6 / High"
    }
   ]
  }
