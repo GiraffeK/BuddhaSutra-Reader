@@ -2,10 +2,10 @@
  "sutra_id": "T09n0262",
  "sutra_name": "妙法蓮華經",
  "version_id": "v4_claude_1",
- "state": "awaiting_review",
+ "state": "completed_waiting_huayan_kickoff",
  "current_segment": 12,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經 → 妙法蓮華經（使用者 2026-12-22 裁示法華改給 Claude 線；2026-12-24 12:02 裁示維持 Sonnet 5.6 High 建包推送開工）；開工由第67號開工訊息觸發，未收到開工訊息前不得處理本經任何批次",
- "last_msg_read": 90,
+ "last_msg_read": 91,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -93,7 +93,8 @@
     "segment": 12,
     "actual_model": "Sonnet 5.6",
     "actual_effort": "High",
-    "reported_at_segment_start": "msg-090 開工時查得模型 claude-sonnet-5-6、推理強度 high（環境變數 CLAUDE_EFFORT=high，2026-12-24T14:47Z），與指定相符；本項於第12段落筆前寫入；上傳前 2026-12-24T14:57Z 再查相符；段內未觀察到模型或推理強度切換"
+    "reported_at_segment_start": "msg-090 開工時查得模型 claude-sonnet-5-6、推理強度 high（環境變數 CLAUDE_EFFORT=high，2026-12-24T14:47Z），與指定相符；本項於第12段落筆前寫入；上傳前 2026-12-24T14:57Z 再查相符；段內未觀察到模型或推理強度切換",
+    "reported_at_verdict_pickup_091": "msg-091：實際 claude-sonnet-5-6 / high（2026-12-24T15:10Z，環境變數 CLAUDE_EFFORT=high），與指定相符"
    }
   ]
  },
@@ -1132,7 +1133,7 @@
    ],
    "batch_count": 7,
    "sentence_count": 99,
-   "status": "checkpoint",
+   "status": "accepted",
    "report": {
     "actual_model": "Sonnet 5.6 / High",
     "attribution_gate": [
@@ -1161,7 +1162,8 @@
     "limits": "insufficient_excerpt 68 句（後序與宋施財題記的摘錄幾乎都與本句無關）；後序中僧叡身分、姚秦與弘始八年、紹興二十一年、二道二地的解讀等出自本端知識或推論，無摘錄可回對；部分短句為達字數下限補了承前定位或名相說明句；法數首見靠目視，可能有遺漏",
     "alignment_selfcheck": "引據連同經句與法義並列目視回對一遍（長引文僅看首尾），另以腳本查逐字；下列判語涵蓋數句而按子句分掛，請留意是否視為段總判：223批第15句與224批第3句（智顗述勝因）、223批第12至14句（蕅益三事行成、智顗佛讚手摩衣覆）、224批第9句（蕅益示毀者之罪）、222批第12、14、15句（蕅益具五法師能生兜率）；226批第10句引吉藏解壽量處轉述僧叡序語",
     "characterisation_selfcheck": "引據定性於上述目視回對時一併看過；屬目視判斷，非機械驗證"
-   }
+   },
+   "verdict": "msg-091：通過（過58／輕微41／不過0，虛構0）；全經 3,399 句完成，停下等華嚴經開工訊息"
   }
  ],
  "batches": {
