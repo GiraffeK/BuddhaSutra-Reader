@@ -7,7 +7,7 @@
       "sentence_id": "T09n0262_007_p0001_s001",
       "source_text": "妙法蓮華經卷第七",
       "source_hash": "sha256:a4fe23292133",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34,6 +34,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "《妙法蓮華經》的第七卷。",
+            "colloquial_translation": "下面開始的是《妙法蓮華經》第七卷。",
+            "dharma_analysis": "此行是卷首的經題，標明以下為第七卷。承上卷末題，重舉經名而換卷次，使讀者知道經文由此另起一卷，前後相續而次第分明，翻檢時一望可知。",
+            "terms": [
+              {
+                "term": "卷第七",
+                "explanation": "本經的第七卷。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -41,7 +60,7 @@
       "sentence_id": "T09n0262_007_p0002_s001",
       "source_text": "後秦龜茲國三藏法師鳩摩羅什奉詔譯",
       "source_hash": "sha256:94055645bab2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -72,6 +91,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "後秦時代，龜茲國的三藏法師鳩摩羅什遵奉詔命翻譯。",
+            "colloquial_translation": "本經是後秦時期由來自龜茲國、通曉三藏的法師鳩摩羅什，奉皇帝詔令譯出的。",
+            "dharma_analysis": "此行是譯者題署，記譯出的朝代、譯師的國籍與身分、翻譯的緣由。分卷經本於卷首標舉譯人，使受持者知所傳承，對傳譯之功知所敬重。「奉詔」二字表明譯事出於朝命，「譯」字交代此經本由梵語轉為漢文。",
+            "terms": [
+              {
+                "term": "後秦",
+                "explanation": "十六國時期姚氏所建政權。"
+              },
+              {
+                "term": "龜茲",
+                "explanation": "西域古國名。"
+              },
+              {
+                "term": "三藏法師",
+                "explanation": "精通經、律、論三類聖典，能講說弘傳佛法的人。"
+              },
+              {
+                "term": "奉詔",
+                "explanation": "遵奉皇帝命令。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -79,7 +129,7 @@
       "sentence_id": "T09n0262_007_p0003_s001",
       "source_text": "妙音菩薩品第二十四",
       "source_hash": "sha256:6fa0bfc0c39c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -102,6 +152,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "zhiyi_fahua_wenju"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "《妙法蓮華經》〈妙音菩薩品〉，第二十四品。",
+            "colloquial_translation": "第二十四品，講的是妙音菩薩。",
+            "dharma_analysis": "此下為第二十四品，以菩薩名為品題。智顗《妙法蓮華經文句》釋題云「昔得一切眾生語言陀羅尼，今以普現色身，以妙音聲遍吼十方弘宣此教，故名「妙音品」」，以音聲弘教為得名之由。",
+            "terms": [
+              {
+                "term": "妙音菩薩",
+                "explanation": "自東方淨土來娑婆世界的大菩薩。"
+              },
+              {
+                "term": "品",
+                "explanation": "經文的篇章。"
+              },
+              {
+                "term": "陀羅尼",
+                "explanation": "總持法義而不忘失。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -109,7 +188,7 @@
       "sentence_id": "T09n0262_007_p0004_s001",
       "source_text": "爾時釋迦牟尼佛放大人相肉髻光明，及放眉間白毫相光，遍照東方百八萬億那由他恒河沙等諸佛世界。",
       "source_hash": "sha256:5792c939e811",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -140,6 +219,47 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "這時釋迦牟尼佛從大人相的肉髻放出光明，又從眉間的白毫相放光，遍照東方一百零八萬億那由他恆河沙那麼多的諸佛世界。",
+            "colloquial_translation": "這時候，釋迦牟尼佛從頭頂代表大人相的肉髻放出光明，又從兩眉之間的白毫放出光芒，把東方一百零八萬億那由他恆河沙數的佛世界全都照亮了。",
+            "dharma_analysis": "新品以放光發端。佛於肉髻與眉間白毫二處放光，照東方無數世界。蕅益智旭《妙法蓮華經台宗會義》釋二相云「肉髻、白毫即大人相之二種，肉髻表圓極妙果，白毫表中道妙因，意顯妙音菩薩果後行因，與文殊、不輕、藥王、觀音、普賢等無不同也」。依此解，兩處放光因果並舉，意在彰顯妙音果後行因之德。",
+            "terms": [
+              {
+                "term": "大人相",
+                "explanation": "佛身所具偉人的殊勝相好。"
+              },
+              {
+                "term": "肉髻",
+                "explanation": "佛頂隆起如髻的相。"
+              },
+              {
+                "term": "白毫相",
+                "explanation": "兩眉之間白色毫毛的相。"
+              },
+              {
+                "term": "那由他",
+                "explanation": "古印度極大的數目單位。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "中道",
+                "explanation": "離二邊的實相之理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -147,7 +267,7 @@
       "sentence_id": "T09n0262_007_p0004_s002",
       "source_text": "過是數已，有世界名淨光莊嚴，其國有佛，號淨華宿王智如來、應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊，為無量無邊菩薩大眾恭敬圍繞而為說法，釋迦牟尼佛白毫光明遍照其國。",
       "source_hash": "sha256:3d379eead98f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -174,6 +294,73 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "過了這個數目以後，有一個世界名叫淨光莊嚴，那個國土有一位佛，名號是淨華宿王智如來、應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊，受到無量無邊的菩薩大眾恭敬圍繞，為他們說法，釋迦牟尼佛的白毫光明普遍照耀那個國土。",
+            "colloquial_translation": "越過那麼多世界之後，有個世界叫淨光莊嚴，那裡有一尊佛，名號是淨華宿王智如來、應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊，數不清的菩薩恭敬地圍繞著這尊佛聽法；釋迦牟尼佛眉間的光明把那個國土整個照亮。",
+            "dharma_analysis": "光所照的盡處，別舉淨光莊嚴世界：有佛淨華宿王智，具足如來、應供以至世尊的諸名號，無量菩薩圍繞聽法。釋迦牟尼佛的白毫光遍照其國，兩土由光明而相通。先敘彼土之佛與眾，再敘受光，妙音菩薩出場的處所由此交代清楚。佛名中「淨華宿王智」是別名，以下名號為諸佛通稱。",
+            "terms": [
+              {
+                "term": "淨光莊嚴",
+                "explanation": "妙音菩薩所住世界之名。"
+              },
+              {
+                "term": "如來",
+                "explanation": "乘真如之道而來、成就佛果者。"
+              },
+              {
+                "term": "明行足",
+                "explanation": "智慧與德行圓滿具足。"
+              },
+              {
+                "term": "世間解",
+                "explanation": "通達了解世間一切。"
+              },
+              {
+                "term": "無上士",
+                "explanation": "至高無上、無能過者。"
+              },
+              {
+                "term": "天人師",
+                "explanation": "能引導天界眾生與人間眾生趣向覺悟的導引者，為佛陀十號之一。"
+              },
+              {
+                "term": "佛",
+                "explanation": "覺悟圓滿者。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "世間最尊貴者，佛的尊號。"
+              },
+              {
+                "term": "應供",
+                "explanation": "堪受天人供養。"
+              },
+              {
+                "term": "正遍知",
+                "explanation": "真正普遍地覺知一切。"
+              },
+              {
+                "term": "善逝",
+                "explanation": "善能到達涅槃彼岸。"
+              },
+              {
+                "term": "調御丈夫",
+                "explanation": "善於調伏引導眾生者。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -181,7 +368,7 @@
       "sentence_id": "T09n0262_007_p0004_s003",
       "source_text": "爾時一切淨光莊嚴國中，有一菩薩名曰妙音，久已殖眾德本，供養親近無量百千萬億諸佛，而悉成就甚深智慧，得妙幢相三昧、法華三昧、淨德三昧、宿王戲三昧、無緣三昧、智印三昧、解一切眾生語言三昧、集一切功德三昧、清淨三昧、神通遊戲三昧、慧炬三昧、莊嚴王三昧、淨光明三昧、淨藏三昧、不共三昧、日旋三昧，得如是等百千萬億恒河沙等諸大三昧。",
       "source_hash": "sha256:0a321ef3e47b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -213,6 +400,44 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi",
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "這時，一切淨光莊嚴國中有一位菩薩名叫妙音，長久以來已經種下各種德行的根本，供養、親近過無量百千萬億位佛，因而完全成就了極深的智慧，得到妙幢相三昧、法華三昧、淨德三昧、宿王戲三昧、無緣三昧、智印三昧、解一切眾生語言三昧、集一切功德三昧、清淨三昧、神通遊戲三昧、慧炬三昧、莊嚴王三昧、淨光明三昧、淨藏三昧、不共三昧、日旋三昧，得到像這樣的百千萬億恆河沙等各種大三昧。",
+            "colloquial_translation": "當時，在那個淨光莊嚴國裡有位菩薩叫妙音，很久以來就廣種善根，供養過、親近過無數百千萬億尊佛，所以圓滿成就了甚深的智慧，證得妙幢相三昧、法華三昧、淨德三昧、宿王戲三昧、無緣三昧、智印三昧、解一切眾生語言三昧、集一切功德三昧、清淨三昧、神通遊戲三昧、慧炬三昧、莊嚴王三昧、淨光明三昧、淨藏三昧、不共三昧、日旋三昧，像這樣百千萬億恆河沙數的大三昧他都得到了。",
+            "dharma_analysis": "敘妙音之德：宿植德本、供養諸佛是往因，甚深智慧與諸大三昧是現德，下列一十六三昧之名。蕅益智旭《妙法蓮華經台宗會義》以福慧二種莊嚴會之，云「供養諸佛，敘其福慧之由。甚深智慧，敘其即福之慧。諸大三昧，敘其即慧之福。略列一十六名，並是圓道妙定也」。吉藏《法華義疏》云「良由有此勝德，故為佛光所召」，明歎德正為放光召請的緣由。",
+            "terms": [
+              {
+                "term": "三昧",
+                "explanation": "心住一境的禪定。"
+              },
+              {
+                "term": "德本",
+                "explanation": "能生功德的善根。"
+              },
+              {
+                "term": "福慧二種莊嚴",
+                "explanation": "福德與智慧兩方面的嚴飾。"
+              },
+              {
+                "term": "法華三昧",
+                "explanation": "契入一乘實相的禪定。"
+              },
+              {
+                "term": "解一切眾生語言三昧",
+                "explanation": "能通曉眾生言語的禪定。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -220,7 +445,7 @@
       "sentence_id": "T09n0262_007_p0004_s004",
       "source_text": "釋迦牟尼佛光照其身，即白淨華宿王智佛言：「世尊！",
       "source_hash": "sha256:34bafc74c307",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -243,6 +468,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "釋迦牟尼佛的光明照到他的身上，他就向淨華宿王智佛稟告說：「世尊！",
+            "colloquial_translation": "釋迦牟尼佛的光一照到妙音身上，妙音便向淨華宿王智佛稟白：「世尊啊！",
+            "dharma_analysis": "佛光及身，是召請的訊號；妙音隨即向本土之佛啟白。欲往他方而先稟本師，不自專擅。「世尊」一呼，是有所陳請的敬辭，其事由受光而起。此句只記啟白的開端，敬稱本師而後敢言。",
+            "terms": [
+              {
+                "term": "光照其身",
+                "explanation": "佛的光明照到菩薩身上。"
+              },
+              {
+                "term": "淨華宿王智佛",
+                "explanation": "淨光莊嚴世界的教主。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號，此指彼土之佛。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -250,7 +502,7 @@
       "sentence_id": "T09n0262_007_p0004_s005",
       "source_text": "我當往詣娑婆世界，禮拜、親近、供養釋迦牟尼佛，及見文殊師利法王子菩薩、藥王菩薩、勇施菩薩、宿王華菩薩、上行意菩薩、莊嚴王菩薩、藥上菩薩。」",
       "source_hash": "sha256:3c88da3d8c32",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -277,6 +529,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "我應當動身前往娑婆世界，向釋迦牟尼佛禮拜、親近、供養，並且拜見文殊師利法王子菩薩、藥王菩薩、勇施菩薩、宿王華菩薩、上行意菩薩、莊嚴王菩薩、藥上菩薩。」",
+            "colloquial_translation": "我想要到娑婆世界去，向釋迦牟尼佛頂禮、親近、供養，同時去見文殊師利法王子菩薩、藥王菩薩、勇施菩薩、宿王華菩薩、上行意菩薩、莊嚴王菩薩和藥上菩薩。」",
+            "dharma_analysis": "妙音所願有二：一是禮拜、親近、供養釋迦牟尼佛，二是會見彼土諸大菩薩。所舉菩薩七位，以文殊師利居首，藥王、勇施、宿王華等皆在法華會上。往他土者不為遊觀，只為供佛與見善友，正合菩薩弘法求益之行。願中先佛後菩薩，敬有次第；所列諸名又見彼土菩薩對此土法會中人之熟悉。",
+            "terms": [
+              {
+                "term": "娑婆世界",
+                "explanation": "釋迦牟尼佛所教化的世界。"
+              },
+              {
+                "term": "法王子",
+                "explanation": "堪紹佛位的大菩薩。"
+              },
+              {
+                "term": "親近",
+                "explanation": "恭敬承事而不疏離。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -284,7 +567,7 @@
       "sentence_id": "T09n0262_007_p0005_s001",
       "source_text": "爾時淨華宿王智佛告妙音菩薩：「汝莫輕彼國，生下劣想。",
       "source_hash": "sha256:e0f68f057c51",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -312,6 +595,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "這時淨華宿王智佛告訴妙音菩薩：「你不要輕視那個國土，生起低下拙劣的想法。",
+            "colloquial_translation": "淨華宿王智佛這時叮嚀妙音菩薩說：「你可別看輕那個國土，覺得它低劣不堪。",
+            "dharma_analysis": "許往之前先加誡勉：勿輕彼國，勿生下劣想。蕅益智旭《妙法蓮華經台宗會義》明其用意，云「妙音菩薩本迹燎然，何煩佛誡？所將眷屬，或有未達，故寄上以規下耳」，誡語藉妙音而實施於隨行眷屬。",
+            "terms": [
+              {
+                "term": "下劣想",
+                "explanation": "視為低下不足道的念頭。"
+              },
+              {
+                "term": "淨華宿王智佛",
+                "explanation": "淨光莊嚴世界的教主。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "本迹",
+                "explanation": "佛或聖者的本地與垂現於世的事迹。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -319,7 +635,7 @@
       "sentence_id": "T09n0262_007_p0005_s002",
       "source_text": "善男子！",
       "source_hash": "sha256:a75defd3adf2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -342,6 +658,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "善男子啊！",
+            "colloquial_translation": "善男子啊，你要聽清楚！",
+            "dharma_analysis": "彼佛呼妙音為「善男子」。誡語方出，又加一呼，語重心長，使往者知此事不可輕忽，當謹記於心，時時省察自己，不起任何輕慢之想。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "佛對具善根男子的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -349,7 +684,7 @@
       "sentence_id": "T09n0262_007_p0005_s003",
       "source_text": "彼娑婆世界，高下不平，土石諸山，穢惡充滿，佛身卑小，諸菩薩眾其形亦小。",
       "source_hash": "sha256:a4e9eb907a95",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -377,6 +712,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "那個娑婆世界地勢高低不平，有許多土山石山，污穢不淨之物充滿其中，佛的身量卑小，那些菩薩的形體也很小。",
+            "colloquial_translation": "那邊的娑婆世界，地面高高低低，到處是土丘石山，滿是污穢，佛的身材矮小，菩薩們的身形也小。",
+            "dharma_analysis": "陳娑婆之相：地不平、多山石、穢惡充滿、佛與菩薩身形卑小。蕅益智旭《妙法蓮華經台宗會義》謂此是示現，云「佛證平等法性，為眾生故，脫珍御弊，示卑小身及穢惡土。只此卑小穢惡身土，體即法界，何大何小？何淨何穢？」依此解，所見雖劣而體性平等。",
+            "terms": [
+              {
+                "term": "脫珍御弊",
+                "explanation": "脫去珍寶衣服換穿破舊衣，喻佛隱勝示劣。"
+              },
+              {
+                "term": "法界",
+                "explanation": "諸法的真實體性。"
+              },
+              {
+                "term": "穢惡",
+                "explanation": "污穢不淨。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "娑婆",
+                "explanation": "堪忍，指此娑婆世界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -384,7 +756,7 @@
       "sentence_id": "T09n0262_007_p0005_s004",
       "source_text": "而汝身四萬二千由旬，我身六百八十萬由旬，汝身第一端正，百千萬福，光明殊妙，是故汝往，莫輕彼國——若佛、菩薩及國土，生下劣想。」",
       "source_hash": "sha256:da15f5ad83f8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -411,6 +783,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "而你的身量是四萬二千由旬，我的身量是六百八十萬由旬，你的身相最為端正，具百千萬種福德，光明特別殊勝美妙，所以你前去的時候，不要輕視那個國土——對那裡的佛、菩薩和國土生起低劣的想法。」",
+            "colloquial_translation": "可是你的身量有四萬二千由旬，我的身量有六百八十萬由旬，你相貌端正第一，福德百千萬重，身上的光明特別殊妙；所以你去了以後，千萬別看不起那個地方，對那裡的佛、菩薩和國土起了輕慢之心。」",
+            "dharma_analysis": "以兩土身量相形，妙音四萬二千由旬，彼佛六百八十萬由旬，加以端正、福德、光明，愈顯娑婆之身卑小，故重申勿輕。蕅益智旭《妙法蓮華經台宗會義》於身量懸殊答曰「淨土勝應之相，事非一概，不可例同」：身量大小因土而異，不可執一例而生輕慢。輕慢之心一起，法不入心，故佛先誡後遣。",
+            "terms": [
+              {
+                "term": "由旬",
+                "explanation": "古印度里程單位。"
+              },
+              {
+                "term": "勝應",
+                "explanation": "殊勝的應化身相。"
+              },
+              {
+                "term": "端正",
+                "explanation": "相貌莊嚴勻稱。"
+              },
+              {
+                "term": "娑婆",
+                "explanation": "堪忍，指此娑婆世界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -418,7 +823,7 @@
       "sentence_id": "T09n0262_007_p0006_s001",
       "source_text": "妙音菩薩白其佛言：「世尊！",
       "source_hash": "sha256:a0a2ae5235e1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -442,6 +847,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "妙音菩薩稟告那位佛說：「世尊！",
+            "colloquial_translation": "妙音菩薩向本師佛回稟說：「世尊啊！",
+            "dharma_analysis": "彼佛誡訖，妙音受教而對。「世尊」之呼，恭敬承接；領受其誡而不自矜，不以自身勝相為能，正與不可輕彼的誡語相應。先敬呼而後陳詞，弟子之禮具足。問答之間，師誡弟子承，文勢相接。",
+            "terms": [
+              {
+                "term": "白其佛",
+                "explanation": "向自己本土的佛稟告。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號，此指淨華宿王智佛。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -449,7 +877,7 @@
       "sentence_id": "T09n0262_007_p0006_s002",
       "source_text": "我今詣娑婆世界，皆是如來之力，如來神通遊戲，如來功德智慧莊嚴。」",
       "source_hash": "sha256:485be566ed82",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -481,6 +909,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "我現在前往娑婆世界，都是仗著如來的力量，是如來的神通遊戲，是如來的功德與智慧的莊嚴。」",
+            "colloquial_translation": "我這次能到娑婆世界去，全是靠如來的力量，靠如來的神通自在，靠如來的功德和智慧的莊嚴。」",
+            "dharma_analysis": "妙音自陳能往之由，全推於如來。蕅益智旭《妙法蓮華經台宗會義》云「皆是如來之力者，總推功於佛力，不敢輕也」，又云「仗此如來三力，方能往詣娑婆」，三力即經中所舉神通遊戲、功德莊嚴、智慧莊嚴。受誡者不矜己德，正是不生下劣想的實證。",
+            "terms": [
+              {
+                "term": "神通遊戲",
+                "explanation": "神通運用自在無礙。"
+              },
+              {
+                "term": "功德智慧莊嚴",
+                "explanation": "以修善積聚的福德與照見實相的明慧，莊重嚴飾自身，使身心具足圓滿相好。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的十號之一。"
+              },
+              {
+                "term": "娑婆",
+                "explanation": "堪忍，指此娑婆世界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -488,7 +949,7 @@
       "sentence_id": "T09n0262_007_p0006_s003",
       "source_text": "於是妙音菩薩不起于座，身不動搖，而入三昧，以三昧力，於耆闍崛山，去法座不遠，化作八萬四千眾寶蓮華，閻浮檀金為莖，白銀為葉，金剛為鬚，甄叔迦寶以為其臺。",
       "source_hash": "sha256:caf5c3209506",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -520,6 +981,47 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "於是妙音菩薩不從座位起身，身體不動搖，就進入三昧，憑三昧的力量，在耆闍崛山離說法座不遠的地方，化現出八萬四千朵各種珍寶蓮花，用閻浮檀金作莖，白銀作葉，金剛作花鬚，用甄叔迦寶作花臺。",
+            "colloquial_translation": "這時妙音菩薩人還坐在原處沒起身，身子一動不動，就入了定，憑著定力，在靈鷲山離佛的法座不遠處，變現出八萬四千朵寶蓮花：花莖是閻浮檀金做的，葉子是白銀做的，花鬚是金剛做的，花臺是甄叔迦寶做的。",
+            "dharma_analysis": "妙音身未離本土，先以三昧力於靈山現瑞。吉藏《法華義疏》明現瑞之意，云「於此土所以現瑞者，令此土眾生起尊敬心也。「化作蓮華」者，一、即欲以蓮華為座；二、表妙音弘《妙法蓮華》」，又解其數云「一、欲擬八萬四千菩薩座故；二、表八萬四千法藏皆入一乘《妙法華》故」。花既是座，也是所弘之法的表徵。",
+            "terms": [
+              {
+                "term": "三昧力",
+                "explanation": "禪定所發的力量。"
+              },
+              {
+                "term": "耆闍崛山",
+                "explanation": "靈鷲山，佛說本經之處。"
+              },
+              {
+                "term": "閻浮檀金",
+                "explanation": "最上品的黃金。"
+              },
+              {
+                "term": "甄叔迦寶",
+                "explanation": "一種赤色寶石。"
+              },
+              {
+                "term": "一乘",
+                "explanation": "令一切眾生成佛的唯一教法。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -527,7 +1029,7 @@
       "sentence_id": "T09n0262_007_p0007_s001",
       "source_text": "爾時，文殊師利法王子見是蓮華，而白佛言：「世尊！",
       "source_hash": "sha256:4d92a2c7a92c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -551,6 +1053,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "這時，文殊師利法王子看見這些蓮花，就稟告佛說：「世尊！",
+            "colloquial_translation": "這時候，文殊師利法王子見到這些蓮花，便向佛稟問：「世尊啊！",
+            "dharma_analysis": "寶蓮忽現於靈山，文殊師利法王子見是蓮華，隨即向佛稟白。眾中由智慧著稱的大菩薩率先出聲稱「世尊」，見瑞而就近請示於佛，態度恭謹，足見此瑞相非同尋常。",
+            "terms": [
+              {
+                "term": "法王子",
+                "explanation": "堪紹佛位的大菩薩。"
+              },
+              {
+                "term": "文殊師利",
+                "explanation": "以智慧著稱的大菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -558,7 +1083,7 @@
       "sentence_id": "T09n0262_007_p0007_s002",
       "source_text": "是何因緣，先現此瑞？",
       "source_hash": "sha256:68db426d7a78",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -585,6 +1110,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "是什麼因緣，先顯現出這樣的瑞相？",
+            "colloquial_translation": "這是什麼緣故，事先出現了這樣的祥瑞？",
+            "dharma_analysis": "文殊所問在現瑞的因緣。「先」字表明瑞相是某事將至的前兆。蕅益智旭《妙法蓮華經台宗會義》明發問之意，云「為大會無敢問，故發起令知也」，代眾啟問，使會中共知妙音將來之事。",
+            "terms": [
+              {
+                "term": "因緣",
+                "explanation": "事物生起的原由。"
+              },
+              {
+                "term": "瑞",
+                "explanation": "預示將有殊勝之事的祥相。"
+              },
+              {
+                "term": "大會",
+                "explanation": "法會中的聽眾。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -592,7 +1146,7 @@
       "sentence_id": "T09n0262_007_p0007_s003",
       "source_text": "有若干千萬蓮華，閻浮檀金為莖，白銀為葉，金剛為鬚，甄叔迦寶以為其臺。」",
       "source_hash": "sha256:b019fed4812a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -619,6 +1173,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "有若干千萬朵蓮花，用閻浮檀金作莖，白銀作葉，金剛作鬚，甄叔迦寶作它的花臺。」",
+            "colloquial_translation": "眼前有成千上萬朵蓮花，花莖是閻浮檀金，葉子是白銀，花鬚是金剛，花臺是甄叔迦寶。」",
+            "dharma_analysis": "文殊向佛具陳所見：蓮花之數若干千萬，莖、葉、鬚、臺四處各以一寶所成。所述與前文化現之花一一相合，足證其瑞為會中所親見。具說相狀而後請佛開示，問得切實。寶花非尋常草木，眾人因之生起疑念與敬心。",
+            "terms": [
+              {
+                "term": "閻浮檀金",
+                "explanation": "最上品的黃金。"
+              },
+              {
+                "term": "甄叔迦寶",
+                "explanation": "一種赤色寶石。"
+              },
+              {
+                "term": "鬚",
+                "explanation": "花蕊。"
+              },
+              {
+                "term": "臺",
+                "explanation": "花心承托之處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -626,7 +1211,7 @@
       "sentence_id": "T09n0262_007_p0008_s001",
       "source_text": "爾時釋迦牟尼佛告文殊師利：「是妙音菩薩摩訶薩，欲從淨華宿王智佛國，與八萬四千菩薩，圍繞而來至此娑婆世界，供養、親近、禮拜於我，亦欲供養、聽法華經。」",
       "source_hash": "sha256:43dba12bf4d0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -654,6 +1239,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "這時釋迦牟尼佛告訴文殊師利：「這位妙音菩薩大士，想從淨華宿王智佛的國土，和八萬四千位菩薩一起圍繞著前來這個娑婆世界，供養、親近、禮拜我，也想供養、聽受《法華經》。」",
+            "colloquial_translation": "釋迦牟尼佛告訴文殊師利說：「這是妙音大菩薩要從淨華宿王智佛的國土過來，有八萬四千位菩薩跟隨圍繞，到這娑婆世界供養我、親近我、向我禮拜，同時也要供養《法華經》、聽聞《法華經》。」",
+            "dharma_analysis": "佛答現瑞之由：妙音菩薩將自淨華宿王智佛國，與八萬四千菩薩俱來。來意有二端：於佛則供養、親近、禮拜，於法則供養、聽受《法華經》。八萬四千菩薩之數與前現蓮座之數相符。敬佛與重法並舉，可見他方菩薩之來，正為此經法會。佛以一答告知會眾，使先有所知而生迎敬之心。",
+            "terms": [
+              {
+                "term": "摩訶薩",
+                "explanation": "大菩薩。"
+              },
+              {
+                "term": "娑婆世界",
+                "explanation": "釋迦牟尼佛所教化的世界。"
+              },
+              {
+                "term": "圍繞而來",
+                "explanation": "眷屬隨從環繞同行。"
+              },
+              {
+                "term": "淨華宿王智佛",
+                "explanation": "淨光莊嚴世界的教主。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -661,7 +1281,7 @@
       "sentence_id": "T09n0262_007_p0009_s001",
       "source_text": "文殊師利白佛言：「世尊！",
       "source_hash": "sha256:e23d9bf866b2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -685,6 +1305,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "文殊師利稟告佛說：「世尊！",
+            "colloquial_translation": "文殊師利聽了，又向佛稟問：「世尊啊！",
+            "dharma_analysis": "文殊聞佛答瑞，接著再啟請。前問現瑞因緣，佛已明其事；文殊由其事而思其人。重呼「世尊」，表示另有所問，態度恭肅，稱名在先而後陳其言。",
+            "terms": [
+              {
+                "term": "文殊師利",
+                "explanation": "以智慧著稱的大菩薩。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              },
+              {
+                "term": "因緣",
+                "explanation": "事物生起的主因與助緣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -692,7 +1339,7 @@
       "sentence_id": "T09n0262_007_p0009_s002",
       "source_text": "是菩薩種何善本？",
       "source_hash": "sha256:4f38a526f4f9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -716,6 +1363,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "這位菩薩種下什麼樣的善根？",
+            "colloquial_translation": "這位菩薩過去究竟種了什麼善根呢？",
+            "dharma_analysis": "文殊首問妙音所種善本。吉藏《法華義疏》分其三問云「凡有三問：一請、初問種何善本，二、問修何功德，此二問過去往因」，善本是日後神通的根基。",
+            "terms": [
+              {
+                "term": "善本",
+                "explanation": "能生善果的根本。"
+              },
+              {
+                "term": "往因",
+                "explanation": "過去所造的因。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成的德性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -723,7 +1399,7 @@
       "sentence_id": "T09n0262_007_p0009_s003",
       "source_text": "修何功德？",
       "source_hash": "sha256:6a508191d3ff",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -746,6 +1422,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "修習什麼功德，",
+            "colloquial_translation": "又修了哪些功德，",
+            "dharma_analysis": "次問所修功德。與上問善根相連，一問始種，一問所修，皆推求其過去的因行。有其因方有其果，因行既修，果德乃顯，故問因即所以知果。",
+            "terms": [
+              {
+                "term": "功德",
+                "explanation": "修行所成的善德。"
+              },
+              {
+                "term": "因行",
+                "explanation": "作為果報之因的修行。"
+              },
+              {
+                "term": "善根",
+                "explanation": "能生善法的根本。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -753,7 +1456,7 @@
       "sentence_id": "T09n0262_007_p0009_s004",
       "source_text": "而能有是大神通力？",
       "source_hash": "sha256:3b146ad50022",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -776,6 +1479,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "才能具有這樣大的神通力量？",
+            "colloquial_translation": "才有了這麼大的神通本領？",
+            "dharma_analysis": "由因及果：有何善本功德，而得如此大神通力。「是」字指眼前所見：身未至而寶蓮先現，其力可知。問力之所從來，正為使聞者知神通非無因而得。",
+            "terms": [
+              {
+                "term": "神通力",
+                "explanation": "超越常情的作用能力。"
+              },
+              {
+                "term": "是",
+                "explanation": "這樣，指眼前所見的瑞相。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成的德性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -783,7 +1513,7 @@
       "sentence_id": "T09n0262_007_p0009_s005",
       "source_text": "行何三昧？",
       "source_hash": "sha256:a35d19397ad6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -806,6 +1536,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "jizang_fahua_yishu"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "修行什麼三昧？",
+            "colloquial_translation": "他又是修持哪一種禪定呢？",
+            "dharma_analysis": "三問行何三昧。吉藏《法華義疏》判此問云「三、問行何三昧，此問現在所得之果」，前二問追溯往因，此問著眼當前所住之定。問定非為多聞，意在知所取法。",
+            "terms": [
+              {
+                "term": "三昧",
+                "explanation": "心住一境的禪定。"
+              },
+              {
+                "term": "果",
+                "explanation": "由因所成就的結果。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -813,7 +1568,7 @@
       "sentence_id": "T09n0262_007_p0009_s006",
       "source_text": "願為我等說是三昧名字，我等亦欲勤修行之，行此三昧，乃能見是菩薩色相大小，威儀進止。",
       "source_hash": "sha256:eab59116066b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -840,6 +1595,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "希望您為我們說這三昧的名字，我們也想勤加修行它，修行這種三昧，才能看見這位菩薩形色相貌的大小、舉止行儀的進退。",
+            "colloquial_translation": "希望您把這個三昧的名稱講給我們聽，我們也想努力修習；修成了這種定，才看得見這位菩薩身相有多大、舉止是什麼樣子。",
+            "dharma_analysis": "文殊請佛說三昧之名，意在依名起修。見菩薩色相威儀須憑三昧，不修其定則雖在目前而不能盡見。請益不止於知其事，更欲自行其法，是求道者的本分。色相大小、威儀進止，皆待定力而後能觀。",
+            "terms": [
+              {
+                "term": "威儀進止",
+                "explanation": "行住坐臥的儀態舉止。"
+              },
+              {
+                "term": "色相",
+                "explanation": "可見的形貌。"
+              },
+              {
+                "term": "勤修",
+                "explanation": "不懈怠地持續用功，反覆練習並落實於身心行為之中。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "三昧",
+                "explanation": "心專注一境而不散亂的定。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -847,7 +1637,7 @@
       "sentence_id": "T09n0262_007_p0009_s007",
       "source_text": "唯願世尊以神通力，彼菩薩來，令我得見。」",
       "source_hash": "sha256:a878fb22e3b0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -870,6 +1660,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "只希望世尊用神通的力量，讓那位菩薩前來的時候，使我能夠看見。」",
+            "colloquial_translation": "只盼世尊用神通力加持，等那位菩薩到來時，讓我能親眼見到。」",
+            "dharma_analysis": "末後請佛加被得見。自修三昧是將來之事，目前欲見，唯仗佛的神力；故一面請說三昧名以待修習，一面求佛令得現見。「唯願」二字，懇切之至。妙音來處遠在東方，非凡常眼力所及，故以神通力為請。",
+            "terms": [
+              {
+                "term": "唯願",
+                "explanation": "只盼望，請求之詞。"
+              },
+              {
+                "term": "神通力",
+                "explanation": "佛超越常情的作用能力。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號。"
+              },
+              {
+                "term": "三昧",
+                "explanation": "心專注一境而不散亂的定。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -877,7 +1698,7 @@
       "sentence_id": "T09n0262_007_p0010_s001",
       "source_text": "爾時釋迦牟尼佛告文殊師利：「此久滅度多寶如來，當為汝等而現其相。」",
       "source_hash": "sha256:726f48dd9faf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -905,6 +1726,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "這時釋迦牟尼佛告訴文殊師利：「這位久已滅度的多寶如來，會為你們示現那菩薩的相貌。」",
+            "colloquial_translation": "釋迦牟尼佛告訴文殊師利說：「這位早就入滅的多寶如來，會替你們把那位菩薩的樣子顯現出來。」",
+            "dharma_analysis": "佛不自召，而推之於多寶如來。蕅益智旭《妙法蓮華經台宗會義》解其意云「文殊雖問功德三昧，而意在請見，故推功多寶以召其來」，又云「推功多寶者，應是多寶如來昔日弟子」。古佛在塔，同證法華，由其召請，賓主皆尊。",
+            "terms": [
+              {
+                "term": "滅度",
+                "explanation": "入涅槃。"
+              },
+              {
+                "term": "多寶如來",
+                "explanation": "往昔佛，乘寶塔出現為《法華經》作證。"
+              },
+              {
+                "term": "現其相",
+                "explanation": "使菩薩的形相顯現出來。"
+              },
+              {
+                "term": "三昧",
+                "explanation": "心專注一境而不散亂的定。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成的德性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -912,7 +1770,7 @@
       "sentence_id": "T09n0262_007_p0011_s001",
       "source_text": "時多寶佛告彼菩薩：「善男子！",
       "source_hash": "sha256:3b3e31f06e7a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -936,6 +1794,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "這時多寶佛告訴那位菩薩：「善男子！",
+            "colloquial_translation": "多寶佛於是向那位菩薩喊話：「善男子啊！",
+            "dharma_analysis": "多寶佛受釋迦之推，遙告妙音。塔中古佛直呼他土菩薩為「善男子」，身雖隔於兩土，言音可以相通。一聲召喚，言音通達兩土而無所隔礙。",
+            "terms": [
+              {
+                "term": "多寶佛",
+                "explanation": "寶塔中的往昔佛。"
+              },
+              {
+                "term": "善男子",
+                "explanation": "佛對具善根男子的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -943,7 +1828,7 @@
       "sentence_id": "T09n0262_007_p0011_s002",
       "source_text": "來，文殊師利法王子欲見汝身。」",
       "source_hash": "sha256:ca3c35d2917c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -967,6 +1852,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "你來吧，文殊師利法王子想要看見你的身相。」",
+            "colloquial_translation": "快來吧，文殊師利法王子想要見一見你。」",
+            "dharma_analysis": "多寶佛的召辭簡要：一個「來」字，繼以來的緣由。所緣在文殊欲見其身，正應上文請見之意。佛以一言成全請者之願，受召者亦得因之赴此法會。言簡而事明，不假繁辭，召喚之中有親切之意。",
+            "terms": [
+              {
+                "term": "身",
+                "explanation": "指有形質的軀體，以及由眼耳鼻舌等感官所成的形相總體。"
+              },
+              {
+                "term": "法王子",
+                "explanation": "堪紹佛位的大菩薩。"
+              },
+              {
+                "term": "欲見",
+                "explanation": "想要親眼看到。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -974,7 +1886,7 @@
       "sentence_id": "T09n0262_007_p0011_s003",
       "source_text": "于時妙音菩薩於彼國沒，與八萬四千菩薩俱共發來。",
       "source_hash": "sha256:d5fa2f2729a4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1002,6 +1914,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "這時妙音菩薩在那個國土隱沒，和八萬四千位菩薩一起出發前來。",
+            "colloquial_translation": "妙音菩薩這時就從淨光莊嚴國消失，帶著八萬四千位菩薩一同動身前來。",
+            "dharma_analysis": "妙音受召即行，於彼國隱沒，與八萬四千菩薩一同出發。蕅益智旭《妙法蓮華經台宗會義》以往因解其隨行之眾，云「昔奉寶鉢，今得菩薩法器相隨」：昔日以寶鉢奉佛，今日得堪受佛法的菩薩相隨。",
+            "terms": [
+              {
+                "term": "沒",
+                "explanation": "在此處隱沒不見。"
+              },
+              {
+                "term": "法器",
+                "explanation": "能承受佛法的人。"
+              },
+              {
+                "term": "寶鉢",
+                "explanation": "以珍寶做成的食器。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1009,7 +1954,7 @@
       "sentence_id": "T09n0262_007_p0011_s004",
       "source_text": "所經諸國，六種震動，皆悉雨於七寶蓮華；",
       "source_hash": "sha256:3f83f038508b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1037,6 +1982,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "所經過的各個國土，都發生六種震動，全都降下七寶蓮花；",
+            "colloquial_translation": "妙音一路經過的那些國土，大地發生了六種震動，天上紛紛降下七寶蓮花；",
+            "dharma_analysis": "來時所經之處有瑞相隨：諸國六種震動，雨七寶蓮華。地動顯大士威德所感，雨花呼應前文靈山化現的寶蓮。一路瑞相，令所經國土眾生知有勝事，未至而先聞。地動花雨，皆屬所經國土中事。",
+            "terms": [
+              {
+                "term": "六種震動",
+                "explanation": "大地六種相狀的震動：動（搖動）、涌（涌起）、震（震撼）、起（聳起）、吼（轟鳴）、擊（撞擊）。"
+              },
+              {
+                "term": "七寶",
+                "explanation": "金、銀、琉璃、硨磲、瑪瑙、珍珠、玫瑰七種珍寶。"
+              },
+              {
+                "term": "雨",
+                "explanation": "降下如雨。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1044,7 +2016,7 @@
       "sentence_id": "T09n0262_007_p0011_s005",
       "source_text": "百千天樂，不鼓自鳴。",
       "source_hash": "sha256:fdb09af06244",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1067,6 +2039,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "成百上千種天樂，不經敲擊而自己鳴響。",
+            "colloquial_translation": "無數天界的樂器，沒有人敲打演奏，卻自己響了起來。",
+            "dharma_analysis": "天樂不鼓自鳴，亦是妙音往昔行因的果報。蕅益智旭《妙法蓮華經台宗會義》云「昔奉音樂，今得天樂相隨也」。昔日以伎樂供佛，今日天樂隨身，菩薩以妙音為名，其因果於此可見。",
+            "terms": [
+              {
+                "term": "天樂",
+                "explanation": "天界的樂器與樂音。"
+              },
+              {
+                "term": "不鼓自鳴",
+                "explanation": "不經敲擊自然發聲。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1074,7 +2075,7 @@
       "sentence_id": "T09n0262_007_p0011_s006",
       "source_text": "是菩薩目如廣大青蓮華葉，正使和合百千萬月，其面貌端正復過於此，身真金色，無量百千功德莊嚴，威德熾盛，光明照曜，諸相具足，如那羅延堅固之身。",
       "source_hash": "sha256:46fe943c4c2b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1106,6 +2107,45 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "這位菩薩的眼睛像寬大的青蓮花葉，即使把百千萬個月亮合在一起，這菩薩面貌的端正也還超過它，身體是真金色，有無量百千種功德莊嚴，威德盛大熾烈，光明照耀，各種相好完全具備，有如那羅延那樣堅固的身軀。",
+            "colloquial_translation": "這位菩薩的雙眼像又寬又大的青蓮花葉，哪怕把百千萬個月亮併在一起，也比不上這菩薩面容的端正；全身是純金的顏色，由數不盡的功德裝飾著，威嚴德望極盛，光明四射，各種好相樣樣齊全，身體像大力神那羅延一樣堅固。",
+            "dharma_analysis": "寫妙音身相：目如青蓮華葉，面貌端正勝過百千萬月之合，身真金色，功德莊嚴，威德熾盛，光明照曜，諸相具足，身堅固如那羅延。前文彼佛嘗謂其身端正第一、光明殊妙，至此於往娑婆途中一一敘出。相好皆由功德所成，非世間妝飾可比；如是勝身而能不輕娑婆卑小之身，愈見受誡之誠。",
+            "terms": [
+              {
+                "term": "青蓮華葉",
+                "explanation": "青蓮花瓣，喻眼目修廣清淨。"
+              },
+              {
+                "term": "那羅延",
+                "explanation": "力大堅固的天神名。"
+              },
+              {
+                "term": "熾盛",
+                "explanation": "旺盛強烈。"
+              },
+              {
+                "term": "諸相具足",
+                "explanation": "莊嚴相好完全齊備。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成的德性。"
+              },
+              {
+                "term": "娑婆",
+                "explanation": "堪忍，指此娑婆世界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1113,7 +2153,7 @@
       "sentence_id": "T09n0262_007_p0011_s007",
       "source_text": "入七寶臺，上昇虛空，去地七多羅樹，諸菩薩眾恭敬圍繞，而來詣此娑婆世界耆闍崛山。",
       "source_hash": "sha256:f79afb64cf1d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1144,6 +2184,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "進入七寶臺中，上升到虛空，離地七棵多羅樹那麼高，許多菩薩恭敬地圍繞著，前來到這娑婆世界的耆闍崛山。",
+            "colloquial_translation": "妙音乘上七寶臺，升到半空中，離地有七棵多羅樹那麼高，眾菩薩恭恭敬敬地簇擁著，一直來到娑婆世界的靈鷲山。",
+            "dharma_analysis": "妙音乘七寶臺昇空而行，去地七多羅樹，諸菩薩恭敬圍繞，至娑婆耆闍崛山。高升虛空，威儀可仰；眷屬圍繞，次第不亂。目的地即前文化現寶蓮之處，先瑞後人，前後相合，文殊所欲見者至此到會。",
+            "terms": [
+              {
+                "term": "七寶臺",
+                "explanation": "以七種珍寶構成的臺座。"
+              },
+              {
+                "term": "多羅樹",
+                "explanation": "一種高大的樹木，用作量高的單位。"
+              },
+              {
+                "term": "耆闍崛山",
+                "explanation": "靈鷲山，佛說本經之處。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "娑婆",
+                "explanation": "堪忍，指此娑婆世界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1151,7 +2226,7 @@
       "sentence_id": "T09n0262_007_p0011_s008",
       "source_text": "到已，下七寶臺，以價直百千瓔珞，持至釋迦牟尼佛所，頭面禮足，奉上瓔珞，而白佛言：「世尊！",
       "source_hash": "sha256:b09a49ea173a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1182,6 +2257,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "到了以後，走下七寶臺，拿著價值百千的瓔珞，到釋迦牟尼佛的處所，以頭面頂禮佛足，獻上瓔珞，稟告佛說：「世尊！",
+            "colloquial_translation": "到了之後，妙音走下七寶臺，手捧一串價值百千的瓔珞，來到釋迦牟尼佛面前，俯身用頭額頂禮佛足，把瓔珞獻上，然後稟白說：「世尊啊！",
+            "dharma_analysis": "至則下臺，持瓔珞詣佛，頭面禮足，奉瓔珞而白佛。身行禮敬、手獻供養、口陳問訊，身口二業相隨。下臺而後禮佛，不以高處臨佛，足見恭謹；昇空之威儀至此轉為俯首之謙敬。呼「世尊」而後啟白，禮敬在先而言語在後。",
+            "terms": [
+              {
+                "term": "瓔珞",
+                "explanation": "珠玉串成的頸胸飾物。"
+              },
+              {
+                "term": "頭面禮足",
+                "explanation": "以頭面觸佛足的最敬禮。"
+              },
+              {
+                "term": "身口二業",
+                "explanation": "身體的行為與口中的言語。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1189,7 +2291,7 @@
       "sentence_id": "T09n0262_007_p0011_s009",
       "source_text": "淨華宿王智佛問訊世尊，少病、少惱，起居輕利，安樂行不？",
       "source_hash": "sha256:fe87dc0c7148",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1217,6 +2319,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "淨華宿王智佛問候世尊：少病、少惱，日常起居輕便順利，行住安樂嗎？",
+            "colloquial_translation": "淨華宿王智佛讓我問候世尊：您病痛少、煩惱少嗎？起居輕快順當嗎？日子過得安樂嗎？",
+            "dharma_analysis": "妙音先傳本師淨華宿王智佛的問訊。所問為少病、少惱、起居輕利、安樂行，是問候起居的常禮。妙音為使者之任，先達師命而後自陳；佛與佛之間以安否相問，示化世間與人情禮節相順。",
+            "terms": [
+              {
+                "term": "問訊",
+                "explanation": "問候安否。"
+              },
+              {
+                "term": "起居輕利",
+                "explanation": "日常行動輕便順遂。"
+              },
+              {
+                "term": "安樂行",
+                "explanation": "身心安穩的行住。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1224,7 +2353,7 @@
       "sentence_id": "T09n0262_007_p0011_s010",
       "source_text": "四大調和不？",
       "source_hash": "sha256:6ae65ce1d6f5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1248,6 +2377,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "四大調和嗎？",
+            "colloquial_translation": "身體的地、水、火、風四大都調順嗎？",
+            "dharma_analysis": "次問身體是否安和。四大指地、水、火、風，身由四者和合，一大乖違則病生。佛示現人身，故以世間問病之法相問，正承上句少病之意而更詳之。",
+            "terms": [
+              {
+                "term": "四大",
+                "explanation": "地、水、火、風，構成物質身的四種要素。"
+              },
+              {
+                "term": "調和",
+                "explanation": "協調而不乖違。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1255,7 +2407,7 @@
       "sentence_id": "T09n0262_007_p0011_s011",
       "source_text": "世事可忍不？",
       "source_hash": "sha256:8646236da13f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1283,6 +2435,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "世間的事情還忍受得了嗎？",
+            "colloquial_translation": "世間那些繁雜的事務，您還能忍耐承受嗎？",
+            "dharma_analysis": "由身體問到處世：世事是否可忍。娑婆世界本名堪忍，眾生剛強，事多違逆；問「可忍不」，是體念佛在此土教化的辛勞，前文所說此土穢惡之相，至此化為關切之語。",
+            "terms": [
+              {
+                "term": "世事",
+                "explanation": "世間的種種事務。"
+              },
+              {
+                "term": "可忍",
+                "explanation": "能夠忍受承當。"
+              },
+              {
+                "term": "娑婆",
+                "explanation": "堪忍，指此娑婆世界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1290,7 +2469,7 @@
       "sentence_id": "T09n0262_007_p0011_s012",
       "source_text": "眾生易度不？",
       "source_hash": "sha256:68516bfcdebe",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1314,6 +2493,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "眾生容易度化嗎？",
+            "colloquial_translation": "這裡的眾生好不好教化、容不容易得度呢？",
+            "dharma_analysis": "繼問所化之機：眾生易度與否。佛出世本懷在度生，問安之後必及於此。身安、事可忍，皆為化導之資；眾生易度，則佛的辛勞可減。所問由佛身安否及於所化眾生。",
+            "terms": [
+              {
+                "term": "度",
+                "explanation": "引導眾生出離生死苦海。"
+              },
+              {
+                "term": "易度",
+                "explanation": "容易受化得度。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1321,7 +2523,7 @@
       "sentence_id": "T09n0262_007_p0011_s013",
       "source_text": "無多貪欲、瞋恚、愚癡、嫉妬、慳慢不？",
       "source_hash": "sha256:b260e6c87376",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1348,6 +2550,49 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "沒有多貪欲、瞋恚、愚癡、嫉妒、慳吝、傲慢的毛病吧？",
+            "colloquial_translation": "眾生是不是沒有那麼多貪心、瞋怒、愚昧、嫉妒、吝嗇、傲慢？",
+            "dharma_analysis": "細問眾生心病：貪欲、瞋恚、愚癡、嫉妒、慳、慢是否繁多。前三為根本三毒，嫉、慳、慢亦由我執而起。煩惱重則難度，故使者一一舉出以問。所問皆內心之惑，煩惱藏於內，最為難治。彼土清淨少此諸惱，使者問之，正見關懷此土眾生的深意。問句以「無多」立言，望其少而不望其無，體察眾生現狀。",
+            "terms": [
+              {
+                "term": "三毒",
+                "explanation": "貪欲、瞋恚、愚癡三種根本煩惱。"
+              },
+              {
+                "term": "貪欲",
+                "explanation": "貪求染著五欲等境。"
+              },
+              {
+                "term": "瞋恚",
+                "explanation": "惱怒憎恨。"
+              },
+              {
+                "term": "愚癡",
+                "explanation": "不明事理實相。"
+              },
+              {
+                "term": "嫉妬",
+                "explanation": "見人之長心生忌恨。"
+              },
+              {
+                "term": "慳",
+                "explanation": "吝惜不捨。"
+              },
+              {
+                "term": "慢",
+                "explanation": "恃己陵人。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1355,7 +2600,7 @@
       "sentence_id": "T09n0262_007_p0011_s014",
       "source_text": "無不孝父母、不敬沙門、邪見、不善心、不攝五情不？",
       "source_hash": "sha256:b0e15be161cc",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1386,6 +2631,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "沒有不孝順父母、不尊敬沙門、持邪見、存不善心、不收攝五情的情形吧？",
+            "colloquial_translation": "有沒有人不孝敬爹娘、不敬重出家修行人、抱著錯誤見解、心懷惡念、放縱眼耳鼻舌身的欲求呢？",
+            "dharma_analysis": "更問行為與見地的過失：不孝父母、不敬沙門、邪見、不善心、不攝五情。孝養父母是世間善行之本，敬沙門是出世善緣，邪見撥無因果，不善心為惡業之源，五情即眼、耳、鼻、舌、身五根之情。由倫常而及於身心防護，凡障礙受化的過患盡在所問之中。與上句合觀，心病與行失兼問，使者之問周到細密。",
+            "terms": [
+              {
+                "term": "沙門",
+                "explanation": "出家修道者。"
+              },
+              {
+                "term": "邪見",
+                "explanation": "否定因果的錯誤見解。"
+              },
+              {
+                "term": "不攝五情",
+                "explanation": "不收束五根而任其逐境。"
+              },
+              {
+                "term": "五情",
+                "explanation": "眼、耳、鼻、舌、身的感受欲求。"
+              },
+              {
+                "term": "五根",
+                "explanation": "眼、耳、鼻、舌、身五種感官。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1393,7 +2673,7 @@
       "sentence_id": "T09n0262_007_p0011_s015",
       "source_text": "世尊！",
       "source_hash": "sha256:fd4b778ef6bf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1417,6 +2697,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "世尊啊！",
+            "colloquial_translation": "佛陀啊！",
+            "dharma_analysis": "妙音又呼「世尊」。前已屢有所問，此處再致一呼，以分前後節次，不相混雜，敬意不怠。使者傳語，稱名在先，恭敬之心始終如一，未曾稍減。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛的尊號，此指釋迦牟尼佛。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1424,7 +2723,7 @@
       "sentence_id": "T09n0262_007_p0011_s016",
       "source_text": "眾生能降伏諸魔怨不？",
       "source_hash": "sha256:615aeb215a85",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1452,6 +2751,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "眾生能夠降伏各種魔敵嗎？",
+            "colloquial_translation": "這裡的眾生有沒有能力制服那些魔怨呢？",
+            "dharma_analysis": "問眾生能否降伏諸魔怨。魔能障善、奪慧命，故稱為怨。上問煩惱與過失是病，此問能否勝敵是力；若能降魔，則修道有成，佛的教化不虛。問意由病轉至治病之效。",
+            "terms": [
+              {
+                "term": "魔怨",
+                "explanation": "擾害修道的魔障與怨敵。"
+              },
+              {
+                "term": "降伏",
+                "explanation": "制服使不能為害。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1459,7 +2781,7 @@
       "sentence_id": "T09n0262_007_p0011_s017",
       "source_text": "久滅度多寶如來在七寶塔中，來聽法不？",
       "source_hash": "sha256:6687da1aaf14",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1484,6 +2806,33 @@
               {
                 "term": "久滅度",
                 "explanation": "滅度已久，指多寶如來示現涅槃以來歷時久遠。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T22:16:21+08:00",
+          "content": {
+            "literal_translation": "久已滅度的多寶如來在七寶塔中，前來聽法嗎？",
+            "colloquial_translation": "那位入滅很久的多寶如來，是不是在七寶塔裡前來聽您說法呢？",
+            "dharma_analysis": "末問多寶如來是否在寶塔中來聽法。妙音此行既為見佛聽經，復問古佛之臨會；多寶證經，其聽法與否關乎法會之勝。由身心之安、眾生之性而及於多寶，問訊次第由近而尊。一問之中，敬意與求法之心俱足。",
+            "terms": [
+              {
+                "term": "多寶如來",
+                "explanation": "往昔佛，乘寶塔出現為《法華經》作證。"
+              },
+              {
+                "term": "七寶塔",
+                "explanation": "以七種珍寶莊嚴的塔。"
+              },
+              {
+                "term": "滅度",
+                "explanation": "入涅槃。"
               }
             ]
           }
