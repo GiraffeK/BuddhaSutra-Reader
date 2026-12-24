@@ -30214,7 +30214,7 @@
       "sentence_id": "T09n0262_003_p0075_s047",
       "source_text": "諸佛之導師，為息說涅槃，既知是息已，引入於佛慧。」",
       "source_hash": "sha256:281c4efd0864",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30246,6 +30246,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "ouyi_fahua_huiyi"
+          ],
+          "created_at": "2026-12-24T18:33:13+08:00",
+          "content": {
+            "literal_translation": "諸佛這些導師，為了讓眾生休息而宣說涅槃；知道他們已經休息好了，就引導他們進入佛的智慧。」",
+            "colloquial_translation": "諸佛就像嚮導一樣，先講涅槃讓大家歇一歇；等知道大家歇夠了，再帶他們走進佛的智慧。」",
+            "dharma_analysis": "偈末以合譬收束全段：諸佛身為導師，為使眾生得息而說涅槃，知其已經得息，便引入佛慧。蕅益智旭《妙法蓮華經台宗會義》分此四句云：「初二句帖合施權，次二句帖合顯實也。」",
+            "terms": [
+              {
+                "term": "導師",
+                "explanation": "引導眾生的佛。"
+              },
+              {
+                "term": "施權",
+                "explanation": "施設方便之教。"
+              },
+              {
+                "term": "顯實",
+                "explanation": "顯示真實之理。"
+              },
+              {
+                "term": "佛慧",
+                "explanation": "眾生在化城暫息之後，終須被引向的究竟覺悟境界，能遍照諸法實相而圓成佛果。"
+              },
+              {
+                "term": "涅槃",
+                "explanation": "煩惱寂滅的解脫境地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30253,7 +30290,7 @@
       "sentence_id": "T09n0262_003_p0076_s001",
       "source_text": "妙法蓮華經卷第三",
       "source_hash": "sha256:5aa71ec9ca3e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30277,6 +30314,29 @@
               {
                 "term": "卷第三",
                 "explanation": "全經七卷中的第三卷；卷末題署標明本卷終止，是載體編次的記號，與義理分段不同。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-24T18:33:13+08:00",
+          "content": {
+            "literal_translation": "《妙法蓮華經》這部經的第三卷。",
+            "colloquial_translation": "《妙法蓮華經》第三卷到這裡結束。",
+            "dharma_analysis": "此為卷末的經題，標明《妙法蓮華經》第三卷至此終了。卷次是書寫流通時分裝經文所立的次第，不屬說法的內容；讀誦者由卷末題可知一卷已畢。",
+            "terms": [
+              {
+                "term": "妙法蓮華經",
+                "explanation": "以白蓮華喻微妙法門的大乘經。"
+              },
+              {
+                "term": "卷",
+                "explanation": "書寫裝帙的單位。"
               }
             ]
           }
