@@ -5,7 +5,7 @@
  "state": "awaiting_verdict",
  "current_segment": 1,
  "queue_note": "Claude 佇列：妙法蓮華經完成後接大方廣佛華嚴經（使用者 2026-12-24 22:36 定案；2026-12-25 04:44 裁示等補完澄觀《鈔》摘錄再開工，摘錄已補完、任務包本機備妥）；驗收節奏第一輪單段驗品質、之後 10 段一輪（2026-12-24 附條件同意、量測成立）；開工由開工訊息觸發，未收到開工訊息前不得處理本經任何批次；主輔分工 2026-12-25 04:58 使用者定案：澄觀《疏》＋《鈔》與憨山《綱要》雙主註，李通玄合論降輔參",
- "last_msg_read": 92,
+ "last_msg_read": 93,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -17,6 +17,14 @@
     "actual_effort": "High",
     "reported_at_segment_start": "msg-092 開工時查得模型 claude-sonnet-5-6、推理強度 high（環境變數 CLAUDE_EFFORT=high），與指定相符，落筆前回報",
     "reported_at_upload": "2026-12-24T21:43Z 上傳前再查 claude-sonnet-5-6 / high，相符；段內未觀察到模型或推理強度切換（段內曾發生對話脈絡自動壓縮，非模型切換）"
+   },
+   {
+    "segment": 1,
+    "rework_of": "msg-093",
+    "actual_model": "Sonnet 5.6",
+    "actual_effort": "High",
+    "reported_at_segment_start": "接 msg-093 時查得 claude-sonnet-5-6 / high，與指定相符，改稿前回報",
+    "reported_at_upload": "2026-12-24T21:51Z 重交前再查 claude-sonnet-5-6 / high，相符"
    }
   ]
  },
@@ -66,6 +74,30 @@
     "self_check": "逐批建檔檢查（字數帶、引文在摘錄內且為完整句、引號配對、全稱點名、簡體、句號與句數對齊）全過；引據主張於撰寫時對照引文；上傳前另就全部有引據的句子複讀一次法義主張與引文（長引文僅看首尾），改 5 處：0001 第8句（主張超出引句）、0018 第12句（補引據）、0019 第4句（刪「依梵本」）、0019 第14句（「前因此果」原誤讀為偈內前後句）、0020 第15句（刪無引文支持的推論）；直譯、口語與無引據句未逐句複讀，主張是否確為引文所支持屬生成端判斷，非機器保證",
     "limits": "眾神、天王列名句與長行得法句多無直接判釋，標 insufficient_excerpt 且不掛歸屬，其法義僅就經文字面立說，部分為達字數下限而有的延伸句義理增量有限；憨山《綱要》摘錄多為經文本身或段首總判，本段主要判釋依澄觀《疏》《鈔》；李通玄《合論》本段無摘錄",
     "judgement_calls": "請驗收裁量：(1) 序文批 0002–0007 保留若干「某下，明某」式逐句分科引文，多與釋義引文並列（0003 第8句僅此一條）；(2) 0008 執金剛神列名句引《綱要》「此下列異生眾共三十九眾，每眾領十」總說，僅掛此首見處，其後各列名句不重掛；(3) 0015 第11句「所謂：」引《疏》長行偈讚次第為承前定位；(4) 偈頌句多引《疏》逐偈配句判釋，取自鄰句者 supports 標明"
+   },
+   "rework": {
+    "msg": 93,
+    "batches": [
+     "0003",
+     "0009"
+    ],
+    "attribution_gate": [
+     "掃描 300 句",
+     "C 無內容歸屬尾巴：0 句 → []",
+     "A 無引據卻有歸屬：0 句 → []",
+     "R 重複歸屬尾巴（>=3 句）：0 種",
+     "閘門通過：無引據歸屬 0 句。",
+     "exit 0"
+    ],
+    "counts": "第1段現為 300 句；引據 388 條；掛名歸屬 185 句；無引據歸屬 0 句；insufficient_excerpt 115 句。第003批引據 28／insufficient 2，第009批引據 10／insufficient 9",
+    "changes": [
+     "0003 第8句：刪澄觀歸屬與段位引據，標 insufficient_excerpt，「百千即十萬」標明依文意推論",
+     "0003 第15句（同型自查）：僅有段位總判且法義多寫引文未載之解，刪歸屬，標 insufficient_excerpt",
+     "0003 第2、4、7、14句（同型自查）：段位定位寫明自本句起；第3句自行引申處加「依此義」",
+     "0009 第6句：刪「菩薩德中」，改為引此句與下句證守護之事",
+     "0009 第9、12句（同型自查）：法義稱「預會因由」而原引句未載，各補引同段「因謂因由」一句；第12句自行引申處移至「依此義」之後"
+    ],
+    "note_to_verifier": "(1) msg-093 稱 p0005_s015 在保留批內；依本地任務包該句為第003批第7句，屬本次重交批，已按「寫明起於該句」處理。(2) 保留批中另有以澄觀集因段引句稱「集因／因由」而所引句本身未載「因由」二字者（如 0008 第9句、0011、0012 諸德句），本次依指示未改動，請組裝端酌定"
    }
   },
   {
@@ -983,182 +1015,182 @@
   "0001": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0001.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據40 insufficient1"
   },
   "0002": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0002.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據31 insufficient0"
   },
   "0003": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0003.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "msg-093 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據28 insufficient2"
   },
   "0004": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0004.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據27 insufficient5"
   },
   "0005": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0005.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據34 insufficient0"
   },
   "0006": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0006.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據35 insufficient2"
   },
   "0007": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0007.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據27 insufficient3"
   },
   "0008": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0008.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據9 insufficient11"
   },
   "0009": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0009.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "msg-093 返工重交（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據10 insufficient9"
   },
   "0010": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0010.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據16 insufficient5"
   },
   "0011": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0011.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據7 insufficient12"
   },
   "0012": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0012.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據10 insufficient9"
   },
   "0013": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0013.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據13 insufficient8"
   },
   "0014": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0014.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據14 insufficient3"
   },
   "0015": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0015.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據22 insufficient6"
   },
   "0016": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0016.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據14 insufficient7"
   },
   "0017": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0017.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據6 insufficient11"
   },
   "0018": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0018.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據16 insufficient6"
   },
   "0019": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0019.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據21 insufficient4"
   },
   "0020": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0020.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0；引據8 insufficient11"
   },
   "0021": {
    "segment": 2,
