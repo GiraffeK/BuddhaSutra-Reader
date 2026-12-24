@@ -3,9 +3,9 @@
  "sutra_name": "妙法蓮華經",
  "version_id": "v4_claude_1",
  "state": "awaiting_review",
- "current_segment": 11,
+ "current_segment": 12,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經 → 妙法蓮華經（使用者 2026-12-22 裁示法華改給 Claude 線；2026-12-24 12:02 裁示維持 Sonnet 5.6 High 建包推送開工）；開工由第67號開工訊息觸發，未收到開工訊息前不得處理本經任何批次",
- "last_msg_read": 89,
+ "last_msg_read": 90,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -88,6 +88,12 @@
     "actual_effort": "High",
     "reported_at_segment_start": "msg-088 開工時依本地對話紀錄查得 claude-sonnet-5-6 / high（2026-12-24T14:07Z），與指定相符；上傳前 14:28Z 再查相符；本項於段末上傳時寫入",
     "reported_at_verdict_pickup_089": "msg-089：實際 claude-sonnet-5-6 / high（2026-12-24T14:35Z 依本地對話紀錄查得，上傳前 14:40Z 再查相符），與指定相符；本項於返工上傳時寫入"
+   },
+   {
+    "segment": 12,
+    "actual_model": "Sonnet 5.6",
+    "actual_effort": "High",
+    "reported_at_segment_start": "msg-090 開工時查得模型 claude-sonnet-5-6、推理強度 high（環境變數 CLAUDE_EFFORT=high，2026-12-24T14:47Z），與指定相符；本項於第12段落筆前寫入；上傳前 2026-12-24T14:57Z 再查相符；段內未觀察到模型或推理強度切換"
    }
   ]
  },
@@ -1126,7 +1132,36 @@
    ],
    "batch_count": 7,
    "sentence_count": 99,
-   "status": "pending"
+   "status": "checkpoint",
+   "report": {
+    "actual_model": "Sonnet 5.6 / High",
+    "attribution_gate": [
+     "掃描 99 句（第12段）",
+     "C 無內容歸屬尾巴：0 句",
+     "A 無引據卻有歸屬：0 句",
+     "R 重複歸屬尾巴（>=3 句）：0 種",
+     "閘門通過（exit 0）",
+     "另掃全經 3399 句：A=0 C=0 R=0"
+    ],
+    "counts": "99 句；點名歸屬 31 句、無引據歸屬 0 句；引據 44 條（逐字回對本句摘錄 44/44，無鄰句引據）；insufficient_excerpt 68 句",
+    "per_batch": {
+     "221": "點名歸屬 10 句／無引據歸屬 0 句／引據 17 條／insufficient 5 句",
+     "222": "點名歸屬 6 句／無引據歸屬 0 句／引據 8 條／insufficient 9 句",
+     "223": "點名歸屬 6 句／無引據歸屬 0 句／引據 7 條／insufficient 9 句",
+     "224": "點名歸屬 6 句／無引據歸屬 0 句／引據 9 條／insufficient 9 句",
+     "225": "點名歸屬 2 句／無引據歸屬 0 句／引據 2 條／insufficient 13 句",
+     "226": "點名歸屬 1 句／無引據歸屬 0 句／引據 1 條／insufficient 14 句",
+     "227": "點名歸屬 0 句／無引據歸屬 0 句／引據 0 條／insufficient 9 句"
+    },
+    "gate_blind_spot": "歸屬閘門認不出全稱點名；點名與引據逐師對齊由本地建檔腳本檢查。閘門腳本讀檔未指定編碼，本機以 PYTHONUTF8=1 執行，腳本本身未改",
+    "feedback_applied": "上傳前刪改預告後文的法義約30處；撤下兩條段總判錨定單句的引據（223批第3句吉藏釋品題段、224批第12句蕅益示毀罪段末總結）；法數含引句內法數於名相或法義逐項列出；呼告句不掛歸屬",
+    "first_occurrence_enumerated": [
+     "三聚、三感三應、五法師、弘經三軌、三毒與四慢、空假中三觀等，於名相或法義列出"
+    ],
+    "limits": "insufficient_excerpt 68 句（後序與宋施財題記的摘錄幾乎都與本句無關）；後序中僧叡身分、姚秦與弘始八年、紹興二十一年、二道二地的解讀等出自本端知識或推論，無摘錄可回對；部分短句為達字數下限補了承前定位或名相說明句；法數首見靠目視，可能有遺漏",
+    "alignment_selfcheck": "引據連同經句與法義並列目視回對一遍（長引文僅看首尾），另以腳本查逐字；下列判語涵蓋數句而按子句分掛，請留意是否視為段總判：223批第15句與224批第3句（智顗述勝因）、223批第12至14句（蕅益三事行成、智顗佛讚手摩衣覆）、224批第9句（蕅益示毀者之罪）、222批第12、14、15句（蕅益具五法師能生兜率）；226批第10句引吉藏解壽量處轉述僧叡序語",
+    "characterisation_selfcheck": "引據定性於上述目視回對時一併看過；屬目視判斷，非機械驗證"
+   }
   }
  ],
  "batches": {
@@ -3113,65 +3148,65 @@
   "221": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-221.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "222": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-222.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "223": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-223.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "224": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-224.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "225": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-225.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "226": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-226.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "227": {
    "segment": 12,
    "sentences": 9,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-227.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   }
  }
 }
