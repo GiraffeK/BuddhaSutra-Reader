@@ -3,9 +3,9 @@
  "sutra_name": "妙法蓮華經",
  "version_id": "v4_claude_1",
  "state": "awaiting_review",
- "current_segment": 8,
+ "current_segment": 9,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經 → 妙法蓮華經（使用者 2026-12-22 裁示法華改給 Claude 線；2026-12-24 12:02 裁示維持 Sonnet 5.6 High 建包推送開工）；開工由第67號開工訊息觸發，未收到開工訊息前不得處理本經任何批次",
- "last_msg_read": 83,
+ "last_msg_read": 84,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -67,6 +67,12 @@
     "actual_effort": "High",
     "reported_at_segment_start": "msg-082 開工時依本地對話紀錄查得 claude-sonnet-5-6 / high（2026-12-24T11:11Z），與指定相符；上傳前 11:32Z 再查相符；本項於段末上傳時寫入",
     "reported_at_verdict_pickup_083": "msg-083：實際 Sonnet 5.6 / High（2026-12-24T11:50Z 依本地對話紀錄查得，上傳前 11:52Z 再查相符），與指定相符；本項於返工上傳時寫入"
+   },
+   {
+    "segment": 9,
+    "actual_model": "Sonnet 5.6",
+    "actual_effort": "High",
+    "reported_at_segment_start": "msg-084 開工時依本地對話紀錄查得 claude-sonnet-5-6 / high（2026-12-24T11:57Z），與指定相符；上傳前 12:19Z 再查相符；本項於段末上傳時寫入"
    }
   ]
  },
@@ -838,7 +844,49 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "checkpoint",
+   "report": {
+    "actual_model": "Sonnet 5.6 / High",
+    "attribution_gate": [
+     "掃描 2700 句（第1至9段合併）",
+     "C 無內容歸屬尾巴：0 句",
+     "A 無引據卻有歸屬：0 句",
+     "R 重複歸屬尾巴（>=3 句）：0 種",
+     "閘門通過"
+    ],
+    "counts": "300 句；點名歸屬 94 句、無引據歸屬 0 句；引據 133 條（逐字回對本句摘錄 133/133）；insufficient_excerpt 206 句",
+    "per_batch": {
+     "161": "點名歸屬 6 句／無引據歸屬 0 句／引據 10 條／insufficient 9 句",
+     "162": "點名歸屬 7 句／無引據歸屬 0 句／引據 12 條／insufficient 8 句",
+     "163": "點名歸屬 14 句／無引據歸屬 0 句／引據 20 條／insufficient 1 句",
+     "164": "點名歸屬 7 句／無引據歸屬 0 句／引據 11 條／insufficient 8 句",
+     "165": "點名歸屬 7 句／無引據歸屬 0 句／引據 9 條／insufficient 8 句",
+     "166": "點名歸屬 1 句／無引據歸屬 0 句／引據 2 條／insufficient 14 句",
+     "167": "點名歸屬 8 句／無引據歸屬 0 句／引據 9 條／insufficient 7 句",
+     "168": "點名歸屬 6 句／無引據歸屬 0 句／引據 6 條／insufficient 9 句",
+     "169": "點名歸屬 2 句／無引據歸屬 0 句／引據 4 條／insufficient 13 句",
+     "170": "點名歸屬 5 句／無引據歸屬 0 句／引據 8 條／insufficient 10 句",
+     "171": "點名歸屬 2 句／無引據歸屬 0 句／引據 3 條／insufficient 13 句",
+     "172": "點名歸屬 2 句／無引據歸屬 0 句／引據 4 條／insufficient 13 句",
+     "173": "點名歸屬 8 句／無引據歸屬 0 句／引據 12 條／insufficient 7 句",
+     "174": "點名歸屬 1 句／無引據歸屬 0 句／引據 3 條／insufficient 14 句",
+     "175": "點名歸屬 1 句／無引據歸屬 0 句／引據 1 條／insufficient 14 句",
+     "176": "點名歸屬 2 句／無引據歸屬 0 句／引據 2 條／insufficient 13 句",
+     "177": "點名歸屬 2 句／無引據歸屬 0 句／引據 3 條／insufficient 13 句",
+     "178": "點名歸屬 2 句／無引據歸屬 0 句／引據 2 條／insufficient 13 句",
+     "179": "點名歸屬 7 句／無引據歸屬 0 句／引據 7 條／insufficient 8 句",
+     "180": "點名歸屬 4 句／無引據歸屬 0 句／引據 5 條／insufficient 11 句"
+    },
+    "gate_blind_spot": "歸屬閘門認不出全稱點名；點名與引據逐師對齊由本地建檔腳本檢查",
+    "feedback_applied": "引句內法數首次出現一併窮舉或改截範圍（177批第13句二種果）；法義不預述下句（上傳前掃描並改寫，含多處呼告句「續說某根」之語）；名相只立經文或法義所見詞；計數詞依經文",
+    "first_occurrence_enumerated": [
+     "三種淨土、四天下（四洲）、四種瓔珞、二種果；180批第6句引文帶出之四諦、十二因緣併列於名相"
+    ],
+    "self_found": "上傳前自查另改：改寫預述下文或下句的法義約40句；建檔器自動補名相有字面誤配（「遺漏」之漏解作煩惱、「一人一事」配到人一、善男子與如是等非本句名相），第161至180批已排除並重建；其他無著落名相刪改十餘條；180批第15句把《法華論》語誤作蕅益自語之行文已改為引述；162批第5句與169批第14句直譯改正；171批一度建檔失敗未出檔，已補建",
+    "limits": "不少句初稿低於字數下限，以追加無歸屬的觀察補足，其中有屬引申或套語者，未逐句重審；偈頌處多不掛大師歸屬，insufficient_excerpt 句數偏多；直譯逐句通讀過，白話未另行整段通讀；法數首見以數詞樣式掃描加目視核對，可能有遺漏",
+    "alignment_selfcheck": "引據 133 條以句文與引文並列方式目視回對一遍（長引文僅看首尾；其後177批第13句補引1條），另以腳本查逐字、品範圍；少數引據在法義中以轉述呈現而非直引；未逐條重讀引文所在段落全文",
+    "characterisation_selfcheck": "引據定性於上述目視回對時一併看過，另逐句對讀300句直譯與經文；屬目視判斷，非機械驗證"
+   }
   },
   {
    "segment": 10,
@@ -2315,182 +2363,182 @@
   "161": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-161.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "162": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-162.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "163": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-163.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "164": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-164.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "165": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-165.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "166": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-166.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "167": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-167.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "168": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-168.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "169": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-169.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "170": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-170.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "171": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-171.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "172": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-172.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "173": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-173.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "174": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-174.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "175": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-175.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "176": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-176.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "177": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-177.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "178": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-178.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "179": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-179.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "180": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/fahua/out-batch-180.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "msg-084 續跑第9段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "181": {
    "segment": 10,
