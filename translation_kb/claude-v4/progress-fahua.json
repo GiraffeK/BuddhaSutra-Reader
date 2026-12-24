@@ -5,7 +5,7 @@
  "state": "awaiting_review",
  "current_segment": 3,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經 → 妙法蓮華經（使用者 2026-12-22 裁示法華改給 Claude 線；2026-12-24 12:02 裁示維持 Sonnet 5.6 High 建包推送開工）；開工由第67號開工訊息觸發，未收到開工訊息前不得處理本經任何批次",
- "last_msg_read": 72,
+ "last_msg_read": 73,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -268,7 +268,39 @@
      "060：四住、五戒"
     ],
     "self_found": "上傳前自查另改：059 第6句兩條引據的主張與引文錯位一格，已更正；多條呼告與承接句的法義預告下文，已改寫為承前定位；法數名相補逐項釋義",
-    "limits": "法數首見以數詞樣式掃描加目視核對，可能有遺漏；無逐句判釋可引的句子不掛大師歸屬，故 insufficient_excerpt 句數偏多（跨句科判多的偈頌段尤甚）"
+    "limits": "法數首見以數詞樣式掃描加目視核對，可能有遺漏；無逐句判釋可引的句子不掛大師歸屬，故 insufficient_excerpt 句數偏多（跨句科判多的偈頌段尤甚）",
+    "rework_msg_073": {
+     "actual_model": "Sonnet 5.6 / High（裁決接手時與上傳前各查一次本地對話紀錄，相符）",
+     "batches": [
+      "045",
+      "058",
+      "059",
+      "060"
+     ],
+     "attribution_gate": [
+      "掃描 900 句（第1至3段合併）",
+      "C 無內容歸屬尾巴：0 句",
+      "A 無引據卻有歸屬：0 句",
+      "R 重複歸屬尾巴（>=3 句）：0 種",
+      "閘門通過（exit 0）"
+     ],
+     "counts": "第3段 300 句；點名歸屬 214 句、無引據歸屬 0 句；引據 415 條（逐字回對本句摘錄 415/415）；insufficient_excerpt 86 句",
+     "per_batch": {
+      "045": "點名歸屬 9 句／無引據歸屬 0 句／引據 14 條／insufficient 6 句",
+      "058": "點名歸屬 11 句／無引據歸屬 0 句／引據 20 條／insufficient 4 句",
+      "059": "點名歸屬 13 句／無引據歸屬 0 句／引據 44 條／insufficient 2 句",
+      "060": "點名歸屬 14 句／無引據歸屬 0 句／引據 48 條／insufficient 1 句"
+     },
+     "flagged_fixed": [
+      "045 p0024_s006：刪判下句的舉況引文，改引吉藏初釋「標不虛」與初釋大意",
+      "058 p0037_s004：刪科判次序引文與蕅益歸屬、化城預提，法義自述",
+      "059 p0037_s005：刪科判次序引文與蕅益歸屬、後文之喜預提，法義自述",
+      "059 p0038_s001：呼告法義只述稱世尊起白",
+      "059 p0038_s006（裁決記為第060批，實在第059批）：三十七道品逐項列三十七品並釋各組，七寶改依本句七物；白話、直譯「玻璃珠／水晶珠」改為水晶、寶珠二物",
+      "060 p0039_s001：呼告法義只述再呼世尊；白話刪增字，作「世尊啊！」，直譯改「世尊呀！」"
+     ],
+     "self_found": "同型自查另改：045 第1、3、4、9 句刪預示下文；058 第9句十相逐項列出、第10句名相「如是」改依本句（建檔詞表該條釋義一併更正）；059 第8句補中止一城的智顗引文、第10句十地十向十行十住逐項列出、第15句「因緣」改依本句；060 第2、9、10 句刪下文內容或推衍"
+    }
    }
   },
   {
@@ -765,8 +797,8 @@
    "status": "done",
    "output_file": null,
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-072 續跑第3段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-073 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "046": {
    "segment": 3,
@@ -882,8 +914,8 @@
    "status": "done",
    "output_file": null,
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-072 續跑第3段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-073 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "059": {
    "segment": 3,
@@ -891,8 +923,8 @@
    "status": "done",
    "output_file": null,
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-072 續跑第3段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-073 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "060": {
    "segment": 3,
@@ -900,8 +932,8 @@
    "status": "done",
    "output_file": null,
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-072 續跑第3段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-073 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "061": {
    "segment": 4,
