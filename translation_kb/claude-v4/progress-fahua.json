@@ -5,7 +5,7 @@
  "state": "awaiting_review",
  "current_segment": 10,
  "queue_note": "Claude 佇列：楞伽阿跋多羅寶經 → 大乘大集地藏十輪經 → 解深密經 → 妙法蓮華經（使用者 2026-12-22 裁示法華改給 Claude 線；2026-12-24 12:02 裁示維持 Sonnet 5.6 High 建包推送開工）；開工由第67號開工訊息觸發，未收到開工訊息前不得處理本經任何批次",
- "last_msg_read": 86,
+ "last_msg_read": 87,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -79,7 +79,8 @@
     "segment": 10,
     "actual_model": "Sonnet 5.6",
     "actual_effort": "High",
-    "reported_at_segment_start": "msg-086 開工時依本地對話紀錄查得 claude-sonnet-5-6 / high（2026-12-24T13:31Z），與指定相符；上傳前 13:52Z 再查相符；本項於段末上傳時寫入"
+    "reported_at_segment_start": "msg-086 開工時依本地對話紀錄查得 claude-sonnet-5-6 / high（2026-12-24T13:31Z），與指定相符；上傳前 13:52Z 再查相符；本項於段末上傳時寫入",
+    "reported_at_verdict_pickup_087": "msg-087：實際 claude-sonnet-5-6 / high（2026-12-24T13:57Z 依本地對話紀錄查得，上傳前 13:59Z 再查相符），與指定相符；本項於返工上傳時寫入"
    }
   ]
  },
@@ -983,7 +984,44 @@
     "self_found": "上傳前自查另改：改寫預述下文的法義約50處（呼告句為多）；自動補名相字面誤配6處排除（善人一方、讓人一時配到人一，遺漏配到漏，聲聞兩土配到聲聞）；182初稿以「開除」釋開權顯實，改為開決；六種震動名相用字統一；四味教名相改寫；建檔時移除不在本句摘錄的引據；184批經文「師子月等五百比丘、尼思佛等五百優婆塞」斷句有誤，直譯依「五百比丘尼、思佛等五百優婆塞」讀",
     "limits": "不少句初稿低於字數下限，以追加觀察句補足，屬引申或套語者未逐句重審；偈頌與呼告多不掛大師歸屬，insufficient_excerpt 句數偏多；直譯於撰寫時對經文寫成，本段未另做整段二次通讀，白話亦未整段通讀；法數首見以數詞樣式掃描加目視，可能有遺漏；異文句依大正藏經文翻譯，法義不加版本說明",
     "alignment_selfcheck": "引據 129 條以句文與引文並列方式目視回對一遍（長引文僅看首尾），另以腳本查逐字、品範圍；186批第3、5句、190批第10句、199批第7句所引屬分段標示性判語，請留意是否視為段位總判；未逐條重讀引文所在段落全文",
-    "characterisation_selfcheck": "引據定性於上述目視回對時一併看過；屬目視判斷，非機械驗證"
+    "characterisation_selfcheck": "引據定性於上述目視回對時一併看過；屬目視判斷，非機械驗證",
+    "rework_msg_087": {
+     "actual_model": "Sonnet 5.6 / High",
+     "batches": [
+      "190",
+      "194",
+      "195",
+      "196",
+      "200"
+     ],
+     "attribution_gate": [
+      "掃描 3000 句（第1至10段合併）",
+      "C 無內容歸屬尾巴：0 句",
+      "A 無引據卻有歸屬：0 句",
+      "R 重複歸屬尾巴（>=3 句）：0 種",
+      "閘門通過"
+     ],
+     "counts_rework_batches": "75 句；點名歸屬 27 句、無引據歸屬 0 句；引據 27 條（逐字回對本句摘錄 26/27，另 1 條依裁決取自鄰句）；insufficient_excerpt 48 句",
+     "counts_segment10": "300 句；點名歸屬 109 句、無引據歸屬 0 句；引據 127 條（逐字回對本句摘錄 126/127，另 1 條依裁決取自鄰句）；insufficient_excerpt 191 句",
+     "verdict_items_fixed": [
+      "190 p0060_s004：七寶改列金、銀、琉璃、硨磲、瑪瑙、珍珠、玫瑰",
+      "194 p0072_s010：法義與引據補「諸經隔偏之圓，如銀輪王……」，名相補銀輪王、鐵輪王、銅輪王、隔偏之圓、定性二乘，三諦列空假中（金輪王在下句名相）",
+      "195 p0072_s020：刪蕅益引據與「果第一」敘述，只就佛為諸法王立論；引據移至 p0072_s021（見 verdict_item_3_note）",
+      "196 p0074_s014：改為總結持經菩薩所成就，收攝聞品、受持、往生、得忍、諸佛護念，刪藥王本事回顧",
+      "200 p0011_s003：刪智顗引據與二家並稱，只留蕅益 X32n0616#3617"
+     ],
+     "verdict_item_3_note": "X32n0616#3556 只附在 p0072_s020 的輸入判釋段；p0072_s021 所附 o 段為王喻配教（#3546–3548）。依裁決移至 s021，supports 標明判釋段取自鄰句（手冊第69條）。機械閘若只比對本句摘錄，此 1 條會報不符",
+     "self_check_other": [
+      "194批第1句：名相七寶同型錯誤（玻璃、赤珠）一併改為本經七項",
+      "200批第2句：名相七寶原只舉三項，補足七項",
+      "190批第10句：撤吉藏「國土中前明無穢……」引據（分科判語不掛單句）",
+      "190批第3、8句，194批第2句，196批第10、15句：改寫預述或含糊承接之語",
+      "194批第5句：名相十寶山列目註明依引文所稱《華嚴經》"
+     ],
+     "same_error_outside_returned_batches": "名相以「赤珠」列七寶另見第030、038、040、044批（早段已通過批），裁決未列，未改，請組裝時一併修或指示重交",
+     "alignment_selfcheck": "五批改動句的引據與法義並列目視回對；屬目視判斷，非機械驗證",
+     "characterisation_selfcheck": "五批查法數列目、配教列舉、段總判掛單句、指代對象；未改動句未重新逐句比對直譯與白話"
+    }
    }
   },
   {
@@ -2715,8 +2753,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-190.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-086 續跑第10段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-087 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "191": {
    "segment": 10,
@@ -2751,8 +2789,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-194.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-086 續跑第10段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-087 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "195": {
    "segment": 10,
@@ -2760,8 +2798,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-195.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-086 續跑第10段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-087 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "196": {
    "segment": 10,
@@ -2769,8 +2807,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-196.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-086 續跑第10段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-087 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "197": {
    "segment": 10,
@@ -2805,8 +2843,8 @@
    "status": "done",
    "output_file": "output/fahua/out-batch-200.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "msg-086 續跑第10段（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
+   "retries": 1,
+   "note": "msg-087 返工（Sonnet 5.6 High）；歸屬閘門 A=0 C=0 R=0"
   },
   "201": {
    "segment": 11,
