@@ -9,14 +9,16 @@
  "start_batch": 1,
  "total_batches": 15,
  "total_sentences_to_translate": 428,
- "state": "awaiting_checkpoint",
+ "state": "reworking",
  "current_segment": 1,
- "last_msg_read": 4,
+ "last_msg_read": 6,
  "read_msgs": [
   1,
   2,
   3,
-  4
+  4,
+  5,
+  6
  ],
  "segments": [
   {
@@ -162,13 +164,13 @@
   }
  },
  "status": {
-  "state": "waiting_verdict",
+  "state": "working",
   "sutra": "梵網經菩薩戒本",
   "segment": 1,
-  "translated_batches": "001-015",
-  "waiting_for": "梵網經菩薩戒本整部裁決（序號 > 4）",
+  "translated_batches": "001-015（返工第1、2、3、5、6批）",
+  "waiting_for": "",
   "question": "",
   "model_report": "Gemini Medium",
-  "updated_at": "2026-12-25T21:15:00+08:00"
+  "updated_at": "2026-12-25T21:20:00+08:00"
  }
 }
