@@ -9,7 +9,7 @@
  "start_batch": 1,
  "total_batches": 4,
  "total_sentences_to_translate": 116,
- "state": "not_started",
+ "state": "running",
  "current_segment": 1,
  "last_msg_read": 2,
  "read_msgs": [
@@ -24,7 +24,7 @@
     1,
     4
    ],
-   "status": "pending",
+   "status": "in_progress",
    "checkpoint": null
   }
  ],
@@ -63,13 +63,13 @@
   }
  },
  "status": {
-  "state": "waiting_input",
+  "state": "working",
   "sutra": "佛說阿彌陀經",
   "segment": 1,
   "translated_batches": "",
-  "waiting_for": "使用者在 P620 切換 neon-six-sutras 分支並貼開工文",
+  "waiting_for": "",
   "question": "",
-  "model_report": "Gemini Medium（待開工回報實際值）",
-  "updated_at": "2026-12-25T19:00:00+08:00"
+  "model_report": "Gemini Medium",
+  "updated_at": "2026-12-25T19:29:00+08:00"
  }
 }
