@@ -9,7 +9,7 @@
  "start_batch": 1,
  "total_batches": 8,
  "total_sentences_to_translate": 227,
- "state": "running",
+ "state": "awaiting_checkpoint",
  "current_segment": 1,
  "last_msg_read": 3,
  "read_msgs": [
@@ -25,84 +25,96 @@
     1,
     8
    ],
-   "status": "in_progress",
-   "checkpoint": null
+   "status": "checkpoint",
+   "checkpoint": {
+    "completed_at": "2026-12-25T20:25:00+08:00",
+    "batches_done": 8,
+    "batches_failed": 0,
+    "sentences_translated": 227,
+    "attribution_gate": {
+     "scanned": 227,
+     "A": 0,
+     "C": 0,
+     "R": 0,
+     "exit_code": 0
+    }
+   }
   }
  ],
  "batches": {
   "001": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-001.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
   },
   "002": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-002.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
   },
   "003": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-003.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
   },
   "004": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-004.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
   },
   "005": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-005.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
   },
   "006": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-006.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
   },
   "007": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-007.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
   },
   "008": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-008.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
   }
  },
  "status": {
-  "state": "working",
+  "state": "waiting_verdict",
   "sutra": "藥師琉璃光如來本願功德經",
   "segment": 1,
-  "translated_batches": "",
-  "waiting_for": "",
+  "translated_batches": "001-008",
+  "waiting_for": "藥師琉璃光如來本願功德經整部裁決（序號 > 3）",
   "question": "",
   "model_report": "Gemini Medium",
-  "updated_at": "2026-12-25T19:55:00+08:00"
+  "updated_at": "2026-12-25T20:25:00+08:00"
  }
 }
