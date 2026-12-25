@@ -3,9 +3,9 @@
  "sutra_name": "大方廣佛華嚴經",
  "version_id": "v4_claude_1",
  "state": "awaiting_verdict",
- "current_segment": 1,
+ "current_segment": 11,
  "queue_note": "Claude 佇列：妙法蓮華經完成後接大方廣佛華嚴經（使用者 2026-12-24 22:36 定案；2026-12-25 04:44 裁示等補完澄觀《鈔》摘錄再開工，摘錄已補完、任務包本機備妥）；驗收節奏第一輪單段驗品質、之後 10 段一輪（2026-12-24 附條件同意、量測成立）；開工由開工訊息觸發，未收到開工訊息前不得處理本經任何批次；主輔分工 2026-12-25 04:58 使用者定案：澄觀《疏》＋《鈔》與憨山《綱要》雙主註，李通玄合論降輔參",
- "last_msg_read": 93,
+ "last_msg_read": 94,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -25,6 +25,13 @@
     "actual_effort": "High",
     "reported_at_segment_start": "接 msg-093 時查得 claude-sonnet-5-6 / high，與指定相符，改稿前回報",
     "reported_at_upload": "2026-12-24T21:51Z 重交前再查 claude-sonnet-5-6 / high，相符"
+   },
+   {
+    "segment": "2-11",
+    "actual_model": "Sonnet 5.6",
+    "actual_effort": "High",
+    "reported_at_segment_start": "接 msg-094 後本輪續作期間查得 claude-sonnet-5-6 / high，與指定相符",
+    "reported_at_upload": "2026-12-25T02:24Z 上傳前再查 claude-sonnet-5-6 / high，相符"
    }
   ]
  },
@@ -108,7 +115,27 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 216 條；有引據句 138；insufficient_excerpt 162 句；無引據歸屬 0 句",
+    "round": {
+     "range": "第2–11段（第21–220批，3,000句）整輪交付",
+     "attribution_gate": [
+      "掃描 3300 句",
+      "C 無內容歸屬尾巴：0 句 → []",
+      "A 無引據卻有歸屬：0 句 → []",
+      "R 重複歸屬尾巴（>=3 句）：0 種",
+      "閘門通過：無引據歸屬 0 句。",
+      "exit 0"
+     ],
+     "totals": "引據 1498 條；有引據句 1111；insufficient_excerpt 1889 句；無引據歸屬 0 句",
+     "self_check": "逐批建檔檢查（字數帶、引文在摘錄內且為完整句、全稱點名、簡體、句號與句數對齊、法義開頭每段至多2次）全過；歸屬閘門全目錄 A=0 C=0 R=0；引文是否支持法義主張屬生成端判斷，非機器保證",
+     "changes": [
+      "上傳前清掉呼告／承接句中預告後文的說法與推想式湊字句，改以承前定位與本句所載內容"
+     ],
+     "limits": "insufficient_excerpt 比例高（1889/3000），多為名號、眾名、偈頌與呼告句無逐句判釋；名號列舉句與呼告句法義句式重複度高（第21–220批有 200 餘句含重複三次以上的法義分句），驗收可能判為套式"
+    }
+   }
   },
   {
    "segment": 3,
@@ -118,7 +145,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 127 條；有引據句 91；insufficient_excerpt 209 句；無引據歸屬 0 句"
+   }
   },
   {
    "segment": 4,
@@ -128,7 +158,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 215 條；有引據句 181；insufficient_excerpt 119 句；無引據歸屬 0 句"
+   }
   },
   {
    "segment": 5,
@@ -138,7 +171,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 213 條；有引據句 168；insufficient_excerpt 132 句；無引據歸屬 0 句"
+   }
   },
   {
    "segment": 6,
@@ -148,7 +184,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 254 條；有引據句 171；insufficient_excerpt 129 句；無引據歸屬 0 句"
+   }
   },
   {
    "segment": 7,
@@ -158,7 +197,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 200 條；有引據句 131；insufficient_excerpt 169 句；無引據歸屬 0 句"
+   }
   },
   {
    "segment": 8,
@@ -168,7 +210,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 56 條；有引據句 42；insufficient_excerpt 258 句；無引據歸屬 0 句"
+   }
   },
   {
    "segment": 9,
@@ -178,7 +223,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 39 條；有引據句 38；insufficient_excerpt 262 句；無引據歸屬 0 句"
+   }
   },
   {
    "segment": 10,
@@ -188,7 +236,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 78 條；有引據句 67；insufficient_excerpt 233 句；無引據歸屬 0 句"
+   }
   },
   {
    "segment": 11,
@@ -198,7 +249,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 100 條；有引據句 84；insufficient_excerpt 216 句；無引據歸屬 0 句"
+   }
   },
   {
    "segment": 12,
@@ -1195,1802 +1249,1802 @@
   "0021": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0021.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據13 insufficient8"
   },
   "0022": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0022.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據21 insufficient4"
   },
   "0023": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0023.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient12"
   },
   "0024": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0024.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0025": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0025.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據15 insufficient7"
   },
   "0026": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0026.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient11"
   },
   "0027": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0027.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient13"
   },
   "0028": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0028.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據11 insufficient8"
   },
   "0029": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0029.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient11"
   },
   "0030": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0030.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據20 insufficient3"
   },
   "0031": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0031.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據16 insufficient6"
   },
   "0032": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0032.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient11"
   },
   "0033": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0033.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據14 insufficient3"
   },
   "0034": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0034.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient10"
   },
   "0035": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0035.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0036": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0036.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據15 insufficient5"
   },
   "0037": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0037.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient8"
   },
   "0038": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0038.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據13 insufficient3"
   },
   "0039": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0039.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據21 insufficient1"
   },
   "0040": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0040.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient10"
   },
   "0041": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0041.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient11"
   },
   "0042": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0042.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據15 insufficient2"
   },
   "0043": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0043.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據15 insufficient3"
   },
   "0044": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0044.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0045": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0045.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient14"
   },
   "0046": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0046.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據18 insufficient5"
   },
   "0047": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0047.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient14"
   },
   "0048": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0048.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0049": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0049.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0050": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0050.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0051": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0051.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient9"
   },
   "0052": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0052.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據14 insufficient5"
   },
   "0053": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0053.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0054": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0054.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據11 insufficient8"
   },
   "0055": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0055.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據20 insufficient1"
   },
   "0056": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0056.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient14"
   },
   "0057": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0057.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據11 insufficient5"
   },
   "0058": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0058.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0059": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0059.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0060": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0060.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0061": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0061.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0062": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0062.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient14"
   },
   "0063": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0063.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0064": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0064.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據14 insufficient5"
   },
   "0065": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0065.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據16 insufficient1"
   },
   "0066": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0066.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0067": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0067.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據10 insufficient5"
   },
   "0068": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0068.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient10"
   },
   "0069": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0069.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據16 insufficient4"
   },
   "0070": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0070.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據21 insufficient2"
   },
   "0071": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0071.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據11 insufficient5"
   },
   "0072": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0072.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據16 insufficient1"
   },
   "0073": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0073.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據16 insufficient1"
   },
   "0074": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0074.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據17 insufficient0"
   },
   "0075": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0075.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據15 insufficient1"
   },
   "0076": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0076.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0077": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0077.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據14 insufficient1"
   },
   "0078": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0078.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據14 insufficient1"
   },
   "0079": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0079.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據16 insufficient2"
   },
   "0080": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0080.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0081": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0081.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient12"
   },
   "0082": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0082.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據14 insufficient4"
   },
   "0083": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0083.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0084": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0084.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0085": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0085.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient7"
   },
   "0086": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0086.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據13 insufficient5"
   },
   "0087": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0087.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據13 insufficient8"
   },
   "0088": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0088.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient9"
   },
   "0089": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0089.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據15 insufficient2"
   },
   "0090": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0090.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據12 insufficient3"
   },
   "0091": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0091.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據13 insufficient2"
   },
   "0092": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0092.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據12 insufficient3"
   },
   "0093": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0093.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據14 insufficient3"
   },
   "0094": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0094.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據17 insufficient1"
   },
   "0095": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0095.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據19 insufficient0"
   },
   "0096": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0096.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據24 insufficient2"
   },
   "0097": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0097.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient11"
   },
   "0098": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0098.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient12"
   },
   "0099": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0099.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據10 insufficient7"
   },
   "0100": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0100.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient11"
   },
   "0101": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0101.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據17 insufficient0"
   },
   "0102": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0102.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據11 insufficient8"
   },
   "0103": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0103.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient14"
   },
   "0104": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0104.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient14"
   },
   "0105": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0105.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據13 insufficient10"
   },
   "0106": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0106.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據18 insufficient5"
   },
   "0107": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0107.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據17 insufficient3"
   },
   "0108": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0108.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據12 insufficient5"
   },
   "0109": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0109.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據11 insufficient7"
   },
   "0110": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0110.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient10"
   },
   "0111": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0111.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據10 insufficient9"
   },
   "0112": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0112.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據11 insufficient5"
   },
   "0113": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0113.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient12"
   },
   "0114": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0114.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據20 insufficient4"
   },
   "0115": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0115.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據19 insufficient2"
   },
   "0116": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0116.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據17 insufficient1"
   },
   "0117": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0117.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據17 insufficient3"
   },
   "0118": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0118.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據20 insufficient2"
   },
   "0119": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0119.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據15 insufficient2"
   },
   "0120": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0120.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient13"
   },
   "0121": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0121.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0122": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0122.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0123": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0123.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據17 insufficient3"
   },
   "0124": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0124.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據15 insufficient2"
   },
   "0125": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0125.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據17 insufficient4"
   },
   "0126": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0126.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據22 insufficient4"
   },
   "0127": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0127.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient10"
   },
   "0128": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0128.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據23 insufficient2"
   },
   "0129": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0129.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據11 insufficient5"
   },
   "0130": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0130.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據13 insufficient6"
   },
   "0131": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0131.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient8"
   },
   "0132": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0132.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0133": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0133.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0134": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0134.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據10 insufficient7"
   },
   "0135": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0135.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據11 insufficient9"
   },
   "0136": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0136.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據16 insufficient6"
   },
   "0137": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0137.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據10 insufficient11"
   },
   "0138": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0138.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據11 insufficient8"
   },
   "0139": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0139.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient12"
   },
   "0140": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0140.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0141": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0141.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據13 insufficient8"
   },
   "0142": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0142.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient10"
   },
   "0143": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0143.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0144": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0144.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient14"
   },
   "0145": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0145.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient9"
   },
   "0146": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0146.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0147": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0147.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0148": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0148.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient9"
   },
   "0149": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0149.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0150": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0150.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0151": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0151.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0152": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0152.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0153": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0153.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0154": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0154.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0155": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0155.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0156": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0156.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0157": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0157.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0158": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0158.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0159": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0159.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0160": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0160.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0161": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0161.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0162": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0162.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0163": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0163.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0164": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0164.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0165": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0165.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0166": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0166.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0167": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0167.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0168": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0168.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0169": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0169.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0170": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0170.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0171": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0171.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient8"
   },
   "0172": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0172.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0173": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0173.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient9"
   },
   "0174": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0174.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0175": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0175.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0176": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0176.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0177": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0177.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0178": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0178.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0179": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0179.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0180": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0180.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0181": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0181.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0182": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0182.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0183": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0183.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0184": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0184.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0185": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0185.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0186": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0186.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0187": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0187.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0188": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0188.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據14 insufficient4"
   },
   "0189": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0189.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據18 insufficient0"
   },
   "0190": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0190.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient8"
   },
   "0191": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0191.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0192": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0192.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0193": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0193.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0194": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0194.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0195": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0195.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient11"
   },
   "0196": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0196.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0197": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0197.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0198": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0198.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient9"
   },
   "0199": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0199.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0200": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0200.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient9"
   },
   "0201": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0201.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0202": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0202.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0203": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0203.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient10"
   },
   "0204": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0204.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0205": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0205.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據11 insufficient6"
   },
   "0206": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0206.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient7"
   },
   "0207": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0207.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0208": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0208.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient10"
   },
   "0209": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0209.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據10 insufficient5"
   },
   "0210": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0210.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據14 insufficient4"
   },
   "0211": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0211.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient11"
   },
   "0212": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0212.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0213": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0213.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient11"
   },
   "0214": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0214.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0215": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0215.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0216": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0216.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0217": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0217.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0218": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0218.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0219": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0219.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient11"
   },
   "0220": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-0220.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0221": {
    "segment": 12,
