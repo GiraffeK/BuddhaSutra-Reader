@@ -2,7 +2,7 @@
  "sutra_id": "T10n0279",
  "sutra_name": "大方廣佛華嚴經",
  "version_id": "v4_claude_1",
- "state": "rework",
+ "state": "awaiting_verdict",
  "current_segment": "41",
  "queue_note": "Claude 佇列：妙法蓮華經完成後接大方廣佛華嚴經（使用者 2026-12-24 22:36 定案；2026-12-25 04:44 裁示等補完澄觀《鈔》摘錄再開工，摘錄已補完、任務包本機備妥）；驗收節奏第一輪單段驗品質、之後 10 段一輪（2026-12-24 附條件同意、量測成立）；開工由開工訊息觸發，未收到開工訊息前不得處理本經任何批次；主輔分工 2026-12-25 04:58 使用者定案：澄觀《疏》＋《鈔》與憨山《綱要》雙主註，李通玄合論降輔參",
  "last_msg_read": "101",
@@ -78,7 +78,8 @@
     "rework_of": "msg-101",
     "actual_model": "Sonnet 5.6",
     "actual_effort": "High",
-    "reported_at_segment_start": "2026-12-26T00:02:09+08:00 接 msg-101 時查得 claude-sonnet-5-6 / high，與指定相符，改稿前回報"
+    "reported_at_segment_start": "2026-12-26T00:02:09+08:00 接 msg-101 時查得 claude-sonnet-5-6 / high，與指定相符，改稿前回報",
+    "reported_at_upload": "2026-12-26T00:03:52+08:00 重交前再查 claude-sonnet-5-6 / high，相符；無模型切換"
    }
   ]
  },
@@ -758,7 +759,20 @@
    "sentence_count": 300,
    "status": "submitted",
    "report": {
-    "counts": "300 句；引據 295 條；有引據句 190；insufficient_excerpt 110 句；無引據歸屬 0 句"
+    "counts": "300 句；引據 295 條；有引據句 190；insufficient_excerpt 110 句；無引據歸屬 0 句",
+    "rework_msg101": {
+     "range": "只重譯第754批（15句；引據 19 條、insufficient_excerpt 7 句）",
+     "attribution_gate": "全目錄12,300句 A=0 C=0 R=0，exit 0",
+     "fixed": "T10n0279_037_p0031_s004 所在之本批第9句：法義引文「貧病」改回摘錄原文「貪病」",
+     "self_check": [
+      "法義內引文改字：引號內字串逐一回對引據、本句、鄰句經文；另改本批第4句（合併兩句經文加引號）、第9句（「未超煩惱行」非原文）",
+      "歸屬超出引文：第3句刪去澄觀引文後接的「前六地染相易見，後三地清淨可知」，只複述引文所言",
+      "引據對位：第12句《鈔》引句由釋法說二因者改為同段直接釋合喻「以喻七地乘波羅蜜乘……」",
+      "無引據掛歸屬：0 句",
+      "前次回饋同型：第2、14句刪預告下文；第1、2、4、5、6句刪法義內「引號」等標點說明"
+     ],
+     "disclosure": "本批以外第621–820批另有156句法義提及「引號」（依裁決未動未重傳，供組裝端處理）"
+    }
    }
   },
   {
@@ -8095,8 +8109,8 @@
    "status": "submitted",
    "output_file": "output/huayan/out-batch-0754.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據19 insufficient7"
+   "retries": 1,
+   "note": "第101號返工重交（Sonnet 5.6 High）；引據19 insufficient7"
   },
   "0755": {
    "segment": 38,
@@ -17811,12 +17825,12 @@
   }
  },
  "status": {
-  "state": "working",
+  "state": "waiting_verdict",
   "segment": "第32-41段返工第754批",
-  "batches_done": "621-820 已上傳，754 返工中",
-  "waiting_for": "",
+  "batches_done": "621-820 已上傳，754 返工重交",
+  "waiting_for": "第754批重譯驗收裁決（第102號起）",
   "question": "",
-  "updated_at": "2026-12-26T00:02:09+08:00",
+  "updated_at": "2026-12-26T00:03:52+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
