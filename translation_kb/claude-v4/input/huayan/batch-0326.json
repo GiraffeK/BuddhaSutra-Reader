@@ -1,0 +1,892 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T10n0279",
+ "sutra_name": "大方廣佛華嚴經",
+ "batch_no": 326,
+ "segment": 17,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T10n0279_017_p0006_s009",
+  "T10n0279_017_p0006_s023"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "v3-materials+chao-t1736-20261225",
+ "sentences": [
+  {
+   "sentence_id": "T10n0279_017_p0006_s009",
+   "fascicle": 17,
+   "source_text": "若語業是梵行者，梵行則是起居問訊、略說、廣說、諭說、直說、讚說、毀說、安立說、隨俗說、顯了說。",
+   "prev_source": "若語是梵行者，梵行則是音聲風息、唇舌喉吻、吐納抑縱、高低清濁。",
+   "next_source": "若意是梵行者，梵行則應是覺、是觀、是分別、是種種分別、是憶念、是種種憶念、是思惟、是種種思惟、是幻術、是眠夢。",
+   "sentence_type": "列舉句",
+   "type_reason": "列舉訊號（頓號/數詞）密集，逐項交代",
+   "char_band": [
+    120,
+    260
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T1736_012_p0023",
+       "text": "疏「小乘三者」下，第二雙釋。先釋小乘，中二：先總徵；疏「一云」下，後別釋，三釋即為三別。今初。「語業為體」，是標，語即聲也。「謂佛語言」下，別顯其相。謂唱號言詞評量論說。言「語音」者，謂如宮商角徵羽等，亦如西方十四音，即阿上聲也，阿去聲等也。言「語路」者，言所行處。《瑜伽》九十三云「有情增語，即是語路。」然《瑜伽》釋增語，有二義：一云增語是名，名能詮表，增勝於語。二云有說意識名為增語。今小乘不取於名，正用意識是語行處，亦是脣舌等。言「語業」者，即有業用。如惡言既為惡業用，佛之善言即善業用。故〈梵行品〉云「若語是梵行者，梵行則是音聲風息、脣舌喉吻吐納、抑縱高低清濁。」此即語音語路。又云「若語業是梵行者，當知梵行則是起居問訊、略說廣說、喻說直說、讚說毀說、隨俗說、安立說、顯了說。」斯即語業。言「語表」者，表亦是業，然業有表無表別，故今但云表者。《婆沙》一百二十六亦云「但言語表而非無表者，令他生正解故、耳識所取故。又二識所取，無表唯一故。又三無數劫求此表故。」疏「是謂佛教」者，結也，正出其意。今知教體而云佛教者，一依根本故、二依相似故、三依隨順故。佛依如是名句文身四法而說，今亦隨之故。"
+      }
+     ]
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0021",
+       "text": "「若語是梵行者，梵行則是音聲、風息、脣舌、喉吻、吐納、抑縱、高低、清濁。若語業是梵行者，梵行則是起居、問訊、略說、廣說、喻說、直說、讚說、毀說、安立說、隨俗說、顯了說。」"
+      },
+      {
+       "paragraph_ref": "X0240_017_p0017",
+       "text": "「若身是梵行者，當知梵行則為非善、則為非法、則為渾濁、則為臭惡、則為不淨、則為可厭、則為違逆、則為雜染、則為死屍、則為蟲聚。若身業是梵行者，梵行則是行住坐臥、左右顧視、屈申俯仰。」"
+      },
+      {
+       "paragraph_ref": "X0240_017_p0025",
+       "text": "「若意是梵行者，梵行則應是覺、是觀，是分別、是種種分別，是憶念、是種種憶念，是思惟、是種種思惟，是幻術、是眠夢。若意業是梵行者，當知梵行則是思想、寒熱、饑渴、苦惱、憂喜。」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s010",
+   "fascicle": 17,
+   "source_text": "若意是梵行者，梵行則應是覺、是觀、是分別、是種種分別、是憶念、是種種憶念、是思惟、是種種思惟、是幻術、是眠夢。",
+   "prev_source": "若語業是梵行者，梵行則是起居問訊、略說、廣說、諭說、直說、讚說、毀說、安立說、隨俗說、顯了說。",
+   "next_source": "若意業是梵行者，當知梵行則是思想、寒熱、飢渴、苦樂、憂喜。",
+   "sentence_type": "列舉句",
+   "type_reason": "列舉訊號（頓號/數詞）密集，逐項交代",
+   "char_band": [
+    120,
+    260
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T1735_019_p0016",
+       "text": "第五觀意十事。覺是尋求、觀是伺察，覺麁觀細是不定法。言分別者，以慧揀擇，三分別中是自性分別，七分別中任運分別。種種分別者，三中隨念計度故。七中餘六，謂有相無相、尋求伺察、染污不染污故。憶念者，追憶曾習，唯緣過去。思惟者，以慧籌度通去來今，並有一多，各成二種。上六皆別境攝。種種憶念，義兼惡作。幻術，通思通念。眠是不定，意識亦行，但取境昧略。輕眠有夢，亦通善惡覺之勢故。此十是心所，不離心故，同名意也。徵破準前。"
+      }
+     ]
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T1736_012_p0023",
+       "text": "疏「小乘三者」下，第二雙釋。先釋小乘，中二：先總徵；疏「一云」下，後別釋，三釋即為三別。今初。「語業為體」，是標，語即聲也。「謂佛語言」下，別顯其相。謂唱號言詞評量論說。言「語音」者，謂如宮商角徵羽等，亦如西方十四音，即阿上聲也，阿去聲等也。言「語路」者，言所行處。《瑜伽》九十三云「有情增語，即是語路。」然《瑜伽》釋增語，有二義：一云增語是名，名能詮表，增勝於語。二云有說意識名為增語。今小乘不取於名，正用意識是語行處，亦是脣舌等。言「語業」者，即有業用。如惡言既為惡業用，佛之善言即善業用。故〈梵行品〉云「若語是梵行者，梵行則是音聲風息、脣舌喉吻吐納、抑縱高低清濁。」此即語音語路。又云「若語業是梵行者，當知梵行則是起居問訊、略說廣說、喻說直說、讚說毀說、隨俗說、安立說、顯了說。」斯即語業。言「語表」者，表亦是業，然業有表無表別，故今但云表者。《婆沙》一百二十六亦云「但言語表而非無表者，令他生正解故、耳識所取故。又二識所取，無表唯一故。又三無數劫求此表故。」疏「是謂佛教」者，結也，正出其意。今知教體而云佛教者，一依根本故、二依相似故、三依隨順故。佛依如是名句文身四法而說，今亦隨之故。"
+      }
+     ]
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0025",
+       "text": "「若意是梵行者，梵行則應是覺、是觀，是分別、是種種分別，是憶念、是種種憶念，是思惟、是種種思惟，是幻術、是眠夢。若意業是梵行者，當知梵行則是思想、寒熱、饑渴、苦惱、憂喜。」"
+      },
+      {
+       "paragraph_ref": "X0240_017_p0017",
+       "text": "「若身是梵行者，當知梵行則為非善、則為非法、則為渾濁、則為臭惡、則為不淨、則為可厭、則為違逆、則為雜染、則為死屍、則為蟲聚。若身業是梵行者，梵行則是行住坐臥、左右顧視、屈申俯仰。」"
+      },
+      {
+       "paragraph_ref": "X0240_017_p0021",
+       "text": "「若語是梵行者，梵行則是音聲、風息、脣舌、喉吻、吐納、抑縱、高低、清濁。若語業是梵行者，梵行則是起居、問訊、略說、廣說、喻說、直說、讚說、毀說、安立說、隨俗說、顯了說。」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s011",
+   "fascicle": 17,
+   "source_text": "若意業是梵行者，當知梵行則是思想、寒熱、飢渴、苦樂、憂喜。",
+   "prev_source": "若意是梵行者，梵行則應是覺、是觀、是分別、是種種分別、是憶念、是種種憶念、是思惟、是種種思惟、是幻術、是眠夢。",
+   "next_source": "若佛是梵行者，為色是佛耶？",
+   "sentence_type": "列舉句",
+   "type_reason": "列舉訊號（頓號/數詞）密集，逐項交代",
+   "char_band": [
+    120,
+    260
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T1736_012_p0023",
+       "text": "疏「小乘三者」下，第二雙釋。先釋小乘，中二：先總徵；疏「一云」下，後別釋，三釋即為三別。今初。「語業為體」，是標，語即聲也。「謂佛語言」下，別顯其相。謂唱號言詞評量論說。言「語音」者，謂如宮商角徵羽等，亦如西方十四音，即阿上聲也，阿去聲等也。言「語路」者，言所行處。《瑜伽》九十三云「有情增語，即是語路。」然《瑜伽》釋增語，有二義：一云增語是名，名能詮表，增勝於語。二云有說意識名為增語。今小乘不取於名，正用意識是語行處，亦是脣舌等。言「語業」者，即有業用。如惡言既為惡業用，佛之善言即善業用。故〈梵行品〉云「若語是梵行者，梵行則是音聲風息、脣舌喉吻吐納、抑縱高低清濁。」此即語音語路。又云「若語業是梵行者，當知梵行則是起居問訊、略說廣說、喻說直說、讚說毀說、隨俗說、安立說、顯了說。」斯即語業。言「語表」者，表亦是業，然業有表無表別，故今但云表者。《婆沙》一百二十六亦云「但言語表而非無表者，令他生正解故、耳識所取故。又二識所取，無表唯一故。又三無數劫求此表故。」疏「是謂佛教」者，結也，正出其意。今知教體而云佛教者，一依根本故、二依相似故、三依隨順故。佛依如是名句文身四法而說，今亦隨之故。"
+      }
+     ]
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0025",
+       "text": "「若意是梵行者，梵行則應是覺、是觀，是分別、是種種分別，是憶念、是種種憶念，是思惟、是種種思惟，是幻術、是眠夢。若意業是梵行者，當知梵行則是思想、寒熱、饑渴、苦惱、憂喜。」"
+      },
+      {
+       "paragraph_ref": "X0240_017_p0017",
+       "text": "「若身是梵行者，當知梵行則為非善、則為非法、則為渾濁、則為臭惡、則為不淨、則為可厭、則為違逆、則為雜染、則為死屍、則為蟲聚。若身業是梵行者，梵行則是行住坐臥、左右顧視、屈申俯仰。」"
+      },
+      {
+       "paragraph_ref": "X0240_017_p0021",
+       "text": "「若語是梵行者，梵行則是音聲、風息、脣舌、喉吻、吐納、抑縱、高低、清濁。若語業是梵行者，梵行則是起居、問訊、略說、廣說、喻說、直說、讚說、毀說、安立說、隨俗說、顯了說。」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s012",
+   "fascicle": 17,
+   "source_text": "若佛是梵行者，為色是佛耶？",
+   "prev_source": "若意業是梵行者，當知梵行則是思想、寒熱、飢渴、苦樂、憂喜。",
+   "next_source": "受是佛耶？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0029",
+       "text": "「若佛是梵行者，為色是佛耶？受是佛耶？想是佛耶？行是佛耶？識是佛耶？為相是佛耶？好是佛耶？神通是佛耶？業行是佛耶？果報是佛耶？」"
+      },
+      {
+       "paragraph_ref": "X0240_017_p0033",
+       "text": "「若法是梵行者，為寂滅是法耶？涅槃是法耶？不生是法耶？不起是法耶？不可說是法耶？無分別是法耶？無所行是法耶？不合集是法耶？不隨順是法耶？無所得是法耶？」"
+      },
+      {
+       "paragraph_ref": "X0240_017_p0037",
+       "text": "「若僧是梵行者，為預流向是僧耶？預流果是僧耶？一來向是僧耶？一來果是僧耶？不還向是僧耶？不還果是僧耶？阿羅漢向是僧耶？阿羅漢果是僧耶？三明是僧耶？六通是僧耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s013",
+   "fascicle": 17,
+   "source_text": "受是佛耶？",
+   "prev_source": "若佛是梵行者，為色是佛耶？",
+   "next_source": "想是佛耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s014",
+   "fascicle": 17,
+   "source_text": "想是佛耶？",
+   "prev_source": "受是佛耶？",
+   "next_source": "行是佛耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s015",
+   "fascicle": 17,
+   "source_text": "行是佛耶？",
+   "prev_source": "想是佛耶？",
+   "next_source": "識是佛耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s016",
+   "fascicle": 17,
+   "source_text": "識是佛耶？",
+   "prev_source": "行是佛耶？",
+   "next_source": "為相是佛耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s017",
+   "fascicle": 17,
+   "source_text": "為相是佛耶？",
+   "prev_source": "識是佛耶？",
+   "next_source": "好是佛耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0029",
+       "text": "「若佛是梵行者，為色是佛耶？受是佛耶？想是佛耶？行是佛耶？識是佛耶？為相是佛耶？好是佛耶？神通是佛耶？業行是佛耶？果報是佛耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s018",
+   "fascicle": 17,
+   "source_text": "好是佛耶？",
+   "prev_source": "為相是佛耶？",
+   "next_source": "神通是佛耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s019",
+   "fascicle": 17,
+   "source_text": "神通是佛耶？",
+   "prev_source": "好是佛耶？",
+   "next_source": "業行是佛耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0029",
+       "text": "「若佛是梵行者，為色是佛耶？受是佛耶？想是佛耶？行是佛耶？識是佛耶？為相是佛耶？好是佛耶？神通是佛耶？業行是佛耶？果報是佛耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s020",
+   "fascicle": 17,
+   "source_text": "業行是佛耶？",
+   "prev_source": "神通是佛耶？",
+   "next_source": "果報是佛耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0029",
+       "text": "「若佛是梵行者，為色是佛耶？受是佛耶？想是佛耶？行是佛耶？識是佛耶？為相是佛耶？好是佛耶？神通是佛耶？業行是佛耶？果報是佛耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s021",
+   "fascicle": 17,
+   "source_text": "果報是佛耶？",
+   "prev_source": "業行是佛耶？",
+   "next_source": "若法是梵行者，為寂滅是法耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0029",
+       "text": "「若佛是梵行者，為色是佛耶？受是佛耶？想是佛耶？行是佛耶？識是佛耶？為相是佛耶？好是佛耶？神通是佛耶？業行是佛耶？果報是佛耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s022",
+   "fascicle": 17,
+   "source_text": "若法是梵行者，為寂滅是法耶？",
+   "prev_source": "果報是佛耶？",
+   "next_source": "涅槃是法耶？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0033",
+       "text": "「若法是梵行者，為寂滅是法耶？涅槃是法耶？不生是法耶？不起是法耶？不可說是法耶？無分別是法耶？無所行是法耶？不合集是法耶？不隨順是法耶？無所得是法耶？」"
+      },
+      {
+       "paragraph_ref": "X0240_017_p0029",
+       "text": "「若佛是梵行者，為色是佛耶？受是佛耶？想是佛耶？行是佛耶？識是佛耶？為相是佛耶？好是佛耶？神通是佛耶？業行是佛耶？果報是佛耶？」"
+      },
+      {
+       "paragraph_ref": "X0240_017_p0037",
+       "text": "「若僧是梵行者，為預流向是僧耶？預流果是僧耶？一來向是僧耶？一來果是僧耶？不還向是僧耶？不還果是僧耶？阿羅漢向是僧耶？阿羅漢果是僧耶？三明是僧耶？六通是僧耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s023",
+   "fascicle": 17,
+   "source_text": "涅槃是法耶？",
+   "prev_source": "若法是梵行者，為寂滅是法耶？",
+   "next_source": "不生是法耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0033",
+       "text": "「若法是梵行者，為寂滅是法耶？涅槃是法耶？不生是法耶？不起是法耶？不可說是法耶？無分別是法耶？無所行是法耶？不合集是法耶？不隨順是法耶？無所得是法耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  }
+ ],
+ "pack_note": "雙主註：澄觀《大方廣佛華嚴經疏》與《大方廣佛華嚴經隨疏演義鈔》管判釋權威（科判體裁、段位總判不得錨定為單句判釋，不得逐項配德），憨山德清《大方廣佛華嚴經綱要》管逐段講解與白話落筆；李通玄《新華嚴經論》降輔參（有摘錄時參考觀行落點，不作歸屬主力，引用須標明輔參）。雙主註歸屬須逐條回對摘錄原文；點名須寫書名全稱，點名與引據逐師對齊，疏、鈔、綱要、合論四家引文不得互換歸屬；無引據不得掛歸屬，摘錄無判釋句標 insufficient_excerpt、法義只作承前定位，不得追加無據觀察句湊字數。列舉第一次窮舉：法數總名於本經第一次出現須逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯。列舉自檢逐項列明、不得模板填空。不給舊譯文，不得沿用舊稿措辭。"
+}

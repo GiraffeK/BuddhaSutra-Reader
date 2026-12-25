@@ -1,0 +1,883 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T10n0279",
+ "sutra_name": "大方廣佛華嚴經",
+ "batch_no": 328,
+ "segment": 17,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T10n0279_017_p0006_s039",
+  "T10n0279_017_p0006_s053"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "v3-materials+chao-t1736-20261225",
+ "sentences": [
+  {
+   "sentence_id": "T10n0279_017_p0006_s039",
+   "fascicle": 17,
+   "source_text": "六通是僧耶？",
+   "prev_source": "三明是僧耶？",
+   "next_source": "若戒是梵行者，為壇場是戒耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0037",
+       "text": "「若僧是梵行者，為預流向是僧耶？預流果是僧耶？一來向是僧耶？一來果是僧耶？不還向是僧耶？不還果是僧耶？阿羅漢向是僧耶？阿羅漢果是僧耶？三明是僧耶？六通是僧耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s040",
+   "fascicle": 17,
+   "source_text": "若戒是梵行者，為壇場是戒耶？",
+   "prev_source": "六通是僧耶？",
+   "next_source": "問清淨是戒耶？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0041",
+       "text": "「若戒是梵行者，為壇場是戒耶？問清淨是戒耶？教威儀是戒耶？三說羯磨是戒耶？和尚是戒耶？阿闍黎是戒耶？剃髮是戒耶？著袈裟衣是戒耶？乞食是戒耶？正命是戒耶？」"
+      },
+      {
+       "paragraph_ref": "X0240_017_p0029",
+       "text": "「若佛是梵行者，為色是佛耶？受是佛耶？想是佛耶？行是佛耶？識是佛耶？為相是佛耶？好是佛耶？神通是佛耶？業行是佛耶？果報是佛耶？」"
+      },
+      {
+       "paragraph_ref": "X0240_017_p0033",
+       "text": "「若法是梵行者，為寂滅是法耶？涅槃是法耶？不生是法耶？不起是法耶？不可說是法耶？無分別是法耶？無所行是法耶？不合集是法耶？不隨順是法耶？無所得是法耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s041",
+   "fascicle": 17,
+   "source_text": "問清淨是戒耶？",
+   "prev_source": "若戒是梵行者，為壇場是戒耶？",
+   "next_source": "教威儀是戒耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0041",
+       "text": "「若戒是梵行者，為壇場是戒耶？問清淨是戒耶？教威儀是戒耶？三說羯磨是戒耶？和尚是戒耶？阿闍黎是戒耶？剃髮是戒耶？著袈裟衣是戒耶？乞食是戒耶？正命是戒耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s042",
+   "fascicle": 17,
+   "source_text": "教威儀是戒耶？",
+   "prev_source": "問清淨是戒耶？",
+   "next_source": "三說羯磨是戒耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0041",
+       "text": "「若戒是梵行者，為壇場是戒耶？問清淨是戒耶？教威儀是戒耶？三說羯磨是戒耶？和尚是戒耶？阿闍黎是戒耶？剃髮是戒耶？著袈裟衣是戒耶？乞食是戒耶？正命是戒耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s043",
+   "fascicle": 17,
+   "source_text": "三說羯磨是戒耶？",
+   "prev_source": "教威儀是戒耶？",
+   "next_source": "和尚是戒耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0041",
+       "text": "「若戒是梵行者，為壇場是戒耶？問清淨是戒耶？教威儀是戒耶？三說羯磨是戒耶？和尚是戒耶？阿闍黎是戒耶？剃髮是戒耶？著袈裟衣是戒耶？乞食是戒耶？正命是戒耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s044",
+   "fascicle": 17,
+   "source_text": "和尚是戒耶？",
+   "prev_source": "三說羯磨是戒耶？",
+   "next_source": "阿闍梨是戒耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0041",
+       "text": "「若戒是梵行者，為壇場是戒耶？問清淨是戒耶？教威儀是戒耶？三說羯磨是戒耶？和尚是戒耶？阿闍黎是戒耶？剃髮是戒耶？著袈裟衣是戒耶？乞食是戒耶？正命是戒耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s045",
+   "fascicle": 17,
+   "source_text": "阿闍梨是戒耶？",
+   "prev_source": "和尚是戒耶？",
+   "next_source": "鬀髮是戒耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s046",
+   "fascicle": 17,
+   "source_text": "鬀髮是戒耶？",
+   "prev_source": "阿闍梨是戒耶？",
+   "next_source": "著袈裟衣是戒耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s047",
+   "fascicle": 17,
+   "source_text": "著袈裟衣是戒耶？",
+   "prev_source": "鬀髮是戒耶？",
+   "next_source": "乞食是戒耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0041",
+       "text": "「若戒是梵行者，為壇場是戒耶？問清淨是戒耶？教威儀是戒耶？三說羯磨是戒耶？和尚是戒耶？阿闍黎是戒耶？剃髮是戒耶？著袈裟衣是戒耶？乞食是戒耶？正命是戒耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s048",
+   "fascicle": 17,
+   "source_text": "乞食是戒耶？",
+   "prev_source": "著袈裟衣是戒耶？",
+   "next_source": "正命是戒耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0041",
+       "text": "「若戒是梵行者，為壇場是戒耶？問清淨是戒耶？教威儀是戒耶？三說羯磨是戒耶？和尚是戒耶？阿闍黎是戒耶？剃髮是戒耶？著袈裟衣是戒耶？乞食是戒耶？正命是戒耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s049",
+   "fascicle": 17,
+   "source_text": "正命是戒耶？",
+   "prev_source": "乞食是戒耶？",
+   "next_source": "如是觀已，於身無所取，於修無所著，於法無所住；",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0041",
+       "text": "「若戒是梵行者，為壇場是戒耶？問清淨是戒耶？教威儀是戒耶？三說羯磨是戒耶？和尚是戒耶？阿闍黎是戒耶？剃髮是戒耶？著袈裟衣是戒耶？乞食是戒耶？正命是戒耶？」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s050",
+   "fascicle": 17,
+   "source_text": "如是觀已，於身無所取，於修無所著，於法無所住；",
+   "prev_source": "正命是戒耶？",
+   "next_source": "過去已滅，未來未至，現在空寂；",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T1735_019_p0022",
+       "text": "第四「如是觀」下辨觀成之相。望前尋伺即為觀益，望後得正覺果。此但如實觀成。文分為三：初約所觀十境如實觀成、二「此中何法」下約所成梵行如實觀成、三「如是觀察」下結成梵行清淨之相。今初，有十句。初六句明三輪清淨觀：一不取能持戒眾生，言身兼口意也；二不著所修行事；三不住於戒法，亦即是事，亦通不住前法。次三句，以三時門明不住持戒時，兼釋上不取等言，三世推求不可得故。已滅未至，空理易明；現在多滯偏語空寂，以剎那不住過未分之，故空寂也。次二句明二空觀成。作受者人，業報是法。後二句，以不遷理釋成因果空義。此世不移動，謂不從今至後；彼世不改變，謂不從後至今。是為因自昔滅無力感果，果不俱因無力酬因，何有報受？以物各性住，性本空故。二約所成梵行如實觀成者，有十一句。初句總顯無名，十已空故。餘句為別：一不從十生。二非屬身等，皆十已空故。上二句約緣以徵。次二句就體以徵，初句明離前十外無別無作戒體，十外有體不假前十。次句亦無有作，作之受隨前已空故。次句雙非顯中，無性防非故。次五句約五陰，有二意：一就戒體。有說：無作戒體，體即是色。有說：非色非心。五蘊之內，初一是色、後四是心，今言為是色者，顯非是色，以其所立無表依表生。表色無表色，今明觀意，表色尚空，何有無表。為非色者，顯非非色也。從色生於戒尚不名為色，從色生於戒豈是非色耶。言為是識者，意顯非心。若言是心者，一切皆有心，應常有梵行，是知非心也。若言非心，木石應梵行，是知非非心也。若言非色非心行蘊攝者，但是行蘊應皆名戒。二就修行梵行不離五蘊。若即蘊者，有蘊皆梵行；若離蘊者，豈是我梵行？故後結云皆不可得。第三結成梵行清淨之相，以無得故。文有十一句，初句為總、"
+      },
+      {
+       "paragraph_ref": "T1735_019_p0007",
+       "text": "二釋名者，梵是西域之音，具云勃嚂摩，此翻為淨。揀上淨行立梵行名，離染中極故名為梵，即梵為行故名梵行，持業釋也。亦有云：真境為梵，智契為行。或涅槃為梵，修因為行。此二依主釋。梵行以何為體？體略有三：一者即戒，戒能防非故得稱梵；二者四等；三者是慧。《涅槃》五行中，梵行即四無量，亦七善知。今此品中具含三義，然此三各二。戒有二者，一隨相、二離相，今文即相無相。依如來教，染衣出家乞食正命，是隨相也。於修無所著則戒相如虛空，即離相也。四等二者，一有緣、二無緣。生緣、法緣皆名為有，今即緣無緣觀察眾生而不捨離，是有緣也。了知境界如幻如夢，即無緣也。慧有二者，一有分別、二無分別，今即分別是無分別，謂於十法一一推徵，是分別也。觀無相法，了知平等離念契玄，即無分別也。上三中二義，各初義通凡小、後義唯大乘，此二不二為實教梵行。若一行具一切佛法，方是華嚴之梵行也。梵即是淨，但以性淨故即行淨，行淨故則智慧淨，智慧淨故則心淨，心淨故一切功德淨，乃至成佛功歸於行，故云淨行。然前信中之淨，隨事造修悲智兼導，至此純熟，了心自性悲智無二，故小有不同。"
+      }
+     ]
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T1736_039_p0005",
+       "text": "「初來意有六」者，初一行位相對，前雖有行，意在位故。二通別相對，如前初住自分但明緣境發心，勝進但明勤供養佛、樂住生死等；二住自分但於眾生起利益大悲等十心，勝進但明誦習多聞、虛閑寂靜等，則十住所修一一不同。今此梵行，十住通修故。三道俗相對，以文云「一切世界諸菩薩眾，依如來教染衣出家。」答中廣明受隨戒等，前之十住不揀道俗也。四即隨相實相對，言隨相者，即如前別行，行既不同即是隨相。今此觀意，於身無所取、於修無所著，乃至受無相法、觀無相法，知一切法即心自性等故。五即因果相對，以問云「云何而得梵行清淨，從菩薩位逮於無上菩提之道？」初菩薩位即十住位也。以說位竟，恐物尋因故令修此，如先知滅、後示道故。六標釋相對，即總釋前義，謂前一一位末皆云「欲令菩薩有所聞法，即自開解不由他教。」此但總標，故今釋云：與此觀行相應即得初心成佛，知一切法即心自性，成就慧身不由他悟。"
+      }
+     ]
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0047",
+       "text": "「如是觀已，於身無所取、於修無所著、於法無所住，過去已滅、未來未至、現在空寂，無作業者、無受報者，此世不移動、彼世不改變。此中何法名為梵行？梵行從何處來？誰之所有？體為是誰？由誰而作？為是有、為是無？為是色、為非色？無是受、為非受？為是想、為非想？為是行、為非行？為是識、為非識？如是觀察，梵行法不可得故、三世法皆空寂故、意無取著故、心無障礙故、所行無二故、方便自在故、受無相法故、觀無相法故、知佛法平等故、具一切佛法故，如是名為清淨梵行。」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s051",
+   "fascicle": 17,
+   "source_text": "過去已滅，未來未至，現在空寂；",
+   "prev_source": "如是觀已，於身無所取，於修無所著，於法無所住；",
+   "next_source": "無作業者，無受報者；",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T1736_009_p0032",
+       "text": "疏「四相同時體性即滅」者，第七四相一時前後別中一時義也。以性滅為滅，故得同時。故《楞伽》云「初生則有滅，不為愚者說。一切法不生，我說剎那義。」《淨名》云「汝今即時亦生亦老亦滅故。」又云「過去已滅、未來未至、現在無住，三世皆空。」故體性即滅，乃會相歸性也。故《起信論》云「若得無念者，則知心相生住異滅。以無念等故，而實無有始覺之異。以四相同時而有，皆無自立，本來平等，同一覺故。」前教假立四相，故不同時；此教以所相法體隨法性而融通，故能相之相亦生滅而無礙。"
+      },
+      {
+       "paragraph_ref": "T1736_060_p0095",
+       "text": "疏「二自性不成實」下，疏文有四：一總釋名。二「即下三句」下，別釋經文。三「約三世遷滅」下，結示文意。經「從前際生」，即是生義；今非從故，名為不生。「向後際去」，即是滅義；今非向故，名為不滅。亦應不住，不住通於無生無滅。為對生滅是無常義，顯不生滅是無常義，順《淨名》故。四「此中三世約相續門」下，揀門不同。謂諸經論中辨法有二：一相續門者，約就三時以辨一法，當知是法從於過去來向於後世。如人說言：我從生來，向於老去。今是此門，故云非從前際生等。二以三時對別諸法，名生滅門。是則一法隨時為三，三法相望，過去已去、當者方來、現者今住。故引有部「從未來藏入現在」等，則謝往名過。過往背今，稱之為去。在當名未。當起之法，趣現名來。亦可來者是其現義，當法未現名為未來。今名現法，住現相故名為現在，依此門辨無生滅義故。今依前門，故於未來義則可具言：過去已滅、未來未至、現在無住，故無生滅。今依前門，故於未來却名不去。是故結云「二門不同」。"
+      }
+     ]
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0047",
+       "text": "「如是觀已，於身無所取、於修無所著、於法無所住，過去已滅、未來未至、現在空寂，無作業者、無受報者，此世不移動、彼世不改變。此中何法名為梵行？梵行從何處來？誰之所有？體為是誰？由誰而作？為是有、為是無？為是色、為非色？無是受、為非受？為是想、為非想？為是行、為非行？為是識、為非識？如是觀察，梵行法不可得故、三世法皆空寂故、意無取著故、心無障礙故、所行無二故、方便自在故、受無相法故、觀無相法故、知佛法平等故、具一切佛法故，如是名為清淨梵行。」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s052",
+   "fascicle": 17,
+   "source_text": "無作業者，無受報者；",
+   "prev_source": "過去已滅，未來未至，現在空寂；",
+   "next_source": "此世不移動，彼世不改變。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0047",
+       "text": "「如是觀已，於身無所取、於修無所著、於法無所住，過去已滅、未來未至、現在空寂，無作業者、無受報者，此世不移動、彼世不改變。此中何法名為梵行？梵行從何處來？誰之所有？體為是誰？由誰而作？為是有、為是無？為是色、為非色？無是受、為非受？為是想、為非想？為是行、為非行？為是識、為非識？如是觀察，梵行法不可得故、三世法皆空寂故、意無取著故、心無障礙故、所行無二故、方便自在故、受無相法故、觀無相法故、知佛法平等故、具一切佛法故，如是名為清淨梵行。」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_017_p0006_s053",
+   "fascicle": 17,
+   "source_text": "此世不移動，彼世不改變。",
+   "prev_source": "無作業者，無受報者；",
+   "next_source": "此中何法名為梵行？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T1735_019_p0022",
+       "text": "第四「如是觀」下辨觀成之相。望前尋伺即為觀益，望後得正覺果。此但如實觀成。文分為三：初約所觀十境如實觀成、二「此中何法」下約所成梵行如實觀成、三「如是觀察」下結成梵行清淨之相。今初，有十句。初六句明三輪清淨觀：一不取能持戒眾生，言身兼口意也；二不著所修行事；三不住於戒法，亦即是事，亦通不住前法。次三句，以三時門明不住持戒時，兼釋上不取等言，三世推求不可得故。已滅未至，空理易明；現在多滯偏語空寂，以剎那不住過未分之，故空寂也。次二句明二空觀成。作受者人，業報是法。後二句，以不遷理釋成因果空義。此世不移動，謂不從今至後；彼世不改變，謂不從後至今。是為因自昔滅無力感果，果不俱因無力酬因，何有報受？以物各性住，性本空故。二約所成梵行如實觀成者，有十一句。初句總顯無名，十已空故。餘句為別：一不從十生。二非屬身等，皆十已空故。上二句約緣以徵。次二句就體以徵，初句明離前十外無別無作戒體，十外有體不假前十。次句亦無有作，作之受隨前已空故。次句雙非顯中，無性防非故。次五句約五陰，有二意：一就戒體。有說：無作戒體，體即是色。有說：非色非心。五蘊之內，初一是色、後四是心，今言為是色者，顯非是色，以其所立無表依表生。表色無表色，今明觀意，表色尚空，何有無表。為非色者，顯非非色也。從色生於戒尚不名為色，從色生於戒豈是非色耶。言為是識者，意顯非心。若言是心者，一切皆有心，應常有梵行，是知非心也。若言非心，木石應梵行，是知非非心也。若言非色非心行蘊攝者，但是行蘊應皆名戒。二就修行梵行不離五蘊。若即蘊者，有蘊皆梵行；若離蘊者，豈是我梵行？故後結云皆不可得。第三結成梵行清淨之相，以無得故。文有十一句，初句為總、"
+      }
+     ]
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_017_p0047",
+       "text": "「如是觀已，於身無所取、於修無所著、於法無所住，過去已滅、未來未至、現在空寂，無作業者、無受報者，此世不移動、彼世不改變。此中何法名為梵行？梵行從何處來？誰之所有？體為是誰？由誰而作？為是有、為是無？為是色、為非色？無是受、為非受？為是想、為非想？為是行、為非行？為是識、為非識？如是觀察，梵行法不可得故、三世法皆空寂故、意無取著故、心無障礙故、所行無二故、方便自在故、受無相法故、觀無相法故、知佛法平等故、具一切佛法故，如是名為清淨梵行。」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  }
+ ],
+ "pack_note": "雙主註：澄觀《大方廣佛華嚴經疏》與《大方廣佛華嚴經隨疏演義鈔》管判釋權威（科判體裁、段位總判不得錨定為單句判釋，不得逐項配德），憨山德清《大方廣佛華嚴經綱要》管逐段講解與白話落筆；李通玄《新華嚴經論》降輔參（有摘錄時參考觀行落點，不作歸屬主力，引用須標明輔參）。雙主註歸屬須逐條回對摘錄原文；點名須寫書名全稱，點名與引據逐師對齊，疏、鈔、綱要、合論四家引文不得互換歸屬；無引據不得掛歸屬，摘錄無判釋句標 insufficient_excerpt、法義只作承前定位，不得追加無據觀察句湊字數。列舉第一次窮舉：法數總名於本經第一次出現須逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯。列舉自檢逐項列明、不得模板填空。不給舊譯文，不得沿用舊稿措辭。"
+}
