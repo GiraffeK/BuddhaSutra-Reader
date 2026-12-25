@@ -17235,7 +17235,7 @@
       "sentence_id": "T10n0279_040_p0019_s038",
       "source_text": "菩薩知法界無有種種差別法故，是名：住不思議法者；",
       "source_hash": "sha256:cd3c792cdd68",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17299,6 +17299,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "菩薩知道法界之中並沒有種種各別的法，因此之故，這就稱為：安住於不可思議之法的人；",
+            "colloquial_translation": "大菩薩明白整個法界裡並沒有一樣一樣彼此隔開的法，所以被稱作「住在不可思議法中的人」；",
+            "dharma_analysis": "不思議法之名，落在「無有種種差別」一知之上。澄觀《大方廣佛華嚴經疏》判徵釋所由，云「二「菩薩知一切法本性」下知法無我故」，本句居此段中：法既無我，差別相即不成實體，所住之處非分別心可擬議，故以不思議目之。",
+            "terms": [
+              {
+                "term": "法界",
+                "explanation": "諸法所依的真實境界。"
+              },
+              {
+                "term": "不思議法",
+                "explanation": "心思言議所不及之法。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17306,7 +17335,7 @@
       "sentence_id": "T10n0279_040_p0019_s039",
       "source_text": "菩薩勤修一切方便，善調伏眾生故，是名：住大悲法者。",
       "source_hash": "sha256:23623bf21e43",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17370,6 +17399,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "菩薩精勤修習一切方便，因為善於調伏眾生的緣故，這就稱為：安住於大悲之法的人。",
+            "colloquial_translation": "大菩薩勤奮地修練各種善巧辦法，又很懂得引導、降伏眾生的習氣，所以被稱作「住在大悲法中的人」。",
+            "dharma_analysis": "大悲之稱由勤修方便而立。澄觀《大方廣佛華嚴經疏》云「三「菩薩勤修」下得同體大悲故」，又云「由此故能融通事理」。所調眾生與能調之心同體，故悲非由外施；方便則使此悲落到調伏的實事上，理事兩不相礙。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "調治制伏惡習。"
+              },
+              {
+                "term": "大悲法",
+                "explanation": "以大悲為所住之法。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17377,7 +17439,7 @@
       "sentence_id": "T10n0279_040_p0020_s001",
       "source_text": "「佛子！",
       "source_hash": "sha256:730f4440069a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17423,6 +17485,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "「佛子啊！",
+            "colloquial_translation": "「各位佛子！",
+            "dharma_analysis": "「住大悲法者」之名方立，說主即呼「佛子」。此呼承上作結：由知法無我而名住不思議法，由善調眾生而名住大悲法，二名俱成於一位菩薩之身；呼聲在此一頓，使聽者合觀智與悲，不偏取其一。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "呼在會菩薩。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17430,7 +17515,7 @@
       "sentence_id": "T10n0279_040_p0020_s002",
       "source_text": "菩薩如是能以阿僧祇世界入一世界，知無數眾生種種差別，見無數菩薩各各發趣，觀無數諸佛處處出興；",
       "source_hash": "sha256:1e03d76b7a50",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17490,6 +17575,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "菩薩像這樣能夠把阿僧祇個世界納入一個世界之中，知道無數眾生的種種差別，看見無數菩薩各自發心趣向，觀見無數諸佛在各處出現於世；",
+            "colloquial_translation": "大菩薩能像這樣，把數不盡的世界收進一個世界裡，清楚無數眾生彼此的不同，看見無數菩薩各自出發修行，又觀見無數的佛在各個地方出世；",
+            "dharma_analysis": "以「如是」總牒前義而列自在之用：一多相入、知生差別、見菩薩發趣、觀諸佛出興，四事並舉。澄觀《大方廣佛華嚴經疏》云「第五「佛子菩薩如是」下結成上義」，又云「於中三：一結上多入一、二「然不捨」下結上不壞性相、後「當勤」下結上明鑒」。本句起首正是結上多入一：阿僧祇界入於一界，而眾生、菩薩、諸佛之數各自歷然。",
+            "terms": [
+              {
+                "term": "阿僧祇",
+                "explanation": "無數，極大的數目。"
+              },
+              {
+                "term": "發趣",
+                "explanation": "發心趣向佛道。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17497,7 +17611,7 @@
       "sentence_id": "T10n0279_040_p0020_s003",
       "source_text": "彼諸如來所演說法，其諸菩薩悉能領受，亦見自身於中修行；",
       "source_hash": "sha256:a23b8fcbf28e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17549,6 +17663,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "那些如來所演說的法，在那裡的諸菩薩全都能夠領會受持，菩薩也看見自身在其中修行；",
+            "colloquial_translation": "那些佛所講的法，那裡的菩薩們都能完全聽懂接受，這位菩薩還看見自己也在其中跟著修行；",
+            "dharma_analysis": "前言觀佛出興，此言聞法與預會：所演之法，彼會菩薩悉受；而入定菩薩「亦見自身」在彼修行。能觀者不在世界之外旁觀，即於所見眾會中有身有行，一身與多處相入之相於此具體可指。澄觀《大方廣佛華嚴經疏》判此段大意為「第五「佛子菩薩如是」下結成上義」。",
+            "terms": [
+              {
+                "term": "領受",
+                "explanation": "聽聞佛所說法後，心中明白並把教義收進自心，依之修行。"
+              },
+              {
+                "term": "演說",
+                "explanation": "敷陳宣說。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17556,7 +17699,7 @@
       "sentence_id": "T10n0279_040_p0020_s004",
       "source_text": "然不捨此處而見在彼，亦不捨彼處而見在此，彼身、此身無有差別。",
       "source_hash": "sha256:2ecfb96cd50c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17612,6 +17755,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "然而並不捨離這一處而在那一處現身，也不捨離那一處而在這一處現身，那邊的身與這邊的身並沒有差別。",
+            "colloquial_translation": "可是他不必離開這裡就能出現在那裡，也不必離開那裡就能出現在這裡，那邊的身體和這邊的身體沒有任何兩樣。",
+            "dharma_analysis": "兩「不捨」遮去往來遷移之想：現於彼不因離此，現於此不因離彼，故身雖兩處，體無二致。澄觀《大方廣佛華嚴經疏》云「二「然不捨」下結上不壞性相」：處有彼此，是相之不壞；身無差別，是性之一如。",
+            "terms": [
+              {
+                "term": "不捨",
+                "explanation": "不離開。"
+              },
+              {
+                "term": "彼身此身",
+                "explanation": "在他方世界顯現的形體，與留在本處的形體；定中兩者不相妨礙。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17619,7 +17787,7 @@
       "sentence_id": "T10n0279_040_p0020_s005",
       "source_text": "入法界故，常勤觀察無有休息，不捨智慧無退轉故。",
       "source_hash": "sha256:1f2abc70f2db",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17683,6 +17851,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "由於已經證入法界的緣故，恆常精勤地觀察而沒有休止，因為不捨棄智慧、沒有退轉的緣故。",
+            "colloquial_translation": "因為他已經進入法界，所以時時用功觀察、從不停歇，這是由於他不放下智慧，也絕不倒退。",
+            "dharma_analysis": "身遍彼此之後，復言觀照不息：入法界是所依，常勤觀察是其行，不捨智慧是其因。澄觀《大方廣佛華嚴經疏》於結成段末標「後「當勤」下結上明鑒」，牒語作「當勤」，與此「常勤」相近；明鑒之義，正在觀察無間而智不退失。",
+            "terms": [
+              {
+                "term": "不退轉",
+                "explanation": "不退失所證。"
+              },
+              {
+                "term": "觀察",
+                "explanation": "以智照察。"
+              },
+              {
+                "term": "法界",
+                "explanation": "諸法所依的真實境界，華嚴以之為全經所證的理體與一切事相之總稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17690,7 +17887,7 @@
       "sentence_id": "T10n0279_040_p0020_s006",
       "source_text": "如有幻師隨於一處作諸幻術，不以幻地故壞於本地，不以幻日故壞於本日。",
       "source_hash": "sha256:1a363ecf3b72",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17750,6 +17947,36 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao",
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "譬如有一位幻術師，隨便在某一個地方施作種種幻術，並不會因為有了幻化的土地就毀壞原本的土地，也不會因為有了幻化的日子就毀壞原本的日子。",
+            "colloquial_translation": "打個比方，魔術師在某個地方變出各種幻象，不會因為變出一塊地就把原來的地弄壞，也不會因為變出一段日子就把原本的日子打亂。",
+            "dharma_analysis": "幻師之喻舉「地」與「日」兩端，明所現之境與本處本時並存。澄觀《大方廣佛華嚴經疏》云「總中三段：一幻不壞本喻，別喻不壞相」；李通玄《新華嚴經論》（輔參）則總判「明以幻師喻菩薩實智所生如幻喻分」。幻有所依而不損所依，本喻之要在此。",
+            "terms": [
+              {
+                "term": "幻師",
+                "explanation": "作幻術的人。"
+              },
+              {
+                "term": "本地本日",
+                "explanation": "原有的處所與時日。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17757,7 +17984,7 @@
       "sentence_id": "T10n0279_040_p0020_s007",
       "source_text": "菩薩摩訶薩亦復如是，於無國土現有國土，於有國土現無國土；",
       "source_hash": "sha256:506e9e65241a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17813,6 +18040,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "菩薩摩訶薩也正是如此，在沒有國土的地方示現有國土，在有國土的地方示現沒有國土；",
+            "colloquial_translation": "大菩薩也是一樣：在本來沒有國土之處，能顯現出國土；在本來有國土之處，能顯現為沒有國土；",
+            "dharma_analysis": "合喻自依處說起。「無」處現「有」、「有」處現「無」，兩向俱得，可知所現非增減實物。澄觀《大方廣佛華嚴經疏》云「合中，先正合、後「菩薩了知」下釋其所以」，本句是正合之始；喻中幻地不壞本地，法中現有現無亦不改本處。",
+            "terms": [
+              {
+                "term": "摩訶薩",
+                "explanation": "大菩薩。"
+              },
+              {
+                "term": "國土",
+                "explanation": "眾生所依之世界。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17820,7 +18076,7 @@
       "sentence_id": "T10n0279_040_p0020_s008",
       "source_text": "於有眾生現無眾生，於無眾生現有眾生；",
       "source_hash": "sha256:35639dec2d04",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17880,6 +18136,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在有眾生的地方示現沒有眾生，在沒有眾生的地方示現有眾生；",
+            "colloquial_translation": "明明有眾生，他能顯現得像沒有眾生；明明沒有眾生，他又能顯現出眾生來；",
+            "dharma_analysis": "由器界之有無轉到眾生之有無。依報可隱可顯，正報亦然，所現隨化而設，不因現無而眾生斷滅，不因現有而別添一類實有之生。此二句與上二句並屬澄觀《大方廣佛華嚴經疏》所謂正合：「合中，先正合、後「菩薩了知」下釋其所以」。",
+            "terms": [
+              {
+                "term": "現",
+                "explanation": "隨眾生根機，在其面前變現出相應的景象或形相。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17887,7 +18168,7 @@
       "sentence_id": "T10n0279_040_p0020_s009",
       "source_text": "無色現色，色現無色；",
       "source_hash": "sha256:17582da85264",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17939,6 +18220,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在沒有色相之處示現色相，於色相之處示現為無色相；",
+            "colloquial_translation": "沒有形色的，他讓它顯出形色；有形色的，他又顯現為沒有形色；",
+            "dharma_analysis": "國土、眾生之後，更就色法言現與無現。此二句句式較前為簡，仍是雙向並舉：「無色現色」示空不礙有，「色現無色」示有不礙空。依正兩重既明，色法一層又破聽者於形相上的定執。",
+            "terms": [
+              {
+                "term": "色",
+                "explanation": "有形質礙之法。"
+              },
+              {
+                "term": "無色",
+                "explanation": "無形相之狀。"
+              },
+              {
+                "term": "依正",
+                "explanation": "依報與正報，即所居國土與能居身心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17946,7 +18254,7 @@
       "sentence_id": "T10n0279_040_p0020_s010",
       "source_text": "初不亂後，後不亂初。",
       "source_hash": "sha256:2be8a58ca82d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18002,6 +18310,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "先前的不擾亂後來的，後來的不擾亂先前的。",
+            "colloquial_translation": "前面的不會干擾後面的，後面的也不會干擾前面的。",
+            "dharma_analysis": "由處與物轉言時間次第。幻化多端，而先後各住其位，不因前現而奪後，亦不因後現而亂前。喻中幻日不壞本日，此處初後不亂與之相應；李通玄《新華嚴經論》（輔參）釋幻師一段亦云「明以幻師喻菩薩實智所生如幻喻分」。",
+            "terms": [
+              {
+                "term": "初後",
+                "explanation": "先後次第。"
+              },
+              {
+                "term": "不亂",
+                "explanation": "不相混擾。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18009,7 +18346,7 @@
       "sentence_id": "T10n0279_040_p0020_s011",
       "source_text": "菩薩了知一切世法悉亦如是，同於幻化。",
       "source_hash": "sha256:6c3187fb3268",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18065,6 +18402,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "菩薩徹底了知一切世間之法也全都像這樣，等同於幻化之事。",
+            "colloquial_translation": "大菩薩看透了世上的一切事物，原來全都是這個樣子，就跟幻化出來的一樣。",
+            "dharma_analysis": "前就菩薩所現立合，此推及一切世法：非唯定中所現如幻，世間諸法本來同於幻化。澄觀《大方廣佛華嚴經疏》云「合中，先正合、後「菩薩了知」下釋其所以」，自此以下為釋所以——能於有無之間自在示現，正由了知世法無固定自性。",
+            "terms": [
+              {
+                "term": "世法",
+                "explanation": "凡夫世間的一切事物與現象，皆依因緣生滅，沒有固定自體。"
+              },
+              {
+                "term": "幻化",
+                "explanation": "幻術所變現。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18072,7 +18438,7 @@
       "sentence_id": "T10n0279_040_p0020_s012",
       "source_text": "知法幻故，知智幻；",
       "source_hash": "sha256:1e18470f32ca",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18124,6 +18490,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "因為了知法是幻化的緣故，便知道智也是幻化；",
+            "colloquial_translation": "既然明白一切法如幻，也就明白能認識的智慧同樣如幻；",
+            "dharma_analysis": "所知之法既幻，能知之智不得獨實，否則智外有法、法外有智，仍成兩截。前句就幻法而言，此句轉就能知之智，所知與能知一併照見。李通玄《新華嚴經論》（輔參）以「智幻門」名此段，知智幻即其首步：由境如幻反照智亦如幻。",
+            "terms": [
+              {
+                "term": "法幻",
+                "explanation": "一切現象如魔術變現，看似有相，實無可執著的實體。"
+              },
+              {
+                "term": "智幻",
+                "explanation": "能知之智亦如幻。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18131,7 +18522,7 @@
       "sentence_id": "T10n0279_040_p0020_s013",
       "source_text": "知智幻故，知業幻；",
       "source_hash": "sha256:3c0bff9328f1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18183,6 +18574,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "因為了知智是幻化的緣故，便知道業也是幻化；",
+            "colloquial_translation": "明白了智慧如幻，也就明白所造的業同樣如幻；",
+            "dharma_analysis": "次第再進一層：法幻而知智幻，智幻而知業幻。業由心智所發，發業之智既無實體，所發之業亦不可執為定有；然言幻不言無，業用宛然，非撥無因果之辭。李通玄《新華嚴經論》（輔參）以此段屬「智幻門自在分」，自在者，於如幻之業中無所繫著。",
+            "terms": [
+              {
+                "term": "業幻",
+                "explanation": "眾生造作的行為及其果報，同樣依緣而起、如幻不實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18190,7 +18602,7 @@
       "sentence_id": "T10n0279_040_p0020_s014",
       "source_text": "知智幻、業幻已，起於幻智，觀一切業。",
       "source_hash": "sha256:1828ecb90125",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18242,6 +18654,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "既已了知智的幻化與業的幻化，便依此幻智而起，觀察一切諸業。",
+            "colloquial_translation": "明白了智慧和業都像幻化一樣以後，就運用這如幻的智慧，去觀察一切的業行。",
+            "dharma_analysis": "知幻非幻智之終點，「起於幻智，觀一切業」即由解入用：前三重次第知法幻、智幻、業幻，至此不住於知，轉以幻智照業。所用之智自知如幻，故觀業而不執有能觀所觀之實。句末「觀一切業」之「一切」，通攝前所知業幻之業，非別指某類。",
+            "terms": [
+              {
+                "term": "幻智",
+                "explanation": "了知諸法如幻之智。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18249,7 +18680,7 @@
       "sentence_id": "T10n0279_040_p0020_s015",
       "source_text": "如世幻者，不於處外而現其幻，亦不於幻外而有其處。",
       "source_hash": "sha256:e02cd0a41f77",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18305,6 +18736,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_gangyao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "就像世間的幻術師，並不是在某處所之外顯現他的幻象，也不是在幻象之外另有那個處所。",
+            "colloquial_translation": "好比世上變魔術的人，他的幻象並不是離開那個場地另外出現，場地也不是離開幻象而單獨存在。",
+            "dharma_analysis": "第二重喻明幻必依處。憨山德清《大方廣佛華嚴經綱要》判「二、「如世幻者」下，幻必依處喻，別喻前依本時、處，現多時、處」：幻不出處、處不出幻，兩「不於」互遮，能依之幻與所依之處不即不離，正為後文合虛空與世間張本。",
+            "terms": [
+              {
+                "term": "幻者",
+                "explanation": "作幻術之人。"
+              },
+              {
+                "term": "處",
+                "explanation": "幻事所依的處所。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18312,7 +18768,7 @@
       "sentence_id": "T10n0279_040_p0020_s016",
       "source_text": "菩薩摩訶薩亦復如是，不於虛空外入世間，亦不於世間外入虛空。",
       "source_hash": "sha256:7e15f4440a92",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18372,6 +18828,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "菩薩摩訶薩也正是如此，並不是在虛空之外進入世間，也不是在世間之外進入虛空。",
+            "colloquial_translation": "大菩薩也是一樣，他進入世間並沒有離開虛空，進入虛空也沒有離開世間。",
+            "dharma_analysis": "合喻以虛空配幻處、以世間配幻事。澄觀《大方廣佛華嚴經疏》云「合中分二：先合依處、後合依時」，本句屬合依處。入世即在空中，入空不捨世間，故菩薩之出入非自此趣彼。空與世二名雖別，所在不二，與喻中「不於處外而現其幻」相應。",
+            "terms": [
+              {
+                "term": "虛空",
+                "explanation": "無礙容受之空界。"
+              },
+              {
+                "term": "世間",
+                "explanation": "眾生與國土之世界。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18379,7 +18864,7 @@
       "sentence_id": "T10n0279_040_p0020_s017",
       "source_text": "何以故？",
       "source_hash": "sha256:78567a572ad3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18427,6 +18912,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "這是什麼緣故呢？",
+            "colloquial_translation": "為什麼會這樣？",
+            "dharma_analysis": "就「不於虛空外入世間，亦不於世間外入虛空」一合而發徵。幻師之處與幻尚可兩指，虛空與世間何以亦不得相外？問端直扣合文之理據；澄觀《大方廣佛華嚴經疏》判此處「次「何以」下徵釋所以，由理無差故」，即以理之無差為答處。",
+            "terms": [
+              {
+                "term": "何以故",
+                "explanation": "徵問依處不二之理由。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18434,7 +18940,7 @@
       "sentence_id": "T10n0279_040_p0020_s018",
       "source_text": "虛空、世間無差別故，住於世間亦住虛空。",
       "source_hash": "sha256:0fc62ef77c0d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18494,6 +19000,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "因為虛空與世間並沒有差別的緣故，安住於世間也就安住於虛空。",
+            "colloquial_translation": "原來虛空和世間本無分別，所以他住在世間的時候，同時也就住在虛空裡。",
+            "dharma_analysis": "答以「無差別」三字。世間諸相不礙空性，空性不離諸相，故住此即住彼，無須先後。澄觀《大方廣佛華嚴經疏》總括云「由理無差故」者，指此理事不二之地；依處之合，於此得其根據。",
+            "terms": [
+              {
+                "term": "無差別",
+                "explanation": "理上不可分為二。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18501,7 +19028,7 @@
       "sentence_id": "T10n0279_040_p0020_s019",
       "source_text": "菩薩摩訶薩於虛空中能見、能修一切世間種種差別妙莊嚴業，於一念頃悉能了知無數世界若成若壞，亦知諸劫相續次第；",
       "source_hash": "sha256:c462e6be6995",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18569,6 +19096,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "菩薩摩訶薩在虛空之中能夠看見、能夠修作一切世間種種差別的微妙莊嚴事業，在一念之頃全能了知無數世界或成或壞，也知道諸劫前後相續的次第；",
+            "colloquial_translation": "大菩薩能在虛空中看到、也能完成世間各式各樣美妙的莊嚴工作，一瞬間就清楚無數世界怎樣形成、怎樣毀滅，也知道一個個劫期前後接續的順序；",
+            "dharma_analysis": "無差之理既立，自在之用隨之：空中能見能修種種「差別妙莊嚴業」，可知住空非住於空無一物；一念之中又知世界成壞、諸劫次第。澄觀《大方廣佛華嚴經疏》判「後「住於世」下結成自在」，空間上之見修與時間上之了知同屬自在之相，而差別宛然、次第不紊。",
+            "terms": [
+              {
+                "term": "莊嚴業",
+                "explanation": "嚴飾成就之事業。"
+              },
+              {
+                "term": "成壞",
+                "explanation": "世界之形成與毀滅。"
+              },
+              {
+                "term": "劫",
+                "explanation": "極長的時段。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18576,7 +19132,7 @@
       "sentence_id": "T10n0279_040_p0020_s020",
       "source_text": "能於一念現無數劫，亦不令其一念廣大。",
       "source_hash": "sha256:10427657f02a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18632,6 +19188,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "能夠在一念之中顯現無數劫，卻也不使那一念變得廣大。",
+            "colloquial_translation": "他能在一念裡展現出無數劫的時間，而那一念卻一點也沒有被拉長放大。",
+            "dharma_analysis": "前言一念知劫，此言一念現劫，由知進於現。劫入於念而念量不增，長短兩不相壞，正是幻喻中幻日不壞本日之意。澄觀《大方廣佛華嚴經疏》云「二「於一念」下合於依時」，依處既合，至此合依時。",
+            "terms": [
+              {
+                "term": "一念",
+                "explanation": "極短的心念之頃。"
+              },
+              {
+                "term": "現",
+                "explanation": "於極短一念中，令無數長劫的景象同時顯露出來。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18639,7 +19220,7 @@
       "sentence_id": "T10n0279_040_p0020_s021",
       "source_text": "菩薩摩訶薩得不思議解脫幻智，到於彼岸；",
       "source_hash": "sha256:a753e1e402d9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18699,6 +19280,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "菩薩摩訶薩獲得不可思議的解脫幻智，到達彼岸；",
+            "colloquial_translation": "大菩薩得到了不可思議的、解脫自在的如幻智慧，已經圓滿抵達彼岸；",
+            "dharma_analysis": "前述一念現劫之能，此處指其所由：得「不思議解脫幻智」。澄觀《大方廣佛華嚴經疏》判「於中，先正顯、後「菩薩摩訶薩得」下釋其所由，以得幻智同於佛故」。幻智冠以解脫，明其不為幻事所縛；「到於彼岸」言其智已究竟，非初習如幻觀者可比。",
+            "terms": [
+              {
+                "term": "解脫幻智",
+                "explanation": "了幻而得自在之智。"
+              },
+              {
+                "term": "彼岸",
+                "explanation": "究竟圓滿之境。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "摩訶薩",
+                "explanation": "大菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18706,7 +19320,7 @@
       "sentence_id": "T10n0279_040_p0020_s022",
       "source_text": "住於幻際，入世幻數，思惟諸法悉皆如幻；",
       "source_hash": "sha256:4cd8ccc2a047",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18766,6 +19380,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "安住於幻化的邊際，進入世間如幻的諸數之中，思惟一切諸法全都如同幻化；",
+            "colloquial_translation": "他安住在如幻的境界邊際上，走進世間這種種如幻的事相裡，看一切事物全都像幻化出來的；",
+            "dharma_analysis": "三句鋪陳得智後之行：住於幻際是所安，入世幻數是所涉，思惟諸法如幻是所觀。住際而不廢入數，可知如幻觀非令人遠避世事；凡所思惟之法，無一在幻之外，故亦無一可生取著。",
+            "terms": [
+              {
+                "term": "幻際",
+                "explanation": "如幻之究竟邊際。"
+              },
+              {
+                "term": "幻數",
+                "explanation": "世間如幻的種種數量事相。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18773,7 +19410,7 @@
       "sentence_id": "T10n0279_040_p0020_s023",
       "source_text": "不違幻世，盡於幻智，了知三世與幻無別，決定通達，心無邊際。",
       "source_hash": "sha256:d89403e3aaa7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18833,6 +19470,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "不違逆如幻的世間，窮盡幻化之智，了知三世與幻化沒有分別，決定通達無礙，心量沒有邊際。",
+            "colloquial_translation": "他不跟這如幻的世間對立，把如幻的智慧發揮到底，知道過去、現在、未來和幻化並無兩樣，確定無疑地通透了，心胸寬廣沒有邊界。",
+            "dharma_analysis": "「不違幻世」承入世之意，雖知其幻仍隨順而行；「盡於幻智」則智之用窮其極。三世亦歸於幻，故時間前後不能為礙，是以決定通達。心無邊際者，所觀之幻無限量，能觀之心亦不設限。末二語收前數句之行而歸諸心。",
+            "terms": [
+              {
+                "term": "三世",
+                "explanation": "過去、現在、未來。"
+              },
+              {
+                "term": "決定通達",
+                "explanation": "確定不疑地通曉。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18840,7 +19500,7 @@
       "sentence_id": "T10n0279_040_p0020_s024",
       "source_text": "如諸如來住如幻智，其心平等；",
       "source_hash": "sha256:44a14b2a69b4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18892,6 +19552,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "如同諸佛如來安住於如幻之智，他們的心平等無偏；",
+            "colloquial_translation": "就像佛安住在如幻的智慧裡，內心平等，沒有高下偏私；",
+            "dharma_analysis": "舉佛以為菩薩之準。如來之心平等，由住如幻智而然：見一切皆幻，則無親疏高下可分。澄觀《大方廣佛華嚴經疏》所云「以得幻智同於佛故」，正指此處如來與菩薩同住一智；先舉佛德，使下文菩薩之心有所比擬。",
+            "terms": [
+              {
+                "term": "如幻智",
+                "explanation": "通達萬法如幻、無實自性的智慧，諸佛安住於此而心平等。"
+              },
+              {
+                "term": "平等",
+                "explanation": "無高下親疏之分別。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18899,7 +19592,7 @@
       "sentence_id": "T10n0279_040_p0020_s025",
       "source_text": "菩薩摩訶薩亦復如是，知諸世間皆悉如幻，於一切處皆無所著、無有我所。",
       "source_hash": "sha256:d8dbf76fa759",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18959,6 +19652,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "菩薩摩訶薩也像這樣，了知諸世間全都如同幻化，在一切處所都無所執著、沒有我和我所。",
+            "colloquial_translation": "大菩薩也一樣，明白世間一切都像幻化，因此在任何地方都不黏著，也不認為有個「我」和屬於我的東西。",
+            "dharma_analysis": "合佛之平等於菩薩：知世如幻是因，無著無我所是果。所謂平等，落在行者身上即是一切處不著。無我所者，不於所化眾生、所嚴國土起屬己之想，幻智愈深則占取愈息。澄觀《大方廣佛華嚴經疏》所謂「同於佛」，於此可見其實。",
+            "terms": [
+              {
+                "term": "無所著",
+                "explanation": "不執取染著。"
+              },
+              {
+                "term": "我所",
+                "explanation": "屬於我的事物。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18966,7 +19688,7 @@
       "sentence_id": "T10n0279_040_p0020_s026",
       "source_text": "如彼幻師作諸幻事，雖不與彼幻事同住，而於幻事亦無迷惑；",
       "source_hash": "sha256:ed254a085207",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19022,6 +19744,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "如同那位幻術師施作種種幻事，雖然並不與那些幻事住在一起，但對於幻事也不曾迷惑；",
+            "colloquial_translation": "就像那位幻術師變出種種幻象，他雖然沒有跟幻象待在一塊兒，對幻象卻也一點不糊塗；",
+            "dharma_analysis": "第三喻取幻師之不迷。不同住，故不為幻所牽；無迷惑，故非棄幻不顧。澄觀《大方廣佛華嚴經疏》云「三「如彼幻師作諸幻事」下明幻師不迷喻，別喻前能幻」，又示其次第「今初，先喻、後合」。前二喻就時處言，此喻就能幻之人言。",
+            "terms": [
+              {
+                "term": "幻事",
+                "explanation": "幻術所現之事。"
+              },
+              {
+                "term": "迷惑",
+                "explanation": "認幻為實。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19029,7 +19776,7 @@
       "sentence_id": "T10n0279_040_p0020_s027",
       "source_text": "菩薩摩訶薩亦復如是，知一切法到於彼岸，心不計我能入於法，亦不於法而有錯亂。",
       "source_hash": "sha256:a0d4fb01595c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19089,6 +19836,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "菩薩摩訶薩也是如此，了知一切諸法而到達彼岸，心中不計度「是我能夠進入法中」，對於法也沒有錯亂。",
+            "colloquial_translation": "大菩薩也是這樣，透徹知道一切法而抵達彼岸，心裡不會盤算「我有本事進入這個法」，對法的認識也毫不混亂。",
+            "dharma_analysis": "合幻師不迷。澄觀《大方廣佛華嚴經疏》云「合中，先正合、後「菩薩了知」下釋其所以」，此即正合。幻師不與幻事同住，合菩薩不計能入之我；幻師無迷，合菩薩於法無錯亂。能入之心既不立，所入之法亦不成可執之境，而照法分明不減。",
+            "terms": [
+              {
+                "term": "計我",
+                "explanation": "起「是我能為」之想。"
+              },
+              {
+                "term": "錯亂",
+                "explanation": "顛倒混淆。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19096,7 +19872,7 @@
       "sentence_id": "T10n0279_040_p0020_s028",
       "source_text": "是為菩薩摩訶薩第二妙光明大三昧善巧智。",
       "source_hash": "sha256:78ea6b1aa255",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19156,6 +19932,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "這就是菩薩摩訶薩的第二種妙光明大三昧善巧智慧。",
+            "colloquial_translation": "這就是大菩薩的第二個法門：「妙光明大三昧」的善巧智慧。",
+            "dharma_analysis": "總結第二大定。名「妙光明」者，就前文所明：幻智現前，照世如幻而不迷；稱「善巧智」者，非但入定寂然，兼能於一念中現無數劫、不捨世間而住虛空。定與智並舉，用以收束本段法、喻、合之文，下更別說餘定。",
+            "terms": [
+              {
+                "term": "妙光明大三昧",
+                "explanation": "十大三昧之第二。"
+              },
+              {
+                "term": "善巧智",
+                "explanation": "善於運用之智。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19163,7 +19962,7 @@
       "sentence_id": "T10n0279_040_p0021_s001",
       "source_text": "大方廣佛華嚴經卷第四十",
       "source_hash": "sha256:c3f87575337f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19210,6 +20009,33 @@
               {
                 "term": "卷第四十",
                 "explanation": "卷指編卷的卷次，第四十指卷次序數；本句標示此卷結束。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "《大方廣佛華嚴經》的第四十卷。",
+            "colloquial_translation": "這裡是《華嚴經》第四十卷。",
+            "dharma_analysis": "卷次題記，標示前文所屬之卷。題中「大方廣」為所證之法，「佛華嚴」為能證之人與因行之喻，卷第四十者，譯本分帙之序數，非經文所說之義理。上文第二妙光明大三昧既已結名，此處依卷帙標記，義不別開。",
+            "terms": [
+              {
+                "term": "大方廣佛華嚴經",
+                "explanation": "本經經題。"
+              },
+              {
+                "term": "卷第",
+                "explanation": "卷次序數。"
+              },
+              {
+                "term": "三昧",
+                "explanation": "心專注一境而不散亂的定。"
               }
             ]
           }
