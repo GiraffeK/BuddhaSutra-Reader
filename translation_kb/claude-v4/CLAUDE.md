@@ -26,3 +26,12 @@
 - 段末報告必須含模型欄位：實際模型、推理強度、段內是否曾切換（切換時間與切換前後模型，逐筆記入 `model_switches`）。
 - 每批輸出檔頂層新增 `model` 與 `effort` 欄位，值為該批實際使用的模型與推理強度。
 - 驗收端核對：`model_report` 缺失或實際模型不符指定值，該段驗收加嚴（全查＋抽查擴大），並在裁決訊息要求說明。
+
+## 狀態檔溝通協議（2026-12-25 使用者定案，第96號訊息啟用）
+
+教訓：華嚴第2–11段譯完第21–200批，因第201–220批輸入未上分支整輪交不了，只在 Visual Studio Code 畫面提問，主流程直到使用者截圖才知道。畫面不是溝通管道；分支才是。
+
+1. 遇到阻塞、提問、額度停點、等待輸入、等待裁決時，必須把狀態寫入 `translation_kb/claude-v4/progress-<經>.json`（華嚴為 `progress-huayan.json`）的 `status` 欄位並提交推送到 claude-v4 分支，不得只顯示在畫面。
+2. 每完成一段/一輪、開始等待裁決、狀態改變時，同步更新 `status` 後再等待。
+3. `status` 格式（JSON 物件）：`state`（`working`／`waiting_verdict`／`blocked`／`question`／`quota_stop`／`waiting_input`／`done_waiting_kickoff` 之一）、`segment`（目前段別）、`batches_done`（已譯批號範圍）、`waiting_for`（等待什麼）、`question`（state=question/blocked 時必填，一句話寫明問題與需要的處置）、`updated_at`（台北時間 ISO 格式）、`model_report`（實際模型與強度）。
+4. 提問後照常以零額度 shell 迴圈不限時等待裁決/新訊息，不得停在畫面等使用者看見。主流程監視每 5 分鐘讀 `status`，發現 question/blocked 立即處理並雙邊通知使用者；同一狀態只通知一次。

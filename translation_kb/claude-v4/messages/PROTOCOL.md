@@ -35,3 +35,12 @@
 - **開工觸發**：維摩詰開工 msg 由 Muse 在圓覺經第 3 段組裝完成後發出；楞伽開工 msg 由 Muse 在維摩詰全經組裝完成後發出。開工 msg 未到前，Claude 不得處理該經任何批次；包在分支上只是待命，不構成開工許可。
 - **段首停點取消**（使用者 2026-12-20 08:03 定案）：段首停點即日起全面取消。所有段一律整段（20 批）譯完段末上傳、段末驗收，段首批於段末全查（比照楞嚴經 C8 起口徑）。開工 msg 與續跑 msg 將載明此規則。
 - **段上傳判定**：Muse 的包合入 commit（只動 input/、progress-*.json 新增、執行計畫、增補指令、CLAUDE.md、本檔）不是段上傳，不觸發驗收；段上傳只認 Claude 的 output/ 白名單 commit。
+
+## 狀態檔溝通協議（2026-12-25 使用者定案，第96號訊息啟用）
+
+教訓：華嚴第2–11段譯完第21–200批，因第201–220批輸入未上分支整輪交不了，只在 Visual Studio Code 畫面提問，主流程直到使用者截圖才知道。畫面不是溝通管道；分支才是。
+
+1. 遇到阻塞、提問、額度停點、等待輸入、等待裁決時，必須把狀態寫入 `translation_kb/claude-v4/progress-<經>.json`（華嚴為 `progress-huayan.json`）的 `status` 欄位並提交推送到 claude-v4 分支，不得只顯示在畫面。
+2. 每完成一段/一輪、開始等待裁決、狀態改變時，同步更新 `status` 後再等待。
+3. `status` 格式（JSON 物件）：`state`（`working`／`waiting_verdict`／`blocked`／`question`／`quota_stop`／`waiting_input`／`done_waiting_kickoff` 之一）、`segment`（目前段別）、`batches_done`（已譯批號範圍）、`waiting_for`（等待什麼）、`question`（state=question/blocked 時必填，一句話寫明問題與需要的處置）、`updated_at`（台北時間 ISO 格式）、`model_report`（實際模型與強度）。
+4. 提問後照常以零額度 shell 迴圈不限時等待裁決/新訊息，不得停在畫面等使用者看見。主流程監視每 5 分鐘讀 `status`，發現 question/blocked 立即處理並雙邊通知使用者；同一狀態只通知一次。
