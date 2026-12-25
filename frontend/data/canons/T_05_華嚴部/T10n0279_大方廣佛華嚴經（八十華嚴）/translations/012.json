@@ -14165,7 +14165,7 @@
       "sentence_id": "T10n0279_012_p0037_s004",
       "source_text": "所言苦集聖諦者，彼最勝世界中，或名：敗壞，或名：癡根，或名：大怨，或名：利刃，或名：滅味，或名：仇對，或名：非己物，或名：惡導引，或名：增黑闇，或名：壞善利。",
       "source_hash": "sha256:1118113b46b1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14221,6 +14221,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦集聖諦，在那最勝世界之中，有的名叫敗壞，有的名叫癡根，有的名叫大怨，有的名叫利刃，有的名叫滅味，有的名叫仇對，有的名叫非己物，有的名叫惡導引，有的名叫增黑闇，有的名叫壞善利。",
+            "colloquial_translation": "講到苦是怎麼聚起來的這一聖諦，最勝世界裡有「敗壞」「癡根」「大怨」「利刃」「滅味」「仇對」「非己物」「惡導引」「增黑闇」「壞善利」這些叫法。",
+            "dharma_analysis": "集諦十名出於最勝世界，即娑婆南面的鄰界。名中敗壞、利刃、壞善利言其傷損善事，癡根、增黑闇言其與愚暗相扶，大怨、仇對言其為修行者之敵。澄觀《大方廣佛華嚴經疏》云「集名非己物者，己本性淨，妄惑何預」，自性本淨，惑業原不是自家所有。依此而觀，集雖為害甚烈，終非不可去之物。",
+            "terms": [
+              {
+                "term": "癡根",
+                "explanation": "以愚癡為根本。"
+              },
+              {
+                "term": "非己物",
+                "explanation": "不屬於自己本性的東西。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14228,7 +14253,7 @@
       "sentence_id": "T10n0279_012_p0037_s005",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14278,6 +14303,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「壞善利」一名既出，最勝界的集諦十名便告足數。文殊於此喚「諸佛子」，所呼仍是娑婆會中的菩薩；耳中所聞雖是他方惑業之稱，受教之人並未離席。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14285,7 +14337,7 @@
       "sentence_id": "T10n0279_012_p0037_s006",
       "source_text": "所言苦滅聖諦者，彼最勝世界中，或名：大義，或名：饒益，或名：義中義，或名：無量，或名：所應見，或名：離分別，或名：最上調伏，或名：常平等，或名：可同住，或名：無為。",
       "source_hash": "sha256:4a87b9d22f59",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14341,6 +14393,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅聖諦，在那最勝世界之中，有的名叫大義，有的名叫饒益，有的名叫義中義，有的名叫無量，有的名叫所應見，有的名叫離分別，有的名叫最上調伏，有的名叫常平等，有的名叫可同住，有的名叫無為。",
+            "colloquial_translation": "講到苦的止息這一聖諦，最勝世界裡有「大義」「饒益」「義中義」「無量」「所應見」「離分別」「最上調伏」「常平等」「可同住」「無為」這些叫法。",
+            "dharma_analysis": "南方一界的滅諦，名多稱歎：大義、饒益言其利濟之實，無量、離分別言其不落算數計度，常平等、無為言惑息之後無所造作。澄觀《大方廣佛華嚴經疏》云「滅名義中義者，事善有義，滅理尤勝，義中義也」，世間善事固然有義，滅諦之理更居其上，所以在諸義中又推為義。苦集之稱多顯過患，到此十名一轉為讚，染淨之分由名目即可辨認。",
+            "terms": [
+              {
+                "term": "義中義",
+                "explanation": "一切義理之中最勝的義理。"
+              },
+              {
+                "term": "無為",
+                "explanation": "非因緣造作所成。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14348,7 +14425,7 @@
       "sentence_id": "T10n0279_012_p0037_s007",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14398,6 +14475,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「無為」居滅諦十名之末，指寂滅不由造作而成。名列至此而喚佛子，聽法的菩薩於眾多美稱之間得一停駐，可知諸名同指一個滅諦，並非十種境界。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14405,7 +14505,7 @@
       "sentence_id": "T10n0279_012_p0037_s008",
       "source_text": "所言苦滅道聖諦者，彼最勝世界中，或名：能燒然，或名：最上品，或名：決定，或名：無能破，或名：深方便，或名：出離，或名：不下劣，或名：通達，或名：解脫性，或名：能度脫。",
       "source_hash": "sha256:4fb896660a2c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14461,6 +14561,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅道聖諦，在那最勝世界之中，有的名叫能燒然，有的名叫最上品，有的名叫決定，有的名叫無能破，有的名叫深方便，有的名叫出離，有的名叫不下劣，有的名叫通達，有的名叫解脫性，有的名叫能度脫。",
+            "colloquial_translation": "講到滅除苦的修行道路這一聖諦，最勝世界裡有「能燒然」「最上品」「決定」「無能破」「深方便」「出離」「不下劣」「通達」「解脫性」「能度脫」這些叫法。",
+            "dharma_analysis": "道諦十名就功用與品位立稱。能燒然、能度脫言道之所作，最上品、不下劣言其地位，決定、無能破言其堅固。決定、深方便言其行有定向而善巧，出離、通達、解脫性則就修道所至之境而言。合觀十名，道非空設的名目，是能令行者由縛得脫的實行。",
+            "terms": [
+              {
+                "term": "能燒然",
+                "explanation": "能以智火燒除煩惱。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14468,7 +14591,7 @@
       "sentence_id": "T10n0279_012_p0037_s009",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14518,6 +14641,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「能度脫」收住南方道諦之稱，苦、集、滅、道四番各十名，合為四十。文殊舉畢而呼大眾，使聞者知道，最勝一界的四諦名目至此已經周備。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14525,7 +14671,7 @@
       "sentence_id": "T10n0279_012_p0037_s010",
       "source_text": "最勝世界說四聖諦，有如是等四百億十千名；",
       "source_hash": "sha256:f7a51f9dd1e4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14577,6 +14723,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "那最勝世界宣說四聖諦，有像這樣等等四百億十千個名稱；",
+            "colloquial_translation": "在最勝世界裡講說四聖諦，像這樣的名稱一共有四百億個一萬那麼多；",
+            "dharma_analysis": "南方界的名數以「四百億十千」作結。澄觀《大方廣佛華嚴經隨疏演義鈔》敘〈四聖諦品〉的由來說「一一世界各有四百億十千之名」，故上面所舉四十名只是少分，一界名稱之廣遠過於口頭所列。",
+            "terms": [
+              {
+                "term": "四百億十千",
+                "explanation": "表示名稱極多的數目。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14584,7 +14751,7 @@
       "sentence_id": "T10n0279_012_p0037_s011",
       "source_text": "隨眾生心，悉令調伏。",
       "source_hash": "sha256:7472a580b67e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14636,6 +14803,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "隨順眾生的心意，使他們全都得到調伏。",
+            "colloquial_translation": "依著眾生各自的心性，讓大家都受到教化而變得柔順。",
+            "dharma_analysis": "名稱繁多不為誇示博辯，歸宿在「調伏」二字。眾生心樂各別，聞此名而不入者，或聞彼名而能解，所以隨心立名；一個「悉」字，說明無一類根性被遺在教外。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "使剛強難化者趨於柔順。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14643,7 +14829,7 @@
       "sentence_id": "T10n0279_012_p0038_s001",
       "source_text": "「諸佛子！",
       "source_hash": "sha256:95af529b713d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14697,6 +14883,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "「諸位佛子！",
+            "colloquial_translation": "「在座的各位菩薩！",
+            "dharma_analysis": "此呼另起一番言說。前已歷舉他界四諦，文殊仍先呼告在會菩薩而後發語，使聽者心神重聚；所喚之眾與先前無異，所更易者是所論的世界。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14704,7 +14917,7 @@
       "sentence_id": "T10n0279_012_p0038_s002",
       "source_text": "此娑婆世界所言苦聖諦者，彼離垢世界中，或名：悔恨，或名：資待，或名：展轉，或名：住城，或名：一味，或名：非法，或名：居宅，或名：妄著處，或名：虛妄見，或名：無有數。",
       "source_hash": "sha256:c3b502c6a8ee",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14760,6 +14973,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "這娑婆世界所說的苦聖諦，在那離垢世界之中，有的名叫悔恨，有的名叫資待，有的名叫展轉，有的名叫住城，有的名叫一味，有的名叫非法，有的名叫居宅，有的名叫妄著處，有的名叫虛妄見，有的名叫無有數。",
+            "colloquial_translation": "我們娑婆世界所說的苦聖諦，到了離垢世界，就有「悔恨」「資待」「展轉」「住城」「一味」「非法」「居宅」「妄著處」「虛妄見」「無有數」這些叫法。",
+            "dharma_analysis": "離垢世界的苦諦十名，取象頗廣。悔恨就心之追悔而言，資待、展轉就苦須仗緣、相續不停而言；住城、居宅、妄著處皆以處所為喻，見眾生安住苦中如在家舍；虛妄見指其起於顛倒之觀，無有數言苦事不可勝計。界名「離垢」而苦名俱在，說淨土之名不等於眾苦不須辨知。",
+            "terms": [
+              {
+                "term": "資待",
+                "explanation": "依賴憑藉外物。"
+              },
+              {
+                "term": "妄著處",
+                "explanation": "妄心執著的所在。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14767,7 +15003,7 @@
       "sentence_id": "T10n0279_012_p0038_s003",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14817,6 +15053,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「無有數」以數量言苦，列在末位。苦名既盡，一聲「諸佛子」使會眾由繁多的稱謂收回心念，記取這許多名目所說的仍是同一個苦聖諦。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14824,7 +15079,7 @@
       "sentence_id": "T10n0279_012_p0038_s004",
       "source_text": "所言苦集聖諦者，彼離垢世界中，或名：無實物，或名：但有語，或名：非潔白，或名：生地，或名：執取，或名：鄙賤，或名：增長，或名：重擔，或名：能生，或名：麁獷。",
       "source_hash": "sha256:0b8e0efc6797",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14880,6 +15135,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦集聖諦，在那離垢世界之中，有的名叫無實物，有的名叫但有語，有的名叫非潔白，有的名叫生地，有的名叫執取，有的名叫鄙賤，有的名叫增長，有的名叫重擔，有的名叫能生，有的名叫麁獷。",
+            "colloquial_translation": "講到苦的聚集這一聖諦，離垢世界裡有「無實物」「但有語」「非潔白」「生地」「執取」「鄙賤」「增長」「重擔」「能生」「麁獷」這些叫法。",
+            "dharma_analysis": "此界說集，先云無實物、但有語，直指惑業沒有實體，不過假立言說；非潔白、鄙賤、麁獷言其性質染劣；生地、能生、增長言其滋生眾苦；執取、重擔言其繫人而累人。依諸名合看，惑業的自體雖然不實，牽生苦果的作用卻分明不虛，兩面俱在名中。",
+            "terms": [
+              {
+                "term": "麁獷",
+                "explanation": "粗暴剛硬。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14887,7 +15161,7 @@
       "sentence_id": "T10n0279_012_p0038_s005",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -14937,6 +15211,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「麁獷」之稱狀煩惱剛暴難伏。集諦名目至此而盡，文殊隨即喚眾；被喚者是能聞能修的菩薩，正堪承受斷集的教法，並非泛稱一切聽聞者。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14944,7 +15249,7 @@
       "sentence_id": "T10n0279_012_p0038_s006",
       "source_text": "所言苦滅聖諦者，彼離垢世界中，或名：無等等，或名：普除盡，或名：離垢，或名：最勝根，或名：稱會，或名：無資待，或名：滅惑，或名：最上，或名：畢竟，或名：破印。",
       "source_hash": "sha256:d538f744efe9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15004,6 +15309,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅聖諦，在那離垢世界之中，有的名叫無等等，有的名叫普除盡，有的名叫離垢，有的名叫最勝根，有的名叫稱會，有的名叫無資待，有的名叫滅惑，有的名叫最上，有的名叫畢竟，有的名叫破印。",
+            "colloquial_translation": "講到苦的止息這一聖諦，離垢世界裡有「無等等」「普除盡」「離垢」「最勝根」「稱會」「無資待」「滅惑」「最上」「畢竟」「破印」這些叫法。",
+            "dharma_analysis": "滅諦十名之中，「離垢」與此界之名相同，言惑垢已去。無資待恰與苦名「資待」相反：苦須憑緣而有，滅則不假外緣。無等等、最上、最勝根讚其無可比並，普除盡、滅惑、畢竟言斷除徹底，稱會、破印則各就相契與毀壞相續之相立稱。",
+            "terms": [
+              {
+                "term": "無等等",
+                "explanation": "沒有能與之相等的。"
+              },
+              {
+                "term": "破印",
+                "explanation": "破除前後相續如印的苦果。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15011,7 +15339,7 @@
       "sentence_id": "T10n0279_012_p0038_s007",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15061,6 +15389,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「破印」一名喻苦果相續之鏈至此斷壞。滅諦說訖而再呼佛子，聞法者由所證之滅受到一番提醒：寂滅既有其名，自是可以期至之境，然必依道而行方得親到。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15068,7 +15415,7 @@
       "sentence_id": "T10n0279_012_p0038_s008",
       "source_text": "所言苦滅道聖諦者，彼離垢世界中，或名：堅固物，或名：方便分，或名：解脫本，或名：本性實，或名：不可毀，或名：最清淨，或名：諸有邊，或名：受寄全，或名：作究竟，或名：淨分別。",
       "source_hash": "sha256:9645767d53c4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15128,6 +15475,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅道聖諦，在那離垢世界之中，有的名叫堅固物，有的名叫方便分，有的名叫解脫本，有的名叫本性實，有的名叫不可毀，有的名叫最清淨，有的名叫諸有邊，有的名叫受寄全，有的名叫作究竟，有的名叫淨分別。",
+            "colloquial_translation": "講到滅除苦的修行道路這一聖諦，離垢世界裡有「堅固物」「方便分」「解脫本」「本性實」「不可毀」「最清淨」「諸有邊」「受寄全」「作究竟」「淨分別」這些叫法。",
+            "dharma_analysis": "離垢一界的道諦，以堅固、清淨、究竟諸義立名。澄觀《大方廣佛華嚴經疏》解其中二名：「道名諸有邊者，照實即生死可盡也」；又云「受寄全者，業寄於集，暫受還亡；業寄於道，永不可失」。前者就智照真實而生死有盡言，後者就業力所託言：寄在惑業上的，受報便盡；寄在道上的，保全不失。修道之功不唐捐，由此可知。",
+            "terms": [
+              {
+                "term": "諸有邊",
+                "explanation": "使三界生死到達盡頭。"
+              },
+              {
+                "term": "受寄全",
+                "explanation": "所寄存的功業保全不失。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15135,7 +15507,7 @@
       "sentence_id": "T10n0279_012_p0038_s009",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15185,6 +15557,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「淨分別」舉出，離垢道諦便滿十名。道有淨治分別之用，文殊隨名列之畢而呼菩薩，所呼之人正是應當依此道起修、淨治自心分別的人。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15192,7 +15591,7 @@
       "sentence_id": "T10n0279_012_p0038_s010",
       "source_text": "離垢世界說四聖諦，有如是等四百億十千名；",
       "source_hash": "sha256:020774471d2f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15244,6 +15643,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "那離垢世界宣說四聖諦，有像這樣等等四百億十千個名稱；",
+            "colloquial_translation": "在離垢世界裡講說四聖諦，像這樣的名稱一共有四百億個一萬那麼多；",
+            "dharma_analysis": "離垢界的名數同樣歸到「四百億十千」。澄觀《大方廣佛華嚴經隨疏演義鈔》云「一一世界各有四百億十千之名」，以每一世界各各具足言之，則此界名數不因它名為離垢而有所減少。",
+            "terms": [
+              {
+                "term": "四百億十千",
+                "explanation": "表示名稱極多的數目。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15251,7 +15671,7 @@
       "sentence_id": "T10n0279_012_p0038_s011",
       "source_text": "隨眾生心，悉令調伏。",
       "source_hash": "sha256:7472a580b67e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15303,6 +15723,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "隨順眾生的心，使他們全部得到調伏。",
+            "colloquial_translation": "配合眾生各人的心思，讓每一個都受到教化而馴順。",
+            "dharma_analysis": "此二句安在離垢名數之後，點出施名的本懷：名依心立，心隨名伏。苦集之名令人知過而厭離，滅道之名令人知歸而趣向，調伏即在厭與欣之間完成。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "使剛強難化者趨於柔順。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15310,7 +15749,7 @@
       "sentence_id": "T10n0279_012_p0039_s001",
       "source_text": "「諸佛子！",
       "source_hash": "sha256:95af529b713d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15364,6 +15803,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "「諸位佛子！",
+            "colloquial_translation": "「在座的各位菩薩！",
+            "dharma_analysis": "文殊重啟話端，以「諸佛子」居首。教法將及另一世界，先喚當機之眾，使其知道下手聽受的仍是自己；稱呼不因所說之界轉換而改易。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15371,7 +15833,7 @@
       "sentence_id": "T10n0279_012_p0039_s002",
       "source_text": "此娑婆世界所言苦聖諦者，彼豐溢世界中，或名：愛染處，或名：險害根，或名：有海分，或名：積集成，或名：差別根，或名：增長，或名：生滅，或名：障礙，或名：刀劍本，或名：數所成。",
       "source_hash": "sha256:efb01a117a22",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15431,6 +15893,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "這娑婆世界所說的苦聖諦，在那豐溢世界之中，有的名叫愛染處，有的名叫險害根，有的名叫有海分，有的名叫積集成，有的名叫差別根，有的名叫增長，有的名叫生滅，有的名叫障礙，有的名叫刀劍本，有的名叫數所成。",
+            "colloquial_translation": "我們娑婆世界所說的苦聖諦，到了豐溢世界，就有「愛染處」「險害根」「有海分」「積集成」「差別根」「增長」「生滅」「障礙」「刀劍本」「數所成」這些叫法。",
+            "dharma_analysis": "豐溢世界的苦諦名，多就苦之根源與構成立稱。澄觀《大方廣佛華嚴經疏》云「苦名有海分者，二十五有各一分也」，三界受生之類各占苦海一分；又云「數所成者，數體即集，集所成故」，苦果由集所成，因此以「數」為名。愛染處、險害根、刀劍本言苦之可畏，生滅、障礙言其無常而礙道。",
+            "terms": [
+              {
+                "term": "二十五有",
+                "explanation": "三界中二十五種生死存在。"
+              },
+              {
+                "term": "有海分",
+                "explanation": "生死大海中的一分。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15438,7 +15925,7 @@
       "sentence_id": "T10n0279_012_p0039_s003",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15488,6 +15975,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「數所成」以構成言苦，為此界苦諦的末名。苦由因緣積集而成，非自然本有；文殊喚大眾時，這層意思正留在聽者耳中：既由積集而有，便可由對治而散。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15495,7 +16005,7 @@
       "sentence_id": "T10n0279_012_p0039_s004",
       "source_text": "所言苦集聖諦者，彼豐溢世界中，或名：可惡，或名：名字，或名：無盡，或名：分數，或名：不可愛，或名：能攫噬，或名：麁鄙物，或名：愛著，或名：器，或名：動。",
       "source_hash": "sha256:645a7b2fe4a9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15555,6 +16065,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦集聖諦，在那豐溢世界之中，有的名叫可惡，有的名叫名字，有的名叫無盡，有的名叫分數，有的名叫不可愛，有的名叫能攫噬，有的名叫麁鄙物，有的名叫愛著，有的名叫器，有的名叫動。",
+            "colloquial_translation": "講到苦的聚集這一聖諦，豐溢世界裡有「可惡」「名字」「無盡」「分數」「不可愛」「能攫噬」「麁鄙物」「愛著」「器」「動」這些叫法。",
+            "dharma_analysis": "豐溢世界之集諦，可惡、不可愛、麁鄙物言其可厭，能攫噬以猛獸抓咬為喻，言惑業傷人之甚；無盡、分數言煩惱繁多難窮，名字言其假名施設；愛著、器、動言貪愛執取、容受諸苦、擾亂不安。十名合觀，集的過患與其虛假兩面並舉。",
+            "terms": [
+              {
+                "term": "攫噬",
+                "explanation": "以爪抓取、用口咬食。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15562,7 +16095,7 @@
       "sentence_id": "T10n0279_012_p0039_s005",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15612,6 +16145,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「動」之一字為集諦收尾，煩惱起則身心不寧。經家於此記文殊再呼佛子，安定聽眾，使知動亂之因須在寂靜中觀察，不可隨名逐相而更增擾動。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15619,7 +16179,7 @@
       "sentence_id": "T10n0279_012_p0039_s006",
       "source_text": "所言苦滅聖諦者，彼豐溢世界中，或名：相續斷，或名：開顯，或名：無文字，或名：無所修，或名：無所見，或名：無所作，或名：寂滅，或名：已燒盡，或名：捨重擔，或名：已除壞。",
       "source_hash": "sha256:15848342f7f7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15675,6 +16235,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅聖諦，在那豐溢世界之中，有的名叫相續斷，有的名叫開顯，有的名叫無文字，有的名叫無所修，有的名叫無所見，有的名叫無所作，有的名叫寂滅，有的名叫已燒盡，有的名叫捨重擔，有的名叫已除壞。",
+            "colloquial_translation": "講到苦的止息這一聖諦，豐溢世界裡有「相續斷」「開顯」「無文字」「無所修」「無所見」「無所作」「寂滅」「已燒盡」「捨重擔」「已除壞」這些叫法。",
+            "dharma_analysis": "相續斷、已燒盡、捨重擔、已除壞言生死與惑累之盡；無文字、無所見言滅理離於言相；開顯言理性因惑去而明現。澄觀《大方廣佛華嚴經疏》云「滅名無所修者，修已極故」，「無所修」不是未曾修行，而是修功到了盡頭，更無可加。無所作一名，亦可依此義體會。",
+            "terms": [
+              {
+                "term": "無所修",
+                "explanation": "修行已臻極處而無可再修。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15682,7 +16263,7 @@
       "sentence_id": "T10n0279_012_p0039_s007",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15732,6 +16313,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「已除壞」言所應斷者已經斷訖。滅名至此具足，一呼佛子，使菩薩於究竟寂靜之稱間暫住其心，不致匆匆聽過；所除壞者是惑與苦，菩提心行並不在除壞之列。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "覺悟。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15739,7 +16347,7 @@
       "sentence_id": "T10n0279_012_p0039_s008",
       "source_text": "所言苦滅道聖諦者，彼豐溢世界中，或名：寂滅行，或名：出離行，或名：勤修證，或名：安隱去，或名：無量壽，或名：善了知，或名：究竟道，或名：難修習，或名：至彼岸，或名：無能勝。",
       "source_hash": "sha256:df945319e47c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15795,6 +16403,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅道聖諦，在那豐溢世界之中，有的名叫寂滅行，有的名叫出離行，有的名叫勤修證，有的名叫安隱去，有的名叫無量壽，有的名叫善了知，有的名叫究竟道，有的名叫難修習，有的名叫至彼岸，有的名叫無能勝。",
+            "colloquial_translation": "講到滅除苦的修行道路這一聖諦，豐溢世界裡有「寂滅行」「出離行」「勤修證」「安隱去」「無量壽」「善了知」「究竟道」「難修習」「至彼岸」「無能勝」這些叫法。",
+            "dharma_analysis": "道名多帶「行」「去」「至」之意，顯道是趨向滅果的歷程。澄觀《大方廣佛華嚴經疏》云「道名無量壽者，謂證滅永常。今因標果稱。」道本屬因，卻以果上永常之德立名。勤修證、難修習言用功之不易，安隱去、至彼岸言所到之安，善了知、無能勝言智之明利與力之無敵。",
+            "terms": [
+              {
+                "term": "無量壽",
+                "explanation": "壽命永無限量，此處指所證滅理永常。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15802,7 +16431,7 @@
       "sentence_id": "T10n0279_012_p0039_s009",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15852,6 +16481,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「無能勝」讚道力無可摧伏。豐溢世界四番名稱既周，文殊又向會中菩薩致呼，令聞者知道雖難修習，修成則非惑力所能敵，難與勝兩義同在一道之上。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15859,7 +16515,7 @@
       "sentence_id": "T10n0279_012_p0039_s010",
       "source_text": "豐溢世界說四聖諦，有如是等四百億十千名；",
       "source_hash": "sha256:8a029884aff2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15911,6 +16567,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "那豐溢世界宣說四聖諦，有像這樣等等四百億十千個名稱；",
+            "colloquial_translation": "在豐溢世界裡講說四聖諦，像這樣的名稱一共有四百億個一萬那麼多；",
+            "dharma_analysis": "豐溢界之名數以「如是等」收攝未舉的稱謂。澄觀《大方廣佛華嚴經隨疏演義鈔》云「八、言隨物欲廣說法輪，展四諦之法門，名周法界」，名之所以多至此數，在於隨眾生所樂而轉法輪，四諦之教不限一種說法。",
+            "terms": [
+              {
+                "term": "法輪",
+                "explanation": "佛所宣說的教法。"
+              },
+              {
+                "term": "法界",
+                "explanation": "諸法所依的真實境界，華嚴以之為全經所證的理體與一切事相之總稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15918,7 +16599,7 @@
       "sentence_id": "T10n0279_012_p0039_s011",
       "source_text": "隨眾生心，悉令調伏。",
       "source_hash": "sha256:7472a580b67e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -15970,6 +16651,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "隨順眾生的心意，令他們一一得到調伏。",
+            "colloquial_translation": "照著眾生的心願喜好，使他們個個都被教化調順。",
+            "dharma_analysis": "「隨」字在先，「調伏」在後：先順其心，然後能化其心。若強以一名加於萬機，未必相契；四百億十千之稱，正是善於隨順的表現，調伏之效由此可望。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "使剛強難化者趨於柔順。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -15977,7 +16677,7 @@
       "sentence_id": "T10n0279_012_p0040_s001",
       "source_text": "「諸佛子！",
       "source_hash": "sha256:95af529b713d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16031,6 +16731,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "「諸位佛子！",
+            "colloquial_translation": "「在座的各位菩薩！",
+            "dharma_analysis": "豐溢界的說法既以調伏作結，文殊重呼大眾。此一呼使前後兩番言說界畔分明，聽法者收攝前聞，以清淨之心更受他界名相。稱呼雖同而所引之界已別。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16038,7 +16761,7 @@
       "sentence_id": "T10n0279_012_p0040_s002",
       "source_text": "此娑婆世界所言苦聖諦者，彼攝取世界中，或名：能劫奪，或名：非善友，或名：多恐怖，或名：種種戲論，或名：地獄性，或名：非實義，或名：貪欲擔，或名：深重根，或名：隨心轉，或名：根本空。",
       "source_hash": "sha256:095f1ad00875",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16098,6 +16821,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "這娑婆世界所說的苦聖諦，在那攝取世界之中，有的名叫能劫奪，有的名叫非善友，有的名叫多恐怖，有的名叫種種戲論，有的名叫地獄性，有的名叫非實義，有的名叫貪欲擔，有的名叫深重根，有的名叫隨心轉，有的名叫根本空。",
+            "colloquial_translation": "我們娑婆世界所說的苦聖諦，到了攝取世界，就有「能劫奪」「非善友」「多恐怖」「種種戲論」「地獄性」「非實義」「貪欲擔」「深重根」「隨心轉」「根本空」這些叫法。",
+            "dharma_analysis": "攝取世界的苦名，前段多言苦之害：劫奪善法如盜，親近無益如惡友，令人恐怖。澄觀《大方廣佛華嚴經疏》解二名云「苦名地獄性者，未入忍來常有墮性」，未得忍位之前，隨時有墮落之分；又云「根本空者，約性以說同淨，名五受陰洞達空故」。同一苦諦，就凡情言是地獄之性，就法性言本自空寂，末名遂與淨義相通。",
+            "terms": [
+              {
+                "term": "未入忍",
+                "explanation": "尚未進入忍位的修行階段。"
+              },
+              {
+                "term": "五受陰",
+                "explanation": "由執取而成的色受想行識五蘊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16105,7 +16853,7 @@
       "sentence_id": "T10n0279_012_p0040_s003",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16155,6 +16903,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「根本空」一名置於苦諦之末，苦相雖多而體性無實。文殊於此呼喚菩薩，聞者宜知說苦並非使人沈溺憂惱，洞見其空方是出苦之門，不可離苦相而別尋一個空。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16162,7 +16937,7 @@
       "sentence_id": "T10n0279_012_p0040_s004",
       "source_text": "所言苦集聖諦者，彼攝取世界中，或名：貪著，或名：惡成辦，或名：過惡，或名：速疾，或名：能執取，或名：想，或名：有果，或名：無可說，或名：無可取，或名：流轉。",
       "source_hash": "sha256:c3de705c1c3e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16222,6 +16997,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦集聖諦，在那攝取世界之中，有的名叫貪著，有的名叫惡成辦，有的名叫過惡，有的名叫速疾，有的名叫能執取，有的名叫想，有的名叫有果，有的名叫無可說，有的名叫無可取，有的名叫流轉。",
+            "colloquial_translation": "講到苦的聚集這一聖諦，攝取世界裡有「貪著」「惡成辦」「過惡」「速疾」「能執取」「想」「有果」「無可說」「無可取」「流轉」這些叫法。",
+            "dharma_analysis": "此界集名由心行立稱者多：貪著、能執取言染愛纏取，想言取相分別，速疾言惑業起動之快，有果言其必招苦報，流轉言生死不息。過惡、惡成辦則言其性不善而能辦惡事。中間又有無可說、無可取二名，示所執之境虛妄無體，雖能招果，究其自性實無一物可得。",
+            "terms": [
+              {
+                "term": "惡成辦",
+                "explanation": "使惡業得以成就。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16229,7 +17023,7 @@
       "sentence_id": "T10n0279_012_p0040_s005",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16279,6 +17073,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「流轉」言生死輾轉不停，集諦十名以此殿後。文殊呼眾之時，正可使聽者反省自身尚在流轉之中，故聞集之名不作他人事看，貪著與執取正是自家日用的病根。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16286,7 +17103,7 @@
       "sentence_id": "T10n0279_012_p0040_s006",
       "source_text": "所言苦滅聖諦者，彼攝取世界中，或名：不退轉，或名：離言說，或名：無相狀，或名：可欣樂，或名：堅固，或名：上妙，或名：離癡，或名：滅盡，或名：遠惡，或名：出離。",
       "source_hash": "sha256:aa0f313b4a1f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16342,6 +17159,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅聖諦，在那攝取世界之中，有的名叫不退轉，有的名叫離言說，有的名叫無相狀，有的名叫可欣樂，有的名叫堅固，有的名叫上妙，有的名叫離癡，有的名叫滅盡，有的名叫遠惡，有的名叫出離。",
+            "colloquial_translation": "講到苦的止息這一聖諦，攝取世界裡有「不退轉」「離言說」「無相狀」「可欣樂」「堅固」「上妙」「離癡」「滅盡」「遠惡」「出離」這些叫法。",
+            "dharma_analysis": "不退轉、堅固言證滅之後不復墮失，離言說、無相狀言滅理超乎名相，可欣樂、上妙言其為可愛樂之勝境，離癡、滅盡、遠惡、出離言所離之過患。集諦名中方說「無可說」，滅諦亦言「離言說」，一就妄境之空言，一就真理之寂言，語近而所指不同。",
+            "terms": [
+              {
+                "term": "不退轉",
+                "explanation": "所證不再退失。"
+              },
+              {
+                "term": "無相狀",
+                "explanation": "沒有可取著的形相。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16349,7 +17189,7 @@
       "sentence_id": "T10n0279_012_p0040_s007",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16399,6 +17239,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「出離」言超出生死繫縛，是滅諦列名的末項。佛子之稱於此再起，勸發在會菩薩欣求寂滅，不以聞名為足，須實向出離處行；佛子既紹佛業，出離亦當兼念眾生。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16406,7 +17269,7 @@
       "sentence_id": "T10n0279_012_p0040_s008",
       "source_text": "所言苦滅道聖諦者，彼攝取世界中，或名：離言，或名：無諍，或名：教導，或名：善迴向，或名：大善巧，或名：差別方便，或名：如虛空，或名：寂靜行，或名：勝智，或名：能了義。",
       "source_hash": "sha256:35df0e8f7007",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16462,6 +17325,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅道聖諦，在那攝取世界之中，有的名叫離言，有的名叫無諍，有的名叫教導，有的名叫善迴向，有的名叫大善巧，有的名叫差別方便，有的名叫如虛空，有的名叫寂靜行，有的名叫勝智，有的名叫能了義。",
+            "colloquial_translation": "講到滅除苦的修行道路這一聖諦，攝取世界裡有「離言」「無諍」「教導」「善迴向」「大善巧」「差別方便」「如虛空」「寂靜行」「勝智」「能了義」這些叫法。",
+            "dharma_analysis": "此界道名兼具自修與化他。離言、如虛空言道契無相而無所住著；無諍、寂靜行言心行調柔；勝智、能了義言智慧能決了深義；教導、大善巧、差別方便言隨機引攝他人；善迴向言所修功德轉向菩提與眾生。智與方便並列，可見道不專在斷自惑。",
+            "terms": [
+              {
+                "term": "善迴向",
+                "explanation": "善巧地將所修功德轉向菩提與眾生。"
+              },
+              {
+                "term": "能了義",
+                "explanation": "能明了究竟義理，即本句經文所明之義。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "覺悟。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16469,7 +17363,7 @@
       "sentence_id": "T10n0279_012_p0040_s009",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16519,6 +17413,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「能了義」以智解收束道諦。攝取一界的四諦名稱至此皆陳，文殊呼眾，令在會者通觀苦、集、滅、道，勿偏執一番而遺餘三：知苦斷集、慕滅修道，原是一事的首尾。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16526,7 +17443,7 @@
       "sentence_id": "T10n0279_012_p0040_s010",
       "source_text": "攝取世界說四聖諦，有如是等四百億十千名；",
       "source_hash": "sha256:ee92b7c446fa",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16578,6 +17495,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "那攝取世界宣說四聖諦，有像這樣等等四百億十千個名稱；",
+            "colloquial_translation": "在攝取世界裡講說四聖諦，像這樣的名稱一共有四百億個一萬那麼多；",
+            "dharma_analysis": "攝取界的四十名之後，以四百億十千總括。澄觀《大方廣佛華嚴經隨疏演義鈔》謂「一一世界各有四百億十千之名」，各界名數相齊而稱呼互異，可知諸佛教法於每一界都施設周備。",
+            "terms": [
+              {
+                "term": "四百億十千",
+                "explanation": "表示名稱極多的數目。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16585,7 +17523,7 @@
       "sentence_id": "T10n0279_012_p0040_s011",
       "source_text": "隨眾生心，悉令調伏。",
       "source_hash": "sha256:7472a580b67e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16637,6 +17575,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "隨順眾生的心意，使所有眾生都得到調伏。",
+            "colloquial_translation": "按照眾生心裡能接受的方式，讓他們都被教化調順。",
+            "dharma_analysis": "名相萬殊而結歸一旨。眾生或畏苦，或著集，或樂滅，或好道，入處不一，稱名亦隨之而別；能使其剛強之心漸得柔伏，名言之用便已成就。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "使剛強難化者趨於柔順。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16644,7 +17601,7 @@
       "sentence_id": "T10n0279_012_p0041_s001",
       "source_text": "「諸佛子！",
       "source_hash": "sha256:95af529b713d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16698,6 +17655,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "「諸位佛子！",
+            "colloquial_translation": "「在座的各位菩薩！",
+            "dharma_analysis": "一界之教既以調伏作結，此呼另起一番言說。文殊屢呼不厭，每換一境必先喚人，見說法者顧念當機，不使法音泛泛流過，聽者亦當以當機自任。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16705,7 +17685,7 @@
       "sentence_id": "T10n0279_012_p0041_s002",
       "source_text": "此娑婆世界所言苦聖諦者，彼饒益世界中，或名：重擔，或名：不堅，或名：如賊，或名：老死，或名：愛所成，或名：流轉，或名：疲勞，或名：惡相狀，或名：生長，或名：利刃。",
       "source_hash": "sha256:a28268813ee4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16761,6 +17741,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "這娑婆世界所說的苦聖諦，在那饒益世界之中，有的名叫重擔，有的名叫不堅，有的名叫如賊，有的名叫老死，有的名叫愛所成，有的名叫流轉，有的名叫疲勞，有的名叫惡相狀，有的名叫生長，有的名叫利刃。",
+            "colloquial_translation": "我們娑婆世界所說的苦聖諦，到了饒益世界，就有「重擔」「不堅」「如賊」「老死」「愛所成」「流轉」「疲勞」「惡相狀」「生長」「利刃」這些叫法。",
+            "dharma_analysis": "饒益世界的苦名貼近日用所感。重擔、疲勞言負荷之累，不堅、老死言身命無常，如賊、利刃以喻其損害，愛所成言苦由貪愛造就，流轉、生長言苦苦相續、增益不已，惡相狀言其形相可厭。界以「饒益」為號，而說苦不加隱諱，知苦本身即是利益眾生之始。",
+            "terms": [
+              {
+                "term": "愛所成",
+                "explanation": "由貪愛所造成，即本句經文所明之義。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16768,7 +17767,7 @@
       "sentence_id": "T10n0279_012_p0041_s003",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16818,6 +17817,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「利刃」之喻狀苦之傷身切心，苦名至此列足。文殊復呼菩薩，令於痛切之喻後稍作收攝，存悲愍而不生厭怖退怯，菩薩知苦原是為了拔苦。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16825,7 +17851,7 @@
       "sentence_id": "T10n0279_012_p0041_s004",
       "source_text": "所言苦集聖諦者，彼饒益世界中，或名：敗壞，或名：渾濁，或名：退失，或名：無力，或名：喪失，或名：乖違，或名：不和合，或名：所作，或名：取，或名：意欲。",
       "source_hash": "sha256:9049c6c01d59",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16881,6 +17907,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦集聖諦，在那饒益世界之中，有的名叫敗壞，有的名叫渾濁，有的名叫退失，有的名叫無力，有的名叫喪失，有的名叫乖違，有的名叫不和合，有的名叫所作，有的名叫取，有的名叫意欲。",
+            "colloquial_translation": "講到苦的聚集這一聖諦，饒益世界裡有「敗壞」「渾濁」「退失」「無力」「喪失」「乖違」「不和合」「所作」「取」「意欲」這些叫法。",
+            "dharma_analysis": "此界集諦，多從惑業所致之損失立名：敗壞、退失、喪失言善法因之毀失，無力言道力被其削弱，渾濁言心水不得澄清，乖違、不和合言與正理相背、與眾相忤。末三名所作、取、意欲轉就造集的主體言之，由意樂希求而執取，由執取而造作，苦因於是具足。",
+            "terms": [
+              {
+                "term": "渾濁",
+                "explanation": "煩惱擾動使心不清淨。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16888,7 +17933,7 @@
       "sentence_id": "T10n0279_012_p0041_s005",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -16938,6 +17983,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「意欲」為集諦十名之末，苦因追到心念希求處。文殊呼菩薩，使聽者就自心起念之際留意：欲念一動，取與作隨之而起，斷集的工夫正宜下在這裡。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -16945,7 +18017,7 @@
       "sentence_id": "T10n0279_012_p0041_s006",
       "source_text": "所言苦滅聖諦者，彼饒益世界中，或名：出獄，或名：真實，或名：離難，或名：覆護，或名：離惡，或名：隨順，或名：根本，或名：捨因，或名：無為，或名：無相續。",
       "source_hash": "sha256:429246425e40",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17001,6 +18073,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅聖諦，在那饒益世界之中，有的名叫出獄，有的名叫真實，有的名叫離難，有的名叫覆護，有的名叫離惡，有的名叫隨順，有的名叫根本，有的名叫捨因，有的名叫無為，有的名叫無相續。",
+            "colloquial_translation": "講到苦的止息這一聖諦，饒益世界裡有「出獄」「真實」「離難」「覆護」「離惡」「隨順」「根本」「捨因」「無為」「無相續」這些叫法。",
+            "dharma_analysis": "饒益界說滅，多取脫困得庇之象：出獄喻出三界牢獄，離難、離惡言遠危害，覆護言寂滅能為眾生作依怙。真實、根本言滅理非虛、為諸善所依，隨順言其不違法性；捨因、無為、無相續則言苦因既捨，生死之流不復接續。十名合看，滅是有所出離、有所依歸的境地。",
+            "terms": [
+              {
+                "term": "出獄",
+                "explanation": "比喻脫離生死牢獄。"
+              },
+              {
+                "term": "捨因",
+                "explanation": "捨除造苦的因。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17008,7 +18103,7 @@
       "sentence_id": "T10n0279_012_p0041_s007",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17058,6 +18153,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「無相續」言生死鏈條不再相連。滅名十舉已周，經中又喚佛子，聞者由此可作一思：所欣求的寂滅，正從捨除苦因處得來，非離開修斷而憑空可獲。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17065,7 +18179,7 @@
       "sentence_id": "T10n0279_012_p0041_s008",
       "source_text": "所言苦滅道聖諦者，彼饒益世界中，或名：達無所有，或名：一切印，或名：三昧藏，或名：得光明，或名：不退法，或名：能盡有，或名：廣大路，或名：能調伏，或名：有安隱，或名：不流轉根。",
       "source_hash": "sha256:a6eb475a665d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17121,6 +18235,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅道聖諦，在那饒益世界之中，有的名叫達無所有，有的名叫一切印，有的名叫三昧藏，有的名叫得光明，有的名叫不退法，有的名叫能盡有，有的名叫廣大路，有的名叫能調伏，有的名叫有安隱，有的名叫不流轉根。",
+            "colloquial_translation": "講到滅除苦的修行道路這一聖諦，饒益世界裡有「達無所有」「一切印」「三昧藏」「得光明」「不退法」「能盡有」「廣大路」「能調伏」「有安隱」「不流轉根」這些叫法。",
+            "dharma_analysis": "饒益界道名涵蓋定慧與果用。達無所有言智契空理，三昧藏言定中含攝功德，得光明言慧明開發，一切印言道能印定諸法；不退法、不流轉根言其使行者不墮不轉；能盡有言盡三界之有，廣大路言人人可由，能調伏、有安隱言能降伏煩惱而得安穩。十名之中，證智與利他之用俱可尋見。",
+            "terms": [
+              {
+                "term": "一切印",
+                "explanation": "能印證決定一切法。"
+              },
+              {
+                "term": "能盡有",
+                "explanation": "能使三界生死之有窮盡。"
+              },
+              {
+                "term": "三昧",
+                "explanation": "心專注一境而不散亂的定。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17128,7 +18273,7 @@
       "sentence_id": "T10n0279_012_p0041_s009",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17178,6 +18323,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「不流轉根」與苦集之流轉正相對治。道名陳畢，文殊呼眾，令菩薩知根本堅固者不隨生死飄蕩，當於道中培此不動之根，使所修功行不再隨惑業退失。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17185,7 +18357,7 @@
       "sentence_id": "T10n0279_012_p0041_s010",
       "source_text": "饒益世界說四聖諦，有如是等四百億十千名；",
       "source_hash": "sha256:14350f6402d8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17237,6 +18409,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "那饒益世界宣說四聖諦，有像這樣等等四百億十千個名稱；",
+            "colloquial_translation": "在饒益世界裡講說四聖諦，像這樣的名稱一共有四百億個一萬那麼多；",
+            "dharma_analysis": "饒益界亦以四百億十千為數。澄觀《大方廣佛華嚴經隨疏演義鈔》以〈四聖諦品〉為「隨物欲廣說法輪」，謂「八、言隨物欲廣說法輪，展四諦之法門，名周法界」，一界名數之富，即是四諦法門周遍之一證。",
+            "terms": [
+              {
+                "term": "法輪",
+                "explanation": "佛所宣說的教法。"
+              },
+              {
+                "term": "法界",
+                "explanation": "諸法所依的真實境界，華嚴以之為全經所證的理體與一切事相之總稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17244,7 +18441,7 @@
       "sentence_id": "T10n0279_012_p0041_s011",
       "source_text": "隨眾生心，悉令調伏。",
       "source_hash": "sha256:7472a580b67e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17297,6 +18494,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "順隨眾生的心意，令他們盡都得到調伏。",
+            "colloquial_translation": "依順眾生心裡的傾向，讓他們全都被化導調順。",
+            "dharma_analysis": "眾生之心各有偏重：有聞出獄而發心者，有聞覆護而歸依者，有聞廣大路而起行者。饒益界立種種名，正為投其所向；心既相應，剛強自化。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "使剛強難化者趨於柔順。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17304,7 +18520,7 @@
       "sentence_id": "T10n0279_012_p0042_s001",
       "source_text": "「諸佛子！",
       "source_hash": "sha256:95af529b713d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17358,6 +18574,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "「諸位佛子！",
+            "colloquial_translation": "「在座的各位菩薩！",
+            "dharma_analysis": "文殊於饒益之說既終，復以「諸佛子」發端。開口先呼，是說法之常儀，亦顯法必有所對；他界名相亦歸在會菩薩受持，不因非本土之語而視同閒話。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17365,7 +18608,7 @@
       "sentence_id": "T10n0279_012_p0042_s002",
       "source_text": "此娑婆世界所言苦聖諦者，彼鮮少世界中，或名：險樂欲，或名：繫縛處，或名：邪行，或名：隨受，或名：無慚恥，或名：貪欲根，或名：恒河流，或名：常破壞，或名：炬火性，或名：多憂惱。",
       "source_hash": "sha256:ae5f759f31be",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17421,6 +18664,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "這娑婆世界所說的苦聖諦，在那鮮少世界之中，有的名叫險樂欲，有的名叫繫縛處，有的名叫邪行，有的名叫隨受，有的名叫無慚恥，有的名叫貪欲根，有的名叫恒河流，有的名叫常破壞，有的名叫炬火性，有的名叫多憂惱。",
+            "colloquial_translation": "我們娑婆世界所說的苦聖諦，到了鮮少世界，就有「險樂欲」「繫縛處」「邪行」「隨受」「無慚恥」「貪欲根」「恒河流」「常破壞」「炬火性」「多憂惱」這些叫法。",
+            "dharma_analysis": "鮮少世界的苦名，多從惑行與比喻兩面取義。險樂欲、貪欲根言欲樂暗藏危險而為苦本，邪行、無慚恥言行止之非，隨受言隨境領納皆不離苦；恒河流喻苦之相續無盡，炬火性喻其熱惱逼身，常破壞、多憂惱言無常敗壞、愁慮充心。",
+            "terms": [
+              {
+                "term": "炬火性",
+                "explanation": "如火炬般熾熱灼人的性質。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17428,7 +18690,7 @@
       "sentence_id": "T10n0279_012_p0042_s003",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17478,6 +18740,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「多憂惱」直道苦之在心者。苦諦名列至此，文殊呼菩薩，使知憂惱雖多，不外欲樂繫縛所生，聞名即可尋其所自，尋得來處便知對治的下手之地。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17485,7 +18774,7 @@
       "sentence_id": "T10n0279_012_p0042_s004",
       "source_text": "所言苦集聖諦者，彼鮮少世界中，或名：廣地，或名：能趣，或名：遠慧，或名：留難，或名：恐怖，或名：放逸，或名：攝取，或名：著處，或名：宅主，或名：連縛。",
       "source_hash": "sha256:2a01514bc99b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17549,6 +18838,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦集聖諦，在那鮮少世界之中，有的名叫廣地，有的名叫能趣，有的名叫遠慧，有的名叫留難，有的名叫恐怖，有的名叫放逸，有的名叫攝取，有的名叫著處，有的名叫宅主，有的名叫連縛。",
+            "colloquial_translation": "講到苦的聚集這一聖諦，鮮少世界裡有「廣地」「能趣」「遠慧」「留難」「恐怖」「放逸」「攝取」「著處」「宅主」「連縛」這些叫法。",
+            "dharma_analysis": "集名喻象分明：廣地言惑業如大地能生眾苦，能趣言其引生諸趣，遠慧言使人與智慧相遠，留難言障礙修行。宅主一名尤可玩味，煩惱盤踞心中如主人居宅；著處、攝取、連縛言執著牽繫不捨，放逸、恐怖言行之縱弛與果之可畏。",
+            "terms": [
+              {
+                "term": "能趣",
+                "explanation": "能引人趣向各類受生。"
+              },
+              {
+                "term": "宅主",
+                "explanation": "比喻盤踞身心的主宰者。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17556,7 +18872,7 @@
       "sentence_id": "T10n0279_012_p0042_s005",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17606,6 +18922,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「連縛」收束集諦，惑業互相牽綴如繩結不解。經家記文殊呼眾，聞者正當知所繫之處，方有解縛之方；結有次第，解亦須循序用功，非空言所能脫。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17613,7 +18952,7 @@
       "sentence_id": "T10n0279_012_p0042_s006",
       "source_text": "所言苦滅聖諦者，彼鮮少世界中，或名：充滿，或名：不死，或名：無我，或名：無自性，或名：分別盡，或名：安樂住，或名：無限量，或名：斷流轉，或名：絕行處，或名：不二。",
       "source_hash": "sha256:d65787054ac7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17677,6 +19016,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅聖諦，在那鮮少世界之中，有的名叫充滿，有的名叫不死，有的名叫無我，有的名叫無自性，有的名叫分別盡，有的名叫安樂住，有的名叫無限量，有的名叫斷流轉，有的名叫絕行處，有的名叫不二。",
+            "colloquial_translation": "講到苦的止息這一聖諦，鮮少世界裡有「充滿」「不死」「無我」「無自性」「分別盡」「安樂住」「無限量」「斷流轉」「絕行處」「不二」這些叫法。",
+            "dharma_analysis": "鮮少界的滅名兼遮兼表。不死、安樂住、充滿、無限量從功德一面表寂滅非一無所有；無我、無自性、分別盡、絕行處、不二從離執一面遮遣，言我相與自性皆不可得，心行分別到此止息，能所對立亦泯。斷流轉一名則直指生死相續之斷絕。兩面並舉，避免聞者把滅誤作斷滅。",
+            "terms": [
+              {
+                "term": "絕行處",
+                "explanation": "心行所不能到達之處。"
+              },
+              {
+                "term": "不二",
+                "explanation": "沒有彼此能所的對立。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17684,7 +19046,7 @@
       "sentence_id": "T10n0279_012_p0042_s007",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17734,6 +19096,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「不二」以離對待稱滅，居此番名列之尾。佛子之呼隨之，使聽者聞甚深之稱而不驚不怖，安受其義：所謂不二，是能所之執俱息，非抹殺修證的因果。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17741,7 +19122,7 @@
       "sentence_id": "T10n0279_012_p0042_s008",
       "source_text": "所言苦滅道聖諦者，彼鮮少世界中，或名：大光明，或名：演說海，或名：揀擇義，或名：和合法，或名：離取著，或名：斷相續，或名：廣大路，或名：平等因，或名：淨方便，或名：最勝見。",
       "source_hash": "sha256:c31b613f85c9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17809,6 +19190,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅道聖諦，在那鮮少世界之中，有的名叫大光明，有的名叫演說海，有的名叫揀擇義，有的名叫和合法，有的名叫離取著，有的名叫斷相續，有的名叫廣大路，有的名叫平等因，有的名叫淨方便，有的名叫最勝見。",
+            "colloquial_translation": "講到滅除苦的修行道路這一聖諦，鮮少世界裡有「大光明」「演說海」「揀擇義」「和合法」「離取著」「斷相續」「廣大路」「平等因」「淨方便」「最勝見」這些叫法。",
+            "dharma_analysis": "此界道名自智解起：大光明言智照，揀擇義、最勝見言抉擇與正見，演說海言能宣法義無盡；和合法、平等因言眾行相資而為同成正果之因；離取著、斷相續、淨方便言去執斷流而方法清淨。廣大路之稱與饒益界道名相同，兩界於此一名上彼此照應。",
+            "terms": [
+              {
+                "term": "揀擇義",
+                "explanation": "以智慧簡別抉擇法義。"
+              },
+              {
+                "term": "演說海",
+                "explanation": "演說法義深廣如海。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17816,7 +19224,7 @@
       "sentence_id": "T10n0279_012_p0042_s009",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17866,6 +19274,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「最勝見」為鮮少界道諦末名，就正見立稱。文殊呼菩薩，聞法者可知修道以見地為先，見若不正，方便功行俱失所依，故以「最勝」許此正見。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17873,7 +19312,7 @@
       "sentence_id": "T10n0279_012_p0042_s010",
       "source_text": "鮮少世界說四聖諦，有如是等四百億十千名；",
       "source_hash": "sha256:62a2ce4da30b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17925,6 +19364,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "那鮮少世界宣說四聖諦，有像這樣等等四百億十千個名稱；",
+            "colloquial_translation": "在鮮少世界裡講說四聖諦，像這樣的名稱一共有四百億個一萬那麼多；",
+            "dharma_analysis": "界名雖曰鮮少，四諦之名並不鮮少。澄觀《大方廣佛華嚴經隨疏演義鈔》云「一一世界各有四百億十千之名」，此界亦在「一一」之中，名數與他界同等，不以其界號而有增減，聞者不可望文生義。",
+            "terms": [
+              {
+                "term": "四百億十千",
+                "explanation": "表示名稱極多的數目。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17932,7 +19392,7 @@
       "sentence_id": "T10n0279_012_p0042_s011",
       "source_text": "隨眾生心，悉令調伏。",
       "source_hash": "sha256:7472a580b67e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17984,6 +19444,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "隨順眾生的心意，使他們一概得到調伏。",
+            "colloquial_translation": "依從眾生的根性好樂，讓他們個個受到調教而歸於柔順。",
+            "dharma_analysis": "立名之繁，出於悲心之細。一類名稱只能應一類根機，名數至於四百億十千，方能使各種心行的眾生皆有契入之處；契入以後，煩惱剛暴漸次降伏。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "使剛強難化者趨於柔順。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17991,7 +19474,7 @@
       "sentence_id": "T10n0279_012_p0043_s001",
       "source_text": "「諸佛子！",
       "source_hash": "sha256:95af529b713d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18045,6 +19528,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "「諸位佛子！",
+            "colloquial_translation": "「在座的各位菩薩！",
+            "dharma_analysis": "鮮少一界之教結於調伏，言說重起仍以呼召領首。菩薩摩訶薩為當機之眾，文殊依次陳述諸界名相，每一番都向同一會眾交代，未嘗另擇聽者。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "摩訶薩",
+                "explanation": "大菩薩。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18052,7 +19566,7 @@
       "sentence_id": "T10n0279_012_p0043_s002",
       "source_text": "此娑婆世界所言苦聖諦者，彼歡喜世界中，或名：流轉，或名：出生，或名：失利，或名：染著，或名：重擔，或名：差別，或名：內險，或名：集會，或名：惡舍宅，或名：苦惱性。",
       "source_hash": "sha256:26a666ffe4f5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18104,6 +19618,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "這娑婆世界所說的苦聖諦，在那歡喜世界之中，有的名叫流轉，有的名叫出生，有的名叫失利，有的名叫染著，有的名叫重擔，有的名叫差別，有的名叫內險，有的名叫集會，有的名叫惡舍宅，有的名叫苦惱性。",
+            "colloquial_translation": "我們娑婆世界所說的苦聖諦，到了歡喜世界，就有「流轉」「出生」「失利」「染著」「重擔」「差別」「內險」「集會」「惡舍宅」「苦惱性」這些叫法。",
+            "dharma_analysis": "歡喜世界的苦名，流轉、出生言生死相續，失利言善利喪失，染著、重擔言心有繫累，差別言苦類不一，內險言危機藏於身心之內，集會言眾緣聚合而成，惡舍宅以不安之居為喻，苦惱性直指其體。界號歡喜，而所陳俱是可厭之事，聞苦知厭，方有真歡喜可得。",
+            "terms": [
+              {
+                "term": "內險",
+                "explanation": "藏於身心內部的危險。"
+              },
+              {
+                "term": "惡舍宅",
+                "explanation": "比喻不可安居的身心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18111,7 +19648,7 @@
       "sentence_id": "T10n0279_012_p0043_s003",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18161,6 +19698,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「苦惱性」就苦之自性立稱，居歡喜界苦名之末。佛子之呼於此發出，使聞者由十種名相歸到一個苦字，不隨名言分散其心；名有十種，所當厭離的苦並無二致。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18168,7 +19724,7 @@
       "sentence_id": "T10n0279_012_p0043_s004",
       "source_text": "所言苦集聖諦者，彼歡喜世界中，或名：地，或名：方便，或名：非時，或名：非實法，或名：無底，或名：攝取，或名：離戒，或名：煩惱法，或名：狹劣見，或名：垢聚。",
       "source_hash": "sha256:be0581b5c601",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18228,6 +19784,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦集聖諦，在那歡喜世界之中，有的名叫地，有的名叫方便，有的名叫非時，有的名叫非實法，有的名叫無底，有的名叫攝取，有的名叫離戒，有的名叫煩惱法，有的名叫狹劣見，有的名叫垢聚。",
+            "colloquial_translation": "講到苦的聚集這一聖諦，歡喜世界裡有「地」「方便」「非時」「非實法」「無底」「攝取」「離戒」「煩惱法」「狹劣見」「垢聚」這些叫法。",
+            "dharma_analysis": "此界集名取義多端。地與無底，一言能生，一言其深不可測；離戒、狹劣見就行持與見解之失言之；煩惱法、垢聚直指染污積累；非時言作業悖於時宜，非實法言惑體虛妄。方便一名本多用於善巧，此處列於集諦，是指造集苦因的種種施為。",
+            "terms": [
+              {
+                "term": "狹劣見",
+                "explanation": "狹隘低下的見解。"
+              },
+              {
+                "term": "垢聚",
+                "explanation": "煩惱污垢的聚積。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              },
+              {
+                "term": "方便",
+                "explanation": "此處為集諦之名，指造集苦因的種種施為。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18235,7 +19822,7 @@
       "sentence_id": "T10n0279_012_p0043_s005",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18285,6 +19872,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「垢聚」言染法層積，為集名之終。文殊喚大眾之際，菩薩宜念心垢非一朝所成，淨治亦當積漸不輟，一時的清淨未可便以為究竟，仍當時時省察。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18292,7 +19906,7 @@
       "sentence_id": "T10n0279_012_p0043_s006",
       "source_text": "所言苦滅聖諦者，彼歡喜世界中，或名：破依止，或名：不放逸，或名：真實，或名：平等，或名：善淨，或名：無病，或名：無曲，或名：無相，或名：自在，或名：無生。",
       "source_hash": "sha256:aec5984c64a3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18352,6 +19966,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅聖諦，在那歡喜世界之中，有的名叫破依止，有的名叫不放逸，有的名叫真實，有的名叫平等，有的名叫善淨，有的名叫無病，有的名叫無曲，有的名叫無相，有的名叫自在，有的名叫無生。",
+            "colloquial_translation": "講到苦的止息這一聖諦，歡喜世界裡有「破依止」「不放逸」「真實」「平等」「善淨」「無病」「無曲」「無相」「自在」「無生」這些叫法。",
+            "dharma_analysis": "滅名多與集苦之失相反：集言離戒、垢聚，滅則言善淨；苦言內險，滅則言無病、自在。破依止言惑業所憑之處已壞，不放逸、無曲言心行端直而不縱弛，真實、平等、無相、無生言所證理體不虛、無高下、離形相、非生起之法。滅不只是苦的消失，更是清淨自在的顯露。",
+            "terms": [
+              {
+                "term": "破依止",
+                "explanation": "摧破煩惱所依託之處。"
+              },
+              {
+                "term": "無生",
+                "explanation": "不生不起。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18359,7 +19996,7 @@
       "sentence_id": "T10n0279_012_p0043_s007",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18409,6 +20046,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「無生」言滅理非由造作而起，列在滅名最後。經記文殊再呼佛子，令聞者勿於無生之語生斷無想，正宜由此精進求證；所無者是煩惱生死的生起，不是覺悟之德。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18416,7 +20080,7 @@
       "sentence_id": "T10n0279_012_p0043_s008",
       "source_text": "所言苦滅道聖諦者，彼歡喜世界中，或名：入勝界，或名：斷集，或名：超等類，或名：廣大性，或名：分別盡，或名：神力道，或名：眾方便，或名：正念行，或名：常寂路，或名：攝解脫。",
       "source_hash": "sha256:6cb621f8226f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18480,6 +20144,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅道聖諦，在那歡喜世界之中，有的名叫入勝界，有的名叫斷集，有的名叫超等類，有的名叫廣大性，有的名叫分別盡，有的名叫神力道，有的名叫眾方便，有的名叫正念行，有的名叫常寂路，有的名叫攝解脫。",
+            "colloquial_translation": "講到滅除苦的修行道路這一聖諦，歡喜世界裡有「入勝界」「斷集」「超等類」「廣大性」「分別盡」「神力道」「眾方便」「正念行」「常寂路」「攝解脫」這些叫法。",
+            "dharma_analysis": "道名之中，斷集一稱直明修道對治苦因，與集諦相呼應。入勝界、超等類、廣大性言道之高勝廣博，分別盡、常寂路言離念寂靜，正念行言日用持心，神力道、眾方便言依定慧之力施設善巧，攝解脫言能總持解脫之法。由正念起行，至寂靜得脫，次第可尋。",
+            "terms": [
+              {
+                "term": "超等類",
+                "explanation": "超過一切同類。"
+              },
+              {
+                "term": "常寂路",
+                "explanation": "通向恆常寂靜的道路。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18487,7 +20178,7 @@
       "sentence_id": "T10n0279_012_p0043_s009",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18537,6 +20228,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「攝解脫」言一道之內收盡解脫之功。歡喜界道名既滿，文殊呼菩薩，使知聞名貴在依行，解脫非口耳間事，須以正念持守，方能與道相應。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18544,7 +20262,7 @@
       "sentence_id": "T10n0279_012_p0043_s010",
       "source_text": "歡喜世界說四聖諦，有如是等四百億十千名；",
       "source_hash": "sha256:48d07dacab92",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18596,6 +20314,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "那歡喜世界宣說四聖諦，有像這樣等等四百億十千個名稱；",
+            "colloquial_translation": "在歡喜世界裡講說四聖諦，像這樣的名稱一共有四百億個一萬那麼多；",
+            "dharma_analysis": "歡喜界的名稱總數以此句標出。澄觀《大方廣佛華嚴經隨疏演義鈔》稱〈四聖諦品〉「展四諦之法門，名周法界」，一界之中名號已多至四百億十千，合諸界而觀，周遍之義可想而知。",
+            "terms": [
+              {
+                "term": "四百億十千",
+                "explanation": "表示名稱極多的數目。"
+              },
+              {
+                "term": "法界",
+                "explanation": "諸法所依的真實境界，華嚴以之為全經所證的理體與一切事相之總稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18603,7 +20346,7 @@
       "sentence_id": "T10n0279_012_p0043_s011",
       "source_text": "隨眾生心，悉令調伏。",
       "source_hash": "sha256:7472a580b67e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18656,6 +20399,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "順著眾生的心意，使他們盡皆得到調伏。",
+            "colloquial_translation": "順應眾生心之所向，讓大家全部受到教化而調順下來。",
+            "dharma_analysis": "歡喜界的施名同以化生為歸。心喜則易受，心逆則難入；隨其心者，先令樂聞，次令信解，終令調柔，名稱的繁富即為此而設，一一皆是接引的門徑。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "使剛強難化者趨於柔順。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18663,7 +20425,7 @@
       "sentence_id": "T10n0279_012_p0044_s001",
       "source_text": "「諸佛子！",
       "source_hash": "sha256:95af529b713d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18717,6 +20479,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "「諸位佛子！",
+            "colloquial_translation": "「在座的各位菩薩！",
+            "dharma_analysis": "文殊接續宣說而先稱大眾。呼名示其親切：所化者為佛之子，理當承佛教法；娑婆與他界之諦名，同為此眾所當了知，不以遠近親疏分別去取。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18724,7 +20509,7 @@
       "sentence_id": "T10n0279_012_p0044_s002",
       "source_text": "此娑婆世界所言苦聖諦者，彼關𨷲世界中，或名：敗壞相，或名：如坏器，或名：我所成，或名：諸趣身，或名：數流轉，或名：眾惡門，或名：性苦，或名：可棄捨，或名：無味，或名：來去。",
       "source_hash": "sha256:5508e1fcb4ec",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18784,6 +20569,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "這娑婆世界所說的苦聖諦，在那關𨷲世界之中，有的名叫敗壞相，有的名叫如坏器，有的名叫我所成，有的名叫諸趣身，有的名叫數流轉，有的名叫眾惡門，有的名叫性苦，有的名叫可棄捨，有的名叫無味，有的名叫來去。",
+            "colloquial_translation": "我們娑婆世界所說的苦聖諦，到了關𨷲世界，就有「敗壞相」「如坏器」「我所成」「諸趣身」「數流轉」「眾惡門」「性苦」「可棄捨」「無味」「來去」這些叫法。",
+            "dharma_analysis": "關𨷲世界的苦名多就身而言。敗壞相、如坏器喻色身脆弱，未經燒煉的瓦坯一觸即毀；我所成、諸趣身言苦身由我執造就而流轉諸趣；數流轉、來去言往返不停；眾惡門言此身為諸惡出入之處；性苦、無味、可棄捨則言其本質是苦，了無可戀，理應厭捨。十名由器喻、我執、生死往返層層說來，身苦之相頗為周到。",
+            "terms": [
+              {
+                "term": "如坏器",
+                "explanation": "像未經窯燒的陶坯般易壞。"
+              },
+              {
+                "term": "諸趣身",
+                "explanation": "在各類受生之道所受的身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18791,7 +20599,7 @@
       "sentence_id": "T10n0279_012_p0044_s003",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18841,6 +20649,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「來去」一名以生死往返說苦，為此界苦諦之末。文殊呼菩薩，聞者當知厭捨之心正由見此往返無益而生，非憑空厭世，乃是觀察苦相之後自然而起。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18848,7 +20683,7 @@
       "sentence_id": "T10n0279_012_p0044_s004",
       "source_text": "所言苦集聖諦者，彼關𨷲世界中，或名：行，或名：憤毒，或名：和合，或名：受支，或名：我心，或名：雜毒，或名：虛稱，或名：乖違，或名：熱惱，或名：驚駭。",
       "source_hash": "sha256:5c4aed1da4e0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18908,6 +20743,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦集聖諦，在那關𨷲世界之中，有的名叫行，有的名叫憤毒，有的名叫和合，有的名叫受支，有的名叫我心，有的名叫雜毒，有的名叫虛稱，有的名叫乖違，有的名叫熱惱，有的名叫驚駭。",
+            "colloquial_translation": "講到苦的聚集這一聖諦，關𨷲世界裡有「行」「憤毒」「和合」「受支」「我心」「雜毒」「虛稱」「乖違」「熱惱」「驚駭」這些叫法。",
+            "dharma_analysis": "關𨷲集諦諸名，可從緣起與毒害兩類去看。行與受支借緣起支分之名，示造作與領受牽引生死；和合言眾緣湊聚；我心言我執為集苦之本。憤毒、雜毒、熱惱言瞋恚煩惱毒害身心，驚駭言其使人不安，虛稱言有名無實，乖違言悖逆正理。由我心起諸毒，由諸毒招諸苦，脈絡分明。",
+            "terms": [
+              {
+                "term": "受支",
+                "explanation": "緣起支中領納苦樂的一支。"
+              },
+              {
+                "term": "憤毒",
+                "explanation": "瞋恚之毒。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18915,7 +20777,7 @@
       "sentence_id": "T10n0279_012_p0044_s005",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18965,6 +20827,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「驚駭」狀煩惱擾動之相，列於集名之終。佛子之稱復起，使聽法者鎮定其心，知所當斷的正是此類不安之因，不須向心外另尋仇敵，伏其心即是斷其集。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18972,7 +20857,7 @@
       "sentence_id": "T10n0279_012_p0044_s006",
       "source_text": "所言苦滅聖諦者，彼關𨷲世界中，或名：無積集，或名：不可得，或名：妙藥，或名：不可壞，或名：無著，或名：無量，或名：廣大，或名：覺分，或名：離染，或名：無障礙。",
       "source_hash": "sha256:096f02e450ce",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19032,6 +20917,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅聖諦，在那關𨷲世界之中，有的名叫無積集，有的名叫不可得，有的名叫妙藥，有的名叫不可壞，有的名叫無著，有的名叫無量，有的名叫廣大，有的名叫覺分，有的名叫離染，有的名叫無障礙。",
+            "colloquial_translation": "講到苦的止息這一聖諦，關𨷲世界裡有「無積集」「不可得」「妙藥」「不可壞」「無著」「無量」「廣大」「覺分」「離染」「無障礙」這些叫法。",
+            "dharma_analysis": "關𨷲界滅名，與集苦之名對照可見其意：集言和合積聚，滅言無積集；苦言如坏器易壞，滅言不可壞；集言雜毒，滅言妙藥、離染。不可得、無著言於法無所取執，無量、廣大言滅德之寬廣，覺分言其與覺悟之支相應，無障礙言惑障盡而通達自在。以藥喻滅，尤見其能愈生死之病。",
+            "terms": [
+              {
+                "term": "覺分",
+                "explanation": "通向覺悟的修行要素。"
+              },
+              {
+                "term": "妙藥",
+                "explanation": "比喻能療治生死之病。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19039,7 +20947,7 @@
       "sentence_id": "T10n0279_012_p0044_s007",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19089,6 +20997,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「無障礙」收束滅名，言證滅者前無阻隔。文殊呼眾，令菩薩聞之欣樂，以求無礙之境，亦知求之必由離染，染污一分不除，障礙便存一分。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19096,7 +21031,7 @@
       "sentence_id": "T10n0279_012_p0044_s008",
       "source_text": "所言苦滅道聖諦者，彼關𨷲世界中，或名：安隱行，或名：離欲，或名：究竟實，或名：入義，或名：性究竟，或名：淨現，或名：攝念，或名：趣解脫，或名：救濟，或名：勝行。",
       "source_hash": "sha256:f31975cb8269",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19160,6 +21095,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅道聖諦，在那關𨷲世界之中，有的名叫安隱行，有的名叫離欲，有的名叫究竟實，有的名叫入義，有的名叫性究竟，有的名叫淨現，有的名叫攝念，有的名叫趣解脫，有的名叫救濟，有的名叫勝行。",
+            "colloquial_translation": "講到滅除苦的修行道路這一聖諦，關𨷲世界裡有「安隱行」「離欲」「究竟實」「入義」「性究竟」「淨現」「攝念」「趣解脫」「救濟」「勝行」這些叫法。",
+            "dharma_analysis": "安隱行以下十稱，行與實兼舉。安隱行、勝行言道是穩妥而殊勝的踐履；離欲、攝念言對治貪愛、收攝心念的下手工夫；入義、究竟實、性究竟言由行而契入真實義理；淨現言心淨則法相顯明；趣解脫言其指歸；救濟言道不獨自度，亦能拔濟他人。行門與所證在名目中相貫。",
+            "terms": [
+              {
+                "term": "攝念",
+                "explanation": "收攝心念使不散亂。"
+              },
+              {
+                "term": "淨現",
+                "explanation": "清淨而使真實顯現。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19167,7 +21125,7 @@
       "sentence_id": "T10n0279_012_p0044_s009",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19217,6 +21175,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「勝行」讚道行超勝，殿於關𨷲界道名之末。呼聲隨起，菩薩由聞名而發行願，使勝行不止於名稱；行有淺深，當向勝處增進，不可得少為足。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19224,7 +21205,7 @@
       "sentence_id": "T10n0279_012_p0044_s010",
       "source_text": "關𨷲世界說四聖諦，有如是等四百億十千名；",
       "source_hash": "sha256:931f6bf22b93",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19276,6 +21257,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "那關𨷲世界宣說四聖諦，有像這樣等等四百億十千個名稱；",
+            "colloquial_translation": "在關𨷲世界裡講說四聖諦，像這樣的名稱一共有四百億個一萬那麼多；",
+            "dharma_analysis": "關𨷲界四諦之名，亦總為四百億十千。澄觀《大方廣佛華嚴經隨疏演義鈔》云「一一世界各有四百億十千之名」，娑婆鄰近諸界一一如此，顯四諦教法隨處具足，並無偏厚，娑婆眾生聞之，可不以他方為隔。",
+            "terms": [
+              {
+                "term": "四百億十千",
+                "explanation": "表示名稱極多的數目。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19283,7 +21285,7 @@
       "sentence_id": "T10n0279_012_p0044_s011",
       "source_text": "隨眾生心，悉令調伏。",
       "source_hash": "sha256:7472a580b67e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19335,6 +21337,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "順著眾生各自的心意，使他們都能得到調伏。",
+            "colloquial_translation": "隨著眾生心裡所好，讓他們一個個受教而變得調順。",
+            "dharma_analysis": "此界名號之末仍歸於調伏。名有差別，是隨眾生心之差別；所成無差別，皆使煩惱不復剛強。觀二句與他界結語相同，可知諸界立名之意一貫。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "使剛強難化者趨於柔順。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19342,7 +21367,7 @@
       "sentence_id": "T10n0279_012_p0045_s001",
       "source_text": "「諸佛子；",
       "source_hash": "sha256:c3d230c5cfb4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19396,6 +21421,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "「諸位佛子；",
+            "colloquial_translation": "「在座的各位菩薩；",
+            "dharma_analysis": "文殊又起呼告，語勢稍緩而意相連屬。所喚仍是會中菩薩，使聽者於諸界諦名之間收攝心念。一呼一分，名目雖繁而受聞者不致淆亂。聽法之序由此可循。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19403,7 +21455,7 @@
       "sentence_id": "T10n0279_012_p0045_s002",
       "source_text": "此娑婆世界所言苦聖諦者，彼振音世界中，或名：匿疵，或名：世間，或名：所依，或名：傲慢，或名：染著性，或名：駛流，或名：不可樂，或名：覆藏，或名：速滅，或名：難調。",
       "source_hash": "sha256:aeb32db16656",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19475,6 +21527,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "這娑婆世界所說的苦聖諦，在那振音世界之中，有的名叫匿疵，有的名叫世間，有的名叫所依，有的名叫傲慢，有的名叫染著性，有的名叫駛流，有的名叫不可樂，有的名叫覆藏，有的名叫速滅，有的名叫難調。",
+            "colloquial_translation": "我們娑婆世界所說的苦聖諦，到了振音世界，就有「匿疵」「世間」「所依」「傲慢」「染著性」「駛流」「不可樂」「覆藏」「速滅」「難調」這些叫法。",
+            "dharma_analysis": "振音世界的苦名，多取隱微難察之相。匿疵、覆藏言過患深藏不露，世間、所依言苦即有情依止生活之處，傲慢、染著性言苦中帶惑、惑中有苦，駛流喻生死如急流沖逐，速滅言無常迅速，不可樂言究竟無可欣之事，難調言剛強不易降伏。苦之隱者甚於顯者，故當細察。",
+            "terms": [
+              {
+                "term": "匿疵",
+                "explanation": "隱藏著的缺陷。"
+              },
+              {
+                "term": "駛流",
+                "explanation": "湍急的水流。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19482,7 +21557,7 @@
       "sentence_id": "T10n0279_012_p0045_s003",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19532,6 +21607,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「難調」與結語之「調伏」遙相映帶，苦性難調，正須教法施功。文殊呼菩薩，勉其不以難調而捨棄眾生，愈是剛強之處，愈見方便之用。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19539,7 +21645,7 @@
       "sentence_id": "T10n0279_012_p0045_s004",
       "source_text": "所言苦集聖諦者，彼振音世界中，或名：須制伏，或名：心趣，或名：能縛，或名：隨念起，或名：至後邊，或名：共和合，或名：分別，或名：門，或名：飄動，或名：隱覆。",
       "source_hash": "sha256:7255a5ce949a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19599,6 +21705,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦集聖諦，在那振音世界之中，有的名叫須制伏，有的名叫心趣，有的名叫能縛，有的名叫隨念起，有的名叫至後邊，有的名叫共和合，有的名叫分別，有的名叫門，有的名叫飄動，有的名叫隱覆。",
+            "colloquial_translation": "講到苦的聚集這一聖諦，振音世界裡有「須制伏」「心趣」「能縛」「隨念起」「至後邊」「共和合」「分別」「門」「飄動」「隱覆」這些叫法。",
+            "dharma_analysis": "須制伏至隱覆十稱側重心行。心趣、隨念起、分別言惑由心念趨向而生，念念相隨；能縛、共和合言其繫縛有情而與眾緣聚合；門言由此而入生死；飄動言其使心不定；隱覆言遮蔽真實；須制伏、至後邊言必當對治，且其勢可延至生死盡頭。欲斷苦集，先當於起念處用功。",
+            "terms": [
+              {
+                "term": "心趣",
+                "explanation": "心念所趨向之處。"
+              },
+              {
+                "term": "至後邊",
+                "explanation": "延續到最後邊際。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19606,7 +21735,7 @@
       "sentence_id": "T10n0279_012_p0045_s005",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19656,6 +21785,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「隱覆」言集能遮蔽心性光明，置於集名最末。文殊呼眾使之警覺，蓋惑之可畏，在覆蔽而人不自知，能知其隱覆，便是開顯的起點，故聞名不可草草。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19663,7 +21815,7 @@
       "sentence_id": "T10n0279_012_p0045_s006",
       "source_text": "所言苦滅聖諦者，彼振音世界中，或名：無依處，或名：不可取，或名：轉還，或名：離諍，或名：小，或名：大，或名：善淨，或名：無盡，或名：廣博，或名：無等價。",
       "source_hash": "sha256:89c44574cf18",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19731,6 +21883,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅聖諦，在那振音世界之中，有的名叫無依處，有的名叫不可取，有的名叫轉還，有的名叫離諍，有的名叫小，有的名叫大，有的名叫善淨，有的名叫無盡，有的名叫廣博，有的名叫無等價。",
+            "colloquial_translation": "講到苦的止息這一聖諦，振音世界裡有「無依處」「不可取」「轉還」「離諍」「小」「大」「善淨」「無盡」「廣博」「無等價」這些叫法。",
+            "dharma_analysis": "振音界滅名之中，「小」「大」並列最耐尋味：以分量言滅，可小可大，任一端都不能盡之。無依處、不可取言滅理無所憑倚、不可執捉；轉還言由流轉迴返本寂；離諍、善淨言離諸爭論而清淨；無盡、廣博言其德深廣；無等價言珍貴無可比量。",
+            "terms": [
+              {
+                "term": "轉還",
+                "explanation": "從生死流轉中迴返。"
+              },
+              {
+                "term": "無等價",
+                "explanation": "沒有任何價值可與之相比。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19738,7 +21913,7 @@
       "sentence_id": "T10n0279_012_p0045_s007",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19788,6 +21963,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「無等價」歎滅諦之尊貴，世間財寶無一可以相酬。文殊呼菩薩，使聞者知所求者至貴，不當以輕慢心、交易心對之，應以至誠恭敬趣向。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19795,7 +21997,7 @@
       "sentence_id": "T10n0279_012_p0045_s008",
       "source_text": "所言苦滅道聖諦者，彼振音世界中，或名：觀察，或名：能摧敵，或名：了知印，或名：能入性，或名：難敵對，或名：無限義，或名：能入智，或名：和合道，或名：恒不動，或名：殊勝義。",
       "source_hash": "sha256:e78a9adbf435",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19855,6 +22057,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "所說的苦滅道聖諦，在那振音世界之中，有的名叫觀察，有的名叫能摧敵，有的名叫了知印，有的名叫能入性，有的名叫難敵對，有的名叫無限義，有的名叫能入智，有的名叫和合道，有的名叫恒不動，有的名叫殊勝義。",
+            "colloquial_translation": "講到滅除苦的修行道路這一聖諦，振音世界裡有「觀察」「能摧敵」「了知印」「能入性」「難敵對」「無限義」「能入智」「和合道」「恒不動」「殊勝義」這些叫法。",
+            "dharma_analysis": "振音界道名以觀智居首：觀察為入道之始，了知印言智解可作印證，能入性、能入智言由此趣入法性與智慧。能摧敵、難敵對借戰陣為喻，敵即煩惱；和合道言眾行相應，恒不動言心住不搖，無限義、殊勝義言道中所含義理深廣超勝。",
+            "terms": [
+              {
+                "term": "了知印",
+                "explanation": "以明了的智慧印定諸法。"
+              },
+              {
+                "term": "和合道",
+                "explanation": "眾多行門相應和合的道。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19862,7 +22091,7 @@
       "sentence_id": "T10n0279_012_p0045_s009",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19912,6 +22141,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "「殊勝義」一名之後，十方鄰界列名已周。文殊呼佛子，令菩薩回顧所聞：界各不同，名各有異，而苦集滅道四者始終不增不減，名相多門而聖諦不二。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19919,7 +22175,7 @@
       "sentence_id": "T10n0279_012_p0045_s010",
       "source_text": "振音世界說四聖諦，有如是等四百億十千名；",
       "source_hash": "sha256:40a279ef58e4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19971,6 +22227,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "那振音世界宣說四聖諦，有像這樣等等四百億十千個名稱；",
+            "colloquial_translation": "在振音世界裡講說四聖諦，像這樣的名稱一共有四百億個一萬那麼多；",
+            "dharma_analysis": "振音界亦具四百億十千之名。界號振音，教法以名言流布，澄觀《大方廣佛華嚴經隨疏演義鈔》所謂「隨物欲廣說法輪，展四諦之法門」者，在此界同樣如是，聞名解義，各隨所能。",
+            "terms": [
+              {
+                "term": "四百億十千",
+                "explanation": "表示名稱極多的數目。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19978,7 +22255,7 @@
       "sentence_id": "T10n0279_012_p0045_s011",
       "source_text": "隨眾生心，悉令調伏。",
       "source_hash": "sha256:7472a580b67e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20031,6 +22308,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "順著眾生的心意，使他們全數得到調伏。",
+            "colloquial_translation": "依照眾生的心性所宜，讓他們無一例外地受到調教而馴順。",
+            "dharma_analysis": "鄰界名相說到最末一界，仍以此二句收束。文殊逐界不厭重述，用意顯然：一切施設若離調伏眾生，便成戲論；有此二句，名目方有著落。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "使剛強難化者趨於柔順。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20038,7 +22338,7 @@
       "sentence_id": "T10n0279_012_p0046_s001",
       "source_text": "「諸佛子！",
       "source_hash": "sha256:95af529b713d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20088,6 +22388,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "「諸位佛子！",
+            "colloquial_translation": "「在座的各位菩薩！",
+            "dharma_analysis": "鄰界既舉，所呼仍是「諸佛子」。由舉別界轉為總括推廣之前，先提醒大眾專注，使所聞不限於列名的數界，視野由此放寬。眾心既攝，所聞自可次第受持。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20095,7 +22414,7 @@
       "sentence_id": "T10n0279_012_p0046_s002",
       "source_text": "如此娑婆世界中，說四聖諦，有四百億十千名。",
       "source_hash": "sha256:617cc822b5db",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20151,6 +22470,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "就像這樣，在娑婆世界之中宣說四聖諦，有四百億十千個名稱。",
+            "colloquial_translation": "照上面所講的，在我們娑婆世界裡說四聖諦，名稱總共有四百億個一萬之多。",
+            "dharma_analysis": "此句回指娑婆本界，為推及十方立一比照之本。澄觀《大方廣佛華嚴經隨疏演義鈔》云「一一世界各有四百億十千之名」，娑婆即是其中一例；先定此界之數，然後他方可依之類知。",
+            "terms": [
+              {
+                "term": "四百億十千",
+                "explanation": "表示名稱極多的數目。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20158,7 +22498,7 @@
       "sentence_id": "T10n0279_012_p0046_s003",
       "source_text": "如是，東方百千億無數無量、無邊無等、不可數、不可稱、不可思、不可量、不可說，盡法界、虛空界、所有世界，彼一一世界中，說四聖諦，亦各有四百億十千名；",
       "source_hash": "sha256:14bd9a5b9c85",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20222,6 +22562,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "同樣地，東方百千億無數無量、無邊無等、不可數、不可稱、不可思、不可量、不可說，窮盡法界、虛空界的一切世界，在那每一個世界之中，宣說四聖諦，也各各有四百億十千個名稱；",
+            "colloquial_translation": "同樣道理，往東方去，多到百千億、數也數不清、量也量不盡、說也說不完，直到整個法界、整個虛空裡的所有世界，每一個世界講四聖諦，也都各有四百億個一萬那麼多的名稱；",
+            "dharma_analysis": "由娑婆推向東方，先用重重數量之辭：無數、無量、無邊、無等、不可數、不可稱、不可思、不可量、不可說，連舉九語，末以盡法界、虛空界為界限。澄觀《大方廣佛華嚴經隨疏演義鈔》云「展四諦之法門，名周法界。一一世界各有四百億十千之名」，名之周遍法界，正與經文此句相應。",
+            "terms": [
+              {
+                "term": "法界",
+                "explanation": "諸佛眾生所依的整全真實境界。"
+              },
+              {
+                "term": "不可說",
+                "explanation": "大到言語無法表述的數量。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20229,7 +22594,7 @@
       "sentence_id": "T10n0279_012_p0046_s004",
       "source_text": "隨眾生心，悉令調伏。",
       "source_hash": "sha256:7472a580b67e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20285,6 +22650,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "隨順眾生的心意，使他們盡數得到調伏。",
+            "colloquial_translation": "順著眾生各自的好樂，讓他們統統受到化導而調順。",
+            "dharma_analysis": "範圍推至盡虛空界，所化之機亦隨之無量；然立名之旨不因界多而改。每一世界之眾生心樂既殊，每一世界之名稱亦應其心而起，歸處同在調伏。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "使剛強難化者趨於柔順。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20292,7 +22676,7 @@
       "sentence_id": "T10n0279_012_p0046_s005",
       "source_text": "如東方，南、西、北方，四維、上、下，亦復如是。",
       "source_hash": "sha256:69c3d34b791b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20346,6 +22730,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "如同東方一樣，南方、西方、北方，四維、上方、下方，也都是這樣。",
+            "colloquial_translation": "不只東方如此，南、西、北三方，東南、西南、西北、東北四個角落，以及上方、下方，情形全都一樣。",
+            "dharma_analysis": "以一句類推九方，合東方而為十方。南、西、北為三正方，四維為四隅，再加上、下，數之得九；「亦復如是」四字，將東方所說之世界無數、各具四百億十千名、為調眾生諸義，一併移於九方，文省而義足。經家舉一方以例諸方，聞者不必待逐一陳說，即知無一處闕少四諦之教。",
+            "terms": [
+              {
+                "term": "四維",
+                "explanation": "東南、西南、西北、東北四隅。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20353,7 +22756,7 @@
       "sentence_id": "T10n0279_012_p0046_s006",
       "source_text": "諸佛子！",
       "source_hash": "sha256:b5eea13b626b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20401,6 +22804,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "諸位佛子！",
+            "colloquial_translation": "在座的各位菩薩！",
+            "dharma_analysis": "十方推類既畢，四諦名號之周遍已充滿虛空。文殊復喚佛子，使菩薩於無量世界之談不生迷惘，仍以自身為受法之人，不因界量廣大而自棄。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對在會菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20408,7 +22838,7 @@
       "sentence_id": "T10n0279_012_p0046_s007",
       "source_text": "如娑婆世界，有如上所說；",
       "source_hash": "sha256:2214bba0ff42",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20458,6 +22888,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "如同娑婆世界，有像上面所說的種種情形；",
+            "colloquial_translation": "就像娑婆世界有前面講過的那一番情形一樣；",
+            "dharma_analysis": "此句又舉娑婆為準則：上所陳者，有本界四諦之名，有鄰界對娑婆四諦之異稱，有各界名數與調伏之旨。以「有如上所說」五字總攝，作為下推之依據，聞者由近及遠，有例可循。",
+            "terms": [
+              {
+                "term": "娑婆世界",
+                "explanation": "釋迦牟尼佛所教化的世界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20465,7 +22914,7 @@
       "sentence_id": "T10n0279_012_p0046_s008",
       "source_text": "十方世界，彼一切世界亦各有如是。",
       "source_hash": "sha256:2587b4cb82a2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20515,6 +22964,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "十方的世界，那一切世界之中也各各都有像這樣的事。",
+            "colloquial_translation": "十方所有的世界，每一個也都有跟這裡一樣的情形。",
+            "dharma_analysis": "前以娑婆為例，此句言十方一切世界無不例同。「亦各有」三字值得留意：非謂一套名目通行諸方，而是界界各自具足，如娑婆之有鄰界異稱一般。如此層層相望，四諦教法重重無盡。",
+            "terms": [
+              {
+                "term": "十方",
+                "explanation": "四方、四維與上下。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20522,7 +22990,7 @@
       "sentence_id": "T10n0279_012_p0046_s009",
       "source_text": "十方世界，一一世界中，說苦聖諦有百億萬種名，說集聖諦、滅聖諦、道聖諦亦各有百億萬種名；",
       "source_hash": "sha256:6643e975be2e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20576,6 +23044,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "十方的世界之中，每一個世界裡，宣說苦聖諦有百億萬種名稱，宣說集聖諦、滅聖諦、道聖諦也各各有百億萬種名稱；",
+            "colloquial_translation": "在十方的每一個世界裡，單是講苦聖諦就有百億個一萬種叫法，講集、滅、道三個聖諦也一樣各有百億個一萬種；",
+            "dharma_analysis": "此處分諦計數：苦、集、滅、道各百億萬。以數推之，四者相合為四百億萬，正與前說「四百億十千」相符，十千即是一萬。前舉總數，此明別數，可知名目之繁非偏屬苦集，滅道二諦同樣有無量異稱。",
+            "terms": [
+              {
+                "term": "百億萬",
+                "explanation": "百億個一萬，即本句經文所明之義。"
+              },
+              {
+                "term": "十千",
+                "explanation": "一萬。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20583,7 +23074,7 @@
       "sentence_id": "T10n0279_012_p0046_s010",
       "source_text": "皆隨眾生心之所樂，令其調伏。」",
       "source_hash": "sha256:7351a93cdd66",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20637,6 +23128,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "這些名稱全都順隨眾生心中所喜好的，使他們得到調伏。」",
+            "colloquial_translation": "這一切都是按照眾生心裡樂於接受的方式，讓他們受教而調順。」",
+            "dharma_analysis": "文殊對四聖諦名號的宣說告終。「皆」字總收十方諸界一切名目，「心之所樂」指明立名的依據在聽者一邊：名不從法體上本有差別而出，乃從眾生好樂不同而設；「令其調伏」則是立名的目的。依據與目的俱明，一品大旨可以由此句把握。",
+            "terms": [
+              {
+                "term": "心之所樂",
+                "explanation": "眾生內心所喜好的。"
+              },
+              {
+                "term": "調伏",
+                "explanation": "使剛強難化者趨於柔順。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20644,7 +23162,7 @@
       "sentence_id": "T10n0279_012_p0047_s001",
       "source_text": "大方廣佛華嚴經卷第十二",
       "source_hash": "sha256:12b61dabcdd5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20696,6 +23214,35 @@
               {
                 "term": "調伏",
                 "explanation": "令心調柔、煩惱降伏的狀態；佛名與法名皆隨眾生心而設立，目的在令煩惱降伏、心地調柔。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_gangyao"
+          ],
+          "created_at": "2026-12-25T15:49:14+08:00",
+          "content": {
+            "literal_translation": "《大方廣佛華嚴經》的第十二卷。",
+            "colloquial_translation": "這裡是《大方廣佛華嚴經》卷十二的題署。",
+            "dharma_analysis": "此為卷首題署，經題冠於卷次之前。憨山德清《大方廣佛華嚴經綱要》釋題云「大方廣三字是法，乃舉法界全體具體相用三大義故。佛乃能證之人。」能證之人與所證之法並舉於題中，逐卷標題，使讀者不忘一卷之文皆繫於此。",
+            "terms": [
+              {
+                "term": "大方廣",
+                "explanation": "依法界體、相、用三大所立之名。"
+              },
+              {
+                "term": "法界",
+                "explanation": "諸法所依的真實境界，華嚴以之為全經所證的理體與一切事相之總稱。"
+              },
+              {
+                "term": "體相用",
+                "explanation": "本體、相狀、作用三方面。"
               }
             ]
           }
