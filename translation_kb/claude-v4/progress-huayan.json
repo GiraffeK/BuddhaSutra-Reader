@@ -47,7 +47,7 @@
     "actual_effort": "High",
     "reported_at_verdict": "2026-12-25T12:04:19+08:00 接 msg-097 查得 claude-sonnet-5-6 / high，與指定相符",
     "reported_at_segment_start": "2026-12-25T12:04:19+08:00 第12段開工前查得 claude-sonnet-5-6 / high",
-    "reported_at_upload": "2026-12-25T14:53:54+08:00 上傳前再查 claude-sonnet-5-6 / high，相符；本輪無模型切換"
+    "reported_at_upload": "2026-12-25T14:54:11+08:00 上傳前再查 claude-sonnet-5-6 / high，相符；本輪無模型切換"
    }
   ]
  },
@@ -306,7 +306,7 @@
    "sentence_count": 300,
    "status": "submitted",
    "report": {
-    "counts": "300 句；引據 100 條；有引據句 81；insufficient_excerpt 0 句；無引據歸屬 0 句",
+    "counts": "300 句；引據 100 條；有引據句 81；insufficient_excerpt 219 句；無引據歸屬 0 句",
     "round": {
      "range": "第12–21段（第221–420批，3,000句）整輪交付",
      "attribution_gate": [
@@ -317,13 +317,13 @@
       "閘門通過：無引據歸屬 0 句。",
       "exit 0"
      ],
-     "totals": "引據 517 條；有引據句 447；insufficient_excerpt 0 句；無引據歸屬 0 句",
+     "totals": "引據 517 條；有引據句 447；insufficient_excerpt 2553 句；無引據歸屬 0 句",
      "self_check": "全部200批上傳前重建一次（字數帶、引文在摘錄內、全稱點名、法義開頭每段至多2次等）全過；歸屬閘門全目錄 A=0 C=0 R=0；本輪法義無重複3次以上之分句；引文是否支持法義主張屬生成端判斷，非機器保證",
      "changes": [
       "上傳前清除法義中引號、分號等標點說明",
       "呼告類句刪改預演後文的說法，改就承前定位與本句立說；非呼告句保留啟後銜接"
      ],
-     "limits": "insufficient_excerpt 比例高（0/3000），多為名號、偈頌、呼告與套語句摘錄無逐句判釋；部分法義為達字數帶而加之短句偏泛，驗收可能判為套式；前瞻語清除以詞表掃描加人工改寫，未逐句通讀全輪"
+     "limits": "insufficient_excerpt 比例高（2553/3000），多為名號、偈頌、呼告與套語句摘錄無逐句判釋；部分法義為達字數帶而加之短句偏泛，驗收可能判為套式；前瞻語清除以詞表掃描加人工改寫，未逐句通讀全輪"
     }
    }
   },
@@ -337,7 +337,7 @@
    "sentence_count": 300,
    "status": "submitted",
    "report": {
-    "counts": "300 句；引據 84 條；有引據句 75；insufficient_excerpt 0 句；無引據歸屬 0 句"
+    "counts": "300 句；引據 84 條；有引據句 75；insufficient_excerpt 225 句；無引據歸屬 0 句"
    }
   },
   {
@@ -350,7 +350,7 @@
    "sentence_count": 300,
    "status": "submitted",
    "report": {
-    "counts": "300 句；引據 46 條；有引據句 44；insufficient_excerpt 0 句；無引據歸屬 0 句"
+    "counts": "300 句；引據 46 條；有引據句 44；insufficient_excerpt 256 句；無引據歸屬 0 句"
    }
   },
   {
@@ -363,7 +363,7 @@
    "sentence_count": 300,
    "status": "submitted",
    "report": {
-    "counts": "300 句；引據 44 條；有引據句 43；insufficient_excerpt 0 句；無引據歸屬 0 句"
+    "counts": "300 句；引據 44 條；有引據句 43；insufficient_excerpt 257 句；無引據歸屬 0 句"
    }
   },
   {
@@ -376,7 +376,7 @@
    "sentence_count": 300,
    "status": "submitted",
    "report": {
-    "counts": "300 句；引據 76 條；有引據句 68；insufficient_excerpt 0 句；無引據歸屬 0 句"
+    "counts": "300 句；引據 76 條；有引據句 68；insufficient_excerpt 232 句；無引據歸屬 0 句"
    }
   },
   {
@@ -389,7 +389,7 @@
    "sentence_count": 300,
    "status": "submitted",
    "report": {
-    "counts": "300 句；引據 57 條；有引據句 46；insufficient_excerpt 0 句；無引據歸屬 0 句"
+    "counts": "300 句；引據 57 條；有引據句 46；insufficient_excerpt 254 句；無引據歸屬 0 句"
    }
   },
   {
@@ -402,7 +402,7 @@
    "sentence_count": 300,
    "status": "submitted",
    "report": {
-    "counts": "300 句；引據 20 條；有引據句 12；insufficient_excerpt 0 句；無引據歸屬 0 句"
+    "counts": "300 句；引據 20 條；有引據句 12；insufficient_excerpt 288 句；無引據歸屬 0 句"
    }
   },
   {
@@ -415,7 +415,7 @@
    "sentence_count": 300,
    "status": "submitted",
    "report": {
-    "counts": "300 句；引據 12 條；有引據句 6；insufficient_excerpt 0 句；無引據歸屬 0 句"
+    "counts": "300 句；引據 12 條；有引據句 6；insufficient_excerpt 294 句；無引據歸屬 0 句"
    }
   },
   {
@@ -428,7 +428,7 @@
    "sentence_count": 300,
    "status": "submitted",
    "report": {
-    "counts": "300 句；引據 44 條；有引據句 41；insufficient_excerpt 0 句；無引據歸屬 0 句"
+    "counts": "300 句；引據 44 條；有引據句 41；insufficient_excerpt 259 句；無引據歸屬 0 句"
    }
   },
   {
@@ -441,7 +441,7 @@
    "sentence_count": 300,
    "status": "submitted",
    "report": {
-    "counts": "300 句；引據 34 條；有引據句 31；insufficient_excerpt 0 句；無引據歸屬 0 句"
+    "counts": "300 句；引據 34 條；有引據句 31；insufficient_excerpt 269 句；無引據歸屬 0 句"
    }
   },
   {
@@ -3143,7 +3143,7 @@
    "output_file": "output/huayan/out-batch-0221.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient12"
   },
   "0222": {
    "segment": 12,
@@ -3152,7 +3152,7 @@
    "output_file": "output/huayan/out-batch-0222.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient9"
   },
   "0223": {
    "segment": 12,
@@ -3161,7 +3161,7 @@
    "output_file": "output/huayan/out-batch-0223.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient13"
   },
   "0224": {
    "segment": 12,
@@ -3170,7 +3170,7 @@
    "output_file": "output/huayan/out-batch-0224.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0225": {
    "segment": 12,
@@ -3179,7 +3179,7 @@
    "output_file": "output/huayan/out-batch-0225.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0226": {
    "segment": 12,
@@ -3188,7 +3188,7 @@
    "output_file": "output/huayan/out-batch-0226.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0227": {
    "segment": 12,
@@ -3197,7 +3197,7 @@
    "output_file": "output/huayan/out-batch-0227.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0228": {
    "segment": 12,
@@ -3206,7 +3206,7 @@
    "output_file": "output/huayan/out-batch-0228.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據15 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據15 insufficient4"
   },
   "0229": {
    "segment": 12,
@@ -3215,7 +3215,7 @@
    "output_file": "output/huayan/out-batch-0229.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient8"
   },
   "0230": {
    "segment": 12,
@@ -3224,7 +3224,7 @@
    "output_file": "output/huayan/out-batch-0230.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient8"
   },
   "0231": {
    "segment": 12,
@@ -3233,7 +3233,7 @@
    "output_file": "output/huayan/out-batch-0231.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient10"
   },
   "0232": {
    "segment": 12,
@@ -3242,7 +3242,7 @@
    "output_file": "output/huayan/out-batch-0232.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0233": {
    "segment": 12,
@@ -3251,7 +3251,7 @@
    "output_file": "output/huayan/out-batch-0233.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient10"
   },
   "0234": {
    "segment": 12,
@@ -3260,7 +3260,7 @@
    "output_file": "output/huayan/out-batch-0234.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient13"
   },
   "0235": {
    "segment": 12,
@@ -3269,7 +3269,7 @@
    "output_file": "output/huayan/out-batch-0235.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient10"
   },
   "0236": {
    "segment": 12,
@@ -3278,7 +3278,7 @@
    "output_file": "output/huayan/out-batch-0236.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient9"
   },
   "0237": {
    "segment": 12,
@@ -3287,7 +3287,7 @@
    "output_file": "output/huayan/out-batch-0237.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient10"
   },
   "0238": {
    "segment": 12,
@@ -3296,7 +3296,7 @@
    "output_file": "output/huayan/out-batch-0238.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0239": {
    "segment": 12,
@@ -3305,7 +3305,7 @@
    "output_file": "output/huayan/out-batch-0239.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0240": {
    "segment": 12,
@@ -3314,7 +3314,7 @@
    "output_file": "output/huayan/out-batch-0240.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0241": {
    "segment": 13,
@@ -3323,7 +3323,7 @@
    "output_file": "output/huayan/out-batch-0241.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0242": {
    "segment": 13,
@@ -3332,7 +3332,7 @@
    "output_file": "output/huayan/out-batch-0242.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據11 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據11 insufficient5"
   },
   "0243": {
    "segment": 13,
@@ -3341,7 +3341,7 @@
    "output_file": "output/huayan/out-batch-0243.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient8"
   },
   "0244": {
    "segment": 13,
@@ -3350,7 +3350,7 @@
    "output_file": "output/huayan/out-batch-0244.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據12 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據12 insufficient4"
   },
   "0245": {
    "segment": 13,
@@ -3359,7 +3359,7 @@
    "output_file": "output/huayan/out-batch-0245.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient11"
   },
   "0246": {
    "segment": 13,
@@ -3368,7 +3368,7 @@
    "output_file": "output/huayan/out-batch-0246.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0247": {
    "segment": 13,
@@ -3377,7 +3377,7 @@
    "output_file": "output/huayan/out-batch-0247.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0248": {
    "segment": 13,
@@ -3386,7 +3386,7 @@
    "output_file": "output/huayan/out-batch-0248.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient11"
   },
   "0249": {
    "segment": 13,
@@ -3395,7 +3395,7 @@
    "output_file": "output/huayan/out-batch-0249.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0250": {
    "segment": 13,
@@ -3404,7 +3404,7 @@
    "output_file": "output/huayan/out-batch-0250.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0251": {
    "segment": 13,
@@ -3413,7 +3413,7 @@
    "output_file": "output/huayan/out-batch-0251.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient11"
   },
   "0252": {
    "segment": 13,
@@ -3422,7 +3422,7 @@
    "output_file": "output/huayan/out-batch-0252.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient11"
   },
   "0253": {
    "segment": 13,
@@ -3431,7 +3431,7 @@
    "output_file": "output/huayan/out-batch-0253.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0254": {
    "segment": 13,
@@ -3440,7 +3440,7 @@
    "output_file": "output/huayan/out-batch-0254.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0255": {
    "segment": 13,
@@ -3449,7 +3449,7 @@
    "output_file": "output/huayan/out-batch-0255.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient7"
   },
   "0256": {
    "segment": 13,
@@ -3458,7 +3458,7 @@
    "output_file": "output/huayan/out-batch-0256.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0257": {
    "segment": 13,
@@ -3467,7 +3467,7 @@
    "output_file": "output/huayan/out-batch-0257.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0258": {
    "segment": 13,
@@ -3476,7 +3476,7 @@
    "output_file": "output/huayan/out-batch-0258.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0259": {
    "segment": 13,
@@ -3485,7 +3485,7 @@
    "output_file": "output/huayan/out-batch-0259.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0260": {
    "segment": 13,
@@ -3494,7 +3494,7 @@
    "output_file": "output/huayan/out-batch-0260.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0261": {
    "segment": 14,
@@ -3503,7 +3503,7 @@
    "output_file": "output/huayan/out-batch-0261.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0262": {
    "segment": 14,
@@ -3512,7 +3512,7 @@
    "output_file": "output/huayan/out-batch-0262.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0263": {
    "segment": 14,
@@ -3521,7 +3521,7 @@
    "output_file": "output/huayan/out-batch-0263.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0264": {
    "segment": 14,
@@ -3530,7 +3530,7 @@
    "output_file": "output/huayan/out-batch-0264.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0265": {
    "segment": 14,
@@ -3539,7 +3539,7 @@
    "output_file": "output/huayan/out-batch-0265.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0266": {
    "segment": 14,
@@ -3548,7 +3548,7 @@
    "output_file": "output/huayan/out-batch-0266.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient8"
   },
   "0267": {
    "segment": 14,
@@ -3557,7 +3557,7 @@
    "output_file": "output/huayan/out-batch-0267.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0268": {
    "segment": 14,
@@ -3566,7 +3566,7 @@
    "output_file": "output/huayan/out-batch-0268.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0269": {
    "segment": 14,
@@ -3575,7 +3575,7 @@
    "output_file": "output/huayan/out-batch-0269.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient13"
   },
   "0270": {
    "segment": 14,
@@ -3584,7 +3584,7 @@
    "output_file": "output/huayan/out-batch-0270.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0271": {
    "segment": 14,
@@ -3593,7 +3593,7 @@
    "output_file": "output/huayan/out-batch-0271.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0272": {
    "segment": 14,
@@ -3602,7 +3602,7 @@
    "output_file": "output/huayan/out-batch-0272.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0273": {
    "segment": 14,
@@ -3611,7 +3611,7 @@
    "output_file": "output/huayan/out-batch-0273.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient12"
   },
   "0274": {
    "segment": 14,
@@ -3620,7 +3620,7 @@
    "output_file": "output/huayan/out-batch-0274.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0275": {
    "segment": 14,
@@ -3629,7 +3629,7 @@
    "output_file": "output/huayan/out-batch-0275.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0276": {
    "segment": 14,
@@ -3638,7 +3638,7 @@
    "output_file": "output/huayan/out-batch-0276.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0277": {
    "segment": 14,
@@ -3647,7 +3647,7 @@
    "output_file": "output/huayan/out-batch-0277.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0278": {
    "segment": 14,
@@ -3656,7 +3656,7 @@
    "output_file": "output/huayan/out-batch-0278.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0279": {
    "segment": 14,
@@ -3665,7 +3665,7 @@
    "output_file": "output/huayan/out-batch-0279.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0280": {
    "segment": 14,
@@ -3674,7 +3674,7 @@
    "output_file": "output/huayan/out-batch-0280.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0281": {
    "segment": 15,
@@ -3683,7 +3683,7 @@
    "output_file": "output/huayan/out-batch-0281.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0282": {
    "segment": 15,
@@ -3692,7 +3692,7 @@
    "output_file": "output/huayan/out-batch-0282.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0283": {
    "segment": 15,
@@ -3701,7 +3701,7 @@
    "output_file": "output/huayan/out-batch-0283.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0284": {
    "segment": 15,
@@ -3710,7 +3710,7 @@
    "output_file": "output/huayan/out-batch-0284.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0285": {
    "segment": 15,
@@ -3719,7 +3719,7 @@
    "output_file": "output/huayan/out-batch-0285.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0286": {
    "segment": 15,
@@ -3728,7 +3728,7 @@
    "output_file": "output/huayan/out-batch-0286.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0287": {
    "segment": 15,
@@ -3737,7 +3737,7 @@
    "output_file": "output/huayan/out-batch-0287.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0288": {
    "segment": 15,
@@ -3746,7 +3746,7 @@
    "output_file": "output/huayan/out-batch-0288.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0289": {
    "segment": 15,
@@ -3755,7 +3755,7 @@
    "output_file": "output/huayan/out-batch-0289.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0290": {
    "segment": 15,
@@ -3764,7 +3764,7 @@
    "output_file": "output/huayan/out-batch-0290.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0291": {
    "segment": 15,
@@ -3773,7 +3773,7 @@
    "output_file": "output/huayan/out-batch-0291.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0292": {
    "segment": 15,
@@ -3782,7 +3782,7 @@
    "output_file": "output/huayan/out-batch-0292.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0293": {
    "segment": 15,
@@ -3791,7 +3791,7 @@
    "output_file": "output/huayan/out-batch-0293.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0294": {
    "segment": 15,
@@ -3800,7 +3800,7 @@
    "output_file": "output/huayan/out-batch-0294.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0295": {
    "segment": 15,
@@ -3809,7 +3809,7 @@
    "output_file": "output/huayan/out-batch-0295.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient9"
   },
   "0296": {
    "segment": 15,
@@ -3818,7 +3818,7 @@
    "output_file": "output/huayan/out-batch-0296.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0297": {
    "segment": 15,
@@ -3827,7 +3827,7 @@
    "output_file": "output/huayan/out-batch-0297.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0298": {
    "segment": 15,
@@ -3836,7 +3836,7 @@
    "output_file": "output/huayan/out-batch-0298.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0299": {
    "segment": 15,
@@ -3845,7 +3845,7 @@
    "output_file": "output/huayan/out-batch-0299.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0300": {
    "segment": 15,
@@ -3854,7 +3854,7 @@
    "output_file": "output/huayan/out-batch-0300.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0301": {
    "segment": 16,
@@ -3863,7 +3863,7 @@
    "output_file": "output/huayan/out-batch-0301.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient7"
   },
   "0302": {
    "segment": 16,
@@ -3872,7 +3872,7 @@
    "output_file": "output/huayan/out-batch-0302.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0303": {
    "segment": 16,
@@ -3881,7 +3881,7 @@
    "output_file": "output/huayan/out-batch-0303.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0304": {
    "segment": 16,
@@ -3890,7 +3890,7 @@
    "output_file": "output/huayan/out-batch-0304.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0305": {
    "segment": 16,
@@ -3899,7 +3899,7 @@
    "output_file": "output/huayan/out-batch-0305.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0306": {
    "segment": 16,
@@ -3908,7 +3908,7 @@
    "output_file": "output/huayan/out-batch-0306.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0307": {
    "segment": 16,
@@ -3917,7 +3917,7 @@
    "output_file": "output/huayan/out-batch-0307.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient10"
   },
   "0308": {
    "segment": 16,
@@ -3926,7 +3926,7 @@
    "output_file": "output/huayan/out-batch-0308.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0309": {
    "segment": 16,
@@ -3935,7 +3935,7 @@
    "output_file": "output/huayan/out-batch-0309.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0310": {
    "segment": 16,
@@ -3944,7 +3944,7 @@
    "output_file": "output/huayan/out-batch-0310.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient10"
   },
   "0311": {
    "segment": 16,
@@ -3953,7 +3953,7 @@
    "output_file": "output/huayan/out-batch-0311.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient10"
   },
   "0312": {
    "segment": 16,
@@ -3962,7 +3962,7 @@
    "output_file": "output/huayan/out-batch-0312.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0313": {
    "segment": 16,
@@ -3971,7 +3971,7 @@
    "output_file": "output/huayan/out-batch-0313.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0314": {
    "segment": 16,
@@ -3980,7 +3980,7 @@
    "output_file": "output/huayan/out-batch-0314.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient13"
   },
   "0315": {
    "segment": 16,
@@ -3989,7 +3989,7 @@
    "output_file": "output/huayan/out-batch-0315.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient12"
   },
   "0316": {
    "segment": 16,
@@ -3998,7 +3998,7 @@
    "output_file": "output/huayan/out-batch-0316.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0317": {
    "segment": 16,
@@ -4007,7 +4007,7 @@
    "output_file": "output/huayan/out-batch-0317.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0318": {
    "segment": 16,
@@ -4016,7 +4016,7 @@
    "output_file": "output/huayan/out-batch-0318.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient14"
   },
   "0319": {
    "segment": 16,
@@ -4025,7 +4025,7 @@
    "output_file": "output/huayan/out-batch-0319.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0320": {
    "segment": 16,
@@ -4034,7 +4034,7 @@
    "output_file": "output/huayan/out-batch-0320.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0321": {
    "segment": 17,
@@ -4043,7 +4043,7 @@
    "output_file": "output/huayan/out-batch-0321.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0322": {
    "segment": 17,
@@ -4052,7 +4052,7 @@
    "output_file": "output/huayan/out-batch-0322.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient10"
   },
   "0323": {
    "segment": 17,
@@ -4061,7 +4061,7 @@
    "output_file": "output/huayan/out-batch-0323.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據7 insufficient10"
   },
   "0324": {
    "segment": 17,
@@ -4070,7 +4070,7 @@
    "output_file": "output/huayan/out-batch-0324.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0325": {
    "segment": 17,
@@ -4079,7 +4079,7 @@
    "output_file": "output/huayan/out-batch-0325.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient7"
   },
   "0326": {
    "segment": 17,
@@ -4088,7 +4088,7 @@
    "output_file": "output/huayan/out-batch-0326.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient13"
   },
   "0327": {
    "segment": 17,
@@ -4097,7 +4097,7 @@
    "output_file": "output/huayan/out-batch-0327.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0328": {
    "segment": 17,
@@ -4106,7 +4106,7 @@
    "output_file": "output/huayan/out-batch-0328.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient12"
   },
   "0329": {
    "segment": 17,
@@ -4115,7 +4115,7 @@
    "output_file": "output/huayan/out-batch-0329.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0330": {
    "segment": 17,
@@ -4124,7 +4124,7 @@
    "output_file": "output/huayan/out-batch-0330.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient12"
   },
   "0331": {
    "segment": 17,
@@ -4133,7 +4133,7 @@
    "output_file": "output/huayan/out-batch-0331.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0332": {
    "segment": 17,
@@ -4142,7 +4142,7 @@
    "output_file": "output/huayan/out-batch-0332.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0333": {
    "segment": 17,
@@ -4151,7 +4151,7 @@
    "output_file": "output/huayan/out-batch-0333.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient14"
   },
   "0334": {
    "segment": 17,
@@ -4160,7 +4160,7 @@
    "output_file": "output/huayan/out-batch-0334.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據6 insufficient11"
   },
   "0335": {
    "segment": 17,
@@ -4169,7 +4169,7 @@
    "output_file": "output/huayan/out-batch-0335.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0336": {
    "segment": 17,
@@ -4178,7 +4178,7 @@
    "output_file": "output/huayan/out-batch-0336.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0337": {
    "segment": 17,
@@ -4187,7 +4187,7 @@
    "output_file": "output/huayan/out-batch-0337.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0338": {
    "segment": 17,
@@ -4196,7 +4196,7 @@
    "output_file": "output/huayan/out-batch-0338.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient14"
   },
   "0339": {
    "segment": 17,
@@ -4205,7 +4205,7 @@
    "output_file": "output/huayan/out-batch-0339.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0340": {
    "segment": 17,
@@ -4214,7 +4214,7 @@
    "output_file": "output/huayan/out-batch-0340.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0341": {
    "segment": 18,
@@ -4223,7 +4223,7 @@
    "output_file": "output/huayan/out-batch-0341.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0342": {
    "segment": 18,
@@ -4232,7 +4232,7 @@
    "output_file": "output/huayan/out-batch-0342.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient13"
   },
   "0343": {
    "segment": 18,
@@ -4241,7 +4241,7 @@
    "output_file": "output/huayan/out-batch-0343.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient14"
   },
   "0344": {
    "segment": 18,
@@ -4250,7 +4250,7 @@
    "output_file": "output/huayan/out-batch-0344.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據5 insufficient12"
   },
   "0345": {
    "segment": 18,
@@ -4259,7 +4259,7 @@
    "output_file": "output/huayan/out-batch-0345.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0346": {
    "segment": 18,
@@ -4268,7 +4268,7 @@
    "output_file": "output/huayan/out-batch-0346.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient14"
   },
   "0347": {
    "segment": 18,
@@ -4277,7 +4277,7 @@
    "output_file": "output/huayan/out-batch-0347.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient13"
   },
   "0348": {
    "segment": 18,
@@ -4286,7 +4286,7 @@
    "output_file": "output/huayan/out-batch-0348.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0349": {
    "segment": 18,
@@ -4295,7 +4295,7 @@
    "output_file": "output/huayan/out-batch-0349.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0350": {
    "segment": 18,
@@ -4304,7 +4304,7 @@
    "output_file": "output/huayan/out-batch-0350.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0351": {
    "segment": 18,
@@ -4313,7 +4313,7 @@
    "output_file": "output/huayan/out-batch-0351.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0352": {
    "segment": 18,
@@ -4322,7 +4322,7 @@
    "output_file": "output/huayan/out-batch-0352.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient14"
   },
   "0353": {
    "segment": 18,
@@ -4331,7 +4331,7 @@
    "output_file": "output/huayan/out-batch-0353.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0354": {
    "segment": 18,
@@ -4340,7 +4340,7 @@
    "output_file": "output/huayan/out-batch-0354.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0355": {
    "segment": 18,
@@ -4349,7 +4349,7 @@
    "output_file": "output/huayan/out-batch-0355.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0356": {
    "segment": 18,
@@ -4358,7 +4358,7 @@
    "output_file": "output/huayan/out-batch-0356.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0357": {
    "segment": 18,
@@ -4367,7 +4367,7 @@
    "output_file": "output/huayan/out-batch-0357.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0358": {
    "segment": 18,
@@ -4376,7 +4376,7 @@
    "output_file": "output/huayan/out-batch-0358.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0359": {
    "segment": 18,
@@ -4385,7 +4385,7 @@
    "output_file": "output/huayan/out-batch-0359.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0360": {
    "segment": 18,
@@ -4394,7 +4394,7 @@
    "output_file": "output/huayan/out-batch-0360.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0361": {
    "segment": 19,
@@ -4403,7 +4403,7 @@
    "output_file": "output/huayan/out-batch-0361.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0362": {
    "segment": 19,
@@ -4412,7 +4412,7 @@
    "output_file": "output/huayan/out-batch-0362.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0363": {
    "segment": 19,
@@ -4421,7 +4421,7 @@
    "output_file": "output/huayan/out-batch-0363.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0364": {
    "segment": 19,
@@ -4430,7 +4430,7 @@
    "output_file": "output/huayan/out-batch-0364.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0365": {
    "segment": 19,
@@ -4439,7 +4439,7 @@
    "output_file": "output/huayan/out-batch-0365.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0366": {
    "segment": 19,
@@ -4448,7 +4448,7 @@
    "output_file": "output/huayan/out-batch-0366.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0367": {
    "segment": 19,
@@ -4457,7 +4457,7 @@
    "output_file": "output/huayan/out-batch-0367.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0368": {
    "segment": 19,
@@ -4466,7 +4466,7 @@
    "output_file": "output/huayan/out-batch-0368.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0369": {
    "segment": 19,
@@ -4475,7 +4475,7 @@
    "output_file": "output/huayan/out-batch-0369.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0370": {
    "segment": 19,
@@ -4484,7 +4484,7 @@
    "output_file": "output/huayan/out-batch-0370.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0371": {
    "segment": 19,
@@ -4493,7 +4493,7 @@
    "output_file": "output/huayan/out-batch-0371.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0372": {
    "segment": 19,
@@ -4502,7 +4502,7 @@
    "output_file": "output/huayan/out-batch-0372.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient11"
   },
   "0373": {
    "segment": 19,
@@ -4511,7 +4511,7 @@
    "output_file": "output/huayan/out-batch-0373.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient14"
   },
   "0374": {
    "segment": 19,
@@ -4520,7 +4520,7 @@
    "output_file": "output/huayan/out-batch-0374.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0375": {
    "segment": 19,
@@ -4529,7 +4529,7 @@
    "output_file": "output/huayan/out-batch-0375.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0376": {
    "segment": 19,
@@ -4538,7 +4538,7 @@
    "output_file": "output/huayan/out-batch-0376.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0377": {
    "segment": 19,
@@ -4547,7 +4547,7 @@
    "output_file": "output/huayan/out-batch-0377.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0378": {
    "segment": 19,
@@ -4556,7 +4556,7 @@
    "output_file": "output/huayan/out-batch-0378.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0379": {
    "segment": 19,
@@ -4565,7 +4565,7 @@
    "output_file": "output/huayan/out-batch-0379.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0380": {
    "segment": 19,
@@ -4574,7 +4574,7 @@
    "output_file": "output/huayan/out-batch-0380.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0381": {
    "segment": 20,
@@ -4583,7 +4583,7 @@
    "output_file": "output/huayan/out-batch-0381.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0382": {
    "segment": 20,
@@ -4592,7 +4592,7 @@
    "output_file": "output/huayan/out-batch-0382.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0383": {
    "segment": 20,
@@ -4601,7 +4601,7 @@
    "output_file": "output/huayan/out-batch-0383.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0384": {
    "segment": 20,
@@ -4610,7 +4610,7 @@
    "output_file": "output/huayan/out-batch-0384.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0385": {
    "segment": 20,
@@ -4619,7 +4619,7 @@
    "output_file": "output/huayan/out-batch-0385.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0386": {
    "segment": 20,
@@ -4628,7 +4628,7 @@
    "output_file": "output/huayan/out-batch-0386.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0387": {
    "segment": 20,
@@ -4637,7 +4637,7 @@
    "output_file": "output/huayan/out-batch-0387.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0388": {
    "segment": 20,
@@ -4646,7 +4646,7 @@
    "output_file": "output/huayan/out-batch-0388.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0389": {
    "segment": 20,
@@ -4655,7 +4655,7 @@
    "output_file": "output/huayan/out-batch-0389.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0390": {
    "segment": 20,
@@ -4664,7 +4664,7 @@
    "output_file": "output/huayan/out-batch-0390.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據10 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據10 insufficient5"
   },
   "0391": {
    "segment": 20,
@@ -4673,7 +4673,7 @@
    "output_file": "output/huayan/out-batch-0391.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據8 insufficient8"
   },
   "0392": {
    "segment": 20,
@@ -4682,7 +4682,7 @@
    "output_file": "output/huayan/out-batch-0392.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0393": {
    "segment": 20,
@@ -4691,7 +4691,7 @@
    "output_file": "output/huayan/out-batch-0393.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0394": {
    "segment": 20,
@@ -4700,7 +4700,7 @@
    "output_file": "output/huayan/out-batch-0394.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0395": {
    "segment": 20,
@@ -4709,7 +4709,7 @@
    "output_file": "output/huayan/out-batch-0395.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient13"
   },
   "0396": {
    "segment": 20,
@@ -4718,7 +4718,7 @@
    "output_file": "output/huayan/out-batch-0396.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0397": {
    "segment": 20,
@@ -4727,7 +4727,7 @@
    "output_file": "output/huayan/out-batch-0397.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0398": {
    "segment": 20,
@@ -4736,7 +4736,7 @@
    "output_file": "output/huayan/out-batch-0398.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0399": {
    "segment": 20,
@@ -4745,7 +4745,7 @@
    "output_file": "output/huayan/out-batch-0399.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0400": {
    "segment": 20,
@@ -4754,7 +4754,7 @@
    "output_file": "output/huayan/out-batch-0400.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0401": {
    "segment": 21,
@@ -4763,7 +4763,7 @@
    "output_file": "output/huayan/out-batch-0401.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient12"
   },
   "0402": {
    "segment": 21,
@@ -4772,7 +4772,7 @@
    "output_file": "output/huayan/out-batch-0402.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient13"
   },
   "0403": {
    "segment": 21,
@@ -4781,7 +4781,7 @@
    "output_file": "output/huayan/out-batch-0403.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0404": {
    "segment": 21,
@@ -4790,7 +4790,7 @@
    "output_file": "output/huayan/out-batch-0404.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0405": {
    "segment": 21,
@@ -4799,7 +4799,7 @@
    "output_file": "output/huayan/out-batch-0405.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0406": {
    "segment": 21,
@@ -4808,7 +4808,7 @@
    "output_file": "output/huayan/out-batch-0406.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0407": {
    "segment": 21,
@@ -4817,7 +4817,7 @@
    "output_file": "output/huayan/out-batch-0407.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "0408": {
    "segment": 21,
@@ -4826,7 +4826,7 @@
    "output_file": "output/huayan/out-batch-0408.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0409": {
    "segment": 21,
@@ -4835,7 +4835,7 @@
    "output_file": "output/huayan/out-batch-0409.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0410": {
    "segment": 21,
@@ -4844,7 +4844,7 @@
    "output_file": "output/huayan/out-batch-0410.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0411": {
    "segment": 21,
@@ -4853,7 +4853,7 @@
    "output_file": "output/huayan/out-batch-0411.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0412": {
    "segment": 21,
@@ -4862,7 +4862,7 @@
    "output_file": "output/huayan/out-batch-0412.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient11"
   },
   "0413": {
    "segment": 21,
@@ -4871,7 +4871,7 @@
    "output_file": "output/huayan/out-batch-0413.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0414": {
    "segment": 21,
@@ -4880,7 +4880,7 @@
    "output_file": "output/huayan/out-batch-0414.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0415": {
    "segment": 21,
@@ -4889,7 +4889,7 @@
    "output_file": "output/huayan/out-batch-0415.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient13"
   },
   "0416": {
    "segment": 21,
@@ -4898,7 +4898,7 @@
    "output_file": "output/huayan/out-batch-0416.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0417": {
    "segment": 21,
@@ -4907,7 +4907,7 @@
    "output_file": "output/huayan/out-batch-0417.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "0418": {
    "segment": 21,
@@ -4916,7 +4916,7 @@
    "output_file": "output/huayan/out-batch-0418.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "0419": {
    "segment": 21,
@@ -4925,7 +4925,7 @@
    "output_file": "output/huayan/out-batch-0419.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0420": {
    "segment": 21,
@@ -4934,7 +4934,7 @@
    "output_file": "output/huayan/out-batch-0420.json",
    "self_check": "pass",
    "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient0"
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "0421": {
    "segment": 22,
@@ -17660,7 +17660,7 @@
   "batches_done": "221-420 整輪已上傳",
   "waiting_for": "第12–21段驗收裁決（第98號起）",
   "question": "",
-  "updated_at": "2026-12-25T14:53:54+08:00",
+  "updated_at": "2026-12-25T14:54:11+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
