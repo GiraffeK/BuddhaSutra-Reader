@@ -1,0 +1,830 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T10n0279",
+ "sutra_name": "大方廣佛華嚴經",
+ "batch_no": 1358,
+ "segment": 68,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T10n0279_060_p0042_s002",
+  "T10n0279_060_p0042_s016"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "v3-materials+chao-t1736-20261225",
+ "sentences": [
+  {
+   "sentence_id": "T10n0279_060_p0042_s002",
+   "fascicle": 60,
+   "source_text": "見者心清淨，迴向大智慧。",
+   "prev_source": "「釋迦無上尊，具一切功德；",
+   "next_source": "如來大慈悲，出現於世間，普為諸群生，轉無上法輪。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_028_p0044",
+       "text": "第五十五、施內宮眷屬：一、女麗具德；二、「而於」下，施心清淨。迴向行中有二：初、迴向意，二、正顯迴向。今初，以歷事將終，文勢稍展，此一段文貫於前後。晉經「迴向」二字皆在句初，則是迴向菩提意也。今經在句末，則是迴向之意。初中文有十句；後「佛子」下，重牒前意；「生如來家」下，從後例牒，亦有十句。西域文勢多如此，反騰前辭，正明迴向中又有十願，隨一一願具前十意，皆云三昧者，禪定輕安，身心柔軟，猶彼女故。故善財云：「定女常供侍」。"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s003",
+   "fascicle": 60,
+   "source_text": "如來大慈悲，出現於世間，普為諸群生，轉無上法輪。",
+   "prev_source": "見者心清淨，迴向大智慧。",
+   "next_source": "如來無數劫，勤苦為眾生；",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_051_p0076",
+       "text": "「此相現已，一切菩薩及諸眾生，身之與心皆得清涼。然後從如來大法身雲、大慈悲雲、大不思議雲，雨不思議廣大法雨，令一切眾生身心清淨。所謂：為坐菩提場菩薩雨大法雨，名法界無差別；為最後身菩薩雨大法雨，名菩薩遊戲如來祕密教；為一生所繫菩薩雨大法雨，名清淨普光明；為灌頂菩薩雨大法雨，名如來莊嚴具所莊嚴；為得忍菩薩雨大法雨，名功德寶智慧華開敷不斷菩薩大悲行；為住向行菩薩雨大法雨，名入現前變化甚深門而行菩薩行無休息無疲厭；為初發心菩薩雨大法雨，名出生如來大慈悲行救護眾生；為求獨覺乘眾生雨大法雨，名深知緣起法遠離二邊得不壞解脫果；為求聲聞乘眾生雨大法雨，名以大智慧劒斷一切煩惱怨；為積集善根決定、不決定眾生雨大法雨，名能令成就種種法門生大歡喜。」"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T1739_034_p0037",
+       "text": "。隨智隨悲莊嚴滿剎，皆以無為無性智法印普印生死海，總成福海。以法身無依住自性清淨普光明大平等智印印生死海，總成法界解脫法門。以差別智印印眾生根之所調伏而為說法號之為佛出興也。普眼遍知諸法緣起，善知總別同異本末生起，號之為普眼法門。應當如是觀生死海、觀如來海、觀如來無差別智海、觀如來差別智海、觀如來大慈悲海，乃至普賢行願海無邊法門海，總在此一切眾生十二有支生死海生。若出此海外，別有成佛處所，無有是處。當知諸佛及以國土，生居此生、住居此住，無別處也。從「時海雲比丘告善財言善男子汝已發阿耨多羅三藐三菩提耶」已下至「善男子我唯知此普眼法門」有九十二行經，是正入本位法門。從「如諸菩薩」已下，是昇進前位法門。前妙峯山以止觀門顯諸佛境界智慧光明普見法門，以成真諦。此位直以智慧觀察世間俗諦十二有支為佛境界，通修大悲普賢願行，以戒波羅蜜為主，餘九為伴。約智，三界通觀同治；約位，偏治欲界惑障。已下諸位，但有所見境界及如來名號，總是自心佛果所會之法。若自心不會，對面無覩見之期。"
+      },
+      {
+       "paragraph_ref": "T1739_015_p0054",
+       "text": "德，令信心者信解增廣。二明信心者心地增廣，其光漸增。其光漸增者，明信心漸勝，如文可知。一一隨光所照之境，以心觀之，隨方令心無盡，十方總然。十方觀遍，唯有能觀心在。復觀能觀之心亦無內外，即十方無礙，方入十住初心。一從文殊說頌中云何歎如來十種德，令信心者漸漸增廣？一從初十行頌，歎如來法身無體性德。二有十行頌，歎如來大慈悲德，為眾生求菩提心故。三有十行頌，歎如來了法如幻德，應緣現身故。四有十行頌，歎如來以甚深法德，為眾開示故。五有十行頌，歎佛救護眾生德，勸信心者有十種業應作故。六有十五行頌，歎如來無相之相德，隨應見者皆得見故。七有十行頌，歎如來無依自在德，具一切功德，令信心者修學故。八有二十行頌，歎如來智慧方便德，令信心者樂學修行故。九有二十行頌，歎如來廣大苦行精進德，令信心者修行故。十有二十行頌，歎如來實性無三世德，無二相遍周一切，令信心者修學故。已上文殊師利說此十頌歎佛十德，令起信心者發信進修行故。此〈光明覺品〉舉佛果法，令信心者正自入信，信同諸佛果法，不移法身不動智。菩薩行遍周一體，自古及今更無他法，凡聖一性同無性味，同大願大慈大悲大智，文殊妙慧、普賢萬行之味，總為動寂一體用故。如是信修，從初發心一時並進，以此十信位內置一百四十大願，成大悲行，法身慧身智身一時俱進故。法身者，即十色世界是。智身者，即十智佛是。慧身者，即文殊師利是。大悲者，即一百四十大願成之是。如是已上諸法，皆是此〈光明覺品〉，悉皆信入。如〈問明品〉即是已入信中，問答法則，成其信力修行故。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s004",
+   "fascicle": 60,
+   "source_text": "如來無數劫，勤苦為眾生；",
+   "prev_source": "如來大慈悲，出現於世間，普為諸群生，轉無上法輪。",
+   "next_source": "云何諸世間，能報大師恩？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s005",
+   "fascicle": 60,
+   "source_text": "云何諸世間，能報大師恩？",
+   "prev_source": "如來無數劫，勤苦為眾生；",
+   "next_source": "寧於無量劫，受諸惡道苦；",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s006",
+   "fascicle": 60,
+   "source_text": "寧於無量劫，受諸惡道苦；",
+   "prev_source": "云何諸世間，能報大師恩？",
+   "next_source": "終不捨如來，而求於出離。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T1736_034_p0023",
+       "text": "疏「涅槃慳者之前不讚布施」者，即三十四經〈迦葉菩薩品〉「佛告迦葉：『我於餘經中說五種眾生，不應還為說五種法，為不信者不讚正信、為毀禁者不讚持戒、為慳貪者不讚布施、為懈怠者不讚多聞、為愚癡者不讚智慧。何以故？智者若為是五種人說是五事，當知說者不得名為具足知諸根力，不得名為憐愍眾生。何以故？是五種人聞是事已，生不信心惡心嗔心，以是因緣於無量劫受苦果報。』」今疏引之，以成今文應具四義。言是隨樂者，彼不樂故，亦是不宜讚故。"
+      }
+     ]
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s007",
+   "fascicle": 60,
+   "source_text": "終不捨如來，而求於出離。",
+   "prev_source": "寧於無量劫，受諸惡道苦；",
+   "next_source": "寧代諸眾生，備受一切苦；",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s008",
+   "fascicle": 60,
+   "source_text": "寧代諸眾生，備受一切苦；",
+   "prev_source": "終不捨如來，而求於出離。",
+   "next_source": "終不捨於佛，而求得安樂。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_023_p0268",
+       "text": "「佛子！菩薩摩訶薩見諸眾生造作惡業，受諸重苦；以是障故，不見佛，不聞法，不識僧，便作是念：『我當於彼諸惡道中，代諸眾生受種種苦，令其解脫。』菩薩如是受苦毒時，轉更精勤，不捨不避，不驚不怖，不退不怯，無有疲厭。何以故？如其所願，決欲荷負一切眾生，令解脫故。菩薩爾時，作是念言：『一切眾生在生、老、病、死諸苦難處，隨業流轉，邪見無智，喪諸善法；我應救之，令得出離。』又，諸眾生愛網所纏，癡蓋所覆，染著諸有，隨逐不捨，入苦籠檻，作魔業行，福智都盡，常懷疑惑，不見安隱處，不知出離道，在於生死輪轉不息，諸苦淤泥恒所沒溺。菩薩見已，起大悲心、大饒益心，欲令眾生悉得解脫，以一切善根迴向，以廣大心迴向，如三世菩薩所修迴向，如大迴向經所說迴向，願諸眾生普得清淨，究竟成就一切種智。復作是念：『我所修行，欲令眾生皆悉得成無上智王，不為自身而求解脫；但為救濟一切眾生，令其咸得一切智心，度生死流，解脫眾苦。』復作是念：『我當普為一切眾生備受眾苦，令其得出無量生死眾苦大壑。我當普為一切眾生於一切世界、一切惡趣中，盡未來劫受一切苦，然常為眾生勤修善根。何以故？我寧獨受如是眾苦，不令眾生墮於地獄。我當於彼地獄、畜生、閻羅王等險難之處，以身為質，救贖一切惡道眾生，令得解脫。』復作是念：『我願保護一切眾生終不棄捨，所言誠實，無有虗妄。何以故？我為救度一切眾生發菩提心，不為自身求無上道，亦不為求五欲境界及三有中種種樂故修菩薩行。何以故？世間之樂無非是苦，眾魔境界，愚人所貪，諸佛所呵，一切苦患因之而起。地獄、餓鬼及以畜生、閻羅王處，忿恚鬪訟，更相毀辱，如是諸惡皆因貪著五欲所致。耽著五欲，遠離諸佛，障礙生天，何況得於阿耨多"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s009",
+   "fascicle": 60,
+   "source_text": "終不捨於佛，而求得安樂。",
+   "prev_source": "寧代諸眾生，備受一切苦；",
+   "next_source": "寧在諸惡趣，恒得聞佛名；",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s010",
+   "fascicle": 60,
+   "source_text": "寧在諸惡趣，恒得聞佛名；",
+   "prev_source": "終不捨於佛，而求得安樂。",
+   "next_source": "不願生善道，暫時不聞佛。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s011",
+   "fascicle": 60,
+   "source_text": "不願生善道，暫時不聞佛。",
+   "prev_source": "寧在諸惡趣，恒得聞佛名；",
+   "next_source": "寧生諸地獄，一一無數劫；",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s012",
+   "fascicle": 60,
+   "source_text": "寧生諸地獄，一一無數劫；",
+   "prev_source": "不願生善道，暫時不聞佛。",
+   "next_source": "終不遠離佛，而求出惡趣。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s013",
+   "fascicle": 60,
+   "source_text": "終不遠離佛，而求出惡趣。",
+   "prev_source": "寧生諸地獄，一一無數劫；",
+   "next_source": "何故願久住，一切諸惡道？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s014",
+   "fascicle": 60,
+   "source_text": "何故願久住，一切諸惡道？",
+   "prev_source": "終不遠離佛，而求出惡趣。",
+   "next_source": "以得見如來，增長智慧故。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T1735_019_p0061",
+       "text": "邪師引轉障、六趣下乘障、七麁相現前障、八於遍趣行無堪能障、九隨言生解障、十不亡能所障，如次十句各一對治。末後二句總結通達。第二「菩薩始發」下有十七偈，頌上能作佛事，總分為十。初二偈頌即能說法教化調伏一切眾生，以悲智相導故。二有一偈頌諸佛讚歎，歎必加故。三有一偈頌即能振動一切世界，動入互舉。四「菩薩具足」下六偈頌即能息滅一切諸惡道苦，於中具悲智之德，故能拔因果之苦而無我人。五有一偈頌即能光照一切世界，照世意在照諸眾生。六一偈頌即能嚴淨一切國土，毛孔現剎即神通嚴也。七有一偈半，頌上即令一切眾生歡喜，供佛問法但為益物故。八一偈半頌上即能入一切法界性，初半聞而通達、次半思而兼說、後半修而無著。九有半偈依修而證，頌即能持一切佛種性也。十有一偈半頌即能示現成佛。第三「菩薩所住」下十八偈頌得佛平等。於中分四：初三偈半頌佛境界平等，初偈分齊境、次偈兼所證所緣境、後一偈半舉況顯勝。二「善知」下四偈半頌功德平等。三有一偈頌前文得如來一身無量身平等。四「於諸」下九偈頌真實智慧，於中有四：初四頌發離一切妄想廣大心、二有二頌發窮三際廣大心、三有二頌發順涅槃菩提廣大心、四一偈結勸可知。第四「趣向菩提」下六偈半頌大智現前，於中初一結前生後；餘正頌大智現前，初偈於佛無著、次偈即若眾生若眾生法、次偈即若佛若佛法、次偈若世間若世間法、次偈若菩薩若菩薩法，二乘文略。後半偈頌上結文。念十方佛，即求一切智。無依無取，即於諸法界心無所著。第五有二十三偈半頌前妙果當成。於中有九：初三偈半頌常為一切諸佛護念，以具德故。二半偈頌當得無上菩提。三半偈頌與其妙法。大人法者，八大人覺也。四有一偈頌佛體平等，時處平等即佛體故。五有一偈"
+      }
+     ]
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_050_p0009",
+       "text": "爾時，世尊從眉間白毫相中放大光明，名如來出現，無量百千億那由他阿僧祇光明以為眷屬。其光普照十方盡虗空法界一切世界，右遶十帀，顯現如來無量自在，覺悟無數諸菩薩眾，震動一切十方世界，除滅一切諸惡道苦，暎蔽一切諸魔宮殿，顯示一切諸佛如來坐菩提座、成等正覺及以一切道場眾會；作是事已，而來右遶菩薩眾會。"
+      },
+      {
+       "paragraph_ref": "X0240_050_p0048",
+       "text": "爾時，如來即於口中放大光明，名無礙無畏，百千億阿僧祇光明以為眷屬，普照十方盡虗空等法界一切世界，右繞十帀，顯現如來種種自在，開悟無量諸菩薩眾，震動一切十方世界，除滅一切諸惡道苦，暎蔽一切諸魔宮殿，顯示一切諸佛如來坐菩提座成等正覺及以一切道場眾會。作是事已，而來右遶菩薩眾會，入普賢菩薩摩訶薩口。其光入已，普賢菩薩身及師子座過於本時及諸菩薩身座百倍，唯除如來師子之座。"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s015",
+   "fascicle": 60,
+   "source_text": "以得見如來，增長智慧故。",
+   "prev_source": "何故願久住，一切諸惡道？",
+   "next_source": "若得見於佛，除滅一切苦；",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "X0240_056_p0056",
+       "text": "「佛子！菩薩摩訶薩有十種住。何等為十？所謂：菩提心住，曾不忘失故；波羅蜜住，不厭助道故；說法住，增長智慧故；阿蘭若住，證大禪定故；隨順一切智頭陀知足四聖種住，少欲少事故；深信住，荷負正法故；親近如來住，學佛威儀故；出生神通住，圓滿大智故；得忍住，滿足授記故；道場住，具足力、無畏一切佛法故。是為十。若諸菩薩安住此法，則得一切智無上住。"
+      }
+     ]
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  },
+  {
+   "sentence_id": "T10n0279_060_p0042_s016",
+   "fascicle": 60,
+   "source_text": "若得見於佛，除滅一切苦；",
+   "prev_source": "以得見如來，增長智慧故。",
+   "next_source": "能入諸如來，大智之境界。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "chengguan_huayan_shu",
+     "master_name": "澄觀《大方廣佛華嚴經疏》",
+     "role": "主註（判釋權威；科判體裁、段位總判不得錨定為單句判釋）",
+     "source_cid": "T35n1735",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "chengguan_huayan_chao",
+     "master_name": "澄觀《大方廣佛華嚴經隨疏演義鈔》",
+     "role": "主註（判釋權威；隨疏演義，疏文總判與鈔文申說不得移錨單句）",
+     "source_cid": "T36n1736",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "hanshan_huayan_gangyao",
+     "master_name": "憨山德清《大方廣佛華嚴經綱要》",
+     "role": "主註（逐段講解與白話落筆依據）",
+     "source_cid": "X08n0240",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    },
+    {
+     "master_id": "litongxuan_xinhuayanlun",
+     "master_name": "李通玄《新華嚴經論》",
+     "role": "輔參（有摘錄時參考觀行落點，不作歸屬主力；引用須標明輔參）",
+     "source_cid": "T36n1739",
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": []
+    }
+   ]
+  }
+ ],
+ "pack_note": "雙主註：澄觀《大方廣佛華嚴經疏》與《大方廣佛華嚴經隨疏演義鈔》管判釋權威（科判體裁、段位總判不得錨定為單句判釋，不得逐項配德），憨山德清《大方廣佛華嚴經綱要》管逐段講解與白話落筆；李通玄《新華嚴經論》降輔參（有摘錄時參考觀行落點，不作歸屬主力，引用須標明輔參）。雙主註歸屬須逐條回對摘錄原文；點名須寫書名全稱，點名與引據逐師對齊，疏、鈔、綱要、合論四家引文不得互換歸屬；無引據不得掛歸屬，摘錄無判釋句標 insufficient_excerpt、法義只作承前定位，不得追加無據觀察句湊字數。列舉第一次窮舉：法數總名於本經第一次出現須逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯。列舉自檢逐項列明、不得模板填空。不給舊譯文，不得沿用舊稿措辭。"
+}
