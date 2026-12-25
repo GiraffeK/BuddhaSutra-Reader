@@ -7,7 +7,7 @@
       "sentence_id": "T10n0279_045_p0001_s001",
       "source_text": "大方廣佛華嚴經卷第四十五",
       "source_hash": "sha256:27b24535c01a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -66,6 +66,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "《大方廣佛華嚴經》第四十五卷。",
+            "colloquial_translation": "這裡是《大方廣佛華嚴經》卷四十五的卷首題名。",
+            "dharma_analysis": "卷首題名。此行標示第四十五卷從此起首，本身不陳說義理，是經典分卷的記號。上一卷以十忍品之偈收束，至此另起一卷，讀者可據卷次檢尋經文位置。",
+            "terms": [
+              {
+                "term": "卷",
+                "explanation": "經文分冊的單位。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -73,7 +92,7 @@
       "sentence_id": "T10n0279_045_p0002_s001",
       "source_text": "于闐國三藏實叉難陀奉制譯",
       "source_hash": "sha256:21bcf9513e55",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -131,6 +150,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "于闐國的三藏法師實叉難陀奉皇帝詔命翻譯。",
+            "colloquial_translation": "由西域于闐國來的譯經大師實叉難陀，受朝廷的命令把這部經譯成漢文。",
+            "dharma_analysis": "譯者署名。三藏指通達經律論三藏的法師；奉制者，受君命而譯，可知此譯出於朝廷主持的譯場。此行隨卷首題名之後列出，明本卷文字所出之人，非經中佛菩薩之語。",
+            "terms": [
+              {
+                "term": "奉制",
+                "explanation": "奉皇帝詔命。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -138,7 +180,7 @@
       "sentence_id": "T10n0279_045_p0003_s001",
       "source_text": "阿僧祇品第三十",
       "source_hash": "sha256:557e9c05f0ed",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -194,6 +236,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "第三十品，阿僧祇品。",
+            "colloquial_translation": "這是經中的第三十品，名稱叫作「阿僧祇品」。",
+            "dharma_analysis": "品題。澄觀《大方廣佛華嚴經疏》釋名云「阿之言無，僧祇曰數，全帶數名。」可知以數之名立品題；阿僧祇本為梵語，意為無數。此行標舉品名與次第，為全經第三十品。",
+            "terms": [
+              {
+                "term": "阿僧祇",
+                "explanation": "無數（梵語數名）。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -201,7 +264,7 @@
       "sentence_id": "T10n0279_045_p0004_s001",
       "source_text": "爾時，心王菩薩白佛言：「世尊！",
       "source_hash": "sha256:1203257e8917",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -258,6 +321,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "那時，心王菩薩對佛說道：「世尊！",
+            "colloquial_translation": "就在當時，名叫心王的菩薩向佛陀開口說：「世尊啊！",
+            "dharma_analysis": "發問者出場。澄觀《大方廣佛華嚴經疏》云「所以心王問者，表數不離心，數與非數皆自在故。」以心王為問主，取其名中一「心」字，表一切數量不在心外；呼「世尊」則請佛垂聽。",
+            "terms": [
+              {
+                "term": "心王",
+                "explanation": "菩薩名。"
+              },
+              {
+                "term": "世尊",
+                "explanation": "對佛的尊稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -265,7 +353,7 @@
       "sentence_id": "T10n0279_045_p0004_s002",
       "source_text": "諸佛如來演說阿僧祇無量、無邊、無等、不可數、不可稱、不可思、不可量、不可說、不可說不可說。",
       "source_hash": "sha256:a7ef5c9d21d7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -341,6 +429,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "諸佛如來所宣說的阿僧祇、無量、無邊、無等、不可數、不可稱、不可思、不可量、不可說、不可說不可說。",
+            "colloquial_translation": "各位佛陀講過的那些極大數目：阿僧祇、無量、無邊、無等、不可數、不可稱、不可思、不可量、不可說、不可說不可說。",
+            "dharma_analysis": "舉十大數為問端。自阿僧祇至不可說不可說，經文所列凡十名。澄觀《大方廣佛華嚴經疏》云「所以偏問十者，舉後攝初，顯無盡故。」又言「但問本數已攝諸轉」，是知舉此十名，其餘下位之數與各自之轉亦在所問之中。問者先述佛之所說，明其來處分明。十名之末「不可說不可說」為重言，尤顯數之深遠。",
+            "terms": [
+              {
+                "term": "阿僧祇",
+                "explanation": "無數。"
+              },
+              {
+                "term": "無等",
+                "explanation": "無可比擬。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -348,7 +461,7 @@
       "sentence_id": "T10n0279_045_p0004_s003",
       "source_text": "世尊！",
       "source_hash": "sha256:fd4b778ef6bf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -394,6 +507,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "世尊啊！",
+            "colloquial_translation": "佛啊！",
+            "dharma_analysis": "再呼佛號。心王述畢諸佛所說之十名，重喚「世尊」，語氣鄭重；一呼之中既承上所舉，亦表請益者恭敬之儀，心王不敢輕率發言。此呼重在表敬，亦見問法者之誠。",
+            "terms": [
+              {
+                "term": "世尊",
+                "explanation": "佛陀十號之一，受世間一切眾生共同尊敬者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -401,7 +533,7 @@
       "sentence_id": "T10n0279_045_p0004_s004",
       "source_text": "云何阿僧祇乃至不可說不可說耶？」佛告心王菩薩言：「善哉善哉！",
       "source_hash": "sha256:92112721d879",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -465,6 +597,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "怎樣是阿僧祇乃至不可說不可說呢？」佛陀告訴心王菩薩說：「說得好，說得好！",
+            "colloquial_translation": "那麼阿僧祇一直到不可說不可說，究竟是什麼意思呢？」佛對心王菩薩說：「很好！很好！",
+            "dharma_analysis": "問畢而佛讚。澄觀《大方廣佛華嚴經疏》分佛答「中四：一讚問成益。」兩言「善哉」，正是讚其所問得要。問者不問一數一名之義，乃總問自阿僧祇以上諸大數，故佛深許之。一問而得重讚，可見所問非小。",
+            "terms": [
+              {
+                "term": "善哉",
+                "explanation": "讚許之辭。"
+              },
+              {
+                "term": "阿僧祇",
+                "explanation": "無數，極大的數目。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -472,7 +629,7 @@
       "sentence_id": "T10n0279_045_p0004_s005",
       "source_text": "善男子！",
       "source_hash": "sha256:a75defd3adf2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -523,6 +680,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "善男子啊！",
+            "colloquial_translation": "好修行人啊！",
+            "dharma_analysis": "佛呼問者。承上讚歎之語，以「善男子」稱心王菩薩，是親切勉勵之稱；呼其人而後言，使受者攝心專注。稱呼之中含有期許，是佛對當機者的接引。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對修行男子的美稱。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -530,7 +710,7 @@
       "sentence_id": "T10n0279_045_p0004_s006",
       "source_text": "汝今為欲令諸世間入佛所知數量之義，而問如來、應、正等覺。",
       "source_hash": "sha256:97633401ed94",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -594,6 +774,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "你如今想讓世間眾生進入佛所知曉的數量意義，因而請問如來、應供、正等覺。",
+            "colloquial_translation": "你現在為了讓世人能理解佛陀所知道的數量道理，才向如來、應、正等覺提出這個問題。",
+            "dharma_analysis": "讚其問之利益。澄觀《大方廣佛華嚴經疏》云「令入佛所知數者，以是圓教所明深廣無涯，唯佛方測，不同凡小所知。」可見此問非為一己求知，乃欲世間同入佛之數量義。如來、應、正等覺三號並舉，示所問之對象為究竟覺者。",
+            "terms": [
+              {
+                "term": "應",
+                "explanation": "佛陀十號之一，斷盡煩惱、堪受人天供養者。"
+              },
+              {
+                "term": "正等覺",
+                "explanation": "佛陀十號之一，平等圓滿地覺悟一切法者。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -601,7 +810,7 @@
       "sentence_id": "T10n0279_045_p0004_s007",
       "source_text": "善男子！",
       "source_hash": "sha256:a75defd3adf2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -655,6 +864,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "善男子啊！",
+            "colloquial_translation": "賢善的修行人啊！",
+            "dharma_analysis": "重呼問者。佛既點明其問之用意，再以「善男子」喚之，語意由讚許轉為叮囑，提醒當機者收斂心神。同一稱呼再出，可見叮嚀之深切。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "對修行男子的美稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -662,7 +890,7 @@
       "sentence_id": "T10n0279_045_p0004_s008",
       "source_text": "諦聽諦聽！",
       "source_hash": "sha256:3685a8b4c3eb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -710,6 +938,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "仔細聽啊，仔細聽！",
+            "colloquial_translation": "認真地聽，認真地聽！",
+            "dharma_analysis": "誡聽之辭。重言「諦聽」，諦者審實之義，要求聽法者不散不亂、如實聽取。佛先肯定所問，次令專聽，是經中說法常見的儀式。疊言之中懇切之意尤重。",
+            "terms": [
+              {
+                "term": "諦聽",
+                "explanation": "專心仔細地聽受教法，不散亂、不遺漏。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -717,7 +964,7 @@
       "sentence_id": "T10n0279_045_p0004_s009",
       "source_text": "善思念之！",
       "source_hash": "sha256:86fe9de44efd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -769,6 +1016,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "要好好地思惟憶念！",
+            "colloquial_translation": "聽了之後還要好好思考、記在心裡！",
+            "dharma_analysis": "誡思之辭。聽之外更須思惟，聞而不思則所得不牢。前云諦聽屬聞，此云善思念之屬思，二誡相承，聞思並舉。有聞有思，方為受法之全。",
+            "terms": [
+              {
+                "term": "思念",
+                "explanation": "思惟憶持。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -776,7 +1042,7 @@
       "sentence_id": "T10n0279_045_p0004_s010",
       "source_text": "當為汝說。」時，心王菩薩唯然受教。",
       "source_hash": "sha256:27316b8879b0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -836,6 +1102,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "我將為你解說。」當時，心王菩薩恭敬應諾，接受教導。",
+            "colloquial_translation": "我就要為你解釋了。」那時，心王菩薩恭敬地答應，準備領受佛的教誨。",
+            "dharma_analysis": "許說與受教。佛許為說，心王唯然敬受，師資之儀具足。澄觀《大方廣佛華嚴經疏》判云「三「時心王」下敬受尊命。」「唯然」者，恭敬應諾之聲，表當機者已具聽受之器。師弟之間問答至此相契。",
+            "terms": [
+              {
+                "term": "唯然",
+                "explanation": "恭敬應答之聲。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -843,7 +1130,7 @@
       "sentence_id": "T10n0279_045_p0005_s001",
       "source_text": "佛言：「善男子！",
       "source_hash": "sha256:d2c1ffc9f471",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -907,6 +1194,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "佛陀說：「善男子！",
+            "colloquial_translation": "佛開口說道：「善男子啊！",
+            "dharma_analysis": "佛發語端。心王既已唯然受教，佛乃開言，先呼「善男子」以攝其耳。此呼承受教之後，示說者與聽者已相應，言出有所歸屬。佛之稱呼與前文同一，親切如初。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "佛對聽法男子的稱呼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -914,7 +1220,7 @@
       "sentence_id": "T10n0279_045_p0005_s002",
       "source_text": "一百洛叉為一俱胝，俱胝俱胝為一阿庾多，阿庾多阿庾多為一那由他，那由他那由他為一頻婆羅，頻婆羅頻婆羅為一矜羯羅，矜羯羅矜羯羅為一阿伽羅，阿伽羅阿伽羅為一最勝，最勝最勝為一摩婆羅，摩婆羅摩婆羅為一阿婆羅，阿婆羅阿婆羅為一多婆羅，多婆羅多婆羅為一界分，界分界分為一普摩，普摩普摩為一禰摩，禰摩禰摩為一阿婆鈐，阿婆鈐阿婆鈐為一彌伽婆，彌伽婆彌伽婆為一毘攞伽，毘攞伽毘攞伽為一毘伽婆，毘伽婆毘伽婆為一僧羯邏摩，僧羯邏摩僧羯邏摩為一毘薩羅，毘薩羅毘薩羅為一毘贍婆，毘贍婆毘贍婆為一毘盛伽，毘盛伽毘盛伽為一毘素陀，毘素陀毘素陀為一毘婆訶，毘婆訶毘婆訶為一毘薄底，毘薄底毘薄底為一毘佉擔，毘佉擔毘佉擔為一稱量，稱量稱量為一一持，一持一持為一異路，異路異路為一顛倒，顛倒顛倒為一三末耶，三末耶三末耶為一毘覩羅，毘覩羅毘覩羅為一奚婆羅，奚婆羅奚婆羅為一伺察，伺察伺察為一周廣，周廣周廣為一高出，高出高出為一最妙，最妙最妙為一泥羅婆，泥羅婆泥羅婆為一訶理婆，訶理婆訶理婆為一一動，一動一動為一訶理蒲，訶理蒲訶理蒲為一訶理三，訶理三訶理三為一奚魯伽，奚魯伽奚魯伽為一達攞步陀，達攞步陀達攞步陀為一訶魯那，訶魯那訶魯那為一摩魯陀，摩魯陀摩魯陀為一懺慕陀，懺慕陀懺慕陀為一瑿攞陀，瑿攞陀瑿攞陀為一摩魯摩，摩魯摩摩魯摩為一調伏，調伏調伏為一離憍慢，離憍慢離憍慢為一不動，不動不動為一極量，極量極量為一阿麼怛羅，阿麼怛羅阿麼怛羅為一勃麼怛羅，勃麼怛羅勃麼怛羅為一伽麼怛羅，伽麼怛羅伽麼怛羅為一那麼怛羅，那麼怛羅那麼怛羅為一奚麼怛羅，奚麼怛羅奚麼怛羅為一鞞麼怛羅，鞞麼怛羅鞞麼怛羅為一鉢羅麼怛羅，鉢羅麼怛羅鉢羅麼怛羅為一尸婆麼怛羅，尸婆麼怛羅尸婆麼怛羅為一翳羅，翳羅翳羅為一薜羅，薜羅薜羅為一諦羅，諦羅諦羅為一偈羅，偈羅偈羅為一窣步羅，窣步羅窣步羅為一泥羅，泥羅泥羅為一計羅，計羅計羅為一細羅，細羅細羅為一睥羅，睥羅睥羅為一謎羅，謎羅謎羅為一娑攞荼，娑攞荼娑攞荼為一謎魯陀，謎魯陀謎魯陀為一契魯陀，契魯陀契魯陀為一摩覩羅，摩覩羅摩覩羅為一娑母羅，娑母羅娑母羅為一阿野娑，阿野娑阿野娑為一迦麼羅，迦麼羅迦麼羅為一摩伽婆，摩伽婆摩伽婆為一阿怛羅，阿怛羅阿怛羅為一醯魯耶，醯魯耶醯魯耶為一薜魯婆，薜魯婆薜魯婆為一羯羅波，羯羅波羯羅波為一訶婆婆，訶婆婆訶婆婆為一毘婆羅，毘婆羅毘婆羅為一那婆羅，那婆羅那婆羅為一摩攞羅，摩攞羅摩攞羅為一娑婆羅，娑婆羅娑婆羅為一迷攞普，迷攞普迷攞普為一者麼羅，者麼羅者麼羅為一馱麼羅，馱麼羅馱麼羅為一鉢攞麼陀，鉢攞麼陀鉢攞麼陀為一毘伽摩，毘伽摩毘伽摩為一烏波跋多，烏波跋多烏波跋多為一演說，演說演說為一無盡，無盡無盡為一出生，出生出生為一無我，無我無我為一阿畔多，阿畔多阿畔多為一青蓮華，青蓮華青蓮華為一鉢頭摩，鉢頭摩鉢頭摩為一僧祇，僧祇僧祇為一趣，趣趣為一至，至至為一阿僧祇，阿僧祇阿僧祇為一阿僧祇轉，阿僧祇轉阿僧祇轉為一無量，無量無量為一無量轉，無量轉無量轉為一無邊，無邊無邊為一無邊轉，無邊轉無邊轉為一無等，無等無等為一無等轉，無等轉無等轉為一不可數，不可數不可數為一不可數轉，不可數轉不可數轉為一不可稱，不可稱不可稱為一不可稱轉，不可稱轉不可稱轉為一不可思，不可思不可思為一不可思轉，不可思轉不可思轉為一不可量，不可量不可量為一不可量轉，不可量轉不可量轉為一不可說，不可說不可說為一不可說轉，不可說轉不可說轉為一不可說不可說，此又不可說不可說為一不可說不可說轉。」",
       "source_hash": "sha256:546ced253d14",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -987,6 +1293,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "一百個洛叉稱為一俱胝，俱胝個俱胝稱為一阿庾多，阿庾多個阿庾多稱為一那由他，那由他個那由他稱為一頻婆羅，頻婆羅個頻婆羅稱為一矜羯羅，矜羯羅個矜羯羅稱為一阿伽羅，阿伽羅個阿伽羅稱為一最勝，最勝個最勝稱為一摩婆羅，摩婆羅個摩婆羅稱為一阿婆羅，阿婆羅個阿婆羅稱為一多婆羅，多婆羅個多婆羅稱為一界分，界分個界分稱為一普摩，普摩個普摩稱為一禰摩，禰摩個禰摩稱為一阿婆鈐，阿婆鈐個阿婆鈐稱為一彌伽婆，彌伽婆個彌伽婆稱為一毘攞伽，毘攞伽個毘攞伽稱為一毘伽婆，毘伽婆個毘伽婆稱為一僧羯邏摩，僧羯邏摩個僧羯邏摩稱為一毘薩羅，毘薩羅個毘薩羅稱為一毘贍婆，毘贍婆個毘贍婆稱為一毘盛伽，毘盛伽個毘盛伽稱為一毘素陀，毘素陀個毘素陀稱為一毘婆訶，毘婆訶個毘婆訶稱為一毘薄底，毘薄底個毘薄底稱為一毘佉擔，毘佉擔個毘佉擔稱為一稱量，稱量個稱量稱為一一持，一持個一持稱為一異路，異路個異路稱為一顛倒，顛倒個顛倒稱為一三末耶，三末耶個三末耶稱為一毘覩羅，毘覩羅個毘覩羅稱為一奚婆羅，奚婆羅個奚婆羅稱為一伺察，伺察個伺察稱為一周廣，周廣個周廣稱為一高出，高出個高出稱為一最妙，最妙個最妙稱為一泥羅婆，泥羅婆個泥羅婆稱為一訶理婆，訶理婆個訶理婆稱為一一動，一動個一動稱為一訶理蒲，訶理蒲個訶理蒲稱為一訶理三，訶理三個訶理三稱為一奚魯伽，奚魯伽個奚魯伽稱為一達攞步陀，達攞步陀個達攞步陀稱為一訶魯那，訶魯那個訶魯那稱為一摩魯陀，摩魯陀個摩魯陀稱為一懺慕陀，懺慕陀個懺慕陀稱為一瑿攞陀，瑿攞陀個瑿攞陀稱為一摩魯摩，摩魯摩個摩魯摩稱為一調伏，調伏個調伏稱為一離憍慢，離憍慢個離憍慢稱為一不動，不動個不動稱為一極量，極量個極量稱為一阿麼怛羅，阿麼怛羅個阿麼怛羅稱為一勃麼怛羅，勃麼怛羅個勃麼怛羅稱為一伽麼怛羅，伽麼怛羅個伽麼怛羅稱為一那麼怛羅，那麼怛羅個那麼怛羅稱為一奚麼怛羅，奚麼怛羅個奚麼怛羅稱為一鞞麼怛羅，鞞麼怛羅個鞞麼怛羅稱為一鉢羅麼怛羅，鉢羅麼怛羅個鉢羅麼怛羅稱為一尸婆麼怛羅，尸婆麼怛羅個尸婆麼怛羅稱為一翳羅，翳羅個翳羅稱為一薜羅，薜羅個薜羅稱為一諦羅，諦羅個諦羅稱為一偈羅，偈羅個偈羅稱為一窣步羅，窣步羅個窣步羅稱為一泥羅，泥羅個泥羅稱為一計羅，計羅個計羅稱為一細羅，細羅個細羅稱為一睥羅，睥羅個睥羅稱為一謎羅，謎羅個謎羅稱為一娑攞荼，娑攞荼個娑攞荼稱為一謎魯陀，謎魯陀個謎魯陀稱為一契魯陀，契魯陀個契魯陀稱為一摩覩羅，摩覩羅個摩覩羅稱為一娑母羅，娑母羅個娑母羅稱為一阿野娑，阿野娑個阿野娑稱為一迦麼羅，迦麼羅個迦麼羅稱為一摩伽婆，摩伽婆個摩伽婆稱為一阿怛羅，阿怛羅個阿怛羅稱為一醯魯耶，醯魯耶個醯魯耶稱為一薜魯婆，薜魯婆個薜魯婆稱為一羯羅波，羯羅波個羯羅波稱為一訶婆婆，訶婆婆個訶婆婆稱為一毘婆羅，毘婆羅個毘婆羅稱為一那婆羅，那婆羅個那婆羅稱為一摩攞羅，摩攞羅個摩攞羅稱為一娑婆羅，娑婆羅個娑婆羅稱為一迷攞普，迷攞普個迷攞普稱為一者麼羅，者麼羅個者麼羅稱為一馱麼羅，馱麼羅個馱麼羅稱為一鉢攞麼陀，鉢攞麼陀個鉢攞麼陀稱為一毘伽摩，毘伽摩個毘伽摩稱為一烏波跋多，烏波跋多個烏波跋多稱為一演說，演說個演說稱為一無盡，無盡個無盡稱為一出生，出生個出生稱為一無我，無我個無我稱為一阿畔多，阿畔多個阿畔多稱為一青蓮華，青蓮華個青蓮華稱為一鉢頭摩，鉢頭摩個鉢頭摩稱為一僧祇，僧祇個僧祇稱為一趣，趣個趣稱為一至，至個至稱為一阿僧祇，阿僧祇個阿僧祇稱為一阿僧祇轉，阿僧祇轉個阿僧祇轉稱為一無量，無量個無量稱為一無量轉，無量轉個無量轉稱為一無邊，無邊個無邊稱為一無邊轉，無邊轉個無邊轉稱為一無等，無等個無等稱為一無等轉，無等轉個無等轉稱為一不可數，不可數個不可數稱為一不可數轉，不可數轉個不可數轉稱為一不可稱，不可稱個不可稱稱為一不可稱轉，不可稱轉個不可稱轉稱為一不可思，不可思個不可思稱為一不可思轉，不可思轉個不可思轉稱為一不可量，不可量個不可量稱為一不可量轉，不可量轉個不可量轉稱為一不可說，不可說個不可說稱為一不可說轉，不可說轉個不可說轉稱為一不可說不可說，而此不可說不可說再以不可說不可說相乘，稱為一不可說不可說轉。」",
+            "colloquial_translation": "一百洛叉合起來就是一俱胝；俱胝乘以俱胝得出阿庾多；阿庾多乘以阿庾多得出那由他；那由他乘以那由他得出頻婆羅；頻婆羅乘以頻婆羅得出矜羯羅；矜羯羅乘以矜羯羅得出阿伽羅；阿伽羅乘以阿伽羅得出最勝；最勝乘以最勝得出摩婆羅；摩婆羅乘以摩婆羅得出阿婆羅；阿婆羅乘以阿婆羅得出多婆羅；多婆羅乘以多婆羅得出界分；界分乘以界分得出普摩；普摩乘以普摩得出禰摩；禰摩乘以禰摩得出阿婆鈐；阿婆鈐乘以阿婆鈐得出彌伽婆；彌伽婆乘以彌伽婆得出毘攞伽；毘攞伽乘以毘攞伽得出毘伽婆；毘伽婆乘以毘伽婆得出僧羯邏摩；僧羯邏摩乘以僧羯邏摩得出毘薩羅；毘薩羅乘以毘薩羅得出毘贍婆；毘贍婆乘以毘贍婆得出毘盛伽；毘盛伽乘以毘盛伽得出毘素陀；毘素陀乘以毘素陀得出毘婆訶；毘婆訶乘以毘婆訶得出毘薄底；毘薄底乘以毘薄底得出毘佉擔；毘佉擔乘以毘佉擔得出稱量；稱量乘以稱量得出一持；一持乘以一持得出異路；異路乘以異路得出顛倒；顛倒乘以顛倒得出三末耶；三末耶乘以三末耶得出毘覩羅；毘覩羅乘以毘覩羅得出奚婆羅；奚婆羅乘以奚婆羅得出伺察；伺察乘以伺察得出周廣；周廣乘以周廣得出高出；高出乘以高出得出最妙；最妙乘以最妙得出泥羅婆；泥羅婆乘以泥羅婆得出訶理婆；訶理婆乘以訶理婆得出一動；一動乘以一動得出訶理蒲；訶理蒲乘以訶理蒲得出訶理三；訶理三乘以訶理三得出奚魯伽；奚魯伽乘以奚魯伽得出達攞步陀；達攞步陀乘以達攞步陀得出訶魯那；訶魯那乘以訶魯那得出摩魯陀；摩魯陀乘以摩魯陀得出懺慕陀；懺慕陀乘以懺慕陀得出瑿攞陀；瑿攞陀乘以瑿攞陀得出摩魯摩；摩魯摩乘以摩魯摩得出調伏；調伏乘以調伏得出離憍慢；離憍慢乘以離憍慢得出不動；不動乘以不動得出極量；極量乘以極量得出阿麼怛羅；阿麼怛羅乘以阿麼怛羅得出勃麼怛羅；勃麼怛羅乘以勃麼怛羅得出伽麼怛羅；伽麼怛羅乘以伽麼怛羅得出那麼怛羅；那麼怛羅乘以那麼怛羅得出奚麼怛羅；奚麼怛羅乘以奚麼怛羅得出鞞麼怛羅；鞞麼怛羅乘以鞞麼怛羅得出鉢羅麼怛羅；鉢羅麼怛羅乘以鉢羅麼怛羅得出尸婆麼怛羅；尸婆麼怛羅乘以尸婆麼怛羅得出翳羅；翳羅乘以翳羅得出薜羅；薜羅乘以薜羅得出諦羅；諦羅乘以諦羅得出偈羅；偈羅乘以偈羅得出窣步羅；窣步羅乘以窣步羅得出泥羅；泥羅乘以泥羅得出計羅；計羅乘以計羅得出細羅；細羅乘以細羅得出睥羅；睥羅乘以睥羅得出謎羅；謎羅乘以謎羅得出娑攞荼；娑攞荼乘以娑攞荼得出謎魯陀；謎魯陀乘以謎魯陀得出契魯陀；契魯陀乘以契魯陀得出摩覩羅；摩覩羅乘以摩覩羅得出娑母羅；娑母羅乘以娑母羅得出阿野娑；阿野娑乘以阿野娑得出迦麼羅；迦麼羅乘以迦麼羅得出摩伽婆；摩伽婆乘以摩伽婆得出阿怛羅；阿怛羅乘以阿怛羅得出醯魯耶；醯魯耶乘以醯魯耶得出薜魯婆；薜魯婆乘以薜魯婆得出羯羅波；羯羅波乘以羯羅波得出訶婆婆；訶婆婆乘以訶婆婆得出毘婆羅；毘婆羅乘以毘婆羅得出那婆羅；那婆羅乘以那婆羅得出摩攞羅；摩攞羅乘以摩攞羅得出娑婆羅；娑婆羅乘以娑婆羅得出迷攞普；迷攞普乘以迷攞普得出者麼羅；者麼羅乘以者麼羅得出馱麼羅；馱麼羅乘以馱麼羅得出鉢攞麼陀；鉢攞麼陀乘以鉢攞麼陀得出毘伽摩；毘伽摩乘以毘伽摩得出烏波跋多；烏波跋多乘以烏波跋多得出演說；演說乘以演說得出無盡；無盡乘以無盡得出出生；出生乘以出生得出無我；無我乘以無我得出阿畔多；阿畔多乘以阿畔多得出青蓮華；青蓮華乘以青蓮華得出鉢頭摩；鉢頭摩乘以鉢頭摩得出僧祇；僧祇乘以僧祇得出趣；趣乘以趣得出至；至乘以至得出阿僧祇；阿僧祇乘以阿僧祇得出阿僧祇轉；阿僧祇轉乘以阿僧祇轉得出無量；無量乘以無量得出無量轉；無量轉乘以無量轉得出無邊；無邊乘以無邊得出無邊轉；無邊轉乘以無邊轉得出無等；無等乘以無等得出無等轉；無等轉乘以無等轉得出不可數；不可數乘以不可數得出不可數轉；不可數轉乘以不可數轉得出不可稱；不可稱乘以不可稱得出不可稱轉；不可稱轉乘以不可稱轉得出不可思；不可思乘以不可思得出不可思轉；不可思轉乘以不可思轉得出不可量；不可量乘以不可量得出不可量轉；不可量轉乘以不可量轉得出不可說；不可說乘以不可說得出不可說轉；不可說轉乘以不可說轉得出不可說不可說；這個不可說不可說再乘上一個不可說不可說，就成了不可說不可說轉。」",
+            "dharma_analysis": "數名層層相乘而上。澄觀《大方廣佛華嚴經疏》言「俱胝已下並是上等數法，倍倍變故。」又云「其中多存梵音，但是數名，更無別理。」自洛叉起至不可說不可說轉，凡一百二十四名，與疏中「此有百二十四」之說相合。末句「此又」二字，疏謂替一不可說不可說，故其積仍是二者相乘；讀經至此，但取其數之極大，不必於梵名上別求義理。",
+            "terms": [
+              {
+                "term": "洛叉",
+                "explanation": "數名，約十萬。"
+              },
+              {
+                "term": "俱胝",
+                "explanation": "數名，疏取萬億之億。"
+              },
+              {
+                "term": "那由他",
+                "explanation": "上等大數之名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -994,7 +1329,7 @@
       "sentence_id": "T10n0279_045_p0006_s001",
       "source_text": "爾時，世尊為心王菩薩而說頌曰：",
       "source_hash": "sha256:3ba09e52e164",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1058,6 +1393,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "那時，世尊為心王菩薩而宣說偈頌說道：",
+            "colloquial_translation": "就在這時，佛陀為心王菩薩用偈頌的方式開示，說：",
+            "dharma_analysis": "由散文轉偈。佛既以長行酬答心王之問，此處更以偈頌申說。「爾時」承前受教之際，「為心王菩薩」點明所為之人，可知偈文仍是應問而發。",
+            "terms": [
+              {
+                "term": "頌",
+                "explanation": "以韻文偈句形式宣說義理的文體。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1065,7 +1423,7 @@
       "sentence_id": "T10n0279_045_p0007_s001",
       "source_text": "「不可言說不可說，充滿一切不可說，不可言說諸劫中，說不可說不可盡。",
       "source_hash": "sha256:6624619c901a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1117,6 +1475,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_gangyao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "「不可言說的不可說之數，充滿了一切不可說之中，在不可言說的諸劫當中，述說那不可說之數也說不完。",
+            "colloquial_translation": "「那多得講不出來的不可說，把所有的不可說都填滿了；就算用無數到說不盡的長劫去講，也講不完這些不可說。",
+            "dharma_analysis": "偈首積數。憨山德清《大方廣佛華嚴經綱要》判此偈段云「前六明普賢德廣，說不可盡」，又云「今初，積數自有十重，以顯無盡。」本偈四句即其起首兩重：初句積不可說，後三句以之充滿一切不可說而劫說不盡。",
+            "terms": [
+              {
+                "term": "劫",
+                "explanation": "極長的時間單位。"
+              },
+              {
+                "term": "不可說",
+                "explanation": "大數名。"
+              },
+              {
+                "term": "普賢",
+                "explanation": "菩薩名，以廣大行願著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1124,7 +1511,7 @@
       "sentence_id": "T10n0279_045_p0007_s002",
       "source_text": "不可言說諸佛剎，皆悉碎末為微塵，一塵中剎不可說，如一一切皆如是。",
       "source_hash": "sha256:9e591cda8341",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1180,6 +1567,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "不可言說的各個佛剎，全部都粉碎成為微塵，一粒微塵之中又有不可說的佛剎，像這一塵，一切微塵也都是如此。",
+            "colloquial_translation": "無數說不盡的佛國，通通磨碎成細塵；每一粒塵裡面還藏著說不盡的國土，一粒是這樣，所有的塵粒都是這樣。",
+            "dharma_analysis": "剎碎為塵、塵中有剎。澄觀《大方廣佛華嚴經疏》數其重次云「三半偈，將上諸不可說，一一是一剎皆碎為塵。」又言「四半偈，即前一一塵有不可說剎。」前半合諸不可說為剎而碎之，後半轉於每塵見剎，數遂層層相含。",
+            "terms": [
+              {
+                "term": "佛剎",
+                "explanation": "佛國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1187,7 +1595,7 @@
       "sentence_id": "T10n0279_045_p0007_s003",
       "source_text": "此不可說諸佛剎，一念碎塵不可說，念念所碎悉亦然，盡不可說劫恒爾。",
       "source_hash": "sha256:899ca59532f2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1251,6 +1659,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "這些不可說的各個佛剎，一念之間碎成微塵也不可說，每一念每一念所碎的也全是這樣，窮盡不可說的劫數恆常如此。",
+            "colloquial_translation": "那些說不盡的佛國，在一個念頭裡就碎成說不盡的塵；下一個念頭、再下一個念頭，照樣碎下去，一直到說不盡的長劫都不停止。",
+            "dharma_analysis": "念念碎塵。澄觀《大方廣佛華嚴經疏》續數云「五半偈，將前諸塵中剎一念遍碎為塵。」「六半偈，念念碎塵復盡多劫。」上重以空間相含，此重加以時間相續，一念已不可說，念念又盡劫，數之增長非復可算。",
+            "terms": [
+              {
+                "term": "一念",
+                "explanation": "極短的一瞬間。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1258,7 +1687,7 @@
       "sentence_id": "T10n0279_045_p0007_s004",
       "source_text": "此塵有剎不可說，此剎為塵說更難，以不可說算數法，不可說劫如是數。",
       "source_hash": "sha256:1914c41b07d1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1318,6 +1747,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "這些微塵之中有不可說的佛剎，這些佛剎再碎為微塵就更難以言說，用不可說的算數方法，經過不可說的劫來計數也是這樣。",
+            "colloquial_translation": "塵裡面又有說不盡的國土，把這些國土再磨成塵，那就更講不清了；用多得講不出的算法，數上多得講不出的長劫，結果仍然如此。",
+            "dharma_analysis": "塵剎再重。澄觀《大方廣佛華嚴經疏》分此偈為三：「七有一句，明前所碎塵復有多剎。」「八一句，即此多剎復碎為塵。」其後「九半偈」謂以多算數經多劫數上諸塵。三層接續，塵復生剎、剎復成塵，終以算數久劫亦不能窮收之。",
+            "terms": [
+              {
+                "term": "算數法",
+                "explanation": "計數的方法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1325,7 +1775,7 @@
       "sentence_id": "T10n0279_045_p0007_s005",
       "source_text": "以此諸塵數諸劫，一塵十萬不可說，爾劫稱讚一普賢，無能盡其功德量。",
       "source_hash": "sha256:ed1b7ecf5a63",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1389,6 +1839,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "用這些微塵的數目作為劫數，一粒微塵又當作十萬個不可說劫，在這麼長的劫中稱讚一位普賢菩薩，也無法窮盡他功德的分量。",
+            "colloquial_translation": "拿上面那些塵的數目來算劫，每一粒塵又抵十萬個說不盡的劫；用這麼多時間去讚歎一位普賢，他的功德還是讚不完。",
+            "dharma_analysis": "由數轉德。澄觀《大方廣佛華嚴經疏》於此析兩段：「十以上諸塵數劫，一塵有十萬箇不可說劫，如是重重無盡無盡。」繼而云「一將上諸劫讚一普賢之德不盡」，前半偈是積數之末重，後半偈始以所積之劫量一人之德，方顯德之無盡。",
+            "terms": [
+              {
+                "term": "功德",
+                "explanation": "修行所成的功能德行。"
+              },
+              {
+                "term": "普賢",
+                "explanation": "菩薩名，以廣大行願著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1396,7 +1871,7 @@
       "sentence_id": "T10n0279_045_p0007_s006",
       "source_text": "於一微細毛端處，有不可說諸普賢，一切毛端悉亦爾，如是乃至遍法界。",
       "source_hash": "sha256:38f16888ba28",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1456,6 +1931,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在一個微細的毛端之處，有不可說的眾多普賢菩薩，一切毛端也都是這樣，像這樣乃至遍滿整個法界。",
+            "colloquial_translation": "一根毛尖那麼細小的地方，就有說不盡的普賢菩薩；每一根毛尖都如此，這樣一直推廣到整個法界。",
+            "dharma_analysis": "一毛多普賢。澄觀《大方廣佛華嚴經疏》所舉三重之後二，即「二況一塵中有多普賢、三況遍法界塵皆有多矣。」偈以毛端代塵，半偈言一處已多，半偈推而遍法界，故前偈讚一普賢尚不可盡，今多普賢其德更不可量。",
+            "terms": [
+              {
+                "term": "毛端",
+                "explanation": "毛髮最末梢的極細微處，喻極小之地。"
+              },
+              {
+                "term": "法界",
+                "explanation": "一切諸法的境界。"
+              },
+              {
+                "term": "普賢",
+                "explanation": "菩薩名，以廣大行願著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1463,7 +1967,7 @@
       "sentence_id": "T10n0279_045_p0007_s007",
       "source_text": "一毛端處所有剎，其數無量不可說，盡虛空量諸毛端，一一處剎悉如是。",
       "source_hash": "sha256:70c550d61b5b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1531,6 +2035,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_gangyao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "一個毛端之處所有的佛剎，它們的數目無量而不可說，窮盡虛空之量的所有毛端，每一個毛端處的佛剎也全都如此。",
+            "colloquial_translation": "單單一根毛尖上的佛國，就多得數不盡、說不完；整個虛空中有多少毛尖，每一根毛尖上的情形也都一樣。",
+            "dharma_analysis": "轉明佛德依報。憨山德清《大方廣佛華嚴經綱要》判自此以下明佛德，云「前中亦二：先三偈明依報自在。」毛端本小而能容無量剎，虛空毛端又無量，每端皆然，是依報隨處圓具、小不礙大。",
+            "terms": [
+              {
+                "term": "依報",
+                "explanation": "所依住的國土環境。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1538,7 +2063,7 @@
       "sentence_id": "T10n0279_045_p0007_s008",
       "source_text": "彼毛端處諸國土，無量種類差別住，有不可說異類剎，有不可說同類剎。",
       "source_hash": "sha256:6f5e3150c26b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1610,6 +2135,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在那些毛端處的各個國土，有無量的種類、各自差別地安住，有不可說的不同類佛剎，也有不可說的同類佛剎。",
+            "colloquial_translation": "那些毛尖上的國土，種類多得無法計量，各有各的樣子住在那裡；有說不盡的國土彼此不同，也有說不盡的國土彼此相類。",
+            "dharma_analysis": "同類異類並陳。毛端剎土有差別住相，同者不雜，異者不礙。澄觀《大方廣佛華嚴經隨疏演義鈔》引此偈云「彼毛端處諸國土，無量種類差別住，有不可說異類剎，有不可說同類剎。」正見一毛之中差別宛然，非混同為一。",
+            "terms": [
+              {
+                "term": "同類剎",
+                "explanation": "形相相似的國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1617,7 +2163,7 @@
       "sentence_id": "T10n0279_045_p0007_s009",
       "source_text": "不可言說毛端處，皆有淨剎不可說，種種莊嚴不可說，種種奇妙不可說。",
       "source_hash": "sha256:11b269bb2eb5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1685,6 +2231,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "不可言說的眾多毛端之處，都有不可說的清淨佛剎，各種莊嚴不可說，各種奇妙的景象也不可說。",
+            "colloquial_translation": "多得講不出的毛尖上，處處都有多得講不出的清淨國土；它們的裝飾多得說不完，種種奇特美妙也說不完。",
+            "dharma_analysis": "淨剎莊嚴。上偈言剎有同異，此偈專舉淨剎，並及莊嚴與奇妙。三「不可說」分屬剎、莊嚴、奇妙，是體相俱廣。澄觀《大方廣佛華嚴經隨疏演義鈔》連引此數偈而云「如是等文，成證非一」，用以證塵剎重重之義。",
+            "terms": [
+              {
+                "term": "淨剎",
+                "explanation": "清淨的佛國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1692,7 +2259,7 @@
       "sentence_id": "T10n0279_045_p0007_s010",
       "source_text": "於彼一一毛端處，演不可說諸佛名，一一名有諸如來，皆不可說不可說。",
       "source_hash": "sha256:0677c244b669",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1760,6 +2327,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在那每一個毛端之處，宣演不可說的諸佛名號，每一個名號之下有諸位如來，全都是不可說中的不可說。",
+            "colloquial_translation": "在每一根毛尖上，都在宣揚說不盡的佛名；每一個名號又對應許多佛陀，數目多到不可說裡的不可說。",
+            "dharma_analysis": "依中顯正。剎中演佛名，名又各有諸如來，由國土而及能居之佛。一名之下尚多佛，名復不可說，故結以「不可說不可說」。毛端之小而名號、如來重重，明佛身與名皆隨依報而現無盡。",
+            "terms": [
+              {
+                "term": "如來",
+                "explanation": "佛的尊號。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1767,7 +2353,7 @@
       "sentence_id": "T10n0279_045_p0007_s011",
       "source_text": "一一諸佛於身上，現不可說諸毛孔，於彼一一毛孔中，現眾色相不可說。",
       "source_hash": "sha256:67201697b7eb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1827,6 +2413,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "每一位佛陀在自己身上，示現不可說的眾多毛孔，在那每一個毛孔當中，又顯現不可說的種種色相。",
+            "colloquial_translation": "每尊佛的身上都現出說不盡的毛孔，每一個毛孔裡面，又現出說不盡的各種形色。",
+            "dharma_analysis": "正報之中復含色相。由佛身而毛孔、由毛孔而眾色，層次自大而細，細中反現多。偈三度言「一一」「不可說」，明佛身無一處非全體作用，毛孔雖微，所現不減於全身。一身之中已有無量層次。",
+            "terms": [
+              {
+                "term": "毛孔",
+                "explanation": "身體毛髮所生之處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1834,7 +2439,7 @@
       "sentence_id": "T10n0279_045_p0007_s012",
       "source_text": "不可言說諸毛孔，咸放光明不可說，於彼一一光明中，悉現蓮華不可說。",
       "source_hash": "sha256:2f9c59cdc7ad",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1906,6 +2511,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "不可言說的眾多毛孔，全都放出不可說的光明，在那每一道光明當中，都顯現不可說的蓮華。",
+            "colloquial_translation": "數不盡的毛孔，一齊放射說不盡的光芒；每一道光裡面，又都出現說不盡的蓮花。",
+            "dharma_analysis": "由孔出光、由光現華。毛孔放光，光中現蓮，依正相生：前半屬佛身之用，後半轉為依處之相。蓮華在光中而非在地上，可知此華依光而立，以佛身為本。一一光明皆然，非偶現一二。",
+            "terms": [
+              {
+                "term": "光明",
+                "explanation": "佛身所放的光。"
+              },
+              {
+                "term": "依正",
+                "explanation": "依報與正報，即所居國土與能居身心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1913,7 +2541,7 @@
       "sentence_id": "T10n0279_045_p0007_s013",
       "source_text": "於彼一一蓮華內，悉有眾葉不可說，不可說華眾葉中，各現色相不可說。",
       "source_hash": "sha256:b377889d590c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -1985,6 +2613,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在那每一朵蓮華之內，都有不可說的眾多花葉，在這不可說的蓮華眾多花葉之中，各自顯現不可說的色相。",
+            "colloquial_translation": "每一朵蓮花裡面，都有說不盡的花瓣；在這些說不盡的蓮花花瓣中間，又各自現出說不盡的形色。",
+            "dharma_analysis": "蓮中有葉、葉中有色。承上光中之華，再入華中之葉、葉中之色，三層遞深。各葉「各現」，明不相混濫而同時齊現。物愈分愈多，無盡之義由此一朵蓮華即可見之。蓮華尚且如此，餘相可知。",
+            "terms": [
+              {
+                "term": "葉",
+                "explanation": "花瓣。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1992,7 +2639,7 @@
       "sentence_id": "T10n0279_045_p0007_s014",
       "source_text": "彼不可說諸色內，復現眾葉不可說，葉中光明不可說，光中色相不可說。",
       "source_hash": "sha256:6bef3a121f00",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2064,6 +2711,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在那不可說的種種色相之內，又再顯現不可說的眾多花葉，葉中的光明不可說，光中的色相也不可說。",
+            "colloquial_translation": "那些說不盡的色相裡面，又出現說不盡的花瓣；花瓣上的光多得說不完，光裡的色相同樣說不完。",
+            "dharma_analysis": "色復生葉、葉復生光。前言葉中現色，今色中又現葉，葉出光、光含色，首尾相銜，無一層是終極。偈以重沓之文顯不可盡，讀者不必於一層求邊際，當觀其輾轉相生之勢。相生而不相礙，正是此段之要。",
+            "terms": [
+              {
+                "term": "色相",
+                "explanation": "可見的形色相狀。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2071,7 +2737,7 @@
       "sentence_id": "T10n0279_045_p0007_s015",
       "source_text": "此不可說色相中，一一現光不可說，光中現月不可說，月復現月不可說。",
       "source_hash": "sha256:06672273c1b0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2132,6 +2798,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "這些不可說的色相之中，一一顯現不可說的光明，光明中顯現不可說的月輪，月輪又再顯現不可說的月輪。",
+            "colloquial_translation": "在這些多得說不完的形色裡，每一個都放出說不盡的光；光裡現出說不盡的月亮，月亮裡面又現出更多說不盡的月亮。",
+            "dharma_analysis": "光中生月。澄觀《大方廣佛華嚴經疏》判此下屬現依之文，云「二「於彼一一光明」下十一偈半，正中現依。」色相出光、光現月、月復現月，一事之中包含後事，重現無已，是依報展轉含容之相。",
+            "terms": [
+              {
+                "term": "月",
+                "explanation": "夜空中發光的月亮，此處指其圓滿光輪。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2139,7 +2826,7 @@
       "sentence_id": "T10n0279_045_p0007_s016",
       "source_text": "於不可說諸月中，一一現光不可說，於彼一一光明內，復現於日不可說。",
       "source_hash": "sha256:c0890a57dd12",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2199,6 +2886,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在不可說的眾多月輪之中，一一顯現不可說的光明，在那每一道光明之內，又再現出不可說的日輪。",
+            "colloquial_translation": "那說不盡的月亮，個個又放出說不盡的光；每一道光裡面，又顯現出說不盡的太陽。",
+            "dharma_analysis": "月光生日。自月而光、自光而日，清涼與熾盛相次而出。澄觀《大方廣佛華嚴經疏》於現依中又分二節，云「初現蓮華光明、後「彼如須彌」下淨土之用。」此偈仍屬蓮華光明一節之展開。",
+            "terms": [
+              {
+                "term": "日",
+                "explanation": "白天照耀大地的太陽，此處指其光明輪相。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2206,7 +2914,7 @@
       "sentence_id": "T10n0279_045_p0007_s017",
       "source_text": "於不可說諸日中，一一現色不可說，於彼一一諸色內，又現光明不可說。",
       "source_hash": "sha256:3ef34638b6fc",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2278,6 +2986,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在不可說的眾多日輪之中，一一顯現不可說的色相，在那每一種色相之內，又現出不可說的光明。",
+            "colloquial_translation": "那些說不盡的太陽裡，個個現出說不盡的形色；每一種形色裡面，又透出說不盡的光。",
+            "dharma_analysis": "日中出色，色中出光。偈至此色與光互相出生，不定一方為本：上偈由光現日，此偈由日現色、色復現光。物與物迭為能所，正見依報中無一法可作終極之源。故觀者亦無從執取一端。",
+            "terms": [
+              {
+                "term": "色",
+                "explanation": "眼睛所見的形體與顏色等物質現象。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2285,7 +3012,7 @@
       "sentence_id": "T10n0279_045_p0007_s018",
       "source_text": "於彼一一光明內，現不可說師子座，一一嚴具不可說，一一光明不可說。",
       "source_hash": "sha256:7aad608469d6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2357,6 +3084,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在那每一道光明之內，現出不可說的師子座，每一座的莊嚴器具不可說，每一座的光明也不可說。",
+            "colloquial_translation": "每一道光裡面，都浮現說不盡的獅子寶座；每一張寶座的裝飾數不清，每一張寶座發出的光也數不清。",
+            "dharma_analysis": "光中現座。師子座者佛及大菩薩說法之座，座中又具嚴具與光明。座由光中現，可知非造作之器；嚴具與光明各稱不可說，明一座之中已自具足無量，不待眾座相加。座既無量，座上說法之盛亦可想見。",
+            "terms": [
+              {
+                "term": "師子座",
+                "explanation": "佛菩薩說法的寶座。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2364,7 +3114,7 @@
       "sentence_id": "T10n0279_045_p0007_s019",
       "source_text": "光中妙色不可說，色中淨光不可說，於彼一一淨光內，復現種種妙光明。",
       "source_hash": "sha256:9a72e973d36d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2444,6 +3194,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "光明中的妙色不可說，色相中的淨光不可說，在那每一道清淨光明之內，又再現出種種微妙的光明。",
+            "colloquial_translation": "光裡的美好形色說不完，形色裡的清淨光芒也說不完；每一道清淨的光裡面，又再生出各式各樣奇妙的光。",
+            "dharma_analysis": "色光互含。上句光中有色，下句色中有光，二者相入；末二句再於淨光中現妙光。以淨字、妙字遞加，明依報之光非徒眾多，乃清淨殊勝，重重轉勝。偈文次第鋪陳，層次分明。此意宜加玩味。",
+            "terms": [
+              {
+                "term": "淨光",
+                "explanation": "清淨無垢的光。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2451,7 +3220,7 @@
       "sentence_id": "T10n0279_045_p0007_s020",
       "source_text": "此光復現種種光，不可言說不可說，如是種種光明內，各現妙寶如須彌。",
       "source_hash": "sha256:8070f506cef0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2527,6 +3296,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "這道光明又再顯現種種的光明，多到不可言說又不可說，像這樣種種光明之內，各自現出如須彌山般的妙寶。",
+            "colloquial_translation": "這一道光裡又生出許多不同的光，多得簡直講不出來；在這各式各樣的光中，每一個都現出像須彌山那麼大的寶物。",
+            "dharma_analysis": "光中現寶。須彌為世界中最高大之山，以喻寶體之巨。光本無形而能現如山之寶，小大之相於光中不相礙。偈至此由現光轉向現寶，下段淨土之用由此寶而起端。寶既無量，所能成之用亦隨之無量。",
+            "terms": [
+              {
+                "term": "須彌",
+                "explanation": "佛教世界中央的高山。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2534,7 +3322,7 @@
       "sentence_id": "T10n0279_045_p0007_s021",
       "source_text": "一一光中所現寶，不可言說不可說，彼如須彌一妙寶，現眾剎土不可說。",
       "source_hash": "sha256:f2f81ccba354",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2614,6 +3402,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "每一道光明中所現出的寶物，多到不可言說又不可說，在那如須彌一般的一顆妙寶之上，顯現眾多佛剎，也不可說。",
+            "colloquial_translation": "光裡現出的寶物多得講不完；單單其中一顆像須彌山般的寶，上面就浮現出說不盡的佛國。",
+            "dharma_analysis": "寶中現剎。澄觀《大方廣佛華嚴經疏》判蓮華光明之後為「淨土之用」，此偈正其起處。一寶猶能現不可說剎，況眾寶乎；依報不止於形色莊嚴，更能出生世界。偈承「須彌」之喻，仍以寶為中心。",
+            "terms": [
+              {
+                "term": "佛剎",
+                "explanation": "佛國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2621,7 +3430,7 @@
       "sentence_id": "T10n0279_045_p0007_s022",
       "source_text": "盡須彌寶無有餘，示現剎土皆如是，以一剎土末為塵，一塵色相不可說。",
       "source_hash": "sha256:60764e22a275",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2697,6 +3506,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "窮盡所有須彌般的寶物而無遺漏，示現佛剎土都是這樣，將一個剎土碎為微塵，一粒微塵的色相也不可說。",
+            "colloquial_translation": "把這些須彌寶統統算盡，一顆不漏，每顆所現的國土都一樣；再把一個國土磨成塵，單是一粒塵的形色就已經說不盡。",
+            "dharma_analysis": "由寶推剎、由剎推塵。前就一寶，此周及眾寶，「無有餘」明其平等皆爾。一剎末塵，一塵復具不可說色相，剎既含無量，塵中之相亦無量，小中所含與大者無異。此一塵之量已足以盡說不盡。",
+            "terms": [
+              {
+                "term": "末",
+                "explanation": "磨碎成粉末。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2704,7 +3532,7 @@
       "sentence_id": "T10n0279_045_p0007_s023",
       "source_text": "眾剎為塵塵有相，不可言說不可說，如是種種諸塵相，皆出光明不可說。",
       "source_hash": "sha256:cfca1a4b6c1f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2776,6 +3604,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "眾多佛剎碎成微塵，塵塵各有形相，多到不可言說又不可說，像這樣種種微塵的相狀之中，都放出不可說的光明。",
+            "colloquial_translation": "許許多多國土磨成塵，每一粒塵都有自己的樣子，多得說不完；而這各式各樣的塵相，又都一齊放射說不盡的光。",
+            "dharma_analysis": "塵塵有相出光。上偈言一剎之塵，此推及眾剎之塵；塵有相、相出光，能放光者乃極微之塵。偈以「皆出」二字明無一塵例外，微者之用不減於巨者。塵塵皆然，乃見依報之周遍。此意宜加玩味。",
+            "terms": [
+              {
+                "term": "塵相",
+                "explanation": "微塵所呈現的形狀相貌，喻極微細的事物。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2783,7 +3630,7 @@
       "sentence_id": "T10n0279_045_p0007_s024",
       "source_text": "光中現佛不可說，佛所說法不可說，法中妙偈不可說，聞偈得解不可說。",
       "source_hash": "sha256:5d0262c6efda",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2847,6 +3694,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "光明之中現出的佛陀不可說，佛陀所說的法不可說，法中的微妙偈頌不可說，聽聞偈頌而得的理解也不可說。",
+            "colloquial_translation": "光裡顯現的佛數不完，佛所講的道理數不完，道理中美妙的偈句數不完，聽了偈句因而開悟的體會同樣數不完。",
+            "dharma_analysis": "光中現正。澄觀《大方廣佛華嚴經疏》判自此五偈「依中現正說法」。佛、法、偈、解四者次第相生：佛為能說，法為所說，偈是法之文，解是聞者之益；依報中現佛而說法利生。由境入法，是偈意轉折所在。",
+            "terms": [
+              {
+                "term": "偈",
+                "explanation": "以四句等韻文形式宣說佛法的詩偈。"
+              },
+              {
+                "term": "解",
+                "explanation": "領悟理解。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2854,7 +3726,7 @@
       "sentence_id": "T10n0279_045_p0007_s025",
       "source_text": "不可說解念念中，顯了真諦不可說，示現未來一切佛，常演說法無窮盡。",
       "source_hash": "sha256:cc7c17888bd9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2914,6 +3786,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在那不可說的理解之中，一念一念之間顯明了真實義諦而不可說，示現未來的一切佛陀，恆常演說佛法沒有窮盡。",
+            "colloquial_translation": "聽偈者那些說不盡的領悟裡，一念接一念地把真理講明白；並現出未來的諸佛，不斷地宣說佛法，永遠講不完。",
+            "dharma_analysis": "由解顯諦。前偈聞偈得解，此偈就解中更顯真諦，又現未來諸佛常說法，故說法之事無有終期。由現在而及未來，一念之中已含無盡之時，說法無盡正由此念念相續。此段由理解轉出時劫之義。",
+            "terms": [
+              {
+                "term": "真諦",
+                "explanation": "究竟真實的道理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2921,7 +3812,7 @@
       "sentence_id": "T10n0279_045_p0007_s026",
       "source_text": "一一佛法不可說，種種清淨不可說，出妙音聲不可說，轉正法輪不可說。",
       "source_hash": "sha256:dc818e64f817",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -2981,6 +3872,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "一一佛法不可說，各種清淨不可說，所出的微妙音聲不可說，所轉的正法輪不可說。",
+            "colloquial_translation": "每一項佛法都說不盡，各種清淨之德說不盡，發出的美妙聲音說不盡，所宣揚的正法同樣說不盡。",
+            "dharma_analysis": "法輪之盛。澄觀《大方廣佛華嚴經隨疏演義鈔》引此四句及下文數句而云「此上經文已有數重，而但說一法。」即言法法皆爾、互入重重；此偈列佛法、清淨、音聲、法輪四端，皆就一佛之化而展。",
+            "terms": [
+              {
+                "term": "正法輪",
+                "explanation": "佛所宣揚的正法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2988,7 +3900,7 @@
       "sentence_id": "T10n0279_045_p0007_s027",
       "source_text": "於彼一一法輪中，演修多羅不可說；",
       "source_hash": "sha256:7f2f6fea5b65",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3056,6 +3968,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在那每一法輪之中，演說修習的經典不可說。",
+            "colloquial_translation": "在每一次轉法輪當中，又講出說不盡的經典。",
+            "dharma_analysis": "法輪中出經。修多羅即契經，一一法輪演無量經，是由轉法輪之一事復開多事。法輪為總而修多羅為別，總中出別，別復無量，佛之教說遂不可窮。說聽相續，一輪即成無量經卷。此意宜加玩味。",
+            "terms": [
+              {
+                "term": "修多羅",
+                "explanation": "契經的梵語音譯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3063,7 +3994,7 @@
       "sentence_id": "T10n0279_045_p0007_s028",
       "source_text": "於彼一一修多羅，分別法門不可說；",
       "source_hash": "sha256:e27212593f78",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3123,6 +4054,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在那每一部修多羅之中，分別的法門不可說。",
+            "colloquial_translation": "每一部經典裡面，又分析出說不盡的法門。",
+            "dharma_analysis": "經中開門。一經之中復分別不可說法門，門者入理之途也；能入之門無量，隨機各得其路。由輪而經、由經而門，三重遞開，正與前云重重之意相應。一經尚然，諸經可知矣。此意宜加玩味。",
+            "terms": [
+              {
+                "term": "法門",
+                "explanation": "入道的門徑。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3130,7 +4080,7 @@
       "sentence_id": "T10n0279_045_p0007_s029",
       "source_text": "於彼一一法門中，又說諸法不可說；",
       "source_hash": "sha256:94624036ea3f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3190,6 +4140,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在那每一個法門之中，又再宣說不可說的種種法。",
+            "colloquial_translation": "在每一個法門裡頭，又進一步講述說不盡的道理。",
+            "dharma_analysis": "門中說法。法門既立，門內復說諸法；「又說」二字示其未已，非一門止於一法。教法由總而別、由別而復別，層層不盡，可見佛之辯說深廣，非言說數量所能限。由門而法，其展轉正如前述諸重。",
+            "terms": [
+              {
+                "term": "諸法",
+                "explanation": "種種教法事理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3197,7 +4166,7 @@
       "sentence_id": "T10n0279_045_p0007_s030",
       "source_text": "於彼一一諸法中，調伏眾生不可說。",
       "source_hash": "sha256:df891ed6e19d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3257,6 +4226,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在那每一種法之中，調伏的眾生不可說。",
+            "colloquial_translation": "在每一項法門道理裡，又度化了說不盡的眾生。",
+            "dharma_analysis": "法歸度生。上文由光、輪、經、門層層而下，末歸於調伏眾生，可知所有重重展轉並非空設。澄觀《大方廣佛華嚴經疏》以此段屬「依中現正說法」之五偈。調伏者化其剛強使就正軌，一一法中皆能如是。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "以教化調御眾生，使其降伏煩惱、趨向正道。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3264,7 +4254,7 @@
       "sentence_id": "T10n0279_045_p0007_s031",
       "source_text": "或復於一毛端處，不可說劫常安住，如一毛端餘悉然，所住劫數皆如是。",
       "source_hash": "sha256:cffd0a8c2d63",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3328,6 +4318,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "或者又在一個毛端之處，歷不可說的劫數恆常安住，如同一個毛端，其餘毛端也都如此，所住的劫數全都像這樣。",
+            "colloquial_translation": "或是在一根毛尖上，安住說不盡的長劫；一根是這樣，其他的每一根也是，停留的時間都同樣漫長。",
+            "dharma_analysis": "現時常住。澄觀《大方廣佛華嚴經疏》判云「四「或復」下一偈，明現時常住。」前文言空間之中重重含容，此偈轉就時間：毛端至小而能住無量劫，一毛如此，諸毛亦然，處與時兩皆無礙。",
+            "terms": [
+              {
+                "term": "常住",
+                "explanation": "恆久安住。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3335,7 +4346,7 @@
       "sentence_id": "T10n0279_045_p0007_s032",
       "source_text": "其心無礙不可說，變化諸佛不可說，一一變化諸如來，復現於化不可說。",
       "source_hash": "sha256:355d4046b234",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3399,6 +4410,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "他的心無所障礙而不可說，變化出的諸佛不可說，每一位變化的如來，又再現出不可說的化身。",
+            "colloquial_translation": "他的心通達無阻，多到無法形容；化現出來的佛數不盡；而每一尊化現的佛，又能再化出數不盡的化身。",
+            "dharma_analysis": "自在調生之起。澄觀《大方廣佛華嚴經疏》判云「五「其心無礙」下十偈半，明自在調生。」心無礙為化之本，化佛復能化，故化用相續不絕；由一心出發，而所現無窮，是自在之相。",
+            "terms": [
+              {
+                "term": "化",
+                "explanation": "變化所現之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3406,7 +4438,7 @@
       "sentence_id": "T10n0279_045_p0007_s033",
       "source_text": "彼佛法身不可說，彼佛分身不可說，莊嚴無量不可說，往詣十方不可說，周行國土不可說，觀察眾生不可說，清淨眾生不可說，調伏眾生不可說。",
       "source_hash": "sha256:9849361e1442",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3482,6 +4514,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "那位佛的法身不可說，那位佛的分身不可說，無量的莊嚴不可說，前往十方不可說，周遍遊行國土不可說，觀察眾生不可說，清淨眾生不可說，調伏眾生不可說。",
+            "colloquial_translation": "那些佛陀的法身說不盡，化現的分身說不盡；無數的裝飾說不盡，往十方各處去的次數說不盡，走遍各國土說不盡，觀照眾生說不盡，使眾生清淨說不盡，降伏教化眾生也說不盡。",
+            "dharma_analysis": "列八事明佛之化用。前二舉身：法身為本體，分身為應現；次一舉莊嚴；次二明行處，往詣十方、周行國土；後三明益物，觀察、清淨、調伏。由身而行、由行而化，次第井然；「調伏眾生」在末，亦見身與行皆歸度生。八事各冠以不可說，明佛之一切作用無有限量。偈以「彼佛」起首，所舉皆就佛邊而言。",
+            "terms": [
+              {
+                "term": "法身",
+                "explanation": "以法性為身的佛身。"
+              },
+              {
+                "term": "分身",
+                "explanation": "應化他方之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3489,7 +4544,7 @@
       "sentence_id": "T10n0279_045_p0007_s034",
       "source_text": "彼諸莊嚴不可說，彼諸神力不可說，彼諸自在不可說，彼諸神變不可說。",
       "source_hash": "sha256:76f9b55320b2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3557,6 +4612,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "那些各種莊嚴不可說，那些各種神力不可說，那些各種自在不可說，那些各種神通變化不可說。",
+            "colloquial_translation": "那些裝飾說不盡，那些超凡的力量說不盡，那些無拘的自在說不盡，那些變化的神蹟也說不盡。",
+            "dharma_analysis": "別舉四德。莊嚴屬所現之相，神力屬能作之力，自在屬任運無礙，神變屬示現之事。四者互相資成：有力故得自在，自在故能神變，神變所成亦成莊嚴。一一皆以彼字指前文所述諸佛。",
+            "terms": [
+              {
+                "term": "神力",
+                "explanation": "超越常情的力量。"
+              },
+              {
+                "term": "神變",
+                "explanation": "以神通自在變化示現種種境界的作用。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3564,7 +4642,7 @@
       "sentence_id": "T10n0279_045_p0007_s035",
       "source_text": "所有神通不可說，所有境界不可說，所有加持不可說，所住世間不可說。",
       "source_hash": "sha256:3cec064c17b0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3632,6 +4710,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "所有的神通不可說，所有的境界不可說，所有的加持力不可說，所安住的世間不可說。",
+            "colloquial_translation": "一切神通數不清，一切所及的境界數不清，一切加被護念數不清，所居住的世界也數不清。",
+            "dharma_analysis": "再舉四事。神通為能，境界為所及，加持為護念眾生之力，所住世間為依處。由能而所、由力而處，佛之作用與所居兩皆無量。「所有」二字兼括一切，無一事在不可說之外。可與前偈之四德相參。",
+            "terms": [
+              {
+                "term": "加持",
+                "explanation": "佛力護念攝受。"
+              },
+              {
+                "term": "神通",
+                "explanation": "由定慧所發、自在無礙的作用。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3639,7 +4740,7 @@
       "sentence_id": "T10n0279_045_p0007_s036",
       "source_text": "清淨實相不可說，說修多羅不可說，於彼一一修多羅，演說法門不可說；",
       "source_hash": "sha256:fe90430e379b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3719,6 +4820,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "清淨的實相不可說，所說的修多羅不可說，在那每一部修多羅之中，演說的法門不可說；",
+            "colloquial_translation": "清淨的真實道理說不盡，所講的經典說不盡，每一部經裡面講述的法門也說不盡；",
+            "dharma_analysis": "由實相而經。實相清淨為所詮之體，修多羅為能詮之教。澄觀《大方廣佛華嚴經隨疏演義鈔》於此類經文云「法法皆爾，互入重重，故成無盡。」即言經經復有法門，輾轉無窮。四句以實相起首，可知重重無盡皆不離實相。",
+            "terms": [
+              {
+                "term": "實相",
+                "explanation": "諸法的真實相狀。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3726,7 +4848,7 @@
       "sentence_id": "T10n0279_045_p0007_s037",
       "source_text": "於彼一一法門中，又說諸法不可說；",
       "source_hash": "sha256:94624036ea3f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3794,6 +4916,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在那每一個法門之中，又演說諸法而不可說；",
+            "colloquial_translation": "在每一個法門當中，又再講述說不盡的種種道理；",
+            "dharma_analysis": "門中復說。法門已不可說，門內又說諸法，一重之下更有一重。承上偈之文而遞進，明佛說法由總入別、由別復總，不落一隅。讀此偈當與上偈合看：經中有法門，法門中復有諸法，開合之勢一以貫之，無一重可作止境。",
+            "terms": [
+              {
+                "term": "諸法",
+                "explanation": "各種教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3801,7 +4942,7 @@
       "sentence_id": "T10n0279_045_p0007_s038",
       "source_text": "於彼一一諸法中，所有決定不可說；",
       "source_hash": "sha256:a152a319edbb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3861,6 +5002,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在那每一種法之中，所有的決定義理不可說；",
+            "colloquial_translation": "在每一項法裡面，那些確定無疑的道理也多得說不盡；",
+            "dharma_analysis": "法中決定。諸法之中各有決定之義，決定者確然不移、不可動轉之理。上說諸法無量，此言其中決定亦無量，明非徒言說之多，而一一皆有可依之實義，令聞者有所取信而不生疑。故謂之決定。",
+            "terms": [
+              {
+                "term": "決定",
+                "explanation": "確定不移之義。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3868,7 +5028,7 @@
       "sentence_id": "T10n0279_045_p0007_s039",
       "source_text": "於彼一一決定中，調伏眾生不可說。",
       "source_hash": "sha256:837ba7d20d28",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -3956,6 +5116,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在那每一個決定之中，調伏的眾生不可說。",
+            "colloquial_translation": "而在每一個確定的道理上，又度化了說不盡的眾生。",
+            "dharma_analysis": "決定歸化。依決定之義而起教化，義定則化有所據。此句與上偈「於彼一一諸法中」兩度歸於調伏眾生，足見不可說之法終以利生為落處，非為積累名相而說。教法之盛，正為所化之多。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "以教化調御眾生，使其降伏煩惱、趨向正道。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3963,7 +5142,7 @@
       "sentence_id": "T10n0279_045_p0007_s040",
       "source_text": "不可言說同類法，不可言說同類心，不可言說異類法，不可言說異類心，不可言說異類根，不可言說異類語，念念於諸所行處，調伏眾生不可說。",
       "source_hash": "sha256:b46576b08714",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4043,6 +5222,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "不可言說的同類法，不可言說的同類心，不可言說的異類法，不可言說的異類心，不可言說的異類根性，不可言說的異類語言，念念之間在各個所行之處，調伏的眾生不可說。",
+            "colloquial_translation": "說不盡的同類事物與同類心念，說不盡的不同類事物與不同類心念；說不盡的各種根性、各種語言；念念之中在各處行化，被度化的眾生同樣說不盡。",
+            "dharma_analysis": "列同異六事而歸於調生。法與心各分同類、異類，根與語只舉異類，凡六目；末二句總明念念於所行處調伏眾生。眾生根性、言語各異，化之者亦隨類而應，非以一法齊之。澄觀《大方廣佛華嚴經疏》以此段屬「明自在調生」之文。眾生無量，調化之事亦隨之無量。六事皆以「不可言說」冠之。",
+            "terms": [
+              {
+                "term": "根",
+                "explanation": "眾生先天稟賦的器量與性情，決定其受教深淺。"
+              },
+              {
+                "term": "異類",
+                "explanation": "不同類別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4050,7 +5254,7 @@
       "sentence_id": "T10n0279_045_p0007_s041",
       "source_text": "所有神變不可說，所有示現不可說，於中時劫不可說，於中差別不可說，菩薩悉能分別說，諸明算者莫能辨。",
       "source_hash": "sha256:94a181954803",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4130,6 +5334,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "所有的神通變化不可說，所有的示現不可說，其中的時劫不可說，其中的差別不可說，菩薩全都能夠分別宣說，那些精通計算的人卻沒有能辨別清楚的。",
+            "colloquial_translation": "種種神變說不盡，種種示現說不盡；其中經歷的時間說不盡，其中的分別也說不盡。菩薩能一一講清楚，即使是最擅長算數的人也無法辨析。",
+            "dharma_analysis": "由果德轉因位。澄觀《大方廣佛華嚴經疏》云「第二因位善窮，中二：先半偈結前生後、餘偈正顯因德。」前四句結果德之不可說；「菩薩悉能分別說」轉入因位，示菩薩所能窮盡者非算數所及，明其智不由計度而得。「辨」謂分別清楚，非謂不能聽聞。",
+            "terms": [
+              {
+                "term": "因位",
+                "explanation": "尚在修因的菩薩地位。"
+              },
+              {
+                "term": "算者",
+                "explanation": "善於計算的人。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4137,7 +5370,7 @@
       "sentence_id": "T10n0279_045_p0007_s042",
       "source_text": "一毛端處大小剎，雜染清淨麁細剎，如是一切不可說，一一明了可分別。",
       "source_hash": "sha256:e21b09616efc",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4201,6 +5434,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "一個毛端之處的大大小小佛剎，雜染的、清淨的、粗大的、微細的佛剎，像這樣一切不可說，都能一一明了而加以分別。",
+            "colloquial_translation": "一根毛尖上有大有小的國土，污濁的、清淨的、粗的、細的，多得說不盡，菩薩卻能一個個看得清楚、分辨得開。",
+            "dharma_analysis": "帝網身土。澄觀《大方廣佛華嚴經疏》於此下云「初八偈明帝網身土是起行處。」剎之大小、染淨、麁細並現一毛，而菩薩一一明了；所現愈多而所知不亂，是菩薩起行所依之處。起行之地廣大如此。",
+            "terms": [
+              {
+                "term": "麁",
+                "explanation": "同「粗」，粗大。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4208,7 +5466,7 @@
       "sentence_id": "T10n0279_045_p0007_s043",
       "source_text": "以一國土碎為塵，其塵無量不可說，如是塵數無邊剎，俱來共集一毛端。",
       "source_hash": "sha256:785de91ab85f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4272,6 +5530,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "把一個國土碎成微塵，這些塵的數量無量而不可說，像這樣塵數那麼多的無邊佛剎，全都一同聚集在一個毛端之上。",
+            "colloquial_translation": "拿一個國土磨成塵，塵數多到無法計量；再有這麼多數目的無邊國土，全部一起匯聚到一根毛尖上。",
+            "dharma_analysis": "包容義。澄觀《大方廣佛華嚴經疏》言「又前文明其展遍，此明包容，文影略耳。」前文由毛孔毛端展遍十方，此處反收無量剎入一毛；展與收互為影略，合觀之方見圓滿。塵數之剎俱來，明其不論多寡皆能容受。",
+            "terms": [
+              {
+                "term": "包容",
+                "explanation": "含攝容納。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4279,7 +5558,7 @@
       "sentence_id": "T10n0279_045_p0007_s044",
       "source_text": "此諸國土不可說，共集毛端無迫隘，不使毛端有增大，而彼國土俱來集。",
       "source_hash": "sha256:8e6ddafa62ff",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4343,6 +5622,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "這些各個國土不可說，一同聚集在毛端之上而沒有擁擠，不使毛端有所增大，而那些國土都一齊前來匯集。",
+            "colloquial_translation": "這些多得說不盡的國土，一起擠在一根毛尖上卻一點也不擁擠；毛尖沒有因此變大，國土卻全部都到齊了。",
+            "dharma_analysis": "不壞小大。澄觀《大方廣佛華嚴經疏》釋云「稱法性之一毛故，受多剎而無外、不壞相之多剎。」毛不增大而剎不縮小，各保其相而無相妨礙，乃因一毛稱於法性，非尋常容器之含物。",
+            "terms": [
+              {
+                "term": "迫隘",
+                "explanation": "擁擠狹窄。"
+              },
+              {
+                "term": "稱",
+                "explanation": "相稱契合。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4350,7 +5654,7 @@
       "sentence_id": "T10n0279_045_p0007_s045",
       "source_text": "於中所有諸國土，形相如本無雜亂，如一國土不亂餘，一切國土皆如是。",
       "source_hash": "sha256:d91eb3cdd8b6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4410,6 +5714,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在這當中所有的各個國土，形狀樣貌都如本來那樣沒有雜亂，像一個國土不擾亂其他國土，一切國土全都是如此。",
+            "colloquial_translation": "裡面所有的佛國，各自的樣子照舊清清楚楚，彼此不混雜；一個國土不會干擾別的國土，其餘每一個也一樣。",
+            "dharma_analysis": "容受不雜。承前俱來共集一毛而言：眾剎雖聚於一處，形相仍如本。澄觀《大方廣佛華嚴經疏》於此下云「初八偈明帝網身土是起行處。」不雜亂者，相入而各住本位，非混融為一相，是帝網重重之相。",
+            "terms": [
+              {
+                "term": "形相",
+                "explanation": "形狀樣貌。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4417,7 +5742,7 @@
       "sentence_id": "T10n0279_045_p0007_s046",
       "source_text": "虛空境界無邊際，悉布毛端使充滿，如是毛端諸國土，菩薩一念皆能說。",
       "source_hash": "sha256:298e35c6e713",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4481,6 +5806,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "虛空的境界沒有邊際，全部布列毛端使之充滿，像這樣毛端上的各個國土，菩薩在一念之中都能宣說。",
+            "colloquial_translation": "虛空廣大無邊，毛尖遍布其中而無處不滿；這樣無數毛尖上的國土，菩薩只要一念之間就能全部講出來。",
+            "dharma_analysis": "所依之廣與能說之速。虛空無邊而毛端遍布，則毛端剎土亦無邊；菩薩以一念說之，非以時間之長短勝之。前說剎多不可盡，此顯菩薩智速：多與速相對而彌見其德，亦承前文菩薩能分別宣說之意。",
+            "terms": [
+              {
+                "term": "一念",
+                "explanation": "極短的一瞬間。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4488,7 +5836,7 @@
       "sentence_id": "T10n0279_045_p0007_s047",
       "source_text": "於一微細毛孔中，不可說剎次第入，毛孔能受彼諸剎，諸剎不能遍毛孔。",
       "source_hash": "sha256:ec673233a3e7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4552,6 +5900,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在一個微細的毛孔之中，不可說的佛剎依次進入，毛孔能夠容受那些佛剎，那些佛剎卻不能遍滿毛孔。",
+            "colloquial_translation": "一個小小的毛孔裡，說不盡的國土一個接一個地進來；毛孔容得下它們，它們卻填不滿這個毛孔。",
+            "dharma_analysis": "小含大而不為大所滿。澄觀《大方廣佛華嚴經隨疏演義鈔》引此偈曰「毛孔能受彼諸剎，諸剎不能遍毛孔。」並言「以毛約稱性，剎約不壞相，是故廣相不能遍小性也。」毛稱法性故無外，剎存自相故不能窮其量。",
+            "terms": [
+              {
+                "term": "稱性",
+                "explanation": "契合法性。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4559,7 +5928,7 @@
       "sentence_id": "T10n0279_045_p0007_s048",
       "source_text": "入時劫數不可說，受時劫數不可說，於此行列安住時，一切諸劫無能說。",
       "source_hash": "sha256:7db442f43de5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4623,6 +5992,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "進入之時的劫數不可說，容受之時的劫數不可說，在此行列安住的時候，一切各個劫也沒有人能說盡。",
+            "colloquial_translation": "國土進入時經歷的長劫說不盡，容納時經歷的長劫也說不盡；它們在毛孔中排列安住的時間，即使用所有劫來講也沒人講得完。",
+            "dharma_analysis": "時分之不可盡。入、受、住三時分說：上偈明剎入毛孔之處，此偈明其經時。空間既不可窮，時分亦不可窮，「一切諸劫無能說」者，以劫數劫亦不能盡。澄觀《大方廣佛華嚴經疏》以此屬帝網身土之偈，處與時兩方皆重重。",
+            "terms": [
+              {
+                "term": "行列",
+                "explanation": "依次排列。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4630,7 +6020,7 @@
       "sentence_id": "T10n0279_045_p0007_s049",
       "source_text": "如是攝受安住已，所有境界不可說，入時方便不可說，入已所作不可說，意根明了不可說，遊歷諸方不可說，勇猛精進不可說，自在神變不可說，所有思惟不可說，所有大願不可說，所有境界不可說，一切通達不可說，身業清淨不可說，語業清淨不可說，意業清淨不可說，信解清淨不可說，妙智清淨不可說，妙慧清淨不可說，了諸實相不可說，斷諸疑惑不可說，出離生死不可說，超昇正位不可說，甚深三昧不可說，了達一切不可說，一切眾生不可說，一切佛剎不可說，知眾生身不可說，知其心樂不可說，知其業果不可說，知其意解不可說，知其品類不可說，知其種性不可說，知其受身不可說，知其生處不可說，知其正生不可說，知其生已不可說，知其解了不可說，知其趣向不可說，知其言語不可說，知其作業不可說。",
       "source_hash": "sha256:78b62fb2e994",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -4723,6 +6113,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "像這樣攝受、安住之後，所有境界多到不可說，入時方便多到不可說，入已所作多到不可說，意根明了多到不可說，遊歷諸方多到不可說，勇猛精進多到不可說，自在神變多到不可說，所有思惟多到不可說，所有大願多到不可說，所有境界多到不可說，一切通達多到不可說，身業清淨多到不可說，語業清淨多到不可說，意業清淨多到不可說，信解清淨多到不可說，妙智清淨多到不可說，妙慧清淨多到不可說，了諸實相多到不可說，斷諸疑惑多到不可說，出離生死多到不可說，超昇正位多到不可說，甚深三昧多到不可說，了達一切多到不可說，一切眾生多到不可說，一切佛剎多到不可說，知眾生身多到不可說，知其心樂多到不可說，知其業果多到不可說，知其意解多到不可說，知其品類多到不可說，知其種性多到不可說，知其受身多到不可說，知其生處多到不可說，知其正生多到不可說，知其生已多到不可說，知其解了多到不可說，知其趣向多到不可說，知其言語多到不可說，知其作業多到不可說。",
+            "colloquial_translation": "這樣攝持、安住下來以後，所有境界也說不盡；入時方便也說不盡；入已所作也說不盡；意根明了也說不盡；遊歷諸方也說不盡；勇猛精進也說不盡；自在神變也說不盡；所有思惟也說不盡；所有大願也說不盡；所有境界也說不盡；一切通達也說不盡；身業清淨也說不盡；語業清淨也說不盡；意業清淨也說不盡；信解清淨也說不盡；妙智清淨也說不盡；妙慧清淨也說不盡；了諸實相也說不盡；斷諸疑惑也說不盡；出離生死也說不盡；超昇正位也說不盡；甚深三昧也說不盡；了達一切也說不盡；一切眾生也說不盡；一切佛剎也說不盡；知眾生身也說不盡；知其心樂也說不盡；知其業果也說不盡；知其意解也說不盡；知其品類也說不盡；知其種性也說不盡；知其受身也說不盡；知其生處也說不盡；知其正生也說不盡；知其生已也說不盡；知其解了也說不盡；知其趣向也說不盡；知其言語也說不盡；知其作業也說不盡。",
+            "dharma_analysis": "廣列起行諸事。此段分三：起首三句結上帝網身土之住；自「意根明了」起二十句，澄觀《大方廣佛華嚴經疏》所謂「二「意根明了」下五偈，三業勤勇行」；自「一切眾生」起十六句，疏謂「三「一切眾生」下應器攝生行」。由自身意根、身語意之勤修，轉而普知眾生根性、心樂、業果、生處以至言語作業，乃可隨器而攝受之。",
+            "terms": [
+              {
+                "term": "三業",
+                "explanation": "身語意的作為。"
+              },
+              {
+                "term": "應器",
+                "explanation": "依根器施教。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4730,7 +6145,7 @@
       "sentence_id": "T10n0279_045_p0007_s050",
       "source_text": "菩薩如是大慈悲，利益一切諸世間，普現其身不可說，入諸佛剎不可說，見諸菩薩不可說，發生智慧不可說，請問正法不可說，敷揚佛教不可說，現種種身不可說，詣諸國土不可說，示現神通不可說，普遍十方不可說，處處分身不可說，親近諸佛不可說，作諸供具不可說，種種無量不可說，清淨眾寶不可說，上妙蓮華不可說，最勝香鬘不可說，供養如來不可說，清淨信心不可說，最勝悟解不可說，增上志樂不可說，恭敬諸佛不可說，修行於施不可說，其心過去不可說，有求皆施不可說，一切悉施不可說，持戒清淨不可說，心意清淨不可說，讚歎諸佛不可說，愛樂正法不可說，成就諸忍不可說，無生法忍不可說，具足寂靜不可說，住寂靜地不可說，起大精進不可說，其心過去不可說，不退轉心不可說，不傾動心不可說，一切定藏不可說，觀察諸法不可說，寂然在定不可說，了達諸禪不可說，智慧通達不可說，三昧自在不可說，了達諸法不可說，明見諸佛不可說，修無量行不可說，發廣大願不可說，甚深境界不可說，清淨法門不可說，菩薩法力不可說，菩薩法住不可說，彼諸正念不可說，彼諸法界不可說，修方便智不可說，學甚深智不可說，無量智慧不可說，究竟智慧不可說，彼諸法智不可說，彼淨法輪不可說，彼大法雲不可說，彼大法雨不可說，彼諸神力不可說，彼諸方便不可說，入空寂智不可說，念念相續不可說，無量行門不可說，念念恒住不可說，諸佛剎海不可說，悉能往詣不可說，諸剎差別不可說，種種清淨不可說，差別莊嚴不可說，無邊色相不可說，種種間錯不可說，種種妙好不可說，清淨佛土不可說，雜染世界不可說，了知眾生不可說，知其種性不可說，知其業報不可說，知其心行不可說，知其根性不可說，知其解欲不可說，雜染清淨不可說，觀察調伏不可說，變化自在不可說，現種種身不可說，修行精進不可說，度脫眾生不可說，示現神變不可說，放大光明不可說，種種色相不可說，令眾生淨不可說，一一毛孔不可說，放光明網不可說，光網現色不可說，普照佛剎不可說，勇猛無畏不可說，方便善巧不可說，調伏眾生不可說，令出生死不可說，清淨身業不可說，清淨語業不可說，無邊意業不可說，殊勝妙行不可說，成就智寶不可說，深入法界不可說，菩薩總持不可說，善能修學不可說，智者音聲不可說，音聲清淨不可說，正念真實不可說，開悟眾生不可說，具足威儀不可說，清淨修行不可說，成就無畏不可說，調伏世間不可說，諸佛子眾不可說，清淨勝行不可說，稱歎諸佛不可說，讚揚無盡不可說，世間導師不可說，演說讚歎不可說，彼諸菩薩不可說，清淨功德不可說，彼諸邊際不可說，能住其中不可說，住中智慧不可說，盡諸劫住無能說，欣樂諸佛不可說，智慧平等不可說，善入諸法不可說，於法無礙不可說，三世如空不可說，三世智慧不可說，了達三世不可說，住於智慧不可說，殊勝妙行不可說，無量大願不可說，清淨大願不可說，成就菩提不可說，諸佛菩提不可說，發生智慧不可說，分別義理不可說，知一切法不可說，嚴淨佛剎不可說，修行諸力不可說，長時修習不可說，一念悟解不可說，諸佛自在不可說，廣演正法不可說，種種神力不可說，示現世間不可說，清淨法輪不可說，勇猛能轉不可說，種種開演不可說，哀愍世間不可說。",
       "source_hash": "sha256:e248593e7a64",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5082,6 +6497,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "菩薩像這樣懷著大慈悲，利益一切各個世間，普現其身多到不可說，入諸佛剎多到不可說，見諸菩薩多到不可說，發生智慧多到不可說，請問正法多到不可說，敷揚佛教多到不可說，現種種身多到不可說，詣諸國土多到不可說，示現神通多到不可說，普遍十方多到不可說，處處分身多到不可說，親近諸佛多到不可說，作諸供具多到不可說，種種無量多到不可說，清淨眾寶多到不可說，上妙蓮華多到不可說，最勝香鬘多到不可說，供養如來多到不可說，清淨信心多到不可說，最勝悟解多到不可說，增上志樂多到不可說，恭敬諸佛多到不可說，修行於施多到不可說，其心過去多到不可說，有求皆施多到不可說，一切悉施多到不可說，持戒清淨多到不可說，心意清淨多到不可說，讚歎諸佛多到不可說，愛樂正法多到不可說，成就諸忍多到不可說，無生法忍多到不可說，具足寂靜多到不可說，住寂靜地多到不可說，起大精進多到不可說，其心過去多到不可說，不退轉心多到不可說，不傾動心多到不可說，一切定藏多到不可說，觀察諸法多到不可說，寂然在定多到不可說，了達諸禪多到不可說，智慧通達多到不可說，三昧自在多到不可說，了達諸法多到不可說，明見諸佛多到不可說，修無量行多到不可說，發廣大願多到不可說，甚深境界多到不可說，清淨法門多到不可說，菩薩法力多到不可說，菩薩法住多到不可說，彼諸正念多到不可說，彼諸法界多到不可說，修方便智多到不可說，學甚深智多到不可說，無量智慧多到不可說，究竟智慧多到不可說，彼諸法智多到不可說，彼淨法輪多到不可說，彼大法雲多到不可說，彼大法雨多到不可說，彼諸神力多到不可說，彼諸方便多到不可說，入空寂智多到不可說，念念相續多到不可說，無量行門多到不可說，念念恒住多到不可說，諸佛剎海多到不可說，悉能往詣多到不可說，諸剎差別多到不可說，種種清淨多到不可說，差別莊嚴多到不可說，無邊色相多到不可說，種種間錯多到不可說，種種妙好多到不可說，清淨佛土多到不可說，雜染世界多到不可說，了知眾生多到不可說，知其種性多到不可說，知其業報多到不可說，知其心行多到不可說，知其根性多到不可說，知其解欲多到不可說，雜染清淨多到不可說，觀察調伏多到不可說，變化自在多到不可說，現種種身多到不可說，修行精進多到不可說，度脫眾生多到不可說，示現神變多到不可說，放大光明多到不可說，種種色相多到不可說，令眾生淨多到不可說，一一毛孔多到不可說，放光明網多到不可說，光網現色多到不可說，普照佛剎多到不可說，勇猛無畏多到不可說，方便善巧多到不可說，調伏眾生多到不可說，令出生死多到不可說，清淨身業多到不可說，清淨語業多到不可說，無邊意業多到不可說，殊勝妙行多到不可說，成就智寶多到不可說，深入法界多到不可說，菩薩總持多到不可說，善能修學多到不可說，智者音聲多到不可說，音聲清淨多到不可說，正念真實多到不可說，開悟眾生多到不可說，具足威儀多到不可說，清淨修行多到不可說，成就無畏多到不可說，調伏世間多到不可說，諸佛子眾多到不可說，清淨勝行多到不可說，稱歎諸佛多到不可說，讚揚無盡多到不可說，世間導師多到不可說，演說讚歎多到不可說，彼諸菩薩多到不可說，清淨功德多到不可說，彼諸邊際多到不可說，能住其中多到不可說，住中智慧多到不可說，盡諸劫安住其中也沒有人能說盡，欣樂諸佛多到不可說，智慧平等多到不可說，善入諸法多到不可說，於法無礙多到不可說，三世如空多到不可說，三世智慧多到不可說，了達三世多到不可說，住於智慧多到不可說，殊勝妙行多到不可說，無量大願多到不可說，清淨大願多到不可說，成就菩提多到不可說，諸佛菩提多到不可說，發生智慧多到不可說，分別義理多到不可說，知一切法多到不可說，嚴淨佛剎多到不可說，修行諸力多到不可說，長時修習多到不可說，一念悟解多到不可說，諸佛自在多到不可說，廣演正法多到不可說，種種神力多到不可說，示現世間多到不可說，清淨法輪多到不可說，勇猛能轉多到不可說，種種開演多到不可說，哀愍世間多到不可說。",
+            "colloquial_translation": "菩薩就是這樣大慈大悲，造福所有世間；普現其身也說不盡；入諸佛剎也說不盡；見諸菩薩也說不盡；發生智慧也說不盡；請問正法也說不盡；敷揚佛教也說不盡；現種種身也說不盡；詣諸國土也說不盡；示現神通也說不盡；普遍十方也說不盡；處處分身也說不盡；親近諸佛也說不盡；作諸供具也說不盡；種種無量也說不盡；清淨眾寶也說不盡；上妙蓮華也說不盡；最勝香鬘也說不盡；供養如來也說不盡；清淨信心也說不盡；最勝悟解也說不盡；增上志樂也說不盡；恭敬諸佛也說不盡；修行於施也說不盡；其心過去也說不盡；有求皆施也說不盡；一切悉施也說不盡；持戒清淨也說不盡；心意清淨也說不盡；讚歎諸佛也說不盡；愛樂正法也說不盡；成就諸忍也說不盡；無生法忍也說不盡；具足寂靜也說不盡；住寂靜地也說不盡；起大精進也說不盡；其心過去也說不盡；不退轉心也說不盡；不傾動心也說不盡；一切定藏也說不盡；觀察諸法也說不盡；寂然在定也說不盡；了達諸禪也說不盡；智慧通達也說不盡；三昧自在也說不盡；了達諸法也說不盡；明見諸佛也說不盡；修無量行也說不盡；發廣大願也說不盡；甚深境界也說不盡；清淨法門也說不盡；菩薩法力也說不盡；菩薩法住也說不盡；彼諸正念也說不盡；彼諸法界也說不盡；修方便智也說不盡；學甚深智也說不盡；無量智慧也說不盡；究竟智慧也說不盡；彼諸法智也說不盡；彼淨法輪也說不盡；彼大法雲也說不盡；彼大法雨也說不盡；彼諸神力也說不盡；彼諸方便也說不盡；入空寂智也說不盡；念念相續也說不盡；無量行門也說不盡；念念恒住也說不盡；諸佛剎海也說不盡；悉能往詣也說不盡；諸剎差別也說不盡；種種清淨也說不盡；差別莊嚴也說不盡；無邊色相也說不盡；種種間錯也說不盡；種種妙好也說不盡；清淨佛土也說不盡；雜染世界也說不盡；了知眾生也說不盡；知其種性也說不盡；知其業報也說不盡；知其心行也說不盡；知其根性也說不盡；知其解欲也說不盡；雜染清淨也說不盡；觀察調伏也說不盡；變化自在也說不盡；現種種身也說不盡；修行精進也說不盡；度脫眾生也說不盡；示現神變也說不盡；放大光明也說不盡；種種色相也說不盡；令眾生淨也說不盡；一一毛孔也說不盡；放光明網也說不盡；光網現色也說不盡；普照佛剎也說不盡；勇猛無畏也說不盡；方便善巧也說不盡；調伏眾生也說不盡；令出生死也說不盡；清淨身業也說不盡；清淨語業也說不盡；無邊意業也說不盡；殊勝妙行也說不盡；成就智寶也說不盡；深入法界也說不盡；菩薩總持也說不盡；善能修學也說不盡；智者音聲也說不盡；音聲清淨也說不盡；正念真實也說不盡；開悟眾生也說不盡；具足威儀也說不盡；清淨修行也說不盡；成就無畏也說不盡；調伏世間也說不盡；諸佛子眾也說不盡；清淨勝行也說不盡；稱歎諸佛也說不盡；讚揚無盡也說不盡；世間導師也說不盡；演說讚歎也說不盡；彼諸菩薩也說不盡；清淨功德也說不盡；彼諸邊際也說不盡；能住其中也說不盡；住中智慧也說不盡；在所有長劫中安住也沒人講得完；欣樂諸佛也說不盡；智慧平等也說不盡；善入諸法也說不盡；於法無礙也說不盡；三世如空也說不盡；三世智慧也說不盡；了達三世也說不盡；住於智慧也說不盡；殊勝妙行也說不盡；無量大願也說不盡；清淨大願也說不盡；成就菩提也說不盡；諸佛菩提也說不盡；發生智慧也說不盡；分別義理也說不盡；知一切法也說不盡；嚴淨佛剎也說不盡；修行諸力也說不盡；長時修習也說不盡；一念悟解也說不盡；諸佛自在也說不盡；廣演正法也說不盡；種種神力也說不盡；示現世間也說不盡；清淨法輪也說不盡；勇猛能轉也說不盡；種種開演也說不盡；哀愍世間也說不盡。",
+            "dharma_analysis": "普列菩薩行德。起首二句標大悲利世，其後一百五十八句歷舉諸事。澄觀《大方廣佛華嚴經疏》分之為「四「普現其身」下五偈半，明游方供佛行。」「五「修行於施」下廣修十度行。」「六「諸佛剎海」下二偈半，游剎自在行。」「七「了知眾生」下明調伏眾生行。」「八「一一毛孔不可說」下七偈半，三業深淨行。」「九「彼諸菩薩」下願智自在行。」由供佛而修度、遊剎、調生、淨業，以至願智自在，皆以不可說冠之。",
+            "terms": [
+              {
+                "term": "十度",
+                "explanation": "十種波羅蜜。"
+              },
+              {
+                "term": "調伏",
+                "explanation": "以教化調御眾生，使其降伏煩惱、趨向正道。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "佛剎",
+                "explanation": "一佛所教化的國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5089,7 +6537,7 @@
       "sentence_id": "T10n0279_045_p0007_s051",
       "source_text": "不可言說一切劫，讚不可說諸功德，不可說劫猶可盡，不可說德不可盡。",
       "source_hash": "sha256:801d90e7a222",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5154,6 +6602,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "不可言說的一切劫之中，讚歎不可說的各種功德，不可說的劫數尚且可以窮盡，不可說的功德卻不可窮盡。",
+            "colloquial_translation": "就算花上多得講不出的長劫去讚歎那些說不盡的功德，長劫終究可以用完，功德卻永遠讚不完。",
+            "dharma_analysis": "結德無盡。澄觀《大方廣佛華嚴經疏》云「十「不可言說一切劫」下一偈，結德無盡。」以劫與德相較：劫雖不可說猶可盡，德不可說則無盡。劫是數量所攝，德非數量所攝，故以數之至多反顯德之超數。",
+            "terms": [
+              {
+                "term": "窮盡",
+                "explanation": "到達盡頭。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5161,7 +6630,7 @@
       "sentence_id": "T10n0279_045_p0007_s052",
       "source_text": "不可言說諸如來，不可言說諸舌根，歎佛不可言說德，不可說劫無能盡。",
       "source_hash": "sha256:988a44eda510",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5230,6 +6699,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "不可言說的各位如來，不可言說的眾多舌根，讚歎佛陀不可言說的功德，經不可說的劫數也無法讚盡。",
+            "colloquial_translation": "就算有多得講不出的如來，各具多得講不出的舌頭，一齊讚歎佛的無量功德，用說不盡的長劫也讚不完。",
+            "dharma_analysis": "果德深廣之起。澄觀《大方廣佛華嚴經疏》判下文為「第二明果德深廣因能趣入中，先果、後因。」又云「初六偈總歎佛德」。以諸佛為讚者、以無量舌根讚之，猶不能盡，明果德之深廣非讚歎所及。",
+            "terms": [
+              {
+                "term": "舌根",
+                "explanation": "能言之舌。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5237,7 +6727,7 @@
       "sentence_id": "T10n0279_045_p0007_s053",
       "source_text": "十方所有諸眾生，一切同時成正覺，於中一佛普能現，不可言說一切身。",
       "source_hash": "sha256:510b954cd495",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5313,6 +6803,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "十方所有的各種眾生，一切在同一時間成就正覺，其中一位佛陀便能普遍示現不可言說的一切身相。",
+            "colloquial_translation": "十方世界裡的全部眾生，假使同一時刻都成了佛，其中任何一位佛，都能普現多得講不出的各種身相。",
+            "dharma_analysis": "一佛普現。假設眾生同時成覺，則佛多至極；而其中一佛已能現一切身，況眾佛乎。此是舉一以顯餘，身數之多不依佛數之多。下文由身而頭、而舌、而聲，層層推演，蓋自此身開端。",
+            "terms": [
+              {
+                "term": "正覺",
+                "explanation": "佛的覺悟。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5320,7 +6829,7 @@
       "sentence_id": "T10n0279_045_p0007_s054",
       "source_text": "此不可說中一身，示現於頭不可說；",
       "source_hash": "sha256:d257238250a7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5376,6 +6885,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在這不可說身相中的一個身，示現出的頭不可說；",
+            "colloquial_translation": "這些說不盡的身相裡，單是其中一個身體，所現出的頭就多得說不完；",
+            "dharma_analysis": "由身出頭。上偈一佛現不可說身，此取其中一身，復現不可說頭。一多相含之義在此步步展開：一身非一身之量，乃能含多頭；所示之頭復可為下一層所依。由佛身起端的這一推演，意在顯不可說之身各具無盡。",
+            "terms": [
+              {
+                "term": "示現",
+                "explanation": "顯現給人看。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5383,7 +6911,7 @@
       "sentence_id": "T10n0279_045_p0007_s055",
       "source_text": "此不可說中一頭，示現於舌不可說；",
       "source_hash": "sha256:d9a8b043fa87",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5439,6 +6967,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在這不可說的頭當中的一個頭，示現出的舌不可說；",
+            "colloquial_translation": "其中任何一顆頭上，又現出多得說不完的舌頭；",
+            "dharma_analysis": "由頭出舌。承上身中之頭，一頭又現不可說舌。舌為言說讚歎之根，經意漸由形體轉向音聲。一一數目皆不可說，相續不斷，可見讚佛之具由身而生、隨身而多。一頭已具不可說舌，讚歎之廣可知。",
+            "terms": [
+              {
+                "term": "舌",
+                "explanation": "能發語音的舌根。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5446,7 +6993,7 @@
       "sentence_id": "T10n0279_045_p0007_s056",
       "source_text": "此不可說中一舌，示現於聲不可說；",
       "source_hash": "sha256:72b79968b120",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5506,6 +7053,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在這不可說的舌當中的一條舌，示現出的聲音不可說；",
+            "colloquial_translation": "其中任何一條舌頭，又發出多得說不完的聲音；",
+            "dharma_analysis": "由舌出聲。舌一而聲無量，言說之用至此具足。身、頭、舌、聲四重遞生，皆取「此不可說中一」以起下，一一在多中取一，復由一出多，是重重無盡之形式。聲既由舌出，讚佛之言亦由是而成。",
+            "terms": [
+              {
+                "term": "聲",
+                "explanation": "言語音聲。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5513,7 +7079,7 @@
       "sentence_id": "T10n0279_045_p0007_s057",
       "source_text": "此不可說中一聲，經於劫住不可說。",
       "source_hash": "sha256:d769bdaf16a5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5573,6 +7139,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在這不可說的聲音當中的一個聲，經歷劫數住持而不可說。",
+            "colloquial_translation": "其中任何一個聲音，能持續的長劫多得說不盡。",
+            "dharma_analysis": "一聲歷劫。前數重言物之多，此轉言時之長：一聲而歷不可說劫，聲不速滅。多與久兩端並舉，讚佛之聲既多且久，仍不足盡佛德。偈至此收束於時分，正與下段重言劫數相應。一聲尚歷無量劫，何況眾聲。",
+            "terms": [
+              {
+                "term": "住",
+                "explanation": "持續存在。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5580,7 +7165,7 @@
       "sentence_id": "T10n0279_045_p0007_s058",
       "source_text": "如一如是一切佛，如一如是一切身，如一如是一切頭，如一如是一切舌，如一如是一切聲，不可說劫恒讚佛，不可說劫猶可盡，歎佛功德無能盡。",
       "source_hash": "sha256:8d56f0483882",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5652,6 +7237,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "像這一位如此，一切佛也都如此；像這一個身如此，一切身也如此；像這一個頭如此，一切頭也如此；像這一條舌如此，一切舌也如此；像這一聲如此，一切聲也如此；以不可說的劫數恆常讚歎佛陀，不可說的劫數尚且可以窮盡，讚歎佛陀的功德卻不能窮盡。",
+            "colloquial_translation": "一位佛是這樣，所有的佛都一樣；一個身體、一顆頭、一條舌、一個聲音是這樣，其餘的也全都一樣。用多得講不出的長劫不停讚佛，長劫總有用完的時候，佛的功德卻讚不完。",
+            "dharma_analysis": "舉一例諸而歸於歎佛。佛、身、頭、舌、聲五項一一由一推至一切，最後以讚歎不盡作結。澄觀《大方廣佛華嚴經疏》所謂「初六偈總歎佛德」，正此段之旨：劫盡而德不盡，示佛果之深廣，非任何數量之讚所能及。承上數偈由一身而一頭一舌一聲之推演，至此總攝為一切。",
+            "terms": [
+              {
+                "term": "恒",
+                "explanation": "恆常不斷。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5659,7 +7265,7 @@
       "sentence_id": "T10n0279_045_p0007_s059",
       "source_text": "一微塵中能悉有，不可言說蓮華界，一一蓮華世界中，賢首如來不可說。",
       "source_hash": "sha256:1fb8838aef5b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5727,6 +7333,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在一粒微塵之中能夠完全具有不可言說的蓮華世界，在每一個蓮華世界之中，賢首如來不可說。",
+            "colloquial_translation": "一粒細小的塵裡面，竟能容納多得講不出的蓮花世界；每一個蓮花世界中，名叫賢首的如來也多得說不盡。",
+            "dharma_analysis": "別明依報。澄觀《大方廣佛華嚴經疏》云「二「一微塵中能悉有」下別明依報」。塵至小而具蓮華界，界中又有無量賢首如來，是依中有正、小中現大。蓮華世界即佛所依之清淨國土，非世間草木之蓮。",
+            "terms": [
+              {
+                "term": "賢首如來",
+                "explanation": "佛名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5734,7 +7361,7 @@
       "sentence_id": "T10n0279_045_p0007_s060",
       "source_text": "乃至法界悉周遍，其中所有諸微塵，世界若成若住壞，其數無量不可說。",
       "source_hash": "sha256:58b2308e26e3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5794,6 +7421,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "乃至整個法界全部周遍，其中所有的各種微塵，世界或在成、或在住、或在壞，它們的數目無量而不可說。",
+            "colloquial_translation": "一直推到整個法界，法界裡所有的塵埃，和正在形成、安住、毀壞中的世界，數量多到無法計算。",
+            "dharma_analysis": "塵與劫之遍。澄觀《大方廣佛華嚴經疏》於此段屬「二「一微塵中能悉有」下別明依報」之文。法界塵塵所在，世界有成、住、壞之相，依報非靜止一態，而其數皆不可說，三相之中無一可數。",
+            "terms": [
+              {
+                "term": "法界",
+                "explanation": "一切諸法的境界。"
+              },
+              {
+                "term": "成住壞",
+                "explanation": "世界形成、安住、毀滅。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5801,7 +7453,7 @@
       "sentence_id": "T10n0279_045_p0007_s061",
       "source_text": "一微塵處無邊際，無量諸剎普來入，十方差別不可說，剎海分布不可說。",
       "source_hash": "sha256:a95eb1f46a31",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5869,6 +7521,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "一粒微塵所在的地方沒有邊際，無量的各個佛剎普遍前來進入，十方的差別不可說，剎海的分布不可說。",
+            "colloquial_translation": "單單一粒塵的所在就廣得沒有邊界，無數佛國都能走進來；十方的種種不同說不盡，無邊國土的排列布局也說不盡。",
+            "dharma_analysis": "一塵含海。塵雖極微，其處無邊，故能容無量剎來入；十方差別與剎海分布皆歷然在一塵中。可見小非限量之小，塵處與法界同其廣，差別亦不以含攝而泯沒。十方、剎海二目亦在此處展開。",
+            "terms": [
+              {
+                "term": "剎海",
+                "explanation": "如海的眾多佛國。"
+              },
+              {
+                "term": "法界",
+                "explanation": "諸法所依的真實境界，華嚴以之為全經所證的理體與一切事相之總稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5876,7 +7551,7 @@
       "sentence_id": "T10n0279_045_p0007_s062",
       "source_text": "一一剎中有如來，壽命劫數不可說，諸佛所行不可說，甚深妙法不可說，神通大力不可說，無障礙智不可說，入於毛孔不可說，毛孔因緣不可說，成就十力不可說，覺悟菩提不可說，入淨法界不可說，獲深智藏不可說。",
       "source_hash": "sha256:7fbbbeb87f71",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -5996,6 +7671,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "在每一個佛剎之中有如來，壽命的劫數不可說，諸佛的所行不可說，甚深微妙的法不可說，神通大力不可說，無障礙的智慧不可說，入於毛孔不可說，毛孔的因緣不可說，成就十力不可說，覺悟菩提不可說，契入清淨法界不可說，獲得甚深智藏不可說。",
+            "colloquial_translation": "每一個佛國裡都住著如來，他的壽命長短說不盡，諸佛的行持說不盡，深妙的教法說不盡，超凡神力說不盡，毫無阻礙的智慧說不盡；進入毛孔的境界說不盡，毛孔含容的緣由說不盡，圓滿十種智力說不盡，成就覺悟說不盡，進入清淨法界說不盡，得到深廣的智慧寶藏也說不盡。",
+            "dharma_analysis": "別明正報。澄觀《大方廣佛華嚴經疏》云「三「一一剎中有如來」下三偈別明正報。」前說依報剎土，此轉說剎中如來，歷舉壽命、所行、妙法、神通、智慧以至智藏十一事，並收毛孔容受與成道諸德，明佛身所具無有限量。十一事之末以深智藏作收，智為諸德之藏。以剎中如來為主，壽量、行法、功德皆就佛身而攝。",
+            "terms": [
+              {
+                "term": "正報",
+                "explanation": "佛身自體。"
+              },
+              {
+                "term": "十力",
+                "explanation": "佛的十種智力。"
+              },
+              {
+                "term": "智藏",
+                "explanation": "如寶庫般含藏無量智慧，取之不盡。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "神通",
+                "explanation": "由定慧所發、自在無礙的作用。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6003,7 +7715,7 @@
       "sentence_id": "T10n0279_045_p0007_s063",
       "source_text": "種種數量不可說，如其一切悉了知；",
       "source_hash": "sha256:124d42999cd1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6063,6 +7775,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "種種數量不可說，像這些一切都能全部了知；",
+            "colloquial_translation": "各式各樣的數目多得說不盡，菩薩卻能一一都弄明白；",
+            "dharma_analysis": "轉入因德。澄觀《大方廣佛華嚴經疏》判云「第二「種種數量」下明因德趣入。」前讚果德深廣，此言因位菩薩如何趣入：數量雖不可說，而於一一悉能了知，明其智與所知相稱。由果向因，是偈文轉折處。",
+            "terms": [
+              {
+                "term": "因德",
+                "explanation": "菩薩修因的功德。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6070,7 +7807,7 @@
       "sentence_id": "T10n0279_045_p0007_s064",
       "source_text": "種種形量不可說，於此靡不皆通達。",
       "source_hash": "sha256:608f41db286c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6130,6 +7867,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "種種形狀大小不可說，在這些上面沒有不通達的。",
+            "colloquial_translation": "各種形狀與體量多到說不完，菩薩對它們無一不透徹明白。",
+            "dharma_analysis": "通達形量。數目之外更有形量，形言其狀、量言其大小。「靡不皆通達」承上了知之語而更深一層，言不止知其名數，乃能貫通其相狀，一無所滯。此正因位智行之所行處。讚歎之中仍歸於菩薩能行能知。",
+            "terms": [
+              {
+                "term": "靡",
+                "explanation": "無。"
+              },
+              {
+                "term": "形量",
+                "explanation": "形狀與大小。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6137,7 +7901,7 @@
       "sentence_id": "T10n0279_045_p0007_s065",
       "source_text": "種種三昧不可說，悉能經劫於中住，於不可說諸佛所，所行清淨不可說。",
       "source_hash": "sha256:31da68b64afd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6197,6 +7961,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "種種三昧不可說，全都能經歷劫數在其中安住，在不可說的諸佛之所，所修的清淨行不可說。",
+            "colloquial_translation": "各式各樣的禪定說不盡，菩薩都能在裡面安住長久的劫數；在無數佛陀面前所修的清淨行持，同樣多到說不完。",
+            "dharma_analysis": "定行兼備。三昧多而住劫久，是定之深；於諸佛所修清淨行，是行之廣。由通達形量而入定、由定而起行，定與行相資，皆在因位之中漸次展開，非徒靜坐而已。偈以清淨二字標行之性。",
+            "terms": [
+              {
+                "term": "三昧",
+                "explanation": "正定。"
+              },
+              {
+                "term": "劫",
+                "explanation": "極長時間。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6204,7 +7991,7 @@
       "sentence_id": "T10n0279_045_p0007_s066",
       "source_text": "得不可說無礙心，往詣十方不可說，神力示現不可說，所行無際不可說，往詣眾剎不可說，了達諸佛不可說，精進勇猛不可說，智慧通達不可說。",
       "source_hash": "sha256:7527e1499ceb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6280,6 +8067,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "獲得不可說的無礙心，前往十方不可說，神通力的示現不可說，所行沒有邊際而不可說，前往眾多佛剎不可說，通達諸佛不可說，精進勇猛不可說，智慧通達不可說。",
+            "colloquial_translation": "心毫無阻礙多到說不完，往十方去的次數說不完，示現的神力說不完，行持的廣大沒有邊際，到各佛國去說不完，明白諸佛說不完，勤奮勇敢說不完，智慧的透達也說不完。",
+            "dharma_analysis": "列八事以顯游化之行。由無礙心而往詣、示現、無際之行，至了達諸佛、精進勇猛與智慧通達，心為本而行為用。八者皆以不可說冠之，可知菩薩隨心所往，所作無量。八事之中往詣、神力、所行三者就行言，了達、精進、智慧三者就功言；末以智慧通達收束，明游化之行非徒勞往返，乃以智為導。",
+            "terms": [
+              {
+                "term": "無礙心",
+                "explanation": "心中毫無阻滯障礙，通達自在無所罣礙。"
+              },
+              {
+                "term": "詣",
+                "explanation": "前往。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6287,7 +8101,7 @@
       "sentence_id": "T10n0279_045_p0007_s067",
       "source_text": "於法非行非不行，入諸境界不可說，不可稱說諸大劫，恒遊十方不可說。",
       "source_hash": "sha256:a1d17c51b5dd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6343,6 +8157,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "對於法沒有所謂行、也沒有所謂不行，契入各種境界不可說，在不可稱說的諸大劫中，恆常遊歷十方不可說。",
+            "colloquial_translation": "他在佛法上既不算在行，也不算不行；深入的各種境界說不盡，在長得無法形容的大劫裡，始終遊走十方，次數也說不盡。",
+            "dharma_analysis": "行而無行。非行非不行者，行不著行相、亦不廢行；入諸境界、遍游十方皆由此無著而起。遊方之久以不可稱說之大劫言之，時長而不倦，正顯菩薩於法自在之相。此中無偏廢之行。",
+            "terms": [
+              {
+                "term": "大劫",
+                "explanation": "極長的時間週期。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6350,7 +8187,7 @@
       "sentence_id": "T10n0279_045_p0007_s068",
       "source_text": "方便智慧不可說，真實智慧不可說，神通智慧不可說，念念示現不可說。",
       "source_hash": "sha256:19b2a2107531",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6418,6 +8255,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "方便智慧不可說，真實智慧不可說，神通智慧不可說，念念之間的示現不可說。",
+            "colloquial_translation": "靈活度人的智慧說不盡，照見真實的智慧說不盡，神通方面的智慧說不盡，每一念所顯現的事也說不盡。",
+            "dharma_analysis": "三智一現。方便智應機，真實智照理，神通智起用，三者具而後能念念示現。示現不以劫計而以念計，可見智力之速：一念一示，相續不絕，三智皆不離當念。智與示現相即，無需先後安排。",
+            "terms": [
+              {
+                "term": "方便",
+                "explanation": "善巧權宜。"
+              },
+              {
+                "term": "神通",
+                "explanation": "由定慧所發、自在無礙的作用。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6425,7 +8285,7 @@
       "sentence_id": "T10n0279_045_p0007_s069",
       "source_text": "於不可說諸佛法，一一了知不可說，能於一時證菩提，或種種時而證入。",
       "source_hash": "sha256:beab90e9178d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6485,6 +8345,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "對於不可說的諸佛之法，一一了知不可說，能夠在某一時刻證得菩提，或在種種時刻而證入。",
+            "colloquial_translation": "多得講不出的佛法，他一條一條都清楚明白；他能在一個時刻成就覺悟，也能在各種不同的時候契入。",
+            "dharma_analysis": "勝進之行。澄觀《大方廣佛華嚴經疏》云「於中二：先自分行、後「能於一時證菩提」下勝進行。」前明知諸法不可說屬自分，能一時或種種時證入屬勝進：時之多寡，隨其所應而不拘一定。",
+            "terms": [
+              {
+                "term": "自分行",
+                "explanation": "本位所行。"
+              },
+              {
+                "term": "勝進行",
+                "explanation": "更向上位的行持。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "覺悟。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6492,7 +8381,7 @@
       "sentence_id": "T10n0279_045_p0007_s070",
       "source_text": "毛端佛剎不可說，塵中佛剎不可說，如是佛剎皆往詣，見諸如來不可說。",
       "source_hash": "sha256:eec555229403",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6552,6 +8441,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "毛端上的佛剎不可說，塵中的佛剎不可說，像這樣的佛剎全都前往，見到的諸位如來不可說。",
+            "colloquial_translation": "毛尖上的佛國說不盡，塵粒裡的佛國也說不盡；他把這些國土全部走遍，所拜見的如來同樣多到說不完。",
+            "dharma_analysis": "周遊見佛。毛端與塵中皆有佛剎，菩薩能悉往詣而遍見如來。前說剎多如塵，此說菩薩身至其剎，所見如來亦與剎數相稱。往而能見，是勝進行中親近諸佛之事。毛端與塵兩處並舉，可知細微之中皆有可詣之剎。",
+            "terms": [
+              {
+                "term": "毛端",
+                "explanation": "毛髮尖端極細微之處，喻最小的空間。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "佛剎",
+                "explanation": "一佛所教化的國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6559,7 +8479,7 @@
       "sentence_id": "T10n0279_045_p0007_s071",
       "source_text": "通達一實不可說，善入佛種不可說，諸佛國土不可說，悉能往詣成菩提。",
       "source_hash": "sha256:593fc74f3e4f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6623,6 +8543,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "通達一實之理不可說，善於契入佛種不可說，諸佛國土不可說，全都能前往成就菩提。",
+            "colloquial_translation": "透徹明白唯一真實的道理，多得說不盡；善於進入成佛的種性，也說不盡；佛國土說不盡，菩薩都能前往並在那裡成就覺悟。",
+            "dharma_analysis": "因果之接。一實是所通之理，佛種是所入之因，諸國土是所至之處，成菩提是所得之果。四者次第相承，明菩薩以知理入種為因，隨處皆可成道，非局一土。成菩提之地即諸佛國土，非另有道場。",
+            "terms": [
+              {
+                "term": "一實",
+                "explanation": "唯一真實的理體。"
+              },
+              {
+                "term": "佛種",
+                "explanation": "眾生本具、將來能夠成佛的種性與因緣。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "覺悟。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "道場",
+                "explanation": "修道或成道之處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6630,7 +8585,7 @@
       "sentence_id": "T10n0279_045_p0007_s072",
       "source_text": "國土眾生及諸佛，體性差別不可說，如是三世無有邊，菩薩一切皆明見。」",
       "source_hash": "sha256:7c7245e56117",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6698,6 +8653,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "國土、眾生以及諸佛，他們體性的差別不可說，像這樣三世沒有邊際，菩薩全都清楚看見。」",
+            "colloquial_translation": "國土、眾生和諸佛，各自本性上的種種差別多到說不完；過去、現在、未來無窮無盡，菩薩一切都看得清清楚楚。」",
+            "dharma_analysis": "偈末總結。澄觀《大方廣佛華嚴經疏》結此段云「然上諸德，德德圓融無盡無盡，唯忘懷體之。」故國土、眾生、諸佛之體性差別雖不可說，而三世無邊中菩薩皆明見，不以多為礙，讀者亦宜忘情於數而會其旨。",
+            "terms": [
+              {
+                "term": "體性",
+                "explanation": "本質。"
+              },
+              {
+                "term": "忘懷",
+                "explanation": "放下分別之念。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6705,7 +8689,7 @@
       "sentence_id": "T10n0279_045_p0008_s001",
       "source_text": "壽量品第三十一",
       "source_hash": "sha256:08046bfc7060",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6758,6 +8742,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "第三十一品，壽量品。",
+            "colloquial_translation": "這是經中第三十一品，名稱叫作「壽量品」。",
+            "dharma_analysis": "品題。此行標舉品名與次第，為全經第三十一品。「壽量」者壽命之分量，上一品講數量之無盡，至此另立一品題；讀者據此知前面偈頌已結，經文進入新的品目。",
+            "terms": [
+              {
+                "term": "壽量",
+                "explanation": "佛陀住世說法的壽命長短與期限。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6765,7 +8768,7 @@
       "sentence_id": "T10n0279_045_p0009_s001",
       "source_text": "爾時，心王菩薩摩訶薩於眾會中告諸菩薩言：「佛子！",
       "source_hash": "sha256:f0e1255097f3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6821,6 +8824,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "那時，心王菩薩摩訶薩在大眾集會之中告訴各位菩薩說：「佛子！",
+            "colloquial_translation": "就在這時，心王菩薩摩訶薩當著眾人的面對菩薩們開口說：「各位佛子啊！",
+            "dharma_analysis": "說法者出場。心王菩薩，前品中發問之人，今自說法以告諸菩薩。呼「佛子」者，稱同會大眾為佛之子，親切之中含勉勵；「於眾會中」點明所對非一人，是公開宣示之語。",
+            "terms": [
+              {
+                "term": "摩訶薩",
+                "explanation": "大菩薩。"
+              },
+              {
+                "term": "佛子",
+                "explanation": "稱呼菩薩。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6828,7 +8858,7 @@
       "sentence_id": "T10n0279_045_p0009_s002",
       "source_text": "此娑婆世界釋迦牟尼佛剎一劫，於極樂世界阿彌陀佛剎為一日一夜；",
       "source_hash": "sha256:1994e50ad6cd",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6909,6 +8939,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "這個娑婆世界釋迦牟尼佛剎土中的一劫，在極樂世界阿彌陀佛剎土中是一個白天一個黑夜；",
+            "colloquial_translation": "我們這個娑婆世界、釋迦牟尼佛的國土裡經歷的一整劫，到了阿彌陀佛的極樂世界只不過是一晝夜；",
+            "dharma_analysis": "十剎相望之首。澄觀《大方廣佛華嚴經疏》判此段云「初別舉十剎相望」。以我等所居娑婆為起點，一劫之長僅當極樂一日一夜，可見時分長短本隨剎而異，非有一定之量。由此起端，以下各剎依次比算。",
+            "terms": [
+              {
+                "term": "劫",
+                "explanation": "極長的時間單位。"
+              },
+              {
+                "term": "娑婆",
+                "explanation": "堪忍世界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6916,7 +8971,7 @@
       "sentence_id": "T10n0279_045_p0009_s003",
       "source_text": "極樂世界一劫，於袈裟幢世界金剛堅佛剎為一日一夜；",
       "source_hash": "sha256:65406691217e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -6989,6 +9044,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "極樂世界中的一劫，在袈裟幢世界金剛堅佛剎是一個白天一個黑夜；",
+            "colloquial_translation": "極樂世界裡的整整一劫，放到袈裟幢世界金剛堅佛剎只相當於一晝夜；",
+            "dharma_analysis": "次第遞進。上以極樂一日當娑婆一劫，此復以極樂一劫當袈裟幢世界一日一夜，前之長者至此轉為短者。佛號金剛堅，剎名袈裟幢，各立一名，明各剎時量不相混。依此類推，壽量之廣遂不可限。",
+            "terms": [
+              {
+                "term": "袈裟幢",
+                "explanation": "世界名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6996,7 +9070,7 @@
       "sentence_id": "T10n0279_045_p0009_s004",
       "source_text": "袈裟幢世界一劫，於不退轉音聲輪世界善勝光明蓮華開敷佛剎為一日一夜；",
       "source_hash": "sha256:fd97c35a68e5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7069,6 +9143,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "袈裟幢世界中的一劫，在不退轉音聲輪世界善勝光明蓮華開敷佛剎是一個白天一個黑夜；",
+            "colloquial_translation": "袈裟幢世界裡的整整一劫，放到不退轉音聲輪世界善勝光明蓮華開敷佛剎只相當於一晝夜；",
+            "dharma_analysis": "時量再展一重。袈裟幢一劫僅為不退轉音聲輪世界一晝夜，經文以同一句式相承，使長短之比層層累積。佛剎名善勝光明蓮華開敷，名愈長而時愈廣，非以名相校量優劣。其要唯在時分之相待。",
+            "terms": [
+              {
+                "term": "不退轉",
+                "explanation": "修行不再後退。"
+              },
+              {
+                "term": "佛剎",
+                "explanation": "一佛所教化的國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7076,7 +9173,7 @@
       "sentence_id": "T10n0279_045_p0009_s005",
       "source_text": "不退轉音聲輪世界一劫，於離垢世界法幢佛剎為一日一夜；",
       "source_hash": "sha256:c8e3de1939be",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7149,6 +9246,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "不退轉音聲輪世界中的一劫，在離垢世界法幢佛剎是一個白天一個黑夜；",
+            "colloquial_translation": "不退轉音聲輪世界裡的整整一劫，放到離垢世界法幢佛剎只相當於一晝夜；",
+            "dharma_analysis": "承前比擬。不退轉音聲輪之一劫，於離垢世界法幢佛剎為一日夜。每一遞進皆取前者之全劫為後者之一日，如是相乘，凡夫之時量觀念至此已難安立。讀經者但當依文次第而觀，毋急於總算其數。法幢者，佛名也。",
+            "terms": [
+              {
+                "term": "法幢",
+                "explanation": "佛名。"
+              },
+              {
+                "term": "佛剎",
+                "explanation": "一佛所教化的國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7156,7 +9276,7 @@
       "sentence_id": "T10n0279_045_p0009_s006",
       "source_text": "離垢世界一劫，於善燈世界師子佛剎為一日一夜；",
       "source_hash": "sha256:27f5ff1f5e55",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7229,6 +9349,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "離垢世界中的一劫，在善燈世界師子佛剎是一個白天一個黑夜；",
+            "colloquial_translation": "離垢世界裡的整整一劫，放到善燈世界師子佛剎只相當於一晝夜；",
+            "dharma_analysis": "五重之比。離垢世界一劫，當善燈世界師子佛剎之一日一夜。句式不變而所比之剎屢易，重在顯示劫波之相待：一處之長，於他處僅為一瞬，故壽量之義不可執一界而論。師子佛剎之稱，亦取佛之名號。",
+            "terms": [
+              {
+                "term": "師子",
+                "explanation": "佛名（獅子）。"
+              },
+              {
+                "term": "佛剎",
+                "explanation": "一佛所教化的國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7236,7 +9379,7 @@
       "sentence_id": "T10n0279_045_p0009_s007",
       "source_text": "善燈世界一劫，於妙光明世界光明藏佛剎為一日一夜；",
       "source_hash": "sha256:a63ccb46e6c7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7309,6 +9452,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "善燈世界中的一劫，在妙光明世界光明藏佛剎是一個白天一個黑夜；",
+            "colloquial_translation": "善燈世界裡的整整一劫，放到妙光明世界光明藏佛剎只相當於一晝夜；",
+            "dharma_analysis": "六重相待。善燈一劫即妙光明世界光明藏佛剎之一日夜。以燈與光明相次立名，然經意在時分之比；比例既累至此，凡以年月計壽者皆當自知其局限。經之意不在誇數，而在破凡情之定執。",
+            "terms": [
+              {
+                "term": "光明藏",
+                "explanation": "佛名。"
+              },
+              {
+                "term": "佛剎",
+                "explanation": "一佛所教化的國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7316,7 +9482,7 @@
       "sentence_id": "T10n0279_045_p0009_s008",
       "source_text": "妙光明世界一劫，於難超過世界法光明蓮華開敷佛剎為一日一夜；",
       "source_hash": "sha256:5581a990f401",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7389,6 +9555,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "妙光明世界中的一劫，在難超過世界法光明蓮華開敷佛剎是一個白天一個黑夜；",
+            "colloquial_translation": "妙光明世界裡的整整一劫，放到難超過世界法光明蓮華開敷佛剎只相當於一晝夜；",
+            "dharma_analysis": "至於第七。妙光明世界一劫，於難超過世界為一日一夜，佛剎名法光明蓮華開敷。前後相承無一跳越，令讀者依序推之，自見數之增長非可思量。此非算數所能盡，故以比例示其端倪而已。",
+            "terms": [
+              {
+                "term": "難超過",
+                "explanation": "世界名。"
+              },
+              {
+                "term": "佛剎",
+                "explanation": "一佛所教化的國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7396,7 +9585,7 @@
       "sentence_id": "T10n0279_045_p0009_s009",
       "source_text": "難超過世界一劫，於莊嚴慧世界一切神通光明佛剎為一日一夜；",
       "source_hash": "sha256:60359641b73b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7469,6 +9658,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "難超過世界中的一劫，在莊嚴慧世界一切神通光明佛剎是一個白天一個黑夜；",
+            "colloquial_translation": "難超過世界裡的整整一劫，放到莊嚴慧世界一切神通光明佛剎只相當於一晝夜；",
+            "dharma_analysis": "八重之比。難超過世界一劫，方當莊嚴慧世界之一晝夜，佛名一切神通光明。時量之廣由此益顯，各剎佛名亦隨之而異，明所在既殊，所住壽量亦隨緣示現。至此已歷八層之比，餘下僅一節矣。",
+            "terms": [
+              {
+                "term": "莊嚴慧",
+                "explanation": "世界名。"
+              },
+              {
+                "term": "神通",
+                "explanation": "由定慧所發、自在無礙的作用。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7476,7 +9688,7 @@
       "sentence_id": "T10n0279_045_p0009_s010",
       "source_text": "莊嚴慧世界一劫，於鏡光明世界月智佛剎為一日一夜。",
       "source_hash": "sha256:5dbd501f8d6c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7549,6 +9761,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "莊嚴慧世界中的一劫，在鏡光明世界月智佛剎是一個白天一個黑夜。",
+            "colloquial_translation": "莊嚴慧世界裡的整整一劫，放到鏡光明世界月智佛剎只相當於一晝夜。",
+            "dharma_analysis": "十剎之末。莊嚴慧世界一劫當鏡光明世界月智佛剎一日一夜，至此九番比量已畢。澄觀《大方廣佛華嚴經疏》於此段云「且如以劫為日，未歷十重，則劫不可說。」蓋十重尚未盡，劫數已不可言。",
+            "terms": [
+              {
+                "term": "鏡光明",
+                "explanation": "世界名。"
+              },
+              {
+                "term": "佛剎",
+                "explanation": "一佛所教化的國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7556,7 +9793,7 @@
       "sentence_id": "T10n0279_045_p0009_s011",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7602,6 +9839,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "各位佛子啊！",
+            "colloquial_translation": "諸位佛弟子啊！",
+            "dharma_analysis": "說者呼告聽眾。承上九番時量之比，心王菩薩以「佛子」喚起大眾，使其收攝心神，勿因比數之繁而倦怠。呼名之後更無餘詞，唯以此一稱為提撕，聞者宜攝心聽之。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "佛弟子，指菩薩。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7609,7 +9869,7 @@
       "sentence_id": "T10n0279_045_p0009_s012",
       "source_text": "如是次第，乃至過百萬阿僧祇世界，最後世界一劫，於勝蓮華世界賢勝佛剎為一日一夜，普賢菩薩及諸同行大菩薩等充滿其中。」",
       "source_hash": "sha256:02dce69bfe73",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7694,6 +9954,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "像這樣依次類推，乃至超過百萬阿僧祇個世界，最後那個世界中的一劫，在勝蓮華世界賢勝佛剎中是一個白天一個黑夜，普賢菩薩以及同行的諸大菩薩充滿其中。」",
+            "colloquial_translation": "照這樣一個接一個推下去，經過百萬阿僧祇那麼多世界，到最後那個世界的一整劫，在勝蓮華世界賢勝佛的國土裡也只是一晝夜；普賢菩薩和一同修行的大菩薩們遍滿那裡。」",
+            "dharma_analysis": "舉略顯廣而至玄極。澄觀《大方廣佛華嚴經疏》判云「三「最後世界」下舉其玄極。」又言「沈百萬僧祇則最後之剎，已隣剎海平等故。」更以「舉普賢等充滿，明極位所居。」可知時量之末非數之終而已，乃顯普賢及同行菩薩所居之位，壽量之極與剎海平等相接。",
+            "terms": [
+              {
+                "term": "阿僧祇",
+                "explanation": "無數。"
+              },
+              {
+                "term": "玄極",
+                "explanation": "最深遠處。"
+              },
+              {
+                "term": "僧祇",
+                "explanation": "阿僧祇的簡稱，表示多到無法計算的極大數目。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "普賢",
+                "explanation": "菩薩名，以廣大行願著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7701,7 +9998,7 @@
       "sentence_id": "T10n0279_045_p0010_s001",
       "source_text": "諸菩薩住處品第三十二",
       "source_hash": "sha256:99438c25dce2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7754,6 +10051,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "第三十二品，諸菩薩住處品。",
+            "colloquial_translation": "這是經中第三十二品，名叫「諸菩薩住處品」。",
+            "dharma_analysis": "品目更易。前品言如來壽量，至此另立一品以明菩薩住處，一主時、一主處。菩薩住持世間，必有所依之處，故特標此品。經以品名分段，聞者由此知所說已換一事。",
+            "terms": [
+              {
+                "term": "住處",
+                "explanation": "居住停留的地方。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7761,7 +10085,7 @@
       "sentence_id": "T10n0279_045_p0011_s001",
       "source_text": "爾時，心王菩薩摩訶薩於眾會中告諸菩薩言：",
       "source_hash": "sha256:b491250f2a18",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7814,6 +10138,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "那時，心王菩薩摩訶薩在大眾集會中告訴各位菩薩說：",
+            "colloquial_translation": "就在那時，心王菩薩摩訶薩當著眾多與會者，向菩薩們開口說：",
+            "dharma_analysis": "說主仍舊。心王菩薩再出宣說，壽量品之後住處品亦由其發言。「於眾會中告諸菩薩」，是公開對眾宣示之辭，承前宣說之儀。其儀與壽量品起首相同，可見兩品一脈相承。",
+            "terms": [
+              {
+                "term": "摩訶薩",
+                "explanation": "大菩薩。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7821,7 +10168,7 @@
       "sentence_id": "T10n0279_045_p0012_s001",
       "source_text": "「佛子！",
       "source_hash": "sha256:730f4440069a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7867,6 +10214,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "「各位佛子啊！",
+            "colloquial_translation": "「諸位佛子們啊！",
+            "dharma_analysis": "呼眾發端。以「佛子」稱同會菩薩，引其注意，語氣親近而鄭重，是開口告示時慣用的起首。其稱兼含尊重與勉勵。此呼承心王發言之後，示其言說之始。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "對菩薩的稱呼。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7874,7 +10244,7 @@
       "sentence_id": "T10n0279_045_p0012_s002",
       "source_text": "東方有處，名：仙人山，從昔已來，諸菩薩眾於中止住；",
       "source_hash": "sha256:e2bc9ff824d3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7926,6 +10296,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "東方有一個地方，名叫仙人山，從過去以來，眾多菩薩大眾就在其中居住停留；",
+            "colloquial_translation": "在東方有個叫仙人山的地方，很早以前就一直有許多菩薩在那裡住下來；",
+            "dharma_analysis": "住處之首。澄觀《大方廣佛華嚴經疏》於此列十處，首云「一仙人山者，相傳是東海蓬萊山，若爾，則亦兼海。」從昔已來者，言其住持不絕；舉東方為先，是八方次第之起。以仙人名山，意其清修之境。",
+            "terms": [
+              {
+                "term": "止住",
+                "explanation": "停留居住。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7933,7 +10324,7 @@
       "sentence_id": "T10n0279_045_p0012_s003",
       "source_text": "現有菩薩，名：金剛勝，與其眷屬、諸菩薩眾三百人俱，常在其中而演說法。",
       "source_hash": "sha256:10d752ca25e0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -7989,6 +10380,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "現今有一位菩薩，名叫金剛勝，和他的眷屬及眾多菩薩共三百人在一起，恆常在那裡演說佛法。",
+            "colloquial_translation": "目前那裡住著一位金剛勝菩薩，帶著眷屬和菩薩們一共三百人，一直在山中為大家講法。",
+            "dharma_analysis": "仙人山之主者。常住說法者為金剛勝菩薩，「與其眷屬、諸菩薩眾三百人俱」標其會眾之數。「常在」二字表住持不斷，說法不以時節而輟，是住處之所以為住處。三百之數為此品諸處首見。",
+            "terms": [
+              {
+                "term": "眷屬",
+                "explanation": "隨從弟子眾。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7996,7 +10410,7 @@
       "sentence_id": "T10n0279_045_p0012_s004",
       "source_text": "南方有處，名：勝峯山，從昔已來，諸菩薩眾於中止住；",
       "source_hash": "sha256:75e35c25eaad",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8048,6 +10462,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "南方有一個地方，名叫勝峯山，從過去以來，眾多菩薩大眾就在其中居住停留；",
+            "colloquial_translation": "南方有個叫勝峯山的地方，從很久以前起，就有許多菩薩在那裡住下來修行；",
+            "dharma_analysis": "次列南方。澄觀《大方廣佛華嚴經疏》云「二勝峯，即德雲所住，晉本名樓閣山，即婆施羅所居。」同一山而舊譯名異，可知譯本之間名稱有異；菩薩眾止住其中，亦是承前時久不斷之意。",
+            "terms": [
+              {
+                "term": "勝峯",
+                "explanation": "山名。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8055,7 +10494,7 @@
       "sentence_id": "T10n0279_045_p0012_s005",
       "source_text": "現有菩薩，名曰：法慧，與其眷屬、諸菩薩眾五百人俱，常在其中而演說法。",
       "source_hash": "sha256:d686fd02784b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8111,6 +10550,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "現今有一位菩薩，名叫法慧，和他的眷屬及眾多菩薩共五百人在一起，恆常在那裡演說佛法。",
+            "colloquial_translation": "目前那裡住著一位法慧菩薩，帶著眷屬和菩薩們一共五百人，一直在山中為大家講法。",
+            "dharma_analysis": "勝峯山之主者。法慧菩薩以「法慧」為名，曾為十住品說法主，於此亦常住演法。會眾五百，較前山之數為多；諸山人數各異，經意不在比量高下，唯各隨其處所有而記之。法慧所領即勝峯一山之眾。",
+            "terms": [
+              {
+                "term": "法慧",
+                "explanation": "菩薩名。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8118,7 +10580,7 @@
       "sentence_id": "T10n0279_045_p0012_s006",
       "source_text": "西方有處，名：金剛焰山，從昔已來，諸菩薩眾於中止住；",
       "source_hash": "sha256:01853ffa5b15",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8170,6 +10632,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "西方有一個地方，名叫金剛焰山，從過去以來，眾多菩薩大眾就在其中居住停留；",
+            "colloquial_translation": "西方有個叫金剛焰山的地方，從很久以前起，就有許多菩薩在那裡住下來修行；",
+            "dharma_analysis": "西方之住處。澄觀《大方廣佛華嚴經疏》云「三金剛焰，在西海之濱。」以西方配此山；焰者光耀之象，金剛堅固之喻。菩薩久住於海濱之山，亦見住持所在不限內陸名勝。濱海之地亦為道場。",
+            "terms": [
+              {
+                "term": "焰",
+                "explanation": "火焰光芒。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "道場",
+                "explanation": "修道或成道之處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8177,7 +10668,7 @@
       "sentence_id": "T10n0279_045_p0012_s007",
       "source_text": "現有菩薩，名：精進無畏行，與其眷屬、諸菩薩眾三百人俱，常在其中而演說法。",
       "source_hash": "sha256:d3d9a26a2c8c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8233,6 +10724,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "現今有一位菩薩，名叫精進無畏行，和他的眷屬及眾多菩薩共三百人在一起，恆常在那裡演說佛法。",
+            "colloquial_translation": "目前那裡住著一位精進無畏行菩薩，帶著眷屬和菩薩們一共三百人，一直在山中為大家講法。",
+            "dharma_analysis": "金剛焰山之主者。其名直標「精進」「無畏」「行」三義，可想所化之風範。同居三百人，與仙人山之數相同；每處各有上首以率其眾，說法相續，是住持佛法之常儀。名號三義與眾數並列，經文簡而有要。",
+            "terms": [
+              {
+                "term": "上首",
+                "explanation": "眾中為首者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8240,7 +10750,7 @@
       "sentence_id": "T10n0279_045_p0012_s008",
       "source_text": "北方有處，名：香積山，從昔已來，諸菩薩眾於中止住；",
       "source_hash": "sha256:1689564eeb0d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8292,6 +10802,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "北方有一個地方，名叫香積山，從過去以來，眾多菩薩大眾就在其中居住停留；",
+            "colloquial_translation": "北方有個叫香積山的地方，從很久以前起，就有許多菩薩在那裡住下來修行；",
+            "dharma_analysis": "北方住處。澄觀《大方廣佛華嚴經疏》云「四香積山，昔云應是雪北之香山。」以前人之語判其地望，言「昔云應是」，語有存疑而未坐實。山以香積為名，菩薩止住其中。香者薰習之喻，意亦可通。",
+            "terms": [
+              {
+                "term": "雪北",
+                "explanation": "位於雪山以北的地區，古印度北方地帶。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8299,7 +10834,7 @@
       "sentence_id": "T10n0279_045_p0012_s009",
       "source_text": "現有菩薩，名曰：香象，與其眷屬、諸菩薩眾三千人俱，常在其中而演說法。",
       "source_hash": "sha256:b4b9d0f35ae9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8355,6 +10890,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "現今有一位菩薩，名叫香象，和他的眷屬及眾多菩薩共三千人在一起，恆常在那裡演說佛法。",
+            "colloquial_translation": "目前那裡住著一位香象菩薩，帶著眷屬和菩薩們一共三千人，一直在山中為大家講法。",
+            "dharma_analysis": "香積山之上首。香象菩薩與山名同取香義，座下菩薩三千，遠過前諸山。象者力大行穩之喻；眾多而能攝持，可見其處法席之盛，常說不絕。前三山眾數或三百或五百，至此驟增至三千，經文如實列之。",
+            "terms": [
+              {
+                "term": "香象",
+                "explanation": "菩薩名。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8362,7 +10920,7 @@
       "sentence_id": "T10n0279_045_p0012_s010",
       "source_text": "東北方有處，名：清涼山，從昔已來，諸菩薩眾於中止住；",
       "source_hash": "sha256:53ef8e3d79c8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8414,6 +10972,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "東北方有一個地方，名叫清涼山，從過去以來，眾多菩薩大眾就在其中居住停留；",
+            "colloquial_translation": "東北方有個叫清涼山的地方，從很久以前起，就有許多菩薩在那裡住下來修行；",
+            "dharma_analysis": "東北住處。澄觀《大方廣佛華嚴經疏》詳考云「五清涼山，即代州雁門郡五臺山也，於中現有清涼寺，以歲積堅氷夏仍飛雪，曾無炎暑，故曰清涼。」清涼之名，以地氣立稱，亦寓熱惱止息之意。",
+            "terms": [
+              {
+                "term": "代州雁門",
+                "explanation": "今山西北部舊郡名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8421,7 +11000,7 @@
       "sentence_id": "T10n0279_045_p0012_s011",
       "source_text": "現有菩薩，名：文殊師利，與其眷屬、諸菩薩眾一萬人俱，常在其中而演說法。",
       "source_hash": "sha256:3d374f0e92d4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8477,6 +11056,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "現今有一位菩薩，名叫文殊師利，和他的眷屬及眾多菩薩共一萬人在一起，恆常在那裡演說佛法。",
+            "colloquial_translation": "目前那裡住著一位文殊師利菩薩，帶著眷屬和菩薩們一共一萬人，一直在山中為大家講法。",
+            "dharma_analysis": "清涼山之主即文殊。澄觀《大方廣佛華嚴經疏》引《寶藏陀羅尼經》說贍部洲東北五頂山「文殊師利童子游行居住」，且云「斯言審矣。」會眾一萬，冠於諸山，故五臺為文殊道場之說由此徵引。",
+            "terms": [
+              {
+                "term": "文殊師利",
+                "explanation": "妙吉祥。"
+              },
+              {
+                "term": "贍部洲",
+                "explanation": "人類所居之大洲。"
+              },
+              {
+                "term": "陀羅尼",
+                "explanation": "總持法義而不忘失。"
+              },
+              {
+                "term": "道場",
+                "explanation": "修道或成道之處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8484,7 +11096,7 @@
       "sentence_id": "T10n0279_045_p0012_s012",
       "source_text": "海中有處，名：金剛山，從昔已來，諸菩薩眾於中止住；",
       "source_hash": "sha256:91514daf8f26",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8536,6 +11148,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "海中有一個地方，名叫金剛山，從過去以來，眾多菩薩大眾就在其中居住停留；",
+            "colloquial_translation": "海中有個叫金剛山的地方，從很久以前起，就有許多菩薩在那裡住下來修行；",
+            "dharma_analysis": "海中之處。澄觀《大方廣佛華嚴經疏》云「六金剛山，謂東海近東有山名為金剛」，又言「雖非全體是金，而上下四周乃至山間流水砂中皆悉有金，遠望即謂全體是金。」以地貌釋山名。八方之外更舉海中，住持之處遍及水陸。",
+            "terms": [
+              {
+                "term": "砂",
+                "explanation": "細沙。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8543,7 +11176,7 @@
       "sentence_id": "T10n0279_045_p0012_s013",
       "source_text": "現有菩薩，名曰：法起，與其眷屬、諸菩薩眾千二百人俱，常在其中而演說法。",
       "source_hash": "sha256:154c989f89f4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8599,6 +11232,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "現今有一位菩薩，名叫法起，和他的眷屬及眾多菩薩共千二百人在一起，恆常在那裡演說佛法。",
+            "colloquial_translation": "目前那裡住著一位法起菩薩，帶著眷屬和菩薩們一共千二百人，一直在山中為大家講法。",
+            "dharma_analysis": "金剛山之主者。澄觀《大方廣佛華嚴經疏》於舊譯云「曇無竭者，此云法生，亦云法勇，亦云法尚。」又曰「今言法起，與生勇義同，即常啼之友也。」名異而義通；會眾一千二百人常聞其法。",
+            "terms": [
+              {
+                "term": "曇無竭",
+                "explanation": "法起之梵音舊譯。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8606,7 +11260,7 @@
       "sentence_id": "T10n0279_045_p0012_s014",
       "source_text": "東南方有處，名：支提山，從昔已來，諸菩薩眾於中止住；",
       "source_hash": "sha256:d22f977c8d5c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8658,6 +11312,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "東南方有一個地方，名叫支提山，從過去以來，眾多菩薩大眾就在其中居住停留；",
+            "colloquial_translation": "東南方有個叫支提山的地方，從很久以前起，就有許多菩薩在那裡住下來修行；",
+            "dharma_analysis": "東南住處。澄觀《大方廣佛華嚴經疏》釋云「七支提山者，此云生淨信之所。」支提一名取義於生起淨信，見其處者當起清淨信心；菩薩眾久住於此，正以助人生信。信為入道之始，故住處亦重此義。",
+            "terms": [
+              {
+                "term": "支提",
+                "explanation": "能生淨信之處。"
+              },
+              {
+                "term": "淨信",
+                "explanation": "清淨無雜染、堅定不退的信心。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8665,7 +11348,7 @@
       "sentence_id": "T10n0279_045_p0012_s015",
       "source_text": "現有菩薩，名曰：天冠，與其眷屬、諸菩薩眾一千人俱，常在其中而演說法。",
       "source_hash": "sha256:268671d80df7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8721,6 +11404,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "現今有一位菩薩，名叫天冠，和他的眷屬及眾多菩薩共一千人在一起，恆常在那裡演說佛法。",
+            "colloquial_translation": "目前那裡住著一位天冠菩薩，帶著眷屬和菩薩們一共一千人，一直在山中為大家講法。",
+            "dharma_analysis": "支提山之上首。天冠菩薩領眾一千，住山說法不絕。天冠者天人所戴寶冠，以喻尊勝之德；諸山上首名號皆有所表，而經文僅略舉其名與眾數。一千之數即其清眾。合前諸山觀之，眾數多寡各不相同。",
+            "terms": [
+              {
+                "term": "天冠",
+                "explanation": "菩薩名。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8728,7 +11434,7 @@
       "sentence_id": "T10n0279_045_p0012_s016",
       "source_text": "西南方有處，名：光明山，從昔已來，諸菩薩眾於中止住；",
       "source_hash": "sha256:4b6f8d96fb32",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8780,6 +11486,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "西南方有一個地方，名叫光明山，從過去以來，眾多菩薩大眾就在其中居住停留；",
+            "colloquial_translation": "西南方有個叫光明山的地方，從很久以前起，就有許多菩薩在那裡住下來修行；",
+            "dharma_analysis": "西南住處。光明山以光明為名，照破幽暗之義可想。八方之中此當西南一隅，菩薩大眾自昔相續止住，不以地處邊隅而間斷，足見住持不擇中邊。山以光明名之，意亦相稱。讀者可與東南支提山之記並觀。",
+            "terms": [
+              {
+                "term": "西南",
+                "explanation": "八方之一。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8787,7 +11516,7 @@
       "sentence_id": "T10n0279_045_p0012_s017",
       "source_text": "現有菩薩，名曰：賢勝，與其眷屬、諸菩薩眾三千人俱，常在其中而演說法。",
       "source_hash": "sha256:5c3c65f1bf1f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8843,6 +11572,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "現今有一位菩薩，名叫賢勝，和他的眷屬及眾多菩薩共三千人在一起，恆常在那裡演說佛法。",
+            "colloquial_translation": "目前那裡住著一位賢勝菩薩，帶著眷屬和菩薩們一共三千人，一直在山中為大家講法。",
+            "dharma_analysis": "光明山之主者。賢勝菩薩與三千眷屬共住，眾數與香積山相同。「勝」言其超越，「賢」言其德善；一山一主，各領清眾演法無間，文殊等諸住處之體例於此一貫。西南一方住持之主由此標出。",
+            "terms": [
+              {
+                "term": "賢勝",
+                "explanation": "菩薩名。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "文殊",
+                "explanation": "菩薩名，以智慧著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8850,7 +11606,7 @@
       "sentence_id": "T10n0279_045_p0012_s018",
       "source_text": "西北方有處，名：香風山，從昔已來，諸菩薩眾於中止住；",
       "source_hash": "sha256:b6f3b4ae1e73",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8902,6 +11658,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "西北方有一個地方，名叫香風山，從過去以來，眾多菩薩大眾就在其中居住停留；",
+            "colloquial_translation": "西北方有座香風山，很早以前開始就有許多菩薩在山中住著修行；",
+            "dharma_analysis": "西北住處。八方之中此居其一，山名取香風二字，菩薩眾自昔相續居止。經於各方各舉一處，使住持之所遍及四方四隅，非偏在一地；此列序中西北一方至是而備。經文列舉之體例一律。",
+            "terms": [
+              {
+                "term": "西北",
+                "explanation": "八方之一。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8909,7 +11688,7 @@
       "sentence_id": "T10n0279_045_p0012_s019",
       "source_text": "現有菩薩，名曰：香光，與其眷屬、諸菩薩眾五千人俱，常在其中而演說法。",
       "source_hash": "sha256:6ccfdac36a09",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -8965,6 +11744,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "現今有一位菩薩，名叫香光，和他的眷屬及眾多菩薩共五千人在一起，恆常在那裡演說佛法。",
+            "colloquial_translation": "現在那裡住著香光菩薩，帶著眷屬和菩薩們一共五千人，一直為大家講法。",
+            "dharma_analysis": "香風山之主。香光菩薩領眾五千，演法不輟。香風、香光二名相應，香以喻德薰、光以喻智照；會眾較前諸山多者多矣，但經意重在常住說法，不以數之多寡為高下。說法者常在，聞法者亦隨之常集。",
+            "terms": [
+              {
+                "term": "香光",
+                "explanation": "菩薩名。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8972,7 +11774,7 @@
       "sentence_id": "T10n0279_045_p0013_s001",
       "source_text": "「大海之中復有住處，名：莊嚴窟，從昔已來，諸菩薩眾於中止住。",
       "source_hash": "sha256:5825008f2106",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9024,6 +11826,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "「大海之中又有一個住處，名叫莊嚴窟，從過去以來，眾多菩薩大眾就在其中居住停留。",
+            "colloquial_translation": "「大海裡面另外還有一個住處，叫做莊嚴窟，很久以來就有菩薩們住在那裡。",
+            "dharma_analysis": "海中第二處。澄觀《大方廣佛華嚴經疏》述舊譯云「然晉本此處當其第九，以與第十莊嚴窟俱在海中故。」可知莊嚴窟與金剛山同屬海中，而新舊譯次第有異。窟者巖穴之所，與上文諸山體勢不同。",
+            "terms": [
+              {
+                "term": "窟",
+                "explanation": "巖洞。"
+              },
+              {
+                "term": "晉本",
+                "explanation": "東晉時代譯出的舊譯本，與後來譯本相對而言。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9031,7 +11858,7 @@
       "sentence_id": "T10n0279_045_p0013_s002",
       "source_text": "毘舍離南有一住處，名：善住根，從昔已來，諸菩薩眾於中止住。",
       "source_hash": "sha256:d27957794f38",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9087,6 +11914,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "毘舍離南有一個住處，名叫善住根，從過去以來，眾多菩薩大眾就在其中居住停留。",
+            "colloquial_translation": "在毘舍離南有個叫善住根的地方，很久以前就一直有菩薩們在那裡住下修行。",
+            "dharma_analysis": "始入城邑之處。以下住處多繫於城國名下。毘舍離者，輔參李通玄《新華嚴經論》云「毘舍離城，此云廣博，為於中印土中最廣大故，亦名廣嚴城也。」善住根在其南，菩薩依城而住，不離人間。",
+            "terms": [
+              {
+                "term": "毘舍離",
+                "explanation": "中印度大城。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9094,7 +11946,7 @@
       "sentence_id": "T10n0279_045_p0013_s003",
       "source_text": "摩度羅城有一住處，名：滿足窟，從昔已來，諸菩薩眾於中止住。",
       "source_hash": "sha256:e9caca22ba87",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9150,6 +12002,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "摩度羅城有一個住處，名叫滿足窟，從過去以來，眾多菩薩大眾就在其中居住停留。",
+            "colloquial_translation": "在摩度羅城有個叫滿足窟的地方，很久以前就一直有菩薩們在那裡住下修行。",
+            "dharma_analysis": "城中之窟。摩度羅城名義，輔參李通玄《新華嚴經論》云「此云孔雀城，亦名密蓋，皆因古事立名。」滿足窟在此城中，窟名「滿足」與城之古稱各有所本；菩薩眾居之，自昔不絕。",
+            "terms": [
+              {
+                "term": "摩度羅",
+                "explanation": "城名。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9157,7 +12034,7 @@
       "sentence_id": "T10n0279_045_p0013_s004",
       "source_text": "俱珍那城有一住處，名曰：法座，從昔已來，諸菩薩眾於中止住。",
       "source_hash": "sha256:3ef762881327",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9213,6 +12090,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "俱珍那城有一個住處，名叫法座，從過去以來，眾多菩薩大眾就在其中居住停留。",
+            "colloquial_translation": "在俱珍那城有個叫法座的地方，很久以前就一直有菩薩們在那裡住下修行。",
+            "dharma_analysis": "次舉俱珍那。輔參李通玄《新華嚴經論》云「俱陳者，此云大盆，於大盆中畜水若池，恒於盆側修仙法」，而後學以師法為姓，城因此為名。住處號為「法座」，有說法安坐之意。城名與座名並舉，聞者可各有所會。",
+            "terms": [
+              {
+                "term": "俱珍那",
+                "explanation": "城名。"
+              },
+              {
+                "term": "畜",
+                "explanation": "蓄。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9220,7 +12122,7 @@
       "sentence_id": "T10n0279_045_p0013_s005",
       "source_text": "清淨彼岸城有一住處，名：目真隣陀窟，從昔已來，諸菩薩眾於中止住。",
       "source_hash": "sha256:cae247004a27",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9276,6 +12178,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "清淨彼岸城有一個住處，名叫目真隣陀窟，從過去以來，眾多菩薩大眾就在其中居住停留。",
+            "colloquial_translation": "在清淨彼岸城有個叫目真隣陀窟的地方，很久以前就一直有菩薩們在那裡住下修行。",
+            "dharma_analysis": "龍名之窟。輔參李通玄《新華嚴經論》云「目真隣陀窟，此云解脫，是龍名也。」又言隣陀之意為處，有龍於此聞法得解脫，因以為名。窟以聞法得度之事立稱，菩薩眾居此說法，前因可追。",
+            "terms": [
+              {
+                "term": "目真隣陀",
+                "explanation": "龍王名，意為解脫。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9283,7 +12210,7 @@
       "sentence_id": "T10n0279_045_p0013_s006",
       "source_text": "摩蘭陀國有一住處，名：無礙龍王建立，從昔已來，諸菩薩眾於中止住。",
       "source_hash": "sha256:6cb2a2655d69",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9339,6 +12266,28 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao",
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "摩蘭陀國有一個住處，名叫無礙龍王建立，從過去以來，眾多菩薩大眾就在其中居住停留。",
+            "colloquial_translation": "在摩蘭陀國有個叫無礙龍王建立的地方，很久以前就一直有菩薩們在那裡住下修行。",
+            "dharma_analysis": "未詳之地。澄觀《大方廣佛華嚴經隨疏演義鈔》解疏中「摩蘭陀國未詳所在」云「更以義推，摩蘭陀即摩伽陀。」是以義理推度，非確考之辭。住處名「無礙龍王建立」，示其所建之由；輔參李通玄《新華嚴經論》則直云摩蘭陀國未翻。",
+            "terms": [
+              {
+                "term": "摩伽陀",
+                "explanation": "中印度古國。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9346,7 +12295,7 @@
       "sentence_id": "T10n0279_045_p0013_s007",
       "source_text": "甘菩遮國有一住處，名：出生慈，從昔已來，諸菩薩眾於中止住。",
       "source_hash": "sha256:09cf46f2a40d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9402,6 +12351,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "甘菩遮國有一個住處，名叫出生慈，從過去以來，眾多菩薩大眾就在其中居住停留。",
+            "colloquial_translation": "在甘菩遮國有個叫出生慈的地方，很久以前就一直有菩薩們在那裡住下修行。",
+            "dharma_analysis": "西域之國。甘菩遮一名，輔參李通玄《新華嚴經論》注「廿菩遮國，未翻。」字形雖略異，其指同一國名。住處名「出生慈」，可想菩薩於此以慈化眾；國名未譯，而處名之義則明白可解。",
+            "terms": [
+              {
+                "term": "未翻",
+                "explanation": "未譯出義。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9409,7 +12383,7 @@
       "sentence_id": "T10n0279_045_p0013_s008",
       "source_text": "震旦國有一住處，名：那羅延窟，從昔已來，諸菩薩眾於中止住。",
       "source_hash": "sha256:71cb1efd5057",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9466,6 +12440,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "震旦國有一個住處，名叫那羅延窟，從過去以來，眾多菩薩大眾就在其中居住停留。",
+            "colloquial_translation": "在震旦國有個叫那羅延窟的地方，很久以前就一直有菩薩們在那裡住下修行。",
+            "dharma_analysis": "漢地之住處。輔參李通玄《新華嚴經論》云「震旦，或曰支那，亦云真丹，此翻為思慮。」且謂即漢國；又云「那羅延，此云堅牢。」是經文所列住處亦及於中土，窟以堅固立名。兩名並見，皆有可考之義。",
+            "terms": [
+              {
+                "term": "震旦",
+                "explanation": "中國古稱。"
+              },
+              {
+                "term": "那羅延",
+                "explanation": "堅牢。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9473,7 +12472,7 @@
       "sentence_id": "T10n0279_045_p0013_s009",
       "source_text": "䟽勒國有一住處，名：牛頭山，從昔已來，諸菩薩眾於中止住。",
       "source_hash": "sha256:06a6382462d8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9530,6 +12529,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "䟽勒國有一個住處，名叫牛頭山，從過去以來，眾多菩薩大眾就在其中居住停留。",
+            "colloquial_translation": "在䟽勒國有個叫牛頭山的地方，很久以前就一直有菩薩們在那裡住下修行。",
+            "dharma_analysis": "西域山寺之地。䟽勒為西域國名，輔參李通玄《新華嚴經論》云「疏勒國，正云佉路數怛勒，此方存略但云疏勒。」牛頭山在其國中。漢地亦有以牛頭名山者，同名異地，讀者宜依經所繫之國辨之。",
+            "terms": [
+              {
+                "term": "佉路數怛勒",
+                "explanation": "疏勒之具名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9537,7 +12557,7 @@
       "sentence_id": "T10n0279_045_p0013_s010",
       "source_text": "迦葉彌羅國有一住處，名曰：次第，從昔已來，諸菩薩眾於中止住。",
       "source_hash": "sha256:cdd1b1f8b139",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9594,6 +12614,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "迦葉彌羅國有一個住處，名叫次第，從過去以來，眾多菩薩大眾就在其中居住停留。",
+            "colloquial_translation": "在迦葉彌羅國有個叫次第的地方，很久以前就一直有菩薩們在那裡住下修行。",
+            "dharma_analysis": "北印之國。輔參李通玄《新華嚴經論》云「迦葉彌羅國，舊云罽賓國，此翻為何誰入。」因國中龍池改為民居，故有此稱。住處名「次第」，菩薩眾於此相續不斷，名與其處之久住正可相參。",
+            "terms": [
+              {
+                "term": "迦葉彌羅",
+                "explanation": "罽賓，今克什米爾一帶。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9601,7 +12646,7 @@
       "sentence_id": "T10n0279_045_p0013_s011",
       "source_text": "增長歡喜城有一住處，名：尊者窟，從昔已來，諸菩薩眾於中止住。",
       "source_hash": "sha256:127760749f6f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9653,6 +12698,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "增長歡喜城有一個住處，名叫尊者窟，從過去以來，眾多菩薩大眾就在其中居住停留。",
+            "colloquial_translation": "在增長歡喜城有個叫尊者窟的地方，很久以前就一直有菩薩們在那裡住下修行。",
+            "dharma_analysis": "城以歡喜為名。增長歡喜城有尊者窟，「尊者」稱德高望重之人；窟因所居者得名，菩薩眾自昔止住其中。經文於此城不更舉說法主名，但記其處與久住之事，與前十處列主者之例不同。",
+            "terms": [
+              {
+                "term": "尊者",
+                "explanation": "德行尊高的聖者。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9660,7 +12728,7 @@
       "sentence_id": "T10n0279_045_p0013_s012",
       "source_text": "菴浮梨摩國有一住處，名：見億藏光明，從昔已來，諸菩薩眾於中止住。",
       "source_hash": "sha256:758adedc44cb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9712,6 +12780,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "菴浮梨摩國有一個住處，名叫見億藏光明，從過去以來，眾多菩薩大眾就在其中居住停留。",
+            "colloquial_translation": "在菴浮梨摩國有個叫見億藏光明的地方，很久以前就一直有菩薩們在那裡住下修行。",
+            "dharma_analysis": "國中光明之所。菴浮梨摩國之住處名「見億藏光明」，億言其多、藏言其蘊，光明喻智照；處名長而意顯。經於此諸城國唯列名與久住，不詳事跡，讀者依名會意即可，不必強為之說。",
+            "terms": [
+              {
+                "term": "菴浮梨摩",
+                "explanation": "國名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9719,7 +12806,7 @@
       "sentence_id": "T10n0279_045_p0013_s013",
       "source_text": "乾陀羅國有一住處，名：苫婆羅窟，從昔已來，諸菩薩眾於中止住。」",
       "source_hash": "sha256:9bc74c3fea88",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9776,6 +12863,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "乾陀羅國有一個住處，名叫苫婆羅窟，從過去以來，眾多菩薩大眾就在其中居住停留。」",
+            "colloquial_translation": "在乾陀羅國有個叫苫婆羅窟的地方，很久以前就一直有菩薩們在那裡住下修行。」",
+            "dharma_analysis": "末舉乾陀羅。輔參李通玄《新華嚴經論》云「乾陀羅國，此云持地，以此國多有賢聖居在此國，不為他國所侵害故。」又云苫婆羅為香花樹名，窟側多生。住處之列至此而畢，經文以結語收束全品所舉。",
+            "terms": [
+              {
+                "term": "乾陀羅",
+                "explanation": "持地。"
+              },
+              {
+                "term": "苫婆羅",
+                "explanation": "香樹名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9783,7 +12895,7 @@
       "sentence_id": "T10n0279_045_p0014_s001",
       "source_text": "大方廣佛華嚴經卷第四十五",
       "source_hash": "sha256:27b24535c01a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -9831,6 +12943,25 @@
               {
                 "term": "卷",
                 "explanation": "卷指經籍分卷之單位，本句標示編次至第四十五卷，卷末重題明其所至。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T07:13:26+08:00",
+          "content": {
+            "literal_translation": "《大方廣佛華嚴經》第四十五卷。",
+            "colloquial_translation": "到這裡是《大方廣佛華嚴經》第四十五卷的結尾。",
+            "dharma_analysis": "卷末題名。此行標示第四十五卷終了，是分卷的記號而無義理可說。前文所舉諸住處屬此卷之內，至乾陀羅國之記而止，故以卷名收束。",
+            "terms": [
+              {
+                "term": "卷",
+                "explanation": "經文分冊的單位。"
               }
             ]
           }
