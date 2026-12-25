@@ -1,0 +1,162 @@
+{
+ "sutra_id": "T14n0450",
+ "sutra_name": "藥師琉璃光如來本願功德經",
+ "total": 227,
+ "batch_size": 30,
+ "batches": 8,
+ "types": {
+  "敘事句": 70,
+  "呼告/承接句": 76,
+  "列舉句": 69,
+  "判釋句": 12
+ },
+ "masters": {
+  "lingyao_yaoshi_zhijie": {
+   "name": "靈耀《藥師經直解》",
+   "commentary_id": "X21n0381",
+   "role": "main",
+   "verbatim": 202,
+   "sequence": 25,
+   "none": 0,
+   "with_panshi": 227,
+   "slots": 227,
+   "panshi_pct": 100.0,
+   "strong_anchor_agree": "187/198"
+  },
+  "taixian_yaoshi_guji": {
+   "name": "太賢《本願藥師經古迹》",
+   "commentary_id": "T38n1770",
+   "role": "authority",
+   "verbatim": 200,
+   "sequence": 27,
+   "none": 0,
+   "with_panshi": 227,
+   "slots": 227,
+   "panshi_pct": 100.0,
+   "strong_anchor_agree": "193/197"
+  }
+ },
+ "any_panshi": 227,
+ "coverage_pct": 100.0,
+ "gap_sentences": [],
+ "segments": [
+  {
+   "segment": 1,
+   "segment_name": "S1",
+   "batches": [
+    1,
+    8
+   ],
+   "sentences": 227,
+   "range": [
+    "T14n0450_001_p0001_s001",
+    "T14n0450_001_p0041_s001"
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "idx": 1,
+   "batch": 1,
+   "sentence_id": "T14n0450_001_p0001_s001",
+   "title": "藥師琉璃光如來本願功德經"
+  },
+  {
+   "idx": 2,
+   "batch": 1,
+   "sentence_id": "T14n0450_001_p0002_s001",
+   "title": "大唐、三藏法師玄奘奉詔譯"
+  },
+  {
+   "idx": 227,
+   "batch": 8,
+   "sentence_id": "T14n0450_001_p0041_s001",
+   "title": "藥師琉璃光如來本願功德經"
+  }
+ ],
+ "term_batches": {
+  "藥師": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "琉璃光": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "十二大願": [
+   1,
+   2
+  ],
+  "九橫死": [
+   7
+  ],
+  "藥叉": [
+   1,
+   3,
+   6,
+   7,
+   8
+  ],
+  "曼殊室利": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "救脫": [
+   5,
+   6,
+   7
+  ],
+  "病苦": [
+   1,
+   6
+  ],
+  "橫死": [
+   4,
+   7
+  ],
+  "供養": [
+   4,
+   5,
+   6,
+   8
+  ],
+  "灌頂": [
+   6
+  ],
+  "淨琉璃": [
+   1
+  ],
+  "功德": [
+   1,
+   2,
+   4,
+   5,
+   8
+  ],
+  "菩提": [
+   1,
+   2
+  ],
+  "三寶": [
+   5,
+   7
+  ],
+  "五逆": [
+   7
+  ]
+ }
+}

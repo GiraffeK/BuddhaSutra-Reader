@@ -1,0 +1,156 @@
+{
+ "sutra_id": "T14n0450",
+ "sutra_name": "藥師琉璃光如來本願功德經",
+ "total": 227,
+ "translatable": 227,
+ "batch_size": 30,
+ "batches": 8,
+ "segments": [
+  [
+   1,
+   8
+  ]
+ ],
+ "sentence_panshi_coverage": "227/227 = 100.0%",
+ "gap_sentences": [],
+ "masters": {
+  "lingyao_yaoshi_zhijie": {
+   "name": "靈耀《藥師經直解》",
+   "commentary_id": "X21n0381",
+   "role": "main",
+   "verbatim": 202,
+   "sequence": 25,
+   "none": 0,
+   "with_panshi": 227,
+   "slots": 227,
+   "panshi_pct": 100.0,
+   "strong_anchor_agree": "187/198"
+  },
+  "taixian_yaoshi_guji": {
+   "name": "太賢《本願藥師經古迹》",
+   "commentary_id": "T38n1770",
+   "role": "authority",
+   "verbatim": 200,
+   "sequence": 27,
+   "none": 0,
+   "with_panshi": 227,
+   "slots": 227,
+   "panshi_pct": 100.0,
+   "strong_anchor_agree": "193/197"
+  }
+ },
+ "manifest": [
+  {
+   "batch_no": 1,
+   "segment": 1,
+   "file": "batch-001.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T14n0450_001_p0001_s001",
+    "T14n0450_001_p0014_s001"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 2,
+   "segment": 1,
+   "file": "batch-002.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T14n0450_001_p0015_s001",
+    "T14n0450_001_p0023_s003"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 3,
+   "segment": 1,
+   "file": "batch-003.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T14n0450_001_p0023_s004",
+    "T14n0450_001_p0027_s001"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 4,
+   "segment": 1,
+   "file": "batch-004.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T14n0450_001_p0027_s002",
+    "T14n0450_001_p0029_s003"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 5,
+   "segment": 1,
+   "file": "batch-005.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T14n0450_001_p0029_s004",
+    "T14n0450_001_p0031_s001"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 6,
+   "segment": 1,
+   "file": "batch-006.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T14n0450_001_p0031_s002",
+    "T14n0450_001_p0033_s010"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 7,
+   "segment": 1,
+   "file": "batch-007.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T14n0450_001_p0033_s011",
+    "T14n0450_001_p0038_s002"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 8,
+   "segment": 1,
+   "file": "batch-008.json",
+   "count": 17,
+   "translatable": 17,
+   "range": [
+    "T14n0450_001_p0038_s003",
+    "T14n0450_001_p0041_s001"
+   ],
+   "fascicles": [
+    1
+   ]
+  }
+ ]
+}
