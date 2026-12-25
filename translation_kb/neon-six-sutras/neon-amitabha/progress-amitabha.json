@@ -1,0 +1,75 @@
+{
+ "pack": "amitabha-neon-v1",
+ "sutra_id": "T12n0366",
+ "sutra_name": "佛說阿彌陀經",
+ "agent": "Neon (Antigravity)",
+ "version_id": "v4_gemini_1",
+ "branch": "neon-six-sutras",
+ "pack_path": "translation_kb/neon-six-sutras/neon-amitabha/",
+ "start_batch": 1,
+ "total_batches": 4,
+ "total_sentences_to_translate": 116,
+ "state": "not_started",
+ "current_segment": 1,
+ "last_msg_read": 2,
+ "read_msgs": [
+  1,
+  2
+ ],
+ "segments": [
+  {
+   "segment": 1,
+   "segment_name": "整部一輪",
+   "batches": [
+    1,
+    4
+   ],
+   "status": "pending",
+   "checkpoint": null
+  }
+ ],
+ "batches": {
+  "001": {
+   "segment": 1,
+   "status": "pending",
+   "output_file": null,
+   "self_check": "pending",
+   "retries": 0,
+   "note": ""
+  },
+  "002": {
+   "segment": 1,
+   "status": "pending",
+   "output_file": null,
+   "self_check": "pending",
+   "retries": 0,
+   "note": ""
+  },
+  "003": {
+   "segment": 1,
+   "status": "pending",
+   "output_file": null,
+   "self_check": "pending",
+   "retries": 0,
+   "note": ""
+  },
+  "004": {
+   "segment": 1,
+   "status": "pending",
+   "output_file": null,
+   "self_check": "pending",
+   "retries": 0,
+   "note": ""
+  }
+ },
+ "status": {
+  "state": "waiting_input",
+  "sutra": "佛說阿彌陀經",
+  "segment": 1,
+  "translated_batches": "",
+  "waiting_for": "使用者在 P620 切換 neon-six-sutras 分支並貼開工文",
+  "question": "",
+  "model_report": "Gemini Medium（待開工回報實際值）",
+  "updated_at": "2026-12-25T19:00:00+08:00"
+ }
+}
