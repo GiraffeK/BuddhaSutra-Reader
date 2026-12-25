@@ -1,0 +1,340 @@
+{
+ "sutra_id": "T32n1666",
+ "sutra_name": "大乘起信論",
+ "total": 591,
+ "translatable": 591,
+ "batch_size": 30,
+ "batches": 20,
+ "segments": [
+  [
+   1,
+   15
+  ],
+  [
+   16,
+   20
+  ]
+ ],
+ "sentence_panshi_coverage": "591/591 = 100.0%",
+ "gap_sentences": [],
+ "masters": {
+  "fazang_qixin_yiji": {
+   "name": "法藏《大乘起信論義記》",
+   "commentary_id": "T44n1846",
+   "role": "main",
+   "verbatim": 509,
+   "sequence": 82,
+   "none": 0,
+   "with_panshi": 591,
+   "slots": 591,
+   "panshi_pct": 100.0,
+   "strong_anchor_agree": "477/490"
+  },
+  "huiyuan_qixin_yishu": {
+   "name": "慧遠《大乘起信論義疏》",
+   "commentary_id": "T44n1843",
+   "role": "aux",
+   "verbatim": 156,
+   "sequence": 435,
+   "none": 0,
+   "with_panshi": 591,
+   "slots": 591,
+   "panshi_pct": 100.0,
+   "strong_anchor_agree": "153/167"
+  },
+  "hanshan_qixin_zhijie": {
+   "name": "德清（憨山）《大乘起信論直解》",
+   "commentary_id": "X45n0766",
+   "role": "aux",
+   "verbatim": 507,
+   "sequence": 84,
+   "none": 0,
+   "with_panshi": 591,
+   "slots": 591,
+   "panshi_pct": 100.0,
+   "strong_anchor_agree": "484/486"
+  }
+ },
+ "manifest": [
+  {
+   "batch_no": 1,
+   "segment": 1,
+   "file": "batch-001.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0001_s001",
+    "T32n1666_001_p0012_s003"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 2,
+   "segment": 1,
+   "file": "batch-002.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0012_s004",
+    "T32n1666_001_p0017_s012"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 3,
+   "segment": 1,
+   "file": "batch-003.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0017_s013",
+    "T32n1666_001_p0022_s006"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 4,
+   "segment": 1,
+   "file": "batch-004.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0022_s007",
+    "T32n1666_001_p0023_s008"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 5,
+   "segment": 1,
+   "file": "batch-005.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0023_s009",
+    "T32n1666_001_p0025_s014"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 6,
+   "segment": 1,
+   "file": "batch-006.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0025_s015",
+    "T32n1666_001_p0027_s010"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 7,
+   "segment": 1,
+   "file": "batch-007.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0027_s011",
+    "T32n1666_001_p0028_s024"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 8,
+   "segment": 1,
+   "file": "batch-008.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0028_s025",
+    "T32n1666_001_p0032_s010"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 9,
+   "segment": 1,
+   "file": "batch-009.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0032_s011",
+    "T32n1666_001_p0033_s001"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 10,
+   "segment": 1,
+   "file": "batch-010.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0033_s002",
+    "T32n1666_001_p0035_s020"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 11,
+   "segment": 1,
+   "file": "batch-011.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0036_s001",
+    "T32n1666_001_p0040_s005"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 12,
+   "segment": 1,
+   "file": "batch-012.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0040_s006",
+    "T32n1666_001_p0045_s005"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 13,
+   "segment": 1,
+   "file": "batch-013.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0045_s006",
+    "T32n1666_001_p0045_s035"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 14,
+   "segment": 1,
+   "file": "batch-014.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0045_s036",
+    "T32n1666_001_p0050_s002"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 15,
+   "segment": 1,
+   "file": "batch-015.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0050_s003",
+    "T32n1666_001_p0050_s032"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 16,
+   "segment": 2,
+   "file": "batch-016.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0050_s033",
+    "T32n1666_001_p0057_s001"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 17,
+   "segment": 2,
+   "file": "batch-017.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0057_s002",
+    "T32n1666_001_p0060_s003"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 18,
+   "segment": 2,
+   "file": "batch-018.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0060_s004",
+    "T32n1666_001_p0061_s019"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 19,
+   "segment": 2,
+   "file": "batch-019.json",
+   "count": 30,
+   "translatable": 30,
+   "range": [
+    "T32n1666_001_p0061_s020",
+    "T32n1666_001_p0064_s001"
+   ],
+   "fascicles": [
+    1
+   ]
+  },
+  {
+   "batch_no": 20,
+   "segment": 2,
+   "file": "batch-020.json",
+   "count": 21,
+   "translatable": 21,
+   "range": [
+    "T32n1666_001_p0064_s002",
+    "T32n1666_001_p0069_s001"
+   ],
+   "fascicles": [
+    1
+   ]
+  }
+ ]
+}

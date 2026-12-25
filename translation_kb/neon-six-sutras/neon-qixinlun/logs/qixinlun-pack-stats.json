@@ -1,0 +1,214 @@
+{
+ "sutra_id": "T32n1666",
+ "sutra_name": "大乘起信論",
+ "total": 591,
+ "batch_size": 30,
+ "batches": 20,
+ "types": {
+  "呼告/承接句": 145,
+  "敘事句": 212,
+  "列舉句": 212,
+  "判釋句": 22
+ },
+ "masters": {
+  "fazang_qixin_yiji": {
+   "name": "法藏《大乘起信論義記》",
+   "commentary_id": "T44n1846",
+   "role": "main",
+   "verbatim": 509,
+   "sequence": 82,
+   "none": 0,
+   "with_panshi": 591,
+   "slots": 591,
+   "panshi_pct": 100.0,
+   "strong_anchor_agree": "477/490"
+  },
+  "huiyuan_qixin_yishu": {
+   "name": "慧遠《大乘起信論義疏》",
+   "commentary_id": "T44n1843",
+   "role": "aux",
+   "verbatim": 156,
+   "sequence": 435,
+   "none": 0,
+   "with_panshi": 591,
+   "slots": 591,
+   "panshi_pct": 100.0,
+   "strong_anchor_agree": "153/167"
+  },
+  "hanshan_qixin_zhijie": {
+   "name": "德清（憨山）《大乘起信論直解》",
+   "commentary_id": "X45n0766",
+   "role": "aux",
+   "verbatim": 507,
+   "sequence": 84,
+   "none": 0,
+   "with_panshi": 591,
+   "slots": 591,
+   "panshi_pct": 100.0,
+   "strong_anchor_agree": "484/486"
+  }
+ },
+ "any_panshi": 591,
+ "coverage_pct": 100.0,
+ "gap_sentences": [],
+ "segments": [
+  {
+   "segment": 1,
+   "segment_name": "S1",
+   "batches": [
+    1,
+    15
+   ],
+   "sentences": 450,
+   "range": [
+    "T32n1666_001_p0001_s001",
+    "T32n1666_001_p0050_s032"
+   ]
+  },
+  {
+   "segment": 2,
+   "segment_name": "S2",
+   "batches": [
+    16,
+    20
+   ],
+   "sentences": 141,
+   "range": [
+    "T32n1666_001_p0050_s033",
+    "T32n1666_001_p0069_s001"
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "idx": 17,
+   "batch": 1,
+   "sentence_id": "T32n1666_001_p0005_s001",
+   "title": "大乘起信論一卷"
+  },
+  {
+   "idx": 18,
+   "batch": 1,
+   "sentence_id": "T32n1666_001_p0006_s001",
+   "title": "馬鳴菩薩造"
+  },
+  {
+   "idx": 19,
+   "batch": 1,
+   "sentence_id": "T32n1666_001_p0007_s001",
+   "title": "梁西印度三藏法師真諦譯"
+  },
+  {
+   "idx": 591,
+   "batch": 20,
+   "sentence_id": "T32n1666_001_p0069_s001",
+   "title": "大乘起信論一卷"
+  }
+ ],
+ "term_batches": {
+  "一心": [
+   3,
+   5,
+   11,
+   16
+  ],
+  "二門": [
+   3,
+   19
+  ],
+  "真如門": [
+   3,
+   12
+  ],
+  "生滅門": [
+   3,
+   12
+  ],
+  "體大": [
+   2
+  ],
+  "相大": [
+   2
+  ],
+  "用大": [
+   3
+  ],
+  "始覺": [
+   4
+  ],
+  "本覺": [
+   4,
+   5
+  ],
+  "真如熏習": [
+   9
+  ],
+  "無明熏習": [
+   7,
+   8,
+   9
+  ],
+  "覺": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   16,
+   18,
+   19
+  ],
+  "不覺": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   19
+  ],
+  "真如": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   20
+  ],
+  "生滅": [
+   2,
+   3,
+   4,
+   6,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   18,
+   19
+  ],
+  "馬鳴": [
+   1
+  ],
+  "真諦": [
+   1
+  ]
+ }
+}
