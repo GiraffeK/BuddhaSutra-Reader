@@ -1,0 +1,175 @@
+{
+ "sutra_id": "T24n1484",
+ "sutra_name": "梵網經菩薩戒本",
+ "total": 428,
+ "batch_size": 30,
+ "batches": 15,
+ "types": {
+  "呼告/承接句": 118,
+  "列舉句": 110,
+  "敘事句": 168,
+  "判釋句": 32
+ },
+ "masters": {
+  "shengzhuang_fanwang_shuji": {
+   "name": "勝莊《梵網經菩薩戒本述記》",
+   "commentary_id": "X38n0686",
+   "role": "main",
+   "verbatim": 338,
+   "sequence": 90,
+   "none": 0,
+   "with_panshi": 428,
+   "slots": 428,
+   "panshi_pct": 100.0,
+   "strong_anchor_agree": "315/334"
+  },
+  "zhiyi_fanwang_yishu": {
+   "name": "智顗《菩薩戒義疏》",
+   "commentary_id": "T40n1811",
+   "role": "authority",
+   "verbatim": 11,
+   "sequence": 417,
+   "none": 0,
+   "with_panshi": 428,
+   "slots": 428,
+   "panshi_pct": 100.0,
+   "strong_anchor_agree": "13/28"
+  }
+ },
+ "any_panshi": 428,
+ "coverage_pct": 100.0,
+ "gap_sentences": [],
+ "segments": [
+  {
+   "segment": 1,
+   "segment_name": "S1",
+   "batches": [
+    1,
+    15
+   ],
+   "sentences": 428,
+   "range": [
+    "T24n1484_002_p0001_s001",
+    "T24n1484_002_p0087_s001"
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "idx": 1,
+   "batch": 1,
+   "sentence_id": "T24n1484_002_p0001_s001",
+   "title": "梵網經菩薩戒序"
+  },
+  {
+   "idx": 18,
+   "batch": 1,
+   "sentence_id": "T24n1484_002_p0003_s001",
+   "title": "梵網經盧舍那佛說菩薩心地戒品第十卷下"
+  },
+  {
+   "idx": 19,
+   "batch": 1,
+   "sentence_id": "T24n1484_002_p0004_s001",
+   "title": "後秦龜茲國三藏鳩摩羅什譯"
+  },
+  {
+   "idx": 428,
+   "batch": 15,
+   "sentence_id": "T24n1484_002_p0087_s001",
+   "title": "梵網經盧舍那佛說菩薩心地戒品第十之下"
+  }
+ ],
+ "term_batches": {
+  "菩薩戒": [
+   1,
+   3,
+   4,
+   7,
+   8,
+   12,
+   14
+  ],
+  "十重": [
+   2,
+   3,
+   6,
+   11,
+   12,
+   14
+  ],
+  "四十八輕": [
+   4,
+   11,
+   12,
+   14
+  ],
+  "懺悔": [
+   1,
+   5,
+   8,
+   12
+  ],
+  "布薩": [
+   5,
+   11
+  ],
+  "孝順": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   10,
+   13,
+   14
+  ],
+  "慈悲": [
+   3,
+   5,
+   6
+  ],
+  "殺生": [
+   3,
+   6,
+   7,
+   9
+  ],
+  "妄語": [
+   3
+  ],
+  "酤酒": [
+   3
+  ],
+  "波羅夷": [
+   3,
+   4
+  ],
+  "輕垢": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "受戒": [
+   8,
+   11,
+   12
+  ],
+  "佛性": [
+   2,
+   3,
+   4,
+   7,
+   8,
+   14
+  ]
+ }
+}
