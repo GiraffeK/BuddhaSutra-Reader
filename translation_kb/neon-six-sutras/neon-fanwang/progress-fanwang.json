@@ -9,7 +9,7 @@
  "start_batch": 1,
  "total_batches": 15,
  "total_sentences_to_translate": 428,
- "state": "reworking",
+ "state": "awaiting_checkpoint",
  "current_segment": 1,
  "last_msg_read": 6,
  "read_msgs": [
@@ -37,7 +37,10 @@
      "C": 0,
      "R": 0
     },
-    "submitted_at": "2026-12-25T21:15:00+08:00"
+    "submitted_at": "2026-12-25T21:30:00+08:00",
+    "rework_round": 1,
+    "rework_batches": [1, 2, 3, 5, 6],
+    "batch_006_full_audit": "全批30句逐句回對本句摘錄核查完畢：修正 p0033_s002 超出摘錄歸屬（刪去違慈行義/七眾同犯，只留本句勝莊四緣成犯判釋）；補齊 p0032_s004、p0033_s005、p0035_s002、p0035_s003、p0036_s002、p0036_s003、p0038_s002、p0039_s004、p0039_s005 主張對應引據，修正 p0037_s004 引據起句完整性與 p0036_s003 六親詞條對位，刪除 p0038_s002 未窮舉「十門」總名與全批版本考流程語；餘句均無借鄰戒判釋或主張超出引據情事。"
    }
   }
  ],
@@ -47,24 +50,24 @@
    "status": "done",
    "output_file": "output/out-batch-001.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
+   "retries": 1,
+   "note": "第6號裁決返工完成：修正 p0006_s004 十世界海明言註疏未列全目，刪版本考流程語；閘門 A=0/C=0/R=0"
   },
   "002": {
    "segment": 1,
    "status": "done",
    "output_file": "output/out-batch-002.json",
    "self_check": "pass",
-   "retries": 1,
-   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
+   "retries": 2,
+   "note": "第6號裁決返工完成：修正 p0006_s008/s010、p0007_s002/s010、p0008_s001 列舉（補十大願/身七支/變化身、刪出家十義總名、明言十禪定/十金剛/十忍未列全目），刪版本考與諸本；閘門 A=0/C=0/R=0"
   },
   "003": {
    "segment": 1,
    "status": "done",
    "output_file": "output/out-batch-003.json",
    "self_check": "pass",
-   "retries": 1,
-   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
+   "retries": 2,
+   "note": "第6號裁決返工完成：補全 p0010_s002 十地詞條、p0010_s007 七逆與八部鬼神、p0015_s003 妄語十罪與引據、修正 p0014_s004 六親詞條，刪版本考與諸本；閘門 A=0/C=0/R=0"
   },
   "004": {
    "segment": 1,
@@ -79,16 +82,16 @@
    "status": "done",
    "output_file": "output/out-batch-005.json",
    "self_check": "pass",
-   "retries": 1,
-   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
+   "retries": 2,
+   "note": "第6號裁決返工完成：補全 p0025_s002 七眾、p0026_s002 三淨肉、p0028_s002 沙彌十戒與七逆（刪詳見後文），刪版本考與諸本；閘門 A=0/C=0/R=0"
   },
   "006": {
    "segment": 1,
    "status": "done",
    "output_file": "output/out-batch-006.json",
    "self_check": "pass",
-   "retries": 1,
-   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
+   "retries": 2,
+   "note": "第6號裁決返工完成：修正 p0033_s002 虛構歸屬並完成全批30句逐句回對自查（補齊9句引據、修正六親詞條、刪版本考與諸本）；閘門 A=0/C=0/R=0"
   },
   "007": {
    "segment": 1,
@@ -164,13 +167,13 @@
   }
  },
  "status": {
-  "state": "working",
+  "state": "waiting_verdict",
   "sutra": "梵網經菩薩戒本",
   "segment": 1,
-  "translated_batches": "001-015（返工第1、2、3、5、6批）",
-  "waiting_for": "",
+  "translated_batches": "001-015（返工第1、2、3、5、6批已上傳）",
+  "waiting_for": "梵網經菩薩戒本返工複驗裁決（序號 > 6）",
   "question": "",
   "model_report": "Gemini Medium",
-  "updated_at": "2026-12-25T21:20:00+08:00"
+  "updated_at": "2026-12-25T21:30:00+08:00"
  }
 }
