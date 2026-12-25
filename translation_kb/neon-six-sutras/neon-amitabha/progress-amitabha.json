@@ -9,7 +9,7 @@
  "start_batch": 1,
  "total_batches": 4,
  "total_sentences_to_translate": 116,
- "state": "running",
+ "state": "awaiting_checkpoint",
  "current_segment": 1,
  "last_msg_read": 2,
  "read_msgs": [
@@ -24,52 +24,59 @@
     1,
     4
    ],
-   "status": "in_progress",
-   "checkpoint": null
+   "status": "checkpoint",
+   "checkpoint": {
+    "state": "CHECKPOINT",
+    "segment": 1,
+    "batches": "001-004",
+    "done": 4,
+    "failed": [],
+    "awaiting": "法智三層門驗收"
+   }
   }
  ],
  "batches": {
   "001": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-001.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
   },
   "002": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+   "status": "done",
+   "output_file": "output/out-batch-002.json",
+   "self_check": "pass",
+   "retries": 1,
+   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
   },
   "003": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-003.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
   },
   "004": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-004.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "自檢通過，歸屬閘門 A=0/C=0/R=0"
   }
  },
  "status": {
-  "state": "working",
+  "state": "waiting_verdict",
   "sutra": "佛說阿彌陀經",
   "segment": 1,
-  "translated_batches": "",
-  "waiting_for": "",
+  "translated_batches": "001-004",
+  "waiting_for": "佛說阿彌陀經整部裁決（序號 > 2）",
   "question": "",
   "model_report": "Gemini Medium",
-  "updated_at": "2026-12-25T19:29:00+08:00"
+  "updated_at": "2026-12-25T19:45:00+08:00"
  }
 }
