@@ -18365,7 +18365,7 @@
       "sentence_id": "T10n0279_029_p0016_s007",
       "source_text": "業不違報，報不違業；",
       "source_hash": "sha256:d0df2ae064c4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18426,6 +18426,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "業不違背果報，果報不違背業；",
+            "colloquial_translation": "業和它帶來的果報不相矛盾，果報也不和業相衝突；",
+            "dharma_analysis": "在思心與境界無違之後，此舉業與報。澄觀《大方廣佛華嚴經疏》於事事無違中標「五業報」，以業與報為一對。業能招報、報必由業，雖菩薩不著一法，因果之相酬仍不紊亂。",
+            "terms": [
+              {
+                "term": "業報",
+                "explanation": "所造之業與所招之果。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18433,7 +18458,7 @@
       "sentence_id": "T10n0279_029_p0016_s008",
       "source_text": "業不違業道，業道不違業；",
       "source_hash": "sha256:d47f09542192",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18486,6 +18511,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "業不違背業道，業道不違背業；",
+            "colloquial_translation": "業和造業的途徑不相違背，途徑也不和業相違背；",
+            "dharma_analysis": "業與業道是正助一對。澄觀《大方廣佛華嚴經疏》云「行前之思方便造業，但名為業」，而思所發起的身口意行名為業道，因其為思所遊履。一是意業之思，一是所行之迹，本末相資，故不相違。",
+            "terms": [
+              {
+                "term": "業道",
+                "explanation": "思所遊履的身口意行為。"
+              },
+              {
+                "term": "方便",
+                "explanation": "此處指行前預備造業之思。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18493,7 +18543,7 @@
       "sentence_id": "T10n0279_029_p0016_s009",
       "source_text": "法性不違相，法相不違性；",
       "source_hash": "sha256:3fed79d0e653",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18558,6 +18608,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "諸法的體性不違背諸法的相狀，諸法的相狀不違背體性；",
+            "colloquial_translation": "事物的本質和外在樣子不矛盾，外在樣子也不和本質矛盾；",
+            "dharma_analysis": "由事事之對進至事理之對。澄觀《大方廣佛華嚴經疏》釋云「性不違相者，理能成事故」，「相不違性者，事能顯理故」。性是理、相是事：理不在事外，故能成事；事不離理，故能顯理。二者不須捨一取一。",
+            "terms": [
+              {
+                "term": "法性",
+                "explanation": "諸法本然的體性，不生不滅、平等寂滅，如虛空無相。"
+              },
+              {
+                "term": "法相",
+                "explanation": "諸法顯現的相狀差別，依因緣而有種種形色名相。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18565,7 +18640,7 @@
       "sentence_id": "T10n0279_029_p0016_s010",
       "source_text": "法生不違性，法性不違生；",
       "source_hash": "sha256:b8bd8674999e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18622,6 +18697,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_gangyao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "諸法的生起不違背諸法的體性，體性也不違背生起；",
+            "colloquial_translation": "萬物的產生和它們的本性不相矛盾，本性也不妨礙萬物產生；",
+            "dharma_analysis": "前句以性相對說，此句以生與性對說，就四相中略舉生之一相。憨山德清《大方廣佛華嚴經綱要》以此二對為事理無違。生是緣起之事，性是不生之理；即生而性不改，即性而生不礙。",
+            "terms": [
+              {
+                "term": "法生",
+                "explanation": "諸法緣起生相。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18629,7 +18725,7 @@
       "sentence_id": "T10n0279_029_p0016_s011",
       "source_text": "剎平等不違眾生平等，眾生平等不違剎平等；",
       "source_hash": "sha256:174fa6dd77ce",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18686,6 +18782,32 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao",
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "國土的平等不違背眾生的平等，眾生的平等不違背國土的平等；",
+            "colloquial_translation": "國土的平等和眾生的平等互不妨礙，反過來也一樣；",
+            "dharma_analysis": "自此「平等」二字兩邊並舉，是理與理相望。澄觀《大方廣佛華嚴經疏》云「三理理無違三對：一依正、二人法、三能所。」此句即依正一對：剎之平等與眾生之平等皆是無性之理，李通玄《新華嚴經論》（輔參）謂「此約理無淨穢。」理既無二，故不相違。",
+            "terms": [
+              {
+                "term": "剎平等",
+                "explanation": "國土於理無淨穢高下。"
+              },
+              {
+                "term": "依正",
+                "explanation": "依報與正報，即所居國土與能居身心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18693,7 +18815,7 @@
       "sentence_id": "T10n0279_029_p0016_s012",
       "source_text": "一切眾生平等不違一切法平等，一切法平等不違一切眾生平等；",
       "source_hash": "sha256:c890fb8b42db",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18749,6 +18871,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "一切眾生的平等不違背一切法的平等，一切法的平等不違背一切眾生的平等；",
+            "colloquial_translation": "所有眾生的平等和所有事物的平等彼此不矛盾；",
+            "dharma_analysis": "依正之後言人法。眾生平等就能受之有情說，一切法平等就所依之法說，合之即澄觀《大方廣佛華嚴經疏》所舉理理三對中的「二人法」。人不離法而有，法待人而顯；於無性處看，二種平等本非兩事，故往復言之皆無乖違。",
+            "terms": [
+              {
+                "term": "人法",
+                "explanation": "有情與諸法。"
+              },
+              {
+                "term": "依正",
+                "explanation": "依報與正報，即所居國土與能居身心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18756,7 +18903,7 @@
       "sentence_id": "T10n0279_029_p0016_s013",
       "source_text": "離欲際平等不違一切眾生安住平等，一切眾生安住平等不違離欲際平等；",
       "source_hash": "sha256:1b1944438a1b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18817,6 +18964,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "離欲之際的平等不違背一切眾生安住的平等，一切眾生安住的平等不違背離欲之際的平等；",
+            "colloquial_translation": "遠離欲望那個究竟處的平等，和眾生所安住的平等並不衝突；",
+            "dharma_analysis": "理理第三對為能所。澄觀《大方廣佛華嚴經疏》云「證離欲際即所證理，眾生安住即能證智，智冥於理故二無違。」離欲際是所證，眾生安住是能證；能證契入所證，不存能所之隔，所以平等與平等相即。此對既畢，法法相望之無違亦周。",
+            "terms": [
+              {
+                "term": "離欲際",
+                "explanation": "遠離貪欲的究竟邊際，指所證真理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18824,7 +18992,7 @@
       "sentence_id": "T10n0279_029_p0016_s014",
       "source_text": "過去不違未來，未來不違過去；",
       "source_hash": "sha256:0a5cf217c809",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18877,6 +19045,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_gangyao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "過去不違背未來，未來不違背過去；",
+            "colloquial_translation": "過去和未來不相妨礙，未來也不和過去相妨礙；",
+            "dharma_analysis": "法法相望已竟，改就時間而論。憨山德清《大方廣佛華嚴經綱要》云「明世世無違」。過去已滅、未來未至，似相阻隔；然三世同一法性，前因能引後果，後果不壞前因，往來兩望皆無所礙。",
+            "terms": [
+              {
+                "term": "世",
+                "explanation": "時間之過去、現在、未來。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18884,7 +19073,7 @@
       "sentence_id": "T10n0279_029_p0016_s015",
       "source_text": "過去、未來不違現在，現在不違過去、未來；",
       "source_hash": "sha256:e30527b1fbf7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18937,6 +19126,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "過去、未來不違背現在，現在不違背過去、未來；",
+            "colloquial_translation": "過去和未來不妨礙現在，現在也不妨礙過去和未來；",
+            "dharma_analysis": "上句以過未相望，此句合過未二者以望現在，澄觀《大方廣佛華嚴經疏》所謂「次二對世世無違」即指此二。現在依過去而起、為未來所依，三者相由而立；離其一則餘二不成，故不相違。",
+            "terms": [
+              {
+                "term": "相由",
+                "explanation": "互為依待而成立。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18944,7 +19154,7 @@
       "sentence_id": "T10n0279_029_p0016_s016",
       "source_text": "世平等不違佛平等，佛平等不違世平等；",
       "source_hash": "sha256:96e7d1ca9444",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19001,6 +19211,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "時世的平等不違背佛的平等，佛的平等不違背時世的平等；",
+            "colloquial_translation": "三世時間的平等和諸佛的平等互不矛盾；",
+            "dharma_analysis": "三世既無相違，遂以三世之平等望佛之平等。澄觀《大方廣佛華嚴經疏》判為「次一對世法無違」：世是所歷之時，佛是所覺之人。佛出現於三世而不為時所限，時中有佛而不改其平等，二義相成。",
+            "terms": [
+              {
+                "term": "世法無違",
+                "explanation": "時世與覺法兩不相礙。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19008,7 +19239,7 @@
       "sentence_id": "T10n0279_029_p0016_s017",
       "source_text": "菩薩行不違一切智，一切智不違菩薩行。",
       "source_hash": "sha256:548f7450dd67",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19068,6 +19299,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "菩薩的行持不違背一切智，一切智不違背菩薩的行持。",
+            "colloquial_translation": "菩薩的修行和佛的圓滿智慧並不衝突，佛智也不排斥菩薩行。",
+            "dharma_analysis": "末後一對歸到因果。澄觀《大方廣佛華嚴經疏》云「後一因果無違即是總結。」菩薩行是因，一切智是果；修因不外求果，得果不廢因行。前此諸對無違，皆以此一對收束：所以迴向眾行，正為與佛智相應。",
+            "terms": [
+              {
+                "term": "一切智",
+                "explanation": "佛果圓滿之智。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19075,7 +19331,7 @@
       "sentence_id": "T10n0279_029_p0017_s001",
       "source_text": "「佛子！",
       "source_hash": "sha256:730f4440069a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19121,6 +19377,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "「佛子啊！",
+            "colloquial_translation": "「各位佛子啊！",
+            "dharma_analysis": "緊承菩薩行與一切智互不相違之語，經中呼告在會大眾。因果無違是上來諸對的歸結，聽者於此稍作停駐，可知修因與證果本在一條路上，以「佛子」相稱亦示其有分於此。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "呼在會菩薩之稱。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19128,7 +19407,7 @@
       "sentence_id": "T10n0279_029_p0017_s002",
       "source_text": "菩薩摩訶薩如是迴向時，得業平等，得報平等，得身平等，得方便平等，得願平等，得一切眾生平等，得一切剎平等，得一切行平等，得一切智平等，得三世諸佛平等；",
       "source_hash": "sha256:79118f963908",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19193,6 +19472,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_gangyao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "大菩薩像這樣迴向的時候，得到業的平等，得到果報的平等，得到身的平等，得到方便的平等，得到誓願的平等，得到一切眾生的平等，得到一切國土的平等，得到一切行持的平等，得到一切智的平等，得到三世諸佛的平等；",
+            "colloquial_translation": "大菩薩這樣回向時，在行為、果報、身體、方法、願力、眾生、國土、修行、智慧、三世諸佛這些方面，都證得平等；",
+            "dharma_analysis": "會違之後言相盡平等。憨山德清《大方廣佛華嚴經綱要》判此下為「相盡平等德」，分二節，此初節為「得離相平等益」。所得凡十項：業、報、身三者是能作與所受；方便、願、行是修因；眾生與剎是所化之境；一切智與三世諸佛是所趣之果。因果、能所皆歸於平等，正是離相之益。",
+            "terms": [
+              {
+                "term": "相盡",
+                "explanation": "分別之相銷盡。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19200,7 +19504,7 @@
       "sentence_id": "T10n0279_029_p0017_s003",
       "source_text": "得承事一切諸佛，得供養一切菩薩，得種一切善根，得滿一切大願，得教化一切眾生，得了知一切業，得承事供養一切善知識，得入一切清淨眾會道場，得通達一切正教，得成滿一切白法。",
       "source_hash": "sha256:3fd69b00818c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19276,6 +19580,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_gangyao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "得以承事一切諸佛，得以供養一切菩薩，得以種植一切善根，得以圓滿一切大願，得以教化一切眾生，得以了知一切業，得以承事供養一切善知識，得以進入一切清淨的眾會道場，得以通達一切正教，得以成就圓滿一切清白之法。",
+            "colloquial_translation": "能侍奉所有佛，供養所有菩薩，培植所有善根，圓滿所有大願，教化所有眾生，明白一切業，侍奉供養所有善知識，參加所有清淨法會，通曉所有正法，成就一切善法。",
+            "dharma_analysis": "離相平等之後，諸行宛然不廢。憨山德清《大方廣佛華嚴經綱要》判「承事一切諸佛」以下為「明得不壞諸相益」。十事中，於上承事諸佛、供養菩薩與善知識，於下教化眾生，於自身種善根、滿大願、知業、入道場、通正教、成白法。相盡而不壞相，故前說業平等，此仍須了知一切業。",
+            "terms": [
+              {
+                "term": "白法",
+                "explanation": "清淨善法。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "道場",
+                "explanation": "修道或成道之處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19283,7 +19616,7 @@
       "sentence_id": "T10n0279_029_p0018_s001",
       "source_text": "「佛子！",
       "source_hash": "sha256:730f4440069a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19329,6 +19662,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "「佛子啊！",
+            "colloquial_translation": "「各位佛子啊！",
+            "dharma_analysis": "承事諸佛乃至成滿白法的十種利益剛剛說完，又稱大眾為「佛子」。利益既廣，聽者易生貪慕之心；一聲呼喚使人回到聽法本分，知此諸益從離相迴向中得，非求而可得。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "呼在會菩薩之稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19336,7 +19688,7 @@
       "sentence_id": "T10n0279_029_p0018_s002",
       "source_text": "是為菩薩摩訶薩第七等隨順一切眾生迴向。",
       "source_hash": "sha256:bfb14e2a4f89",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19396,6 +19748,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "這就是大菩薩第七種平等隨順一切眾生的迴向。",
+            "colloquial_translation": "以上所說，就是大菩薩的第七種迴向，叫作平等地隨順所有眾生的迴向。",
+            "dharma_analysis": "利益與成就諸句至此，經以名目作結。澄觀《大方廣佛華嚴經疏》釋此名云「等即平等，通於能所。」又謂「所順眾生無相平等」，能隨順之心智亦照平等。所順、能順兩邊俱平，故名為等隨順；非俯就眾生，乃是無相相順。",
+            "terms": [
+              {
+                "term": "等隨順",
+                "explanation": "以平等心隨順眾生。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19403,7 +19776,7 @@
       "sentence_id": "T10n0279_029_p0018_s003",
       "source_text": "菩薩摩訶薩成就此迴向，則能摧滅一切魔怨，拔諸欲刺，得出離樂，住無二性，具大威德，救護眾生，為功德王；",
       "source_hash": "sha256:2d491a82afb9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19483,6 +19856,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "大菩薩成就這種迴向，就能夠摧毀消滅一切魔怨，拔除各種欲望的毒刺，得到出離的快樂，安住於無二的體性，具備大威德，救護眾生，成為功德之王；",
+            "colloquial_translation": "大菩薩修成這種回向，就能打敗一切魔障，拔掉欲望這根刺，嘗到解脫的快樂，安住在不分別的本性中，威德廣大，救護眾生，是功德中的王者；",
+            "dharma_analysis": "名目既定，乃言位果。澄觀《大方廣佛華嚴經疏》分此段二十一句：首尾為牒前與總結，中間攝為九果。本句所舉，先是「一斷染果，降魔冤，謂止惡緣拔欲刺，斷惡因也」；次出離樂與無二性為入證果；具大威德為益生果；救護眾生、為功德王為內外超勝果。斷惡、證理、利生與內德外用次第分明。",
+            "terms": [
+              {
+                "term": "欲刺",
+                "explanation": "貪欲如刺，傷人而難拔。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19490,7 +19884,7 @@
       "sentence_id": "T10n0279_029_p0018_s004",
       "source_text": "神足無礙，往一切剎，入寂滅處；",
       "source_hash": "sha256:fdb979a5462c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19550,6 +19944,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "神足沒有障礙，能前往一切國土，進入寂滅之處；",
+            "colloquial_translation": "他的神通行動毫無阻礙，能到任何世界，又能安住於寂靜涅槃；",
+            "dharma_analysis": "功德王之後言神用。澄觀《大方廣佛華嚴經疏》以「往一切」以下為寂用無礙果：往一切剎是用，入寂滅處是寂。一般以為入寂則不起用、起用則離寂，此果二者並舉，身遍諸剎而心不動，故云無礙。",
+            "terms": [
+              {
+                "term": "神足",
+                "explanation": "行動自在無礙的神通。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19557,7 +19972,7 @@
       "sentence_id": "T10n0279_029_p0018_s005",
       "source_text": "具一切身，成菩薩行，於諸行願心得自在，分別了知一切諸法，悉能遍生一切佛剎；",
       "source_hash": "sha256:658fb22e873b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19617,6 +20032,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "具備一切身相，成就菩薩的行持，對各種行願心得自在，分別明了地知道一切諸法，全都能夠普遍受生於一切佛國土；",
+            "colloquial_translation": "他能現出各種身形，成就菩薩的修行，對一切行願都能自在做主，清楚分辨一切法，能在所有佛國中現身受生；",
+            "dharma_analysis": "寂用之後，澄觀《大方廣佛華嚴經疏》判「具一切」以下為行願廣大果、「分別」以下為智通殊勝果。前者三事：具身、成行、於行願得自在；後者二事：了知諸法、遍生佛剎。身與行願是能行之具，智與受生是所顯之用。",
+            "terms": [
+              {
+                "term": "心得自在",
+                "explanation": "心能隨意運用而無拘礙。"
+              },
+              {
+                "term": "佛剎",
+                "explanation": "一佛所教化的國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19624,7 +20064,7 @@
       "sentence_id": "T10n0279_029_p0018_s006",
       "source_text": "得無礙耳，聞一切剎所有音聲；",
       "source_hash": "sha256:89b4c1add14c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19676,6 +20116,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "得到無障礙的耳根，聽聞一切國土中的所有音聲；",
+            "colloquial_translation": "他得到沒有阻隔的聽力，所有世界裡的一切聲音都能聽到；",
+            "dharma_analysis": "遍生佛剎之後言根用。澄觀《大方廣佛華嚴經疏》以「得無礙」以下為見聞自在果，此句是聞邊。音聲兼佛之說法與眾生之呼求，無礙者遠近皆達；聞法以自益，聞聲以救物，二用俱在一耳根中。",
+            "terms": [
+              {
+                "term": "無礙耳",
+                "explanation": "聽聞無所障隔的耳根。"
+              },
+              {
+                "term": "剎",
+                "explanation": "國土、世界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19683,7 +20148,7 @@
       "sentence_id": "T10n0279_029_p0018_s007",
       "source_text": "得淨慧眼，見一切佛未甞暫捨；",
       "source_hash": "sha256:0dfe337f891a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19735,6 +20200,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "得到清淨的智慧之眼，看見一切諸佛未曾暫時捨離；",
+            "colloquial_translation": "他得到清淨的慧眼，能一直看見諸佛，片刻也不離開；",
+            "dharma_analysis": "耳能遍聞，次言眼能常見，二句合為見聞自在。淨慧眼非肉眼之明，乃以智觀佛：佛之色身隨緣有隱顯，以慧眼見者不隨隱顯而斷，故云未嘗暫捨。常見佛故不忘所學，是修行不退之緣。",
+            "terms": [
+              {
+                "term": "淨慧眼",
+                "explanation": "離染清淨、能照真實的智慧之眼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19742,7 +20226,7 @@
       "sentence_id": "T10n0279_029_p0018_s008",
       "source_text": "於一切境界，成就善根，心無高下；",
       "source_hash": "sha256:8f1e2d40d303",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19798,6 +20282,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "對一切境界，成就善根，心中沒有高下分別；",
+            "colloquial_translation": "面對任何情況都能培養善根，心裡不分高低貴賤；",
+            "dharma_analysis": "見聞既廣，所對境界紛繁。澄觀《大方廣佛華嚴經疏》謂自「於一切境」以下為修行具足果，分初成就、後無得兩層，此句屬成就。遇勝境不高舉，遇劣境不下視，心平則善根無處不生，亦合等隨順之名。",
+            "terms": [
+              {
+                "term": "高下",
+                "explanation": "分別境界勝劣而生的取捨。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19805,7 +20310,7 @@
       "sentence_id": "T10n0279_029_p0018_s009",
       "source_text": "於一切法，得無所得。",
       "source_hash": "sha256:60014c412596",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19857,6 +20362,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "對一切諸法，得到無所得。",
+            "colloquial_translation": "對一切事物，體會到其實並沒有什麼可以抓取的。",
+            "dharma_analysis": "成就之後即言無得。澄觀《大方廣佛華嚴經疏》所謂「初成就、後無得」，此句當其後者。善根雖已成就，於法不起能得所得之見；若自以為有所得，心又生高下。無所得是智的究竟，也使前面諸果不成執著之資。",
+            "terms": [
+              {
+                "term": "無所得",
+                "explanation": "不執有能得與所得。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19864,7 +20390,7 @@
       "sentence_id": "T10n0279_029_p0018_s010",
       "source_text": "菩薩摩訶薩以一切善根，等隨順一切眾生，如是迴向。」",
       "source_hash": "sha256:a52ed6eb4e53",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19916,6 +20442,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "大菩薩以一切善根，平等隨順一切眾生，像這樣迴向。」",
+            "colloquial_translation": "大菩薩就是拿一切善根，平等地隨順所有眾生，這樣來回向。」",
+            "dharma_analysis": "長行至此總束。澄觀《大方廣佛華嚴經疏》所分位果二十一句中，末一句即是總結。以一切善根者，所迴不揀大小；等隨順一切眾生者，所向不分親疏；如是迴向者，指前文所說之法。三語收盡一迴向之要。",
+            "terms": [
+              {
+                "term": "如是迴向",
+                "explanation": "依前所說的方式迴向。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19923,7 +20470,7 @@
       "sentence_id": "T10n0279_029_p0019_s001",
       "source_text": "爾時，金剛幢菩薩承佛神力，普觀十方而說頌言：",
       "source_hash": "sha256:b07a2cc52277",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19983,6 +20530,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "那時候，金剛幢菩薩承受佛的威神之力，普遍觀察十方而說偈頌道：",
+            "colloquial_translation": "這時金剛幢菩薩靠著佛的神力，向四面八方看了一遍，用偈頌說：",
+            "dharma_analysis": "長行既畢，改用偈頌重宣。說頌之前先言承佛神力，見所說非出己意；普觀十方者，觀當機之眾遍於諸方，所頌之法亦遍被之。偈頌文約義豐，便於誦持，使前段廣說之義可以握要而記。",
+            "terms": [
+              {
+                "term": "頌",
+                "explanation": "以韻句重說法義的偈。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19990,7 +20556,7 @@
       "sentence_id": "T10n0279_029_p0020_s001",
       "source_text": "「菩薩所作諸功德，微妙廣大甚深遠，乃至一念而修行，悉能迴向無邊際。",
       "source_hash": "sha256:b4b1f67d21c2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20050,6 +20616,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "「菩薩所作的各種功德，微妙廣大而且極為深遠，即使只是在一念之間修行，也全都能迴向到無邊無際。",
+            "colloquial_translation": "「菩薩所做的功德，精妙、廣大又深遠，哪怕只是一念間的修行，也能全部回向到無窮無盡。",
+            "dharma_analysis": "開頭四句總歎功德與迴向之量。微妙言其難測，廣大言其多，甚深遠言其理深而時長。一念之行本極短促，以迴向故遍於無邊，可知功德大小不定於所作之久暫，而定於所向之寬狹。",
+            "terms": [
+              {
+                "term": "無邊際",
+                "explanation": "迴向所及沒有界限。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20057,7 +20642,7 @@
       "sentence_id": "T10n0279_029_p0020_s002",
       "source_text": "菩薩所有資生具，種種豐盈無限億，香象寶馬以駕車，衣服珍財悉殊妙。",
       "source_hash": "sha256:90fa6fc1b147",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20109,6 +20694,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "菩薩所擁有的生活資具，種種豐盛充足無限億數，香象寶馬用來駕車，衣服珍寶財物全都殊勝美妙。",
+            "colloquial_translation": "菩薩擁有的各種用品多得數不清：大象寶馬拉的車、衣服、珍寶，樣樣精美。",
+            "dharma_analysis": "總歎之後舉所施之物。資生具者養生所需，億數言其豐；象馬車乘、衣服珍財舉其貴重者。菩薩不以豐盈自奉，備此諸物正為施人。財物愈妙而能捨，愈見其心不住於財。所列由車乘及於衣財，皆身外可施之物。",
+            "terms": [
+              {
+                "term": "資生具",
+                "explanation": "維持生活的用具財物。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20116,7 +20724,7 @@
       "sentence_id": "T10n0279_029_p0020_s003",
       "source_text": "或以頭目并手足，或持身肉及骨髓，悉遍十方無量剎，普施一切令充遍。",
       "source_hash": "sha256:fe4b9aabb137",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20172,6 +20780,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "或者用頭、眼睛和手腳，或者拿身上的肉以及骨髓，普遍遍及十方無量國土，普遍施捨給一切使其周遍充足。",
+            "colloquial_translation": "有時捨出頭、眼、手腳，有時捨出身肉骨髓，在十方無數世界裡普遍布施，讓大家都得到滿足。",
+            "dharma_analysis": "外財之後言內施。頭目手足、肉血骨髓皆身之所有，捨之難於捨財。經言悉遍十方無量剎、令充遍，施心不限一方一人。前言以資生具施，此言以身施，內外二施俱入迴向。身施最難，故說之於物施之後。",
+            "terms": [
+              {
+                "term": "內施",
+                "explanation": "以自身肢體血肉布施。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20179,7 +20806,7 @@
       "sentence_id": "T10n0279_029_p0020_s004",
       "source_text": "無量劫中所修習，一切功德盡迴向，為欲救度諸群生，其心畢竟不退轉。",
       "source_hash": "sha256:eb33fff833a9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20235,6 +20862,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "在無量劫中所修習的一切功德全部迴向，為了想要救度各種眾生，他的心終究不會退轉。",
+            "colloquial_translation": "他把無數劫裡修成的功德全部回向出去，為的是救度眾生，這份心始終不退縮。",
+            "dharma_analysis": "物施、身施之外，又有長劫所積功德。功德盡迴向者不留少分自享；欲救度群生是迴向之的，心不退轉是迴向之堅。劫數無量而此心不改，見其悲願非一時激發。願力長久，是菩薩行與一時布施的分別。",
+            "terms": [
+              {
+                "term": "不退轉",
+                "explanation": "修行心志不後退。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20242,7 +20892,7 @@
       "sentence_id": "T10n0279_029_p0020_s005",
       "source_text": "菩薩為度眾生故，常修最勝迴向業，普令三界得安樂，悉使當成無上果。",
       "source_hash": "sha256:67dde082665e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20302,6 +20952,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "菩薩為了度脫眾生的緣故，常常修習最殊勝的迴向之業，普遍使三界得到安樂，全都能讓他們將來成就無上的果位。",
+            "colloquial_translation": "菩薩為了度化眾生，一直修持最殊勝的回向，讓三界眾生現在得安樂，將來都能成佛。",
+            "dharma_analysis": "此四句點明迴向為最勝業。所利者三界，所與者二：現得安樂，當成無上果。只與安樂則益在一時，只期佛果則緩不濟急；兩者兼及，方是為度眾生而修。常修言其不間斷。利樂與成佛二者相資而不相妨。",
+            "terms": [
+              {
+                "term": "無上果",
+                "explanation": "佛果。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20309,7 +20978,7 @@
       "sentence_id": "T10n0279_029_p0020_s006",
       "source_text": "菩薩普興平等願，隨其所集清淨業，悉以迴施諸群生，如是大誓終無捨。",
       "source_hash": "sha256:c1f70d3b22b4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20365,6 +21034,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "菩薩普遍發起平等的誓願，隨著自己所積集的清淨之業，全部迴轉施給各類眾生，像這樣的大誓願始終不捨棄。",
+            "colloquial_translation": "菩薩發下平等待人的大願，把自己積累的清淨善業全拿來送給眾生，這個大願到底都不放棄。",
+            "dharma_analysis": "此承迴向殊勝業之歎，言願、業、施三事。願是平等願，所施不擇人；業是清淨業，所迴不帶染；迴施諸群生是願之實行。終無捨者，不以時久而退，亦不因眾生難化而棄。不捨之語亦為全偈定下基調。",
+            "terms": [
+              {
+                "term": "迴施",
+                "explanation": "迴轉己之善根施與他人。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20372,7 +21060,7 @@
       "sentence_id": "T10n0279_029_p0020_s007",
       "source_text": "菩薩願力無限礙，一切世間咸攝受，如是迴向諸群生，未曾暫起分別心。",
       "source_hash": "sha256:b8e6b2c2edc3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20428,6 +21116,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "菩薩的願力沒有限礙，一切世間全都攝受，像這樣迴向給各類眾生，未曾有片刻生起分別之心。",
+            "colloquial_translation": "菩薩的願力沒有限制，整個世界都包容接納；回向給眾生時，從來沒有起過分別親疏的念頭。",
+            "dharma_analysis": "前言大誓不捨，此言願力之量。無限礙故一切世間咸在攝受之中，不遺一界一類。未曾暫起分別心，正是平等願的實處：所攝雖廣，若有親疏取捨，即非平等。量廣與心平二者相須。",
+            "terms": [
+              {
+                "term": "分別心",
+                "explanation": "於所緣起親怨高下之心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20435,7 +21142,7 @@
       "sentence_id": "T10n0279_029_p0020_s008",
       "source_text": "普願眾生智明了，布施持戒悉清淨，精進修行不懈廢，如是大誓無休息。",
       "source_hash": "sha256:e3ccb0f3ea74",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20491,6 +21198,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "普遍祝願眾生智慧明了，布施與持戒全都清淨，精進修行不鬆懈廢棄，像這樣的大誓願沒有休息。",
+            "colloquial_translation": "願所有眾生智慧通明，布施和持戒都清淨，勤奮修行不偷懶；這樣的大願從不停歇。",
+            "dharma_analysis": "此列願眾生所得之行：智明了居首，次舉施、戒、精進三度，皆以清淨不懈為要。施無智則成人天福，戒無智則成拘守，故以智明領之。菩薩之誓不息，乃因眾生之修未滿。故其誓亦無止期。",
+            "terms": [
+              {
+                "term": "不懈廢",
+                "explanation": "不鬆弛中止。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20498,7 +21228,7 @@
       "sentence_id": "T10n0279_029_p0020_s009",
       "source_text": "菩薩迴向到彼岸，普開清淨妙法門，智慧同於兩足尊，分別實義得究竟。",
       "source_hash": "sha256:89022cd90626",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20574,6 +21304,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "菩薩迴向到達彼岸，普遍開啟清淨微妙的法門，智慧等同於兩足尊，分別諸法的實義而得究竟。",
+            "colloquial_translation": "菩薩靠回向到達彼岸，為大家打開清淨美妙的佛法之門，智慧如同佛陀，把真實道理分析得透徹。",
+            "dharma_analysis": "四句言迴向之成就。到彼岸是自度，開法門是度他；智慧同於兩足尊，明其智不讓於佛；分別實義得究竟，是能辨諸法而不止於言詮。迴向非止積福，亦所以成就智慧。自他兩利，一偈兼之。",
+            "terms": [
+              {
+                "term": "兩足尊",
+                "explanation": "佛之尊號，於兩足有情中最尊。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20581,7 +21330,7 @@
       "sentence_id": "T10n0279_029_p0020_s010",
       "source_text": "菩薩言辭已通達，種種智慧亦如是，說法如理無障礙，而於其中心不著。",
       "source_hash": "sha256:4dbd3558dce0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20637,6 +21386,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "菩薩的言辭已經通達，種種智慧也是如此，依理說法沒有障礙，而在其中心不執著。",
+            "colloquial_translation": "菩薩說話表達已經圓熟，各種智慧也一樣，按道理講法毫無阻礙，心裡卻不黏著在上面。",
+            "dharma_analysis": "智慧既成，發之於辯。言辭通達是能說，智慧如是是所以能說，如理無礙是所說不謬，心不著是說而無說。辯才易生自矜，末句以不著收之，說法之功不成繫縛。此亦菩薩說法之儀範。",
+            "terms": [
+              {
+                "term": "如理",
+                "explanation": "契合道理。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20644,7 +21416,7 @@
       "sentence_id": "T10n0279_029_p0020_s011",
       "source_text": "常於諸法不作二，亦復不作於不二，於二不二並皆離，知其悉是語言道。",
       "source_hash": "sha256:d8c5ce453667",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20700,6 +21472,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "常常對諸法不作二的分別，也不作不二的執取，對二與不二一併遠離，知道它們全都是言語之道。",
+            "colloquial_translation": "他對一切事物不看成對立的兩樣，也不抓住「不二」這個說法，兩邊都放下，明白這些只是語言表達。",
+            "dharma_analysis": "不作二者離差別之執，不作不二者又離無差別之執。若以不二破二而守此不二，仍是一邊；故云二不二並皆離。末句指其所以：二與不二皆語言施設，循名取實則兩失。心無所住，言說方得自在。",
+            "terms": [
+              {
+                "term": "語言道",
+                "explanation": "言說安立的施設。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20707,7 +21498,7 @@
       "sentence_id": "T10n0279_029_p0020_s012",
       "source_text": "知諸世間悉平等，莫非心語一切業，眾生幻化無有實，所有果報從茲起。",
       "source_hash": "sha256:ef55f9e821ec",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20767,6 +21558,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "知道各種世間全都平等，無非是心與語言的一切業，眾生如同幻化沒有實體，所有的果報由此而起。",
+            "colloquial_translation": "他知道世間萬般其實平等，不過是心念和言語造作的業；眾生像幻影一樣並無實體，各種果報就從業裡生出來。",
+            "dharma_analysis": "離言之後觀世間。平等之故在於莫非心語諸業；眾生幻化無實，而果報宛然從此起。無實與有果報並說，言空不壞因果，言果不立實有。菩薩依此觀而迴向，所救者如幻而救不廢。知此則於眾生起悲而不起執。",
+            "terms": [
+              {
+                "term": "幻化",
+                "explanation": "如幻術所現，有相無實。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20774,7 +21588,7 @@
       "sentence_id": "T10n0279_029_p0020_s013",
       "source_text": "一切世間之所有，種種果報各不同，莫不皆由業力成，若滅於業彼皆盡。",
       "source_hash": "sha256:35d06ad63b64",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20826,6 +21640,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "一切世間所有的種種果報各不相同，無不都是由業力所成，如果業滅了，那些果報也就都窮盡。",
+            "colloquial_translation": "世上各種各樣不同的果報，沒有一樣不是業力造成的；業一消滅，這些果報也就跟著沒了。",
+            "dharma_analysis": "前句言果報從業起，此句就差別與息滅二面申之。果報萬殊由業力之異，非無因亦非他作；業盡則果盡，故知世間雖繁，其本可治。觀此者不怨境界，而於身口意上用功。此理亦為迴向能轉苦報之所據。",
+            "terms": [
+              {
+                "term": "業力",
+                "explanation": "業所具招果的勢能。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20833,7 +21666,7 @@
       "sentence_id": "T10n0279_029_p0020_s014",
       "source_text": "菩薩觀察諸世間，身口意業悉平等，亦令眾生住平等，猶如無等大聖尊。",
       "source_hash": "sha256:1bcb87847d30",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20889,6 +21722,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "菩薩觀察各種世間，身口意三業全都平等，也使眾生安住於平等，就像無可比等的大聖世尊。",
+            "colloquial_translation": "菩薩觀察世間，看到身、口、意的作為本性平等，也讓眾生安住在這份平等中，就像無與倫比的佛陀。",
+            "dharma_analysis": "既知果由業成，遂觀三業。身口意業悉平等者，不於業相中分勝劣自他；自住此觀，亦令眾生住之，是自利利他一事。大聖尊以平等智化物，菩薩所行即效法於佛。三業清淨，是平等之可驗處。",
+            "terms": [
+              {
+                "term": "無等",
+                "explanation": "無與倫比。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20896,7 +21752,7 @@
       "sentence_id": "T10n0279_029_p0020_s015",
       "source_text": "菩薩善業悉迴向，普令眾生色清淨，福德方便皆具足，同於無上調御士。",
       "source_hash": "sha256:882cb6721847",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20952,6 +21808,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "菩薩把善業全部迴向，普遍使眾生色身清淨，福德與方便全都具足，等同於無上調御士。",
+            "colloquial_translation": "菩薩把善業全部回向，讓眾生身體相貌清淨，福德和善巧方法樣樣齊備，像無上的佛陀一樣。",
+            "dharma_analysis": "此下所願漸就身相與福智言之。色清淨是報身之相，福德方便是修行之資，二者具足而同於佛。調御士喻佛善能調伏眾生；願眾生同之，不止令其得樂，且令其亦能調人。所願皆就眾生之受用言之。",
+            "terms": [
+              {
+                "term": "調御士",
+                "explanation": "佛之尊號，善調伏教化眾生者。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20959,7 +21838,7 @@
       "sentence_id": "T10n0279_029_p0020_s016",
       "source_text": "菩薩利益諸群生，功德大海盡迴向，願使威光特超世，得成雄猛大力身。",
       "source_hash": "sha256:239957a99f64",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21019,6 +21898,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "菩薩利益各類眾生，把如大海一般的功德全部迴向，祝願他們威德光明特別超出世間，得以成就雄猛大力之身。",
+            "colloquial_translation": "菩薩為利益眾生，把大海般的功德全都回向，希望大家威德超群，練成勇猛有力的身體。",
+            "dharma_analysis": "功德大海言其深廣，盡迴向言無所吝留。所願威光超世、雄猛大力身，是就荷擔佛法之資而言：身弱則難行難忍之事不能任，故願以大力，使堪修廣大行，非為與世爭勝。威力以利生為歸。",
+            "terms": [
+              {
+                "term": "雄猛",
+                "explanation": "勇健無畏。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21026,7 +21924,7 @@
       "sentence_id": "T10n0279_029_p0020_s017",
       "source_text": "凡所修習諸功德，願使世間普清淨，諸佛清淨無倫匹，眾生清淨亦如是。",
       "source_hash": "sha256:5aeb8f7342b8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21078,6 +21976,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "凡是所修習的各種功德，祝願使世間普遍清淨，諸佛的清淨無可比擬，眾生的清淨也是這樣。",
+            "colloquial_translation": "凡是修來的功德，都願它讓世界普遍清淨；諸佛的清淨無與倫比，希望眾生也能一樣清淨。",
+            "dharma_analysis": "前舉身相威力，此總歸清淨。願世間普清淨而以佛為準：佛清淨無倫匹，非人天垢染中之少淨；眾生亦如是者，期其究竟同佛，不以半途為足。清淨二字貫通依報與正報。此亦平等願之申說。",
+            "terms": [
+              {
+                "term": "無倫匹",
+                "explanation": "沒有可與比類者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21085,7 +22002,7 @@
       "sentence_id": "T10n0279_029_p0020_s018",
       "source_text": "菩薩於義得善巧，能知諸佛最勝法，以眾善業等迴向，願令庶品同如來。",
       "source_hash": "sha256:3a99a87889d3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21145,6 +22062,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "菩薩對於義理得到善巧，能夠知道諸佛最殊勝的法，把各種善業平等迴向，祝願使一切眾生同於如來。",
+            "colloquial_translation": "菩薩善於掌握義理，懂得諸佛最高深的法，把各種善業平等回向，願所有眾生都像如來一樣。",
+            "dharma_analysis": "迴向所以能令人同佛，以其先能知法。於義得善巧是解，知最勝法是證入之方，眾善平等迴向是行。庶品同如來是願之究竟：不為眾生別立次等之果，凡所迴向悉指佛果。解行願三者相貫。",
+            "terms": [
+              {
+                "term": "庶品",
+                "explanation": "眾生、眾類。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21152,7 +22092,7 @@
       "sentence_id": "T10n0279_029_p0020_s019",
       "source_text": "菩薩了知諸法空，一切世間無所有，無有造作及作者，眾生業報亦不失。",
       "source_hash": "sha256:2e41d28aa16d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21212,6 +22152,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "菩薩明了知道諸法皆空，一切世間沒有實有之物，沒有造作也沒有造作者，而眾生的業報也不失壞。",
+            "colloquial_translation": "菩薩明白一切事物本性是空，世間沒有實在的東西，沒有所做之事也沒有做事的主體，可是眾生的業報照樣不會落空。",
+            "dharma_analysis": "此四句空有並舉。法空、無所有、無作者，破實法與實我；末句業報不失，防撥無因果之見。若聞空而謂善惡無報，即墮斷滅。菩薩於此兩不偏廢，故能無所著而勤修迴向。迴向正依此不壞因果之理。",
+            "terms": [
+              {
+                "term": "作者",
+                "explanation": "執有主宰造業之我。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21219,7 +22182,7 @@
       "sentence_id": "T10n0279_029_p0020_s020",
       "source_text": "諸法寂滅非寂滅，遠離此二分別心，知諸分別是世見，入於正位分別盡。",
       "source_hash": "sha256:44883742a746",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21279,6 +22242,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "諸法寂滅又非寂滅，遠離這兩種分別之心，知道各種分別是世間之見，進入正位則分別都窮盡。",
+            "colloquial_translation": "事物本性寂靜，卻也不能執定說它寂靜；離開這兩頭的分別念頭，知道分別只是世俗看法，進入真正的證悟位置後分別就消盡了。",
+            "dharma_analysis": "上句言空而不失業報，此句更遣寂與非寂之見。執寂滅則廢緣起，執非寂滅則迷本性，二分別俱離。分別屬世見，非正位中所有；分別盡非昏然無知，乃不復以兩邊量法。此是前說無二之觀的歸處。",
+            "terms": [
+              {
+                "term": "正位",
+                "explanation": "證入無為真實之位。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21286,7 +22268,7 @@
       "sentence_id": "T10n0279_029_p0020_s021",
       "source_text": "如是真實諸佛子，從於如來法化生，彼能如是善迴向，世間疑惑悉除滅。",
       "source_hash": "sha256:84dc9463fa16",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21342,6 +22324,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "像這樣真實的各位佛子，從如來的法中化生，他能夠像這樣善巧迴向，世間的疑惑全都消除滅盡。",
+            "colloquial_translation": "這些名副其實的佛子，是從佛法裡孕育出來的，他們能這樣善於回向，使世人的疑惑全部消失。",
+            "dharma_analysis": "偈以稱歎能迴向之人作結。真實諸佛子者，非徒有名號，從如來法化生，言其慧命由法而得；能如是善迴向，是其行；世間疑惑悉除滅，是其利他之效。人、行、益三者相連，以收前偈之意。",
+            "terms": [
+              {
+                "term": "法化生",
+                "explanation": "由聞法悟解而得法身慧命。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21349,7 +22354,7 @@
       "sentence_id": "T10n0279_029_p0021_s001",
       "source_text": "大方廣佛華嚴經卷第二十九",
       "source_hash": "sha256:cabd81639719",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21396,6 +22401,27 @@
               {
                 "term": "等隨順一切眾生迴向",
                 "explanation": "十迴向的第七種，平等隨順一切眾生的迴向，本卷所說即此迴向。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "hanshan_gangyao"
+          ],
+          "created_at": "2026-12-26T00:25:32+08:00",
+          "content": {
+            "literal_translation": "以上為《大方廣佛華嚴經》的第二十九卷。",
+            "colloquial_translation": "以上是《大方廣佛華嚴經》第二十九卷。",
+            "dharma_analysis": "此為卷末尾題，標明第二十九卷至此終。經題七字，憨山德清《大方廣佛華嚴經綱要》謂「乃依人法喻因果以立名也」，每卷首尾舉之，使受持者知卷帙雖分，所讀皆一經之文，不因分卷而離其宗旨。",
+            "terms": [
+              {
+                "term": "卷",
+                "explanation": "經典分帙的單位。"
               }
             ]
           }
