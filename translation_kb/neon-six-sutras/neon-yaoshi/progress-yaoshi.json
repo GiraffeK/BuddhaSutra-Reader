@@ -9,10 +9,14 @@
  "start_batch": 1,
  "total_batches": 8,
  "total_sentences_to_translate": 227,
- "state": "not_started",
+ "state": "running",
  "current_segment": 1,
- "last_msg_read": 0,
- "read_msgs": [],
+ "last_msg_read": 3,
+ "read_msgs": [
+  1,
+  2,
+  3
+ ],
  "segments": [
   {
    "segment": 1,
@@ -21,7 +25,7 @@
     1,
     8
    ],
-   "status": "pending",
+   "status": "in_progress",
    "checkpoint": null
   }
  ],
@@ -92,13 +96,13 @@
   }
  },
  "status": {
-  "state": "waiting_input",
+  "state": "working",
   "sutra": "藥師琉璃光如來本願功德經",
   "segment": 1,
   "translated_batches": "",
-  "waiting_for": "前一部經裁決指示切換",
+  "waiting_for": "",
   "question": "",
-  "model_report": "Gemini Medium（待開工回報實際值）",
-  "updated_at": "2026-12-25T19:00:00+08:00"
+  "model_report": "Gemini Medium",
+  "updated_at": "2026-12-25T19:55:00+08:00"
  }
 }
