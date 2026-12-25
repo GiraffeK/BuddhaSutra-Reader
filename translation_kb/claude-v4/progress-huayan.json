@@ -2,10 +2,10 @@
  "sutra_id": "T10n0279",
  "sutra_name": "大方廣佛華嚴經",
  "version_id": "v4_claude_1",
- "state": "awaiting_verdict",
+ "state": "rework",
  "current_segment": "41",
  "queue_note": "Claude 佇列：妙法蓮華經完成後接大方廣佛華嚴經（使用者 2026-12-24 22:36 定案；2026-12-25 04:44 裁示等補完澄觀《鈔》摘錄再開工，摘錄已補完、任務包本機備妥）；驗收節奏第一輪單段驗品質、之後 10 段一輪（2026-12-24 附條件同意、量測成立）；開工由開工訊息觸發，未收到開工訊息前不得處理本經任何批次；主輔分工 2026-12-25 04:58 使用者定案：澄觀《疏》＋《鈔》與憨山《綱要》雙主註，李通玄合論降輔參",
- "last_msg_read": "100",
+ "last_msg_read": "101",
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -72,6 +72,13 @@
     "reported_at_verdict": "2026-12-25T19:36:28+08:00 接 msg-100 查得 claude-sonnet-5-6 / high，與指定相符",
     "reported_at_segment_start": "2026-12-25T19:36:28+08:00 第32段開工前查得 claude-sonnet-5-6 / high",
     "reported_at_upload": "2026-12-25T23:47:49+08:00 上傳前再查 claude-sonnet-5-6 / high，相符；本輪無模型切換（輪內曾發生對話脈絡自動壓縮，非模型切換）"
+   },
+   {
+    "segment": "32-41",
+    "rework_of": "msg-101",
+    "actual_model": "Sonnet 5.6",
+    "actual_effort": "High",
+    "reported_at_segment_start": "2026-12-26T00:02:09+08:00 接 msg-101 時查得 claude-sonnet-5-6 / high，與指定相符，改稿前回報"
    }
   ]
  },
@@ -17804,12 +17811,12 @@
   }
  },
  "status": {
-  "state": "waiting_verdict",
-  "segment": "第32-41段",
-  "batches_done": "621-820 整輪已上傳",
-  "waiting_for": "第32–41段驗收裁決（第101號起）",
+  "state": "working",
+  "segment": "第32-41段返工第754批",
+  "batches_done": "621-820 已上傳，754 返工中",
+  "waiting_for": "",
   "question": "",
-  "updated_at": "2026-12-25T23:47:49+08:00",
+  "updated_at": "2026-12-26T00:02:09+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
