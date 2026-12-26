@@ -1,0 +1,1274 @@
+{
+  "sutra_id": "T13n0412",
+  "batch_index": 1,
+  "prompt_version": "v4.1",
+  "entries": [
+    {
+      "sentence_id": "T13n0412_001_p0001_s001",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "唐朝時期，來自于闐國、通達三藏的沙門實叉難陀奉詔翻譯。",
+        "colloquial_translation": "這部經典是由唐代來自西域于闐國、精通經律論三藏的出家高僧實叉難陀所翻譯的。",
+        "dharma_analysis": "全經開卷首署譯主名銜，以昭傳譯淵源。清・靈椉《地藏本願經科註》詳釋三藏（經／定藏、律／戒藏、論／慧藏），指出實叉難陀意譯「學喜」，並讚其不稱法師而稱「沙門」（息心達本源），乃譯主之謙德；全經亦判為序分、正說分、流通分三段，下即展開首品序分。",
+        "terms": [
+          {
+            "term": "三藏",
+            "explanation": "佛教典籍總稱，即經藏（阿含／定藏）、律藏（毗尼／戒藏）、論藏（阿毗曇／慧藏），各含一切文理如庫藏。"
+          },
+          {
+            "term": "沙門",
+            "explanation": "梵語音譯，意為功勞、息心，指勤修佛道、平息妄心以達本源的出家修行者。"
+          },
+          {
+            "term": "實叉難陀",
+            "explanation": "唐代于闐國高僧，意譯「學喜」，曾應武則天迎請至洛陽重譯《華嚴經》並譯本經。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0005",
+          "quote": "阿含即定藏，毗尼即戒藏，阿毗曇即慧藏也。",
+          "supports": "釋三藏內涵為定、戒、慧三藏"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0005",
+          "quote": "然諸經譯人，皆云法師。今稱沙門者，譯主之謙德也。實叉難陀，唐翻學喜。",
+          "supports": "釋實叉難陀名義及自稱沙門之謙德"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0002_s001",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "第一品：忉利天宮顯現神通品。",
+        "colloquial_translation": "第一品：佛陀在忉利天宮展現不可思議神通的篇章。",
+        "dharma_analysis": "承接譯者署銜，標舉本經第一品品題，統攝全經序分。清・靈椉《地藏本願經科註》判序分為二：初為「通序」（又名證信序），乃諸經共有，具信、聞、時、主、處等五事以令生信；次為「別序」（發起序），別在發起本經正說。下即以「如是我聞」啟開證信序。",
+        "terms": [
+          {
+            "term": "忉利天宮",
+            "explanation": "欲界第二層天三十三天之宮殿，居須彌山頂，為帝釋天所居，佛陀曾升此為母說法。"
+          },
+          {
+            "term": "通序與別序",
+            "explanation": "佛經序分兩大結構：通序（證信序）為諸經共通，列信、聞、時、主、處等五事；別序（發起序）則為本經特有之緣起。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0011",
+          "quote": "初、通序，諸經皆有故。亦名證信序，有此五事，人方信故。",
+          "supports": "判通序（證信序）之名義與作用"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0011",
+          "quote": "二、爾時十方下，別序，別在此經故。亦名發起序，發起正說故。",
+          "supports": "判別序（發起序）之起訖與宗趣"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0003_s001",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "像這樣的話，是我親自聽聞的：",
+        "colloquial_translation": "這部經典的內容，是我阿難親自聽佛陀宣講的：",
+        "dharma_analysis": "緊接第一品題，正式進入通序開端。「如是」表信成就，指所傳經義如實不虛，堪為後世信受；「我聞」表聞成就，由結集者阿難表明乃親承佛語而非臆造，既斷眾生疑惑，亦彰佛法傳承有據。此四字確立聞法之信與聞兩大成就，下即敘說法之時、主、處與緣由。",
+        "terms": [
+          {
+            "term": "如是我聞",
+            "explanation": "佛經開首常語，「如是」為信成就，指所說法義如實無訛；「我聞」為聞成就，明結集者親聞於佛。"
+          }
+        ]
+      },
+      "citations": [],
+      "referenced_masters": [],
+      "insufficient_excerpt": true,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0004_s001",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "有一個時候，佛陀在忉利天，為母親摩耶夫人說法。",
+        "colloquial_translation": "有一回，佛陀上升到忉利天宮，為生母摩耶夫人宣說佛法。",
+        "dharma_analysis": "承接「如是我聞」，具足時、主、處及說法因緣，圓滿證信序。清・靈椉《地藏本願經科註》指出佛升忉利為母說法以報生恩，然約圓宗而言，摩耶夫人實乃大權菩薩示現，諸佛功德（如三十二相、十力、四無所畏、十八不共法）皆從智慧度無極生。下即轉入十方諸佛集會之別序。",
+        "terms": [
+          {
+            "term": "忉利天",
+            "explanation": "欲界第二層天，又稱三十三天，佛陀生母摩耶夫人命終後生於此天。"
+          },
+          {
+            "term": "摩耶夫人",
+            "explanation": "梵語摩訶摩耶，意譯大術、大幻，釋迦牟尼佛之生母，大乘經論多顯其為大權菩薩示現。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0027",
+          "quote": "於是如來與千比丘，於安達羅國曲女城邊，升忉利天，為母說法，以報生身之恩。",
+          "supports": "說明佛升忉利為母說法以報生恩之緣起"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0027",
+          "quote": "菩薩不從王后摩耶所生，從智慧度無極生。",
+          "supports": "約圓宗顯佛功德從般若智慧所生"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0004_s002",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "那時候，十方無量世界之中，不可說不可說數目的一切諸佛，以及大菩薩摩訶薩，全都前來集會。",
+        "colloquial_translation": "當時，十方無數世界中，多到無法計算的一切諸佛與大菩薩們，全都前來忉利天宮參與法會。",
+        "dharma_analysis": "承佛為母說法之時，正式啟開別序之「果因集讚序」。清・靈椉《地藏本願經科註》釋「世界」為過去現在未來三世遷流與東西南北上下六方界域，含眾生正報與器世間依報；又明諸佛（果）與大菩薩（因）主伴俱來，如帝網珠光重重交映，一念圓融。下接諸佛共讚釋迦難行能行。",
+        "terms": [
+          {
+            "term": "世界",
+            "explanation": "「世」指過去、現在、未來三世遷流，「界」指東西南北上下方位，分眾生世界（正報）與器世界（依報）。"
+          },
+          {
+            "term": "大菩薩摩訶薩",
+            "explanation": "「菩」為道、「薩」為心，自行化他之覺有情；「摩訶薩」意為大士，表圓教勝位大菩薩。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0030",
+          "quote": "世為遷流，界為方位。東西南北上下為界，過去未來現在為世。",
+          "supports": "釋世界之時空義涵"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0030",
+          "quote": "主與伴俱，因隨果集；主不異伴，伴不異主；即主即伴，非異非同；來則俱來，集則共集，故云皆來集會。",
+          "supports": "釋佛與菩薩主伴交徹、因果俱集之義"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0004_s003",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "他們讚歎釋迦牟尼佛，能在五濁惡世中，展現不可思議的大智慧與神通力量，調伏剛強難化的眾生，使他們了知苦樂之法，並各自派遣侍者，向世尊致意問候。",
+        "colloquial_translation": "諸佛菩薩齊聲讚歎釋迦牟尼佛，能在充滿污濁惡劣的時代裡，以不可思議的大智慧和神通，調伏頑固剛強的眾生，教導他們明白招致痛苦與安樂的因果法則，同時各自派侍者前來向世尊問安。",
+        "dharma_analysis": "承十方佛菩薩集會，明其共申讚歎與遣使問訊。清・靈椉《地藏本願經科註》釋「釋迦」為能仁（慈悲不住涅槃），「牟尼」為寂默（智慧不住生死），並詳列「五濁」為劫濁、見濁、煩惱濁、眾生濁、命濁，點出見與煩惱二濁為本，眾生垢重故名惡世。下即接如來含笑放光現瑞。",
+        "terms": [
+          {
+            "term": "釋迦牟尼",
+            "explanation": "釋迦譯為「能仁」，表慈悲利物不住涅槃；牟尼譯為「寂默」，表智慧冥理不住生死。"
+          },
+          {
+            "term": "五濁惡世",
+            "explanation": "濁相有五：劫濁、見濁、煩惱濁、眾生濁、命濁；因眾生垢重、不善根熾盛，故稱惡世。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0033",
+          "quote": "姓從慈悲利物，故不住涅槃。字取智慧冥理，故不住生死。首歎能字，即此意也。",
+          "supports": "釋釋迦牟尼悲智雙運之德號"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0034",
+          "quote": "濁相有五：所謂劫濁、見濁、煩惱濁、眾生濁、命濁。而此五濁，煩惱、見為根本。",
+          "supports": "列舉五濁名目並指見、煩惱為根本"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0004_s004",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "這時候，如來面帶微笑，放出百千萬億道大光明雲——也就是大圓滿光明雲、大慈悲光明雲、大智慧光明雲、大般若光明雲、大三昧光明雲、大吉祥光明雲、大福德光明雲、大功德光明雲、大歸依光明雲、大讚歎光明雲。",
+        "colloquial_translation": "就在這時，佛陀含笑放出百千萬億道大光明雲，包括大圓滿、大慈悲、大智慧、大般若、大三昧、大吉祥、大福德、大功德、大歸依與大讚歎等種種光明雲。",
+        "dharma_analysis": "承諸佛讚歎問訊，轉入別序第二段「現相集眾序」，首現放光瑞相。清・靈椉《地藏本願經科註》指出此時正值佛付囑、地藏承命之機，故含笑放光；佛光分常光與放光，今放光乃從體起用、應機破惑，且喻如雲無心布空、說法如雨，令眾生菩提芽生。下即於光雲中出種種妙音。",
+        "terms": [
+          {
+            "term": "常光與放光",
+            "explanation": "佛身固有四邊各一丈之光明為常光（三十二相之一）；應機破惑而特地放大光明則為放光。"
+          },
+          {
+            "term": "大般若",
+            "explanation": "梵語音譯，意為通達實相、照見諸法空性之究竟大智慧。"
+          },
+          {
+            "term": "大三昧",
+            "explanation": "梵語音譯，意為正定、正受，指心住一境、寂靜不動之深定。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0045",
+          "quote": "今是放光，即表應機設教，破惑除疑，從體起用也。",
+          "supports": "釋如來放光表應機設教、從體起用"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0046",
+          "quote": "正顯如來無分別智，緣感則現身，機叩則說法，令眾生自然菩提芽生。",
+          "supports": "釋光明雲喻無分別智應機說法之妙用"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0004_s005",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "放出這些不可說數目的光明雲之後，又發出種種微妙的聲音——也就是檀波羅蜜音、尸波羅蜜音、羼提波羅蜜音、毘離耶波羅蜜音、禪波羅蜜音、般若波羅蜜音、慈悲音、喜捨音、解脫音、無漏音、智慧音、大智慧音、師子吼音、大師子吼音、雲雷音、大雲雷音。",
+        "colloquial_translation": "放出無量無數的光明雲後，空中又傳來各種微妙法音，宣說布施、持戒、忍辱、精進、禪定、智慧這六度波羅蜜，以及慈悲、喜捨、解脫、無漏、大小智慧、大小師子吼、大小雲雷等殊勝法音。",
+        "dharma_analysis": "承上放光明雲，續現出妙音瑞相，舉六波羅蜜（布施、持戒、忍辱、精進、禪定、般若）及慈悲喜捨四無量心等十六妙音。清・靈椉《地藏本願經科註》釋佛具極好、柔軟、和適、尊慧、不女、不譌、深遠、不竭八音，光雲出音乃表地藏隨類現身、應機說法之無礙慧通。下即感召天龍鬼神雲集。",
+        "terms": [
+          {
+            "term": "六波羅蜜",
+            "explanation": "即六度：檀（布施）、尸（持戒）、羼提（忍辱）、毘離耶（精進）、禪（禪定）、般若（智慧），菩薩自度度他到彼岸之六法。"
+          },
+          {
+            "term": "四無量心",
+            "explanation": "即慈（與樂）、悲（拔苦）、喜（隨喜）、捨（平等無著）四種廣大無量之心行。"
+          },
+          {
+            "term": "佛八音",
+            "explanation": "佛陀說法所具八種勝音：極好音、柔軟音、和適音、尊慧音、不女音、不譌音、深遠音、不竭音。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0063",
+          "quote": "故有八音：一、極好音，二、柔軟音，三、和適音，四、尊慧音，五、不女音，六、不譌音，七、深遠音，八、不竭音。",
+          "supports": "列舉如來以慈修口所具八種微妙音聲"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0063",
+          "quote": "此表地藏隨類現身，應機說法，境既不一，音亦眾多。",
+          "supports": "點明光雲出種種妙音所表地藏應機說法之義"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0005_s001",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "發出這些不可說不可說數目的微妙聲音之後，娑婆世界以及他方國土，有無量億的天神、龍眾與鬼神，也都聚集到忉利天宮。",
+        "colloquial_translation": "這些無量無數的微妙法音傳出後，無論是娑婆世界還是其他佛國淨土，都有無量億的天神、龍族和鬼神受到感召，紛紛聚集到忉利天宮。",
+        "dharma_analysis": "承如來放光出音，明娑婆與他方天龍鬼神應瑞而集。清・靈椉《地藏本願經科註》釋娑婆意為「能忍」（忍受貪瞋癡三毒及諸煩惱），並釋他方天龍鬼神亦來集會二因：一由地藏歷劫分身教化、宿世根熟；二約乘戒四句，天神乘戒俱急、龍鬼乘急戒緩，皆求度脫。下即詳列三界諸天名目。",
+        "terms": [
+          {
+            "term": "娑婆世界",
+            "explanation": "梵語索訶，意譯能忍、忍土，指釋迦牟尼佛所教化之三千大千世界，眾生堪忍貪、瞋、癡三毒及諸苦惱。"
+          },
+          {
+            "term": "天龍鬼神",
+            "explanation": "護法諸天、龍族及鬼道神祇之統稱，多具威德或神通，因宿植法緣而得預聖會。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0082",
+          "quote": "悲華云：何名娑婆？是中眾生，忍受三毒及諸煩惱，能忍斯惡，故名忍土。",
+          "supports": "釋娑婆世界名為忍土之由來"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0083",
+          "quote": "一、由地藏分身化人，時時不廢此輩，宿世根熟，法爾天性相關，故覩光聞音，同時來集。",
+          "supports": "釋他方天龍鬼神覩光聞音同來集會之因"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0005_s002",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "也就是四天王天、忉利天、須焰摩天、兜率陀天、化樂天、他化自在天、梵眾天、梵輔天、大梵天、少光天、無量光天、光音天、少淨天、無量淨天、遍淨天、福生天、福愛天、廣果天、無想天、無煩天、無熱天、善見天、善現天、色究竟天、摩醯首羅天，乃至非想非非想處天，這一切天眾、龍眾、鬼神等眾，全都前來集會。",
+        "colloquial_translation": "其中包括欲界六天（四天王天至他化自在天）、色界諸天（從梵眾天一直到色究竟天與摩醯首羅天），以及無色界最高處的非想非非想處天，這三界一切天眾、龍眾和鬼神等眾，全都齊聚天宮。",
+        "dharma_analysis": "承前總標天龍鬼神來集，此處歷數欲界六欲天、色界諸天至無色界非想非非想處天，遍攝三界天眾。清・靈椉《地藏本願經科註》詳釋初二欲天：四天王天居須彌山腹，布施持戒生之；忉利天居須彌山頂，單修上品十善（不殺、不盜、不邪淫、不妄語、不兩舌、不惡口、不綺語、不貪、不瞋、不癡）得生。下續列世間諸神來會。",
+        "terms": [
+          {
+            "term": "六欲天",
+            "explanation": "欲界六層天：四天王天、忉利天、須焰摩天、兜率陀天、化樂天、他化自在天，仍有男女飲食等欲念。"
+          },
+          {
+            "term": "三界",
+            "explanation": "凡夫生死輪迴之三大境界：欲界、色界、無色界，上至非想非非想處天仍未出輪迴。"
+          },
+          {
+            "term": "十善",
+            "explanation": "身不殺、不盜、不邪淫，口不妄語、不兩舌、不惡口、不綺語，意不貪、不瞋、不癡。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0086",
+          "quote": "四天王天，上昇之元首，下界之初天。居須彌山腹，隣於日月。",
+          "supports": "釋四天王天居處與欲界初天地位"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0087",
+          "quote": "已上二天單修上品十善，得生其中。",
+          "supports": "說明四天王天與忉利天之修因"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0006_s001",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "還有他方國土及娑婆世界的海神、江神、河神、樹神、山神、地神、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，像這樣的諸神，全都前來集會。",
+        "colloquial_translation": "此外，還有來自他方國土和娑婆世界的海神、江神、河神、樹神、山神、地神、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神等各類掌管自然萬物的神祇，也都齊聚法會。",
+        "dharma_analysis": "承三界天眾雲集，續列娑婆與他方掌司山川草木、晝夜飲食等十四類神祇赴會。清・靈椉《地藏本願經科註》指出此等諸神各有職司，或由業力實生、或因教化權示；首舉海、江、河水神，乃因水於大地萬物中最為廣大，能令眾生與草木生長，而海為百谷之王故居首。下即進列諸大鬼王集會。",
+        "terms": [
+          {
+            "term": "業生與權示",
+            "explanation": "鬼神生因有二：或由過去福惡業力真實受生，或為菩薩大權示現以護法度生。"
+          },
+          {
+            "term": "娑竭羅",
+            "explanation": "梵語音譯，意為鹹海，四天下皆住於此大鹹海之中。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0115",
+          "quote": "此等諸神，各有攸司，或由業以實生，或因化而權示。",
+          "supports": "總判諸神各有職司及實生、權示二類"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0115",
+          "quote": "又以水因緣故，世間眾生數，非眾生數，皆得生長，故水最大。然海為百谷之王，故先舉海。",
+          "supports": "釋先舉海神、江神、河神之義"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0007_s001",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "還有他方國土及娑婆世界的諸位大鬼王——也就是惡目鬼王、噉血鬼王、噉精氣鬼王、噉胎卵鬼王、行病鬼王、攝毒鬼王、慈心鬼王、福利鬼王、大愛敬鬼王，像這樣的諸位鬼王，全都前來集會。",
+        "colloquial_translation": "同時，還有來自他方國土與娑婆世界的眾多大鬼王，包括惡目、噉血、噉精氣、噉胎卵、行病、攝毒、慈心、福利、大愛敬等大鬼王，也都前來參加這場法會。",
+        "dharma_analysis": "承諸自然神祇赴會，復列他方與娑婆九類大鬼王來集，圓滿現相集眾序。清・靈椉《地藏本願經科註》引《婆沙論》釋大鬼王乃鬼道有威德之貴者，衣食自然與天無殊，其受報之因乃前世廣行布施而感威德，復因諂曲不實而墮鬼道；並釋惡目鬼王心存剛愎故目放惡色。下即轉入佛問文殊眾數。",
+        "terms": [
+          {
+            "term": "大鬼王",
+            "explanation": "鬼道中具大威德與福報之首領，多因前生廣行布施而享威福，復以諂曲不實等業受鬼道身，亦有菩薩權現者。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0130",
+          "quote": "此由前身大行檀故，得受威報；復由前身諂曲不實故，受鬼道也。",
+          "supports": "釋大鬼王兼具威德與鬼道身之前世業因"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0131",
+          "quote": "此鬼心存剛愎，目放惡色。",
+          "supports": "釋惡目鬼王得名之由"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0008_s001",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "那時候，釋迦牟尼佛告訴文殊師利法王子菩薩摩訶薩說：「你觀看這一切諸佛、菩薩，以及天龍鬼神，來自此世界、他世界，此國土、他國土，像這樣如今前來集會到達忉利天宮的，你知道他們的數目嗎？」",
+        "colloquial_translation": "這時，釋迦牟尼佛對文殊師利法王子大菩薩說：「你看看眼前這一切諸佛菩薩，還有從這個世界、其他世界、這個國土、其他國土前來忉利天宮聚會的天龍鬼神，你算得出他們共有多少嗎？」",
+        "dharma_analysis": "承上天龍鬼神畢至，轉入別序第三段「問答釋疑序」。清・靈椉《地藏本願經科註》指出凡聖交參法會，時眾驚疑，唯文殊久彰大智，堪對地藏威神之事，故佛特告之；並釋文殊意為「妙德」（了見法身、般若、解脫三德佛性），以德推菩薩眾首而稱法王子。佛問眾數，下即引文殊自言莫測。",
+        "terms": [
+          {
+            "term": "文殊師利",
+            "explanation": "梵語音譯，意譯妙德、妙吉祥，表了見法身、般若、解脫三德佛性，為諸菩薩眾首，故稱法王子。"
+          },
+          {
+            "term": "正報與依報",
+            "explanation": "諸佛菩薩及天龍鬼神之身心為「正報」，所居此世界、他世界、此國土、他國土為「依報」。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0143",
+          "quote": "唯此文殊，久彰大智之名，堪對地藏沙劫威神之事，故特告之。",
+          "supports": "明佛特告文殊發起問答之深意"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0144",
+          "quote": "一切諸佛等，結上正報；此世界等，結上依報；如是等，結指眾數，問其能知不耶？",
+          "supports": "剖析佛問文殊之句法結構"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0009_s001",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "文殊師利稟白佛陀說：「世尊！",
+        "colloquial_translation": "文殊師利菩薩恭敬地向佛陀回答說：「世尊！",
+        "dharma_analysis": "承世尊以集會眾數垂詢，文殊師利即恭敬啟白，準備自陳智莫能測。清・靈椉《地藏本願經科註》於此設問天宮如何能容如許無量大眾，答以佛與地藏不思議神力及諸天善業力，譬如一室燃五百燈光不相礙，或維摩丈室容獅子座，皆令法會寬容無礙。下即接文殊直言千劫難測。",
+        "terms": [
+          {
+            "term": "世尊",
+            "explanation": "佛陀十號之一，意為具足無量功德智慧，為世間與出世間一切眾生所共同尊重者。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0148",
+          "quote": "問：天宮雖大，如何能容爾許之眾？答：佛與地藏有不思議神力，諸天福業自然之力。",
+          "supports": "釋忉利天宮能容無量法會大眾之理"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0009_s002",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "倘若以我的神通力量，用一千劫的時間去推測度量，也無法得知他們的數目。」",
+        "colloquial_translation": "就算憑我的神通力量，花上一千大劫去推算，也根本算不出他們到底有多少。」",
+        "dharma_analysis": "承前呼喚世尊，文殊直陳縱以己之神力歷千劫測度亦不能知。清・靈椉《地藏本願經科註》引《大智度論》指出文殊本具果報神通與修得神通二種神力，能以福德方便開度眾生；今特示千劫莫測，正藉「眾集難知」以反顯地藏菩薩度生神力之不可思議。下即引世尊自言佛眼亦不盡數。",
+        "terms": [
+          {
+            "term": "神通力",
+            "explanation": "《科註》引論分果報神通與修得神通二種，指菩薩以福德與禪定智慧所顯之自在威力。"
+          },
+          {
+            "term": "劫",
+            "explanation": "梵語劫波之簡稱，意為長遠時分，佛教用以衡量極漫長宇宙時間之單位。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0147",
+          "quote": "今何云：以我神力千劫測度，不能得知耶？此以眾集難知，正顯地藏神力難思也。",
+          "supports": "點明文殊示不能知乃為反顯地藏神力不可思議"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0010_s001",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "佛陀告訴文殊師利說：「即使我用佛眼來觀察，仍然無法窮盡他們的數目。",
+        "colloquial_translation": "佛陀對文殊師利說：「別說是你，就連我用無所不知的佛眼去觀察，也還是數不盡啊！",
+        "dharma_analysis": "承文殊自言千劫難測，世尊更進一步以佛眼觀猶不盡數作答。清・靈椉《地藏本願經科註》列舉五眼（肉眼、天眼、慧眼、法眼、佛眼），明佛眼於一切法常照而無事不知；今言猶不盡數，乃「抑果揚因，遜己尊彼」，藉佛尚難窮以彌顯地藏所化之眾重重無盡。下即點出能度本尊乃地藏菩薩。",
+        "terms": [
+          {
+            "term": "五眼",
+            "explanation": "佛教五種照見能力：肉眼、天眼、慧眼、法眼、佛眼；其中佛眼圓照一切法，無事不知、不聞、不見。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0151",
+          "quote": "有五種：肉、天、慧、法、佛。大論云：佛眼無事不知，無事不聞，無事不見；一切法中，佛眼常照。",
+          "supports": "列舉五眼並明佛眼常照無遺之德"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0151",
+          "quote": "此正抑果揚因，遜己尊彼，彌顯地藏所化之眾，重重無盡也。",
+          "supports": "釋世尊稱佛眼猶不盡數之抑果揚因深意"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0010_s002",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "這些全都是地藏菩薩從久遠劫以來，已經度化、正當度化、尚未度化，以及已經成就、正當成就、尚未成就的眾生。」",
+        "colloquial_translation": "眼前這些無量大眾，全都是地藏菩薩從無數劫以來，已經度化成就、正在度化成就，以及未來將要度化成就的眾生。」",
+        "dharma_analysis": "承佛眼莫盡其數，正面揭曉法會大眾皆為地藏菩薩久遠劫來所化之眾。清・靈椉《地藏本願經科註》依種、熟、脫三益配釋三類：已度成就即十方諸佛，當度成就即十方菩薩，未度未成就即無量億天龍鬼神，並讚地藏以出世孝道令人度生死河、成涅槃道。下即開啟文殊設疑問因地之廣問答。",
+        "terms": [
+          {
+            "term": "種熟脫三益",
+            "explanation": "佛菩薩教化眾生之三階段：初下善根種子（種／未度）、令善根漸次成熟（熟／當度）、終得解脫成道（脫／已度）。"
+          },
+          {
+            "term": "成就",
+            "explanation": "梵語悉地，指修行功德圓滿，度生死河而登涅槃聖位。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0154",
+          "quote": "已度，已成就，即十方世界不可說諸佛是。當度，當成就，即十方世界不可說諸菩薩是。未度，未成就，即娑婆世界十方國土無量億天龍鬼神是。",
+          "supports": "以法會三類大眾對配已度、當度、未度三句"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0154",
+          "quote": "所謂種熟脫三，時時不廢；機有遲速，度有前後。",
+          "supports": "以種、熟、脫三益總結地藏歷劫度生不息"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0011_s001",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "文殊師利稟白佛陀說：「世尊！",
+        "colloquial_translation": "文殊師利菩薩再次向佛陀稟告說：「世尊！",
+        "dharma_analysis": "承佛點示法會無量大眾皆為地藏所化，文殊師利遂再起請法，進入「廣問答以發起」章。清・靈椉《地藏本願經科註》明假文殊發問之故：以諸小菩薩怖難未除、不能問佛，唯文殊乃三世佛母，具權謀智鑒、知機知時，能激揚法會成辦利益。下即先明自己已證無礙智而即當信受。",
+        "terms": [
+          {
+            "term": "三世佛母",
+            "explanation": "文殊師利菩薩之尊稱，因十方諸佛於修行因地皆曾蒙其引導初發菩提信心，故稱諸佛之母。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0157",
+          "quote": "假文殊發問者，以諸小菩薩等，怖難未除，不能問佛。惟文殊權謀智鑒，知機知時，能激揚發動成辦利益，如大象擗樹，使象子得飽。",
+          "supports": "說明必假文殊代表法會發問之緣由"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0011_s002",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "我於過去久遠以來修習善根，已證得無礙智慧，聽聞佛陀所說的話，當下就信受不疑。",
+        "colloquial_translation": "我在過去久遠劫中修積了深厚善根，已證得通達無礙的智慧，所以一聽佛陀您這麼說，當下就完全信受。",
+        "dharma_analysis": "承前呼喚世尊，文殊先明己智信受，以與下文小機生疑作對比。清・靈椉《地藏本願經科註》引《佛性論》分智為無著（如理智）與無礙（如量智，通達無邊世界），並指出文殊本是古佛權現童子輔揚法化，故聞地藏度生之事自然通達諦受。下即轉為小果聲聞與未來眾生代申疑慮。",
+        "terms": [
+          {
+            "term": "無礙智",
+            "explanation": "通達無邊世界、觀有不住有、觀空不住空之如量智慧，聞名見相皆不惑不亂。"
+          },
+          {
+            "term": "善根",
+            "explanation": "能生一切善法與菩提果德之根本，常指無貪、無瞋、無癡三善根及歷劫所修道業。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0158",
+          "quote": "二者無礙，能通達觀無邊世界，是如量智相。今既觀雲集之眾，故用無礙智。",
+          "supports": "釋無礙智乃通達無邊世界之如量智"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0158",
+          "quote": "葢文殊原是古佛，今為輔揚法化，權現童子之形；故於佛所說地藏度生之事，抑豈仰信諦受，自然通達無礙矣。",
+          "supports": "點明文殊古佛權現、自然信受之理"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0011_s003",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "但是證得小果的聲聞、天龍八部，以及未來世的諸多眾生等，雖然聽聞如來誠實不虛的言語，內心必定心懷疑惑，即使表面恭敬頂受，仍難免生起誹謗。",
+        "colloquial_translation": "但那些證得小乘果位的聲聞、天龍八部，以及未來世的眾生，雖然聽見如來真實無妄的話，心裡卻難免狐疑，就算表面上恭敬接受，私底下還是可能起疑毀謗。",
+        "dharma_analysis": "承上自明信受，文殊隨即代舉三類易生疑謗之機：小果聲聞、天龍八部（天、龍、夜叉、乾闥婆、阿修羅、迦樓羅、緊那羅、摩睺羅伽）及未來眾生。清・靈椉《地藏本願經科註》析三類根淺業重，外儀似頂受而內心橫生彈謗，必墮阿鼻，故須問明因地行願令一心信受。下即請佛廣說行願。",
+        "terms": [
+          {
+            "term": "小果聲聞",
+            "explanation": "聽聞佛說苦、集、滅、道四諦法而證阿羅漢等小乘果位之行者，慧根狹劣，難測大乘不思議境界。"
+          },
+          {
+            "term": "天龍八部",
+            "explanation": "護持佛法之八類非人眾生：天、龍、夜叉、乾闥婆、阿修羅、迦樓羅、緊那羅、摩睺羅伽。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0161",
+          "quote": "外儀似頂戴受行，內心必橫生彈謗。疑謗重愆，必墮阿毗。故須問明因地之由，闡發行願之事，方令三類之機，一心而受，則不墮闡提，永階佛道矣。",
+          "supports": "闡明代三類下機問明因地行願以防疑謗之苦心"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0011_s004",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "唯願世尊，廣泛宣說地藏菩薩摩訶薩在因地修行時，曾修作何種善行、立下何種大願，因而能夠成就如此不可思議的功德事業？」",
+        "colloquial_translation": "懇請世尊詳細講述地藏大菩薩在最初發心修行時，到底修過什麼善行、立下什麼大願，才能成就今天這樣不可思議的威神功德？」",
+        "dharma_analysis": "承前代眾陳疑，文殊正式請佛廣說地藏因地行願。清・靈椉《地藏本願經科註》釋「因」為種子、「地」為自心，涵正因、了因、緣因三因佛性；並闡明必雙問「行、願」之理：願是能引、行是起作，無行則願虛，無願則行孤，唯願行相扶方能速證圓果。下即啟開世尊舉喻答說地藏久遠功德。",
+        "terms": [
+          {
+            "term": "因地",
+            "explanation": "菩薩最初發心修行、積累功德之階段，相對於究竟成佛之「果地」。"
+          },
+          {
+            "term": "三因佛性",
+            "explanation": "天台宗所立眾生本具成佛之三種因：正因佛性（本具中道實相）、了因佛性（觀照智慧）、緣因佛性（諸善功德）。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0164",
+          "quote": "行、願如前必雙問者，以願是能引，行是起作。若有願無行，願則虗；若有行無願，行則孤。由有願故行不孤；由有行故願不虗。願行相扶，證果彌速。",
+          "supports": "闡釋文殊並問因地「行」與「願」相資相扶之義"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0012_s001",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "佛陀告訴文殊師利說：「譬如整個三千大千世界中，所有的草木叢林、稻麻竹葦、山石微塵，每一件物品算作一數，當作一條恒河，每一條恒河的沙粒，一粒沙算作一個世界。",
+        "colloquial_translation": "佛陀回答文殊師利說：「打個比方：把整個三千大千世界裡所有的草木森林、稻麻竹葦和山石微塵，每一件都當成一條恒河，再把每條恒河裡的每一粒沙，都當成一個世界。",
+        "dharma_analysis": "承文殊請說因地行願，世尊先以重重微塵恒沙為喻，略讚地藏歷劫之久。清・靈椉《地藏本願經科註》釋三千大千世界為小千、中千、大千三番千數重疊，合百億日月與百億大梵天；先約大千所有草木微塵數恒河，再約一河一沙數世界，層層倍增無窮。下即續以一界一塵充劫之喻。",
+        "terms": [
+          {
+            "term": "三千大千世界",
+            "explanation": "以千個日月四洲至大梵天為一小千世界，千個小千為中千，千個中千為大千，因歷三次千倍重數，故稱三千大千世界。"
+          },
+          {
+            "term": "恒河",
+            "explanation": "印度四大河中最大之河，沙極細多且名世世不轉，佛經多取以譬喻極多之數。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0167",
+          "quote": "初千小，二千中，第三名大千。千千重數，故名大千，二過復千，故言三千；合集名百億日月，乃至百億大梵天，是名三千大千世界。",
+          "supports": "詳釋三千大千世界之構成與名義"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0167",
+          "quote": "此約物以數河，河不可盡矣。又於一恒河沙，隨取一顆沙，即有一世界。沙既難窮，界豈能盡。",
+          "supports": "剖析由物數河、由沙數界之重重設喻"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0012_s002",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "在每一個世界之內，一粒微塵算作一劫；在一劫之內所累積的微塵數目，又全部充當為劫數。",
+        "colloquial_translation": "接著，把每一個世界裡的每一粒微塵都算成一劫；再把那一劫裡面累積起來的所有微塵數目，統統再換成劫數。",
+        "dharma_analysis": "承上由物數河、由沙數界，此處更進二層，約界塵數劫、復約一劫積塵充劫，將時間跨度推向算數莫及之極境。清・靈椉《地藏本願經科註》指出如此重重喻顯，正見地藏大士自發大心以來，縱使善巧算師亦終莫能知其久遠。下即以此無量劫喻，直指地藏證入十地果位之長遠。",
+        "terms": [
+          {
+            "term": "一塵一劫",
+            "explanation": "佛教極言時間長遠之譬喻，以一世界內每一微塵當作一劫，再以一劫中所積塵數悉充為劫，顯劫數不可思議。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0167",
+          "quote": "此約界塵數劫，劫不可盡矣。今又於一劫內所積塵數，盡將此塵並充為劫，歷時既久，積塵自多，約如是多多劫塵以數劫，劫何能數，劫不可思議矣。",
+          "supports": "層層剖析界塵數劫與劫塵充劫之不可思議"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0012_s003",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "地藏菩薩證得十地果位以來，所經歷的時間比上面的譬喻還要多上一千倍。",
+        "colloquial_translation": "地藏菩薩證得十地菩薩果位到現在，所經過的時間，比剛才那個比喻的劫數還要多出一千倍。",
+        "dharma_analysis": "承前重重微塵劫喻，正明地藏證入大乘十地果位以來已超上喻千倍。清・靈椉《地藏本願經科註》略十住、十行、十迴向賢位而獨舉聖證，詳列菩薩十地：歡喜、離垢、發光、焰慧、難勝、現前、遠行、不動、善慧、法雲，各斷一品無明、證一分中道，極顯地藏久證高位。下更況出聲聞緣覺地之更久。",
+        "terms": [
+          {
+            "term": "十地",
+            "explanation": "菩薩聖位十階：一歡喜地、二離垢地、三發光地、四焰慧地、五難勝地、六現前地、七遠行地、八不動地、九善慧地、十法雲地。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0172",
+          "quote": "二、離垢，三、發光，四、焰慧，五、難勝，六、現前，七、遠行，八、不動，九、善慧，十、法雲。各斷一品無明，證一分中道。",
+          "supports": "詳列菩薩十地名目及斷惑證真階位"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0172",
+          "quote": "而地藏菩薩證入如是若別若圓十地果位，迨至今日，其劫數長遠，較上界劫所積塵數之劫，又不翅千倍矣，何況歷十住、十行、十迴向之大乘，又何況在聲聞、辟支佛地之小果耶。",
+          "supports": "釋地藏證十地以來劫數超上喻千倍"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0012_s004",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "更何況地藏菩薩當初在聲聞與辟支佛果位的時期呢。",
+        "colloquial_translation": "更不用說他更早以前在聲聞、辟支佛果位修行時，距今更是久遠到難以想像了。",
+        "dharma_analysis": "承前十地果位已逾千倍劫喻，更況推至聲聞、辟支佛地。清・靈椉《地藏本願經科註》釋聲聞為聞苦、集、滅、道四諦而證果，辟支佛即緣覺、獨覺（觀十二因緣悟道），且俱論權實二義，如《十輪經》載地藏以神通現聲聞像；並點出此非較量大小乘，唯顯因地歷時極長。下即結讚威神誓願。",
+        "terms": [
+          {
+            "term": "聲聞",
+            "explanation": "聽聞佛說苦、集、滅、道四諦法音而悟道證果之修行者。"
+          },
+          {
+            "term": "辟支佛",
+            "explanation": "梵語辟支迦羅，意譯緣覺、獨覺，觀無明乃至老死十二因緣而自悟道者。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0173",
+          "quote": "聞苦集滅道四諦聲而證果者，曰聲聞。",
+          "supports": "釋聲聞之名義與所悟四諦法"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0173",
+          "quote": "此中不約大小較量，秪顯歷時長遠，如此因地，誰能測度其久近哉。",
+          "supports": "點明況出小果非比大小，乃顯歷劫長遠"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0012_s005",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "文殊師利！這位菩薩的威德神通與弘深誓願，真是不可思議。",
+        "colloquial_translation": "文殊師利啊！這位地藏菩薩的威神力量和宏大誓願，實在是不可思議！",
+        "dharma_analysis": "承前極言地藏久證十地與歷劫之長，世尊直以「威神誓願不可思議」總結讚歎。清・靈椉《地藏本願經科註》釋「威神」為降魔制外之威力神通，「誓願」為廣度群品之弘願，引《十輪經》明其功德善根為一切天人所不能測，且「不可思議」即不能決定其教化事業之邊際。下即開示聞名瞻禮供像之福報。",
+        "terms": [
+          {
+            "term": "威神",
+            "explanation": "降伏魔障、制伏外道之大威力與自在神通。"
+          },
+          {
+            "term": "不可思議",
+            "explanation": "超越凡夫與小乘之心念思惟及言語議論，莫能測度其化事深廣。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0176",
+          "quote": "此結降魔制外之威力神通，廣度羣品之願心、弘誓，皆非小乘可測，下地能言。",
+          "supports": "釋威神與誓願之義及超絕小乘測度"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0012_s006",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "如果未來世有善男子、善女人，聽聞這位菩薩的名號，或者讚歎、或者瞻仰禮拜、或者稱念名號、或者供養，乃至彩繪、雕刻、泥塑、漆造他的形像，這個人將會獲得一百次往返生於三十三天的福報，永遠不墮入三惡道。",
+        "colloquial_translation": "如果未來世有善良的男女信眾，聽到地藏菩薩的名號，無論是口頭讚歎、瞻仰禮拜、稱念聖號、虔誠供養，還是用彩繪、木雕、泥塑、髹漆來造菩薩聖像，這個人將能一百次往返生到三十三天享福，永遠不會墮入地獄、餓鬼、畜生三惡道。",
+        "dharma_analysis": "承前總讚地藏威神誓願，此示未來眾生聞名、讚禮、稱名、供養、造像之殊勝果報。清・靈椉《地藏本願經科註》指出善男女不局在家二眾，實通七眾三乘；又明聞名成種、有感乃應，如洪鐘在架有扣則鳴，故虔敬稱名造像必得百返生於三十三天、永離三惡道（地獄、餓鬼、畜生）。下即廣說地藏往昔因地行願。",
+        "terms": [
+          {
+            "term": "三十三天",
+            "explanation": "即忉利天，居須彌山頂，中央善見城與四方各八天共三十三天，為欲界第二層天。"
+          },
+          {
+            "term": "三惡道",
+            "explanation": "又稱三途、三惡趣，指眾生因造惡業所墮之地獄、餓鬼、畜生三道。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0179",
+          "quote": "此不局在家二眾，如十輪稱地藏為善男子，則七眾三乘，皆可稱之。",
+          "supports": "釋善男子、善女人遍攝七眾三乘"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0180",
+          "quote": "聞菩薩名等，聞名成種，有感乃應。譬洪鐘在架，有扣則鳴。",
+          "supports": "釋聞名敬禮感應道交之理"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0013_s001",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "「文殊師利！這位地藏菩薩摩訶薩，在過去久遠不可說不可說劫以前，曾經身為大長者子。",
+        "colloquial_translation": "「文殊師利！這位地藏大菩薩，在過去久遠到數不清的劫數以前，曾經是一位德高望重的大長者。",
+        "dharma_analysis": "承前略讚果位功德，自此轉入「廣說行願」，首舉大長者子因地發心事跡。清・靈椉《地藏本願經科註》指出「長者」於印土豪族具《法華文句》所明十德：姓貴、位高、大富、威猛、智深、年耆、行淨、禮備、上歎、下歸；又釋「子」為尊稱，如中土稱孔、老為子，非僅指長者之子。下即標出當時出世之佛號。",
+        "terms": [
+          {
+            "term": "大長者子",
+            "explanation": "長者具姓貴、位高、大富、威猛、智深、年耆、行淨、禮備、上歎、下歸十德；《科註》釋「子」為尊稱。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0184",
+          "quote": "法華文句具明十德：一姓貴；二位高；三大富；四威猛；五智深；六年耆；七行淨；八禮備；九上歎；十下歸。具斯十德，方稱長者。",
+          "supports": "詳列長者所具十種德行"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0185",
+          "quote": "子者，尊稱也。如此方孔老稱子等。非長者所生之子也。",
+          "supports": "辨明「子」為尊稱之義"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0013_s002",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "當時世間有一尊佛出世，佛號叫做師子奮迅具足萬行如來。",
+        "colloquial_translation": "那時候世間正好有一尊佛住世，佛號叫做師子奮迅具足萬行如來。",
+        "dharma_analysis": "承前標舉地藏往昔身為大長者子，此處點出當時出世之本師佛號——師子奮迅具足萬行如來。清・靈椉《地藏本願經科註》總判此段乃敘地藏最初發心之由，藉大長者德備十德、值佛出世之勝緣，開啟觀佛相好而起大菩提心之機。下即敘長者子見佛千福莊嚴而發問。",
+        "terms": [
+          {
+            "term": "師子奮迅具足萬行如來",
+            "explanation": "地藏菩薩於過去無量劫前身為大長者子時所值遇之佛名，喻佛威德如師子奮迅、萬行圓滿具足。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0184",
+          "quote": "此敘最初發心之由。",
+          "supports": "定位長者子遇佛為地藏最初發心之緣起"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    },
+    {
+      "sentence_id": "T13n0412_001_p0013_s003",
+      "version_id": "v4_gemini_1",
+      "content": {
+        "literal_translation": "當時大長者子見到佛陀相好圓滿、千福莊嚴，於是請問那尊佛說：『要修作什麼行願，才能證得這樣殊勝的相好呢？",
+        "colloquial_translation": "當時這位大長者見到佛陀容貌相好無比、由無量福德所莊嚴，心中滿懷景仰，便向佛陀請教：『請問要修持什麼樣的行願，才能成就這樣圓滿莊嚴的佛身相好呢？",
+        "dharma_analysis": "承前值遇師子奮迅具足萬行如來，長者子觀佛相好而生渴仰，遂啟問因行。清・靈椉《地藏本願經科註》釋相為三十二大人相、好為八十隨形好，相好互嚴而法身圓顯；又釋「千福」乃修六度十善成百福德以嚴一相，共三千二百福而成三十二相，果必由因，故長者問其所修。下即接彼佛示以度苦眾生為因。",
+        "terms": [
+          {
+            "term": "相好",
+            "explanation": "佛陀應化身所具三十二大人相（相）與八十種隨形好（好），相好互嚴，見者愛樂無厭。"
+          },
+          {
+            "term": "千福莊嚴",
+            "explanation": "以百福德成就一大人相，三十二相共需三千二百福，舉其大數稱千福莊嚴。"
+          }
+        ]
+      },
+      "citations": [
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0190",
+          "quote": "攬而可別名相，觀之可愛名好。相為大相海，好為小相海。相若無好，則不圓滿。好若無相，則不炳著。相、好互嚴，法身圓顯。",
+          "supports": "釋相與好之定義及互嚴圓顯法身之義"
+        },
+        {
+          "master_id": "lingcheng_dizang_kezhu",
+          "paragraph_ref": "X21n0384_001_p0191",
+          "quote": "凡用三千二百福，修成三十二大人相。故言千福莊嚴。",
+          "supports": "釋千福莊嚴之業因與數理"
+        }
+      ],
+      "referenced_masters": [
+        "lingcheng_dizang_kezhu"
+      ],
+      "insufficient_excerpt": false,
+      "self_check": {
+        "q1_read_aloud": true,
+        "q2_enumeration": true,
+        "q3_attribution": true,
+        "q4_landing": true,
+        "q5_terms": true,
+        "q6_redundancy": true
+      }
+    }
+  ]
+}
