@@ -9,7 +9,7 @@
  "start_batch": 1,
  "total_batches": 20,
  "total_sentences_to_translate": 591,
- "state": "reworking",
+ "state": "awaiting_checkpoint",
  "current_segment": 1,
  "last_msg_read": 10,
  "read_msgs": [
@@ -36,6 +36,19 @@
    "checkpoint": {
     "batches_done": 20,
     "sentences_done": 591,
+    "rework_round": 1,
+    "rework_batches": [
+     "011",
+     "012",
+     "013",
+     "015",
+     "016",
+     "017",
+     "018",
+     "019"
+    ],
+    "rework_sentences_fixed": 14,
+    "claim_quote_verification": "已逐句核對第11、12、13、15、16、17、18、19批全部14句返工句：每項歸屬主張皆由該句所引註疏判釋句直接支持（無跨句挪用或超繹），新寫文字無流程詞開頭且無版本考敘述。",
     "attribution_gate": {
      "scanned": 591,
      "A": 0,
@@ -43,7 +56,7 @@
      "R": 0,
      "exit_code": 0
     },
-    "updated_at": "2026-12-26T10:14:44+08:00"
+    "updated_at": "2026-12-26T10:35:21+08:00"
    }
   }
  ],
@@ -130,27 +143,27 @@
   },
   "011": {
    "segment": 1,
-   "status": "reworking",
+   "status": "done",
    "output_file": "output/out-batch-011.json",
    "self_check": "passed",
    "retries": 1,
-   "note": "依第10號裁決返工中"
+   "note": "依verdict-010返工完成，逐句核對主張受引文直接支持 / attribution_gate A=0 C=0 R=0"
   },
   "012": {
    "segment": 1,
-   "status": "reworking",
+   "status": "done",
    "output_file": "output/out-batch-012.json",
    "self_check": "passed",
    "retries": 1,
-   "note": "依第10號裁決返工中"
+   "note": "依verdict-010返工完成，逐句核對主張受引文直接支持 / attribution_gate A=0 C=0 R=0"
   },
   "013": {
    "segment": 1,
-   "status": "reworking",
+   "status": "done",
    "output_file": "output/out-batch-013.json",
    "self_check": "passed",
    "retries": 1,
-   "note": "依第10號裁決返工中"
+   "note": "依verdict-010返工完成，逐句核對主張受引文直接支持 / attribution_gate A=0 C=0 R=0"
   },
   "014": {
    "segment": 1,
@@ -162,43 +175,43 @@
   },
   "015": {
    "segment": 1,
-   "status": "reworking",
+   "status": "done",
    "output_file": "output/out-batch-015.json",
    "self_check": "passed",
    "retries": 1,
-   "note": "依第10號裁決返工中"
+   "note": "依verdict-010返工完成，逐句核對主張受引文直接支持 / attribution_gate A=0 C=0 R=0"
   },
   "016": {
    "segment": 1,
-   "status": "reworking",
+   "status": "done",
    "output_file": "output/out-batch-016.json",
    "self_check": "passed",
    "retries": 1,
-   "note": "依第10號裁決返工中"
+   "note": "依verdict-010返工完成，逐句核對主張受引文直接支持 / attribution_gate A=0 C=0 R=0"
   },
   "017": {
    "segment": 1,
-   "status": "reworking",
+   "status": "done",
    "output_file": "output/out-batch-017.json",
    "self_check": "passed",
    "retries": 1,
-   "note": "依第10號裁決返工中"
+   "note": "依verdict-010返工完成，逐句核對主張受引文直接支持 / attribution_gate A=0 C=0 R=0"
   },
   "018": {
    "segment": 1,
-   "status": "reworking",
+   "status": "done",
    "output_file": "output/out-batch-018.json",
    "self_check": "passed",
    "retries": 1,
-   "note": "依第10號裁決返工中"
+   "note": "依verdict-010返工完成，逐句核對主張受引文直接支持 / attribution_gate A=0 C=0 R=0"
   },
   "019": {
    "segment": 1,
-   "status": "reworking",
+   "status": "done",
    "output_file": "output/out-batch-019.json",
    "self_check": "passed",
    "retries": 1,
-   "note": "依第10號裁決返工中"
+   "note": "依verdict-010返工完成，逐句核對主張受引文直接支持 / attribution_gate A=0 C=0 R=0"
   },
   "020": {
    "segment": 1,
@@ -210,13 +223,13 @@
   }
  },
  "status": {
-  "state": "working",
+  "state": "waiting_verdict",
   "sutra": "大乘起信論",
   "segment": 1,
-  "translated_batches": "001-020 (返工: 011,012,013,015,016,017,018,019)",
-  "waiting_for": "",
+  "translated_batches": "001-020 (返工完成: 011,012,013,015,016,017,018,019)",
+  "waiting_for": "大乘起信論返工複驗裁決（序號 > 10）",
   "question": "",
   "model_report": "Gemini Medium",
-  "updated_at": "2026-12-26T10:33:09+08:00"
+  "updated_at": "2026-12-26T10:35:21+08:00"
  }
 }

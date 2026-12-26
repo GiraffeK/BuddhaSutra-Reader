@@ -9,13 +9,13 @@ batch_no,segment,fascicles,sentence_range,translate_count,skip_count,status,outp
 8,1,1,T32n1666_001_p0028_s025..T32n1666_001_p0032_s010,30,0,已譯,output/out-batch-008.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
 9,1,1,T32n1666_001_p0032_s011..T32n1666_001_p0033_s001,30,0,已譯,output/out-batch-009.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
 10,1,1,T32n1666_001_p0033_s002..T32n1666_001_p0035_s020,30,0,已譯,output/out-batch-010.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-11,1,1,T32n1666_001_p0036_s001..T32n1666_001_p0040_s005,30,0,已譯,output/out-batch-011.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-12,1,1,T32n1666_001_p0040_s006..T32n1666_001_p0045_s005,30,0,已譯,output/out-batch-012.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-13,1,1,T32n1666_001_p0045_s006..T32n1666_001_p0045_s035,30,0,已譯,output/out-batch-013.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+11,1,1,T32n1666_001_p0036_s001..T32n1666_001_p0040_s005,30,0,已返工,output/out-batch-011.json,待複驗,依verdict-010修正並逐句核對主張受引文支持 / gate A=0 C=0 R=0
+12,1,1,T32n1666_001_p0040_s006..T32n1666_001_p0045_s005,30,0,已返工,output/out-batch-012.json,待複驗,依verdict-010修正並逐句核對主張受引文支持 / gate A=0 C=0 R=0
+13,1,1,T32n1666_001_p0045_s006..T32n1666_001_p0045_s035,30,0,已返工,output/out-batch-013.json,待複驗,依verdict-010修正並逐句核對主張受引文支持 / gate A=0 C=0 R=0
 14,1,1,T32n1666_001_p0045_s036..T32n1666_001_p0050_s002,30,0,已譯,output/out-batch-014.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-15,1,1,T32n1666_001_p0050_s003..T32n1666_001_p0050_s032,30,0,已譯,output/out-batch-015.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-16,2,1,T32n1666_001_p0050_s033..T32n1666_001_p0057_s001,30,0,已譯,output/out-batch-016.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-17,2,1,T32n1666_001_p0057_s002..T32n1666_001_p0060_s003,30,0,已譯,output/out-batch-017.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-18,2,1,T32n1666_001_p0060_s004..T32n1666_001_p0061_s019,30,0,已譯,output/out-batch-018.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-19,2,1,T32n1666_001_p0061_s020..T32n1666_001_p0064_s001,30,0,已譯,output/out-batch-019.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+15,1,1,T32n1666_001_p0050_s003..T32n1666_001_p0050_s032,30,0,已返工,output/out-batch-015.json,待複驗,依verdict-010修正並逐句核對主張受引文支持 / gate A=0 C=0 R=0
+16,2,1,T32n1666_001_p0050_s033..T32n1666_001_p0057_s001,30,0,已返工,output/out-batch-016.json,待複驗,依verdict-010修正並逐句核對主張受引文支持 / gate A=0 C=0 R=0
+17,2,1,T32n1666_001_p0057_s002..T32n1666_001_p0060_s003,30,0,已返工,output/out-batch-017.json,待複驗,依verdict-010修正並逐句核對主張受引文支持 / gate A=0 C=0 R=0
+18,2,1,T32n1666_001_p0060_s004..T32n1666_001_p0061_s019,30,0,已返工,output/out-batch-018.json,待複驗,依verdict-010修正並逐句核對主張受引文支持 / gate A=0 C=0 R=0
+19,2,1,T32n1666_001_p0061_s020..T32n1666_001_p0064_s001,30,0,已返工,output/out-batch-019.json,待複驗,依verdict-010修正並逐句核對主張受引文支持 / gate A=0 C=0 R=0
 20,2,1,T32n1666_001_p0064_s002..T32n1666_001_p0069_s001,21,0,已譯,output/out-batch-020.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
