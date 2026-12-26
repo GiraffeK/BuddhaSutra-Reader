@@ -9,7 +9,7 @@
  "start_batch": 1,
  "total_batches": 5,
  "total_sentences_to_translate": 128,
- "state": "running",
+ "state": "awaiting_checkpoint",
  "current_segment": 1,
  "last_msg_read": 19,
  "read_msgs": [
@@ -41,60 +41,71 @@
     1,
     5
    ],
-   "status": "in_progress",
-   "checkpoint": null
+   "status": "checkpoint",
+   "checkpoint": {
+    "batches_done": 5,
+    "sentences_done": 128,
+    "attribution_gate": {
+     "scanned": 128,
+     "A": 0,
+     "C": 0,
+     "R": 0,
+     "exit_code": 0
+    },
+    "completed_at": "2026-12-26T20:10:00+08:00"
+   }
   }
  ],
  "batches": {
   "001": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-001.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "30 sentences, 0 errors"
   },
   "002": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-002.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "30 sentences, 0 errors"
   },
   "003": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-003.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "30 sentences, 0 errors"
   },
   "004": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-004.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "30 sentences, 0 errors"
   },
   "005": {
    "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "done",
+   "output_file": "output/out-batch-005.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "8 sentences, 0 errors"
   }
  },
  "status": {
-  "state": "working",
+  "state": "waiting_verdict",
   "sutra": "佛說彌勒下生成佛經",
   "segment": 1,
-  "translated_batches": "",
-  "waiting_for": "",
+  "translated_batches": "001-005",
+  "waiting_for": "佛說彌勒下生成佛經整部裁決（序號 > 19）",
   "model_report": "Gemini Medium",
   "question": "",
-  "updated_at": "2026-12-26T20:02:00+08:00"
+  "updated_at": "2026-12-26T20:10:00+08:00"
  }
 }
