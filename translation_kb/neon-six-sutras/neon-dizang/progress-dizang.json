@@ -11,7 +11,7 @@
  "total_sentences_to_translate": 781,
  "state": "awaiting_checkpoint",
  "current_segment": 1,
- "last_msg_read": 16,
+ "last_msg_read": 17,
  "read_msgs": [
   1,
   2,
@@ -28,7 +28,8 @@
   13,
   14,
   15,
-  16
+  16,
+  17
  ],
  "segments": [
   {
@@ -49,7 +50,13 @@
      "R": 0,
      "exit_code": 0
     },
-    "completed_at": "2026-12-26T19:22:00+08:00"
+    "completed_at": "2026-12-26T19:35:00+08:00",
+    "rework_batches": [
+     "005",
+     "006",
+     "010",
+     "011"
+    ]
    }
   }
  ],
@@ -91,16 +98,16 @@
    "status": "done",
    "output_file": "output/out-batch-005.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "30 sentences, 0 errors"
+   "retries": 1,
+   "note": "30 sentences, rework for verdict-017 complete, 0 errors"
   },
   "006": {
    "segment": 1,
    "status": "done",
    "output_file": "output/out-batch-006.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "30 sentences, 0 errors"
+   "retries": 1,
+   "note": "30 sentences, rework for verdict-017 complete, 0 errors"
   },
   "007": {
    "segment": 1,
@@ -131,16 +138,16 @@
    "status": "done",
    "output_file": "output/out-batch-010.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "30 sentences, 0 errors"
+   "retries": 1,
+   "note": "30 sentences, rework for verdict-017 complete, 0 errors"
   },
   "011": {
    "segment": 1,
    "status": "done",
    "output_file": "output/out-batch-011.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "30 sentences, 0 errors"
+   "retries": 1,
+   "note": "30 sentences, rework for verdict-017 complete, 0 errors"
   },
   "012": {
    "segment": 1,
@@ -275,10 +282,10 @@
   "state": "waiting_verdict",
   "sutra": "地藏菩薩本願經",
   "segment": 1,
-  "translated_batches": "001-027",
-  "waiting_for": "地藏菩薩本願經整部裁決（序號 > 16）",
+  "translated_batches": "001-027 (rework 005,006,010,011)",
+  "waiting_for": "地藏菩薩本願經第5、6、10、11批返工複驗裁決（序號 > 17）",
   "model_report": "Gemini Medium",
   "question": "",
-  "updated_at": "2026-12-26T19:22:00+08:00"
+  "updated_at": "2026-12-26T19:35:00+08:00"
  }
 }
