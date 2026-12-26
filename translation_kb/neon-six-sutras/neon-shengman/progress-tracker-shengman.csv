@@ -1,21 +1,21 @@
 batch_no,segment,fascicles,sentence_range,translate_count,skip_count,status,output_file,claude_gate,note
-1,1,1,T12n0353_001_p0001_s001..T12n0353_001_p0006_s020,30,0,已譯,output/out-batch-001.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-2,1,1,T12n0353_001_p0006_s021..T12n0353_001_p0019_s005,30,0,已譯,output/out-batch-002.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-3,1,1,T12n0353_001_p0019_s006..T12n0353_001_p0030_s001,30,0,已譯,output/out-batch-003.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-4,1,1,T12n0353_001_p0030_s002..T12n0353_001_p0036_s002,30,0,已譯,output/out-batch-004.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-5,1,1,T12n0353_001_p0036_s003..T12n0353_001_p0044_s001,30,0,已譯,output/out-batch-005.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-6,1,1,T12n0353_001_p0044_s002..T12n0353_001_p0048_s011,30,0,已譯,output/out-batch-006.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-7,1,1,T12n0353_001_p0048_s012..T12n0353_001_p0052_s007,30,0,已譯,output/out-batch-007.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-8,1,1,T12n0353_001_p0052_s008..T12n0353_001_p0053_s016,30,0,已譯,output/out-batch-008.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-9,1,1,T12n0353_001_p0053_s017..T12n0353_001_p0056_s003,30,0,已譯,output/out-batch-009.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-10,1,1,T12n0353_001_p0056_s004..T12n0353_001_p0058_s015,30,0,已譯,output/out-batch-010.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-11,1,1,T12n0353_001_p0058_s016..T12n0353_001_p0062_s004,30,0,已譯,output/out-batch-011.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-12,1,1,T12n0353_001_p0062_s005..T12n0353_001_p0067_s001,30,0,已譯,output/out-batch-012.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-13,1,1,T12n0353_001_p0067_s002..T12n0353_001_p0071_s007,30,0,已譯,output/out-batch-013.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-14,1,1,T12n0353_001_p0072_s001..T12n0353_001_p0076_s001,30,0,已譯,output/out-batch-014.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-15,1,1,T12n0353_001_p0076_s002..T12n0353_001_p0083_s002,30,0,已譯,output/out-batch-015.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-16,2,1,T12n0353_001_p0083_s003..T12n0353_001_p0087_s002,30,0,已譯,output/out-batch-016.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-17,2,1,T12n0353_001_p0087_s003..T12n0353_001_p0090_s008,30,0,已譯,output/out-batch-017.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-18,2,1,T12n0353_001_p0090_s009..T12n0353_001_p0100_s002,30,0,已譯,output/out-batch-018.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-19,2,1,T12n0353_001_p0100_s003..T12n0353_001_p0105_s008,30,0,已譯,output/out-batch-019.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
-20,2,1,T12n0353_001_p0105_s009..T12n0353_001_p0109_s001,17,0,已譯,output/out-batch-020.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+1,1,1,T12n0353_001_p0001_s001..T12n0353_001_p0006_s020,30,0,已譯,output/out-batch-001.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+2,1,1,T12n0353_001_p0006_s021..T12n0353_001_p0019_s005,30,0,已譯,output/out-batch-002.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+3,1,1,T12n0353_001_p0019_s006..T12n0353_001_p0030_s001,30,0,已譯,output/out-batch-003.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+4,1,1,T12n0353_001_p0030_s002..T12n0353_001_p0036_s002,30,0,已譯,output/out-batch-004.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+5,1,1,T12n0353_001_p0036_s003..T12n0353_001_p0044_s001,30,0,已譯,output/out-batch-005.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+6,1,1,T12n0353_001_p0044_s002..T12n0353_001_p0048_s011,30,0,已譯,output/out-batch-006.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+7,1,1,T12n0353_001_p0048_s012..T12n0353_001_p0052_s007,30,0,已譯,output/out-batch-007.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+8,1,1,T12n0353_001_p0052_s008..T12n0353_001_p0053_s016,30,0,已譯,output/out-batch-008.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+9,1,1,T12n0353_001_p0053_s017..T12n0353_001_p0056_s003,30,0,已譯,output/out-batch-009.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+10,1,1,T12n0353_001_p0056_s004..T12n0353_001_p0058_s015,30,0,已譯,output/out-batch-010.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+11,1,1,T12n0353_001_p0058_s016..T12n0353_001_p0062_s004,30,0,已譯,output/out-batch-011.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+12,1,1,T12n0353_001_p0062_s005..T12n0353_001_p0067_s001,30,0,已譯,output/out-batch-012.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+13,1,1,T12n0353_001_p0067_s002..T12n0353_001_p0071_s007,30,0,已譯,output/out-batch-013.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+14,1,1,T12n0353_001_p0072_s001..T12n0353_001_p0076_s001,30,0,已譯,output/out-batch-014.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+15,1,1,T12n0353_001_p0076_s002..T12n0353_001_p0083_s002,30,0,已譯,output/out-batch-015.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+16,2,1,T12n0353_001_p0083_s003..T12n0353_001_p0087_s002,30,0,已譯,output/out-batch-016.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+17,2,1,T12n0353_001_p0087_s003..T12n0353_001_p0090_s008,30,0,已譯,output/out-batch-017.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+18,2,1,T12n0353_001_p0090_s009..T12n0353_001_p0100_s002,30,0,已譯,output/out-batch-018.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+19,2,1,T12n0353_001_p0100_s003..T12n0353_001_p0105_s008,30,0,已譯,output/out-batch-019.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過
+20,2,1,T12n0353_001_p0105_s009..T12n0353_001_p0109_s001,17,0,已譯,output/out-batch-020.json,通過,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0 / verdict-012 通過

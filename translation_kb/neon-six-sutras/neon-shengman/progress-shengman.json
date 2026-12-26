@@ -9,9 +9,9 @@
   "start_batch": 1,
   "total_batches": 20,
   "total_sentences_to_translate": 587,
-  "state": "awaiting_checkpoint",
+  "state": "completed",
   "current_segment": 1,
-  "last_msg_read": 11,
+  "last_msg_read": 12,
   "read_msgs": [
     1,
     2,
@@ -23,7 +23,8 @@
     8,
     9,
     10,
-    11
+    11,
+    12
   ],
   "segments": [
     {
@@ -33,7 +34,7 @@
         1,
         20
       ],
-      "status": "checkpoint",
+      "status": "passed",
       "checkpoint": {
         "batches_done": 20,
         "sentences_done": 587,
@@ -211,13 +212,13 @@
     }
   },
   "status": {
-    "state": "waiting_verdict",
+    "state": "waiting_input",
     "sutra": "勝鬘師子吼一乘大方便方廣經",
     "segment": 1,
     "translated_batches": "001-020",
-    "waiting_for": "勝鬘經整部裁決（序號 > 11）",
+    "waiting_for": "六部小經完成，等使用者指示（信心銘、證道歌方式確認後另行通知）",
     "question": "",
     "model_report": "Gemini Medium",
-    "updated_at": "2026-12-26T13:26:00+08:00"
+    "updated_at": "2026-12-26T14:21:00+08:00"
   }
 }
