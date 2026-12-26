@@ -1,21 +1,21 @@
 batch_no,segment,fascicles,sentence_range,translate_count,skip_count,status,output_file,claude_gate,note
-1,1,1,T32n1666_001_p0001_s001..T32n1666_001_p0012_s003,30,0,待譯,,,
-2,1,1,T32n1666_001_p0012_s004..T32n1666_001_p0017_s012,30,0,待譯,,,
-3,1,1,T32n1666_001_p0017_s013..T32n1666_001_p0022_s006,30,0,待譯,,,
-4,1,1,T32n1666_001_p0022_s007..T32n1666_001_p0023_s008,30,0,待譯,,,
-5,1,1,T32n1666_001_p0023_s009..T32n1666_001_p0025_s014,30,0,待譯,,,
-6,1,1,T32n1666_001_p0025_s015..T32n1666_001_p0027_s010,30,0,待譯,,,
-7,1,1,T32n1666_001_p0027_s011..T32n1666_001_p0028_s024,30,0,待譯,,,
-8,1,1,T32n1666_001_p0028_s025..T32n1666_001_p0032_s010,30,0,待譯,,,
-9,1,1,T32n1666_001_p0032_s011..T32n1666_001_p0033_s001,30,0,待譯,,,
-10,1,1,T32n1666_001_p0033_s002..T32n1666_001_p0035_s020,30,0,待譯,,,
-11,1,1,T32n1666_001_p0036_s001..T32n1666_001_p0040_s005,30,0,待譯,,,
-12,1,1,T32n1666_001_p0040_s006..T32n1666_001_p0045_s005,30,0,待譯,,,
-13,1,1,T32n1666_001_p0045_s006..T32n1666_001_p0045_s035,30,0,待譯,,,
-14,1,1,T32n1666_001_p0045_s036..T32n1666_001_p0050_s002,30,0,待譯,,,
-15,1,1,T32n1666_001_p0050_s003..T32n1666_001_p0050_s032,30,0,待譯,,,
-16,2,1,T32n1666_001_p0050_s033..T32n1666_001_p0057_s001,30,0,待譯,,,
-17,2,1,T32n1666_001_p0057_s002..T32n1666_001_p0060_s003,30,0,待譯,,,
-18,2,1,T32n1666_001_p0060_s004..T32n1666_001_p0061_s019,30,0,待譯,,,
-19,2,1,T32n1666_001_p0061_s020..T32n1666_001_p0064_s001,30,0,待譯,,,
-20,2,1,T32n1666_001_p0064_s002..T32n1666_001_p0069_s001,21,0,待譯,,,
+1,1,1,T32n1666_001_p0001_s001..T32n1666_001_p0012_s003,30,0,已譯,output/out-batch-001.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+2,1,1,T32n1666_001_p0012_s004..T32n1666_001_p0017_s012,30,0,已譯,output/out-batch-002.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+3,1,1,T32n1666_001_p0017_s013..T32n1666_001_p0022_s006,30,0,已譯,output/out-batch-003.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+4,1,1,T32n1666_001_p0022_s007..T32n1666_001_p0023_s008,30,0,已譯,output/out-batch-004.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+5,1,1,T32n1666_001_p0023_s009..T32n1666_001_p0025_s014,30,0,已譯,output/out-batch-005.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+6,1,1,T32n1666_001_p0025_s015..T32n1666_001_p0027_s010,30,0,已譯,output/out-batch-006.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+7,1,1,T32n1666_001_p0027_s011..T32n1666_001_p0028_s024,30,0,已譯,output/out-batch-007.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+8,1,1,T32n1666_001_p0028_s025..T32n1666_001_p0032_s010,30,0,已譯,output/out-batch-008.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+9,1,1,T32n1666_001_p0032_s011..T32n1666_001_p0033_s001,30,0,已譯,output/out-batch-009.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+10,1,1,T32n1666_001_p0033_s002..T32n1666_001_p0035_s020,30,0,已譯,output/out-batch-010.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+11,1,1,T32n1666_001_p0036_s001..T32n1666_001_p0040_s005,30,0,已譯,output/out-batch-011.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+12,1,1,T32n1666_001_p0040_s006..T32n1666_001_p0045_s005,30,0,已譯,output/out-batch-012.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+13,1,1,T32n1666_001_p0045_s006..T32n1666_001_p0045_s035,30,0,已譯,output/out-batch-013.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+14,1,1,T32n1666_001_p0045_s036..T32n1666_001_p0050_s002,30,0,已譯,output/out-batch-014.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+15,1,1,T32n1666_001_p0050_s003..T32n1666_001_p0050_s032,30,0,已譯,output/out-batch-015.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+16,2,1,T32n1666_001_p0050_s033..T32n1666_001_p0057_s001,30,0,已譯,output/out-batch-016.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+17,2,1,T32n1666_001_p0057_s002..T32n1666_001_p0060_s003,30,0,已譯,output/out-batch-017.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+18,2,1,T32n1666_001_p0060_s004..T32n1666_001_p0061_s019,30,0,已譯,output/out-batch-018.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+19,2,1,T32n1666_001_p0061_s020..T32n1666_001_p0064_s001,30,0,已譯,output/out-batch-019.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
+20,2,1,T32n1666_001_p0064_s002..T32n1666_001_p0069_s001,21,0,已譯,output/out-batch-020.json,待審,v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0
