@@ -2,7 +2,7 @@
  "sutra_id": "T10n0279",
  "sutra_name": "大方廣佛華嚴經",
  "version_id": "v4_claude_1",
- "state": "working",
+ "state": "awaiting_verdict",
  "current_segment": "71",
  "queue_note": "Claude 佇列：妙法蓮華經完成後接大方廣佛華嚴經（使用者 2026-12-24 22:36 定案；2026-12-25 04:44 裁示等補完澄觀《鈔》摘錄再開工，摘錄已補完、任務包本機備妥）；驗收節奏第一輪單段驗品質、之後 10 段一輪（2026-12-24 附條件同意、量測成立）；開工由開工訊息觸發，未收到開工訊息前不得處理本經任何批次；主輔分工 2026-12-25 04:58 使用者定案：澄觀《疏》＋《鈔》與憨山《綱要》雙主註，李通玄合論降輔參",
  "last_msg_read": "106",
@@ -108,7 +108,8 @@
     "reported_at_rework_start": "2026-12-26T15:40:36+08:00 第1310批返工開工查得 claude-sonnet-5-6 / high",
     "reported_at_rework_upload": "2026-12-26T15:40:40+08:00 返工上傳前查 claude-sonnet-5-6 / high，相符；本次無模型切換",
     "reported_at_rework2_verdict": "2026-12-26T16:22:20+08:00 接 msg-106 查得 claude-sonnet-5-6 / high，與指定相符",
-    "reported_at_rework2_start": "2026-12-26T16:22:20+08:00 第1261批返工開工查得 claude-sonnet-5-6 / high"
+    "reported_at_rework2_start": "2026-12-26T16:22:20+08:00 第1261批返工開工查得 claude-sonnet-5-6 / high",
+    "reported_at_rework2_upload": "2026-12-26T16:23:25+08:00 返工上傳前查 claude-sonnet-5-6 / high，相符；本次無模型切換"
    }
   ]
  },
@@ -1225,7 +1226,21 @@
    "sentence_count": 300,
    "status": "submitted",
    "report": {
-    "counts": "300 句；引據 82 條；有引據句 74；insufficient_excerpt 226 句；無引據歸屬 0 句"
+    "counts": "300 句；引據 82 條；有引據句 74；insufficient_excerpt 226 句；無引據歸屬 0 句",
+    "rework_msg106": {
+     "scope": "只重譯 out-batch-1261.json；其餘批次未重傳",
+     "fixed": "T10n0279_057_p0039_s010（第七無生忍）：刪「自此依疏屬觀位」，只作承前定位（第七目），不掛歸屬",
+     "self_check_other_14": "同型缺陷另有 p0039_s004、s005 兩句「依疏」無引據，已依 T1735_053_p0016「於中，初二觀所化；」補逐字引據與 referenced_masters（判分相符）；p0039_s007–s009、s011 等其餘各句無歸屬語；本批引據 5 條、insufficient_excerpt 11 句",
+     "attribution_gate": [
+      "掃描 21300 句",
+      "C 無內容歸屬尾巴：0 句 → []",
+      "A 無引據卻有歸屬：0 句 → []",
+      "R 重複歸屬尾巴（>=3 句）：0 種",
+      "閘門通過：無引據歸屬 0 句。",
+      "exit 0"
+     ],
+     "attribution_words_gate": "生成端新增閘門（logs/gate2.py，亦併入建置工具）：本批 15 句命中 0；第1221–1420批目前仍命中 140 句，即第106號裁決由組裝端處置者；下一輪起上傳前須 0"
+    }
    }
   },
   {
@@ -13046,8 +13061,8 @@
    "status": "submitted",
    "output_file": "output/huayan/out-batch-1261.json",
    "self_check": "pass",
-   "retries": 0,
-   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient13"
+   "retries": 1,
+   "note": "msg-106 返工重交（Sonnet 5.6 High）；引據5 insufficient11"
   },
   "1262": {
    "segment": 64,
@@ -18199,12 +18214,12 @@
   }
  },
  "status": {
-  "state": "working",
+  "state": "waiting_verdict",
   "segment": "第62-71段返工第1261批",
-  "batches_done": "1221-1420 已上傳（第1310批複驗通過）；第1261批返工中",
-  "waiting_for": "",
+  "batches_done": "第1261批返工已上傳",
+  "waiting_for": "第1261批返工複驗裁決（第107號起）",
   "question": "",
-  "updated_at": "2026-12-26T16:22:20+08:00",
+  "updated_at": "2026-12-26T16:23:25+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
