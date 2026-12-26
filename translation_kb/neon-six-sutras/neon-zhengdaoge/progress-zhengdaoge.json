@@ -9,9 +9,9 @@
  "start_batch": 1,
  "total_batches": 3,
  "total_sentences_to_translate": 68,
- "state": "awaiting_checkpoint",
+ "state": "waiting_input",
  "current_segment": 1,
- "last_msg_read": 14,
+ "last_msg_read": 15,
  "read_msgs": [
   1,
   2,
@@ -26,7 +26,8 @@
   11,
   12,
   13,
-  14
+  14,
+  15
  ],
  "segments": [
   {
@@ -36,7 +37,7 @@
     1,
     3
    ],
-   "status": "checkpoint",
+   "status": "passed",
    "checkpoint": {
     "batches_done": 3,
     "sentences_done": 68,
@@ -47,6 +48,7 @@
      "R": 0,
      "exit_code": 0
     },
+    "verdict": "passed (verdict-015: 過61/輕微7/不過0, 虛構0, 列舉漏釋4, 定性倒置0, 誤譯0)",
     "completed_at": "2026-12-26T15:30:00+08:00"
    }
   }
@@ -78,13 +80,13 @@
   }
  },
  "status": {
-  "state": "waiting_verdict",
+  "state": "waiting_input",
   "sutra": "永嘉證道歌",
   "segment": 1,
   "translated_batches": "001-003",
-  "waiting_for": "永嘉證道歌整部裁決（序號 > 14）",
+  "waiting_for": "信心銘、永嘉證道歌完成，等使用者指示",
   "model_report": "Gemini Medium",
   "question": "",
-  "updated_at": "2026-12-26T15:30:00+08:00"
+  "updated_at": "2026-12-26T16:15:00+08:00"
  }
 }
