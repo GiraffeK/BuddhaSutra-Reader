@@ -1,0 +1,468 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T12n0374",
+ "sutra_name": "大般涅槃經",
+ "batch_no": 13,
+ "segment": 1,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T12n0374_001_p0031_s003",
+  "T12n0374_001_p0041_s001"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "niepan-20261227",
+ "sentences": [
+  {
+   "sentence_id": "T12n0374_001_p0031_s003",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "」如來知時，默然不受。",
+   "prev_source": "是諸龍王，亦於晨朝日初出時，設諸供具，倍於人天，持至佛所，稽首佛足，遶百千匝，而白佛言：「唯願如來，哀受我等最後供養。",
+   "next_source": "是諸龍王，不果所願，心懷愁惱，却坐一面。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s177",
+    "south_fascicle": 1,
+    "south_text": "」如來知時，默然不受。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0031_s004",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "是諸龍王，不果所願，心懷愁惱，却坐一面。",
+   "prev_source": "」如來知時，默然不受。",
+   "next_source": "爾時復有十恒河沙諸鬼神王，毘沙門王而為上首，各相謂言：「仁等，今者可速詣佛所。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s178",
+    "south_fascicle": 1,
+    "south_text": "是諸龍王不果所願，心懷愁惱，却坐一面。",
+    "anchor_distance_chars": 1,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0032_s001",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "爾時復有十恒河沙諸鬼神王，毘沙門王而為上首，各相謂言：「仁等，今者可速詣佛所。",
+   "prev_source": "是諸龍王，不果所願，心懷愁惱，却坐一面。",
+   "next_source": "」設供具倍於諸龍，持往佛所，稽首佛足，遶百千匝，而白佛言：「唯願如來，哀受我等最後供養。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_006_p1634",
+     "paragraph_ref_range": [
+      "T37n1764_006_p1634",
+      "T37n1764_006_p1634"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_006_p1634",
+       "text": "四「我今」下結明說益，謂說空時十恒河沙諸菩薩等得住空地，前略、次廣。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "四「我今」下結明說益，謂說空時十恒河沙諸菩薩等得住空地，前略、次廣。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s179",
+    "south_fascicle": 1,
+    "south_text": "爾時，復有十恒河沙諸鬼、神王，毘沙門王而為上首，各相謂言：「仁等！",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0032_s002",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "」設供具倍於諸龍，持往佛所，稽首佛足，遶百千匝，而白佛言：「唯願如來，哀受我等最後供養。",
+   "prev_source": "爾時復有十恒河沙諸鬼神王，毘沙門王而為上首，各相謂言：「仁等，今者可速詣佛所。",
+   "next_source": "」如來知時，默然不許。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s181",
+    "south_fascicle": 1,
+    "south_text": "」所設供具倍於諸龍，持往佛所，稽首佛足，遶百千匝而白佛言：「唯願如來哀受我等最後供養。",
+    "anchor_distance_chars": 9,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0032_s003",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "」如來知時，默然不許。",
+   "prev_source": "」設供具倍於諸龍，持往佛所，稽首佛足，遶百千匝，而白佛言：「唯願如來，哀受我等最後供養。",
+   "next_source": "是諸鬼王，不果所願，心懷愁惱，却坐一面。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s182",
+    "south_fascicle": 1,
+    "south_text": "」如來知時，默然不許。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0032_s004",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "是諸鬼王，不果所願，心懷愁惱，却坐一面。",
+   "prev_source": "」如來知時，默然不許。",
+   "next_source": "爾時復有二十恒河沙金翅鳥王，降怨鳥王而為上首。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s183",
+    "south_fascicle": 1,
+    "south_text": "是諸鬼王不果所願，心懷愁惱，却坐一面。",
+    "anchor_distance_chars": 1,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0033_s001",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "爾時復有二十恒河沙金翅鳥王，降怨鳥王而為上首。",
+   "prev_source": "是諸鬼王，不果所願，心懷愁惱，却坐一面。",
+   "next_source": "復有三十恒河沙乾闥婆王，那羅達王而為上首。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "guanding_niepan_shu",
+     "master_name": "隋・灌頂《大般涅槃經疏》",
+     "commentary_id": "T38n1767",
+     "role": "主註（判釋權威；原依南本，文字大同，歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T38n1767_002_p0060",
+     "paragraph_ref_range": [
+      "T38n1767_002_p0060",
+      "T38n1767_002_p0060"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T38n1767_002_p0060",
+       "text": "次、二十恒鳥王。增數至千億恒沙，鬼神至白濕王，但略列數語類，出名而已。其中或有歎德，皆可解。是為增數。前二十一眾意。從復有十萬億恒河沙天子風神雨神，是三眾同數。復有二十恒沙象王至二十恒沙仙人凡，五眾同數。同數文竟。閻浮提中一切螽王者，是無數眾。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "次、二十恒鳥王。增數至千億恒沙，鬼神至白濕王，但略列數語類，出名而已。其中或有歎德，皆可解。是為增數。前二十一眾意。從復有十萬億恒河沙天子風神雨神，是三眾同數。復有二十恒沙象王至二十恒沙仙人凡，五眾同數。同數文竟。閻浮提中一切螽王者，是無數眾。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s184",
+    "south_fascicle": 1,
+    "south_text": "爾時，復有二十恒河沙金翅鳥王，降怨鳥王而為上首。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0034_s001",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "復有三十恒河沙乾闥婆王，那羅達王而為上首。",
+   "prev_source": "爾時復有二十恒河沙金翅鳥王，降怨鳥王而為上首。",
+   "next_source": "復有四十恒河沙緊那羅王，善見王而為上首。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s185",
+    "south_fascicle": 1,
+    "south_text": "復有三十恒河沙乾闥婆王，那羅達王而為上首。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0035_s001",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "復有四十恒河沙緊那羅王，善見王而為上首。",
+   "prev_source": "復有三十恒河沙乾闥婆王，那羅達王而為上首。",
+   "next_source": "復有五十恒河沙摩睺羅伽王，大善見王而為上首。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s186",
+    "south_fascicle": 1,
+    "south_text": "復有四十恒河沙緊那羅王，善見王而為上首。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0036_s001",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "復有五十恒河沙摩睺羅伽王，大善見王而為上首。",
+   "prev_source": "復有四十恒河沙緊那羅王，善見王而為上首。",
+   "next_source": "復有六十恒河沙阿修羅王，睒婆利王而為上首。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s187",
+    "south_fascicle": 1,
+    "south_text": "復有五十恒河沙摩睺羅伽王，大善見王而為上首。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0037_s001",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "復有六十恒河沙阿修羅王，睒婆利王而為上首。",
+   "prev_source": "復有五十恒河沙摩睺羅伽王，大善見王而為上首。",
+   "next_source": "復有七十恒河沙陀那婆王，無垢河水王、跋提達多王等而為上首。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s188",
+    "south_fascicle": 1,
+    "south_text": "復有六十恒河沙阿修羅王，睒婆利王而為上首。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0038_s001",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "復有七十恒河沙陀那婆王，無垢河水王、跋提達多王等而為上首。",
+   "prev_source": "復有六十恒河沙阿修羅王，睒婆利王而為上首。",
+   "next_source": "復有八十恒河沙羅剎王，可畏王而為上首，捨離惡心，更不食人，於怨憎中生慈悲心，其形醜陋，以佛神力皆悉端正。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s189",
+    "south_fascicle": 1,
+    "south_text": "復有七十恒河沙陀那婆王，無垢河水王、跋提達多王等而為上首。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0039_s001",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "復有八十恒河沙羅剎王，可畏王而為上首，捨離惡心，更不食人，於怨憎中生慈悲心，其形醜陋，以佛神力皆悉端正。",
+   "prev_source": "復有七十恒河沙陀那婆王，無垢河水王、跋提達多王等而為上首。",
+   "next_source": "復有九十恒河沙樹林神王，樂香王而為上首。",
+   "sentence_type": "判釋句",
+   "type_reason": "義理密集長句",
+   "char_band": [
+    100,
+    240
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s190",
+    "south_fascicle": 1,
+    "south_text": "復有八十恒河沙羅剎王，可畏王而為上首，捨離惡心，更不食人，於怨憎中生慈悲心，其形醜陋，以佛神力皆悉端正。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0040_s001",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "復有九十恒河沙樹林神王，樂香王而為上首。",
+   "prev_source": "復有八十恒河沙羅剎王，可畏王而為上首，捨離惡心，更不食人，於怨憎中生慈悲心，其形醜陋，以佛神力皆悉端正。",
+   "next_source": "復有千恒河沙持呪王，大幻持呪王而為上首。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s191",
+    "south_fascicle": 1,
+    "south_text": "復有九十恒河沙樹林神王，樂香王而為上首。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_001_p0041_s001",
+   "fascicle": 1,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "復有千恒河沙持呪王，大幻持呪王而為上首。",
+   "prev_source": "復有九十恒河沙樹林神王，樂香王而為上首。",
+   "next_source": "復有一億恒河沙貪色鬼魅，善見王而為上首。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_001_p0001_s192",
+    "south_fascicle": 1,
+    "south_text": "復有千恒河沙持呪王，大幻持呪王而為上首。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  }
+ ],
+ "pack_note": "底本大般涅槃經北本 T12n0374（北涼曇無讖譯）；主註隋・灌頂《大般涅槃經疏》管判釋權威，輔註隋・慧遠《大般涅槃經義記》權威核對（二註原依南本，文字大同；歸屬須逐條回對本句摘錄原文，點名寫書名全稱，兩家引文不得互換歸屬）。南本 T12n0375 對位句僅供異文、譯語、品目分合參照判讀：不作譯文底本、不作歸屬引據來源；法義引用南本處須明示「南本作…」屬版本考，不得掛古大德歸屬；南本無對位（south_alignment 為 null）不得硬配、不得臆測南本文字。無引據不得掛歸屬（含「依疏／疏謂／疏分／依鈔」類語），摘錄無判釋句標 insufficient_excerpt、法義只作承前定位。列舉第一次窮舉：法數總名本經第一次出現逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯；列舉自檢逐項列明、不得模板填空。不給舊譯文。"
+}
