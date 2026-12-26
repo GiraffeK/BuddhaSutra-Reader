@@ -72,7 +72,7 @@
             "terms": [
               {
                 "term": "首題",
-                "explanation": "卷首標題。"
+                "explanation": "新卷開端先標經名與卷次，使讀者知道下文承接前卷義理，而非另起一部經。"
               }
             ]
           }
@@ -158,7 +158,7 @@
             "terms": [
               {
                 "term": "奉制譯",
-                "explanation": "奉詔翻譯。"
+                "explanation": "譯經受朝廷敕命而行，題記交代譯者實叉難陀與翻譯緣起，顯示譯本來源有據。"
               },
               {
                 "term": "三藏",
@@ -2384,15 +2384,15 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "這時，如來性起妙德菩薩問普賢菩薩摩訶薩道：「佛子啊！",
             "colloquial_translation": "這時候，如來性起妙德菩薩向普賢大菩薩請問說：「佛子啊！",
-            "dharma_analysis": "妙德發問。偈讚之後，性起妙德菩薩轉向普賢而問：既承佛口光加被普賢，乃以普賢為答者。一「佛子」之呼，敬以相叩。問者為佛口所加之普賢所對。",
+            "dharma_analysis": "妙德發問。偈讚之後，性起妙德菩薩轉向普賢而問：既承佛口光加被普賢，乃以普賢為答者。一「佛子」之呼，敬以相叩。問者以承佛口光加被之普賢為答者。",
             "terms": [
               {
                 "term": "佛子",
-                "explanation": "佛陀的弟子，繼承佛法家業、修菩薩行者之稱。"
+                "explanation": "承佛法脈而生、堪繼佛種者之稱；此處妙德以敬稱呼請普賢開示如來出現之義。"
               },
               {
                 "term": "菩薩",
@@ -3600,15 +3600,15 @@
           "referenced_masters": [
             "chengguan_shuchao"
           ],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "希望您宣說如來、應供、正等覺出現的法，身相、言音、心意的境界，所行的行持，成道與轉法輪，乃至示現進入般涅槃，以及見聞親近所生起的善根；",
             "colloquial_translation": "希望您講解如來、應供、正遍知出現於世的種種法：祂的身相、聲音言語、內心境界、所作所行、成就覺悟、宣說佛法，乃至示現進入涅槃，以及眾生因見聞親近而生出的善根；",
-            "dharma_analysis": "十問出現。所請十事：出現之法、身相、言音、心意境界、所行之行、成道、轉法輪、示現入涅槃、見聞親近所生善根。澄觀《大方廣佛華嚴經疏》明普賢依請而答，云「上來〈性起〉請說因喻，〈普賢〉依請明十出現，皆借象取譬，意顯佛旨深玄。」十事由出現之體相，次及說法、滅度，終歸見聞之善根。",
+            "dharma_analysis": "十問出現。所請十事：出現之法、身相、言音、心意、境界、所行之行、成道、轉法輪、示現入涅槃、見聞親近所生善根。澄觀《大方廣佛華嚴經疏》明普賢依請而答，云「上來〈性起〉請說因喻，〈普賢〉依請明十出現，皆借象取譬，意顯佛旨深玄。」十事由出現之體相，次及說法、滅度，終歸見聞之善根。",
             "terms": [
               {
                 "term": "身相",
-                "explanation": "佛身所具的莊嚴相好，福德圓滿所感的表徵。"
+                "explanation": "佛身所現種種相好莊嚴，是眾生得見佛、起信敬的所緣；此處與言音心意並列發問。"
               },
               {
                 "term": "般涅槃",
@@ -8032,11 +8032,11 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "佛弟子啊！",
             "colloquial_translation": "佛子啊！",
-            "dharma_analysis": "再呼佛子。喻說方畢，將合之以法，先以一呼收聽者之心；呼聲轉接喻與法之間。喻說方畢，以一呼收聽者之心。呼聲雖短，亦有收攝之用。",
+            "dharma_analysis": "再呼佛子。喻說方畢，將合之以法，先以一呼收聽者之心；呼聲轉接喻與法之間。呼聲雖短，亦有收攝之用。一呼收心，喻法相接，聽者於此辨明段落之轉換。",
             "terms": [
               {
                 "term": "佛子",
@@ -8367,11 +8367,11 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "「再者，佛子啊！",
             "colloquial_translation": "「接著，佛子啊！",
-            "dharma_analysis": "第三更端。以「復次」開新喻，佛子之呼仍為引子；前二相已說其因緣與受者，此將別說一相。以「復次」開新喻，佛子之呼仍為引子；前二相已說其因緣與受者。",
+            "dharma_analysis": "第三更端。以「復次」開新喻，佛子之呼仍為引子；前二相已說其因緣與受者，此將別說一相。更端之呼明示新喻別起，聽者不可與前二相混同領受。",
             "terms": [
               {
                 "term": "復次",
@@ -9289,11 +9289,11 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "佛弟子啊！",
             "colloquial_translation": "佛子啊！",
-            "dharma_analysis": "呼名總結。法雨與知者之相對既明，復呼佛子；呼後即以結語印定第四相，令聽者知此喻已周。法雨與知者之相對既明，復呼佛子，令聽者記取。",
+            "dharma_analysis": "呼名總結。法雨與知者之相對既明，復呼佛子；呼後即以結語印定第四相，令聽者知此喻已周。呼後結語印定此相，聽者知喻義已周而可收束其心。",
             "terms": [
               {
                 "term": "佛子",
@@ -10574,11 +10574,11 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "「再者，佛子啊！",
             "colloquial_translation": "「接下來，佛子啊！",
-            "dharma_analysis": "第六更端。第五相已結，「復次」之語另起一段；呼名以攝聽者。喻體雖換，仍不離雲雨之象，但所取之義有別。喻體雖換，仍不離雲雨之象。",
+            "dharma_analysis": "第六更端。第五相已結，「復次」之語另起一段；呼名以攝聽者。喻體雖換，仍不離雲雨之象，但所取之義有別。讀者於此當知段落已轉，前義收束而新義將陳，聽受之心亦須隨之收攝。",
             "terms": [
               {
                 "term": "復次",
@@ -11307,11 +11307,11 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "佛弟子啊！",
             "colloquial_translation": "佛子啊！",
-            "dharma_analysis": "前節言色界先成、欲界繼成之次第，至此又呼佛子；呼聲一出，聽者之心隨之。前後兩喻同用一味之雨，而取意有別，故更以呼名分隔。",
+            "dharma_analysis": "呼名更陳。智行次第之合既畢，復呼佛子；呼聲一出，聽者之心隨之收攝。此呼在第七相兩喻之間，前喻言成界次第、合於智行先後，後將以一味之雨明善根不同而宮殿有異，故以呼名分隔。",
             "terms": [
               {
                 "term": "佛子",
@@ -12029,11 +12029,11 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "佛弟子啊！",
             "colloquial_translation": "佛子啊！",
-            "dharma_analysis": "呼名承前。見華知佛之事既敘，又呼佛子，將續說成界之風輪；呼聲在兩事之間，使聽者辨其段落。見華知佛之事既敘，又呼佛子，使聽者記取前瑞。",
+            "dharma_analysis": "呼名承前。見華知佛之事既敘，又呼佛子，將續說成界之風輪；呼聲在兩事之間，使聽者辨其段落。稱名雖短，卻有提醒之意，令聽者於事相轉換之際不失其緒。",
             "terms": [
               {
                 "term": "佛子",
@@ -13146,11 +13146,11 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "佛弟子啊！",
             "colloquial_translation": "佛子啊！",
-            "dharma_analysis": "呼名結喻。十風成界之相舉畢，復呼佛子；呼聲之後，以一味之水起喻合之端。十風成界之相舉畢，復呼佛子，使聽者總憶前喻。稱名之中，亦示叮嚀受持之意。",
+            "dharma_analysis": "呼名結喻。十風成界之相舉畢，復呼佛子；呼聲之後，以一味之水起喻合之端。稱名之中，亦示叮嚀受持之意。聽者至此當收前喻之義，待後文合釋，不可先作定解。",
             "terms": [
               {
                 "term": "佛子",
@@ -13456,11 +13456,11 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "佛弟子啊！",
             "colloquial_translation": "佛子啊！",
-            "dharma_analysis": "呼名合法。喻中水與風輪、世界之關係既明，又呼佛子，以喻入法。喻中水與風輪、世界之關係既明，又呼佛子，令聽者記其三重差別。喻之三重差別，於合法中亦可類推。",
+            "dharma_analysis": "呼名合法。喻中水與風輪、世界之關係既明，又呼佛子，以喻入法。喻之三重差別，於合法中亦可類推。呼名入法，喻義由此歸於法說，聽者當隨文轉思。",
             "terms": [
               {
                 "term": "佛子",
@@ -13635,11 +13635,11 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "佛弟子啊！",
             "colloquial_translation": "佛子啊！",
-            "dharma_analysis": "一事一呼。第一光明已說，呼名以更說餘光；每舉一事而呼之，令聽者分別受持。前光已說，下光另起。第一光明已說，呼名使聽者分別受持前光之名與用。",
+            "dharma_analysis": "一事一呼。第一光明已說，呼名以更說餘光；每舉一事而呼之，令聽者分別受持。前光已說，下光另起。一事一呼，段落分明，聽者各就其事而領受其義。",
             "terms": [
               {
                 "term": "佛子",
@@ -14003,14 +14003,14 @@
           "referenced_masters": [
             "chengguan_yanyichao"
           ],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "又有無上的大智光明，名叫「逈出無能壞」，能夠成就如來無畏而不可毀壞的智慧。",
             "colloquial_translation": "還有一道無上的大智慧光明，名叫「超出一切、沒有誰能毀壞」，能成就如來無所畏懼、不可摧毀的智慧。",
             "dharma_analysis": "逈出無能壞光。此光名迥出無能壞，能成如來無畏無壞智：超出故無畏，無能壞故智恆存。澄觀《大方廣佛華嚴經隨疏演義鈔》以此光合風輪，云「四逈出無能壞，合勝高輪。」勝高風輪成須彌山王，皆取超出之義。",
             "terms": [
               {
-                "term": "迥出",
+                "term": "逈出",
                 "explanation": "超然高出。"
               },
               {
@@ -14314,7 +14314,7 @@
           "referenced_masters": [
             "chengguan_yanyichao"
           ],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "又有無上的大智光明，名叫「普隨順」，能夠成就如來無窮盡的福德智慧之身，為一切眾生作饒益。",
             "colloquial_translation": "又有一道無上的大智慧光明，名叫「普隨順」，能成就如來無窮無盡的福德和智慧之身，為所有眾生帶來利益。",
@@ -14325,8 +14325,8 @@
                 "explanation": "利益安樂。"
               },
               {
-                "term": "福德智慧身",
-                "explanation": "福智圓滿之身。"
+                "term": "福德智慧之身",
+                "explanation": "福報資糧與般若智慧雙修圓滿所成之佛身，能隨順眾生根機而廣作饒益。"
               },
               {
                 "term": "如來",
@@ -15307,11 +15307,11 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "佛弟子啊！",
             "colloquial_translation": "佛子啊！",
-            "dharma_analysis": "呼名申理。前句既遮神造之見，復呼佛子而申其所以；一聲之下，引聽者由破見入正說。前句既遮神造之見，復呼佛子，引聽者由破見而更思其理。語極簡。",
+            "dharma_analysis": "呼名申理。前句既遮神造之見，復呼佛子而申其所以；一聲之下，引聽者由破見入正說。語極簡。呼聲引人入理，破見之後正說將陳，當整心以聽。",
             "terms": [
               {
                 "term": "佛子",
@@ -15573,11 +15573,11 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "佛弟子啊！",
             "colloquial_translation": "佛子啊！",
-            "dharma_analysis": "呼名結相。破造作之見既畢，復呼佛子；呼後即以結語印第八相，令聽者知此段告終。破造作之見既畢，復呼佛子。第八相之要在佛之無作。",
+            "dharma_analysis": "呼名結相。破造作之見既畢，復呼佛子；呼後即以結語印第八相，令聽者知此段告終。第八相之要在佛之無作。呼後結相，段義收束，聽者當記無作之要而不忘。",
             "terms": [
               {
                 "term": "佛子",
@@ -16705,7 +16705,7 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "這就是四種。",
             "colloquial_translation": "以上就是這四種。",
@@ -16716,8 +16716,8 @@
                 "explanation": "「這就是四種」，列舉完畢的結語。"
               },
               {
-                "term": "漏",
-                "explanation": "煩惱的異名。"
+                "term": "無漏",
+                "explanation": "沒有煩惱滲漏，清淨無染。"
               },
               {
                 "term": "方便",
@@ -16785,7 +16785,7 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "佛子啊！",
             "colloquial_translation": "各位佛子啊！",
@@ -16804,8 +16804,8 @@
                 "explanation": "發求佛道之心、自利利他的修行者。"
               },
               {
-                "term": "漏",
-                "explanation": "煩惱的異名。"
+                "term": "無漏",
+                "explanation": "沒有煩惱滲漏，清淨無染。"
               }
             ]
           }
@@ -19728,14 +19728,14 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "如同有人拿尺去丈量虛空，又有人跟著計算那尺寸之數，虛空的邊際終不可得，如來的境界也是這樣。",
             "colloquial_translation": "好比一個人拿著尺子去量天空，旁邊還有人跟著記數，虛空的邊界怎麼也量不到頭，如來的境界同樣沒有邊際。",
             "dharma_analysis": "此偈以量虛空喻佛境界無邊。持尺量之、隨行計之，兩人用力俱勤，而「虛空邊際不可得」，原因不在工夫不足，而在虛空本無邊際。合法則說如來境界亦然：不是仔細度量便可窮盡。前偈就功德言不可說，此偈就境界言不可量。",
             "terms": [
               {
-                "term": "持尺量空",
+                "term": "持尺量虛空",
                 "explanation": "比喻用有限的量度去測無限。"
               },
               {
@@ -20167,15 +20167,15 @@
           "referenced_masters": [
             "chengguan_yanyichao"
           ],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "諸佛的境界也是如此，體性平等而不增不減。",
             "colloquial_translation": "一切佛的境界也是一樣，本質上處處平等，沒有增加也沒有減少。",
-            "dharma_analysis": "此偈以真如合佛境界，言其平等無增減。澄觀《大方廣佛華嚴經隨疏演義鈔》釋云：「良以染淨之所不虧，始終之所不易，故云「平等不增減」也。」",
+            "dharma_analysis": "此偈以真如合佛境界，言其平等無增減。澄觀《大方廣佛華嚴經隨疏演義鈔》釋《大乘起信論》體大真如云：「良以染淨之所不虧，始終之所不易，故云「平等不增減」也。」",
             "terms": [
               {
                 "term": "體性",
-                "explanation": "事物本身的本質屬性，即其之所以為該法的根本性質。"
+                "explanation": "事物不依外緣增減的本來面目；諸佛境界本自平等，不因眾生染淨而有所損益。"
               },
               {
                 "term": "不增減",
@@ -28707,7 +28707,7 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "如來有一種光明，名叫「積集一切功德」；",
             "colloquial_translation": "如來有一道光，名字叫做「積聚一切功德」；",
@@ -28715,11 +28715,11 @@
             "terms": [
               {
                 "term": "積集",
-                "explanation": "積累聚集善法功德，漸次增長圓滿。"
+                "explanation": "一一功德久修累積、匯聚不散；此光之名正表佛果由無量善行積成，非偶然得之。"
               },
               {
-                "term": "光明名",
-                "explanation": "依光之德用而立的稱號。"
+                "term": "積集一切功德",
+                "explanation": "如來光明之名，表功德積集。"
               },
               {
                 "term": "如來",
@@ -29129,9 +29129,9 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
-            "literal_translation": "又有一種光明，它的名字叫做「示現永斷一切疑自在境界」；",
+            "literal_translation": "還有一道光明，其名稱是「示現永斷一切疑自在境界」；",
             "colloquial_translation": "又有一道光，名為「顯示永遠斷除一切疑惑的自在境界」；",
             "dharma_analysis": "此光以斷疑為用。疑惑能障信解，「永斷一切疑」是究竟斷盡、不再生起；「自在境界」指斷疑之後無所滯礙的境地，經名說「示現」，表示是為眾生顯示出來。前面說言音令人歡喜，此處更就去疑一層立名。",
             "terms": [
@@ -29140,7 +29140,7 @@
                 "explanation": "顯示出來。"
               },
               {
-                "term": "永斷疑",
+                "term": "永斷一切疑",
                 "explanation": "徹底消除疑惑。"
               }
             ]
@@ -29639,15 +29639,15 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [],
-          "created_at": "2026-12-26T07:13:26+08:00",
+          "created_at": "2026-12-26T11:30:02+08:00",
           "content": {
             "literal_translation": "如來每一個毛孔都放出像這樣等等的千種光明，五百道光明普遍照耀下方，五百道光明普遍照耀上方。",
             "colloquial_translation": "如來身上每一個毛孔都放出上述這類一千種光明，其中五百道普照下面，五百道普照上面。",
             "dharma_analysis": "此句總結光名而言其數量與照向。前舉各名僅其少分，「如是等千種光明」表明尚有其餘；而此千種出於「一一毛孔」，一毛之微已具如許，全身可知。千種分上下各五百，照及下方與上方，以見周遍。由「如是等」三字，可知列舉非窮盡。",
             "terms": [
               {
-                "term": "毛孔放光",
-                "explanation": "如來身細微處亦具大用。"
+                "term": "一一毛孔",
+                "explanation": "如來身每一毛孔。"
               },
               {
                 "term": "如是等",
@@ -29662,7 +29662,7 @@
       "sentence_id": "T10n0279_050_p0031_s023",
       "source_text": "種種剎中種種佛所諸菩薩眾，其菩薩等見此光明，一時皆得如來境界，十頭、十眼、十耳、十鼻、十舌、十身、十手、十足、十地、十智，皆悉清淨。",
       "source_hash": "sha256:b24f774849ca",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -29770,6 +29770,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "在種種剎土之中、種種佛的所在的那些菩薩大眾，其中菩薩等看見這光明，一時都得到如來的境界，十種頭、十種眼、十種耳、十種鼻、十種舌、十種身、十種手、十種足、十種地、十種智，都全部清淨。",
+            "colloquial_translation": "各個國土、各尊佛座下的菩薩們一看到這些光，立刻都得到佛的境界，他們的十頭、十眼、十耳、十鼻、十舌、十身、十手、十足、十地、十智，全部都清淨了。",
+            "dharma_analysis": "此句轉述光明所益，先說菩薩。所得總名「如來境界」，別列十項：十頭、十眼、十耳、十鼻、十舌、十身、十手、十足、十地、十智，前八屬身根肢體，後二屬階位與智慧，末以「皆悉清淨」總收。澄觀《大方廣佛華嚴經疏》判云：「菩薩有二種益：一益圓機頓證佛境、二益權機令熟權趣實。」本句一時得境，屬前一種。",
+            "terms": [
+              {
+                "term": "如來境界",
+                "explanation": "佛所證知的境地。"
+              },
+              {
+                "term": "十地",
+                "explanation": "菩薩修行的十個階位。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -29777,7 +29806,7 @@
       "sentence_id": "T10n0279_050_p0031_s024",
       "source_text": "彼諸菩薩先所成就諸處諸地，見彼光明轉更清淨，一切善根皆悉成熟，趣一切智；",
       "source_hash": "sha256:22ddeb0fce3e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -29845,6 +29874,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "那些菩薩原先所成就的各處、各地，看見那光明之後轉而更加清淨，一切善根都全部成熟，趨向一切智；",
+            "colloquial_translation": "這些菩薩原來已經修成的各種根處和階位，一見到光就變得更清淨，所有善根都成熟了，朝著圓滿的佛智邁進；",
+            "dharma_analysis": "此句接說另一類菩薩之益。所益者是其先已成就的「諸處諸地」，非新得而是轉淨，故曰「更清淨」；繼以善根成熟、趣一切智兩層，明由權向實。澄觀《大方廣佛華嚴經疏》解名相云：「諸處謂五眼等，諸地謂種性地等。」又於兩種益中稱後者為「二益權機令熟權趣實」，正合此句成熟之義。",
+            "terms": [
+              {
+                "term": "諸處",
+                "explanation": "註家解為五眼等。"
+              },
+              {
+                "term": "一切智",
+                "explanation": "通達一切法的智慧。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -29852,7 +29910,7 @@
       "sentence_id": "T10n0279_050_p0031_s025",
       "source_text": "住二乘者，滅一切垢；",
       "source_hash": "sha256:29a8b3b5669a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -29904,6 +29962,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "住在二乘中的人，滅除一切污垢；",
+            "colloquial_translation": "停留在聲聞、緣覺境地的人，身心的染污全都消除。",
+            "dharma_analysis": "承上菩薩二益，此轉及二乘。「住二乘者」指安住聲聞、緣覺之位的人，所得之益是「滅一切垢」，即染污盡除。言簡而義足，不更鋪陳。澄觀《大方廣佛華嚴經疏》於此只注「二乘、生盲可知。」以其文義明白，不須另釋。",
+            "terms": [
+              {
+                "term": "二乘",
+                "explanation": "聲聞與緣覺兩類行者。"
+              },
+              {
+                "term": "垢",
+                "explanation": "染污心識的煩惱。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "聲聞",
+                "explanation": "聽聞佛的言教、修四諦而求證果的弟子。"
+              },
+              {
+                "term": "緣覺",
+                "explanation": "觀十二因緣而自行覺悟者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -29911,7 +30006,7 @@
       "sentence_id": "T10n0279_050_p0031_s026",
       "source_text": "其餘一分生盲眾生，身既快樂，心亦清淨，柔軟調伏，堪修念智；",
       "source_hash": "sha256:f5504d0a41e1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -29975,6 +30070,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "其餘一部分生來眼盲的眾生，身體既已快樂，內心也清淨，柔軟調伏，堪能修習正念與智慧；",
+            "colloquial_translation": "另外一部分生盲的眾生，身體舒服了，心也乾淨了，變得柔和、能受教，可以開始修念與智。",
+            "dharma_analysis": "所益次及生盲。此承生盲喻而言，日光雖不為盲者所見，仍能饒益；今光明亦令這類眾生身樂、心淨、柔軟調伏，進而堪修念智。身樂是外益，心淨調伏是內益，堪修念智則是向道之始。澄觀《大方廣佛華嚴經疏》分所益為四：「二「其菩薩」下所益中有四：初益菩薩、二益二乘、三益生盲、四益惡趣。」此即第三益。",
+            "terms": [
+              {
+                "term": "生盲",
+                "explanation": "出生即無眼根見色功能者；喻中雖不見日光，仍受其溫暖時節之益而身心調柔。"
+              },
+              {
+                "term": "調伏",
+                "explanation": "使身心柔順、離於剛強。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -29982,7 +30106,7 @@
       "sentence_id": "T10n0279_050_p0031_s027",
       "source_text": "地獄、餓鬼、畜生諸趣所有眾生，皆得快樂，解脫眾苦，命終皆生天上、人間。",
       "source_hash": "sha256:9347c23cf338",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30050,6 +30174,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "地獄、餓鬼、畜生各趣中的所有眾生，都得到快樂，解脫種種苦，命終之後都生到天上、人間。",
+            "colloquial_translation": "在地獄、餓鬼、畜生道裡的一切眾生，全都得到快樂，擺脫了各種痛苦，壽命結束後都投生到天界或人間。",
+            "dharma_analysis": "此句進入第四益，益及惡趣。三惡趣眾生先得快樂、次脫眾苦，再說命終轉生天、人，有現益與後益兩層。所謂拔苦與樂，苦盡而生善處。澄觀《大方廣佛華嚴經疏》科此段云：「四「地獄」下光益惡趣，文有六段：一拔苦與樂、二「佛子」下因起邪見、三「是時」下慈音示正、四「彼諸」下迴邪報恩、五「如來」下佛與授記、六「佛子」下結光利益。」本句當其首段。",
+            "terms": [
+              {
+                "term": "惡趣",
+                "explanation": "惡業所感的受苦去處。"
+              },
+              {
+                "term": "餓鬼",
+                "explanation": "常受飢渴之苦的一類眾生。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30057,7 +30210,7 @@
       "sentence_id": "T10n0279_050_p0031_s028",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30103,6 +30256,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "呼告菩薩大眾。承上惡趣眾生命終生於天、人，至此一呼，令聽者就其受生之後的情狀諦聽。澄觀《大方廣佛華嚴經疏》於六段中以此呼為界：「二「佛子」下因起邪見」，故此二字是由拔苦轉入另一事的標記。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "菩薩的尊稱。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30110,7 +30288,7 @@
       "sentence_id": "T10n0279_050_p0031_s029",
       "source_text": "彼諸眾生不覺不知，以何因緣、以何神力而來生此？",
       "source_hash": "sha256:61c440b7d265",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30166,6 +30344,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "那些眾生不覺也不知，是因什麼因緣、憑什麼神力而來生到這裡？",
+            "colloquial_translation": "那些眾生完全不知道自己是憑什麼條件、靠誰的力量，才投生到這裡來的。",
+            "dharma_analysis": "此句承呼告，述轉生者之心：得生善處而不覺不知，既不明因緣，也不識神力所從。「以何」連言兩次，一問因緣、一問神力。無知遂為下起念的緣由。澄觀《大方廣佛華嚴經疏》以「二「佛子」下因起邪見」標此段之首，謂邪見由此而起。",
+            "terms": [
+              {
+                "term": "因緣",
+                "explanation": "生起果報的條件。"
+              },
+              {
+                "term": "神力",
+                "explanation": "不可思議的威力。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30173,7 +30376,7 @@
       "sentence_id": "T10n0279_050_p0031_s030",
       "source_text": "彼生盲者作如是念：『我是梵天！",
       "source_hash": "sha256:b3e368f2479b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30229,6 +30432,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "那些生盲的眾生生起這樣的念頭：「我是梵天！",
+            "colloquial_translation": "這些原本生盲的眾生就這樣想：「我就是梵天啊！",
+            "dharma_analysis": "承上不知來處，生盲者遂自起妄念，以為己是梵天。此盲者之稱，指前所受益而轉生的一類。所起之念以天主自居，是不明生處因緣、錯認己身。此正澄觀《大方廣佛華嚴經疏》所標「因起邪見」之相。",
+            "terms": [
+              {
+                "term": "梵",
+                "explanation": "色界天主或其眷屬之稱。"
+              },
+              {
+                "term": "邪見",
+                "explanation": "不合因果實相的錯誤見解。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30236,7 +30464,7 @@
       "sentence_id": "T10n0279_050_p0031_s031",
       "source_text": "我是梵化！』是時，如來住普自在三昧，出六十種妙音而告之言：『汝等非是梵天，亦非梵化，亦非帝釋護世所作，皆是如來威神之力。』彼諸眾生聞是語已，以佛神力皆知宿命，生大歡喜；",
       "source_hash": "sha256:5e2f9e387344",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30308,6 +30536,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "我是由梵天所化生！」這時，如來安住普自在三昧，發出六十種妙音而告訴他們說：「你們不是梵天，也不是梵天所化，也不是帝釋、護世天王所造作，全是如來的威神之力。」那些眾生聽了這番話，憑藉佛的神力，全都知道了宿世生命，生起極大歡喜；",
+            "colloquial_translation": "「我是梵天化現出來的！」這時佛正住在普自在三昧中，用六十種美妙的聲音告訴他們：「你們不是梵天，不是梵天化生的，也不是帝釋或護世天王造出來的，全靠佛的威神之力。」眾生一聽，靠著佛力馬上想起自己的前生，非常歡喜。",
+            "dharma_analysis": "邪見既起，如來即以音聲示正。三遣其說：非梵天、非梵化、非帝釋護世所作，然後正歸如來威神。眾生聞已，獲知宿命而生大喜，是由錯認轉為知本。澄觀《大方廣佛華嚴經疏》標云：「三「是時」下慈音示正」。所住三昧名「普自在」，音聲有「六十種」之妙，皆見示正出於慈心。",
+            "terms": [
+              {
+                "term": "宿命",
+                "explanation": "前世的生涯。"
+              },
+              {
+                "term": "帝釋",
+                "explanation": "忉利天之主。"
+              },
+              {
+                "term": "護世",
+                "explanation": "護持世間的天王。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "三昧",
+                "explanation": "心專注一境而不散亂的定。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30315,7 +30580,7 @@
       "sentence_id": "T10n0279_050_p0031_s032",
       "source_text": "心歡喜故，自然而出優曇華雲、香雲、音樂雲、衣雲、蓋雲、幢雲、幡雲、末香雲、寶雲、師子幢半月樓閣雲、歌詠讚歎雲、種種莊嚴雲，皆以尊重心供養如來。",
       "source_hash": "sha256:c2835ea8aff0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30431,6 +30696,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "由於心中歡喜，自然湧出優曇花雲、香雲、音樂雲、衣雲、蓋雲、幢雲、幡雲、末香雲、寶雲、師子幢半月樓閣雲、歌詠讚歎雲、種種莊嚴雲，都以尊重之心供養如來。",
+            "colloquial_translation": "因為太歡喜了，自然湧現出優曇花、香、音樂、衣服、傘蓋、幢、幡、香粉、寶物、獅子幢半月樓閣、歌詠讚歎和各種莊嚴的雲，恭敬地拿來供養佛。",
+            "dharma_analysis": "歡喜所發，化為供養。所出之雲凡十二種：優曇華、香、音樂、衣、蓋、幢、幡、末香、寶、師子幢半月樓閣、歌詠讚歎、種種莊嚴，末以尊重心總收。供養出於「自然」，非有意造作。澄觀《大方廣佛華嚴經疏》於此段標「四「彼諸」下迴邪報恩」，即前起邪見者，今迴其心而以供養報佛之恩。",
+            "terms": [
+              {
+                "term": "優曇華",
+                "explanation": "傳說中罕見而瑞相的花。"
+              },
+              {
+                "term": "幢",
+                "explanation": "圓筒形的莊嚴旗幟。"
+              },
+              {
+                "term": "末香",
+                "explanation": "細碎的香粉。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30438,7 +30732,7 @@
       "sentence_id": "T10n0279_050_p0031_s033",
       "source_text": "何以故？",
       "source_hash": "sha256:78567a572ad3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30486,6 +30780,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "這是什麼緣故呢？",
+            "colloquial_translation": "為什麼會這樣呢？",
+            "dharma_analysis": "承上供養雲起、盡以尊重心獻佛之事發問。此問索取如來緣何接著有所施與，使聽者注意其得益的根本在於所得的淨眼。問語僅三字，承前啟疑而不自作答。",
+            "terms": [
+              {
+                "term": "何以故",
+                "explanation": "徵問原因。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30493,7 +30810,7 @@
       "sentence_id": "T10n0279_050_p0031_s034",
       "source_text": "此諸眾生得淨眼故，如來與彼授阿耨多羅三藐三菩提記。",
       "source_hash": "sha256:5ae92ffa6fb7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30549,6 +30866,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "這些眾生得到清淨的眼，所以如來給他們授阿耨多羅三藐三菩提記。",
+            "colloquial_translation": "因為這些眾生得到了清淨的眼睛，佛就為他們預言將來會成就無上正等正覺。",
+            "dharma_analysis": "此答前問。授記之由在於「得淨眼」：眼淨則能見正理，堪受佛記。所授是無上菩提之記，記其當來成佛。由惡趣拔苦、起見、聞音、供養，次第至此受記。澄觀《大方廣佛華嚴經疏》於六段中標「五「如來」下佛與授記」，本句即此段。",
+            "terms": [
+              {
+                "term": "授記",
+                "explanation": "佛預言眾生將來成佛。"
+              },
+              {
+                "term": "淨眼",
+                "explanation": "清淨能見正法的眼。"
+              },
+              {
+                "term": "阿耨多羅三藐三菩提",
+                "explanation": "無上正等正覺。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30556,7 +30906,7 @@
       "sentence_id": "T10n0279_050_p0031_s035",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30602,6 +30952,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "呼告在座菩薩。承上淨眼受記之事，至此再呼一聲，使大眾收束所聞而聽受總結之語。佛子是能紹佛位者，稱呼親切而鄭重，不涉所授記之別事。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "能紹隆佛種的菩薩。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30609,7 +30982,7 @@
       "sentence_id": "T10n0279_050_p0031_s036",
       "source_text": "如來智日如是利益生盲眾生，令得善根，具足成熟。",
       "source_hash": "sha256:9f0a7722650b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30669,6 +31042,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "如來智慧的日輪像這樣利益生盲眾生，使他們得到善根，充分成熟。",
+            "colloquial_translation": "佛的智慧像太陽一樣，就是這樣利益那些生來看不見的眾生，讓他們得到善根，並且完全成熟。",
+            "dharma_analysis": "此句總結智日利益生盲之相。「如是」總指前所述諸益；「令得善根」是下種，「具足成熟」是令其圓熟。盲者雖不見日，日光仍益之，喻如來智光不待眾生識知而能饒潤。澄觀《大方廣佛華嚴經疏》以「六「佛子」下結光利益」標此，正為一段之結。",
+            "terms": [
+              {
+                "term": "智日",
+                "explanation": "比喻如來智慧如日輪。"
+              },
+              {
+                "term": "善根",
+                "explanation": "能生善果的根本。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30676,7 +31078,7 @@
       "sentence_id": "T10n0279_050_p0031_s037",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30722,6 +31124,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "呼告一聲，承前智日成熟生盲善根的總結，喚大眾記取此段大義。呼告只示叮嚀，使聽者於利益周遍一事生起信受之心，不加別的言辭。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "受佛教化的菩薩大眾。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30729,7 +31150,7 @@
       "sentence_id": "T10n0279_050_p0031_s038",
       "source_text": "是為如來身第五相，諸菩薩摩訶薩應如是見。",
       "source_hash": "sha256:8d840ea8c608",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30785,6 +31206,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "這是如來之身的第五種相，各位菩薩摩訶薩應當像這樣看見。",
+            "colloquial_translation": "這就是佛身的第五種樣貌，大菩薩們應該這樣去看待它。",
+            "dharma_analysis": "此句結上一相。「是為」總指前所說智日利益生盲之義，名之為如來身第五相；「應如是見」勸菩薩依所說而觀，不僅聞知。相以身言，是就如來之身的德用立相，故日輪之喻歸結為身相之一。一相既結，體例上便轉入下一相。",
+            "terms": [
+              {
+                "term": "應如是見",
+                "explanation": "當依此理觀察。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30792,7 +31240,7 @@
       "sentence_id": "T10n0279_050_p0032_s001",
       "source_text": "「復次，佛子！",
       "source_hash": "sha256:7823c482e638",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30844,6 +31292,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "「其次，佛子啊！",
+            "colloquial_translation": "「再者，各位佛子！",
+            "dharma_analysis": "呼告轉段。上句以第五相作結，今以「復次」承接，表示別起一相；「佛子」呼菩薩大眾，使其收前聞、待後義。兩詞一為次第之標，一為稱呼之辭，合成一節的發端。",
+            "terms": [
+              {
+                "term": "復次",
+                "explanation": "再其次，表另起一段。"
+              },
+              {
+                "term": "佛子",
+                "explanation": "菩薩的尊稱。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30851,7 +31326,7 @@
       "sentence_id": "T10n0279_050_p0032_s002",
       "source_text": "譬如月輪有四奇特未曾有法。",
       "source_hash": "sha256:f54ff7208e3d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30907,6 +31382,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "譬如月輪具有四種奇特、前所未有的法。",
+            "colloquial_translation": "好比一輪明月，它有四種奇妙而從來沒有的特點。",
+            "dharma_analysis": "此句立喻。所喻之物為「月輪」，先標總數「四」，並以「奇特未曾有」稱其殊勝。如是先總後別，令聽者依數領受。澄觀《大方廣佛華嚴經疏》判此段云：「第六月光奇特喻，喻佛圓迴等住身，謂等住三世無增減故。」所喻乃如來身之住，不在月之本身。",
+            "terms": [
+              {
+                "term": "月輪",
+                "explanation": "圓滿的月亮。"
+              },
+              {
+                "term": "奇特未曾有",
+                "explanation": "殊勝而前所未有。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30914,7 +31418,7 @@
       "sentence_id": "T10n0279_050_p0032_s003",
       "source_text": "何等為四？",
       "source_hash": "sha256:77df5962c4bf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -30962,6 +31466,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "是哪四種呢？",
+            "colloquial_translation": "是哪四樣呢？",
+            "dharma_analysis": "承上標數發問。「何等為四」索取四事的名目，使聽者就數目生起注意，逐一聆受。問語簡短，只啟其列舉之端，未出任何一法。上句已言月輪有四奇特，此問正應其數。",
+            "terms": [
+              {
+                "term": "何等",
+                "explanation": "什麼、哪些。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -30969,7 +31492,7 @@
       "sentence_id": "T10n0279_050_p0032_s004",
       "source_text": "一者，映蔽一切星宿光明；",
       "source_hash": "sha256:19950b5a5635",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31025,6 +31548,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "一、遮蔽一切星宿的光明；",
+            "colloquial_translation": "第一，它使所有星星的光都顯得黯淡；",
+            "dharma_analysis": "四奇特之初。「映蔽」謂以己光勝過而掩覆他光，所映者為「一切星宿」。月出則星光失色，非滅星光，乃其明更盛故。承上問而列第一事，序數「一」字標其首位。",
+            "terms": [
+              {
+                "term": "映蔽",
+                "explanation": "光明勝過而掩蓋。"
+              },
+              {
+                "term": "星宿",
+                "explanation": "群星。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31032,7 +31578,7 @@
       "sentence_id": "T10n0279_050_p0032_s005",
       "source_text": "二者，隨逐於時示現虧盈；",
       "source_hash": "sha256:0d3396cf6c97",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31088,6 +31634,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "二、隨著時節，示現虧缺圓滿；",
+            "colloquial_translation": "第二，它隨著時間的變化，顯出有圓有缺的樣子；",
+            "dharma_analysis": "四奇特之二。「隨逐於時」謂隨時節推移，「示現虧盈」言月相有缺有圓。下一「示現」字，是說虧盈只是所顯之相，月體本身並無增損。前一事就光勢說，此事就相狀隨時說。",
+            "terms": [
+              {
+                "term": "虧盈",
+                "explanation": "月相的缺損與圓滿。"
+              },
+              {
+                "term": "示現",
+                "explanation": "顯出相狀。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31095,7 +31664,7 @@
       "sentence_id": "T10n0279_050_p0032_s006",
       "source_text": "三者，於閻浮提澄淨水中影無不現；",
       "source_hash": "sha256:93b0393de7c3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31151,6 +31720,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "三、在閻浮提清澈的水中，影子沒有不顯現的；",
+            "colloquial_translation": "第三，只要是閻浮提清淨的水面，月影沒有一處照不出來的；",
+            "dharma_analysis": "第三事。所現之處限定為「閻浮提澄淨水」，水清靜方能現影；「影無不現」以雙重否定言其周遍。月只一輪，影隨水而現，數雖多而月不分。此事就普現於水說，較前二事更顯周遍廣及。",
+            "terms": [
+              {
+                "term": "閻浮提",
+                "explanation": "須彌山南方的人所居洲。"
+              },
+              {
+                "term": "澄淨",
+                "explanation": "清澈而安靜。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31158,7 +31750,7 @@
       "sentence_id": "T10n0279_050_p0032_s007",
       "source_text": "四者，一切見者皆對目前，而此月輪無有分別、無有戲論。",
       "source_hash": "sha256:6da8708822f0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31218,6 +31810,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "四、一切看見它的人都覺得它正對著自己，而這月輪並沒有分別、沒有戲論。",
+            "colloquial_translation": "第四，凡看到的人都覺得月亮正朝著自己，可是月亮本身既不起分別，也沒有任何虛妄的言說。",
+            "dharma_analysis": "末一事。見者各謂月正當其前，此就所感而言；月輪「無有分別、無有戲論」則就能現者言。所見雖各對目前，能現者並不起念分別彼此。四事至此列畢，前三說光、相、影，末事兼舉見者與月之無心。",
+            "terms": [
+              {
+                "term": "分別",
+                "explanation": "分辨取捨的心念。"
+              },
+              {
+                "term": "戲論",
+                "explanation": "虛妄的言說分別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31225,7 +31840,7 @@
       "sentence_id": "T10n0279_050_p0032_s008",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31271,6 +31886,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "呼告一聲。承上月輪四事已列畢，至此稱呼大眾，令其收束喻中所舉，聽取合法。呼告在喻與合之間，只作提醒，不另出事相，使聽者專注於前面的譬喻。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "受教的菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31278,7 +31912,7 @@
       "sentence_id": "T10n0279_050_p0032_s009",
       "source_text": "如來身月亦復如是，有四奇特未曾有法。",
       "source_hash": "sha256:ef51dad283e3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31334,6 +31968,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "如來身如月，也像這樣，有四種奇特、前所未有的法。",
+            "colloquial_translation": "佛的身體像明月一般，同樣也有四種奇妙而從未有過的特點。",
+            "dharma_analysis": "此句由喻轉合。「如來身月」合身與月為一名，「亦復如是」示其法與喻相稱；仍言「四」、仍稱「奇特未曾有」，明合法與喻數目相當。澄觀《大方廣佛華嚴經疏》釋合法云：「合中四法者，一圓智映二乘、二常身示延促、三由器見有、四無所見無向背，初及後二皆圓迴義。」",
+            "terms": [
+              {
+                "term": "身月",
+                "explanation": "以月比喻的如來身。"
+              },
+              {
+                "term": "圓智",
+                "explanation": "周遍圓融、無所偏缺的佛智，能映照二乘等一切境界而不被其所限。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31341,7 +32004,7 @@
       "sentence_id": "T10n0279_050_p0032_s010",
       "source_text": "何等為四？",
       "source_hash": "sha256:77df5962c4bf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31389,6 +32052,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "是哪四種呢？",
+            "colloquial_translation": "哪四種呢？",
+            "dharma_analysis": "承上合法標數再問。喻中已問一次，今於合中重起，所問轉為如來身之四事。此問承接上句如來身月有四奇特之言，向下索取其四種名目。",
+            "terms": [
+              {
+                "term": "何等",
+                "explanation": "什麼、哪些。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31396,7 +32082,7 @@
       "sentence_id": "T10n0279_050_p0032_s011",
       "source_text": "所謂：映蔽一切聲聞、獨覺、學、無學眾；",
       "source_hash": "sha256:0f71fa0d137d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31460,6 +32146,43 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "就是：遮蔽一切聲聞、獨覺以及有學、無學的大眾；",
+            "colloquial_translation": "那就是：佛身的光彩蓋過一切聲聞、獨覺，以及還在修學和已經修畢的人們；",
+            "dharma_analysis": "合法之初，合月映星宿。所映者為「聲聞、獨覺、學、無學眾」，即二乘中仍須修學與已無可學者，皆列其中。如來智德勝過彼等，猶月光勝星光。澄觀《大方廣佛華嚴經疏》以「一圓智映二乘」標此事，所依乃圓滿之智；所舉聲聞、獨覺即二乘之目。四類並舉，明其所映無所遺漏。",
+            "terms": [
+              {
+                "term": "學",
+                "explanation": "尚須修學的聖者。"
+              },
+              {
+                "term": "無學",
+                "explanation": "已盡所學的聖者。"
+              },
+              {
+                "term": "獨覺",
+                "explanation": "無師自悟的聖者。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "聲聞",
+                "explanation": "聽聞佛的言教、修四諦而求證果的弟子。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31467,7 +32190,7 @@
       "sentence_id": "T10n0279_050_p0032_s012",
       "source_text": "隨其所宜，示現壽命修短不同，而如來身無有增減；",
       "source_hash": "sha256:8f12f1176329",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31531,6 +32254,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "依所應的情況，示現壽命長短不同，而如來之身並沒有增減；",
+            "colloquial_translation": "按照眾生適合看到的樣子，佛顯出或長或短的壽命，但佛的法身本身並沒有增加或減少。",
+            "dharma_analysis": "合法之二，合月虧盈。壽命「修短不同」是示現之相，「如來身無有增減」是其實。兩面相對：所現有延促，能現者常住不動。如月似有虧盈而體無損益。澄觀《大方廣佛華嚴經疏》以「二常身示延促」明之，常身即無增減，延促即壽命之長短。",
+            "terms": [
+              {
+                "term": "修短",
+                "explanation": "長短。"
+              },
+              {
+                "term": "常身",
+                "explanation": "恆常不變的佛身。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31538,7 +32290,7 @@
       "sentence_id": "T10n0279_050_p0032_s013",
       "source_text": "一切世界淨心眾生菩提器中，影無不現；",
       "source_hash": "sha256:5ed7bfb245e0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31594,6 +32346,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "一切世界中心地清淨的眾生，其菩提之器裡，影像沒有不顯現的；",
+            "colloquial_translation": "各個世界裡內心清淨的眾生，只要堪受菩提，佛的影像沒有不映現在他心中的。",
+            "dharma_analysis": "合法之三，合水中月影。「淨心」合澄淨水，「菩提器」是能受覺悟之心；心淨則佛影自現，無一不現。澄觀《大方廣佛華嚴經疏》釋器云：「菩提器者，堪受菩提之人覩意生身，若心海澄清妄念都寂則真見佛矣。」所以現影之要，在器之清淨。",
+            "terms": [
+              {
+                "term": "菩提器",
+                "explanation": "堪受菩提的心與人。"
+              },
+              {
+                "term": "意生身",
+                "explanation": "由心意自在所現、不待物質因緣的身相；淨心眾生如澄水映月，得見佛影現前。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31601,7 +32378,7 @@
       "sentence_id": "T10n0279_050_p0032_s014",
       "source_text": "一切眾生有瞻對者皆謂如來唯現我前，隨其心樂而為說法，隨其地位令得解脫，隨所應化令見佛身，而如來身無有分別、無有戲論，所作利益皆得究竟。",
       "source_hash": "sha256:c0f9480d9a6d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31677,6 +32454,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "一切有瞻仰的眾生，都認為如來只顯現在我面前，隨他心中所樂而為他說法，隨他的位地令他得解脫，隨所應化的方式令他看見佛身，而如來身沒有分別、沒有戲論，所做的利益都得以究竟。",
+            "colloquial_translation": "凡是仰望佛的眾生，都覺得佛只出現在自己面前；佛按各人心裡喜好說法，按各人的程度讓他解脫，按該用的方式讓他見到佛身，然而佛身本身沒有分別、沒有虛妄言說，所做的利益無不圓滿。",
+            "dharma_analysis": "合法之四，合見者皆對目前。所現分三事：隨樂說法、隨地解脫、隨應現身，皆就所化之機各別而施；末以「而如來身無有分別、無有戲論」標能現者無心，並以利益究竟作結。所見雖各各唯對己前，其身實無彼此之別，故曰所作利益皆得究竟。澄觀《大方廣佛華嚴經疏》總判合法四法，稱「初及後二皆圓迴義」，謂第一、第三與本句第四皆屬圓迴之義。",
+            "terms": [
+              {
+                "term": "瞻對",
+                "explanation": "仰望面對。"
+              },
+              {
+                "term": "隨地",
+                "explanation": "隨其所處的位次。"
+              },
+              {
+                "term": "究竟",
+                "explanation": "圓滿徹底。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31684,7 +32494,7 @@
       "sentence_id": "T10n0279_050_p0032_s015",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31730,6 +32540,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "呼告大眾。承上如來身無分別戲論而所作利益究竟之說，至此一呼，使聽者把月輪之喻與身月之法合起來記取。呼告本身不增義理，只示叮嚀。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "菩薩的尊稱。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "戲論",
+                "explanation": "虛妄的言說分別。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31737,7 +32574,7 @@
       "sentence_id": "T10n0279_050_p0032_s016",
       "source_text": "是為如來身第六相，諸菩薩摩訶薩應如是見。",
       "source_hash": "sha256:406375405f2b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31793,6 +32630,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "這是如來之身的第六種相，各位菩薩摩訶薩應當像這樣看見。",
+            "colloquial_translation": "這就是佛身的第六種樣貌，大菩薩們應當這樣看待。",
+            "dharma_analysis": "此句結第六相。所指是上來月輪四奇特與如來身月之合：映蔽二乘、現壽修短、淨器現影、見者各對目前而身無分別。結語「應如是見」勸菩薩依此觀佛身，不以所現之多少延促生取著。",
+            "terms": [
+              {
+                "term": "應如是見",
+                "explanation": "當依此理觀察佛身。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31800,7 +32664,7 @@
       "sentence_id": "T10n0279_050_p0033_s001",
       "source_text": "「復次，佛子！",
       "source_hash": "sha256:7823c482e638",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31852,6 +32716,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "「其次，佛子啊！",
+            "colloquial_translation": "「再者，各位佛子！",
+            "dharma_analysis": "「復次」承前開端，「佛子」喚起受法之人。上句結第六相，此以「復次」承起新的一節。前以月喻說身相之一，今再呼「佛子」，令大眾斂念以待次一喻。兩語合作發端，一標次第，一示呼喚。",
+            "terms": [
+              {
+                "term": "復次",
+                "explanation": "再其次。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31859,7 +32742,7 @@
       "sentence_id": "T10n0279_050_p0033_s002",
       "source_text": "譬如三千大千世界大梵天王，以少方便於大千世界普現其身，一切眾生皆見梵王現在己前，而此梵王亦不分身、無種種身。",
       "source_hash": "sha256:51d232dab3e0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31923,6 +32806,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "譬如三千大千世界的大梵天王，用少許方便，在大千世界中普遍顯現他的身體，一切眾生都看見梵王就在自己面前，然而這梵王並沒有分身，也沒有種種身。",
+            "colloquial_translation": "好比大千世界的大梵天王，只用一點點方便，就在整個大千世界裡顯出身體，每個眾生都看見梵王站在自己面前，可是梵王並沒有分出許多身體，也沒有變成各式各樣的身。",
+            "dharma_analysis": "此句立梵王喻。所喻三層：以「少方便」起現，於大千普現，眾生皆見在前；而其身「不分身、無種種身」。一現與多見並立，身不分而所見遍。澄觀《大方廣佛華嚴經疏》判此段云：「第七梵王普現喻，喻佛無心普應，身不分而遍故。」故喻中要義，在普現而不由分身。",
+            "terms": [
+              {
+                "term": "大梵天王",
+                "explanation": "色界初禪之主。"
+              },
+              {
+                "term": "少方便",
+                "explanation": "不費多力的善巧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31930,7 +32838,7 @@
       "sentence_id": "T10n0279_050_p0033_s003",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -31976,6 +32884,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "梵王不分身而普見之事言訖，即以二字呼喚大眾，令就此留意，把喻中所見記持在心。呼告簡短，不別陳義，只作喻與法之間的一處提點。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "受佛教化的菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -31983,7 +32910,7 @@
       "sentence_id": "T10n0279_050_p0033_s004",
       "source_text": "諸佛如來亦復如是，無有分別，無有戲論，亦不分身，無種種身，而隨一切眾生心樂示現其身，亦不作念現若干身。",
       "source_hash": "sha256:fd3b05409e42",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32063,6 +32990,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "諸佛如來也像這樣，沒有分別，沒有戲論，也不分身，沒有種種身，卻隨一切眾生心中所樂顯示其身，也不起念要顯現若干身。",
+            "colloquial_translation": "諸佛如來也是這樣：心裡不分別、不說虛妄的話，身體不分開、也不是好幾種身，但眾生心裡喜歡什麼，佛就顯出相應的身，而且從不盤算要變出多少身。",
+            "dharma_analysis": "此句合法。前半以四「無」「不」說能現者：無分別、無戲論、不分身、無種種身；後半說所現：「隨一切眾生心樂示現其身」，並加「亦不作念現若干身」，明其示現不經籌度。澄觀《大方廣佛華嚴經疏》所謂「無心普應」即指此：應而無念，故普而不分。",
+            "terms": [
+              {
+                "term": "心樂",
+                "explanation": "心中所喜好。"
+              },
+              {
+                "term": "不作念",
+                "explanation": "不起籌度的念頭。"
+              },
+              {
+                "term": "戲論",
+                "explanation": "虛妄的言說分別。"
+              },
+              {
+                "term": "無念",
+                "explanation": "不起分別籌度的念頭。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32070,7 +33030,7 @@
       "sentence_id": "T10n0279_050_p0033_s005",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32116,6 +33076,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "隨樂示身而不作念之義既明，此處再喚大眾，使其把普現與無分別兩面一併受持。呼聲只作叮囑，不牽涉所現身數的多少，亦不別出新事。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "能紹佛位的菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32123,7 +33102,7 @@
       "sentence_id": "T10n0279_050_p0033_s006",
       "source_text": "是為如來身第七相，諸菩薩摩訶薩應如是見。",
       "source_hash": "sha256:040827748635",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32179,6 +33158,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "這是如來之身的第七種相，各位菩薩摩訶薩應當像這樣看見。",
+            "colloquial_translation": "這就是佛身的第七種樣貌，大菩薩們應當這樣看。",
+            "dharma_analysis": "此句結第七相。所總結者為梵王普現之喻及其合：身不分而隨樂遍現。「應如是見」令菩薩依此知佛身之普，非由增身而得。澄觀《大方廣佛華嚴經疏》以「喻佛無心普應」概其旨，足為此相之目。",
+            "terms": [
+              {
+                "term": "普現",
+                "explanation": "遍於各處顯現。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32186,7 +33190,7 @@
       "sentence_id": "T10n0279_050_p0034_s001",
       "source_text": "「復次，佛子！",
       "source_hash": "sha256:7823c482e638",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32238,6 +33242,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "「其次，佛子啊！",
+            "colloquial_translation": "「再者，各位佛子！",
+            "dharma_analysis": "第七相結語已具，今以「復次，佛子」別啟一節。兩語並用，一示次第承續，一示對眾相呼，使聽者知梵王之喻於此收住，不與後義相混。",
+            "terms": [
+              {
+                "term": "復次",
+                "explanation": "又進一層，另起一事。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32245,7 +33268,7 @@
       "sentence_id": "T10n0279_050_p0034_s002",
       "source_text": "譬如醫王善知眾藥及諸呪論，閻浮提中諸所有藥用無不盡，復以宿世諸善根力、大明呪力，為方便故，眾生見者病無不愈。",
       "source_hash": "sha256:153621f96554",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32321,6 +33344,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "譬如醫王善於了知各種藥物和種種咒論，閻浮提中一切藥物的用法沒有不窮盡的，又以宿世的種種善根之力、大明咒力作為方便的緣故，眾生看見他，病沒有不痊癒的。",
+            "colloquial_translation": "好比一位大醫王，精通各種藥材和咒法，閻浮提裡的藥沒有他用不到的；再加上前世累積的善根和大明咒的力量，只要見到他，病人沒有治不好的。",
+            "dharma_analysis": "此句立醫王喻的現世之德，分三事：知藥與咒、藥用盡知、憑宿善根與咒力而使見者病愈。末句見者病愈，不待服藥。澄觀《大方廣佛華嚴經疏》判云：「第八醫王延壽喻，喻佛窮盡後際身。」又分喻為二：「喻中二，先彰現德、後「彼大」下呪力持身。」本句即前者。",
+            "terms": [
+              {
+                "term": "呪論",
+                "explanation": "持誦呪語的學問。"
+              },
+              {
+                "term": "大明呪力",
+                "explanation": "具大威力的神呪。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32328,7 +33376,7 @@
       "sentence_id": "T10n0279_050_p0034_s003",
       "source_text": "彼大醫王知命將終，作是念言：『我命終後，一切眾生無所依怙，我今宜應為現方便。』是時，醫王合藥塗身，明呪力持，令其終後身不分散、不萎不枯，威儀視聽與本無別，凡所𤻲治悉得除差。",
       "source_hash": "sha256:77b74d498a72",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32404,6 +33452,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "那大醫王知道自己壽命將盡，生起這樣的念頭：「我命終之後，一切眾生沒有可以依靠的，我現在應當為他們顯現方便。」這時，醫王調合藥物塗在身上，以明咒之力持住，使身體在死後不分散、不萎縮、不枯乾，威儀、視聽與原本沒有差別，凡是所治療的病，都得以痊癒。",
+            "colloquial_translation": "這位大醫王知道自己快死了，心想：「我死後，眾生就沒人可靠了，我得想個辦法。」於是他調藥塗在身上，用咒力加持，讓自己死後身體不散壞、不枯萎，舉止和看、聽的樣子和生前一樣，凡是找他治病的人，病都能好。",
+            "dharma_analysis": "此句述醫王持身之事。先敘起念：憂眾生無依，故為現方便；次敘其行：合藥塗身、明呪力持；末敘其效：身不分散、不萎不枯，威儀視聽與本無別，治病如故。外相之儀態與所行之療病兩事，於身後皆延續不斷。澄觀《大方廣佛華嚴經疏》所謂「後「彼大」下呪力持身」即此段。",
+            "terms": [
+              {
+                "term": "無所依怙",
+                "explanation": "沒有可依靠者。"
+              },
+              {
+                "term": "威儀",
+                "explanation": "行住坐臥的儀態。"
+              },
+              {
+                "term": "除差",
+                "explanation": "病癒。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32411,7 +33492,7 @@
       "sentence_id": "T10n0279_050_p0034_s004",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32457,6 +33538,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "醫王以藥呪持身、療病如故之事敘畢，至此喚大眾，使其據所聞喻事領取其義。稱呼簡短，只示此喻文已終、聽者當記其持身利物之要。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "菩薩大眾的尊稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32464,7 +33564,7 @@
       "sentence_id": "T10n0279_050_p0034_s005",
       "source_text": "如來、應、正等覺無上醫王亦復如是，於無量百千億那由他劫，鍊治法藥已得成就，修學一切方便善巧大明呪力皆到彼岸，善能除滅一切眾生諸煩惱病及住壽命；",
       "source_hash": "sha256:9003df5dcd7c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32556,6 +33656,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "如來、應供、正等覺，無上的大醫王，也像這樣，在無量百千億那由他劫中，鍊治法藥已經成就，修學一切善巧方便、大明咒力都達到彼岸，善於滅除一切眾生的種種煩惱之病，並且令眾生壽命久住；",
+            "colloquial_translation": "如來這位無上的大醫王也是如此：在無數億劫裡把法藥煉成了，各種善巧方便和大明咒力都修到圓滿，能夠除掉一切眾生的煩惱病，而且能長久保住壽命。",
+            "dharma_analysis": "此句合醫王喻。「無上醫王」以名合法：所鍊者為「法藥」，所學者為方便與呪力，皆云「得成就」「到彼岸」；其用有二：除眾生煩惱病、住壽命。澄觀《大方廣佛華嚴經疏》分合文云：「合中亦二：初合現德。」又云：「二「及住」下合呪力持身。」是則本句兼合兩德。",
+            "terms": [
+              {
+                "term": "法藥",
+                "explanation": "能治煩惱病的教法。"
+              },
+              {
+                "term": "住壽命",
+                "explanation": "令壽命久住。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              },
+              {
+                "term": "方便",
+                "explanation": "佛隨眾生根機而施設的善巧。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32563,7 +33696,7 @@
       "sentence_id": "T10n0279_050_p0034_s006",
       "source_text": "經無量劫，其身清淨無有思慮、無有動用，一切佛事未嘗休息，眾生見者諸煩惱病悉得消滅。",
       "source_hash": "sha256:f630d445c5a7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32635,6 +33768,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "經過無量劫，其身清淨，沒有思慮、沒有動用，一切佛事從不停息，看見的眾生，種種煩惱病全都消除。",
+            "colloquial_translation": "佛身歷經無數劫仍然清淨，沒有思索也沒有造作，可是一切佛事一刻不停，凡是見到的人，煩惱病全部消失。",
+            "dharma_analysis": "此句續合呪力持身與見者病愈。「經無量劫，其身清淨」合醫王身不分散；「無有思慮、無有動用」謂佛事不由造作；「未嘗休息」謂化用相續；末以見者煩惱病滅作結。澄觀《大方廣佛華嚴經疏》云：「後「善能」下合見者病愈。」即身雖無思，利益不停。",
+            "terms": [
+              {
+                "term": "佛事",
+                "explanation": "教化眾生的事業。"
+              },
+              {
+                "term": "無有動用",
+                "explanation": "沒有造作施為。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32642,7 +33804,7 @@
       "sentence_id": "T10n0279_050_p0034_s007",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32688,6 +33850,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "無上醫王身清淨而利益不休之說已竟，至此喚起大眾，使其收束所喻所合，記取此義於心。呼告不另舉事，只作提撕，令聽者不散其念。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "能紹佛種的菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32695,7 +33876,7 @@
       "sentence_id": "T10n0279_050_p0034_s008",
       "source_text": "是為如來身第八相，諸菩薩摩訶薩應如是見。",
       "source_hash": "sha256:cf3b168f6be4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32751,6 +33932,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "這是如來之身的第八種相，各位菩薩摩訶薩應當像這樣看見。",
+            "colloquial_translation": "這就是佛身的第八種樣貌，大菩薩們應當如此看待。",
+            "dharma_analysis": "第八相至此總結，總指前文醫王喻及其合：佛身久住、清淨無思、利益不停。「應如是見」令菩薩依此觀佛身之常住而利物。澄觀《大方廣佛華嚴經疏》以「喻佛窮盡後際身」標此相，即言其盡未來際之住持。",
+            "terms": [
+              {
+                "term": "後際",
+                "explanation": "未來的邊際。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32758,7 +33964,7 @@
       "sentence_id": "T10n0279_050_p0035_s001",
       "source_text": "「復次，佛子！",
       "source_hash": "sha256:7823c482e638",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32810,6 +34016,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "「其次，佛子啊！",
+            "colloquial_translation": "「再者，各位佛子！",
+            "dharma_analysis": "醫王喻與其結相既竟，以「復次」接續、呼「佛子」示又有一義相授。大眾方聞呪藥持身之事，至此收心，呼告只作兩節之間的分界語。",
+            "terms": [
+              {
+                "term": "復次",
+                "explanation": "另起一段。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32817,7 +34042,7 @@
       "sentence_id": "T10n0279_050_p0035_s002",
       "source_text": "譬如大海有大摩尼寶，名：集一切光明毘盧遮那藏；",
       "source_hash": "sha256:86da606cc6cc",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32881,6 +34106,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "譬如大海中有一顆大摩尼寶，名叫「集一切光明毘盧遮那藏」；",
+            "colloquial_translation": "好比大海裡有一顆大寶珠，名字叫「聚集一切光明的毘盧遮那寶藏」。",
+            "dharma_analysis": "此句立摩尼寶喻。所喻物出大海，名「集一切光明毘盧遮那藏」：名中既言集諸光明，故下文說其光能同色、淨眼、雨寶。澄觀《大方廣佛華嚴經疏》判此段云：「第九摩尼利物喻，喻佛嚴剎益生身，雨寶利貧即嚴剎故。」先出寶名，乃利物之所依。",
+            "terms": [
+              {
+                "term": "摩尼寶",
+                "explanation": "如意寶珠。"
+              },
+              {
+                "term": "毘盧遮那",
+                "explanation": "光明遍照。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32888,7 +34138,7 @@
       "sentence_id": "T10n0279_050_p0035_s003",
       "source_text": "若有眾生觸其光者，悉同其色；",
       "source_hash": "sha256:6da456226e00",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32940,6 +34190,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "若有眾生接觸到它的光，全都與它同色；",
+            "colloquial_translation": "凡是被它的光照到的眾生，身色就和寶珠一樣。",
+            "dharma_analysis": "此為寶珠利益之一。「觸其光者，悉同其色」：凡受光者皆隨寶色而轉，不擇眾生，只要觸光即得。所舉僅觸、同兩事，言光之力能令所照與之一如，是就身相上說利益。澄觀《大方廣佛華嚴經疏》所謂「利物」，此即其始。",
+            "terms": [
+              {
+                "term": "觸光",
+                "explanation": "身受光明照觸。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -32947,7 +34218,7 @@
       "sentence_id": "T10n0279_050_p0035_s004",
       "source_text": "若有見者，眼得清淨。",
       "source_hash": "sha256:2ca6b73825eb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -32999,6 +34270,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "若有眾生看見它，眼睛便得清淨。",
+            "colloquial_translation": "只要看到它的人，眼睛就清淨了。",
+            "dharma_analysis": "寶珠利益之二。承上觸光同色，此就見者言：見之而眼得清淨。利益由身色轉至根識，使眼根無翳。澄觀《大方廣佛華嚴經疏》所謂「各有體用可知」，於此可見其用。",
+            "terms": [
+              {
+                "term": "清淨",
+                "explanation": "無垢染、無翳障。"
+              },
+              {
+                "term": "體用",
+                "explanation": "本體寂然無別與隨緣起用兩面並存；見光眼淨，正顯無心而能利益眾生之用。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33006,7 +34302,7 @@
       "sentence_id": "T10n0279_050_p0035_s005",
       "source_text": "隨彼光明所照之處，雨摩尼寶，名為：安樂，令諸眾生離苦調適。",
       "source_hash": "sha256:da2806cd17b3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33066,6 +34362,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "在那光明所照之處，雨下摩尼寶，名叫「安樂」，使眾生離開苦惱，得到調和適悅。",
+            "colloquial_translation": "寶珠光照到哪裡，哪裡就下起叫「安樂」的寶雨，使眾生脫離痛苦、身心舒適。",
+            "dharma_analysis": "寶珠利益之三。光所照處雨寶，寶名「安樂」，其效是「離苦調適」。前二益就觸與見言，此就光明所及之地言，利及受照一切處。三益由觸而見、由見而及於光照之境，所利漸廣，寶珠之用於是具足。澄觀《大方廣佛華嚴經疏》云「雨寶利貧即嚴剎故」，以雨寶為嚴飾國土而利貧苦之相。",
+            "terms": [
+              {
+                "term": "安樂",
+                "explanation": "此寶之名，亦表其益。"
+              },
+              {
+                "term": "調適",
+                "explanation": "身心調和舒暢。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33073,7 +34394,7 @@
       "sentence_id": "T10n0279_050_p0035_s006",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33119,6 +34440,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "寶珠觸光同色、見者眼淨、雨寶安樂三益既舉，至此一呼，使聽者記取寶珠利物之德，稍作收束，把三事的先後次第記在心中，不使其散失。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "菩薩的尊稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33126,7 +34466,7 @@
       "sentence_id": "T10n0279_050_p0035_s007",
       "source_text": "諸如來身亦復如是，為大寶聚一切功德大智慧藏；",
       "source_hash": "sha256:9ec7a7451588",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33182,6 +34522,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "諸如來的身體也像這樣，是一切功德的大寶聚、大智慧藏；",
+            "colloquial_translation": "諸佛的身體也是如此，是聚集一切功德的大寶藏、大智慧的庫藏。",
+            "dharma_analysis": "合法之首。「諸如來身亦復如是」承寶喻；寶珠合佛身，佛身名「大寶聚一切功德大智慧藏」，是以功德與智慧二者為寶藏之實。身為寶聚，故能如大海寶珠一般利物。澄觀《大方廣佛華嚴經疏》所謂「嚴剎益生身」即指此身。",
+            "terms": [
+              {
+                "term": "寶聚",
+                "explanation": "眾寶所聚集處。"
+              },
+              {
+                "term": "智慧藏",
+                "explanation": "蘊藏智慧的寶庫。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33189,7 +34558,7 @@
       "sentence_id": "T10n0279_050_p0035_s008",
       "source_text": "若有眾生觸佛身寶智慧光者，同佛身色；",
       "source_hash": "sha256:deaeaf267c3f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33241,6 +34610,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "若有眾生接觸到佛身寶智慧光的，便與佛身同色；",
+            "colloquial_translation": "眾生只要碰到佛身如寶珠一般的智慧光，身色就和佛身相同。",
+            "dharma_analysis": "此合前喻觸寶光而同色之事。此處光名「佛身寶智慧光」，光由智慧而發；觸之者「同佛身色」，是由眾生身相轉同佛身。喻中但言同寶色，法中則同佛色，所得更為殊勝可貴，利益亦隨之加深。",
+            "terms": [
+              {
+                "term": "寶智慧光",
+                "explanation": "佛身所放、由智慧成就的光明如寶光普照，觸者身色轉同佛身，表煩惱垢染消融。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33248,7 +34636,7 @@
       "sentence_id": "T10n0279_050_p0035_s009",
       "source_text": "若有見者，法眼清淨。",
       "source_hash": "sha256:538c096a72a9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33300,6 +34688,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "若有看見的，法眼便得清淨。",
+            "colloquial_translation": "見到佛身的人，法眼就清淨了。",
+            "dharma_analysis": "此合喻中見寶得眼淨之事。喻中言眼，法中言「法眼」，即能見諸法真實的智眼；眼由肉眼轉為法眼，利益自身根進於法理。見佛身即得此淨，與上句觸光並舉。",
+            "terms": [
+              {
+                "term": "法眼",
+                "explanation": "能明見諸法的智眼。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33307,7 +34714,7 @@
       "sentence_id": "T10n0279_050_p0035_s010",
       "source_text": "隨彼光明所照之處，令諸眾生離貧窮苦，乃至具足佛菩提樂。",
       "source_hash": "sha256:a15c11412208",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33363,6 +34770,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "隨著那光明所照之處，使眾生離開貧窮的苦，直至具足佛菩提的快樂。",
+            "colloquial_translation": "光明照到哪裡，哪裡的眾生就擺脫貧窮之苦，一直到完全享有佛覺悟的安樂。",
+            "dharma_analysis": "此合寶光所照、雨寶調適之事。喻以雨寶救貧，法中所離亦曰貧窮苦，所得則推至「具足佛菩提樂」，由離苦而進於證覺之樂。澄觀《大方廣佛華嚴經疏》合前後文所言「利貧」，於此最顯。",
+            "terms": [
+              {
+                "term": "貧窮苦",
+                "explanation": "匱乏之苦。"
+              },
+              {
+                "term": "佛菩提樂",
+                "explanation": "無上覺悟之樂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33370,7 +34802,7 @@
       "sentence_id": "T10n0279_050_p0035_s011",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33416,6 +34848,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "合法中觸光、見身、光照三益言畢，至此喚大眾，使其把佛身利物之義總收於心。稱呼親切，不加他辭，只作一處停頓，使聽聞者繫念不忘。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "受教的菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33423,7 +34874,7 @@
       "sentence_id": "T10n0279_050_p0035_s012",
       "source_text": "如來法身無所分別亦無戲論，而能普為一切眾生作大佛事。",
       "source_hash": "sha256:1b8f402e3954",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33483,6 +34934,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "如來的法身沒有分別，也沒有戲論，卻能普遍為一切眾生作廣大的佛事。",
+            "colloquial_translation": "佛的法身不分別、不說虛妄之言，但能普遍為所有眾生成辦廣大的佛事。",
+            "dharma_analysis": "此句總結合法。上半「無所分別亦無戲論」說能作者無心，下半「普為一切眾生作大佛事」說所作不遺。兩面並舉：寂而不寂於用，用而不起分別。澄觀《大方廣佛華嚴經疏》以「各有體用可知」結此喻，無分別為體，作佛事為用。",
+            "terms": [
+              {
+                "term": "法身",
+                "explanation": "佛所證的真實法性之身。"
+              },
+              {
+                "term": "體用",
+                "explanation": "寂靜無分別是其體，普作佛事是其用；體用不二，故無心而化物不遺一人。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33490,7 +34966,7 @@
       "sentence_id": "T10n0279_050_p0035_s013",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33536,6 +35012,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "法身無分別而普作佛事的總結既出，再一呼喚，使大眾領受此身相之要。此二字不含別義，只示段末叮嚀，使聽者把寶珠之喻與身相之理一併受持。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "能受持法要的菩薩。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的真實法性之身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33543,7 +35042,7 @@
       "sentence_id": "T10n0279_050_p0035_s014",
       "source_text": "是為如來身第九相，諸菩薩摩訶薩應如是見。",
       "source_hash": "sha256:99be5688090d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33599,6 +35098,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "這是如來之身的第九種相，各位菩薩摩訶薩應當像這樣看見。",
+            "colloquial_translation": "這就是佛身的第九種樣貌，大菩薩們應當這樣看。",
+            "dharma_analysis": "第九相收束於此。澄觀《大方廣佛華嚴經疏》名此段為「第九摩尼利物喻」，今總收其喻與法身利物之合。「應如是見」勸菩薩依此觀佛身：是功德智慧之寶聚，無分別而普益。一喻一合至此圓足，相續的次第由此可見。",
+            "terms": [
+              {
+                "term": "寶聚",
+                "explanation": "功德智慧匯聚處。"
+              },
+              {
+                "term": "法身",
+                "explanation": "佛所證的真實法性之身。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33606,7 +35134,7 @@
       "sentence_id": "T10n0279_050_p0036_s001",
       "source_text": "「復次，佛子！",
       "source_hash": "sha256:7823c482e638",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33658,6 +35186,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "「其次，佛子啊！",
+            "colloquial_translation": "「再者，各位佛子！",
+            "dharma_analysis": "第九摩尼寶王之喻與合說畢，此以「復次，佛子」另起最後一段。兩語接續前文次第，呼喚大眾聽受。所呼者仍是與會菩薩，呼告不別陳事相，只為一節之始作分界。",
+            "terms": [
+              {
+                "term": "復次",
+                "explanation": "接續前文、另起一節。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33665,7 +35216,7 @@
       "sentence_id": "T10n0279_050_p0036_s002",
       "source_text": "譬如大海有大如意摩尼寶王，名：一切世間莊嚴藏，具足成就百萬功德，隨所住處，令諸眾生災患消除、所願滿足；",
       "source_hash": "sha256:cc483b10aecc",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33733,6 +35284,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "譬如大海中有大如意摩尼寶王，名叫「一切世間莊嚴藏」，圓滿成就百萬功德，隨它所住之處，使一切眾生災患消除、所願滿足；",
+            "colloquial_translation": "好比大海裡有一顆如意大寶王，名叫「莊嚴一切世間的寶藏」，具備百萬種功德；它在哪裡，哪裡的眾生災難就消除、心願就實現。",
+            "dharma_analysis": "如意寶王之喻以三事立：寶名「一切世間莊嚴藏」，德則具足百萬功德，用則隨所住處消眾生災患、滿其所願。較前寶之觸光同色，此寶重在隨願滿足。澄觀《大方廣佛華嚴經疏》判云：「第十寶王滿願喻，喻佛相嚴滿願身。」故所喻在相好莊嚴而能滿眾生之願。",
+            "terms": [
+              {
+                "term": "如意摩尼",
+                "explanation": "能隨人意願而出物的寶珠。"
+              },
+              {
+                "term": "莊嚴藏",
+                "explanation": "藏具諸莊嚴之寶庫。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33740,7 +35316,7 @@
       "sentence_id": "T10n0279_050_p0036_s003",
       "source_text": "然此如意摩尼寶王非少福眾生所能得見。",
       "source_hash": "sha256:98965c0aa718",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33792,6 +35368,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "然而這如意摩尼寶王，並非福德少的眾生所能看見的。",
+            "colloquial_translation": "不過這顆如意寶王，福報淺薄的人是看不到的。",
+            "dharma_analysis": "寶王雖有滿願之德，見之仍有條件：少福眾生不能得見。此「然」字一轉，於功德之廣中劃出見與不見之別，關鍵在眾生之福而不在寶。為下佛身亦非少福所見張本。此句雖短，於寶王喻中加一重分際。",
+            "terms": [
+              {
+                "term": "少福",
+                "explanation": "福德淺薄。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33799,7 +35394,7 @@
       "sentence_id": "T10n0279_050_p0036_s004",
       "source_text": "如來身如意寶王亦復如是，名為：能令一切眾生皆悉歡喜，若有見身、聞名、讚德，悉令永離生死苦患；",
       "source_hash": "sha256:43e8bd255c8b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33863,6 +35458,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "如來的身如意寶王也像這樣，名叫「能令一切眾生皆悉歡喜」，若有看見佛身、聽到佛名、讚歎佛德的，都使他永遠脫離生死的苦患；",
+            "colloquial_translation": "如來的身體就像如意寶王，名叫「能讓一切眾生都歡喜」；凡是見到佛身、聽到佛名、稱讚佛德的人，都能永遠擺脫生死輪迴的苦。",
+            "dharma_analysis": "合法以身配寶。佛身名「能令一切眾生皆悉歡喜」，所攝之緣三：見身、聞名、讚德，皆能令離生死苦患。喻中言災患消除，法中則及生死之苦，利益更深。澄觀《大方廣佛華嚴經疏》所謂「喻佛相嚴滿願身」，即就見身等緣而言佛身之滿願。",
+            "terms": [
+              {
+                "term": "讚德",
+                "explanation": "稱揚功德。"
+              },
+              {
+                "term": "生死苦患",
+                "explanation": "輪迴中生死相續之苦。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33870,7 +35490,7 @@
       "sentence_id": "T10n0279_050_p0036_s005",
       "source_text": "假使一切世界一切眾生，一時專心欲見如來，悉令得見，所願皆滿。",
       "source_hash": "sha256:d758a0675959",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33926,6 +35546,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "假使一切世界的一切眾生，在同一時候一心想要見如來，全都能使他們得見，所願的都能滿足。",
+            "colloquial_translation": "就算所有世界的所有眾生同一時間都一心想見佛，佛也都能讓他們見到，心願全部達成。",
+            "dharma_analysis": "此極言滿願之周。「一切世界一切眾生」「一時專心」皆舉其極：人數不限、同在一時，而佛身皆令得見、所願皆滿。所須者是眾生專心欲見。澄觀《大方廣佛華嚴經疏》分此合文云：「合中，先正合、後「佛子佛身」下釋疑。」本句屬正合之末。",
+            "terms": [
+              {
+                "term": "專心",
+                "explanation": "一心不二。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33933,7 +35574,7 @@
       "sentence_id": "T10n0279_050_p0036_s006",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -33979,6 +35620,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "欲見皆見之言既出，恐聽者起疑，故先呼大眾。澄觀《大方廣佛華嚴經疏》謂：「謂有疑云：若念皆見，今何不見？」此二字正為釋疑之引端，令諸佛子諦聽。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "菩薩大眾的尊稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -33986,7 +35648,7 @@
       "sentence_id": "T10n0279_050_p0036_s007",
       "source_text": "佛身非是少福眾生所能得見，唯除如來自在神力所應調伏；",
       "source_hash": "sha256:338214d21296",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34042,6 +35704,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛身不是福德少的眾生所能看見的，除了如來以自在神力所應調伏的以外；",
+            "colloquial_translation": "佛身不是福報淺的人能看到的，除非是佛用自在的神力要去調教的人。",
+            "dharma_analysis": "此答何以有不見者：少福不能見。但復立例外，「如來自在神力所應調伏」者亦得見。澄觀《大方廣佛華嚴經疏》解之云：「故云少福不見。」又云：「釋云：除可調者。」故見與不見，一在眾生之福，一在佛力之調伏。",
+            "terms": [
+              {
+                "term": "調伏",
+                "explanation": "以教化使眾生身心順服於正道。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34049,7 +35736,7 @@
       "sentence_id": "T10n0279_050_p0036_s008",
       "source_text": "若有眾生因見佛身便種善根乃至成熟，為成熟故，乃令得見如來身耳。",
       "source_hash": "sha256:aaaef4f938ba",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34101,6 +35788,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "如果有眾生因為看見佛身，便種下善根，直到成熟；為了使他成熟，才讓他得以看見如來身。",
+            "colloquial_translation": "要是有眾生因見到佛身而種下善根，一直到善根成熟；為了讓他成熟，佛才讓他見到如來的身體。",
+            "dharma_analysis": "此述所以令見之意：見佛身而種善根，種而後熟；為成熟之故，乃令得見。見身是因，成熟是果，示現皆為利物。承上除可調伏者之義，調伏即在令其善根成熟。承前善根成熟之語，令聽者收心。",
+            "terms": [
+              {
+                "term": "種善根",
+                "explanation": "植下善法之因。"
+              },
+              {
+                "term": "成熟",
+                "explanation": "善根圓滿、堪受教化。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34108,7 +35818,7 @@
       "sentence_id": "T10n0279_050_p0036_s009",
       "source_text": "佛子！",
       "source_hash": "sha256:5d445e388af5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34154,6 +35864,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "佛子啊！",
+            "colloquial_translation": "各位佛子！",
+            "dharma_analysis": "釋疑之義已足，至此一呼，使大眾收攝所聞。承上佛身令善根成熟之語，呼告只作提示，不復別陳義理。不使聽者散亂。聞者宜各自觀察。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "受持法要的菩薩。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34161,7 +35890,7 @@
       "sentence_id": "T10n0279_050_p0036_s010",
       "source_text": "是為如來身第十相，諸菩薩摩訶薩應如是見。",
       "source_hash": "sha256:507e349d6d51",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34217,6 +35946,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "這是如來之身的第十種相，各位菩薩摩訶薩應當像這樣看見。",
+            "colloquial_translation": "這就是佛身的第十種樣貌，大菩薩們應當這樣看。",
+            "dharma_analysis": "第十相至此總結。所結是如意寶王之喻與佛身滿願之合，並兼釋疑一節。十相一一結以此語，至第十則身相之喻圓滿。「應如是見」仍是勸菩薩依此理觀佛身。自第一至此，每相皆以喻合次第成之。澄觀《大方廣佛華嚴經疏》判前段所云「第十寶王滿願喻」，即此相。",
+            "terms": [
+              {
+                "term": "身相",
+                "explanation": "佛身所具的德相。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34224,7 +35978,7 @@
       "sentence_id": "T10n0279_050_p0036_s011",
       "source_text": "以其心無量遍十方故，所行無礙如虛空故，普入法界故，住真實際故，無生無滅故，等住三世故，永離一切分別故，住盡後際誓願故，嚴淨一切世界故，莊嚴一一佛身故。」",
       "source_hash": "sha256:c99504c9eb3d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34312,6 +36066,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "因為佛心無量、遍於十方的緣故，所行無礙如虛空的緣故，普入法界的緣故，住於真實之際的緣故，無生無滅的緣故，平等安住三世的緣故，永離一切分別的緣故，安住盡未來際誓願的緣故，嚴淨一切世界的緣故，莊嚴一一佛身的緣故。」",
+            "colloquial_translation": "這是因為佛的心量無邊、遍及十方；所行像虛空一樣毫無障礙；普遍進入法界；安住在真實的境地；沒有生也沒有滅；平等地存在於過去現在未來；永遠離開一切分別；持守直到未來盡頭的誓願；清淨莊嚴一切世界；也莊嚴每一尊佛身。」",
+            "dharma_analysis": "十句總結前十相。一為心量遍方，二行無礙如空，三普入法界，四住真實際，五無生滅，六等住三世，七離分別，八盡後際誓願，九嚴淨世界，十莊嚴佛身。末二與起首遙相呼應，前八多就理體，後二兼及事用。澄觀《大方廣佛華嚴經疏》判云：「十句次第結前十身。」每句各以「故」字收束，一一表其所以。",
+            "terms": [
+              {
+                "term": "真實際",
+                "explanation": "真實的究竟境地。"
+              },
+              {
+                "term": "盡後際",
+                "explanation": "窮未來之邊際。"
+              },
+              {
+                "term": "法界",
+                "explanation": "諸法所依的真實境界，華嚴以之為全經所證的理體與一切事相之總稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34319,7 +36102,7 @@
       "sentence_id": "T10n0279_050_p0037_s001",
       "source_text": "爾時，普賢菩薩摩訶薩欲重明此義而說頌言：",
       "source_hash": "sha256:520cb35ab256",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34372,6 +36155,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "那時，普賢菩薩摩訶薩想要重新闡明此義，便說偈頌道：",
+            "colloquial_translation": "這時普賢大菩薩想把這些道理再講清楚一次，就用偈頌說道：",
+            "dharma_analysis": "身相長行既結以十句，今普賢重以偈頌申之。「爾時」標時，「欲重明此義」標意，「而說頌言」啟下韻文。澄觀《大方廣佛華嚴經疏》云：「第二頌中有二十偈，次第頌喻」。",
+            "terms": [
+              {
+                "term": "頌",
+                "explanation": "偈頌，韻文體的經文。"
+              },
+              {
+                "term": "普賢",
+                "explanation": "菩薩名，以廣大行願著稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34379,7 +36187,7 @@
       "sentence_id": "T10n0279_050_p0038_s001",
       "source_text": "「譬如虛空遍十方，若色非色有非有，三世眾生身國土，如是普在無邊際。",
       "source_hash": "sha256:543038570e7e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34439,6 +36247,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "「譬如虛空遍滿十方，不論有色無色、有或不有，三世眾生的身與國土，像這樣普遍地在其中而無邊際。",
+            "colloquial_translation": "「好像虛空遍滿十方，不管是有色的、沒色的、有的、不有的，三世眾生的身體和國土，都普遍涵在其中，沒有邊際。",
+            "dharma_analysis": "偈首以虛空為喻。虛空遍十方，不擇色與非色、有與非有，眾生身與國土在其中皆得普在而無邊。所喻是能遍者不礙所遍。澄觀《大方廣佛華嚴經疏》以「喻各二偈」示其分配：虛空遍十方之喻與下偈合身，是為一組。",
+            "terms": [
+              {
+                "term": "色非色",
+                "explanation": "有形質與無形質。"
+              },
+              {
+                "term": "國土",
+                "explanation": "眾生所依住的境界。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34446,7 +36279,7 @@
       "sentence_id": "T10n0279_050_p0038_s002",
       "source_text": "諸佛真身亦如是，一切法界無不遍，不可得見不可取，為化眾生而現形。",
       "source_hash": "sha256:a7ae399b7e6e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34518,6 +36351,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "諸佛的真身也像這樣，一切法界無不遍及，看不見也抓不住，卻為教化眾生而顯現形相。",
+            "colloquial_translation": "佛的真身也一樣，遍滿整個法界，看不見、抓不著，可是為了教化眾生而顯出形體。",
+            "dharma_analysis": "合前虛空喻。真身遍一切法界，「不可得見不可取」言其非根識所緣；「為化眾生而現形」言不礙示現。遍而無相與現而有形並說，寂用兩面俱在。此偈與上偈一喻一合，恰成一組。",
+            "terms": [
+              {
+                "term": "真身",
+                "explanation": "諸佛所證的真實之身。"
+              },
+              {
+                "term": "現形",
+                "explanation": "示現色相。"
+              },
+              {
+                "term": "法界",
+                "explanation": "諸法所依的真實境界，華嚴以之為全經所證的理體與一切事相之總稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34525,7 +36385,7 @@
       "sentence_id": "T10n0279_050_p0038_s003",
       "source_text": "譬如虛空不可取，普使眾生造眾業，不念：『我今何所作，云何我作為誰作？』諸佛身業亦如是，普使群生修善法，如來未曾有分別：『我今於彼種種作。』譬如日出閻浮提，光明破闇悉無餘，山樹池蓮地眾物，種種品類皆蒙益。",
       "source_hash": "sha256:3aa7ab386e09",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34593,6 +36453,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "譬如虛空不可執取，卻普使眾生造作種種業，它並不想：「我現在做什麼，怎樣做、為誰做？」諸佛的身業也像這樣，普使一切眾生修習善法，如來從未分別：「我現在對他作種種事。」譬如太陽升起於閻浮提，光明破除黑暗全無遺餘，山樹池蓮大地眾物，種種品類都蒙受利益。",
+            "colloquial_translation": "好比虛空抓不住，卻讓眾生能做各種事，它從不想「我現在在做什麼、怎樣做、為誰做」。佛的身業也是如此，讓眾生修善法，佛從不分別「我正在替他做這做那」。又好像太陽在閻浮提升起，光明把黑暗全部驅散，山、樹、池塘、蓮花、大地上的萬物，各類都受到好處。",
+            "dharma_analysis": "此段含二喻一合。先以虛空不可取、不起作意之念，喻佛身業普使群生修善而不分別；繼舉日出閻浮提破暗、諸物蒙益之喻。兩喻皆言利益普及而能利者無念。虛空喻重在不分別，日喻重在普益。澄觀《大方廣佛華嚴經疏》所云「第二頌中有二十偈，次第頌喻」，此正依次頌出。",
+            "terms": [
+              {
+                "term": "身業",
+                "explanation": "身的造作與示現。"
+              },
+              {
+                "term": "閻浮提",
+                "explanation": "人所居的南贍部洲。"
+              },
+              {
+                "term": "無念",
+                "explanation": "不起作意分別之念。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34600,7 +36489,7 @@
       "sentence_id": "T10n0279_050_p0038_s004",
       "source_text": "諸佛日出亦如是，生長人天眾善行，永除癡闇得智明，恒受尊榮一切樂。",
       "source_hash": "sha256:67c14641d8e0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34660,6 +36549,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "諸佛這太陽出現也像這樣，生長人天眾生的種種善行，永遠除去癡暗、得到智慧光明，恆常享受一切尊貴榮耀的安樂。",
+            "colloquial_translation": "諸佛像太陽一樣出現，讓人天眾生的善行增長，永遠去掉愚癡的黑暗、得到智慧的光明，常享尊貴與快樂。",
+            "dharma_analysis": "合上偈日出之喻。佛日所利三事：生長人天善行、除癡暗得智明、恆受尊榮安樂。喻中日光破暗長物，法中佛日滅癡生善，相對分明。利益由行、由智而及於果報之樂。此偈把日喻所言破暗長物之事，一一轉就佛身利益上說，使喻與法各得其分。",
+            "terms": [
+              {
+                "term": "癡闇",
+                "explanation": "愚癡如黑暗。"
+              },
+              {
+                "term": "智明",
+                "explanation": "智慧如日光破除愚癡黑暗，使人天善行生長，不再迷於顛倒妄想之中。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34667,7 +36579,7 @@
       "sentence_id": "T10n0279_050_p0038_s005",
       "source_text": "譬如日光出現時，先照山王次餘山，後照高原及大地，而日未始有分別。",
       "source_hash": "sha256:6ab23b290145",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34731,6 +36643,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "譬如日光出現之時，先照山王，次照其他的山，後照高原及大地，而太陽從未有所分別。",
+            "colloquial_translation": "好像太陽升起，先照到最高的山王，再照別的山，然後照高原和大地，可是太陽本身從不區分先後。",
+            "dharma_analysis": "照有先後之喻。次序三層：山王、餘山、高原大地，高者先受；末句「日未始有分別」明先後不由日意。此偈與下偈相配，一喻一合。澄觀《大方廣佛華嚴經疏》云「喻各二偈」，此二偈即其一組。",
+            "terms": [
+              {
+                "term": "山王",
+                "explanation": "眾山中最高大者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34738,7 +36671,7 @@
       "sentence_id": "T10n0279_050_p0038_s006",
       "source_text": "善逝光明亦如是，先照菩薩次緣覺，後照聲聞及眾生，而佛本來無動念。",
       "source_hash": "sha256:2fe358223bee",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34798,6 +36731,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "善逝的光明也像這樣，先照菩薩，次照緣覺，後照聲聞及其餘眾生，而佛本來沒有起心動念。",
+            "colloquial_translation": "佛的智慧光明也是如此：先照菩薩，接著照緣覺，然後照聲聞和其他眾生，可是佛本來就沒有起分別的念頭。",
+            "dharma_analysis": "合日照先後。受照次第為菩薩、緣覺、聲聞及眾生，隨根器高下而有先後；「佛本來無動念」合日無分別。先後在所受，平等在能照。此偈與上偈同組，根器之次猶山之高下。以此明佛智周普而次第隨機。",
+            "terms": [
+              {
+                "term": "善逝",
+                "explanation": "佛的十號之一，謂善於到達彼岸。"
+              },
+              {
+                "term": "緣覺",
+                "explanation": "觀因緣而自覺的聖者。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "聲聞",
+                "explanation": "聽聞佛的言教、修四諦而求證果的弟子。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34805,7 +36769,7 @@
       "sentence_id": "T10n0279_050_p0038_s007",
       "source_text": "譬如生盲不見日，日光亦為作饒益，令知時節受飲食，永離眾患身安隱。",
       "source_hash": "sha256:0714686082d1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34865,6 +36829,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "譬如生來眼盲的人看不見太陽，日光仍然也替他做利益，使他知道時節、受用飲食，永遠遠離眾多禍患、身體安穩。",
+            "colloquial_translation": "好比天生眼盲的人看不到太陽，但日光照樣幫助他們，讓他們分辨時節、吃到飯菜，遠離許多災患，身體安穩。",
+            "dharma_analysis": "生盲之喻重頌。盲者雖不見日，日光之益不因其不見而廢：知時節、受飲食、離患、身安。四事就日光之用立說，與前長行生盲喻意相同。澄觀《大方廣佛華嚴經疏》所謂「次第頌喻」，此為其又一喻。",
+            "terms": [
+              {
+                "term": "生盲",
+                "explanation": "天生不能見色者；雖不見太陽，仍賴日光知時節、受飲食，喻佛益不因不見而廢。"
+              },
+              {
+                "term": "饒益",
+                "explanation": "利益。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34872,7 +36861,7 @@
       "sentence_id": "T10n0279_050_p0038_s008",
       "source_text": "無信眾生不見佛，而佛亦為興義利，聞名及以觸光明，因此乃至得菩提。",
       "source_hash": "sha256:8592bef5957d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -34936,6 +36925,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "沒有信心的眾生不見佛，而佛也替他們興起利益，使他們聞佛名號、觸佛光明，由此乃至證得菩提。",
+            "colloquial_translation": "不信佛的眾生雖然看不見佛，佛仍然利益他們，讓他們聽到名號、接觸光明，最後因此能得覺悟。",
+            "dharma_analysis": "合上生盲喻。無信者如盲，不見佛而佛仍為興義利；利益之緣二：聞名、觸光；其終果是得菩提。由不信而得益，益不限於能見者。此二偈一喻一合，使前文盲者受益之義重明。偈文以三句成利益之路：不見、蒙益、終至覺悟。",
+            "terms": [
+              {
+                "term": "義利",
+                "explanation": "有益於解脫的事。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "覺悟。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -34943,7 +36955,7 @@
       "sentence_id": "T10n0279_050_p0038_s009",
       "source_text": "譬如淨月在虛空，能蔽眾星示盈缺，一切水中皆現影，諸有觀瞻悉對前。",
       "source_hash": "sha256:89dea7f5c2ad",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -35003,6 +37015,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "譬如清淨的月亮在虛空之中，能遮蔽眾星、顯示盈虧，一切水中都顯現影子，凡觀看瞻仰的人都覺得它正在自己面前。",
+            "colloquial_translation": "就像潔淨的月亮掛在空中，使群星黯淡，顯出圓缺，每一處水面都映出月影，看月的人都覺得月亮正對著自己。",
+            "dharma_analysis": "淨月之喻重頌四德：蔽眾星、示盈缺、水中現影、觀者對前。恰同長行月輪四奇特之數。澄觀《大方廣佛華嚴經疏》云「喻各二偈」，此偈為喻，下偈為合。一喻而四義具足，足令聞者依喻思法。",
+            "terms": [
+              {
+                "term": "盈缺",
+                "explanation": "圓與缺。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -35010,7 +37043,7 @@
       "sentence_id": "T10n0279_050_p0038_s010",
       "source_text": "如來淨月亦復然，能蔽餘乘示修短，普現天人淨心水，一切皆謂對其前。",
       "source_hash": "sha256:9bbc8d30bbec",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -35066,6 +37099,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "如來如清淨的月亮也像這樣，能遮蔽其餘諸乘、示現壽命長短，普遍顯現於天人清淨的心水中，一切眾生都認為佛就在其面前。",
+            "colloquial_translation": "如來這輪淨月也是如此：勝過其他教乘，示現或長或短的壽命，映現在天人清淨的心中，大家都覺得佛正對著自己。",
+            "dharma_analysis": "合淨月喻。蔽餘乘合蔽星，示修短合盈缺，天人淨心水合一切水，對前之感同。四事一一相配，明佛身由淨心而現。所現不由增減，對前不由分身。前偈月在虛空，此偈佛在世間，兩相映照，義理分明。",
+            "terms": [
+              {
+                "term": "餘乘",
+                "explanation": "佛乘以外的其他教乘。"
+              },
+              {
+                "term": "心水",
+                "explanation": "以水喻清淨之心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -35073,7 +37129,7 @@
       "sentence_id": "T10n0279_050_p0038_s011",
       "source_text": "譬如梵王住自宮，普現三千諸梵處，一切人天咸得見，實不分身向於彼。",
       "source_hash": "sha256:8088c153ecbe",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -35133,6 +37189,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "譬如梵王住在自己的宮中，卻普遍顯現於三千世界諸梵天處，一切人天都能看見，實際並沒有分身到那些地方去。",
+            "colloquial_translation": "好比梵王一直住在自己的宮殿裡，卻能在三千世界的各個梵天顯現，人和天人都看得到，但他並沒有分出身體跑到那些地方。",
+            "dharma_analysis": "梵王普現喻之頌。身住本宮而現遍諸梵處，人天皆見，「實不分身向於彼」明現與住不相礙。偈以一住多現相對，說理分明。澄觀《大方廣佛華嚴經疏》謂「次第頌喻」，此為梵王一喻。此喻以梵王為能現者，重在不分身而遍現。",
+            "terms": [
+              {
+                "term": "三千",
+                "explanation": "大千世界總數的略稱，表梵王一身普現遍滿廣大國土，而本處未曾移動分身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -35140,7 +37217,7 @@
       "sentence_id": "T10n0279_050_p0038_s012",
       "source_text": "諸佛現身亦如是，一切十方無不遍，其身無數不可稱，亦不分身不分別。",
       "source_hash": "sha256:242972946fb2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -35200,6 +37277,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "諸佛現身也像這樣，一切十方沒有不遍的，身的數目無法稱量，卻不分身也不分別。",
+            "colloquial_translation": "諸佛現身也是一樣，遍滿十方，身數多到算不清，可是既不分割身體，也不起分別。",
+            "dharma_analysis": "合梵王喻。現身遍十方，身數不可稱，而「亦不分身不分別」：多不由於分割，現不由於念慮。數之無量與體之不分並舉，正合前偈一住多現之義。長行諸佛如來隨樂示身之文，此偈重明。",
+            "terms": [
+              {
+                "term": "不可稱",
+                "explanation": "無法稱量。"
+              },
+              {
+                "term": "分別",
+                "explanation": "分辨取捨。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -35207,7 +37311,7 @@
       "sentence_id": "T10n0279_050_p0038_s013",
       "source_text": "如有醫王善方術，若有見者病皆愈，命雖已盡藥塗身，令其作務悉如初。",
       "source_hash": "sha256:c057fb24abea",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -35267,6 +37371,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "如有一位醫王善通方術，若有看見他的，病都痊癒，壽命雖盡，以藥塗身，使他作為事務一一如初。",
+            "colloquial_translation": "有一位精通醫術的大醫王，誰見到他病就好；他即使壽命已盡，身上塗了藥，仍能讓身體照常做事，和從前一樣。",
+            "dharma_analysis": "醫王之喻重頌。前句言生前見者病愈，後句言命盡塗藥而作務如初，對應長行持身之事。「作務悉如初」即威儀治病皆不異前。頌喻在此，合法在下偈。命雖盡而用不盡，正以藥力呪力持身之故。",
+            "terms": [
+              {
+                "term": "方術",
+                "explanation": "治病的技藝。"
+              },
+              {
+                "term": "作務",
+                "explanation": "日常行住應對等一切作為；藥塗命盡之身仍能如常運作，喻佛用不因滅度而斷。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -35274,7 +37401,7 @@
       "sentence_id": "T10n0279_050_p0038_s014",
       "source_text": "最勝醫王亦如是，具足方便一切智，以昔妙行現佛身，眾生見者煩惱滅。",
       "source_hash": "sha256:698d51a875a9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -35354,6 +37481,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "最殊勝的醫王也像這樣，具足方便與一切智，憑往昔的妙行顯現佛身，眾生看見了，煩惱便滅除。",
+            "colloquial_translation": "至高無上的醫王佛陀也是如此：具足善巧方便和一切智慧，靠著過去的微妙修行現出佛身，眾生一見到，煩惱就消除。",
+            "dharma_analysis": "合醫王喻。佛名「最勝醫王」，具方便與一切智；現身之由在「昔妙行」；利益是見者煩惱滅。藥治身病，佛治煩惱，喻法相當。現身出於宿行，非今始造作。以醫王比佛，是就其能斷煩惱、除生死病苦立說。",
+            "terms": [
+              {
+                "term": "昔妙行",
+                "explanation": "往昔修行的殊勝行持。"
+              },
+              {
+                "term": "方便",
+                "explanation": "隨機施設的善巧。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -35361,7 +37515,7 @@
       "sentence_id": "T10n0279_050_p0038_s015",
       "source_text": "譬如海中有寶王，普出無量諸光明，眾生觸者同其色，若有見者眼清淨。",
       "source_hash": "sha256:4691d12d72b8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -35417,6 +37571,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "譬如大海中有寶王，普遍放出無量光明，眾生接觸光明者與它同色，若有看見的眼睛便清淨。",
+            "colloquial_translation": "好比海裡有一顆寶珠之王，放出無數光芒，觸到光的眾生和它同色，看到它的人眼睛清淨。",
+            "dharma_analysis": "摩尼寶王之喻重頌。三事：放無量光、觸者同色、見者眼淨。與長行第九喻文字相承，此以韻語攝之。澄觀《大方廣佛華嚴經疏》所云「次第頌喻」，至此及於寶王。寶光觸身即得其益，偈文簡要而攝前三利。",
+            "terms": [
+              {
+                "term": "寶王",
+                "explanation": "海中摩尼寶珠之最勝者，能普放光明；喻佛身光明觸者同色、見者眼根清淨。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -35424,7 +37599,7 @@
       "sentence_id": "T10n0279_050_p0038_s016",
       "source_text": "最勝寶王亦如是，觸其光者悉同色，若有得見五眼開，破諸塵闇住佛地。",
       "source_hash": "sha256:b98fb3361585",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -35484,6 +37659,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "最殊勝的寶王也像這樣，接觸它光明的人全都與它同色，若有得見者，五眼開通，破除一切塵暗，安住佛地。",
+            "colloquial_translation": "至上的寶王如來也是如此：凡觸到佛光的人色相都和佛一樣，若能見佛，五種眼目就打開，煩惱黑暗被掃除，進入佛的境地。",
+            "dharma_analysis": "合寶王喻。觸光同色合觸者同其色；「五眼開」較眼清淨更進，由肉眼天眼而至佛眼；末以破塵闇、住佛地為歸。利益從色相轉至智眼，再至果位，層層轉深。偈中三利一一層進，末句歸於佛地，為寶王喻之結穴。",
+            "terms": [
+              {
+                "term": "五眼",
+                "explanation": "肉、天、慧、法、佛五種眼。"
+              },
+              {
+                "term": "塵闇",
+                "explanation": "煩惱的昏暗。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -35491,7 +37689,7 @@
       "sentence_id": "T10n0279_050_p0038_s017",
       "source_text": "譬如如意摩尼寶，隨有所求皆滿足，少福眾生不能見，非是寶王有分別。",
       "source_hash": "sha256:617d3ca06b6a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -35551,6 +37749,27 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "譬如如意摩尼寶，隨人所求都能滿足，福德少的眾生看不見它，並非寶王有什麼分別。",
+            "colloquial_translation": "就像如意寶珠，想要什麼都能滿足；福報少的人見不到它，並不是寶珠在挑人。",
+            "dharma_analysis": "如意寶王之喻重頌。一面言隨求皆滿，一面言少福不見，而以「非是寶王有分別」解其故：見與不見在眾生之福，不在寶之取捨。偈中已含釋疑之意。澄觀《大方廣佛華嚴經疏》頌喻之次，至此是第十。",
+            "terms": [
+              {
+                "term": "分別",
+                "explanation": "有所取捨偏私。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -35558,7 +37777,7 @@
       "sentence_id": "T10n0279_050_p0038_s018",
       "source_text": "善逝寶王亦如是，悉滿所求諸欲樂，無信眾生不見佛，非是善逝心棄捨。",
       "source_hash": "sha256:b6a44f1c2640",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -35622,6 +37841,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "善逝如寶王也像這樣，眾生所求的種種欲樂都使其滿足，無信眾生看不見佛，並非善逝有意捨棄他們。",
+            "colloquial_translation": "佛這位寶王也是如此：眾生所求的安樂都能滿足；不信的人見不到佛，並不是佛故意拋下他們。",
+            "dharma_analysis": "合如意寶王喻而結偈。滿所求與不見佛兩面並存，以「非是善逝心棄捨」作解：不見由無信，非佛心有棄。喻中言寶無分別，法中言佛無棄捨，二偈互明，十身之頌至此圓足。偈末以此作答，息聽者之疑，使知佛心平等。",
+            "terms": [
+              {
+                "term": "善逝",
+                "explanation": "佛的尊號。"
+              },
+              {
+                "term": "欲樂",
+                "explanation": "所求的快樂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -35629,7 +37871,7 @@
       "sentence_id": "T10n0279_050_p0039_s001",
       "source_text": "大方廣佛華嚴經卷第五十",
       "source_hash": "sha256:a5bccbc8da0d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -35676,6 +37918,29 @@
               {
                 "explanation": "第五十卷，指本經八十卷中的第五十卷。",
                 "term": "卷第五十"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-26T11:30:06+08:00",
+          "content": {
+            "literal_translation": "《大方廣佛華嚴經》的第五十卷。",
+            "colloquial_translation": "《大方廣佛華嚴經》第五十卷。",
+            "dharma_analysis": "善逝寶王之頌訖後，此標經卷之數。「大方廣佛華嚴經」是經題，「卷第五十」記所在卷次，屬傳本分卷的標記，非正說之文。偈頌所述如來身相的十喻，就此隨卷次作一界分，使讀者知所處之位。",
+            "terms": [
+              {
+                "term": "大方廣佛華嚴經",
+                "explanation": "本經經題。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
               }
             ]
           }
