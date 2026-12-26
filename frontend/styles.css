@@ -1999,6 +1999,24 @@ mark.comm-hit {
   background: rgba(251, 247, 238, var(--card-alpha, 0.9));
 }
 
+/* 經末附文分隔標示：單行不折行，米白棕色系，不裝飾經句本身 */
+.appendix-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  color: var(--accent-dark, #5d3c1a);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.appendix-divider::before,
+.appendix-divider::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--border, #d5be92);
+}
+
 .para-num {
   position: absolute;
   left: 12px;
