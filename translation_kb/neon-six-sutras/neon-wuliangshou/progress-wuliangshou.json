@@ -11,7 +11,7 @@
   "total_sentences_to_translate": 726,
   "state": "awaiting_checkpoint",
   "current_segment": 1,
-  "last_msg_read": 7,
+  "last_msg_read": 8,
   "read_msgs": [
     1,
     2,
@@ -19,7 +19,8 @@
     4,
     5,
     6,
-    7
+    7,
+    8
   ],
   "segments": [
     {
@@ -33,9 +34,12 @@
       "checkpoint": {
         "batches_done": 25,
         "sentences_done": 726,
-        "named_citations_sentences": 455,
+        "named_citations_sentences": 456,
         "validation_errors": 0,
         "validation_warnings": 0,
+        "rework_round": 1,
+        "rework_batches": ["001", "005", "007", "010", "012", "021", "022"],
+        "rework_claim_support_checked": "已完成第1、5、7、10、12、21、22批共9句逐句核對：凡點名璟興／慧遠之主張皆與本句所引判釋句嚴格對應，無超出引文自加判釋；首次法數總名（三十二大人相、龍神八部、十力、四無所畏、十八不共法、六親、五德）全目窮舉無漏；其餘18批及返工批其餘句子原封不動。",
         "attribution_gate": {
           "scanned": 726,
           "A": 0,
@@ -43,23 +47,23 @@
           "R": 0,
           "exit_code": 0
         },
-        "validated_at": "2026-12-26T08:15:00+08:00"
+        "validated_at": "2026-12-26T08:25:00+08:00"
       }
     }
   ],
   "batches": {
-    "001": { "segment": 1, "status": "done", "output_file": "output/out-batch-001.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
+    "001": { "segment": 1, "status": "done", "output_file": "output/out-batch-001.json", "self_check": "pass", "retries": 1, "note": "verdict-008返工3句（p0005_s001賢劫、p0007_s006行從邪、p0007_s017分衛）逐句核對主張與引文一致；自檢0錯；gate A=0 C=0 R=0" },
     "002": { "segment": 1, "status": "done", "output_file": "output/out-batch-002.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
     "003": { "segment": 1, "status": "done", "output_file": "output/out-batch-003.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
     "004": { "segment": 1, "status": "done", "output_file": "output/out-batch-004.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
-    "005": { "segment": 1, "status": "done", "output_file": "output/out-batch-005.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
+    "005": { "segment": 1, "status": "done", "output_file": "output/out-batch-005.json", "self_check": "pass", "retries": 1, "note": "verdict-008返工1句（p0052_s001三十二大人相窮舉全目通釋不掛名）；自檢0錯；gate A=0 C=0 R=0" },
     "006": { "segment": 1, "status": "done", "output_file": "output/out-batch-006.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
-    "007": { "segment": 1, "status": "done", "output_file": "output/out-batch-007.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
+    "007": { "segment": 1, "status": "done", "output_file": "output/out-batch-007.json", "self_check": "pass", "retries": 1, "note": "verdict-008返工1句（p0083_s002龍神八部窮舉全目）；自檢0錯；gate A=0 C=0 R=0" },
     "008": { "segment": 1, "status": "done", "output_file": "output/out-batch-008.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
     "009": { "segment": 1, "status": "done", "output_file": "output/out-batch-009.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
-    "010": { "segment": 1, "status": "done", "output_file": "output/out-batch-010.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
+    "010": { "segment": 1, "status": "done", "output_file": "output/out-batch-010.json", "self_check": "pass", "retries": 1, "note": "verdict-008返工1句（p0107_s009窮舉如來十力、四無所畏、十八不共法）；自檢0錯；gate A=0 C=0 R=0" },
     "011": { "segment": 1, "status": "done", "output_file": "output/out-batch-011.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
-    "012": { "segment": 1, "status": "done", "output_file": "output/out-batch-012.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
+    "012": { "segment": 1, "status": "done", "output_file": "output/out-batch-012.json", "self_check": "pass", "retries": 1, "note": "verdict-008返工1句（p0003_s004採用璟興T37n1748_002_p0158會釋並刪抑止門與insufficient_excerpt）；自檢0錯；gate A=0 C=0 R=0" },
     "013": { "segment": 1, "status": "done", "output_file": "output/out-batch-013.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
     "014": { "segment": 1, "status": "done", "output_file": "output/out-batch-014.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
     "015": { "segment": 1, "status": "done", "output_file": "output/out-batch-015.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
@@ -68,8 +72,8 @@
     "018": { "segment": 1, "status": "done", "output_file": "output/out-batch-018.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
     "019": { "segment": 1, "status": "done", "output_file": "output/out-batch-019.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
     "020": { "segment": 1, "status": "done", "output_file": "output/out-batch-020.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
-    "021": { "segment": 1, "status": "done", "output_file": "output/out-batch-021.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
-    "022": { "segment": 1, "status": "done", "output_file": "output/out-batch-022.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
+    "021": { "segment": 1, "status": "done", "output_file": "output/out-batch-021.json", "self_check": "pass", "retries": 1, "note": "verdict-008返工1句（p0042_s007六親窮舉父、母、兄、弟、妻、子六項）；自檢0錯；gate A=0 C=0 R=0" },
+    "022": { "segment": 1, "status": "done", "output_file": "output/out-batch-022.json", "self_check": "pass", "retries": 1, "note": "verdict-008返工1句（p0050_s002五德窮舉五善全目）；自檢0錯；gate A=0 C=0 R=0" },
     "023": { "segment": 1, "status": "done", "output_file": "output/out-batch-023.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
     "024": { "segment": 1, "status": "done", "output_file": "output/out-batch-024.json", "self_check": "pass", "retries": 0, "note": "30句；自檢0錯；attribution_gate A=0 C=0 R=0" },
     "025": { "segment": 1, "status": "done", "output_file": "output/out-batch-025.json", "self_check": "pass", "retries": 0, "note": "6句；自檢0錯；attribution_gate A=0 C=0 R=0" }
@@ -78,10 +82,10 @@
     "state": "waiting_verdict",
     "sutra": "佛說無量壽經",
     "segment": 1,
-    "translated_batches": "001-025",
-    "waiting_for": "佛說無量壽經整部裁決（序號 > 7）",
+    "translated_batches": "001-025 (返工: 001,005,007,010,012,021,022)",
+    "waiting_for": "佛說無量壽經返工複驗裁決（序號 > 8）",
     "question": "",
     "model_report": "Gemini Medium",
-    "updated_at": "2026-12-26T08:15:00+08:00"
+    "updated_at": "2026-12-26T08:25:00+08:00"
   }
 }
