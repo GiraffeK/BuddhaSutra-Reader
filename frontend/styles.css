@@ -4973,6 +4973,8 @@ mark.comm-hit {
   letter-spacing: 0.3em;
   color: #e8c98a;
 }
+.fortune-seg { cursor: pointer; }
+.fortune-seg:hover { text-decoration: underline dotted; text-underline-offset: 4px; }
 .prayer-verse {
   font-family: var(--font-serif);
   font-size: 22px;
