@@ -1,0 +1,565 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T12n0374",
+ "sutra_name": "大般涅槃經",
+ "batch_no": 76,
+ "segment": 4,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T12n0374_003_p0177_s022",
+  "T12n0374_003_p0179_s001"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "niepan-20261227",
+ "sentences": [
+  {
+   "sentence_id": "T12n0374_003_p0177_s022",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "是時國王，名曰有德，聞是事已，為護法故，即便往至說法者所，與是破戒諸惡比丘極共戰鬪，令說法者得免危害。",
+   "prev_source": "爾時多有破戒比丘，聞作是說，皆生惡心，執持刀杖，逼是法師。",
+   "next_source": "王於爾時，身被刀劍、箭槊之瘡，體無完處如芥子許。",
+   "sentence_type": "判釋句",
+   "type_reason": "義理密集長句",
+   "char_band": [
+    100,
+    240
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s336",
+    "south_fascicle": 3,
+    "south_text": "「是時國王名曰有德，聞是事已，為護法故，即便往至說法者所，與是破戒諸惡比丘極共戰鬪，令說法者得免危害。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0177_s023",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "王於爾時，身被刀劍、箭槊之瘡，體無完處如芥子許。",
+   "prev_source": "是時國王，名曰有德，聞是事已，為護法故，即便往至說法者所，與是破戒諸惡比丘極共戰鬪，令說法者得免危害。",
+   "next_source": "爾時覺德尋讚王言：『善哉，善哉！",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s337",
+    "south_fascicle": 3,
+    "south_text": "王時被槍舉身周遍。",
+    "anchor_distance_chars": 10,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0177_s024",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "爾時覺德尋讚王言：『善哉，善哉！",
+   "prev_source": "王於爾時，身被刀劍、箭槊之瘡，體無完處如芥子許。",
+   "next_source": "王今真是護正法者，當來之世，此身當為無量法器。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_001_p0208",
+     "paragraph_ref_range": [
+      "T37n1764_001_p0208",
+      "T37n1764_001_p0208"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_001_p0208",
+       "text": "上來第三純陀因試自顯己解，自下第四文殊述歎堅其常解。文殊歎言「善哉善哉」是總歎也。下別歎之。別中，初先約貧女喻反歎純陀，「汝今已作長壽因緣」，歎其所成，「能知如來是常法」等，歎其所解是常，總也。「不變無為」，是其別也。離細生滅名不變易，離麁分段名曰無為。亦可如來真身無生名曰無為，以無終滅說為不變。下復約前火人之喻反歎純陀，「汝今如是善覆如來有為相」等，歎其所說。於中先法、後以喻帖。「以是善心生忉利」下，歎其所得。於中先喻，「汝亦」下合，「汝亦如是善覆有為」，合前以是善心言也。「必定當得三十二相」，合生忉利。「八十種好」，合為梵王。「十八不共無量壽命」，合為輪王。「不在生死」，合不生惡。「常受安樂」，合常受樂。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "上來第三純陀因試自顯己解，自下第四文殊述歎堅其常解。文殊歎言「善哉善哉」是總歎也。下別歎之。別中，初先約貧女喻反歎純陀，「汝今已作長壽因緣」，歎其所成，「能知如來是常法」等，歎其所解是常，總也。「不變無為」，是其別也。離細生滅名不變易，離麁分段名曰無為。亦可如來真身無生名曰無為，以無終滅說為不變。下復約前火人之喻反歎純陀，「汝今如是善覆如來有為相」等，歎其所說。於中先法、後以喻帖。「以是善心生忉利」下，歎其所得。於中先喻，「汝亦」下合，「汝亦如是善覆有為」，合前以是善心言也。「必定當得三十二相」，合生忉利。「八十種好」，合為梵王。「十八不共無量壽命」，合為輪王。「不在生死」，合不生惡。「常受安樂」，合常受樂。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s338",
+    "south_fascicle": 3,
+    "south_text": "爾時，覺德尋讚王言：『善哉，善哉。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0177_s025",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "王今真是護正法者，當來之世，此身當為無量法器。",
+   "prev_source": "爾時覺德尋讚王言：『善哉，善哉！",
+   "next_source": "』王於是時，得聞法已，心大歡喜，尋即命終，生阿閦佛國，而為彼佛作第一弟子。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s339",
+    "south_fascicle": 3,
+    "south_text": "王今真是護正法者，當來之世此身當為無量法器。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0177_s026",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "』王於是時，得聞法已，心大歡喜，尋即命終，生阿閦佛國，而為彼佛作第一弟子。",
+   "prev_source": "王今真是護正法者，當來之世，此身當為無量法器。",
+   "next_source": "其王將從人民眷屬，有戰鬪者、有隨喜者，一切不退菩提之心，命終悉生阿閦佛國。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_002_p0383",
+     "paragraph_ref_range": [
+      "T37n1764_002_p0383",
+      "T37n1764_002_p0383"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_002_p0383",
+       "text": "就第四段廣引證中，文別有四：一舉往事，有德國王生阿閦國作第一弟子者，所謂聲聞四果之中第一人也。覺德生彼作第二弟子者，是四果中第二人也。二結勸護法。三會通古今，初先會通，「護正法者得如是」下嘆因成果，「迦葉白」下述嘆所成。四結勸護法。自下第二明護法人德行相貌，先明在家德行相貌，後論出家。前中初言「是故護法優婆塞等」乘前以勸，是護法者有大果故，應持刀杖護持法人。「若受」已下正明護法德行相貌。受小五戒，不持刀杖護說法人，不名大乘；不受五戒，持杖護法，乃名大乘。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "就第四段廣引證中，文別有四：一舉往事，有德國王生阿閦國作第一弟子者，所謂聲聞四果之中第一人也。覺德生彼作第二弟子者，是四果中第二人也。二結勸護法。三會通古今，初先會通，「護正法者得如是」下嘆因成果，「迦葉白」下述嘆所成。四結勸護法。自下第二明護法人德行相貌，先明在家德行相貌，後論出家。前中初言「是故護法優婆塞等」乘前以勸，是護法者有大果故，應持刀杖護持法人。「若受」已下正明護法德行相貌。受小五戒，不持刀杖護說法人，不名大乘；不受五戒，持杖護法，乃名大乘。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s340",
+    "south_fascicle": 3,
+    "south_text": "』王於是時得聞法已心大歡喜，尋即命終生阿閦佛國，而為彼佛作第一弟子。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0177_s027",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "其王將從人民眷屬，有戰鬪者、有隨喜者，一切不退菩提之心，命終悉生阿閦佛國。",
+   "prev_source": "』王於是時，得聞法已，心大歡喜，尋即命終，生阿閦佛國，而為彼佛作第一弟子。",
+   "next_source": "覺德比丘却後壽終，亦得往生阿閦佛國，而為彼佛作聲聞眾中第二弟子。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_003_p0550",
+     "paragraph_ref_range": [
+      "T37n1764_003_p0550",
+      "T37n1764_003_p0550"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_003_p0550",
+       "text": "就下請問弘護人中，「誰能聽等」正問其人，「唯願」已下請佛宣說，「令菩薩」下明說利益。准依《地持》，此以護法為增上緣，故得不退菩提之心。下佛答之，先嘆、後辨。人別有十，前九在於善趣已上乃至法雲，後一是其善趣已前初發心人。以善趣上於佛滅後交能護法，是以先論；初發心者久乃方堪，故迴後說。就前九中，初五是其善趣菩薩，後四是其四依之人。",
+       "hits": 3
+      }
+     ],
+     "panshi_text": "就下請問弘護人中，「誰能聽等」正問其人，「唯願」已下請佛宣說，「令菩薩」下明說利益。准依《地持》，此以護法為增上緣，故得不退菩提之心。下佛答之，先嘆、後辨。人別有十，前九在於善趣已上乃至法雲，後一是其善趣已前初發心人。以善趣上於佛滅後交能護法，是以先論；初發心者久乃方堪，故迴後說。就前九中，初五是其善趣菩薩，後四是其四依之人。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s341",
+    "south_fascicle": 3,
+    "south_text": "其王將從、人民、眷屬——有戰鬪者、有隨喜者——一切不退菩提之心，命終悉生阿閦佛國。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0177_s028",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "覺德比丘却後壽終，亦得往生阿閦佛國，而為彼佛作聲聞眾中第二弟子。",
+   "prev_source": "其王將從人民眷屬，有戰鬪者、有隨喜者，一切不退菩提之心，命終悉生阿閦佛國。",
+   "next_source": "若有正法欲滅盡時，應當如是受持擁護。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s342",
+    "south_fascicle": 3,
+    "south_text": "覺德比丘却後壽終，亦得往生阿閦佛國，而為彼佛作聲聞眾中第二弟子。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0177_s029",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "若有正法欲滅盡時，應當如是受持擁護。",
+   "prev_source": "覺德比丘却後壽終，亦得往生阿閦佛國，而為彼佛作聲聞眾中第二弟子。",
+   "next_source": "迦葉！爾時王者，則我身是；",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s343",
+    "south_fascicle": 3,
+    "south_text": "若有正法欲滅盡時，應當如是受持擁護。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0177_s030",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "迦葉！爾時王者，則我身是；",
+   "prev_source": "若有正法欲滅盡時，應當如是受持擁護。",
+   "next_source": "說法比丘，迦葉佛是。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s344",
+    "south_fascicle": 3,
+    "south_text": "「迦葉！爾時王者則我身是；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0177_s031",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "說法比丘，迦葉佛是。",
+   "prev_source": "迦葉！爾時王者，則我身是；",
+   "next_source": "迦葉！護正法者，得如是等無量果報。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s345",
+    "south_fascicle": 3,
+    "south_text": "說法比丘，迦葉佛是。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0177_s032",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "迦葉！護正法者，得如是等無量果報。",
+   "prev_source": "說法比丘，迦葉佛是。",
+   "next_source": "以是因緣，我於今日得種種相，以自莊嚴，成就法身、不可壞身。」",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_002_p0383",
+     "paragraph_ref_range": [
+      "T37n1764_002_p0383",
+      "T37n1764_002_p0383"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_002_p0383",
+       "text": "就第四段廣引證中，文別有四：一舉往事，有德國王生阿閦國作第一弟子者，所謂聲聞四果之中第一人也。覺德生彼作第二弟子者，是四果中第二人也。二結勸護法。三會通古今，初先會通，「護正法者得如是」下嘆因成果，「迦葉白」下述嘆所成。四結勸護法。自下第二明護法人德行相貌，先明在家德行相貌，後論出家。前中初言「是故護法優婆塞等」乘前以勸，是護法者有大果故，應持刀杖護持法人。「若受」已下正明護法德行相貌。受小五戒，不持刀杖護說法人，不名大乘；不受五戒，持杖護法，乃名大乘。",
+       "hits": 4
+      }
+     ],
+     "panshi_text": "就第四段廣引證中，文別有四：一舉往事，有德國王生阿閦國作第一弟子者，所謂聲聞四果之中第一人也。覺德生彼作第二弟子者，是四果中第二人也。二結勸護法。三會通古今，初先會通，「護正法者得如是」下嘆因成果，「迦葉白」下述嘆所成。四結勸護法。自下第二明護法人德行相貌，先明在家德行相貌，後論出家。前中初言「是故護法優婆塞等」乘前以勸，是護法者有大果故，應持刀杖護持法人。「若受」已下正明護法德行相貌。受小五戒，不持刀杖護說法人，不名大乘；不受五戒，持杖護法，乃名大乘。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s346",
+    "south_fascicle": 3,
+    "south_text": "迦葉！護正法者得如是等無量果報。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0177_s033",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "以是因緣，我於今日得種種相，以自莊嚴，成就法身、不可壞身。」",
+   "prev_source": "迦葉！護正法者，得如是等無量果報。",
+   "next_source": "迦葉菩薩復白佛言：「世尊！",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_006_p1711",
+     "paragraph_ref_range": [
+      "T37n1764_006_p1711",
+      "T37n1764_009_p2813"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_006_p1711",
+       "text": "自下第二就有明得，文別有四：一略明有得、二「見有二」下廣明有得、三「以是因緣我於往昔告舍利」下引說證得、四「迦葉言」下釋經顯得。略中，初言「如其無者，云何能斷一切煩惱」難破無義，成有可得。「以其有故，了了知見」正明有得。",
+       "hits": 3
+      },
+      {
+       "paragraph_ref": "T37n1764_009_p2813",
+       "text": "上來廣明佛到拘尸破邪顯正。「以是因緣，我於」已下，總以結之。",
+       "hits": 3
+      }
+     ],
+     "panshi_text": "自下第二就有明得，文別有四：一略明有得、二「見有二」下廣明有得、三「以是因緣我於往昔告舍利」下引說證得、四「迦葉言」下釋經顯得。略中，初言「如其無者，云何能斷一切煩惱」難破無義，成有可得。「以其有故，了了知見」正明有得。\n上來廣明佛到拘尸破邪顯正。「以是因緣，我於」已下，總以結之。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s347",
+    "south_fascicle": 3,
+    "south_text": "以是因緣，我於今日得種種相以自莊嚴，成就法身、不可壞身。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0178_s001",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "迦葉菩薩復白佛言：「世尊！",
+   "prev_source": "以是因緣，我於今日得種種相，以自莊嚴，成就法身、不可壞身。」",
+   "next_source": "如來常身，猶如畫石。」",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s348",
+    "south_fascicle": 3,
+    "south_text": "」迦葉菩薩復白佛言：「世尊！",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0178_s002",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如來常身，猶如畫石。」",
+   "prev_source": "迦葉菩薩復白佛言：「世尊！",
+   "next_source": "佛告迦葉菩薩：「善男子！",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "guanding_niepan_shu",
+     "master_name": "隋・灌頂《大般涅槃經疏》",
+     "commentary_id": "T38n1767",
+     "role": "主註（判釋權威；原依南本，文字大同，歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T38n1767_008_p0154",
+     "paragraph_ref_range": [
+      "T38n1767_008_p0154",
+      "T38n1767_008_p0154"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T38n1767_008_p0154",
+       "text": "法果報。四從「爾時王者」去，是結會前二，如文。第三中云阿閦者，《道行》云無怒，《放光》云妙樂，無怒妙樂二名相成。《淨名》云無動。王前生是第一，比丘後生是第二。又約四依，王是初依第一。比丘是第二依。為聲聞者非小乘也，乃是大乘聲聞。舉此二人，定以何人為證？舊取王能護為證，或雙取為證。第四如文。次迦葉白佛如來常身猶如畫石，是領解。我以常解解佛常身，耿耿不沒喻如畫石。三「以是因緣」下，勸修。又二：初通舉因果以勸四眾、次別勸在家開執刀仗。文即為二：先勸；次簡，又四：一問、二答、三領、四述。就問為二：初問師之有無、二問戒之持犯。問者問其與持刀仗者相隨，猶有師德、為無師德？就佛答又兩：初正答、後結歎。正答中二：初答戒之有無、次答師之有無。初文二：初正答是無戒人與護法相隨，而護法者非無戒人，如文。次既自持戒，云何化他？更問此事。佛答與護法者俱，如文。從「迦葉夫護法者」去，二答有師無師之問，先略、後廣。略中三意：一持經、二持律、三摧伏破戒。具此三德故可為師。正見是內解經律，遇弘緣摧伏惡人是外用。「迦葉若有比丘」下，是廣答，還廣前三而不次第。初廣摧伏為三：先出壞眾師弟、次通舉三眾、三明淨眾能壞前二眾。從「善持律」去，廣明持律能壞前二。律中明六種五法：一學人、二無學人、三神解、四畜弟子、五訓誨、六事用。此中正是神解五法，得離依止堪為師位。四事與律問答小異，一事則異。律謂為誦木叉，此中名隨時教化。神解五法者，一是調伏眾生、二知輕、三知重、四是律應證、五非律不證。云何調伏？調眾生時不得選擇時節處所，又不得一向漫調。知重可見。知輕者，即十三，前九無諫、後四有諫。兩諫不從未結具方便罪，三諫不從方結正罪。非律不證者，知他犯律不應證之。如有人云：佛入凡夫中作五欲，便自忘是聖人。後遇善知識語云：汝是聖人，那作此事？只覺自是聖人。又佛入地獄代眾生受苦，實受割㓟之痛。如此等言予皆不證，聖人豈然？又云：彌勒應為五百，我是一人。斯言皆不可證。善解一字者，即律一字，應約律字解五名也，如止觀。「善持契經」去，廣明經亦復如是，例律應有五事：一隨時教化、二知有餘、三知無餘、四非經不證、五是經應證。二佛法無量，是結歎。「迦",
+       "hits": 5
+      }
+     ],
+     "panshi_text": "法果報。四從「爾時王者」去，是結會前二，如文。第三中云阿閦者，《道行》云無怒，《放光》云妙樂，無怒妙樂二名相成。《淨名》云無動。王前生是第一，比丘後生是第二。又約四依，王是初依第一。比丘是第二依。為聲聞者非小乘也，乃是大乘聲聞。舉此二人，定以何人為證？舊取王能護為證，或雙取為證。第四如文。次迦葉白佛如來常身猶如畫石，是領解。我以常解解佛常身，耿耿不沒喻如畫石。三「以是因緣」下，勸修。又二：初通舉因果以勸四眾、次別勸在家開執刀仗。文即為二：先勸；次簡，又四：一問、二答、三領、四述。就問為二：初問師之有無、二問戒之持犯。問者問其與持刀仗者相隨，猶有師德、為無師德？就佛答又兩：初正答、後結歎。正答中二：初答戒之有無、次答師之有無。初文二：初正答是無戒人與護法相隨，而護法者非無戒人，如文。次既自持戒，云何化他？更問此事。佛答與護法者俱，如文。從「迦葉夫護法者」去，二答有師無師之問，先略、後廣。略中三意：一持經、二持律、三摧伏破戒。具此三德故可為師。正見是內解經律，遇弘緣摧伏惡人是外用。「迦葉若有比丘」下，是廣答，還廣前三而不次第。初廣摧伏為三：先出壞眾師弟、次通舉三眾、三明淨眾能壞前二眾。從「善持律」去，廣明持律能壞前二。律中明六種五法：一學人、二無學人、三神解、四畜弟子、五訓誨、六事用。此中正是神解五法，得離依止堪為師位。四事與律問答小異，一事則異。律謂為誦木叉，此中名隨時教化。神解五法者，一是調伏眾生、二知輕、三知重、四是律應證、五非律不證。云何調伏？調眾生時不得選擇時節處所，又不得一向漫調。知重可見。知輕者，即十三，前九無諫、後四有諫。兩諫不從未結具方便罪，三諫不從方結正罪。非律不證者，知他犯律不應證之。如有人云：佛入凡夫中作五欲，便自忘是聖人。後遇善知識語云：汝是聖人，那作此事？只覺自是聖人。又佛入地獄代眾生受苦，實受割㓟之痛。如此等言予皆不證，聖人豈然？又云：彌勒應為五百，我是一人。斯言皆不可證。善解一字者，即律一字，應約律字解五名也，如止觀。「善持契經」去，廣明經亦復如是，例律應有五事：一隨時教化、二知有餘、三知無餘、四非經不證、五是經應證。二佛法無量，是結歎。「迦",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s349",
+    "south_fascicle": 3,
+    "south_text": "如來常身猶如畫石。",
+    "anchor_distance_chars": 4,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_003_p0179_s001",
+   "fascicle": 3,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "佛告迦葉菩薩：「善男子！",
+   "prev_source": "如來常身，猶如畫石。」",
+   "next_source": "以是因緣故，比丘、比丘尼、優婆塞、優婆夷，應當勤加護持正法，護法果報廣大無量。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_003_p0003_s350",
+    "south_fascicle": 3,
+    "south_text": "」佛告迦葉：「善男子！",
+    "anchor_distance_chars": 2,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  }
+ ],
+ "pack_note": "底本大般涅槃經北本 T12n0374（北涼曇無讖譯）；主註隋・灌頂《大般涅槃經疏》管判釋權威，輔註隋・慧遠《大般涅槃經義記》權威核對（二註原依南本，文字大同；歸屬須逐條回對本句摘錄原文，點名寫書名全稱，兩家引文不得互換歸屬）。南本 T12n0375 對位句僅供異文、譯語、品目分合參照判讀：不作譯文底本、不作歸屬引據來源；法義引用南本處須明示「南本作…」屬版本考，不得掛古大德歸屬；南本無對位（south_alignment 為 null）不得硬配、不得臆測南本文字。無引據不得掛歸屬（含「依疏／疏謂／疏分／依鈔」類語），摘錄無判釋句標 insufficient_excerpt、法義只作承前定位。列舉第一次窮舉：法數總名本經第一次出現逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯；列舉自檢逐項列明、不得模板填空。不給舊譯文。"
+}
