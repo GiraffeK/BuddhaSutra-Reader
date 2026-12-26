@@ -1,70 +1,81 @@
 {
- "pack": "xinming-neon-v1",
- "sutra_id": "T48n2010",
- "sutra_name": "信心銘",
- "agent": "Neon (Antigravity)",
- "version_id": "v4_gemini_1",
- "branch": "neon-six-sutras",
- "pack_path": "translation_kb/neon-six-sutras/neon-xinming/",
- "start_batch": 1,
- "total_batches": 2,
- "total_sentences_to_translate": 37,
- "state": "running",
- "current_segment": 1,
- "last_msg_read": 13,
- "read_msgs": [
-  1,
-  2,
-  3,
-  4,
-  5,
-  6,
-  7,
-  8,
-  9,
-  10,
-  11,
-  12,
-  13
- ],
- "segments": [
-  {
-   "segment": 1,
-   "segment_name": "S1",
-   "batches": [
+  "pack": "xinming-neon-v1",
+  "sutra_id": "T48n2010",
+  "sutra_name": "信心銘",
+  "agent": "Neon (Antigravity)",
+  "version_id": "v4_gemini_1",
+  "branch": "neon-six-sutras",
+  "pack_path": "translation_kb/neon-six-sutras/neon-xinming/",
+  "start_batch": 1,
+  "total_batches": 2,
+  "total_sentences_to_translate": 37,
+  "state": "awaiting_checkpoint",
+  "current_segment": 1,
+  "last_msg_read": 13,
+  "read_msgs": [
     1,
-    2
-   ],
-   "status": "in_progress",
-   "checkpoint": null
-  }
- ],
- "batches": {
-  "001": {
-   "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "segments": [
+    {
+      "segment": 1,
+      "segment_name": "S1",
+      "batches": [
+        1,
+        2
+      ],
+      "status": "checkpoint",
+      "checkpoint": {
+        "batches_done": 2,
+        "sentences_done": 37,
+        "attribution_gate": {
+          "scanned": 37,
+          "A": 0,
+          "C": 0,
+          "R": 0,
+          "exit_code": 0
+        },
+        "completed_at": "2026-12-26T14:40:00+08:00"
+      }
+    }
+  ],
+  "batches": {
+    "001": {
+      "segment": 1,
+      "status": "done",
+      "output_file": "output/out-batch-001.json",
+      "self_check": "pass",
+      "retries": 0,
+      "note": "v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0"
+    },
+    "002": {
+      "segment": 1,
+      "status": "done",
+      "output_file": "output/out-batch-002.json",
+      "self_check": "pass",
+      "retries": 0,
+      "note": "v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0"
+    }
   },
-  "002": {
-   "segment": 1,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
-   "note": ""
+  "status": {
+    "state": "waiting_verdict",
+    "sutra": "信心銘",
+    "segment": 1,
+    "translated_batches": "001-002",
+    "waiting_for": "信心銘整部裁決（序號 > 13）",
+    "model_report": "Gemini Medium",
+    "question": "",
+    "updated_at": "2026-12-26T14:40:00+08:00"
   }
- },
- "status": {
-  "state": "working",
-  "sutra": "信心銘",
-  "segment": 1,
-  "translated_batches": "",
-  "waiting_for": "",
-  "model_report": "Gemini Medium",
-  "question": "",
-  "updated_at": "2026-12-26T14:36:00+08:00"
- }
 }
