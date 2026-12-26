@@ -169,13 +169,13 @@
   }
  },
  "status": {
-  "state": "working",
+  "state": "blocked",
   "sutra": "佛說觀無量壽佛經",
   "segment": 1,
   "translated_batches": "",
-  "waiting_for": "",
-  "model_report": "Gemini Medium",
-  "question": "",
-  "updated_at": "2026-12-26T20:20:00+08:00"
+  "waiting_for": "使用者切回 Gemini Medium 後指示繼續",
+  "model_report": "Claude Sonnet 5.5 (Medium)",
+  "question": "目前模型為 Claude Sonnet 5.5 (Medium)，不是規定的 Gemini Medium；另 Gemini 額度於 2026-12-26 20:19 起 429 RESOURCE_EXHAUSTED，15 批子代理全數中斷，尚無任何批次產出。請切回 Gemini Medium 並確認額度後指示繼續，或明確授權改用目前模型。",
+  "updated_at": "2026-12-26T21:20:00+08:00"
  }
 }
