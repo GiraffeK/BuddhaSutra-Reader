@@ -9,9 +9,9 @@
  "start_batch": 1,
  "total_batches": 20,
  "total_sentences_to_translate": 591,
- "state": "awaiting_checkpoint",
+ "state": "reworking",
  "current_segment": 1,
- "last_msg_read": 9,
+ "last_msg_read": 10,
  "read_msgs": [
   1,
   2,
@@ -21,7 +21,8 @@
   6,
   7,
   8,
-  9
+  9,
+  10
  ],
  "segments": [
   {
@@ -129,27 +130,27 @@
   },
   "011": {
    "segment": 1,
-   "status": "done",
+   "status": "reworking",
    "output_file": "output/out-batch-011.json",
    "self_check": "passed",
-   "retries": 0,
-   "note": "v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0"
+   "retries": 1,
+   "note": "依第10號裁決返工中"
   },
   "012": {
    "segment": 1,
-   "status": "done",
+   "status": "reworking",
    "output_file": "output/out-batch-012.json",
    "self_check": "passed",
-   "retries": 0,
-   "note": "v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0"
+   "retries": 1,
+   "note": "依第10號裁決返工中"
   },
   "013": {
    "segment": 1,
-   "status": "done",
+   "status": "reworking",
    "output_file": "output/out-batch-013.json",
    "self_check": "passed",
-   "retries": 0,
-   "note": "v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0"
+   "retries": 1,
+   "note": "依第10號裁決返工中"
   },
   "014": {
    "segment": 1,
@@ -161,43 +162,43 @@
   },
   "015": {
    "segment": 1,
-   "status": "done",
+   "status": "reworking",
    "output_file": "output/out-batch-015.json",
    "self_check": "passed",
-   "retries": 0,
-   "note": "v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0"
+   "retries": 1,
+   "note": "依第10號裁決返工中"
   },
   "016": {
    "segment": 1,
-   "status": "done",
+   "status": "reworking",
    "output_file": "output/out-batch-016.json",
    "self_check": "passed",
-   "retries": 0,
-   "note": "v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0"
+   "retries": 1,
+   "note": "依第10號裁決返工中"
   },
   "017": {
    "segment": 1,
-   "status": "done",
+   "status": "reworking",
    "output_file": "output/out-batch-017.json",
    "self_check": "passed",
-   "retries": 0,
-   "note": "v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0"
+   "retries": 1,
+   "note": "依第10號裁決返工中"
   },
   "018": {
    "segment": 1,
-   "status": "done",
+   "status": "reworking",
    "output_file": "output/out-batch-018.json",
    "self_check": "passed",
-   "retries": 0,
-   "note": "v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0"
+   "retries": 1,
+   "note": "依第10號裁決返工中"
   },
   "019": {
    "segment": 1,
-   "status": "done",
+   "status": "reworking",
    "output_file": "output/out-batch-019.json",
    "self_check": "passed",
-   "retries": 0,
-   "note": "v4_gemini_1 自檢0錯 / attribution_gate A=0 C=0 R=0"
+   "retries": 1,
+   "note": "依第10號裁決返工中"
   },
   "020": {
    "segment": 1,
@@ -209,13 +210,13 @@
   }
  },
  "status": {
-  "state": "waiting_verdict",
+  "state": "working",
   "sutra": "大乘起信論",
   "segment": 1,
-  "translated_batches": "001-020",
-  "waiting_for": "大乘起信論整部裁決（序號 > 9）",
+  "translated_batches": "001-020 (返工: 011,012,013,015,016,017,018,019)",
+  "waiting_for": "",
   "question": "",
   "model_report": "Gemini Medium",
-  "updated_at": "2026-12-26T10:14:44+08:00"
+  "updated_at": "2026-12-26T10:33:09+08:00"
  }
 }
