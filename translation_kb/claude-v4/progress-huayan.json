@@ -2,10 +2,10 @@
  "sutra_id": "T10n0279",
  "sutra_name": "大方廣佛華嚴經",
  "version_id": "v4_claude_1",
- "state": "awaiting_verdict",
+ "state": "waiting_input",
  "current_segment": "92",
  "queue_note": "Claude 佇列：妙法蓮華經完成後接大方廣佛華嚴經（使用者 2026-12-24 22:36 定案；2026-12-25 04:44 裁示等補完澄觀《鈔》摘錄再開工，摘錄已補完、任務包本機備妥）；驗收節奏第一輪單段驗品質、之後 10 段一輪（2026-12-24 附條件同意、量測成立）；開工由開工訊息觸發，未收到開工訊息前不得處理本經任何批次；主輔分工 2026-12-25 04:58 使用者定案：澄觀《疏》＋《鈔》與憨山《綱要》雙主註，李通玄合論降輔參",
- "last_msg_read": "110",
+ "last_msg_read": "111",
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -141,6 +141,13 @@
     "actual_effort": "High",
     "reported_at_segment_start": "2026-12-27T03:56:51+08:00 接 msg-110 並開工第92段時查得 claude-sonnet-5-6 / high，相符",
     "reported_at_upload": "2026-12-27T04:13:13+08:00 上傳前再查 claude-sonnet-5-6 / high，相符；段內無模型切換（段內曾發生對話脈絡自動壓縮，非模型切換）"
+   },
+   {
+    "segment": 92,
+    "verdict": "msg-111",
+    "actual_model": "Sonnet 5.6",
+    "actual_effort": "High",
+    "reported_at_segment_start": "2026-12-27T04:25:55+08:00 接 msg-111 時查得 claude-sonnet-5-6 / high，相符"
    }
   ]
  },
@@ -1873,7 +1880,7 @@
    ],
    "batch_count": 13,
    "sentence_count": 195,
-   "status": "submitted",
+   "status": "passed",
    "report": {
     "counts": "195 句；引據 29 條；有引據句 26；insufficient_excerpt 169 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）",
     "attribution_gate": [
@@ -18391,12 +18398,12 @@
   }
  },
  "status": {
-  "state": "waiting_verdict",
-  "segment": "第92段",
-  "batches_done": "1-1833 全經已譯；1821-1833 本次上傳",
-  "waiting_for": "第92段驗收裁決（第111號起）",
+  "state": "waiting_input",
+  "segment": "全經完成",
+  "batches_done": "1-1833（第1–92段）全部通過",
+  "waiting_for": "使用者指示",
   "question": "",
-  "updated_at": "2026-12-27T04:13:13+08:00",
+  "updated_at": "2026-12-27T04:25:55+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
