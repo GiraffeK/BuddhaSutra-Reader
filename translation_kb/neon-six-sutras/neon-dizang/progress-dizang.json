@@ -9,10 +9,27 @@
  "start_batch": 1,
  "total_batches": 27,
  "total_sentences_to_translate": 781,
- "state": "not_started",
+ "state": "running",
  "current_segment": 1,
- "last_msg_read": 15,
- "read_msgs": [],
+ "last_msg_read": 16,
+ "read_msgs": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
  "segments": [
   {
    "segment": 1,
@@ -21,7 +38,7 @@
     1,
     27
    ],
-   "status": "pending",
+   "status": "in_progress",
    "checkpoint": null
   }
  ],
@@ -244,10 +261,13 @@
   }
  },
  "status": {
-  "state": "waiting_input",
+  "state": "working",
   "sutra": "地藏菩薩本願經",
-  "model_report": "",
+  "segment": 1,
+  "translated_batches": "",
+  "waiting_for": "",
+  "model_report": "Gemini Medium",
   "question": "",
-  "updated_at": "2026-12-26T18:40:00+08:00"
+  "updated_at": "2026-12-26T19:05:00+08:00"
  }
 }
