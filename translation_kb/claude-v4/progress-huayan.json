@@ -2,7 +2,7 @@
  "sutra_id": "T10n0279",
  "sutra_name": "大方廣佛華嚴經",
  "version_id": "v4_claude_1",
- "state": "rework",
+ "state": "awaiting_verdict",
  "current_segment": "91",
  "queue_note": "Claude 佇列：妙法蓮華經完成後接大方廣佛華嚴經（使用者 2026-12-24 22:36 定案；2026-12-25 04:44 裁示等補完澄觀《鈔》摘錄再開工，摘錄已補完、任務包本機備妥）；驗收節奏第一輪單段驗品質、之後 10 段一輪（2026-12-24 附條件同意、量測成立）；開工由開工訊息觸發，未收到開工訊息前不得處理本經任何批次；主輔分工 2026-12-25 04:58 使用者定案：澄觀《疏》＋《鈔》與憨山《綱要》雙主註，李通玄合論降輔參",
  "last_msg_read": "109",
@@ -132,7 +132,8 @@
     "rework_of": "msg-109",
     "actual_model": "Sonnet 5.6",
     "actual_effort": "High",
-    "reported_at_segment_start": "2026-12-27T03:47:36+08:00 接 msg-109 並返工開工時查得 claude-sonnet-5-6 / high，相符"
+    "reported_at_segment_start": "2026-12-27T03:47:36+08:00 接 msg-109 並返工開工時查得 claude-sonnet-5-6 / high，相符",
+    "reported_at_upload": "2026-12-27T03:50:25+08:00 上傳前再查 claude-sonnet-5-6 / high，相符；無模型切換"
    }
   ]
  },
@@ -1810,7 +1811,25 @@
    "sentence_count": 300,
    "status": "submitted",
    "report": {
-    "counts": "300 句；引據 10 條；有引據句 8；insufficient_excerpt 292 句；無引據歸屬 0 句（gate2 歸屬語詞表與 attribution_gate 雙查）"
+    "counts": "300 句；引據 10 條；有引據句 8；insufficient_excerpt 292 句；無引據歸屬 0 句（gate2 歸屬語詞表與 attribution_gate 雙查）",
+    "rework_msg109": {
+     "batch": "1764（T10n0279_078_p0011_s018 起 15 句）",
+     "fix": "p0011_s018：刪去無引據的出處主張（取《涅槃》空聚之意），法義只就經文本句立說；名相條補六處逐項、智慧光（原名相條本無「涅槃」）",
+     "self_check_other_14": "其餘 14 句逐句自查出處／歸屬主張：僅 p0014_s002、p0014_s003 掛注疏名，引文逐字出自本句摘錄且支持主張；未見其他無引據的出處主張",
+     "changed": [
+      "T10n0279_078_p0011_s018（虛構歸屬，本裁決指定）",
+      "T10n0279_078_p0012_s001、p0013_s001、p0014_s001（呼告法義預告下文，自查改寫）",
+      "T10n0279_078_p0014_s002（原句「非言道有優劣」與所引「舉權顯實」相牴觸，改寫；補權、實名相條）",
+      "T10n0279_078_p0014_s003（大威光太子比附方向改清；引據補足「上二皆明證速」）"
+     ],
+     "gate": [
+      "生成端閘門 gate2 詞表本次增列「取《、依《、引《、《…》之意／云／曰／說／謂／空」類（只增不刪）",
+      "gate2 第82–91段（1621–1820）3,000 句：無引據而有歸屬語 0 句",
+      "attribution_gate 全目錄 27,300 句：A 0、C 0、R 0，通過",
+      "第1764批：引文逐字回對 2 條 0 不符；U+FFFD 0",
+      "附記：gate2 全目錄掃描另有 140 句命中，全在第62–66段（舊詞表「依疏」類，第106號裁決定由組裝端處置者同型，未逐句對號），本次未動"
+     ]
+    }
    }
   },
   {
@@ -17724,7 +17743,7 @@
    "status": "submitted",
    "output_file": "output/huayan/out-batch-1764.json",
    "self_check": "pass",
-   "retries": 0,
+   "retries": 1,
    "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "1765": {
@@ -18352,13 +18371,13 @@
  "status": {
   "segment": "第82-91段返工第1764批",
   "question": "",
-  "updated_at": "2026-12-27T03:47:36+08:00",
+  "updated_at": "2026-12-27T03:50:25+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
   },
-  "state": "working",
-  "batches_done": "1621-1820 已上傳；1764 返工中",
-  "waiting_for": ""
+  "state": "waiting_verdict",
+  "batches_done": "1621-1820 已上傳（1764 返工重傳）",
+  "waiting_for": "第1764批複驗裁決（第110號起）"
  }
 }
