@@ -2,7 +2,7 @@
  "sutra_id": "T10n0279",
  "sutra_name": "大方廣佛華嚴經",
  "version_id": "v4_claude_1",
- "state": "working",
+ "state": "awaiting_verdict",
  "current_segment": "92",
  "queue_note": "Claude 佇列：妙法蓮華經完成後接大方廣佛華嚴經（使用者 2026-12-24 22:36 定案；2026-12-25 04:44 裁示等補完澄觀《鈔》摘錄再開工，摘錄已補完、任務包本機備妥）；驗收節奏第一輪單段驗品質、之後 10 段一輪（2026-12-24 附條件同意、量測成立）；開工由開工訊息觸發，未收到開工訊息前不得處理本經任何批次；主輔分工 2026-12-25 04:58 使用者定案：澄觀《疏》＋《鈔》與憨山《綱要》雙主註，李通玄合論降輔參",
  "last_msg_read": "110",
@@ -139,7 +139,8 @@
     "segment": 92,
     "actual_model": "Sonnet 5.6",
     "actual_effort": "High",
-    "reported_at_segment_start": "2026-12-27T03:56:51+08:00 接 msg-110 並開工第92段時查得 claude-sonnet-5-6 / high，相符"
+    "reported_at_segment_start": "2026-12-27T03:56:51+08:00 接 msg-110 並開工第92段時查得 claude-sonnet-5-6 / high，相符",
+    "reported_at_upload": "2026-12-27T04:13:13+08:00 上傳前再查 claude-sonnet-5-6 / high，相符；段內無模型切換（段內曾發生對話脈絡自動壓縮，非模型切換）"
    }
   ]
  },
@@ -1872,7 +1873,22 @@
    ],
    "batch_count": 13,
    "sentence_count": 195,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "195 句；引據 29 條；有引據句 26；insufficient_excerpt 169 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）",
+    "attribution_gate": [
+     "掃描 27495 句",
+     "C 無內容歸屬尾巴：0 句 → []",
+     "A 無引據卻有歸屬：0 句 → []",
+     "R 重複歸屬尾巴（>=3 句）：0 種",
+     "閘門通過：無引據歸屬 0 句。",
+     "exit 0",
+     "歸屬語閘門：掃描 195 句，無引據而有歸屬語 0 句 → []",
+     "gate2 exit 0"
+    ],
+    "self_check": "13批重建通過（字數帶、直譯不同於原文、引文在本句摘錄內且為完整句、全稱點名、法義開頭每段至多2次、詞目見於經句或法義、呼告預告詞表）；195句 sentence_id 不重複且與輸入一致；引文逐字回對 29 條 0 不符；U+FFFD 掃描 0；標點殘跡掃描 0；法義重複句 0；稱數句逐條對經文點數未見錯；引文是否支持法義主張屬生成端判斷，非機器保證",
+    "limits": "insufficient_excerpt 169/195，本段末偈多數句無直接判釋；為達字數帶下限，多句法義末尾加了泛泛的短句（如「機別而所示亦別」），驗收可能判為填充；偈頌以憨山綱要分段總判掛引者7句，引文是段首判語，只涵蓋段首句；retries 欄未逐批記錄"
+   }
   }
  ],
  "batches": {
@@ -18259,128 +18275,128 @@
   "1821": {
    "segment": 92,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-1821.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "1822": {
    "segment": 92,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-1822.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient13"
   },
   "1823": {
    "segment": 92,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-1823.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "1824": {
    "segment": 92,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-1824.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "1825": {
    "segment": 92,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-1825.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "1826": {
    "segment": 92,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-1826.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據4 insufficient12"
   },
   "1827": {
    "segment": 92,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-1827.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient13"
   },
   "1828": {
    "segment": 92,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-1828.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "1829": {
    "segment": 92,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-1829.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據1 insufficient14"
   },
   "1830": {
    "segment": 92,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-1830.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據2 insufficient13"
   },
   "1831": {
    "segment": 92,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-1831.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據0 insufficient15"
   },
   "1832": {
    "segment": 92,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-1832.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據3 insufficient12"
   },
   "1833": {
    "segment": 92,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/huayan/out-batch-1833.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "已產出待驗收（Sonnet 5.6 High）；引據9 insufficient6"
   }
  },
  "status": {
-  "state": "working",
+  "state": "waiting_verdict",
   "segment": "第92段",
-  "batches_done": "1-1820 已通過；第92段（1821-1833）開工",
-  "waiting_for": "",
+  "batches_done": "1-1833 全經已譯；1821-1833 本次上傳",
+  "waiting_for": "第92段驗收裁決（第111號起）",
   "question": "",
-  "updated_at": "2026-12-27T03:56:51+08:00",
+  "updated_at": "2026-12-27T04:13:13+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
