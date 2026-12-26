@@ -9,10 +9,29 @@
  "start_batch": 1,
  "total_batches": 4,
  "total_sentences_to_translate": 108,
- "state": "not_started",
+ "state": "running",
  "current_segment": 1,
- "last_msg_read": 15,
- "read_msgs": [],
+ "last_msg_read": 18,
+ "read_msgs": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
  "segments": [
   {
    "segment": 1,
@@ -21,7 +40,7 @@
     1,
     4
    ],
-   "status": "pending",
+   "status": "in_progress",
    "checkpoint": null
   }
  ],
@@ -60,10 +79,13 @@
   }
  },
  "status": {
-  "state": "waiting_input",
+  "state": "working",
   "sutra": "佛說觀彌勒菩薩上生兜率天經",
-  "model_report": "",
+  "segment": 1,
+  "translated_batches": "",
+  "waiting_for": "",
+  "model_report": "Gemini Medium",
   "question": "",
-  "updated_at": "2026-12-26T18:40:00+08:00"
+  "updated_at": "2026-12-26T19:45:00+08:00"
  }
 }
