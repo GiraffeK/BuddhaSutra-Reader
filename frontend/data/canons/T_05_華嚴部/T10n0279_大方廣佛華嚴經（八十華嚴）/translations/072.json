@@ -17668,7 +17668,7 @@
       "sentence_id": "T10n0279_072_p0035_s001",
       "source_text": "「時，寶光明女去王不遠，合掌頂禮，作如是念：『我獲善利！",
       "source_hash": "sha256:72ac40bcce6a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17725,6 +17725,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "當時，寶光明女離國王不遠，合起手掌、頂禮致敬，生起這樣的念頭：「我得到了殊勝的利益！",
+            "colloquial_translation": "那時寶光明女就在離國王不遠的地方，合掌禮拜，心裡想：「我真是得了大好處！",
+            "dharma_analysis": "敘寶光明女近王作念之相。合掌頂禮是身業之敬，作如是念是意業之發，身心一時俱轉。「善利」在此指得遇大王這一因緣，下手處不在財寶而在所遇之人。女先敬而後念，敬心具足，念頭方能清淨。",
+            "terms": [
+              {
+                "term": "善利",
+                "explanation": "殊勝的利益。"
+              },
+              {
+                "term": "寶光明女",
+                "explanation": "經中發心童女之名。"
+              },
+              {
+                "term": "清淨",
+                "explanation": "遠離垢染與過失的狀態。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17732,7 +17759,7 @@
       "sentence_id": "T10n0279_072_p0035_s002",
       "source_text": "我獲善利！",
       "source_hash": "sha256:2666479d2f19",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17779,6 +17806,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "我獲得了殊勝的利益！",
+            "colloquial_translation": "我得到好大的利益啊！",
+            "dharma_analysis": "再稱所獲，是女子心中讚歎之語。一句重出，見其欣慶難以自抑。所言利益，即承上遇王一事而生，非世間得財之喜，乃逢善緣、得依歸之喜。人逢可依之師而知慶幸，道心由此有根。",
+            "terms": [
+              {
+                "term": "善利",
+                "explanation": "殊勝的利益。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17786,7 +17832,7 @@
       "sentence_id": "T10n0279_072_p0035_s003",
       "source_text": "我今得見大善知識。』於彼王所，生大師想、善知識想、具慈悲想、能攝受想。",
       "source_hash": "sha256:5f43426de100",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17851,6 +17897,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "我今日得以見到大善知識。」她在那國王之處，生起大師之想、善知識之想、具足慈悲之想、能夠攝受之想。",
+            "colloquial_translation": "我今天能見到了不起的善知識。」她對那位國王，心裡把他當作大導師、當作善知識，覺得他慈悲、也能接引眾生。",
+            "dharma_analysis": "見善知識而生四想：一大師想，以王為導引之尊；二善知識想，以王為益己之友；三具慈悲想，信其有拔苦與樂之心；四能攝受想，信其能收護自己。四者由敬而親、由親而信，皆就王之身上起觀。想正則所聞易入，想不正則雖對良師亦無所得，故經於女子發心之前，先敘此四種觀想之具足。",
+            "terms": [
+              {
+                "term": "善知識",
+                "explanation": "能引人向善入道的師友。"
+              },
+              {
+                "term": "大師",
+                "explanation": "導引眾生的尊者。"
+              },
+              {
+                "term": "攝受",
+                "explanation": "收容護念使得依歸。"
+              },
+              {
+                "term": "慈悲",
+                "explanation": "給予安樂為慈，拔除苦惱為悲。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17858,7 +17935,7 @@
       "sentence_id": "T10n0279_072_p0035_s004",
       "source_text": "其心正直，生大歡喜，脫身瓔珞，持奉彼王，作是願言：『今此大王為無量無邊無明眾生作所依處，願我未來亦復如是。",
       "source_hash": "sha256:7001e957b9d0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17919,6 +17996,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "她內心端正質直，生起極大歡喜，解下身上的瓔珞，拿來奉獻給那位國王，發出這樣的願言：「現今這位大王，為無量無邊為無明所覆的眾生作可依止之處，但願我未來也能同樣如此。",
+            "colloquial_translation": "她心地正直，滿心歡喜，取下身上的珠寶首飾獻給國王，並且發願說：「大王如今是無數迷惑眾生的依靠，願我將來也能像他這樣。",
+            "dharma_analysis": "敘女子獻珠發願。心直是發願之本，歡喜是發願之助，脫瓔珞是以所愛之物表其誠。願文以現前大王為榜樣：王為無明眾生作依處，女願己身未來亦然。先捨身上莊嚴，再求利物之德，財施在先、願心在後，二者相資。發願不憑空想，就眼前所見之善人而立。",
+            "terms": [
+              {
+                "term": "瓔珞",
+                "explanation": "串珠寶而成的身上飾物。"
+              },
+              {
+                "term": "依處",
+                "explanation": "可以依靠安住之處。"
+              },
+              {
+                "term": "無明",
+                "explanation": "不明實相的根本愚癡。"
+              },
+              {
+                "term": "莊嚴",
+                "explanation": "以善妙之事嚴飾成就，使身土德相具足。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17926,7 +18034,7 @@
       "sentence_id": "T10n0279_072_p0035_s005",
       "source_text": "如彼大王所知之法、所載之乘、所修之道、所具色相、所有財產、所攝眾會，無邊無盡，難勝難壞，願我未來悉得如是。",
       "source_hash": "sha256:47a7befe36d4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -17999,6 +18107,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "如那位大王所了知的法、所乘載的車乘、所修習的道、所具備的形色相好、所有的財產、所攝受的眾會，無有邊際、無有窮盡，難以勝過、難以毀壞，但願我未來全都能得到這樣。",
+            "colloquial_translation": "像大王所懂得的法、所乘的乘、所修的道、他的容貌相好、他的財富、追隨他的大眾，都無邊無盡、勝不過也壞不了，願我將來全部得到。",
+            "dharma_analysis": "願文所慕凡六事：一所知之法，二所載之乘，三所修之道，四所具色相，五所有財產，六所攝眾會。前三屬智行之德，色相屬身相之嚴，財產、眾會屬依報眷屬之盛。六者皆以「無邊無盡，難勝難壞」稱歎，言其量廣而體固。女子之願兼求內德與外緣，非獨羨其富貴；以法、乘、道居先，可知本末所在。",
+            "terms": [
+              {
+                "term": "乘",
+                "explanation": "運載眾生到彼岸的教法。"
+              },
+              {
+                "term": "色相",
+                "explanation": "身形容貌。"
+              },
+              {
+                "term": "眾會",
+                "explanation": "聚集聽受的大眾。"
+              },
+              {
+                "term": "依報",
+                "explanation": "眾生所依止的國土環境。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18006,7 +18145,7 @@
       "sentence_id": "T10n0279_072_p0035_s006",
       "source_text": "隨所生處，皆隨往生。』",
       "source_hash": "sha256:8f5b827835e8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18060,6 +18199,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "大王無論往何處受生，我都願跟隨往生。」",
+            "colloquial_translation": "不管他投生到哪裡，我都要跟著去。」",
+            "dharma_analysis": "願之末句結於隨生：王所生處，女願追隨。前願求得王之諸德，此願求常近其人。欲學其德而不離其側，是求道者親近之意。隨生二字非戀著形骸，乃以善緣相續為期，生生不失依止。",
+            "terms": [
+              {
+                "term": "隨生",
+                "explanation": "王生何處便隨往受生。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18067,7 +18225,7 @@
       "sentence_id": "T10n0279_072_p0036_s001",
       "source_text": "「爾時，大王知此童女發如是心，而告之言：『童女！",
       "source_hash": "sha256:1d5a4b95dd62",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18120,6 +18278,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "「這時，大王知道這位童女發起了這樣的心願，便告訴她說：「童女！",
+            "colloquial_translation": "「大王知道這女孩發了這樣的心，就對她說：「小姑娘！",
+            "dharma_analysis": "敘王知女心而呼告。王能知其所念，足見善知識察機之明。「童女」之呼，就其年少之身而稱，含親切接納之意。女發心於默念，王應之以言語，感應之間已成師弟之分。經中先敘王知、後敘王告，次第分明。",
+            "terms": [
+              {
+                "term": "童女",
+                "explanation": "未嫁之少女。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18127,7 +18304,7 @@
       "sentence_id": "T10n0279_072_p0036_s002",
       "source_text": "隨汝所欲，我皆與汝。",
       "source_hash": "sha256:58b803e0d2c5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18180,6 +18357,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "隨你心中所想要的，我全都給予你。",
+            "colloquial_translation": "你想要什麼，我都給你。",
+            "dharma_analysis": "王先總許所求。「隨汝所欲」就女之意樂而應，「皆與」言其施無保留。布施之心不待多請，聞其善願即發許諾，可見王平日修捨已熟。施主能令求者不畏開口，亦是攝受之方。",
+            "terms": [
+              {
+                "term": "所欲",
+                "explanation": "心中所希求者。"
+              },
+              {
+                "term": "布施",
+                "explanation": "以財、法、無畏施與他人。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18187,7 +18387,7 @@
       "sentence_id": "T10n0279_072_p0036_s003",
       "source_text": "我今所有，一切皆捨；",
       "source_hash": "sha256:386fc9f39cb6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18240,6 +18440,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "我如今所擁有的，一切全都捨出；",
+            "colloquial_translation": "我現在有的東西，全部都可以捨掉；",
+            "dharma_analysis": "王更明捨之範圍：凡現今所有，悉皆可捨。由隨女所欲推至一切所有，施心又廣一層。捨之可貴，在於不分內外親疏而無留惜。此是王自陳己行，以身示範，使聞者知求道當先能捨。",
+            "terms": [
+              {
+                "term": "捨",
+                "explanation": "放下所有而施與。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18247,7 +18466,7 @@
       "sentence_id": "T10n0279_072_p0036_s004",
       "source_text": "令諸眾生，普得滿足。』",
       "source_hash": "sha256:8fbf373eb138",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18300,6 +18519,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "使得一切眾生普遍都能滿足。」",
+            "colloquial_translation": "讓所有的眾生都得到滿足。」",
+            "dharma_analysis": "王施捨之歸趣在普令眾生滿足。許女所欲是一人之施，令諸眾生滿足則是普利之願，王不以一人之求自限。「普」字最要：施心若有揀擇，即非大捨。此句為王答語之結，以利益一切為究竟。",
+            "terms": [
+              {
+                "term": "普",
+                "explanation": "周遍而無遺漏。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18307,7 +18545,7 @@
       "sentence_id": "T10n0279_072_p0037_s001",
       "source_text": "「時，寶光明女，信心清淨，生大歡喜，即以偈頌而讚王言：",
       "source_hash": "sha256:9e6bc79e8412",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18364,6 +18602,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "「這時，寶光明女信心清淨，生起極大歡喜，隨即用偈頌讚歎大王而說道：",
+            "colloquial_translation": "「寶光明女心裡清淨又歡喜，便用偈頌稱讚國王說：",
+            "dharma_analysis": "聞王許捨，女之信心轉明。「信心清淨」言其於王無疑無雜，「生大歡喜」言其悅樂充滿。由此二者，發為偈頌以讚王德。偈者以韻文攝義，便於憶持。女不先取所施之物，而先讚施者之德，可見其重法甚於得財。",
+            "terms": [
+              {
+                "term": "偈頌",
+                "explanation": "韻文體的讚詠。"
+              },
+              {
+                "term": "信心",
+                "explanation": "於善法深信不疑之心。"
+              },
+              {
+                "term": "清淨",
+                "explanation": "遠離垢染與過失的狀態。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18371,7 +18636,7 @@
       "sentence_id": "T10n0279_072_p0038_s001",
       "source_text": "「『往昔此城邑，大王未出時，一切不可樂，猶如餓鬼處。",
       "source_hash": "sha256:93246ece2c47",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18427,6 +18692,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "「『往昔這座城邑，大王尚未出世之時，一切事物都不堪愛樂，猶如餓鬼所居之處。",
+            "colloquial_translation": "「『從前這座城裡，大王還沒出生的時候，什麼都讓人高興不起來，就像餓鬼住的地方。",
+            "dharma_analysis": "偈讚以昔形今，先陳王未出時之苦。城邑本為人居，而不可樂如餓鬼處，是依報隨眾生業而變壞。澄觀《大方廣佛華嚴經隨疏演義鈔》云：「疏「一遇惡緣故淨變為染」，即是劫中染污眾生住故。」以惡緣轉淨為染，解此偈所敘之景。善王出世之益，由此反顯。",
+            "terms": [
+              {
+                "term": "城邑",
+                "explanation": "人民聚居之處。"
+              },
+              {
+                "term": "餓鬼",
+                "explanation": "常受飢渴之苦的鬼趣。"
+              },
+              {
+                "term": "依報",
+                "explanation": "眾生所依止的國土環境。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18434,7 +18728,7 @@
       "sentence_id": "T10n0279_072_p0038_s002",
       "source_text": "眾生相殺害，竊盜縱婬佚，兩舌不實語，無義麁惡言，貪愛他財物，瞋恚懷毒心，邪見不善行，命終墮惡道。",
       "source_hash": "sha256:63f3f55ecafb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18550,6 +18844,47 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "眾生彼此殺害，偷竊劫奪、放縱淫欲，挑撥兩舌、妄語不實，說無意義的粗惡之言，貪愛他人財物，瞋恨心懷毒害，懷抱邪見而行不善，命終之後墮落惡道。",
+            "colloquial_translation": "那時人們互相殘殺，偷盜、淫亂，挑撥離間、說謊，講些沒意義的粗話惡語，貪圖別人的財物，心懷惡毒的怨恨，抱著錯誤見解做壞事，死後墮入惡道。",
+            "dharma_analysis": "所陳皆十惡業：身三為殺害、竊盜、婬佚；口四為兩舌、不實語、無義語、麁惡言；意三為貪他財、瞋恚毒心、邪見。三業俱惡，結果必招惡道。偈文以「命終墮惡道」收束，因果分明。此等惡行是城邑不可樂之由，非天災之外別有他因。澄觀《大方廣佛華嚴經隨疏演義鈔》亦引此偈以明眾生住染。",
+            "terms": [
+              {
+                "term": "兩舌",
+                "explanation": "向彼此說離間之語。"
+              },
+              {
+                "term": "婬佚",
+                "explanation": "放縱於淫欲。"
+              },
+              {
+                "term": "命終",
+                "explanation": "壽命完結。"
+              },
+              {
+                "term": "邪見",
+                "explanation": "否定因果等不合正理的知見。"
+              },
+              {
+                "term": "瞋恚",
+                "explanation": "對違逆之境忿怒惱害。"
+              },
+              {
+                "term": "惡道",
+                "explanation": "地獄、餓鬼、畜生三種受苦之處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18557,7 +18892,7 @@
       "sentence_id": "T10n0279_072_p0038_s003",
       "source_text": "以是等眾生，愚癡所覆蔽，住於顛倒見，天旱不降澤。",
       "source_hash": "sha256:d9bae481280e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18614,6 +18949,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "由於這樣的眾生為愚癡所覆蓋遮蔽，安住於顛倒的見解，於是天時乾旱，不降下雨澤。",
+            "colloquial_translation": "就因為這些人被愚癡蒙住，老是抱著顛倒的看法，天就大旱，一直不下雨。",
+            "dharma_analysis": "由眾生之心推及天象。愚癡覆蔽是因之根，住顛倒見是因之相，天不降澤是果之顯。正報造惡，依報隨壞，經意以人心與時節相應。偈不歸咎於天，而歸本於眾生所見，行者於此可知外境之災與內心之惑不相離。",
+            "terms": [
+              {
+                "term": "降澤",
+                "explanation": "降下雨水潤澤大地。"
+              },
+              {
+                "term": "依報",
+                "explanation": "眾生所依止的國土環境。"
+              },
+              {
+                "term": "正報",
+                "explanation": "由自業所感得的身心。"
+              },
+              {
+                "term": "愚癡",
+                "explanation": "不明事理、迷於因果的根本惑。"
+              },
+              {
+                "term": "顛倒",
+                "explanation": "違背實相的錯認，如以無常為常。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18621,7 +18991,7 @@
       "sentence_id": "T10n0279_072_p0038_s004",
       "source_text": "以無時雨故，百穀悉不生，草木皆枯槁，泉流亦乾竭。",
       "source_hash": "sha256:32c5a70afc4f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18677,6 +19047,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "因為沒有按時的雨水，百穀全都不能生長，草木都枯槁了，泉水河流也乾涸枯竭。",
+            "colloquial_translation": "沒有及時雨，五穀長不出來，草木都枯死，泉水溪流也乾了。",
+            "dharma_analysis": "承上天旱，列其害相凡三：百穀不生，民無所食；草木枯槁，地無生意；泉流乾竭，水源亦絕。一缺而眾苦相續。澄觀《大方廣佛華嚴經隨疏演義鈔》引此偈至曠野之景而判云：「上惡緣也。「天旱不降澤，以時無雨故，百穀悉不生，草木皆枯槁，泉流亦乾竭。大王未興世，河池悉枯涸，園苑多骸骨，望之如曠野。」即劫變也。」",
+            "terms": [
+              {
+                "term": "百穀",
+                "explanation": "各類穀物的總稱。"
+              },
+              {
+                "term": "劫變",
+                "explanation": "劫中世界衰壞之變異。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18684,7 +19079,7 @@
       "sentence_id": "T10n0279_072_p0038_s005",
       "source_text": "大王未興世，津池悉枯涸，園苑多骸骨，望之如曠野。",
       "source_hash": "sha256:81c46e334cc2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18741,6 +19136,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "大王尚未興起於世之時，渡口池塘全都枯竭乾涸，園林苑囿中多見屍骨，遠遠望去宛如荒野。",
+            "colloquial_translation": "大王還沒出現在世上的時候，河池全乾了，園子裡到處是骨頭，看上去像一片荒地。",
+            "dharma_analysis": "續陳王未興時之慘狀。津池枯涸是水竭，園苑多骸骨是人畜死亡，望如曠野是生機盡絕。由城邑之苦至於郊苑之荒，一國上下無一處可樂。澄觀《大方廣佛華嚴經隨疏演義鈔》於此偈判云：「即劫變也。」以此類景象為劫中依報之變壞。",
+            "terms": [
+              {
+                "term": "津池",
+                "explanation": "渡口與池塘。"
+              },
+              {
+                "term": "曠野",
+                "explanation": "荒涼無人之地。"
+              },
+              {
+                "term": "依報",
+                "explanation": "眾生所依止的國土環境。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18748,7 +19172,7 @@
       "sentence_id": "T10n0279_072_p0038_s006",
       "source_text": "大王昇寶位，廣濟諸群生，油雲被八方，普雨皆充洽。",
       "source_hash": "sha256:8ad87a46379c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18808,6 +19232,39 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "大王登上寶位之後，廣泛救濟一切生靈，厚厚的雲雨遍布八方，普遍降雨，各處都得充足潤澤。",
+            "colloquial_translation": "大王登基以後，到處救濟百姓，雨雲蓋滿四面八方，普降甘霖，處處都滋潤飽足。",
+            "dharma_analysis": "自此轉讚王出世之益。王即位以濟群生為事，天亦應之：油雲被八方，雨澤普洽。前謂天旱由惡見而起，今雨足由善政而來，一反一正相映。澄觀《大方廣佛華嚴經隨疏演義鈔》云：「乃翻十惡成十善也。」雨澤之復，正是民行轉善之應。",
+            "terms": [
+              {
+                "term": "寶位",
+                "explanation": "帝王之位。"
+              },
+              {
+                "term": "油雲",
+                "explanation": "濃厚的雨雲。"
+              },
+              {
+                "term": "群生",
+                "explanation": "一切生靈。"
+              },
+              {
+                "term": "十善",
+                "explanation": "不殺、不盜、不邪淫、不妄語、不兩舌、不惡口、不綺語、不貪、不瞋、不邪見。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18815,7 +19272,7 @@
       "sentence_id": "T10n0279_072_p0038_s007",
       "source_text": "大王臨庶品，普斷諸暴虐，刑獄皆止措，惸獨悉安隱。",
       "source_hash": "sha256:b771930c4733",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18876,6 +19333,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "大王治理百姓，普遍斷除各種暴虐行為，牢獄刑罰盡皆停止廢置，孤苦無依的人全都得到安穩。",
+            "colloquial_translation": "大王治理百姓，除掉了各種暴行，監獄刑罰都用不著了，孤苦無依的人也都安頓下來。",
+            "dharma_analysis": "讚王德政之三效：斷暴虐則強不凌弱，刑獄止措則民不犯法，惸獨安隱則孤弱有依。除惡之力與撫弱之仁並行。王不以嚴刑止惡，而使刑具無所用，是化行俗美之相；惸獨得安，尤見其慈悲遍及最弱之人。",
+            "terms": [
+              {
+                "term": "惸獨",
+                "explanation": "無兄弟與無子之孤苦者。"
+              },
+              {
+                "term": "刑獄",
+                "explanation": "刑罰與牢獄；本句謂讚王德政之三效：斷暴虐則強不凌弱，刑獄止措則民不犯法，惸獨安隱則孤弱有依。"
+              },
+              {
+                "term": "慈悲",
+                "explanation": "給予安樂為慈，拔除苦惱為悲。"
+              },
+              {
+                "term": "庶品",
+                "explanation": "眾百姓。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18883,7 +19371,7 @@
       "sentence_id": "T10n0279_072_p0038_s008",
       "source_text": "往昔諸眾生，各各相殘害，飲血而噉肉，今悉起慈心。",
       "source_hash": "sha256:c1f6a9730e53",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -18939,6 +19427,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "往昔的眾生，彼此互相殘害，飲血吃肉，如今全都生起了慈心。",
+            "colloquial_translation": "從前的人互相殘殺，喝血吃肉；現在個個都生起了慈悲心。",
+            "dharma_analysis": "以昔形今，翻殺業為慈心。往昔相殘食噉，是瞋害熾盛；今悉起慈，是人心根本轉變。殺業之對治在慈，慈心一起，刀杖自息。王化之深，不僅止其手，乃能易其心。「悉」字言其普遍，一國之中無復相害者。",
+            "terms": [
+              {
+                "term": "噉",
+                "explanation": "吃食。"
+              },
+              {
+                "term": "慈心",
+                "explanation": "願他人得安樂的心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18946,7 +19457,7 @@
       "sentence_id": "T10n0279_072_p0038_s009",
       "source_text": "往昔諸眾生，貧窮少衣服，以草自遮蔽，飢羸如餓鬼。",
       "source_hash": "sha256:68ff3123142b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19002,6 +19513,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "往昔的眾生，貧窮而缺少衣服，用草遮蔽身體，飢餓瘦弱如同餓鬼。",
+            "colloquial_translation": "從前的人窮得沒衣服穿，拿草遮身體，餓得瘦巴巴像餓鬼一樣。",
+            "dharma_analysis": "敘昔日貧乏之苦，衣食兩缺。以草自蔽是無衣，飢羸如鬼是無食，與王未出時猶如餓鬼處之言相應。澄觀《大方廣佛華嚴經隨疏演義鈔》以此與下偈為翻偷盜之文，云：「即其事也。」貧窮之苦去，則盜竊之因亦息。",
+            "terms": [
+              {
+                "term": "羸",
+                "explanation": "瘦弱。"
+              },
+              {
+                "term": "偷盜",
+                "explanation": "不與而取他人財物。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19009,7 +19545,7 @@
       "sentence_id": "T10n0279_072_p0038_s010",
       "source_text": "大王既興世，秔米自然生，樹中出妙衣，男女皆嚴飾。",
       "source_hash": "sha256:454ee8d4bd73",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19065,6 +19601,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_yanyichao"
+          ],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "大王出世之後，粳米自然生長，樹上長出上妙衣服，男女人人都以之嚴飾自身。",
+            "colloquial_translation": "大王出世以後，好米自己長出來，樹上還長出漂亮衣服，男男女女都穿戴整齊。",
+            "dharma_analysis": "對翻上偈：昔以草蔽身，今樹生妙衣；昔飢如餓鬼，今秔米自生。衣食不由劬勞而具，是福德所感。澄觀《大方廣佛華嚴經隨疏演義鈔》云：「其中翻偷盜云「往昔諸眾生，貧窮少衣服，以草自遮蔽，饑羸如餓鬼。大王既興世，粳米自然生，樹中生妙衣，男女皆嚴飾。」」",
+            "terms": [
+              {
+                "term": "秔米",
+                "explanation": "不黏的上等稻米。"
+              },
+              {
+                "term": "福德",
+                "explanation": "修善所感的利益與德行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19072,7 +19633,7 @@
       "sentence_id": "T10n0279_072_p0038_s011",
       "source_text": "昔日競微利，非法相陵奪；",
       "source_hash": "sha256:31dd014817b6",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19128,6 +19689,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "往昔為了爭奪微薄利益，不依正理而互相侵凌掠奪；",
+            "colloquial_translation": "從前為了一點小利，不講道理地你搶我奪；",
+            "dharma_analysis": "偈舉昔日爭利之弊：所爭甚微，而以非法相奪，足見人心之貪薄已甚。利愈小而爭愈烈，由於資生不足、又無善法自持。此句只敘前非，以作今昔對照之一端。",
+            "terms": [
+              {
+                "term": "非法",
+                "explanation": "不合正理的手段。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19135,7 +19715,7 @@
       "sentence_id": "T10n0279_072_p0038_s012",
       "source_text": "今時竝豐足，如遊帝釋園。",
       "source_hash": "sha256:e1cf61d0b25e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19187,6 +19767,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "如今人人都同樣豐衣足食，如同遊於帝釋天的園林之中。",
+            "colloquial_translation": "現在大家都富足了，好像在帝釋天的花園裡遊玩。",
+            "dharma_analysis": "以今之富足對昔之爭奪。「竝豐足」言人各有餘，不待相奪；如遊帝釋園喻其樂之勝，非人間常樂可比。爭由匱乏，足則爭息，王能使民豐足，故爭奪自泯。",
+            "terms": [
+              {
+                "term": "帝釋",
+                "explanation": "忉利天之天主。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19194,7 +19793,7 @@
       "sentence_id": "T10n0279_072_p0038_s013",
       "source_text": "昔時人作惡，非分生貪染，他妻及童女，種種相侵逼。",
       "source_hash": "sha256:bc2e39f24b81",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19250,6 +19849,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "往昔的人造作惡行，非分地生起貪染之心，對他人的妻子與年幼女子，作種種侵害逼迫。",
+            "colloquial_translation": "從前的人做壞事，起了不該有的貪欲，對別人的妻子和小女孩百般欺凌。",
+            "dharma_analysis": "敘昔日邪淫之惡。非分生貪是心之越界，侵逼他妻及童女是身之造惡。由貪染而生暴行，受害者皆弱而無助。此偈與下偈對舉，明邪行起於心中一念之非分，故治之當先正其心。善惡之分，往往只在一念之間。",
+            "terms": [
+              {
+                "term": "非分",
+                "explanation": "超出本分所應有。"
+              },
+              {
+                "term": "童女",
+                "explanation": "年幼未嫁之女。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19257,7 +19879,7 @@
       "sentence_id": "T10n0279_072_p0038_s014",
       "source_text": "今見他婦人，端正妙嚴飾，而心無染著，猶如知足天。",
       "source_hash": "sha256:bde492fbfef3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19313,6 +19935,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "如今見到他人的婦女，即使容貌端正、莊嚴美麗，心中也無所染著，猶如知足天上的天人。",
+            "colloquial_translation": "現在看到別人的妻子，就算長得端莊、打扮漂亮，心裡也不起貪念，就像知足天的天人一樣。",
+            "dharma_analysis": "對翻上偈：昔見他妻而侵逼，今見端嚴之色而心無染著。外境未變，所變者心。知足天即兜率天，於五欲知節，故以為喻。王化能令人於境前自制，非禁其目，乃清其心。同一所見而心行迥異，足見教化之功在於轉心。",
+            "terms": [
+              {
+                "term": "知足天",
+                "explanation": "欲界第四天兜率天，以知足得名。"
+              },
+              {
+                "term": "染著",
+                "explanation": "心被外境牽纏貪戀。"
+              },
+              {
+                "term": "五欲",
+                "explanation": "色、聲、香、味、觸五類所貪之境。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19320,7 +19969,7 @@
       "sentence_id": "T10n0279_072_p0038_s015",
       "source_text": "昔日諸眾生，妄言不真實，非法無利益，諂曲取人意。",
       "source_hash": "sha256:b52b227be7d3",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19376,6 +20025,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "往昔的眾生，虛妄言語、不真不實，不合正法、毫無利益，以諂媚曲意來迎合他人心意。",
+            "colloquial_translation": "從前的人滿口假話，說的不合道理也沒好處，只靠花言巧語討人歡心。",
+            "dharma_analysis": "敘昔日口業之惡：妄言不實是虛誑，非法無利是無義，諂曲取意是媚悅。三者皆出口而不本於誠。言語為人際相交之具，一失其真，則信義蕩然。偈以此列於諸惡，見口業之害不輕於身業。",
+            "terms": [
+              {
+                "term": "諂曲",
+                "explanation": "阿諛逢迎、心不正直。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19383,7 +20051,7 @@
       "sentence_id": "T10n0279_072_p0038_s016",
       "source_text": "今日群生類，悉離諸惡言，其心既柔軟，發語亦調順。",
       "source_hash": "sha256:6b4e6105bd7f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19439,6 +20107,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "今日的群生之類，全都遠離各種惡言，他們的心既已柔和，發出的話語也調和溫順。",
+            "colloquial_translation": "如今百姓全不說惡話了，心地柔和，講話也溫順和氣。",
+            "dharma_analysis": "翻昔日妄諂之惡。離諸惡言是止惡，心柔軟、語調順是行善。言由心發，心柔則語順，故先言其心、後言其語。改口業必自改心始，偈意正在此。王之德化，使人內外相應。口業既清，人際自無猜忌紛爭。",
+            "terms": [
+              {
+                "term": "調順",
+                "explanation": "調和柔順不剛暴。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19446,7 +20133,7 @@
       "sentence_id": "T10n0279_072_p0038_s017",
       "source_text": "昔日諸眾生，種種行邪法，合掌恭敬禮，牛羊犬豚類。",
       "source_hash": "sha256:78d1788f6c1d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19502,6 +20189,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "往昔的眾生，修行種種邪法，向牛、羊、狗、豬之類合掌恭敬禮拜。",
+            "colloquial_translation": "從前的人信各種邪法，竟然合掌恭恭敬敬地拜牛、羊、狗、豬。",
+            "dharma_analysis": "敘昔日邪見之行。以畜類為可歸依而加禮敬，是不識因果、顛倒所依。合掌恭敬本是敬賢之儀，用之非所當敬，反增迷惑。邪法之害不在儀軌，而在所依之錯；下偈聞正法而除邪見，即與此對。",
+            "terms": [
+              {
+                "term": "邪法",
+                "explanation": "不合正理的修持法門。"
+              },
+              {
+                "term": "邪見",
+                "explanation": "否定因果等不合正理的知見。"
+              },
+              {
+                "term": "正法",
+                "explanation": "佛所說契合實理的教法。"
+              },
+              {
+                "term": "顛倒",
+                "explanation": "違背實相的錯認，如以無常為常。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19509,7 +20227,7 @@
       "sentence_id": "T10n0279_072_p0038_s018",
       "source_text": "今聞王正法，悟解除邪見，了知苦樂報，悉從因緣起。",
       "source_hash": "sha256:92b83ecb856e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19571,6 +20289,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "今日聽聞大王的正法，開悟理解，除去邪見，清楚知道苦樂的果報，全都是從因緣生起。",
+            "colloquial_translation": "現在聽了大王講的正法，大家開悟了，丟掉了錯誤的見解，明白苦樂報應都是因緣生起的。",
+            "dharma_analysis": "聞正法而邪見除。悟解之要在知苦樂報悉從因緣起：既知果由因緣，便不向畜類求福，亦不謂苦樂無因。王以正法化民，不止斷惡行，更正其知見。知見既正，則前所列十惡失其依託。",
+            "terms": [
+              {
+                "term": "因緣",
+                "explanation": "事物生起所依的條件。"
+              },
+              {
+                "term": "苦樂報",
+                "explanation": "由業所感的苦與樂。"
+              },
+              {
+                "term": "邪見",
+                "explanation": "否定因果等不合正理的知見。"
+              },
+              {
+                "term": "正法",
+                "explanation": "佛所說契合實理的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19578,7 +20327,7 @@
       "sentence_id": "T10n0279_072_p0038_s019",
       "source_text": "大王演妙音，聞者皆欣樂；",
       "source_hash": "sha256:dbf71df81892",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19630,6 +20379,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "大王演說微妙的音聲，聽聞的人全都欣喜愛樂；",
+            "colloquial_translation": "大王發出美妙的聲音，聽到的人都很歡喜；",
+            "dharma_analysis": "轉讚王之音聲德。妙音所演能令聞者欣樂，聞而生喜則法易受持。此讚言說之善，與上聞正法除邪見相承：法之可信，亦由聲之可親。音聲亦可為教化之具。",
+            "terms": [
+              {
+                "term": "演",
+                "explanation": "宣說開示。"
+              },
+              {
+                "term": "邪見",
+                "explanation": "否定因果等不合正理的知見。"
+              },
+              {
+                "term": "正法",
+                "explanation": "佛所說契合實理的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19637,7 +20413,7 @@
       "sentence_id": "T10n0279_072_p0038_s020",
       "source_text": "梵釋音聲等，一切無能及。",
       "source_hash": "sha256:b3db45925621",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19689,6 +20465,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "梵天帝釋的音聲等等，全都沒有能比得上的。",
+            "colloquial_translation": "就連梵天、帝釋的聲音，也沒一個比得上。",
+            "dharma_analysis": "承上大王妙音，以天界尊勝之聲相較。梵天、帝釋之音為世間所稱美，而王音過之，故言一切無能及。比較不在貶天，而在顯王音之殊勝。",
+            "terms": [
+              {
+                "term": "梵釋",
+                "explanation": "梵天王與帝釋天。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19696,7 +20491,7 @@
       "sentence_id": "T10n0279_072_p0038_s021",
       "source_text": "大王眾寶蓋，逈處虛空中，擎以瑠璃幹，覆以摩尼網。",
       "source_hash": "sha256:adc862a53330",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19756,6 +20551,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "大王的眾寶傘蓋，高高地懸在虛空之中，以琉璃作為傘柄支撐著，上面覆蓋著摩尼寶網。",
+            "colloquial_translation": "大王那頂用許多寶物做的傘蓋，高高懸在空中，用琉璃做傘柄撐著，上面還罩著寶珠網。",
+            "dharma_analysis": "偈由德化轉讚王之寶蓋。蓋在虛空而不依手持，以瑠璃為幹、摩尼網覆頂，材質之貴與懸空之奇並顯。此是福德所感之依報相。蓋本為覆護之具，置於高處，亦表王覆育群生之意。偈先敘蓋之體相，作用見於其後。",
+            "terms": [
+              {
+                "term": "瑠璃",
+                "explanation": "青色寶石。"
+              },
+              {
+                "term": "摩尼網",
+                "explanation": "以寶珠綴成的網。"
+              },
+              {
+                "term": "蓋",
+                "explanation": "覆在上方遮護的傘形儀仗。"
+              },
+              {
+                "term": "依報",
+                "explanation": "眾生所依止的國土環境。"
+              },
+              {
+                "term": "福德",
+                "explanation": "修善所感的利益與德行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19763,7 +20593,7 @@
       "sentence_id": "T10n0279_072_p0038_s022",
       "source_text": "金鈴自然出，如來和雅音，宣揚微妙法，除滅眾生惑。",
       "source_hash": "sha256:32c3ecd63d1f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19823,6 +20653,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "金鈴自然發出聲響，是如來和雅的音聲，宣揚微妙的法，滅除眾生的迷惑。",
+            "colloquial_translation": "傘蓋上的金鈴自己響起來，傳出佛陀溫和典雅的聲音，宣說奧妙的佛法，消除大家的迷惑。",
+            "dharma_analysis": "寶蓋金鈴自鳴而出如來之音。不假人擊，故云自然；音聲和雅，聽者不厭；所宣是微妙法，所治是眾生惑。依報之物亦能作佛事，福德所感不僅嚴飾。由聲入法、由法除惑，一鈴之響而聞者得益，故偈於蓋相之後特舉其用。",
+            "terms": [
+              {
+                "term": "和雅",
+                "explanation": "溫和典雅；本句謂音聲和雅，聽者不厭。"
+              },
+              {
+                "term": "惑",
+                "explanation": "使心迷亂的煩惱。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "依報",
+                "explanation": "眾生所依止的國土環境。"
+              },
+              {
+                "term": "福德",
+                "explanation": "修善所感的利益與德行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19830,7 +20695,7 @@
       "sentence_id": "T10n0279_072_p0038_s023",
       "source_text": "次復廣演說，十方諸佛剎，一切諸劫中，如來并眷屬。",
       "source_hash": "sha256:58ca5dab6cbe",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19886,6 +20751,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "其次又廣泛演說十方諸佛的國土、一切劫中，諸佛如來以及他們的眷屬。",
+            "colloquial_translation": "接著又廣泛講述十方各個佛國、各個時劫裡，諸佛和跟隨他們的大眾。",
+            "dharma_analysis": "鈴音所宣由除惑進至廣說。「次復」標次第，所說凡三端：十方諸佛剎是處，一切諸劫是時，如來并眷屬是人。處、時、人俱盡，言其所說無有限量。聞者由此知佛化之廣大，非一世一界所能局。",
+            "terms": [
+              {
+                "term": "眷屬",
+                "explanation": "隨從受化的大眾。"
+              },
+              {
+                "term": "劫",
+                "explanation": "極長的時間單位。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "佛剎",
+                "explanation": "一佛所教化的國土。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19893,7 +20789,7 @@
       "sentence_id": "T10n0279_072_p0038_s024",
       "source_text": "又復次第說，過去十方剎，及彼國土中，一切諸如來。",
       "source_hash": "sha256:5ba1b6f0e65d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -19945,6 +20841,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "又依次宣說：過去十方國土，以及那些國土之中，一切諸佛如來。",
+            "colloquial_translation": "又按順序講過去十方的世界，以及那些世界裡的一切佛。",
+            "dharma_analysis": "前通言一切劫，此別舉過去。依次第說，不相雜亂；先舉剎、後舉剎中如來，依正相次。說過去佛者，使聞者知佛出相續不斷，今之得法亦有所承。過去之數不可限量，寶光明女舉之，使知佛化非始於今。",
+            "terms": [
+              {
+                "term": "次第",
+                "explanation": "依序不紊。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "依正",
+                "explanation": "依報與正報，即所居國土與能居身心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -19952,7 +20875,7 @@
       "sentence_id": "T10n0279_072_p0038_s025",
       "source_text": "又出微妙音，普遍閻浮界，廣說人天等，種種業差別。",
       "source_hash": "sha256:0d6f022ad6fe",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20008,6 +20931,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "又發出微妙的音聲，普遍傳遍閻浮提世界，廣泛宣說人、天等眾生的種種業行差別。",
+            "colloquial_translation": "又發出美妙的聲音，傳遍整個閻浮提，詳細講人和天眾各種業報的不同。",
+            "dharma_analysis": "所說由諸佛轉至眾生業。音遍閻浮，所化之境由十方收歸當下國土；所說人天等之業差別，使聞者各知自身所造。業有種種，果亦種種，知差別然後能擇善而行，故為下偈眾生自知業藏張本。",
+            "terms": [
+              {
+                "term": "閻浮界",
+                "explanation": "閻浮提，人類所居的南贍部洲。"
+              },
+              {
+                "term": "業",
+                "explanation": "身語意的造作。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20015,7 +20961,7 @@
       "sentence_id": "T10n0279_072_p0038_s026",
       "source_text": "眾生聽聞已，自知諸業藏，離惡勤修行，迴向佛菩提。",
       "source_hash": "sha256:16701631e9be",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20072,6 +21018,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "眾生聽聞之後，自己知道所積的種種業行，遠離惡業、勤加修行，將功德迴向於佛的菩提。",
+            "colloquial_translation": "眾生聽了以後，明白自己累積的業，於是遠離惡事、努力修行，把功德迴向成佛。",
+            "dharma_analysis": "聞法得益凡三：自知業藏，是明因果；離惡勤修，是轉行；迴向佛菩提，是定其歸趣。由知而行、由行而迴向，次第完整。聞音而能自省，不待他人督責，故偈以「自知」為首。所修不求人天小果，而歸佛之覺道。",
+            "terms": [
+              {
+                "term": "業藏",
+                "explanation": "積聚的業行。"
+              },
+              {
+                "term": "佛菩提",
+                "explanation": "佛的無上覺悟。"
+              },
+              {
+                "term": "迴向",
+                "explanation": "把所修功德轉向眾生與佛果。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20079,7 +21052,7 @@
       "sentence_id": "T10n0279_072_p0038_s027",
       "source_text": "王父淨光明，王母蓮華光，五濁出現時，處位治天下。",
       "source_hash": "sha256:f1bf698da80a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20139,6 +21112,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "大王的父親名號淨光明，大王的母親名號蓮華光，在五濁出現的時代，居於王位治理天下。",
+            "colloquial_translation": "大王的父親叫淨光明，母親叫蓮華光；在五濁亂世出現的時候，父王在位治理天下。",
+            "dharma_analysis": "偈追述王之本生，先舉父母名號與其時代。父名淨光明，母名蓮華光，皆取清淨光潔之義。時當五濁，是劫濁、見濁、煩惱濁、眾生濁、命濁交作之世；父王居位治世，王於此時降生，愈顯出世之難得。",
+            "terms": [
+              {
+                "term": "五濁",
+                "explanation": "劫濁、見濁、煩惱濁、眾生濁、命濁五種染污。"
+              },
+              {
+                "term": "煩惱",
+                "explanation": "擾亂身心、令人不得寂靜的心理。"
+              },
+              {
+                "term": "清淨",
+                "explanation": "遠離垢染與過失的狀態。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20146,7 +21146,7 @@
       "sentence_id": "T10n0279_072_p0038_s028",
       "source_text": "時有廣大園，園有五百池，一一千樹遶，各各華彌覆。",
       "source_hash": "sha256:b87383761d26",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20202,6 +21202,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "那時有一座廣大的園林，園中有五百個池塘，每一個池塘周圍有千棵樹環繞，各自開滿花朵覆蓋其上。",
+            "colloquial_translation": "那時有一座很大的園子，裡面有五百個水池，每個池邊圍著一千棵樹，花開得滿滿的覆蓋著。",
+            "dharma_analysis": "敘王降生之處。園廣而有五百池，一池千樹，華蓋其上，是先世福地之相。偈不直敘王生，而先鋪設園景，使瑞相之發有處可指。花樹與池相映成景。",
+            "terms": [
+              {
+                "term": "彌覆",
+                "explanation": "普遍覆蓋。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20209,7 +21228,7 @@
       "sentence_id": "T10n0279_072_p0038_s029",
       "source_text": "於其池岸上，建立千柱堂，欄楯等莊嚴，一切無不備。",
       "source_hash": "sha256:840a5d679c61",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20265,6 +21284,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "在那些池塘的岸上，建造了千柱的大堂，欄杆等種種莊嚴裝飾，一切設施無不具備。",
+            "colloquial_translation": "池岸上蓋了一座有一千根柱子的廳堂，欄杆等裝飾樣樣齊全。",
+            "dharma_analysis": "園池之外復舉堂舍。千柱之堂言其宏敞，欄楯等莊嚴言其嚴麗，「一切無不備」總結其具足。池、樹、華、堂四事相次，勾出王生前國中最殊勝之一處。堂與池相鄰，居者可臨水而觀，王之降生亦在此一帶。",
+            "terms": [
+              {
+                "term": "欄楯",
+                "explanation": "欄杆。"
+              },
+              {
+                "term": "莊嚴",
+                "explanation": "以善妙之事嚴飾成就，使身土德相具足。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20272,7 +21314,7 @@
       "sentence_id": "T10n0279_072_p0038_s030",
       "source_text": "末世惡法起，積年不降雨，池流悉乾竭，草樹皆枯槁。",
       "source_hash": "sha256:46d5cae23f71",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20333,6 +21375,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "末世惡法興起，多年不降雨水，池中流水全都乾涸，草木皆已枯槁。",
+            "colloquial_translation": "到了末世壞風氣興起，好幾年不下雨，池水全乾了，花草樹木都枯死。",
+            "dharma_analysis": "承上園池之盛，反轉而敘其衰。惡法起於末世，雨澤隨之不降，前之五百池悉乾、千樹皆槁。盛衰之由在人心法度，與前偈眾生愚癡、天旱不降相應。衰極之時，正是明王出世之機，故偈先寫此枯竭之景。",
+            "terms": [
+              {
+                "term": "末世",
+                "explanation": "法運衰微之時代。"
+              },
+              {
+                "term": "惡法",
+                "explanation": "不善之風俗法度。"
+              },
+              {
+                "term": "愚癡",
+                "explanation": "不明事理、迷於因果的根本惑。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20340,7 +21409,7 @@
       "sentence_id": "T10n0279_072_p0038_s031",
       "source_text": "王生七日前，先現靈瑞相；",
       "source_hash": "sha256:fe84cb08a60e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20392,6 +21461,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "大王出生前七天，預先顯現出靈異的瑞相；",
+            "colloquial_translation": "大王出生的七天前，就先出現了祥瑞的徵兆；",
+            "dharma_analysis": "王未生而瑞相先現。以七日為期，見其降生非偶然，福德所感先兆於外。上偈池枯樹槁正與靈瑞相形，衰而復興之機自此顯。先有瑞而後有生，世人由此得以預知所待。",
+            "terms": [
+              {
+                "term": "靈瑞",
+                "explanation": "神異吉祥之兆。"
+              },
+              {
+                "term": "福德",
+                "explanation": "修善所感的利益與德行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20399,7 +21491,7 @@
       "sentence_id": "T10n0279_072_p0038_s032",
       "source_text": "見者咸心念：救世今當出。",
       "source_hash": "sha256:6dbb8632731e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20451,6 +21543,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "看見的人全都在心中想道：救度世間的人如今將要出現。",
+            "colloquial_translation": "看到的人心裡都在想：拯救世間的人快要出現了。",
+            "dharma_analysis": "見瑞者皆起同一念，知靈瑞所應在於救世之人。百姓久處衰苦，一見吉兆即生企盼。此念亦是人心向善之發端，感應由此相接。眾口不言而心同，可見盼望之切。",
+            "terms": [
+              {
+                "term": "救世",
+                "explanation": "救濟世間苦難。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20458,7 +21569,7 @@
       "sentence_id": "T10n0279_072_p0038_s033",
       "source_text": "爾時於中夜，大地六種動；",
       "source_hash": "sha256:c5cdb55ccccf",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20510,6 +21621,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "那時到了半夜，大地發生六種震動；",
+            "colloquial_translation": "那天半夜，大地發生了六種震動；",
+            "dharma_analysis": "時在中夜，地六種動。地動為聖者降生常見之瑞，六種者，動、起、涌、震、吼、覺是也。靜夜忽動，使人驚覺而知有大事。此是七日前瑞相之一端，由靜而動，次第漸著。",
+            "terms": [
+              {
+                "term": "六種動",
+                "explanation": "大地動、起、涌、震、吼、覺六種震動相。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20517,7 +21647,7 @@
       "sentence_id": "T10n0279_072_p0038_s034",
       "source_text": "有一寶華池，光明猶日現。",
       "source_hash": "sha256:6c7a92d9cf4c",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20569,6 +21699,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "有一座寶華池，光明好像太陽顯現一般。",
+            "colloquial_translation": "有一個寶華池，亮得像太陽出來了一樣。",
+            "dharma_analysis": "地動之後，池中放光。名寶華池者，前五百池中之殊勝者，光明猶日現，半夜而有如日之光，瑞之顯赫可知。偈由大地轉到一池，目光漸聚於王將生之處。",
+            "terms": [
+              {
+                "term": "寶華池",
+                "explanation": "王降生之蓮池。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20576,7 +21725,7 @@
       "sentence_id": "T10n0279_072_p0038_s035",
       "source_text": "五百諸池內，功德水充滿，枯樹悉生枝，華葉皆榮茂。",
       "source_hash": "sha256:4fb2b1cb5606",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20632,6 +21781,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "五百個池塘之內，功德水充滿其中，枯死的樹全都重新長出枝條，花和葉子都繁榮茂盛。",
+            "colloquial_translation": "那五百個水池裡注滿了功德水，枯樹又長出新枝，花葉都茂盛起來。",
+            "dharma_analysis": "瑞相之效先及園池：昔池乾樹槁，今功德水滿、枯樹生枝、華葉榮茂。功德水者，具甘冷、柔軟、清淨等德之水，非尋常雨水。物之枯榮隨王之降生而轉，足見福德感應之大。與上偈末世乾枯正相反，一衰一興，由人主之德而判。",
+            "terms": [
+              {
+                "term": "功德水",
+                "explanation": "具甘冷輕軟等德之水。"
+              },
+              {
+                "term": "清淨",
+                "explanation": "遠離垢染與過失的狀態。"
+              },
+              {
+                "term": "福德",
+                "explanation": "修善所感的利益與德行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20639,7 +21815,7 @@
       "sentence_id": "T10n0279_072_p0038_s036",
       "source_text": "池水既盈滿，流演一切處，普及閻浮地，靡不皆霑洽。",
       "source_hash": "sha256:571679594c19",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20695,6 +21871,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "池水既已滿盈，流淌到一切地方，普遍遍及閻浮提大地，沒有不獲得潤澤的。",
+            "colloquial_translation": "池水滿了以後，流到各處，遍及整個閻浮提大地，沒有地方沒被滋潤。",
+            "dharma_analysis": "水之利由一園而及天下。盈滿而後流演，是德澤由近及遠之象；普及閻浮地、靡不霑洽，言無一處遺漏。王尚未即位而其瑞已利眾生，可見其出世之本在濟物。一池之水而普潤大地，亦非常理可測。",
+            "terms": [
+              {
+                "term": "流演",
+                "explanation": "流布延展。"
+              },
+              {
+                "term": "霑洽",
+                "explanation": "浸潤周遍。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20702,7 +21901,7 @@
       "sentence_id": "T10n0279_072_p0038_s037",
       "source_text": "藥草及諸樹，百穀苗稼等，枝葉華果實，一切皆繁盛。",
       "source_hash": "sha256:1ff898a72aa9",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20758,6 +21957,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "藥草以及各種樹木，百穀禾苗莊稼等，其枝葉花果，全都繁盛起來。",
+            "colloquial_translation": "藥草、各種樹木、五穀莊稼，它們的枝葉花果全都長得很茂盛。",
+            "dharma_analysis": "得水之物列舉三類：藥草、諸樹、百穀苗稼；所盛之相亦舉枝、葉、華、果實。前言百穀不生、草木枯槁，此一一復榮，見王德及於民之食與病。凡依地而生者，無一不蒙其潤，民生由是得安。",
+            "terms": [
+              {
+                "term": "苗稼",
+                "explanation": "田中禾稼。"
+              },
+              {
+                "term": "百穀",
+                "explanation": "各類穀物的總稱。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20765,7 +21987,7 @@
       "sentence_id": "T10n0279_072_p0038_s038",
       "source_text": "溝坑及堆阜，種種高下處，如是一切地，莫不皆平坦。",
       "source_hash": "sha256:508c241c8bcb",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20821,6 +22043,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "溝壑坑穴以及土堆小丘，種種高低起伏之處，像這樣一切的地面，沒有不變得平坦的。",
+            "colloquial_translation": "溝坑、土堆這些高高低低的地方，全都變平了。",
+            "dharma_analysis": "水潤之後，地相亦平。溝坑堆阜是崎嶇難行之地，一時俱平，行者無顛蹶之患。地平為聖王治世之瑞相，亦表王化平等，高者不恃、下者不棄。偈以一切地總收種種高下，言其平之周遍。",
+            "terms": [
+              {
+                "term": "堆阜",
+                "explanation": "土丘。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20828,7 +22069,7 @@
       "sentence_id": "T10n0279_072_p0038_s039",
       "source_text": "荊棘沙礫等，所有諸雜穢，皆於一念中，變成眾寶玉。",
       "source_hash": "sha256:893d4fbf199f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20889,6 +22130,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "荊棘沙礫之類，一切各種污穢雜物，全都在一念之間，變成了各種寶玉。",
+            "colloquial_translation": "那些荊棘、沙石和各種髒污，一瞬間全變成了寶玉。",
+            "dharma_analysis": "地既平，穢亦轉淨。荊棘沙礫傷人，雜穢污目，一念之中化為寶玉，言轉變之速。所轉者依報，所以能轉者王之福德。由穢而淨，是國土得嚴飾之相，非人力所能為。荒瘠之野於是成為寶地。",
+            "terms": [
+              {
+                "term": "雜穢",
+                "explanation": "各類污濁不淨之物。"
+              },
+              {
+                "term": "一念",
+                "explanation": "極短的時間。"
+              },
+              {
+                "term": "依報",
+                "explanation": "眾生所依止的國土環境。"
+              },
+              {
+                "term": "福德",
+                "explanation": "修善所感的利益與德行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20896,7 +22168,7 @@
       "sentence_id": "T10n0279_072_p0038_s040",
       "source_text": "眾生見是已，歡喜而讚歎，咸言得善利，如渴飲美水。",
       "source_hash": "sha256:8d9d0a029125",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -20949,6 +22221,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "眾生見到這種景象之後，歡喜讚歎，都說獲得了殊勝的利益，就像口渴時飲到甘美的水。",
+            "colloquial_translation": "大家看到這景象，又歡喜又讚歎，都說得到大好處了，就像渴的時候喝到甘甜的水。",
+            "dharma_analysis": "眾生見瑞生喜。渴飲美水之喻最切：久旱之人得水，喜不自勝。「善利」一辭，亦是寶光明女初見大王時心中所讚。讚歎出於親見，不待人教，喜心一生，於王自然傾信。眾聲同讚，見喜心之普遍。",
+            "terms": [
+              {
+                "term": "善利",
+                "explanation": "殊勝的利益。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -20956,7 +22247,7 @@
       "sentence_id": "T10n0279_072_p0038_s041",
       "source_text": "時彼光明王，眷屬無量眾，僉然備法駕，遊觀諸園苑。",
       "source_hash": "sha256:dbd2f852f554",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21009,6 +22300,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "那時那位光明王，與無量眾多的眷屬，一同整備儀仗車駕，前往各處園林遊覽觀賞。",
+            "colloquial_translation": "當時那位光明王帶著大批隨從，一起排好車駕，到各園林遊覽。",
+            "dharma_analysis": "先王光明王率眷屬出遊。僉然備法駕是合眾整儀，非私行。光明王即王之父淨光明。遊觀之行與池中所見之事相連，敘事至此由瑞相轉入人事，眷屬同往，所見皆有證人。",
+            "terms": [
+              {
+                "term": "法駕",
+                "explanation": "帝王出行的車駕儀仗。"
+              },
+              {
+                "term": "僉然",
+                "explanation": "全體一致地。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21016,7 +22330,7 @@
       "sentence_id": "T10n0279_072_p0038_s042",
       "source_text": "五百諸池內，有池名慶喜，池上有法堂，父王於此住。",
       "source_hash": "sha256:351eda89246d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21069,6 +22383,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "在那五百個池塘之中，有一個池塘名叫慶喜，池上建有法堂，父王就在這裡居住。",
+            "colloquial_translation": "那五百個池子裡，有一個叫慶喜池，池上有一座法堂，父王就住在那裡。",
+            "dharma_analysis": "於五百池中特舉一池，名慶喜者，取歡慶之義；池上法堂，父王居之。所居之處正是瑞應之地，王子降生當於此見。偈漸收範圍，由園至池、由池至堂。王住於此而不離瑞地，降生之緣由是具足。",
+            "terms": [
+              {
+                "term": "法堂",
+                "explanation": "宣法聽政之堂。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21076,7 +22409,7 @@
       "sentence_id": "T10n0279_072_p0038_s043",
       "source_text": "先王語夫人：我念七夜前，中宵地震動，此中有光現。",
       "source_hash": "sha256:4e403cd60fc5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21129,6 +22462,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "先王對夫人說道：「我想起七天以前，半夜大地震動，這池中出現了光明。",
+            "colloquial_translation": "先王告訴夫人：「我記得七天前的半夜，大地震動，這池子裡還放出了光。",
+            "dharma_analysis": "先王追述七日前所見。中宵地震、池中現光，與前偈靈瑞之敘相合，可知瑞相王亦親見。王向夫人言之，使其共知此事非尋常。七日之期與王生之前現瑞之數相符，偈前後照應。可見此事王亦心中久存。",
+            "terms": [
+              {
+                "term": "中宵",
+                "explanation": "半夜。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21136,7 +22488,7 @@
       "sentence_id": "T10n0279_072_p0038_s044",
       "source_text": "時彼華池內，千葉蓮華出，光如千日照，上徹須彌頂。",
       "source_hash": "sha256:a800f445539a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21189,6 +22541,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "那時在那寶華池內，有千葉蓮華從中湧出，光明如同千個太陽照耀，向上直徹須彌山頂。」",
+            "colloquial_translation": "那時寶華池裡長出一朵千瓣蓮花，亮得像一千個太陽，光一直照到須彌山頂。」",
+            "dharma_analysis": "王言所見之主相：千葉蓮華出於池中，光如千日，上徹須彌頂。華之大、光之盛皆超常量，以喻聖者將依此華而生。蓮出水不染，以之為降生之所，表清淨之意。",
+            "terms": [
+              {
+                "term": "須彌",
+                "explanation": "世界中央的高山。"
+              },
+              {
+                "term": "千葉",
+                "explanation": "千片花瓣。"
+              },
+              {
+                "term": "清淨",
+                "explanation": "遠離垢染與過失的狀態。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21196,7 +22575,7 @@
       "sentence_id": "T10n0279_072_p0038_s045",
       "source_text": "金剛以為莖，閻浮金為臺，眾寶為華葉，妙香作鬚蘂。",
       "source_hash": "sha256:289bf2fc933a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21257,6 +22636,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "以金剛作為花莖，閻浮檀金作為花台，各種寶物作為花葉，妙香作為花蕊。",
+            "colloquial_translation": "花莖是金剛做的，花台是閻浮金做的，花葉是各種寶物，花蕊是妙香。",
+            "dharma_analysis": "分述蓮華之體凡四：莖為金剛，堅固不壞；臺為閻浮金，色最殊勝；華葉為眾寶，嚴麗無方；鬚蘂為妙香，芬馥遍熏。一華而備堅、貴、嚴、香四德，皆是福德所成。所依之座如此，所生之人可知。",
+            "terms": [
+              {
+                "term": "閻浮金",
+                "explanation": "閻浮檀金，最上等的黃金。"
+              },
+              {
+                "term": "鬚蘂",
+                "explanation": "花蕊。"
+              },
+              {
+                "term": "福德",
+                "explanation": "修善所感的利益與德行。"
+              },
+              {
+                "term": "金剛",
+                "explanation": "堅固不壞的寶物。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21264,7 +22674,7 @@
       "sentence_id": "T10n0279_072_p0038_s046",
       "source_text": "王生彼華上，端身結跏坐，相好以莊嚴，天神所恭敬。",
       "source_hash": "sha256:d95939edf845",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21317,6 +22727,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "大王降生在那朵蓮花之上，端正身體結跏趺坐，以殊妙的相好莊嚴其身，天神也恭敬禮事。",
+            "colloquial_translation": "大王就生在那朵蓮花上，端端正正盤腿坐著，身相美好莊嚴，天神都對他恭敬。",
+            "dharma_analysis": "王化生蓮華。端身結坐見其威儀，相好莊嚴見其福德，天神所恭敬見其非凡人。降生不由胎孕而依華座，是偈中示王福德之極。諸天禮敬於初生之際，益見其德非由後天而得。端身之相亦顯定力。",
+            "terms": [
+              {
+                "term": "結跏坐",
+                "explanation": "雙足交盤而坐。"
+              },
+              {
+                "term": "相好",
+                "explanation": "身上的殊妙特徵。"
+              },
+              {
+                "term": "莊嚴",
+                "explanation": "以善妙之事嚴飾成就，使身土德相具足。"
+              },
+              {
+                "term": "福德",
+                "explanation": "修善所感的利益與德行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21324,7 +22765,7 @@
       "sentence_id": "T10n0279_072_p0038_s047",
       "source_text": "先王大歡喜，入池自撫掬，持以授夫人：汝子應欣慶。",
       "source_hash": "sha256:98fdc53d26f5",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21377,6 +22818,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "先王非常歡喜，親自入池抱起撫摩，把他抱持交給夫人說：「這是你的兒子，應當欣喜慶賀。」",
+            "colloquial_translation": "先王高興極了，親自下池抱起孩子，交給夫人說：「這是你的兒子，快高興吧！」",
+            "dharma_analysis": "敘先王得子之喜。入池自撫掬是親愛之切，持授夫人是付之母懷。「汝子應欣慶」五字，喜之外亦寓愛惜。王子之出由天而來，父母仍以人倫之禮受之。撫摩抱持之間，慈愛與敬重兼具。",
+            "terms": [
+              {
+                "term": "撫掬",
+                "explanation": "撫摩捧持。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21384,7 +22844,7 @@
       "sentence_id": "T10n0279_072_p0038_s048",
       "source_text": "寶藏皆涌出，寶樹生妙衣，天樂奏美聲，充滿虛空中。",
       "source_hash": "sha256:f9d1c23488b4",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21437,6 +22897,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "寶藏全都湧現出來，寶樹生出上妙的衣服，天上樂器奏出美妙聲音，充滿於虛空之中。",
+            "colloquial_translation": "寶藏都自己冒出來，寶樹長出漂亮衣服，天樂奏出美妙聲音，響遍虛空。",
+            "dharma_analysis": "王生之後福應再現：寶藏涌出，資財自足；寶樹生衣，衣服不乏；天樂盈空，喜聲普聞。上偈言民貧以草蔽身，今寶樹生衣，前後相應，皆王德所感。寶物不待求索而自至，是福報成熟之相。",
+            "terms": [
+              {
+                "term": "寶藏",
+                "explanation": "埋藏的珍寶。"
+              },
+              {
+                "term": "天樂",
+                "explanation": "天上樂器之音。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21444,7 +22927,7 @@
       "sentence_id": "T10n0279_072_p0038_s049",
       "source_text": "一切諸眾生，皆生大歡喜，合掌稱希有：善哉救護世！",
       "source_hash": "sha256:0c12de66100b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21497,6 +22980,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "一切所有的眾生，全都生起極大歡喜，合掌稱讚這是稀有之事：「好啊！救護世間的人！」",
+            "colloquial_translation": "所有眾生都歡喜極了，合掌讚歎說這真是難得：「太好了！救世的人來了！」",
+            "dharma_analysis": "眾生合掌稱希有，偈讚至此合於一聲。善哉是印可之辭，救護世即前見瑞者心中所待之人，今得實見。由企盼而得見，歡喜所以大也。讚辭出於合掌，敬喜並發，舉國同心之象如在目前。",
+            "terms": [
+              {
+                "term": "希有",
+                "explanation": "極為難得。"
+              },
+              {
+                "term": "善哉",
+                "explanation": "讚歎稱許之辭。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21504,7 +23010,7 @@
       "sentence_id": "T10n0279_072_p0038_s050",
       "source_text": "王時放身光，普照於一切，能令四天下，闇盡病除滅。",
       "source_hash": "sha256:091530a65825",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21557,6 +23063,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "大王那時從身上放出光明，普遍照耀一切，能使四大洲之中，黑暗全盡、疾病消除。",
+            "colloquial_translation": "那時大王身上放出光來，照遍一切，讓四大洲的黑暗都消失、病痛都除掉。",
+            "dharma_analysis": "偈轉讚王身光之用。放光不以炫耀，而在利生：闇盡則眾生得見，病除則眾生得安。四天下者，須彌四方之四大洲，言光明所及之廣。身光是福德之相，其所照處苦患隨滅，見王之存在即是眾生依怙。",
+            "terms": [
+              {
+                "term": "四天下",
+                "explanation": "須彌山四方的四大洲。"
+              },
+              {
+                "term": "身光",
+                "explanation": "佛菩薩與聖王身上發出的光明。"
+              },
+              {
+                "term": "福德",
+                "explanation": "修善所感的利益與德行。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21564,7 +23097,7 @@
       "sentence_id": "T10n0279_072_p0038_s051",
       "source_text": "夜叉毘舍闍，毒蟲諸惡獸，所欲害人者，一切自藏匿。",
       "source_hash": "sha256:0a943e9d99ef",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21617,6 +23150,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "夜叉、毘舍闍鬼，毒蟲以及各種惡獸，凡是想要害人的，全都自行躲藏隱匿起來。",
+            "colloquial_translation": "夜叉、惡鬼、毒蟲、猛獸，凡是想害人的，全都自己躲起來了。",
+            "dharma_analysis": "光明所至，害人者自匿。非王以兵力驅之，而是威德使之然，故云自藏匿。所舉有鬼、蟲、獸三類，皆夜間害人之物。光能破暗，害者無處容身，人得夜行無懼。王光所照，眾生得安。",
+            "terms": [
+              {
+                "term": "毘舍闍",
+                "explanation": "噉人精氣之鬼。"
+              },
+              {
+                "term": "夜叉",
+                "explanation": "行動迅疾的鬼類。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21624,7 +23180,7 @@
       "sentence_id": "T10n0279_072_p0038_s052",
       "source_text": "惡名失善利，橫事病所持，如是眾苦滅，一切皆歡喜。",
       "source_hash": "sha256:8fdd90796464",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21677,6 +23233,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "惡劣名聲、喪失利益，橫禍和疾病纏身，像這樣的種種苦惱全都消滅，一切眾生無不歡喜。",
+            "colloquial_translation": "壞名聲、損失、橫禍、病痛纏身這類的苦都消除了，大家都很歡喜。",
+            "dharma_analysis": "列舉世間苦惱四類：惡名、失善利、橫事、病所持。前二損於名利，後二害於身命。眾苦既滅，歡喜普生。王之德澤能除身外之患，使人心無所憂，喜從中來。苦滅而後樂生，偈序亦合修行次第。",
+            "terms": [
+              {
+                "term": "橫事",
+                "explanation": "意外的災禍。"
+              },
+              {
+                "term": "善利",
+                "explanation": "有益的利得。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21684,7 +23263,7 @@
       "sentence_id": "T10n0279_072_p0038_s053",
       "source_text": "凡是眾生類，相視如父母，離惡起慈心，專求一切智。",
       "source_hash": "sha256:339a0d9027f0",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21737,6 +23316,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "凡是一切眾生類，彼此相看如同父母，遠離惡行、生起慈心，專一追求一切智慧。",
+            "colloquial_translation": "所有眾生彼此看待得像父母一樣，遠離惡事、生出慈心，一心追求一切智。",
+            "dharma_analysis": "由除苦進至發心。相視如父母是怨害消盡之極，離惡起慈是行之轉，專求一切智是志之定。世間安樂之後，眾生方得舉心向道，可見王之教化不以飽暖為足，終令歸向佛智。由此亦知治化有成，而後道心易發。",
+            "terms": [
+              {
+                "term": "一切智",
+                "explanation": "佛照了一切法的智慧。"
+              },
+              {
+                "term": "慈心",
+                "explanation": "願他人得安樂的心。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21744,7 +23346,7 @@
       "sentence_id": "T10n0279_072_p0038_s054",
       "source_text": "關閉諸惡趣，開示人天路，宣揚薩婆若，度脫諸群生。",
       "source_hash": "sha256:d31ed4a70d86",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21801,6 +23403,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "關閉一切惡趣之門，開示人道天道之路，宣揚一切智，度脫各類眾生。",
+            "colloquial_translation": "把惡道的門關上，指出通往人天的路，宣揚佛的一切智，救度各種眾生。",
+            "dharma_analysis": "王之利生分四層：關惡趣是止苦，開人天路是予樂，宣薩婆若是示究竟，度群生是成就其事。由淺至深，先離惡道、次得人天，終至佛智。化導有次第，不使眾生止於世間福報。王兼有世出世之利，故為國人所歸。",
+            "terms": [
+              {
+                "term": "薩婆若",
+                "explanation": "梵語，意為照了一切法的佛智。"
+              },
+              {
+                "term": "惡趣",
+                "explanation": "地獄、餓鬼、畜生之苦道。"
+              },
+              {
+                "term": "惡道",
+                "explanation": "地獄、餓鬼、畜生三種受苦之處。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21808,7 +23437,7 @@
       "sentence_id": "T10n0279_072_p0038_s055",
       "source_text": "我等見大王，普獲於善利，無歸無導者，一切悉安樂。』",
       "source_hash": "sha256:823ff52d787f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21861,6 +23490,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "我們得以見到大王，普遍獲得殊勝利益，原本無所歸依、無人引導的人，一切全都安樂。」",
+            "colloquial_translation": "我們能見到大王，都得到了很大的好處，原本沒依靠、沒人指引的人，現在全都安樂了。」",
+            "dharma_analysis": "偈末結讚：見王得利，無歸無導者得安樂。「我等」者，寶光明女兼代眾人言之。無歸是無依處，無導是無引路人，王兼二者之任，故安樂遍及。全偈至此收束，由昔之苦寫到今之樂，歸功於王之出世。",
+            "terms": [
+              {
+                "term": "無歸",
+                "explanation": "沒有可以歸投之處。"
+              },
+              {
+                "term": "無導",
+                "explanation": "沒有引路指導之人。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21868,7 +23520,7 @@
       "sentence_id": "T10n0279_072_p0039_s001",
       "source_text": "「爾時，寶光明童女，以偈讚歎一切法音圓滿蓋王已，遶無量匝，合掌頂禮，曲躬恭敬，却住一面。",
       "source_hash": "sha256:a7af92fd0bf2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21921,6 +23573,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "「那時，寶光明童女用偈頌讚歎一切法音圓滿蓋王完畢，繞行無量圈，合掌頂禮，彎身恭敬，然後退到一邊站立。",
+            "colloquial_translation": "「那時寶光明童女用偈頌讚歎完一切法音圓滿蓋王，繞了很多圈，合掌頂禮、彎身致敬，退在一旁站著。",
+            "dharma_analysis": "敘偈畢之禮。先讚以言，次繞以身，再合掌頂禮曲躬，末退住一面。繞是右遶致敬之法，退住是不敢僭近。身口二業俱敬，禮成而後默然待王之答。經於此處重舉大王名號一切法音圓滿蓋，與前文相應。",
+            "terms": [
+              {
+                "term": "曲躬",
+                "explanation": "彎身行禮。"
+              },
+              {
+                "term": "一切法音圓滿蓋",
+                "explanation": "經中所舉大王之名。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21928,7 +23603,7 @@
       "sentence_id": "T10n0279_072_p0039_s002",
       "source_text": "時，彼大王告童女言：『善哉！",
       "source_hash": "sha256:bfec1aac9bb2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -21975,6 +23650,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "當時，那位大王告訴童女說：「好啊！",
+            "colloquial_translation": "那時大王對童女說：「很好！",
+            "dharma_analysis": "王聞讚而先稱善。「善哉」是印可之辭，先許其心、後言其故。王不因受讚而自矜，乃讚讚者能讚，師資相與之際，以稱善為啟語之首。",
+            "terms": [
+              {
+                "term": "善哉",
+                "explanation": "讚許之辭。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -21982,7 +23676,7 @@
       "sentence_id": "T10n0279_072_p0039_s003",
       "source_text": "童女！",
       "source_hash": "sha256:55d13192736f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22029,6 +23723,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "童女啊！",
+            "colloquial_translation": "小姑娘！",
+            "dharma_analysis": "王呼童女而語之。呼名者專注於聽者，使知所言是對她一人說的親切之言。前已稱善，此復呼告，語氣轉而鄭重，重其所能信知之德。呼告之中見愛重之意。",
+            "terms": [
+              {
+                "term": "童女",
+                "explanation": "未嫁之少女。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22036,7 +23749,7 @@
       "sentence_id": "T10n0279_072_p0039_s004",
       "source_text": "汝能信知他人功德，是為希有。",
       "source_hash": "sha256:9a6ebd3a5244",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22089,6 +23802,31 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "你能相信並了知他人的功德，這是極為稀有的事。",
+            "colloquial_translation": "你能夠相信、明白別人的功德，這真是很難得。",
+            "dharma_analysis": "王所稱善者在信知他人功德。常人多見己善、少見人長，能信能知是心無嫉慢。「是為希有」者，言此德世間少有。李通玄《新華嚴經論》輔參云：「於下文中王歎寶光童女，信知他人功德。」正指此讚。",
+            "terms": [
+              {
+                "term": "希有",
+                "explanation": "極為少見難得。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成就的善妙效益。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22096,7 +23834,7 @@
       "sentence_id": "T10n0279_072_p0039_s005",
       "source_text": "童女！",
       "source_hash": "sha256:55d13192736f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22143,6 +23881,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "童女啊！",
+            "colloquial_translation": "小姑娘！",
+            "dharma_analysis": "王再呼其名。前後呼告相接，使聽者於稱善之後更受其誨。呼聲再起，使所言入心，亦見大王誨人之懇。王以自身所見為證，勸童女保其信知之德。",
+            "terms": [
+              {
+                "term": "童女",
+                "explanation": "年少未嫁之女。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22150,7 +23907,7 @@
       "sentence_id": "T10n0279_072_p0039_s006",
       "source_text": "一切眾生，不能信知他人功德。",
       "source_hash": "sha256:77004033c23a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22199,6 +23956,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "一切眾生，不能相信並了知他人的功德。",
+            "colloquial_translation": "一般的眾生，都沒辦法相信、明白別人的功德。",
+            "dharma_analysis": "王舉常情以顯女之難得。眾生多為我見所蔽，於他人之善或不信、或不識。與前前所稱能信知者對照，一能一不能，其異在心。此是指常人之病，亦所以教女當保其所能。此句反顯信知之德本非易得。",
+            "terms": [
+              {
+                "term": "眾生",
+                "explanation": "有情識的一切生命。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成就的善妙效益。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22206,7 +23986,7 @@
       "sentence_id": "T10n0279_072_p0039_s007",
       "source_text": "童女！",
       "source_hash": "sha256:55d13192736f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22253,6 +24033,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "童女啊！",
+            "colloquial_translation": "小姑娘！",
+            "dharma_analysis": "王第三次呼告。連呼不已，見事關重大，故丁寧再三；呼告之中寓勸勉之心，願聞者亦自省察。童女之稱親切而不失莊重，大王之慈於一呼中可見。",
+            "terms": [
+              {
+                "term": "丁寧",
+                "explanation": "再三叮囑。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22260,7 +24059,7 @@
       "sentence_id": "T10n0279_072_p0039_s008",
       "source_text": "一切眾生，不知報恩，無有智慧，其心濁亂，性不明了，本無志力，又退修行；",
       "source_hash": "sha256:3247804cc189",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22329,6 +24128,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "一切眾生，不知道報答恩德，沒有智慧，他們的心混濁雜亂，本性不清明，原本就沒有志向毅力，又從修行中退失；",
+            "colloquial_translation": "一般眾生不知道感恩，沒有智慧，心裡混濁紛亂，本性糊塗，本來就沒什麼志向毅力，修行又半途退掉；",
+            "dharma_analysis": "列眾生不能信知之病凡六：不知報恩、無有智慧、心濁亂、性不明了、本無志力、退修行。前二屬德與智之缺，中二屬心性之昏，後二屬行願之弱。六病相資，故於他人功德無從信解。王不以責人為意，而以明病因為誨。",
+            "terms": [
+              {
+                "term": "志力",
+                "explanation": "立志與持續之力。"
+              },
+              {
+                "term": "智慧",
+                "explanation": "照了諸法、決斷疑惑的明了之力。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成就的善妙效益。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22336,7 +24162,7 @@
       "sentence_id": "T10n0279_072_p0039_s009",
       "source_text": "如是之人，不信不知菩薩如來所有功德神通智慧。",
       "source_hash": "sha256:328625058a9b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22389,6 +24215,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "像這樣的人，既不相信也不了知菩薩、如來所具有的一切功德、神通與智慧。",
+            "colloquial_translation": "像這樣的人，既不相信、也不明白菩薩和佛所有的功德、神通和智慧。",
+            "dharma_analysis": "承上六病言其果：於菩薩如來之功德、神通、智慧，不信不知。前言不能信知他人功德，此更推至聖者之德。連凡人之善尚難見，聖德深廣更非其境。信為入道之首，不信則無由得知。",
+            "terms": [
+              {
+                "term": "神通",
+                "explanation": "由定慧所發的自在作用。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "智慧",
+                "explanation": "照了諸法、決斷疑惑的明了之力。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成就的善妙效益。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22396,7 +24257,7 @@
       "sentence_id": "T10n0279_072_p0039_s010",
       "source_text": "童女！",
       "source_hash": "sha256:55d13192736f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22443,6 +24304,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "童女啊！",
+            "colloquial_translation": "小姑娘啊！",
+            "dharma_analysis": "王又呼童女。前言眾生不能信知聖德，此一呼轉就女之身，親切之中含期許。王之語氣由讚歎轉為對女直言，上下相對，呼聲之親切可見。",
+            "terms": [
+              {
+                "term": "童女",
+                "explanation": "年少女子。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22450,7 +24330,7 @@
       "sentence_id": "T10n0279_072_p0039_s011",
       "source_text": "汝今決定求趣菩提，能知菩薩如是功德。",
       "source_hash": "sha256:0f707afd79be",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22499,6 +24379,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "你如今決定志求趣向菩提，能夠了知菩薩這樣的功德。",
+            "colloquial_translation": "你現在下定決心要求得菩提，能夠明白菩薩這樣的功德。",
+            "dharma_analysis": "王明許女為能知聖德者。「決定求趣菩提」是志之堅，「能知菩薩如是功德」是解之明，二者與上文眾生不信不知正相反。志定而後解明，解明而後益堅。善知識先肯定其志，然後勸其精進，是誘掖之方。",
+            "terms": [
+              {
+                "term": "菩提",
+                "explanation": "無上的覺悟。"
+              },
+              {
+                "term": "決定",
+                "explanation": "堅定不移。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成就的善妙效益。"
+              },
+              {
+                "term": "精進",
+                "explanation": "勤勇修善而不懈怠。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22506,7 +24421,7 @@
       "sentence_id": "T10n0279_072_p0039_s012",
       "source_text": "汝今生此閻浮提中，發勇猛心，普攝眾生，功不唐捐，亦當成就如是功德。』王讚女已，以無價寶衣，手自授與寶光童女并其眷屬，一一告言：『汝著此衣。』時，諸童女雙膝著地，兩手承捧，置於頂上，然後而著；",
       "source_hash": "sha256:620b157e772b",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22572,6 +24487,45 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "你如今生在這閻浮提之中，發起勇猛之心，普遍攝受眾生，功不白費，也當成就這樣的功德。』大王讚歎童女之後，用無價寶衣，親手授予寶光童女及其眷屬，一一告訴她們說：『你穿上這件衣服。』當時，眾童女雙膝跪地，兩手承捧，放在頭頂上，然後才穿上；",
+            "colloquial_translation": "你現在生在這個閻浮提世界，發起勇猛的心，廣泛攝受眾生，功夫不會白費，也一定會成就這樣的功德。』大王讚歎完，親手把無價的寶衣送給寶光童女和她的同伴，一個個告訴她們：『穿上這件衣服。』童女們雙膝跪地，雙手接過，先頂在頭上，然後才穿上；",
+            "dharma_analysis": "王之授記兼賜衣。所許凡三：發勇猛心、普攝眾生、功不唐捐，終當成就功德。繼以寶衣親授，言與物並施。諸童女跪受、頂戴而後著，敬受之儀具足。衣為王所賜，先置頂上，示不敢以常物視之。王以自手授與，親厚可知。王先予其言、後予其物，讚與施相稱。童女受衣之敬，亦見其不以厚賜自矜。",
+            "terms": [
+              {
+                "term": "唐捐",
+                "explanation": "白白落空。"
+              },
+              {
+                "term": "無價寶衣",
+                "explanation": "價值無法估量的寶衣。"
+              },
+              {
+                "term": "眷屬",
+                "explanation": "隨從同伴。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成就的善妙效益。"
+              },
+              {
+                "term": "閻浮提",
+                "explanation": "南贍部洲，人類所居的世界。"
+              },
+              {
+                "term": "寶光童女",
+                "explanation": "往昔受王賜衣的童女，即夜神前身。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22579,7 +24533,7 @@
       "sentence_id": "T10n0279_072_p0039_s013",
       "source_text": "既著衣已，右遶於王，諸寶衣中普出一切星宿光明。",
       "source_hash": "sha256:748581ff90a2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22632,6 +24586,35 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "litongxuan_lun"
+          ],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "穿上衣服之後，向右繞行大王，各件寶衣之中普遍發出一切星宿的光明。",
+            "colloquial_translation": "穿好衣服以後，她們向右繞著大王走，寶衣裡發出各種星星般的光芒。",
+            "dharma_analysis": "著衣之後右遶致敬，而寶衣放光。光如星宿，是王所賜之衣所具之德。李通玄《新華嚴經論》輔參亦敘衣中出光一事。衣光由王手授而出，師弟之恩亦由此顯。寶衣放光與王之授衣相承，是賜予之功德外現，諸女因此受眾人瞻仰。",
+            "terms": [
+              {
+                "term": "右遶",
+                "explanation": "向右旋繞致敬。"
+              },
+              {
+                "term": "星宿",
+                "explanation": "天上眾星。"
+              },
+              {
+                "term": "功德",
+                "explanation": "修行所成就的善妙效益。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22639,7 +24622,7 @@
       "sentence_id": "T10n0279_072_p0039_s014",
       "source_text": "眾人見之，咸作是言：『此諸女等，皆悉端正，如淨夜天星宿莊嚴。』",
       "source_hash": "sha256:5fedc09db1ad",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22692,6 +24675,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "眾人見到了，都這樣說：『這些女子，全都端正美好，如同清淨夜空中星宿莊嚴的天空一般。』",
+            "colloquial_translation": "大家看了都說：『這些女子個個端莊美麗，就像晴朗夜空裡綴滿星星一樣。』",
+            "dharma_analysis": "眾人以星夜為喻讚諸女。衣放星光，諸女並立，恰如淨夜天之星宿。端正在形，莊嚴在光，二者合言。此喻亦與主夜神之境相映，因夜天以星為飾。此讚出於旁觀之口，非女自稱。眾人之言足以為證。",
+            "terms": [
+              {
+                "term": "端正",
+                "explanation": "容貌端莊美好。"
+              },
+              {
+                "term": "莊嚴",
+                "explanation": "以善妙之事嚴飾成就，使身土德相具足。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22699,7 +24705,7 @@
       "sentence_id": "T10n0279_072_p0040_s001",
       "source_text": "「善男子！",
       "source_hash": "sha256:838b38a80795",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22746,6 +24752,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "善男子啊！",
+            "colloquial_translation": "善男子啊，你聽我說！",
+            "dharma_analysis": "開敷一切樹華夜神述往事畢，呼善財以喚其聽。呼告使聽者收心，知所敘古事非徒舊聞。一呼之中見夜神教導之懇，善財宜以本事自照。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "具善根的男子；本句謂呼告使聽者收心，知所敘古事非徒舊聞。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22753,7 +24778,7 @@
       "sentence_id": "T10n0279_072_p0040_s002",
       "source_text": "爾時一切法音圓滿蓋王者，豈異人乎？",
       "source_hash": "sha256:08ea5403f358",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22806,6 +24831,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "那時的一切法音圓滿蓋王，難道是別的人嗎？",
+            "colloquial_translation": "當時那位一切法音圓滿蓋王，難道是別人嗎？",
+            "dharma_analysis": "夜神設反問以引本生之答。「豈異人乎」者，明王非他人，正是現今之一聖者。設問在先，使聽者起疑而後得決。問句之中已含不可思議之意，使人凝神以待答。",
+            "terms": [
+              {
+                "term": "豈異人",
+                "explanation": "哪裡是別的人。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22813,7 +24857,7 @@
       "sentence_id": "T10n0279_072_p0040_s003",
       "source_text": "今毘盧遮那如來、應、正等覺是也。",
       "source_hash": "sha256:ef05b13fda15",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22867,6 +24911,45 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "正是如今的毘盧遮那如來、應、正等覺。",
+            "colloquial_translation": "就是現在的毘盧遮那如來、應、正等覺。",
+            "dharma_analysis": "自答上問：昔之王即今毘盧遮那如來。三號並舉，如來是乘真如而來，應是應受供養，正等覺是覺悟周遍平等。由本事見今佛之因行，往昔布施利生皆為成佛之因。昔王之行願圓滿，今成佛果，可知因果不虛。",
+            "terms": [
+              {
+                "term": "應",
+                "explanation": "應受人天供養者；本句謂三號並舉，如來是乘真如而來，應是應受供養，正等覺是覺悟周遍平等。"
+              },
+              {
+                "term": "毘盧遮那",
+                "explanation": "梵語音譯，意為光明遍照，華嚴經的法身佛名。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "供養",
+                "explanation": "以財物或如法修行奉獻於三寶尊長。"
+              },
+              {
+                "term": "布施",
+                "explanation": "以財、法、無畏施與他人。"
+              },
+              {
+                "term": "正等覺",
+                "explanation": "覺悟周遍平等、無所不覺者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22874,7 +24957,7 @@
       "sentence_id": "T10n0279_072_p0040_s004",
       "source_text": "光明王者，淨飯王是。",
       "source_hash": "sha256:33158ba35a04",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22927,6 +25010,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "那時的光明王，即是淨飯王。",
+            "colloquial_translation": "那位光明王，就是現在的淨飯王。",
+            "dharma_analysis": "次合王父：往昔光明王即今淨飯王，佛之父也。昔時養育聖王，今為佛父，因緣相續而不斷。王子與王父之緣，世世相續。父子之名並出，本事漸明。",
+            "terms": [
+              {
+                "term": "淨飯王",
+                "explanation": "釋迦佛之父。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22934,7 +25036,7 @@
       "sentence_id": "T10n0279_072_p0040_s005",
       "source_text": "蓮華光夫人者，摩耶夫人是。",
       "source_hash": "sha256:2f12cfd1f552",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -22987,6 +25089,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "蓮華光夫人，就是摩耶夫人。",
+            "colloquial_translation": "那位蓮華光夫人，就是現在的摩耶夫人。",
+            "dharma_analysis": "次合王母：昔蓮華光即今摩耶夫人，佛之生母。世世為聖者之母，其福可知。此與父王之合併舉，父母之緣皆得顯明。聖父聖母一時並舉，因緣周備。王母之本事亦同時彰顯。此合即成王母之對。",
+            "terms": [
+              {
+                "term": "摩耶夫人",
+                "explanation": "釋迦佛之生母。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22994,7 +25115,7 @@
       "sentence_id": "T10n0279_072_p0040_s006",
       "source_text": "寶光童女者，即我身是。",
       "source_hash": "sha256:cbbe13d3a61f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23043,6 +25164,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "寶光童女，就是我自己。",
+            "colloquial_translation": "寶光童女就是我。",
+            "dharma_analysis": "末合寶光童女即夜神自身。夜神以第一人稱收束本事，明其所證解脫有自昔來之因，非由他傳。其因緣由讚王、受衣而起，所言皆親歷。",
+            "terms": [
+              {
+                "term": "寶光童女",
+                "explanation": "夜神往昔之身。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "脫離煩惱繫縛而得自在。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23050,7 +25194,7 @@
       "sentence_id": "T10n0279_072_p0040_s007",
       "source_text": "其王爾時以四攝法所攝眾生，即此會中一切菩薩是，皆於阿耨多羅三藐三菩提得不退轉，或住初地乃至十地，具種種大願，集種種助道，修種種妙行，備種種莊嚴，得種種神通，住種種解脫，於此會中處於種種妙法宮殿。」",
       "source_hash": "sha256:a8707a601d91",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23119,6 +25263,65 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "那位大王當時用四攝法所攝受的眾生，就是此法會之中一切菩薩，都在無上正等正覺中得到不退轉，或者住於初地乃至十地，具備種種大願，積集種種助道資糧，修習種種妙行，具足種種莊嚴，獲得種種神通，安住種種解脫，在此法會之中處於種種妙法宮殿。」",
+            "colloquial_translation": "那位大王當時用四攝法攝受的眾生，就是現在法會裡的所有菩薩；他們在無上菩提上都不再退轉，有的住在初地直到十地，發了各種大願，積累各種修行資糧，修各種妙行，具備各種莊嚴，得到各種神通，安住各種解脫，在這法會中住在各種妙法宮殿裡。」",
+            "dharma_analysis": "末合眾生：昔王以四攝所攝者，即今會中菩薩。其成就先總言不退轉、或住初地至十地，次列六事：具大願、集助道、修妙行、備莊嚴、得神通、住解脫。一攝之因，久遠成就如此，可見善知識攝受之益不虛。本事至此圓滿。善知識昔日一攝，今日會中成就者眾，因果歷歷可數。末言處於妙法宮殿，是其所居。",
+            "terms": [
+              {
+                "term": "不退轉",
+                "explanation": "修行不再退失。"
+              },
+              {
+                "term": "助道",
+                "explanation": "資助成道的修行。"
+              },
+              {
+                "term": "初地",
+                "explanation": "菩薩十地之首。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "覺悟。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "神通",
+                "explanation": "由定慧所發、自在無礙的作用。"
+              },
+              {
+                "term": "十地",
+                "explanation": "菩薩修行的十個階位。"
+              },
+              {
+                "term": "莊嚴",
+                "explanation": "以善妙之事嚴飾成就，使身土德相具足。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "脫離煩惱繫縛而得自在。"
+              },
+              {
+                "term": "四攝法",
+                "explanation": "布施、愛語、利行、同事四種攝受眾生之法。"
+              },
+              {
+                "term": "阿耨多羅三藐三菩提",
+                "explanation": "無上正等正覺。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23126,7 +25329,7 @@
       "sentence_id": "T10n0279_072_p0041_s001",
       "source_text": "爾時，開敷一切樹華主夜神，為善財童子，欲重宣此解脫義而說頌言：",
       "source_hash": "sha256:a8fc7dd3c0c2",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23178,6 +25381,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "那時，開敷一切樹華主夜神，為了善財童子，想要重新宣說這解脫的義理而說偈頌道：",
+            "colloquial_translation": "那時開敷一切樹華夜神為了善財童子，想把這解脫的道理再說一遍，就用偈子說：",
+            "dharma_analysis": "敘夜神重頌。長行之後復以偈重宣，便於受持。所為者善財，所宣者上說解脫義。長行既說緣起，偈更攝其要義，使聽者重得領會。重頌亦便憶念。夜神為善財一人而說，聽者當就偈義反觀前文所授解脫，不可只作韻文讀過。",
+            "terms": [
+              {
+                "term": "重宣",
+                "explanation": "再次宣說。"
+              },
+              {
+                "term": "主夜神",
+                "explanation": "司掌夜間的神。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "脫離煩惱繫縛而得自在。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23185,7 +25415,7 @@
       "sentence_id": "T10n0279_072_p0042_s001",
       "source_text": "「我有廣大眼，普見於十方，一切剎海中，五趣輪迴者。",
       "source_hash": "sha256:876073580e96",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23237,6 +25467,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "「我具有廣大的眼，普遍看見十方，一切剎海之中，在五趣輪迴的眾生。",
+            "colloquial_translation": "「我有廣大的眼力，能看遍十方，看到所有世界裡在五道輪迴的眾生。",
+            "dharma_analysis": "偈初明眼通。廣大眼者，所見不限一方；五趣者天、人、地獄、餓鬼、畜生。見輪迴之苦是悲心所依，夜神以此眼守護世間。眼通所及，正是夜神密護眾生之本。眼之廣大由修行而得。",
+            "terms": [
+              {
+                "term": "五趣",
+                "explanation": "天、人、地獄、餓鬼、畜生。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23244,7 +25493,7 @@
       "sentence_id": "T10n0279_072_p0042_s002",
       "source_text": "亦見彼諸佛，菩提樹下坐，神通遍十方，說法度眾生。",
       "source_hash": "sha256:3100ffeeac56",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23296,6 +25545,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "也看見那些諸佛，在菩提樹下安坐，神通遍滿十方，說法度化眾生。",
+            "colloquial_translation": "也看到那些佛坐在菩提樹下，神通遍及十方，說法救度眾生。",
+            "dharma_analysis": "次明見佛。同一眼中，既見苦趣，亦見諸佛成道說法。菩提樹下坐者成道之相，神通遍十方者化用之廣，說法度生者佛事之要。苦樂二境並現，足見眼界周遍。夜神以一眼見二境，於苦不厭、於佛不慢。",
+            "terms": [
+              {
+                "term": "菩提樹",
+                "explanation": "佛成道處的覺樹。"
+              },
+              {
+                "term": "神通",
+                "explanation": "由定慧所發、自在無礙的作用。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23303,7 +25575,7 @@
       "sentence_id": "T10n0279_072_p0042_s003",
       "source_text": "我有清淨耳，普聞一切聲，亦聞佛說法，歡喜而信受。",
       "source_hash": "sha256:234172400570",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23355,6 +25627,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "我具有清淨的耳根，普遍聽聞一切聲音，也聽到諸佛說法，歡喜而信受。",
+            "colloquial_translation": "我有清淨的耳根，什麼聲音都聽得到，也聽到佛說法，歡喜相信接受。",
+            "dharma_analysis": "次明耳通。清淨耳者，離障而遍聞，一切聲中特以佛說法為所重。聞之而喜、信而受之，是耳通不徒聞聲，歸於受持法益。可見夜神聞法非一時之事，隨處皆能受持。由聞起信。能聞亦能受持。",
+            "terms": [
+              {
+                "term": "清淨耳",
+                "explanation": "離障而能遍聞的耳根。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23362,7 +25653,7 @@
       "sentence_id": "T10n0279_072_p0042_s004",
       "source_text": "我有他心智，無二無所礙，能於一念中，悉了諸心海。",
       "source_hash": "sha256:334aefaaf987",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23414,6 +25705,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "我具有他心智，沒有分別、毫無阻礙，能在一念之中，全部了知各類眾生的心海。",
+            "colloquial_translation": "我有知道別人心思的智慧，毫無阻礙，一念之間就能明白眾生的心。",
+            "dharma_analysis": "第三，明他心智。無二無礙者，能所不隔，故能於一念悉了心海。心海喻眾生心念深廣，非一一推測所能盡。知其心乃能對機施化，是夜神利生之具。能知人心，故說法不失其時，亦不違其根。",
+            "terms": [
+              {
+                "term": "他心智",
+                "explanation": "能知他人心念的智。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23421,7 +25731,7 @@
       "sentence_id": "T10n0279_072_p0042_s005",
       "source_text": "我得宿命智，能知一切劫，自身及他人，分別悉明了。",
       "source_hash": "sha256:502e69da4496",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23469,6 +25779,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "我得到宿命智，能知道一切劫中，自身和他人的事，一一分明地知曉。",
+            "colloquial_translation": "我得到了知道過去世的智慧，各個時劫中自己和別人的事，都清清楚楚。",
+            "dharma_analysis": "四明宿命智。所知者一切劫中自身與他人之事，悉分明了。由此能述往古本事，前文所敘寶光因緣即出此智。知往事而知因果，故於眾生能知其根緣。知自身宿因，亦不忘本初發心之由。",
+            "terms": [
+              {
+                "term": "宿命智",
+                "explanation": "能知過去世事的智。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23476,7 +25805,7 @@
       "sentence_id": "T10n0279_072_p0042_s006",
       "source_text": "我於一念知，剎海微塵劫，諸佛及菩薩，五道眾生類。",
       "source_hash": "sha256:925e015c544e",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23528,6 +25857,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "我在一念之中了知，剎海微塵數劫中的，諸佛以及菩薩，還有五道的眾生各類。",
+            "colloquial_translation": "我一念之間就知道，像微塵那麼多的時劫裡，佛、菩薩和五道眾生的情形。",
+            "dharma_analysis": "承宿命智言其廣速：一念中知微塵劫事，聖凡皆在所知。諸佛菩薩是悟者，五道是迷者，兼舉二類，見所知無遺。時至長而知至速，是智之不可思議處。剎海言處之廣，微塵劫言時之久。",
+            "terms": [
+              {
+                "term": "五道",
+                "explanation": "天、人、地獄、餓鬼、畜生五類趣生。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23535,7 +25887,7 @@
       "sentence_id": "T10n0279_072_p0042_s007",
       "source_text": "憶知彼諸佛，始發菩提願，乃至修諸行，一一悉圓滿。",
       "source_hash": "sha256:5e9b53d6a704",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23583,6 +25935,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "憶念了知那些諸佛，最初發起菩提願心，直至修習各種行業，一一全都圓滿。",
+            "colloquial_translation": "記得那些佛當初怎麼發菩提心、怎麼修各種行，最後一一都圓滿成就。",
+            "dharma_analysis": "知諸佛之因行：初發願、修諸行、行圓滿，凡三節。憶知其本末，可知成佛非一蹴而至。夜神舉此以勉善財當由願起行、行必求圓。圓滿二字，明因行無有遺缺。善財所當效法。圓滿非一生所成。",
+            "terms": [
+              {
+                "term": "菩提願",
+                "explanation": "求無上覺的誓願。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23590,7 +25961,7 @@
       "sentence_id": "T10n0279_072_p0042_s008",
       "source_text": "亦知彼諸佛，成就菩提道，以種種方便，為眾轉法輪。",
       "source_hash": "sha256:9be495099a6a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23642,6 +26013,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "也知道那些諸佛，成就菩提道果，用種種方便，為眾生轉法輪。",
+            "colloquial_translation": "也知道那些佛怎樣成道，怎樣用各種方便為眾生轉法輪。",
+            "dharma_analysis": "知諸佛之果用：成道之後以方便轉法輪。前偈言因，此偈言果，因果相接。法輪以方便而轉，明說法隨機，非一途可盡。菩提道成即化眾生，自覺與覺他不分先後。轉法輪亦其要事。",
+            "terms": [
+              {
+                "term": "方便",
+                "explanation": "隨眾生根機而施設的善巧。"
+              },
+              {
+                "term": "菩提",
+                "explanation": "覺悟。"
+              },
+              {
+                "term": "法輪",
+                "explanation": "佛所說之教，能摧破迷惑，如輪轉進不停。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23649,7 +26047,7 @@
       "sentence_id": "T10n0279_072_p0042_s009",
       "source_text": "亦知彼諸佛，所有諸乘海，正法住久近，眾生度多少。",
       "source_hash": "sha256:eda2d66e4393",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23701,6 +26099,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "也知道那些諸佛，所有的各種乘法之海，正法住世的長久短近，以及所度眾生的多少。",
+            "colloquial_translation": "也知道那些佛講的各種教法，正法在世間住了多久，度了多少眾生。",
+            "dharma_analysis": "三知諸佛之法化：諸乘海之廣大、正法住之久近、度生之數量。佛佛化儀有別，夜神皆能了知。所知不止佛身，兼及教法流傳之始末。一一了知而不雜亂，見夜神念力之明。足為後學之軌。",
+            "terms": [
+              {
+                "term": "乘",
+                "explanation": "運載眾生的教法。"
+              },
+              {
+                "term": "正法",
+                "explanation": "佛所說契合實理的教法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23708,7 +26129,7 @@
       "sentence_id": "T10n0279_072_p0042_s010",
       "source_text": "我於無量劫，修習此法門；",
       "source_hash": "sha256:6916ccb0af9d",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23756,6 +26177,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "我在無量劫之中，修習這個法門；",
+            "colloquial_translation": "我在無量劫裡修這個法門；",
+            "dharma_analysis": "自述修習之久。無量劫言時之長，此法門即所住解脫。久修方得如此自在，非一生一世所辦。勸聽者勿期速成。善財聞之，當知歷劫之功非偶然所得。",
+            "terms": [
+              {
+                "term": "法門",
+                "explanation": "入道修行的門徑。"
+              },
+              {
+                "term": "解脫",
+                "explanation": "脫離煩惱繫縛而得自在。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23763,7 +26207,7 @@
       "sentence_id": "T10n0279_072_p0042_s011",
       "source_text": "我今為汝說，佛子汝應學。",
       "source_hash": "sha256:68ed309d2a90",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23811,6 +26255,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "我如今為你宣說，佛子，你應當修學。",
+            "colloquial_translation": "我現在講給你聽，佛子啊，你應該學習。",
+            "dharma_analysis": "偈末付囑。夜神以己所修授善財，「佛子」之稱視其為能紹佛道者。說而令學，授受之意俱足。全偈由自證之通智起，至勸學止。「佛子」二字寓親愛與期勉。",
+            "terms": [
+              {
+                "term": "佛子",
+                "explanation": "能紹隆佛種的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23818,7 +26281,7 @@
       "sentence_id": "T10n0279_072_p0043_s001",
       "source_text": "「善男子！",
       "source_hash": "sha256:838b38a80795",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23864,6 +26327,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "善男子啊！",
+            "colloquial_translation": "善男子啊，聽我說！",
+            "dharma_analysis": "偈畢復呼善財，轉入謙辭。呼聲一起，語意由授法轉向自述所知之限。此呼亦示偈頌告終，復歸長行。善財宜諦聽。呼聲之下，師意懇切。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "具善根的男子；本句謂呼聲之下，師意懇切。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23871,7 +26353,7 @@
       "sentence_id": "T10n0279_072_p0043_s002",
       "source_text": "我唯知此菩薩出生廣大喜光明解脫門。",
       "source_hash": "sha256:46a4da6b7533",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23922,6 +26404,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "我只知道這個菩薩出生廣大喜光明解脫門。",
+            "colloquial_translation": "我只懂得這一個菩薩出生廣大喜光明的解脫法門。",
+            "dharma_analysis": "夜神自限所知唯此一門。以「唯」字示謙，明己之所得有分齊，勝德尚多，不可以一友為足。解脫名出生廣大喜光明，喜由見佛利生而生，光明喻智照。知分齊而不自滿，是善知識之德。",
+            "terms": [
+              {
+                "term": "出生廣大喜光明解脫",
+                "explanation": "夜神所住解脫，謂由菩薩行出生廣大歡喜與智慧光明。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "解脫門",
+                "explanation": "由此得入解脫的法門。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23929,7 +26438,7 @@
       "sentence_id": "T10n0279_072_p0043_s003",
       "source_text": "如諸菩薩摩訶薩，親近供養一切諸佛，入一切智大願海，滿一切佛諸願海；",
       "source_hash": "sha256:a270dd74a2f1",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -23984,6 +26493,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "如同那些大菩薩，親近供養一切諸佛，進入一切智的大願海，滿足一切諸佛的各種願海；",
+            "colloquial_translation": "至於那些大菩薩，親近供養所有的佛，進入求一切智的廣大願海，圓滿諸佛的種種大願；",
+            "dharma_analysis": "自此推讚大菩薩勝行。先舉三事：親近供養諸佛、入一切智大願海、滿諸佛願海。其行周遍廣大，非夜神一門所及。所言「如諸菩薩」者，為下文歎不能知說之張本。三事皆大菩薩之常行，非偶一為之。",
+            "terms": [
+              {
+                "term": "願海",
+                "explanation": "深廣如海的誓願。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "摩訶薩",
+                "explanation": "大菩薩。"
+              },
+              {
+                "term": "供養",
+                "explanation": "以財物或如法修行奉獻於三寶尊長。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -23991,7 +26531,7 @@
       "sentence_id": "T10n0279_072_p0043_s004",
       "source_text": "得勇猛智，於一菩薩地，普入一切菩薩地海；",
       "source_hash": "sha256:b6bec1c82565",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24042,6 +26582,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "得到勇猛的智慧，在一個菩薩地中，普遍進入一切菩薩地海；",
+            "colloquial_translation": "得到勇猛的智慧，在一個菩薩階位裡，就能通達所有菩薩階位；",
+            "dharma_analysis": "次舉地位之圓攝：得勇猛智，於一地普入一切地海。一地具一切地，不隔階次，是華嚴圓融之義。菩薩行位重重相攝，故非一途可測。不必次第經歷而能通達，是其殊勝。圓融之行由此可見。",
+            "terms": [
+              {
+                "term": "菩薩地",
+                "explanation": "菩薩修行的階位。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24049,7 +26608,7 @@
       "sentence_id": "T10n0279_072_p0043_s005",
       "source_text": "得清淨願，於一菩薩行，普入一切菩薩行海；",
       "source_hash": "sha256:5786514ebbe7",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24100,6 +26659,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "得到清淨的大願，在一個菩薩行中，普遍進入一切菩薩行海；",
+            "colloquial_translation": "得到清淨的願力，在一個菩薩行裡，就能通達所有菩薩行；",
+            "dharma_analysis": "三舉行願之圓攝：得清淨願，於一行普入一切行海。願清淨故行不偏，一行之中具足眾行。此與上句地之圓攝相次，由地及行。願行相扶，故能普入行海而不退。行海之廣非一行所能限。",
+            "terms": [
+              {
+                "term": "清淨願",
+                "explanation": "離諸染著的誓願。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24107,7 +26689,7 @@
       "sentence_id": "T10n0279_072_p0043_s006",
       "source_text": "得自在力，於一菩薩解脫門，普入一切菩薩解脫門海。",
       "source_hash": "sha256:b92a0157e880",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24158,6 +26740,37 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "得到自在的力量，在一個菩薩解脫門中，普遍進入一切菩薩解脫門海。",
+            "colloquial_translation": "得到自在的力量，在一個菩薩解脫法門裡，就能通達所有的解脫法門。",
+            "dharma_analysis": "四舉解脫之圓攝：得自在力，於一解脫門普入一切解脫門海。上三句由地、行及於解脫，皆一中具一切。夜神但知一門，而大菩薩於一門中見一切門，勝劣可知。一門之中無量法門具足，學者當知其義。",
+            "terms": [
+              {
+                "term": "自在力",
+                "explanation": "無礙自在的力量；本句謂四舉解脫之圓攝：得自在力，於一解脫門普入一切解脫門海。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "解脫門",
+                "explanation": "由此得入解脫的法門。"
+              },
+              {
+                "term": "法門",
+                "explanation": "入道修學的門徑。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24165,7 +26778,7 @@
       "sentence_id": "T10n0279_072_p0043_s007",
       "source_text": "而我云何能知能說彼功德行？",
       "source_hash": "sha256:c0522b60a42f",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24212,6 +26825,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "而我如何能了知、能宣說他們的功德和行持呢？",
+            "colloquial_translation": "我哪裡能知道、能講出他們的功德和行持呢？",
+            "dharma_analysis": "以反問作結，明己不能知說大菩薩功德行。承上四事之圓攝而自歎不及。此是歷來善知識推勝之常式，使求學者知法海無盡，當更往參訪。善知識以此自處，亦教人不可得少為足。善知識不自高，故後進得以親近。",
+            "terms": [
+              {
+                "term": "功德行",
+                "explanation": "修行所成之德與行。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24219,7 +26855,7 @@
       "sentence_id": "T10n0279_072_p0044_s001",
       "source_text": "「善男子！",
       "source_hash": "sha256:838b38a80795",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24266,6 +26902,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "善男子啊！",
+            "colloquial_translation": "善男子啊，你聽著！",
+            "dharma_analysis": "謙辭既畢，又呼善財。呼聲引起注意，善財領受前教之後，復當一心。善知識自述所知有限，仍不忘照拂後學，呼名示以鄭重，一呼之間師資相接，接引之誠可見。",
+            "terms": [
+              {
+                "term": "善男子",
+                "explanation": "具善根之男子；本句謂謙辭既畢，又呼善財。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24273,7 +26928,7 @@
       "sentence_id": "T10n0279_072_p0044_s002",
       "source_text": "此道場中，有一夜神，名：大願精進力救護一切眾生。",
       "source_hash": "sha256:1977619341da",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24327,6 +26982,47 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [
+            "chengguan_shuchao"
+          ],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "在此道場之中，有一位夜神，名號叫大願精進力救護一切眾生。",
+            "colloquial_translation": "就在這個道場裡，有一位夜神，名叫大願精進力救護一切眾生。",
+            "dharma_analysis": "指次善友，就在此道場中，不必遠求。名中有大願、精進力、救護眾生三義。澄觀《大方廣佛華嚴經疏》云：「七即不動地善友，彼名大願精進力救護一切眾生，法門名教化眾生令生善根。」以十地善友之次配之，此夜神當不動地。",
+            "terms": [
+              {
+                "term": "不動地",
+                "explanation": "菩薩十地之第八地。"
+              },
+              {
+                "term": "道場",
+                "explanation": "佛成道說法之處。"
+              },
+              {
+                "term": "十地",
+                "explanation": "菩薩修行的十個階位。"
+              },
+              {
+                "term": "善根",
+                "explanation": "能生善果的根本，如無貪、無瞋、無癡。"
+              },
+              {
+                "term": "法門",
+                "explanation": "入道修學的門徑。"
+              },
+              {
+                "term": "精進",
+                "explanation": "勤勇修善而不懈怠。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24334,7 +27030,7 @@
       "sentence_id": "T10n0279_072_p0044_s003",
       "source_text": "汝詣彼問：菩薩云何教化眾生，令趣阿耨多羅三藐三菩提？",
       "source_hash": "sha256:492efc40dbf8",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24385,6 +27081,29 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "你前往拜訪她，請問：菩薩怎樣教化眾生，使他們趣向無上正等正覺？",
+            "colloquial_translation": "你去向她請教：菩薩怎麼教化眾生，讓他們走向無上菩提？",
+            "dharma_analysis": "授以問目之首：教化眾生令趣菩提。問者善財，答者夜神。此問就利他立言，亦合次友之名所示救護眾生之義。善財依教往問，問即所以求行。問法次第由此可見。菩薩度生以令發菩提為極。",
+            "terms": [
+              {
+                "term": "阿耨多羅三藐三菩提",
+                "explanation": "無上正等正覺。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24392,7 +27111,7 @@
       "sentence_id": "T10n0279_072_p0044_s004",
       "source_text": "云何嚴淨一切佛剎？",
       "source_hash": "sha256:4adc6c590332",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24443,6 +27162,41 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "怎樣莊嚴清淨一切佛國土？",
+            "colloquial_translation": "怎樣把一切佛國土莊嚴清淨？",
+            "dharma_analysis": "第二問：嚴淨佛剎。教化眾生之外，兼問所居國土之清淨。此句就依報言，所嚴者土；與前問所化之人相配，菩薩行兼此二端。土之淨穢亦隨眾生之心，故嚴淨與教化相關。",
+            "terms": [
+              {
+                "term": "嚴淨",
+                "explanation": "以功德莊嚴使之清淨。"
+              },
+              {
+                "term": "佛剎",
+                "explanation": "佛所化的國土。"
+              },
+              {
+                "term": "菩薩",
+                "explanation": "發求佛道之心、自利利他的修行者。"
+              },
+              {
+                "term": "依正",
+                "explanation": "依報與正報，即所居國土與能居身心。"
+              },
+              {
+                "term": "清淨",
+                "explanation": "遠離垢染與過失的狀態。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24450,7 +27204,7 @@
       "sentence_id": "T10n0279_072_p0044_s005",
       "source_text": "云何承事一切如來？",
       "source_hash": "sha256:41acd81cf50a",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24501,6 +27255,33 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "怎樣承事一切諸如來？",
+            "colloquial_translation": "怎樣侍奉所有的佛？",
+            "dharma_analysis": "第三問：承事如來。由利生嚴土更問事佛，福智資糧之一大宗。承事者，供養聽法、依教而行之謂。承事諸佛亦所以成就教化之資。事佛即所以資道。",
+            "terms": [
+              {
+                "term": "承事",
+                "explanation": "恭敬侍奉。"
+              },
+              {
+                "term": "如來",
+                "explanation": "佛的稱號，乘真如之道而來成正覺者。"
+              },
+              {
+                "term": "供養",
+                "explanation": "以財物或如法修行奉獻於三寶尊長。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24508,7 +27289,7 @@
       "sentence_id": "T10n0279_072_p0044_s006",
       "source_text": "云何修行一切佛法？」",
       "source_hash": "sha256:a3e2988232da",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24559,6 +27340,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "怎樣修行一切佛法？」",
+            "colloquial_translation": "怎樣修學一切佛法？」",
+            "dharma_analysis": "第四問：修行佛法。四問始於化生、終於修法，涵蓋利他與自行。問既具足，指示亦畢。四問之後夜神指授方法畢。善財當依次諮問。四問既具，行門大備。",
+            "terms": [
+              {
+                "term": "佛法",
+                "explanation": "佛所說所證之法。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24566,7 +27366,7 @@
       "sentence_id": "T10n0279_072_p0045_s001",
       "source_text": "時，善財童子頂禮其足，遶無數匝，慇懃瞻仰，辭退而去。",
       "source_hash": "sha256:bedc87e6cc96",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24621,6 +27421,25 @@
               }
             ]
           }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "當時，善財童子頭面頂禮她的雙足，繞行無數圈，殷勤恭敬地瞻仰，然後辭別退下離去。",
+            "colloquial_translation": "於是善財童子頂禮夜神的腳，繞了很多圈，恭敬地仰望著，然後告辭離開。",
+            "dharma_analysis": "敘辭別之儀：頂足、繞行、瞻仰、辭退。禮敬之至而後行，學者受教不可草草。瞻仰者依戀不捨之意，辭退者依教前行之行。參訪之禮每友皆然，不因熟習而疏。",
+            "terms": [
+              {
+                "term": "瞻仰",
+                "explanation": "恭敬仰望。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -24628,7 +27447,7 @@
       "sentence_id": "T10n0279_072_p0046_s001",
       "source_text": "大方廣佛華嚴經卷第七十二",
       "source_hash": "sha256:402168662711",
-      "active_version_id": "v3_muse_1",
+      "active_version_id": "v4_claude_1",
       "locked_by_human": false,
       "versions": [
         {
@@ -24675,6 +27494,25 @@
               {
                 "term": "卷第七十二",
                 "explanation": "八十卷本的卷次編號：卷指經文分卷，第七十二標示本卷在全經中的次序，卷末題名以此標示本卷文句至此結束。"
+              }
+            ]
+          }
+        },
+        {
+          "version_id": "v4_claude_1",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "prompt_version": "v4.1",
+          "referenced_masters": [],
+          "created_at": "2026-12-27T06:01:10+08:00",
+          "content": {
+            "literal_translation": "以上是《大方廣佛華嚴經》卷第七十二。",
+            "colloquial_translation": "《大方廣佛華嚴經》第七十二卷。",
+            "dharma_analysis": "此是卷末題名，標此卷至此而終。經分卷帙以便受持讀誦，題名記卷次。此題屬經本體例，非夜神之語。卷次題記至此，下卷另起。讀者至此可稍作回顧。",
+            "terms": [
+              {
+                "term": "大方廣佛華嚴經",
+                "explanation": "本經名。"
               }
             ]
           }
