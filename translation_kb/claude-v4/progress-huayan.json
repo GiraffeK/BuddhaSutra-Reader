@@ -2,10 +2,10 @@
  "sutra_id": "T10n0279",
  "sutra_name": "大方廣佛華嚴經",
  "version_id": "v4_claude_1",
- "state": "awaiting_verdict",
- "current_segment": "91",
+ "state": "working",
+ "current_segment": "92",
  "queue_note": "Claude 佇列：妙法蓮華經完成後接大方廣佛華嚴經（使用者 2026-12-24 22:36 定案；2026-12-25 04:44 裁示等補完澄觀《鈔》摘錄再開工，摘錄已補完、任務包本機備妥）；驗收節奏第一輪單段驗品質、之後 10 段一輪（2026-12-24 附條件同意、量測成立）；開工由開工訊息觸發，未收到開工訊息前不得處理本經任何批次；主輔分工 2026-12-25 04:58 使用者定案：澄觀《疏》＋《鈔》與憨山《綱要》雙主註，李通玄合論降輔參",
- "last_msg_read": "109",
+ "last_msg_read": "110",
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -134,6 +134,12 @@
     "actual_effort": "High",
     "reported_at_segment_start": "2026-12-27T03:47:36+08:00 接 msg-109 並返工開工時查得 claude-sonnet-5-6 / high，相符",
     "reported_at_upload": "2026-12-27T03:50:25+08:00 上傳前再查 claude-sonnet-5-6 / high，相符；無模型切換"
+   },
+   {
+    "segment": 92,
+    "actual_model": "Sonnet 5.6",
+    "actual_effort": "High",
+    "reported_at_segment_start": "2026-12-27T03:56:51+08:00 接 msg-110 並開工第92段時查得 claude-sonnet-5-6 / high，相符"
    }
   ]
  },
@@ -1692,7 +1698,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "submitted",
+   "status": "passed",
    "report": {
     "counts": "300 句；引據 13 條；有引據句 12；insufficient_excerpt 288 句；無引據歸屬 0 句（gate2 歸屬語詞表與 attribution_gate 雙查）",
     "round": {
@@ -1731,7 +1737,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "submitted",
+   "status": "passed",
    "report": {
     "counts": "300 句；引據 5 條；有引據句 5；insufficient_excerpt 295 句；無引據歸屬 0 句（gate2 歸屬語詞表與 attribution_gate 雙查）"
    }
@@ -1744,7 +1750,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "submitted",
+   "status": "passed",
    "report": {
     "counts": "300 句；引據 3 條；有引據句 3；insufficient_excerpt 297 句；無引據歸屬 0 句（gate2 歸屬語詞表與 attribution_gate 雙查）"
    }
@@ -1757,7 +1763,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "submitted",
+   "status": "passed",
    "report": {
     "counts": "300 句；引據 1 條；有引據句 1；insufficient_excerpt 299 句；無引據歸屬 0 句（gate2 歸屬語詞表與 attribution_gate 雙查）"
    }
@@ -1770,7 +1776,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "submitted",
+   "status": "passed",
    "report": {
     "counts": "300 句；引據 41 條；有引據句 36；insufficient_excerpt 264 句；無引據歸屬 0 句（gate2 歸屬語詞表與 attribution_gate 雙查）"
    }
@@ -1783,7 +1789,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "submitted",
+   "status": "passed",
    "report": {
     "counts": "300 句；引據 30 條；有引據句 24；insufficient_excerpt 276 句；無引據歸屬 0 句（gate2 歸屬語詞表與 attribution_gate 雙查）"
    }
@@ -1796,7 +1802,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "submitted",
+   "status": "passed",
    "report": {
     "counts": "300 句；引據 18 條；有引據句 11；insufficient_excerpt 289 句；無引據歸屬 0 句（gate2 歸屬語詞表與 attribution_gate 雙查）"
    }
@@ -1809,7 +1815,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "submitted",
+   "status": "passed",
    "report": {
     "counts": "300 句；引據 10 條；有引據句 8；insufficient_excerpt 292 句；無引據歸屬 0 句（gate2 歸屬語詞表與 attribution_gate 雙查）",
     "rework_msg109": {
@@ -1840,7 +1846,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "submitted",
+   "status": "passed",
    "report": {
     "counts": "300 句；引據 5 條；有引據句 4；insufficient_excerpt 296 句；無引據歸屬 0 句（gate2 歸屬語詞表與 attribution_gate 雙查）"
    }
@@ -1853,7 +1859,7 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "submitted",
+   "status": "passed",
    "report": {
     "counts": "300 句；引據 14 條；有引據句 9；insufficient_excerpt 291 句；無引據歸屬 0 句（gate2 歸屬語詞表與 attribution_gate 雙查）"
    }
@@ -18369,15 +18375,15 @@
   }
  },
  "status": {
-  "segment": "第82-91段返工第1764批",
+  "state": "working",
+  "segment": "第92段",
+  "batches_done": "1-1820 已通過；第92段（1821-1833）開工",
+  "waiting_for": "",
   "question": "",
-  "updated_at": "2026-12-27T03:50:25+08:00",
+  "updated_at": "2026-12-27T03:56:51+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
-  },
-  "state": "waiting_verdict",
-  "batches_done": "1621-1820 已上傳（1764 返工重傳）",
-  "waiting_for": "第1764批複驗裁決（第110號起）"
+  }
  }
 }
