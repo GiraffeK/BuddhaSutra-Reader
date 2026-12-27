@@ -353,7 +353,7 @@ def build_manual() -> None:
     doc.add_h2("A. Google Gemini API Key 申請步驟（約 2 分鐘，完全免費）")
     doc.add_bullet("步驟 1：", "開啟 Google AI Studio 金鑰頁面：https://aistudio.google.com/app/apikey（需先登入您的 Google／Gmail 帳號）。")
     doc.add_bullet("步驟 2：", "點選頁面上的「Create API key（建立 API 金鑰）」，依畫面提示選擇建立於新專案（或現有專案）。")
-    doc.add_bullet("步驟 3：", "畫面會產生一串以「AIzaSy」開頭的英數代碼，點右側「複製」按鈕。")
+    doc.add_bullet("步驟 3：", "畫面會產生一串以「AQ.」開頭的新金鑰（舊金鑰為「AIzaSy」開頭），點右側「複製」按鈕。")
     doc.add_bullet("步驟 4：", "回到本系統，點右上角「⚙️ 設定」→「🤖 引擎」→ 選「✨ Gemini API」→ 貼入金鑰並按「儲存 Gemini 金鑰」（可按「測試連線」確認綠燈）。")
     doc.add_callout(
         "💡 Gemini 免費層額度小常識",
