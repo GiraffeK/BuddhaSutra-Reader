@@ -1,0 +1,565 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T12n0374",
+ "sutra_name": "大般涅槃經",
+ "batch_no": 201,
+ "segment": 11,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T12n0374_008_p0418_s006",
+  "T12n0374_008_p0418_s020"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "niepan-20261227",
+ "sentences": [
+  {
+   "sentence_id": "T12n0374_008_p0418_s006",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "時王問言：『汝言刀者，何處得耶？",
+   "prev_source": "傍人聞之，收至王所。",
+   "next_source": "』是人具以上事答王：『王今設使屠割臣身，分張手足，欲得刀者，實不可得。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s402",
+    "south_fascicle": 8,
+    "south_text": "時王問言：『汝言刀者，可以示我。",
+    "anchor_distance_chars": 6,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s007",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "』是人具以上事答王：『王今設使屠割臣身，分張手足，欲得刀者，實不可得。",
+   "prev_source": "時王問言：『汝言刀者，何處得耶？",
+   "next_source": "臣與王子素為親厚，先與一處，雖曾眼見，乃至不敢以手𢴤觸，況當故取？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p0907",
+     "paragraph_ref_range": [
+      "T37n1764_004_p0907",
+      "T37n1764_004_p0907"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p0907",
+       "text": "「時王問」下喻聖徵情。於中，初先自徵己心，「即問臣」下傍推他人。前徵自中，文別有三：一問得處，彼具答之；二問刀相，彼具答之；三王聞怪笑。初中先問，答有四句：初言「是人具以上答」，正答見處；二「王今設」下明今實無，於現身中總別推求，我不可得，故言「設使屠割臣身，分張手足，刀不可得」；三「臣與王」下重辨見處，名聞為見；四「乃至」下重明現在無之所以，乃至不敢解心撑觸，況當證取？為是現無。此初段竟。",
+       "hits": 9
+      }
+     ],
+     "panshi_text": "「時王問」下喻聖徵情。於中，初先自徵己心，「即問臣」下傍推他人。前徵自中，文別有三：一問得處，彼具答之；二問刀相，彼具答之；三王聞怪笑。初中先問，答有四句：初言「是人具以上答」，正答見處；二「王今設」下明今實無，於現身中總別推求，我不可得，故言「設使屠割臣身，分張手足，刀不可得」；三「臣與王」下重辨見處，名聞為見；四「乃至」下重明現在無之所以，乃至不敢解心撑觸，況當證取？為是現無。此初段竟。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s403",
+    "south_fascicle": 8,
+    "south_text": "』是人具以上事答王：『王今設使屠割臣身、分裂手足，欲得刀者實不可得。",
+    "anchor_distance_chars": 4,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s008",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "臣與王子素為親厚，先與一處，雖曾眼見，乃至不敢以手𢴤觸，況當故取？",
+   "prev_source": "』是人具以上事答王：『王今設使屠割臣身，分張手足，欲得刀者，實不可得。",
+   "next_source": "』王復問言：『卿見刀時，相貌何類？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "guanding_niepan_shu",
+     "master_name": "隋・灌頂《大般涅槃經疏》",
+     "commentary_id": "T38n1767",
+     "role": "主註（判釋權威；原依南本，文字大同，歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T38n1767_011_p0245",
+     "paragraph_ref_range": [
+      "T38n1767_011_p0245",
+      "T38n1767_011_p0245"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T38n1767_011_p0245",
+       "text": "曰「讇」，言寱者，《典誥》囈字。「旁人聞」下，第二聲聞施化。應具論四果，文略，闕第三王。初王是初果。私謂：餘子之言，可兼二三。舊即旁人譬機，機將是人，是感初果，故言收之。興皇云：旁人是五方便似解，王是初果真解。似伏真斷破彼我見，言至王所。眾生對初果，義言君臣。屠割者，譬分析五眾求我叵得。曾稟此法，故言素為親厚。能化所化既非異轍，故言一處。眼見譬聞慧，手觸譬思慧，取譬修慧。並不得思修，故言不敢手觸，況當故取。羊角者，邪曲計我。欣笑譬悲慘。未欲破此邪計，故言隨意去。尋立餘子，即二果施化。次第四王即四果。「却後」下，是第三如來施化。但是前逃菩薩，今還成佛。數時者數耳。唯明無我不言真我者，望下文合中應有說我教也。優鉢羅華者，婆羅門計神白色。羊角者，剎利神色黃。火聚者，毘舍神赤。黑蛇者，首陀神黑。「善男子」合譬，還合三譬。譬云有一好刀，合云說我真相。譬云持是淨刀逃至他國，合云說已捨去。「聲聞緣覺」下，合前第二四果施化。「為斷如是」下，合第三。如來施化又二：先明無我之教，正是合前。「善男子」下，第二更明真我之教。前譬中無，但有其義。「善男子若有凡夫」下，第三結成答意，在文可見。",
+       "hits": 4
+      }
+     ],
+     "panshi_text": "曰「讇」，言寱者，《典誥》囈字。「旁人聞」下，第二聲聞施化。應具論四果，文略，闕第三王。初王是初果。私謂：餘子之言，可兼二三。舊即旁人譬機，機將是人，是感初果，故言收之。興皇云：旁人是五方便似解，王是初果真解。似伏真斷破彼我見，言至王所。眾生對初果，義言君臣。屠割者，譬分析五眾求我叵得。曾稟此法，故言素為親厚。能化所化既非異轍，故言一處。眼見譬聞慧，手觸譬思慧，取譬修慧。並不得思修，故言不敢手觸，況當故取。羊角者，邪曲計我。欣笑譬悲慘。未欲破此邪計，故言隨意去。尋立餘子，即二果施化。次第四王即四果。「却後」下，是第三如來施化。但是前逃菩薩，今還成佛。數時者數耳。唯明無我不言真我者，望下文合中應有說我教也。優鉢羅華者，婆羅門計神白色。羊角者，剎利神色黃。火聚者，毘舍神赤。黑蛇者，首陀神黑。「善男子」合譬，還合三譬。譬云有一好刀，合云說我真相。譬云持是淨刀逃至他國，合云說已捨去。「聲聞緣覺」下，合前第二四果施化。「為斷如是」下，合第三。如來施化又二：先明無我之教，正是合前。「善男子」下，第二更明真我之教。前譬中無，但有其義。「善男子若有凡夫」下，第三結成答意，在文可見。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s404",
+    "south_fascicle": 8,
+    "south_text": "臣與王子素為親厚，先共一處雖曾眼見，乃至不敢以手掁觸，況當故取？",
+    "anchor_distance_chars": 3,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s009",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "』王復問言：『卿見刀時，相貌何類？",
+   "prev_source": "臣與王子素為親厚，先與一處，雖曾眼見，乃至不敢以手𢴤觸，況當故取？",
+   "next_source": "』答言：『大王！臣所見者，如羖羊角。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s405",
+    "south_fascicle": 8,
+    "south_text": "』王復問言：『卿所見刀，相貌何類？",
+    "anchor_distance_chars": 2,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s010",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "』答言：『大王！臣所見者，如羖羊角。",
+   "prev_source": "』王復問言：『卿見刀時，相貌何類？",
+   "next_source": "』王聞是已，欣然而笑語言：『汝今隨意所至，莫生憂怖，我庫藏中都無是刀，況汝乃於王子邊見？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s406",
+    "south_fascicle": 8,
+    "south_text": "』答言：『大王！臣所見者如羖羊角。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s011",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "』王聞是已，欣然而笑語言：『汝今隨意所至，莫生憂怖，我庫藏中都無是刀，況汝乃於王子邊見？",
+   "prev_source": "』答言：『大王！臣所見者，如羖羊角。",
+   "next_source": "』時王即問諸群臣言：『汝等曾見如是刀不？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p0909",
+     "paragraph_ref_range": [
+      "T37n1764_004_p0909",
+      "T37n1764_004_p0909"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p0909",
+       "text": "第三段中，初聞怪笑，「語言」已下知虛放捨，知彼凡夫所說之我有名無實，假名不實，不須窮斷，是故語言「隨意所至」。彼至何處？至於世俗假名法中，假名之我一切皆虛，不須徵斷，故復告言「莫生憂怖」。「我庫藏」下辨理呵情，謂於聲聞法藏之中都無有我，何處當於菩薩邊聞？",
+       "hits": 5
+      }
+     ],
+     "panshi_text": "第三段中，初聞怪笑，「語言」已下知虛放捨，知彼凡夫所說之我有名無實，假名不實，不須窮斷，是故語言「隨意所至」。彼至何處？至於世俗假名法中，假名之我一切皆虛，不須徵斷，故復告言「莫生憂怖」。「我庫藏」下辨理呵情，謂於聲聞法藏之中都無有我，何處當於菩薩邊聞？",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s407",
+    "south_fascicle": 8,
+    "south_text": "』王聞是已，欣然而笑，語言：『汝今隨意所至莫生憂怖，我庫藏中都無是刀，況汝乃於王子邊見？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s012",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "』時王即問諸群臣言：『汝等曾見如是刀不？",
+   "prev_source": "』王聞是已，欣然而笑語言：『汝今隨意所至，莫生憂怖，我庫藏中都無是刀，況汝乃於王子邊見？",
+   "next_source": "』言已崩背。尋立餘子紹繼王位，復問輔臣：『卿等曾於官藏之中見是刀不？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s408",
+    "south_fascicle": 8,
+    "south_text": "』時王即問諸群臣言：『汝等曾見如是刀不？",
+    "anchor_distance_chars": 2,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s013",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "』言已崩背。尋立餘子紹繼王位，復問輔臣：『卿等曾於官藏之中見是刀不？",
+   "prev_source": "』時王即問諸群臣言：『汝等曾見如是刀不？",
+   "next_source": "』諸臣答言：『臣等曾見。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p0910",
+     "paragraph_ref_range": [
+      "T37n1764_004_p0910",
+      "T37n1764_004_p0910"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p0910",
+       "text": "上來自徵，下推他人。傍問他人見我以不名「問群臣」，「汝見刀不」推窮未竟，須陀心謝名「已崩背」。「尋立」已下明第二果徵情驗實，二果心現名「立餘子紹繼王位」，斯陀含果從前習生故名為子。聖智現前，統攝諸德，咸來歸屬，名紹王位。「復問」已下徵情責實，但問他人，文別有三：一問見不，彼答言見；二問見相，彼具答之；三王聞怪責，故言「何處有是相刀」。「次第」已下明後二果徵情責實，總舉而已。",
+       "hits": 7
+      }
+     ],
+     "panshi_text": "上來自徵，下推他人。傍問他人見我以不名「問群臣」，「汝見刀不」推窮未竟，須陀心謝名「已崩背」。「尋立」已下明第二果徵情驗實，二果心現名「立餘子紹繼王位」，斯陀含果從前習生故名為子。聖智現前，統攝諸德，咸來歸屬，名紹王位。「復問」已下徵情責實，但問他人，文別有三：一問見不，彼答言見；二問見相，彼具答之；三王聞怪責，故言「何處有是相刀」。「次第」已下明後二果徵情責實，總舉而已。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s410",
+    "south_fascicle": 8,
+    "south_text": "復問群臣：『汝等曾於官庫藏中見是刀不？",
+    "anchor_distance_chars": 9,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s014",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "』諸臣答言：『臣等曾見。",
+   "prev_source": "』言已崩背。尋立餘子紹繼王位，復問輔臣：『卿等曾於官藏之中見是刀不？",
+   "next_source": "』覆復問言：『其狀何似？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s411",
+    "south_fascicle": 8,
+    "south_text": "』諸臣答言：『臣等曾見。",
+    "anchor_distance_chars": 5,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s015",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "』覆復問言：『其狀何似？",
+   "prev_source": "』諸臣答言：『臣等曾見。",
+   "next_source": "』答言：『大王！如羖羊角。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s412",
+    "south_fascicle": 8,
+    "south_text": "』又復問言：『其狀何似？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s016",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "』答言：『大王！如羖羊角。",
+   "prev_source": "』覆復問言：『其狀何似？",
+   "next_source": "』王言：『我官藏中，何處當有如是相刀？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s413",
+    "south_fascicle": 8,
+    "south_text": "』答言：『大王！如羖羊角。",
+    "anchor_distance_chars": 5,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s017",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "』王言：『我官藏中，何處當有如是相刀？",
+   "prev_source": "』答言：『大王！如羖羊角。",
+   "next_source": "』次第四王，皆悉撿挍，求索不得。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s414",
+    "south_fascicle": 8,
+    "south_text": "』王言：『我庫藏中何緣當有如是相刀？",
+    "anchor_distance_chars": 1,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s018",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "』次第四王，皆悉撿挍，求索不得。",
+   "prev_source": "』王言：『我官藏中，何處當有如是相刀？",
+   "next_source": "却後數時，先逃王子，從他國還，來至本土，復得為王。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s415",
+    "south_fascicle": 8,
+    "south_text": "』次第四王皆悉撿校，求索不得。",
+    "anchor_distance_chars": 2,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s019",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "却後數時，先逃王子，從他國還，來至本土，復得為王。",
+   "prev_source": "』次第四王，皆悉撿挍，求索不得。",
+   "next_source": "既登王位，復問諸臣：『汝見刀不？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p0911",
+     "paragraph_ref_range": [
+      "T37n1764_004_p0911",
+      "T37n1764_004_p0902"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p0911",
+       "text": "上來第四四果責實，自下第五喻聖復化辨邪異正。待此眾生道機熟時，先去菩薩還來現化，名「後數時」。先逃王子從他國還，來至本土，成佛度人，名「得為王」。「既登」已下徵情責實。文還有三：一問見不，彼答言見。二問見相，彼具答之。但諸眾生計我非一，故今答者種種不同。三王聞怪笑，「卿等不見」辨邪異正。",
+       "hits": 12
+      },
+      {
+       "paragraph_ref": "T37n1764_004_p0902",
+       "text": "前中，先喻，後合顯法。喻文有五：一菩薩過去宣說真我眾生得聞喻、二「王子後時捉持是」下遷化他土喻、三「於是貧人後於他」下尋名妄執喻、四「傍人聞」下聲聞四果徵情責實喻、五「先逃王子從他國」下聖復本化辨邪異正喻。",
+       "hits": 4
+      }
+     ],
+     "panshi_text": "上來第四四果責實，自下第五喻聖復化辨邪異正。待此眾生道機熟時，先去菩薩還來現化，名「後數時」。先逃王子從他國還，來至本土，成佛度人，名「得為王」。「既登」已下徵情責實。文還有三：一問見不，彼答言見。二問見相，彼具答之。但諸眾生計我非一，故今答者種種不同。三王聞怪笑，「卿等不見」辨邪異正。\n前中，先喻，後合顯法。喻文有五：一菩薩過去宣說真我眾生得聞喻、二「王子後時捉持是」下遷化他土喻、三「於是貧人後於他」下尋名妄執喻、四「傍人聞」下聲聞四果徵情責實喻、五「先逃王子從他國」下聖復本化辨邪異正喻。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s416",
+    "south_fascicle": 8,
+    "south_text": "「却後數時，先逃王子從他國還歸其本土，復得為王。",
+    "anchor_distance_chars": 4,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_008_p0418_s020",
+   "fascicle": 8,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "既登王位，復問諸臣：『汝見刀不？",
+   "prev_source": "却後數時，先逃王子，從他國還，來至本土，復得為王。",
+   "next_source": "』答言：『大王！臣等皆見。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p0910",
+     "paragraph_ref_range": [
+      "T37n1764_004_p0910",
+      "T37n1764_004_p0910"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p0910",
+       "text": "上來自徵，下推他人。傍問他人見我以不名「問群臣」，「汝見刀不」推窮未竟，須陀心謝名「已崩背」。「尋立」已下明第二果徵情驗實，二果心現名「立餘子紹繼王位」，斯陀含果從前習生故名為子。聖智現前，統攝諸德，咸來歸屬，名紹王位。「復問」已下徵情責實，但問他人，文別有三：一問見不，彼答言見；二問見相，彼具答之；三王聞怪責，故言「何處有是相刀」。「次第」已下明後二果徵情責實，總舉而已。",
+       "hits": 3
+      }
+     ],
+     "panshi_text": "上來自徵，下推他人。傍問他人見我以不名「問群臣」，「汝見刀不」推窮未竟，須陀心謝名「已崩背」。「尋立」已下明第二果徵情驗實，二果心現名「立餘子紹繼王位」，斯陀含果從前習生故名為子。聖智現前，統攝諸德，咸來歸屬，名紹王位。「復問」已下徵情責實，但問他人，文別有三：一問見不，彼答言見；二問見相，彼具答之；三王聞怪責，故言「何處有是相刀」。「次第」已下明後二果徵情責實，總舉而已。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_008_p0008_s417",
+    "south_fascicle": 8,
+    "south_text": "既登王位，復問諸臣：『汝見刀不？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  }
+ ],
+ "pack_note": "底本大般涅槃經北本 T12n0374（北涼曇無讖譯）；主註隋・灌頂《大般涅槃經疏》管判釋權威，輔註隋・慧遠《大般涅槃經義記》權威核對（二註原依南本，文字大同；歸屬須逐條回對本句摘錄原文，點名寫書名全稱，兩家引文不得互換歸屬）。南本 T12n0375 對位句僅供異文、譯語、品目分合參照判讀：不作譯文底本、不作歸屬引據來源；法義引用南本處須明示「南本作…」屬版本考，不得掛古大德歸屬；南本無對位（south_alignment 為 null）不得硬配、不得臆測南本文字。無引據不得掛歸屬（含「依疏／疏謂／疏分／依鈔」類語），摘錄無判釋句標 insufficient_excerpt、法義只作承前定位。列舉第一次窮舉：法數總名本經第一次出現逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯；列舉自檢逐項列明、不得模板填空。不給舊譯文。"
+}
