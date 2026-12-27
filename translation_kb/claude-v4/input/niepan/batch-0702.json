@@ -1,0 +1,542 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T12n0374",
+ "sutra_name": "大般涅槃經",
+ "batch_no": 702,
+ "segment": 36,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T12n0374_028_p1394_s006",
+  "T12n0374_028_p1395_s012"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "niepan-20261227",
+ "sentences": [
+  {
+   "sentence_id": "T12n0374_028_p1394_s006",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "有人心不細，行不正實。",
+   "prev_source": "有人心細，行亦正實。",
+   "next_source": "是初二種，云何可知？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s059",
+    "south_fascicle": 26,
+    "south_text": "如先所說菴羅菓喻四種人等，有人行細心不正實、有人心細行不正實、有人心細行亦正實、有人心不細行不正實。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1394_s007",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "是初二種，云何可知？",
+   "prev_source": "有人心不細，行不正實。",
+   "next_source": "如佛所說，雖依是二，不可得知。」",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_008_p2688",
+     "paragraph_ref_range": [
+      "T37n1764_008_p2688",
+      "T37n1764_008_p2688"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_008_p2688",
+       "text": "自下第三教見佛行。師子先問「如先所說菴羅果喻四種人」等，牒佛上言。「有人行細心不實」等，辯前四人。「是初二種云何可知」就之為問。「如佛所說雖依是二不可得知」重牒徵問。如佛所說四種人中，雖依是二，不可知也。",
+       "hits": 5
+      }
+     ],
+     "panshi_text": "自下第三教見佛行。師子先問「如先所說菴羅果喻四種人」等，牒佛上言。「有人行細心不實」等，辯前四人。「是初二種云何可知」就之為問。「如佛所說雖依是二不可得知」重牒徵問。如佛所說四種人中，雖依是二，不可知也。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s060",
+    "south_fascicle": 26,
+    "south_text": "是初二種云何可知？",
+    "anchor_distance_chars": 4,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1394_s008",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "如佛所說，雖依是二，不可得知。」",
+   "prev_source": "是初二種，云何可知？",
+   "next_source": "佛言：「善哉，善哉！",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_008_p2688",
+     "paragraph_ref_range": [
+      "T37n1764_008_p2688",
+      "T37n1764_008_p2688"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_008_p2688",
+       "text": "自下第三教見佛行。師子先問「如先所說菴羅果喻四種人」等，牒佛上言。「有人行細心不實」等，辯前四人。「是初二種云何可知」就之為問。「如佛所說雖依是二不可得知」重牒徵問。如佛所說四種人中，雖依是二，不可知也。",
+       "hits": 9
+      }
+     ],
+     "panshi_text": "自下第三教見佛行。師子先問「如先所說菴羅果喻四種人」等，牒佛上言。「有人行細心不實」等，辯前四人。「是初二種云何可知」就之為問。「如佛所說雖依是二不可得知」重牒徵問。如佛所說四種人中，雖依是二，不可知也。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s061",
+    "south_fascicle": 26,
+    "south_text": "如佛所說，唯依是二，不可得知。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1395_s001",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "佛言：「善哉，善哉！",
+   "prev_source": "如佛所說，雖依是二，不可得知。」",
+   "next_source": "善男子！菴羅果喻二種人等，實難可知。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_001_p0208",
+     "paragraph_ref_range": [
+      "T37n1764_001_p0208",
+      "T37n1764_001_p0208"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_001_p0208",
+       "text": "上來第三純陀因試自顯己解，自下第四文殊述歎堅其常解。文殊歎言「善哉善哉」是總歎也。下別歎之。別中，初先約貧女喻反歎純陀，「汝今已作長壽因緣」，歎其所成，「能知如來是常法」等，歎其所解是常，總也。「不變無為」，是其別也。離細生滅名不變易，離麁分段名曰無為。亦可如來真身無生名曰無為，以無終滅說為不變。下復約前火人之喻反歎純陀，「汝今如是善覆如來有為相」等，歎其所說。於中先法、後以喻帖。「以是善心生忉利」下，歎其所得。於中先喻，「汝亦」下合，「汝亦如是善覆有為」，合前以是善心言也。「必定當得三十二相」，合生忉利。「八十種好」，合為梵王。「十八不共無量壽命」，合為輪王。「不在生死」，合不生惡。「常受安樂」，合常受樂。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "上來第三純陀因試自顯己解，自下第四文殊述歎堅其常解。文殊歎言「善哉善哉」是總歎也。下別歎之。別中，初先約貧女喻反歎純陀，「汝今已作長壽因緣」，歎其所成，「能知如來是常法」等，歎其所解是常，總也。「不變無為」，是其別也。離細生滅名不變易，離麁分段名曰無為。亦可如來真身無生名曰無為，以無終滅說為不變。下復約前火人之喻反歎純陀，「汝今如是善覆如來有為相」等，歎其所說。於中先法、後以喻帖。「以是善心生忉利」下，歎其所得。於中先喻，「汝亦」下合，「汝亦如是善覆有為」，合前以是善心言也。「必定當得三十二相」，合生忉利。「八十種好」，合為梵王。「十八不共無量壽命」，合為輪王。「不在生死」，合不生惡。「常受安樂」，合常受樂。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s062",
+    "south_fascicle": 26,
+    "south_text": "」佛言：「善哉，善哉。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1395_s002",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "善男子！菴羅果喻二種人等，實難可知。",
+   "prev_source": "佛言：「善哉，善哉！",
+   "next_source": "以難知故，我經中說，當與共住；",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s063",
+    "south_fascicle": 26,
+    "south_text": "善男子！菴羅果喻二種人等實難可知。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1395_s003",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "以難知故，我經中說，當與共住；",
+   "prev_source": "善男子！菴羅果喻二種人等，實難可知。",
+   "next_source": "住若不知，當與久處；",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_009_p3291",
+     "paragraph_ref_range": [
+      "T37n1764_009_p3291",
+      "T37n1764_008_p2631"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_009_p3291",
+       "text": "下就治斷辨正異邪。句別有四：一就斷業呵邪顯正。「仁者若以斷業得脫，一切聖人不得解脫」舉以示過。「何以」下釋。眾生過去業行廣多無有始終，若以苦行受之無盡，故無脫理。二「是故我」下辨正異邪。是業廣多受叵盡故我說修道，是道能遮無始終業故得解脫。三就苦身呵邪顯正。「仁者若受苦行得道，一切畜生悉應得道」。四「是故」下，辨正異邪。初先法說，「是受苦行無得道故，先當調心不調伏身」。次以喻顯，「以應調心不調身故，我經中說當斫伐林莫斫伐樹」。心過寬通，事等如林。身過局別，相似於樹。舉通收別，故應伐林；別不攝通，故不伐樹。「何以」下釋。從林生怖故應伐林，不從樹生故不伐樹。盜賊依林，名林生怖。下合可知。上來須跋舉他所說，如來對破。",
+       "hits": 3
+      },
+      {
+       "paragraph_ref": "T37n1764_008_p2631",
+       "text": "自下第三明其不見，先舉昔說明緣甚深，眾生不見，「以何義」下釋顯不見。前中初言「以是義」者，以是因緣從緣轉變為因、為果，體性常恒，非因果故。「我經中說甚深甚深無知無見」，於中四句：十二因緣「甚深甚深」為第一句，直嘆法深，明凡二乘不見所由；「無知無見，不可思惟」為第二句，明凡不見；「乃是諸佛菩薩境界」為第三句，寄人顯深；「非諸聲聞緣覺所及」為第四句，明小不見。此舉昔說。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "下就治斷辨正異邪。句別有四：一就斷業呵邪顯正。「仁者若以斷業得脫，一切聖人不得解脫」舉以示過。「何以」下釋。眾生過去業行廣多無有始終，若以苦行受之無盡，故無脫理。二「是故我」下辨正異邪。是業廣多受叵盡故我說修道，是道能遮無始終業故得解脫。三就苦身呵邪顯正。「仁者若受苦行得道，一切畜生悉應得道」。四「是故」下，辨正異邪。初先法說，「是受苦行無得道故，先當調心不調伏身」。次以喻顯，「以應調心不調身故，我經中說當斫伐林莫斫伐樹」。心過寬通，事等如林。身過局別，相似於樹。舉通收別，故應伐林；別不攝通，故不伐樹。「何以」下釋。從林生怖故應伐林，不從樹生故不伐樹。盜賊依林，名林生怖。下合可知。上來須跋舉他所說，如來對破。\n自下第三明其不見，先舉昔說明緣甚深，眾生不見，「以何義」下釋顯不見。前中初言「以是義」者，以是因緣從緣轉變為因、為果，體性常恒，非因果故。「我經中說甚深甚深無知無見」，於中四句：十二因緣「甚深甚深」為第一句，直嘆法深，明凡二乘不見所由；「無知無見，不可思惟」為第二句，明凡不見；「乃是諸佛菩薩境界」為第三句，寄人顯深；「非諸聲聞緣覺所及」為第四句，明小不見。此舉昔說。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s064",
+    "south_fascicle": 26,
+    "south_text": "以難知故，我經中說當與共住；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1395_s004",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "住若不知，當與久處；",
+   "prev_source": "以難知故，我經中說，當與共住；",
+   "next_source": "久處不知，當以智慧；",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s065",
+    "south_fascicle": 26,
+    "south_text": "住若不知，當與久處；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1395_s005",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "久處不知，當以智慧；",
+   "prev_source": "住若不知，當與久處；",
+   "next_source": "智若不知，當深觀察；",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s066",
+    "south_fascicle": 26,
+    "south_text": "久處不知，當以智慧；",
+    "anchor_distance_chars": 6,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1395_s006",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "智若不知，當深觀察；",
+   "prev_source": "久處不知，當以智慧；",
+   "next_source": "以觀察故，則知持戒及以破戒。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s067",
+    "south_fascicle": 26,
+    "south_text": "智慧不知，當深觀察；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1395_s007",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "以觀察故，則知持戒及以破戒。",
+   "prev_source": "智若不知，當深觀察；",
+   "next_source": "善男子！具是四事，共住、久處、智慧、觀察，然後得知持戒破戒。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s068",
+    "south_fascicle": 26,
+    "south_text": "以觀察故，則知持戒及以破戒。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1395_s008",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "善男子！具是四事，共住、久處、智慧、觀察，然後得知持戒破戒。",
+   "prev_source": "以觀察故，則知持戒及以破戒。",
+   "next_source": "善男子！戒有二種，持戒亦二：一究竟戒、二不究竟。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_003_p0613",
+     "paragraph_ref_range": [
+      "T37n1764_003_p0613",
+      "T37n1764_003_p0613"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_003_p0613",
+       "text": "下佛教中，「因《大涅槃》則易可知」總教驗法。「云何因」下別教驗法，先問、後辨，汎論驗法、驗說，必依三藏廣教能定是非。驗行必須加以四觀，共住、久處、智慧、觀察，是其四也，共住、久處驗其身行，智慧、觀察驗其心行。身有難知、易覺之別，其易覺者共住即知，共住不練加以久處。心中亦有難、易之別，其易識者慧驗即知，若慧不了加以觀察。准教驗心名為智慧，以理測尋說為觀察。",
+       "hits": 5
+      }
+     ],
+     "panshi_text": "下佛教中，「因《大涅槃》則易可知」總教驗法。「云何因」下別教驗法，先問、後辨，汎論驗法、驗說，必依三藏廣教能定是非。驗行必須加以四觀，共住、久處、智慧、觀察，是其四也，共住、久處驗其身行，智慧、觀察驗其心行。身有難知、易覺之別，其易覺者共住即知，共住不練加以久處。心中亦有難、易之別，其易識者慧驗即知，若慧不了加以觀察。准教驗心名為智慧，以理測尋說為觀察。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s069",
+    "south_fascicle": 26,
+    "south_text": "善男子！具是四事——共住、久處、智慧、觀察——然後得知持戒、破戒。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1395_s009",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "善男子！戒有二種，持戒亦二：一究竟戒、二不究竟。",
+   "prev_source": "善男子！具是四事，共住、久處、智慧、觀察，然後得知持戒破戒。",
+   "next_source": "有人以因緣故受持禁戒，智者當觀是人持戒，為為利養？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s070",
+    "south_fascicle": 26,
+    "south_text": "「善男子！戒有二種，持者亦二：一、究竟，二、不究竟。",
+    "anchor_distance_chars": 6,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1395_s010",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "有人以因緣故受持禁戒，智者當觀是人持戒，為為利養？",
+   "prev_source": "善男子！戒有二種，持戒亦二：一究竟戒、二不究竟。",
+   "next_source": "為究竟持？善男子！",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s072",
+    "south_fascicle": 26,
+    "south_text": "智者當觀：是人持戒，為為利養？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1395_s011",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "為究竟持？善男子！",
+   "prev_source": "有人以因緣故受持禁戒，智者當觀是人持戒，為為利養？",
+   "next_source": "如來戒者無有因緣，是故得名為究竟戒。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s073",
+    "south_fascicle": 26,
+    "south_text": "為究竟持？「善男子！",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_028_p1395_s012",
+   "fascicle": 28,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如來戒者無有因緣，是故得名為究竟戒。",
+   "prev_source": "為究竟持？善男子！",
+   "next_source": "以是義故，菩薩雖為諸惡眾生之所傷害，不生恚礙，是故如來得名成就畢竟持戒、究竟持戒。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_026_p0026_s074",
+    "south_fascicle": 26,
+    "south_text": "如來戒者，無有因緣，是故得名為究竟戒。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  }
+ ],
+ "pack_note": "底本大般涅槃經北本 T12n0374（北涼曇無讖譯）；主註隋・灌頂《大般涅槃經疏》管判釋權威，輔註隋・慧遠《大般涅槃經義記》權威核對（二註原依南本，文字大同；歸屬須逐條回對本句摘錄原文，點名寫書名全稱，兩家引文不得互換歸屬）。南本 T12n0375 對位句僅供異文、譯語、品目分合參照判讀：不作譯文底本、不作歸屬引據來源；法義引用南本處須明示「南本作…」屬版本考，不得掛古大德歸屬；南本無對位（south_alignment 為 null）不得硬配、不得臆測南本文字。無引據不得掛歸屬（含「依疏／疏謂／疏分／依鈔」類語），摘錄無判釋句標 insufficient_excerpt、法義只作承前定位。列舉第一次窮舉：法數總名本經第一次出現逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯；列舉自檢逐項列明、不得模板填空。不給舊譯文。"
+}

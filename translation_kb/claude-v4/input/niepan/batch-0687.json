@@ -1,0 +1,514 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T12n0374",
+ "sutra_name": "大般涅槃經",
+ "batch_no": 687,
+ "segment": 35,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T12n0374_027_p1377_s026",
+  "T12n0374_027_p1377_s040"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "niepan-20261227",
+ "sentences": [
+  {
+   "sentence_id": "T12n0374_027_p1377_s026",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "云何非盡？以其常故。",
+   "prev_source": "得首楞嚴三昧故。",
+   "next_source": "云何非盡非非盡？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s312",
+    "south_fascicle": 25,
+    "south_text": "云何非盡？以其常故。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s027",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "云何非盡非非盡？",
+   "prev_source": "云何非盡？以其常故。",
+   "next_source": "一切盡相斷故。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s313",
+    "south_fascicle": 25,
+    "south_text": "云何非盡非非盡？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s028",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "一切盡相斷故。",
+   "prev_source": "云何非盡非非盡？",
+   "next_source": "云何為因？以了因故。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s314",
+    "south_fascicle": 25,
+    "south_text": "一切盡相斷故。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s029",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "云何為因？以了因故。",
+   "prev_source": "一切盡相斷故。",
+   "next_source": "云何為果？果決定故。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_008_p2698",
+     "paragraph_ref_range": [
+      "T37n1764_008_p2698",
+      "T37n1764_008_p2698"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_008_p2698",
+       "text": "自下第二，舉彼佛性是因非果，對顯涅槃是果非因。於中，初言「是因非果名為佛性」略以標舉。下釋其相，先解「非因生故是因非果」明性非是生因家果，「非沙門果故名非果」明性非是了因家果。「何故名因，以了因故」釋是因也。因有二種：一法佛性、二報佛性。如來藏體是法佛性，於此體上有可出生報佛之義，名報佛性。其法佛性望彼涅槃性淨之果，但是了因而非生因，故下文言「涅槃因者所謂佛性」。佛性之性不生涅槃，云何為了？彼如來藏性是真法，研之則明。從本已來有可顯了，成涅槃義，故名了因。如瓶中燈有可見義，瓶破則見。其報佛性望彼菩提方便之果是其生因，從本已來有可出生菩提之義，故名生因。今從初義。是故說言以了因故佛性是因。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "自下第二，舉彼佛性是因非果，對顯涅槃是果非因。於中，初言「是因非果名為佛性」略以標舉。下釋其相，先解「非因生故是因非果」明性非是生因家果，「非沙門果故名非果」明性非是了因家果。「何故名因，以了因故」釋是因也。因有二種：一法佛性、二報佛性。如來藏體是法佛性，於此體上有可出生報佛之義，名報佛性。其法佛性望彼涅槃性淨之果，但是了因而非生因，故下文言「涅槃因者所謂佛性」。佛性之性不生涅槃，云何為了？彼如來藏性是真法，研之則明。從本已來有可顯了，成涅槃義，故名了因。如瓶中燈有可見義，瓶破則見。其報佛性望彼菩提方便之果是其生因，從本已來有可出生菩提之義，故名生因。今從初義。是故說言以了因故佛性是因。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s315",
+    "south_fascicle": 25,
+    "south_text": "「云何為因？以了因故。",
+    "anchor_distance_chars": 4,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s030",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "云何為果？果決定故。",
+   "prev_source": "云何為因？以了因故。",
+   "next_source": "云何非因非果？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s316",
+    "south_fascicle": 25,
+    "south_text": "云何為果？以決定故。",
+    "anchor_distance_chars": 1,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s031",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "云何非因非果？",
+   "prev_source": "云何為果？果決定故。",
+   "next_source": "以其常故。云何為義？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "guanding_niepan_shu",
+     "master_name": "隋・灌頂《大般涅槃經疏》",
+     "commentary_id": "T38n1767",
+     "role": "主註（判釋權威；原依南本，文字大同，歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T38n1767_026_p0568",
+     "paragraph_ref_range": [
+      "T38n1767_026_p0568",
+      "T38n1767_026_p0568"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T38n1767_026_p0568",
+       "text": "等，非一非二、非共非各，亦如今之持戒修行之人，不可一、不可異，人人各修豈得是一？我解彼解、彼解我解，是故不異。又如五種佛性並不一異，眾生等有豈可異？五種不同豈可一？問：眾生於五佛性中為具幾許？答：盡有盡無。眾生無觀智之了則不能發境，發境之智既無亦無觀境。因既無因，寧別得果及以果果？既無因果，云何非因非果？盡有者，必當得故、從緣現故，故言盡有，今時雖無必當有之。次譬，如文。第二番，難忍辱草譬。若一者，一人修已，餘人亦得。佛答：佛性是一，隨多人修，各各得之，不相妨閡。第三番，問：如多人在路，於後為妨。佛性亦爾，前人修時亦妨後者。佛答者，如路橋醫並是少分，聖道之路則不如是，橋等亦然。第四難，天人六道其相非一，云何共有一佛性耶？佛答：置毒乳中，隨其五味毒能遍殺。佛性亦爾，偏一切處。",
+       "hits": 3
+      }
+     ],
+     "panshi_text": "等，非一非二、非共非各，亦如今之持戒修行之人，不可一、不可異，人人各修豈得是一？我解彼解、彼解我解，是故不異。又如五種佛性並不一異，眾生等有豈可異？五種不同豈可一？問：眾生於五佛性中為具幾許？答：盡有盡無。眾生無觀智之了則不能發境，發境之智既無亦無觀境。因既無因，寧別得果及以果果？既無因果，云何非因非果？盡有者，必當得故、從緣現故，故言盡有，今時雖無必當有之。次譬，如文。第二番，難忍辱草譬。若一者，一人修已，餘人亦得。佛答：佛性是一，隨多人修，各各得之，不相妨閡。第三番，問：如多人在路，於後為妨。佛性亦爾，前人修時亦妨後者。佛答者，如路橋醫並是少分，聖道之路則不如是，橋等亦然。第四難，天人六道其相非一，云何共有一佛性耶？佛答：置毒乳中，隨其五味毒能遍殺。佛性亦爾，偏一切處。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s317",
+    "south_fascicle": 25,
+    "south_text": "云何非因非果？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s032",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "以其常故。云何為義？",
+   "prev_source": "云何非因非果？",
+   "next_source": "悉能攝取義無礙故。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s318",
+    "south_fascicle": 25,
+    "south_text": "以其常故。「云何為義？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s033",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "悉能攝取義無礙故。",
+   "prev_source": "以其常故。云何為義？",
+   "next_source": "云何非義？不可說故。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s319",
+    "south_fascicle": 25,
+    "south_text": "悉能攝取義無礙故。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s034",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "云何非義？不可說故。",
+   "prev_source": "悉能攝取義無礙故。",
+   "next_source": "云何非義非非義？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s320",
+    "south_fascicle": 25,
+    "south_text": "云何非義？不可說故。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s035",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "云何非義非非義？",
+   "prev_source": "云何非義？不可說故。",
+   "next_source": "畢竟空故。云何為字？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_001_p0029",
+     "paragraph_ref_range": [
+      "T37n1764_001_p0029",
+      "T37n1764_001_p0029"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_001_p0029",
+       "text": "所言佛者，標其化主，此翻名覺。覺有兩義：一覺察名覺，如人覺賊；二覺悟名覺，如人睡寤。言覺察者，對煩惱障，煩惱侵害事等如賊，唯聖覺知，不為其害，故名為覺。言覺悟者，對其智障，無明昏寢事等如睡，聖慧一起，朗然大悟，如睡得寤，故名為覺。無明有二：一性結無明，迷覆實性，對除彼故，覺窮自實如來藏性，故名為覺；二事中無知，不了世諦，對除彼故，覺知一切善惡無記三聚之法，故名為覺。故《地持》云「於義饒益聚、非義饒益聚、非義非非義饒益聚平等開覺，故名為佛。」義聚是善、非義不善、非義非非義是其無記，於此悉知，故名覺矣。既能自覺，復能覺他，覺行窮滿，名之為佛。自覺簡凡，覺他簡異聲聞、緣覺，覺行窮滿彰異菩薩，是故獨此偏名為佛。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "所言佛者，標其化主，此翻名覺。覺有兩義：一覺察名覺，如人覺賊；二覺悟名覺，如人睡寤。言覺察者，對煩惱障，煩惱侵害事等如賊，唯聖覺知，不為其害，故名為覺。言覺悟者，對其智障，無明昏寢事等如睡，聖慧一起，朗然大悟，如睡得寤，故名為覺。無明有二：一性結無明，迷覆實性，對除彼故，覺窮自實如來藏性，故名為覺；二事中無知，不了世諦，對除彼故，覺知一切善惡無記三聚之法，故名為覺。故《地持》云「於義饒益聚、非義饒益聚、非義非非義饒益聚平等開覺，故名為佛。」義聚是善、非義不善、非義非非義是其無記，於此悉知，故名覺矣。既能自覺，復能覺他，覺行窮滿，名之為佛。自覺簡凡，覺他簡異聲聞、緣覺，覺行窮滿彰異菩薩，是故獨此偏名為佛。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s321",
+    "south_fascicle": 25,
+    "south_text": "云何非義非非義？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s036",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "畢竟空故。云何為字？",
+   "prev_source": "云何非義非非義？",
+   "next_source": "有名稱故。云何非字？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s322",
+    "south_fascicle": 25,
+    "south_text": "畢竟空故。「云何為字？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s037",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "有名稱故。云何非字？",
+   "prev_source": "畢竟空故。云何為字？",
+   "next_source": "名無名故。云何非字非非字？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s323",
+    "south_fascicle": 25,
+    "south_text": "有名稱故。云何非字？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s038",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "名無名故。云何非字非非字？",
+   "prev_source": "有名稱故。云何非字？",
+   "next_source": "斷一切字故。云何非苦非樂？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "guanding_niepan_shu",
+     "master_name": "隋・灌頂《大般涅槃經疏》",
+     "commentary_id": "T38n1767",
+     "role": "主註（判釋權威；原依南本，文字大同，歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T38n1767_012_p0249",
+     "paragraph_ref_range": [
+      "T38n1767_012_p0249",
+      "T38n1767_012_p0249"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T38n1767_012_p0249",
+       "text": "此品意有四：一次第者，上〈性品〉明字下之理，此品明理上之字，答上問云何解滿字及與半字義。前問名字功德，正論此經，專解出世上上滿字；今品通論眾教，若半若滿、世間出世間上上等文字。開密者，他解：無常為半、常為滿。興皇彈云：如樝梨兩片，是半邊之滿。他又解：昔說無常不名為滿，今教具說常與無常是故名滿。又彈：若以常足無常者，一片梨足半片樝；應為一果者，此是足滿。興皇解：涅槃佛性之體，非常非無常，常無常具足，故名為滿。今明彼家彈舊，或為半邊、或為足滿。自說非常非無常，常無常為滿者，此亦是樝梨柹栗四片合為一果。今依此品，開一切字悉是滿字，文云「如來出世能滅半字，是故汝今應離半字，隨逐滿字，於一切法無閡無著。」本對半明滿，既無有半亦復無滿，當知字非字。以無字為滿字，文云「半字是諸經書記論文章根本。又半字是煩惱言說根本。」又云「滿字是善法根本。一切善法言論根本，異論呪術一切文字，悉是佛說非外道說。」當知佛所說者悉是內道正法，此以正法而為滿字。又云「若解文字能令眾生口業清淨。佛性不爾，不假文字然後清淨，佛性自淨。」當知諸字悉是佛性，佛性非字非非字，而能字能非字，故稱滿字。雖有三義，勿作三解。即字無字、無字即字，亦即非字非非字，具足無缺、不縱不橫，爾乃名滿。譬如金銀種種等寶，同入爐冶，俱成一器而種種不失，亦名種種亦名於一，一即種種、種種即一，亦復非一非種種而一而種種。開一一字悉是佛性。法性法界亦復如是，包一切字，不得一字一切字而具一字一切字，豈隔半邊而非滿字？是則名為開祕說滿。從此立名，名文字品。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "此品意有四：一次第者，上〈性品〉明字下之理，此品明理上之字，答上問云何解滿字及與半字義。前問名字功德，正論此經，專解出世上上滿字；今品通論眾教，若半若滿、世間出世間上上等文字。開密者，他解：無常為半、常為滿。興皇彈云：如樝梨兩片，是半邊之滿。他又解：昔說無常不名為滿，今教具說常與無常是故名滿。又彈：若以常足無常者，一片梨足半片樝；應為一果者，此是足滿。興皇解：涅槃佛性之體，非常非無常，常無常具足，故名為滿。今明彼家彈舊，或為半邊、或為足滿。自說非常非無常，常無常為滿者，此亦是樝梨柹栗四片合為一果。今依此品，開一切字悉是滿字，文云「如來出世能滅半字，是故汝今應離半字，隨逐滿字，於一切法無閡無著。」本對半明滿，既無有半亦復無滿，當知字非字。以無字為滿字，文云「半字是諸經書記論文章根本。又半字是煩惱言說根本。」又云「滿字是善法根本。一切善法言論根本，異論呪術一切文字，悉是佛說非外道說。」當知佛所說者悉是內道正法，此以正法而為滿字。又云「若解文字能令眾生口業清淨。佛性不爾，不假文字然後清淨，佛性自淨。」當知諸字悉是佛性，佛性非字非非字，而能字能非字，故稱滿字。雖有三義，勿作三解。即字無字、無字即字，亦即非字非非字，具足無缺、不縱不橫，爾乃名滿。譬如金銀種種等寶，同入爐冶，俱成一器而種種不失，亦名種種亦名於一，一即種種、種種即一，亦復非一非種種而一而種種。開一一字悉是佛性。法性法界亦復如是，包一切字，不得一字一切字而具一字一切字，豈隔半邊而非滿字？是則名為開祕說滿。從此立名，名文字品。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s324",
+    "south_fascicle": 25,
+    "south_text": "名無名故。云何非字非非字？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s039",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "斷一切字故。云何非苦非樂？",
+   "prev_source": "名無名故。云何非字非非字？",
+   "next_source": "斷一切受故。云何非我？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s325",
+    "south_fascicle": 25,
+    "south_text": "斷一切字故。「云何非苦非樂？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_027_p1377_s040",
+   "fascicle": 27,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "斷一切受故。云何非我？",
+   "prev_source": "斷一切字故。云何非苦非樂？",
+   "next_source": "未能具得八自在故。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_025_p0025_s326",
+    "south_fascicle": 25,
+    "south_text": "斷一切受故。云何非我？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  }
+ ],
+ "pack_note": "底本大般涅槃經北本 T12n0374（北涼曇無讖譯）；主註隋・灌頂《大般涅槃經疏》管判釋權威，輔註隋・慧遠《大般涅槃經義記》權威核對（二註原依南本，文字大同；歸屬須逐條回對本句摘錄原文，點名寫書名全稱，兩家引文不得互換歸屬）。南本 T12n0375 對位句僅供異文、譯語、品目分合參照判讀：不作譯文底本、不作歸屬引據來源；法義引用南本處須明示「南本作…」屬版本考，不得掛古大德歸屬；南本無對位（south_alignment 為 null）不得硬配、不得臆測南本文字。無引據不得掛歸屬（含「依疏／疏謂／疏分／依鈔」類語），摘錄無判釋句標 insufficient_excerpt、法義只作承前定位。列舉第一次窮舉：法數總名本經第一次出現逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯；列舉自檢逐項列明、不得模板填空。不給舊譯文。"
+}
