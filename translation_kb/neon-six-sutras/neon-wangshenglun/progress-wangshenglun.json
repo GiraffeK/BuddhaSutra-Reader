@@ -9,9 +9,9 @@
  "start_batch": 1,
  "total_batches": 6,
  "total_sentences_to_translate": 171,
- "state": "awaiting_checkpoint",
+ "state": "waiting_input",
  "current_segment": 1,
- "last_msg_read": 22,
+ "last_msg_read": 23,
  "read_msgs": [
   1,
   2,
@@ -34,7 +34,8 @@
   19,
   20,
   21,
-  22
+  22,
+  23
  ],
  "segments": [
   {
@@ -44,7 +45,7 @@
     1,
     6
    ],
-   "status": "checkpoint",
+   "status": "passed",
    "checkpoint": {
     "batches_done": 6,
     "sentences_done": 171,
@@ -58,7 +59,8 @@
     "completed_at": "2026-12-27T08:25:00+08:00",
     "rework_batches": [
      "003"
-    ]
+    ],
+    "verdict": "passed (verdict-023: 返工2句全修正，虛構0、列舉漏釋0、定性倒置0、A/C/R=0)"
    }
   }
  ],
@@ -113,13 +115,13 @@
   }
  },
  "status": {
-  "state": "waiting_verdict",
+  "state": "waiting_input",
   "sutra": "無量壽經優婆提舍願生偈",
   "segment": 1,
-  "translated_batches": "001-006 (rework 003)",
-  "waiting_for": "無量壽經優婆提舍願生偈第3批返工複驗裁決（序號 > 22）",
+  "translated_batches": "001-006",
+  "waiting_for": "五部小經全數通過，等待大般涅槃經北本任務包與開工指示（序號 > 23）",
   "model_report": "Gemini Medium",
   "question": "",
-  "updated_at": "2026-12-27T08:25:00+08:00"
+  "updated_at": "2026-12-27T09:11:00+08:00"
  }
 }
