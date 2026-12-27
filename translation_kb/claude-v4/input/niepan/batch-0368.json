@@ -1,0 +1,514 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T12n0374",
+ "sutra_name": "大般涅槃經",
+ "batch_no": 368,
+ "segment": 19,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T12n0374_015_p0835_s003",
+  "T12n0374_015_p0838_s006"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "niepan-20261227",
+ "sentences": [
+  {
+   "sentence_id": "T12n0374_015_p0835_s003",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "鳩留秦佛出世之時，名甘露鼓。",
+   "prev_source": "如佛所說，比丘當知，我出世時，所可說者，名曰戒經。",
+   "next_source": "拘那含牟尼佛時，名曰法鏡。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s035",
+    "south_fascicle": 14,
+    "south_text": "鳩留秦佛出世之時名甘露鼓；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0835_s004",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "拘那含牟尼佛時，名曰法鏡。",
+   "prev_source": "鳩留秦佛出世之時，名甘露鼓。",
+   "next_source": "迦葉佛時，名分別空。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s036",
+    "south_fascicle": 14,
+    "south_text": "拘那含牟尼佛時名曰法鏡；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0835_s005",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "迦葉佛時，名分別空。",
+   "prev_source": "拘那含牟尼佛時，名曰法鏡。",
+   "next_source": "是名伊帝曰多伽經。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_006_p1815",
+     "paragraph_ref_range": [
+      "T37n1764_006_p1815",
+      "T37n1764_006_p1815"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_006_p1815",
+       "text": "第三段中，先喻、後合。喻中，「是人所以藏積」徵前起後，「為未來事」對問總釋，「何等未來」重問起後。下廣釋之，迦葉佛時名今，釋迦出世之時以為未來，為後出用故藏積之。於中五句，前四明其為未來世須出所以：一謂「穀貴」，未來比丘畜八不淨，淨財難得，故名穀貴；二「賊來侵國」，有惡比丘宣說邪法，壞亂四眾，名賊侵國；三「值遇惡王，為欲贖命」，諸惡比丘說佛無常，究竟滅盡，如似殺佛，名值惡王，佛說此經言已常在，如似贖命；四「道路澁難，財難得時」，有諸比丘讀誦世典，不敬佛經，佛經難聞，名財難得。末後一句乃當出用結明應出。合中，「諸佛祕藏如是」合前財物，「為未來世」合為未來，「諸惡比丘畜不淨物」合前穀貴，「為四眾說」合賊侵國，「如來畢竟入於涅槃」合為贖命，「讀誦世典，不敬佛經」合財難得，「如是等惡現於世時，如來為滅則為演說」合乃出用。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "第三段中，先喻、後合。喻中，「是人所以藏積」徵前起後，「為未來事」對問總釋，「何等未來」重問起後。下廣釋之，迦葉佛時名今，釋迦出世之時以為未來，為後出用故藏積之。於中五句，前四明其為未來世須出所以：一謂「穀貴」，未來比丘畜八不淨，淨財難得，故名穀貴；二「賊來侵國」，有惡比丘宣說邪法，壞亂四眾，名賊侵國；三「值遇惡王，為欲贖命」，諸惡比丘說佛無常，究竟滅盡，如似殺佛，名值惡王，佛說此經言已常在，如似贖命；四「道路澁難，財難得時」，有諸比丘讀誦世典，不敬佛經，佛經難聞，名財難得。末後一句乃當出用結明應出。合中，「諸佛祕藏如是」合前財物，「為未來世」合為未來，「諸惡比丘畜不淨物」合前穀貴，「為四眾說」合賊侵國，「如來畢竟入於涅槃」合為贖命，「讀誦世典，不敬佛經」合財難得，「如是等惡現於世時，如來為滅則為演說」合乃出用。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s037",
+    "south_fascicle": 14,
+    "south_text": "迦葉佛時名分別空。",
+    "anchor_distance_chars": 4,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0835_s006",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "是名伊帝曰多伽經。",
+   "prev_source": "迦葉佛時，名分別空。",
+   "next_source": "「何等名為闍陀伽經？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_005_p1451",
+     "paragraph_ref_range": [
+      "T37n1764_005_p1451",
+      "T37n1764_005_p1451"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_005_p1451",
+       "text": "三廣辯釋，解知法中，先問起發，次解，後結。解中，「菩薩知十二部經」總以標舉，次列其名，是中應先廣解其義，義如別章。文中初言「修多羅」者，此翻名綖，聖人言說能貫諸法，如綖貫華，故名為綖。隨義傍翻，乃有眾多。言「祇夜」者，此翻名為重頌之偈，故《仁王》中就此說空，名重頌偈，如以偈重頌修多羅中所說法義，名曰祇夜。言「授記」者，外國名為和伽羅那，行因得果名之為記，聖說示人，目之為授。言「伽陀」者，此翻名為不重頌偈，故《仁王》中就此說空，名不重頌。如直以偈辭辯宣諸法，名曰伽陀。「優陀那」者，此翻名為無問自說，不因諮啟而自宣唱，名無問自說。「尼陀那」者，此翻名為因緣經也，藉現事緣而有宣唱，名因緣經。「阿波陀那」，此名譬喻，立喻顯法，名譬喻經。「伊帝曰多伽」者，此云本事，宣說他人往古之事名本事經。「闍陀伽」者，此名本生，自說己身往昔之事名本生經。「毘佛略」者，此名方廣，理正曰方，包富曰廣，教從理目名方廣經。「阿浮陀達磨」者，此翻名為未曾有經，青牛行鉢、白狗聽法、諸天身量、大地動等曠古希奇，名未曾有，辯說斯事名未曾有經。「優波提舍」者，此名論義，問答辯法名論義經。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "三廣辯釋，解知法中，先問起發，次解，後結。解中，「菩薩知十二部經」總以標舉，次列其名，是中應先廣解其義，義如別章。文中初言「修多羅」者，此翻名綖，聖人言說能貫諸法，如綖貫華，故名為綖。隨義傍翻，乃有眾多。言「祇夜」者，此翻名為重頌之偈，故《仁王》中就此說空，名重頌偈，如以偈重頌修多羅中所說法義，名曰祇夜。言「授記」者，外國名為和伽羅那，行因得果名之為記，聖說示人，目之為授。言「伽陀」者，此翻名為不重頌偈，故《仁王》中就此說空，名不重頌。如直以偈辭辯宣諸法，名曰伽陀。「優陀那」者，此翻名為無問自說，不因諮啟而自宣唱，名無問自說。「尼陀那」者，此翻名為因緣經也，藉現事緣而有宣唱，名因緣經。「阿波陀那」，此名譬喻，立喻顯法，名譬喻經。「伊帝曰多伽」者，此云本事，宣說他人往古之事名本事經。「闍陀伽」者，此名本生，自說己身往昔之事名本生經。「毘佛略」者，此名方廣，理正曰方，包富曰廣，教從理目名方廣經。「阿浮陀達磨」者，此翻名為未曾有經，青牛行鉢、白狗聽法、諸天身量、大地動等曠古希奇，名未曾有，辯說斯事名未曾有經。「優波提舍」者，此名論義，問答辯法名論義經。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s038",
+    "south_fascicle": 14,
+    "south_text": "』是名伊帝目多伽經。",
+    "anchor_distance_chars": 1,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0836_s001",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "「何等名為闍陀伽經？",
+   "prev_source": "是名伊帝曰多伽經。",
+   "next_source": "如佛世尊，本為菩薩，修諸苦行。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s039",
+    "south_fascicle": 14,
+    "south_text": "「何等名為闍陀伽經？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0836_s002",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "如佛世尊，本為菩薩，修諸苦行。",
+   "prev_source": "「何等名為闍陀伽經？",
+   "next_source": "所謂比丘當知，我於過去作鹿、作羆、作麞、作兔，作粟散王、轉輪聖王、龍、金翅鳥，諸如是等，行菩薩道時所可受身，是名闍陀伽。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s040",
+    "south_fascicle": 14,
+    "south_text": "如佛世尊本為菩薩修諸苦行，所謂：『比丘當知：我於過去作鹿、作羆、作麞、作兔、作粟散王、轉輪聖王、龍、金翅鳥。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0836_s003",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "所謂比丘當知，我於過去作鹿、作羆、作麞、作兔，作粟散王、轉輪聖王、龍、金翅鳥，諸如是等，行菩薩道時所可受身，是名闍陀伽。",
+   "prev_source": "如佛世尊，本為菩薩，修諸苦行。",
+   "next_source": "「何等名為毘佛略經？",
+   "sentence_type": "列舉句",
+   "type_reason": "列舉訊號密集，逐項交代",
+   "char_band": [
+    120,
+    260
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s040",
+    "south_fascicle": 14,
+    "south_text": "如佛世尊本為菩薩修諸苦行，所謂：『比丘當知：我於過去作鹿、作羆、作麞、作兔、作粟散王、轉輪聖王、龍、金翅鳥。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0837_s001",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "「何等名為毘佛略經？",
+   "prev_source": "所謂比丘當知，我於過去作鹿、作羆、作麞、作兔，作粟散王、轉輪聖王、龍、金翅鳥，諸如是等，行菩薩道時所可受身，是名闍陀伽。",
+   "next_source": "所謂大乘方等經典，其義廣大猶如虛空，是名毘佛略。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s042",
+    "south_fascicle": 14,
+    "south_text": "「何等名為毘佛略經？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0837_s002",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "所謂大乘方等經典，其義廣大猶如虛空，是名毘佛略。",
+   "prev_source": "「何等名為毘佛略經？",
+   "next_source": "「何等名為未曾有經？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s043",
+    "south_fascicle": 14,
+    "south_text": "所謂大乘方等經典，其義廣大猶如虛空，是名毘佛略。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0838_s001",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "「何等名為未曾有經？",
+   "prev_source": "所謂大乘方等經典，其義廣大猶如虛空，是名毘佛略。",
+   "next_source": "如彼菩薩，初出生時，無人扶持，即行七步，放大光明，遍觀十方。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_005_p1451",
+     "paragraph_ref_range": [
+      "T37n1764_005_p1451",
+      "T37n1764_005_p1451"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_005_p1451",
+       "text": "三廣辯釋，解知法中，先問起發，次解，後結。解中，「菩薩知十二部經」總以標舉，次列其名，是中應先廣解其義，義如別章。文中初言「修多羅」者，此翻名綖，聖人言說能貫諸法，如綖貫華，故名為綖。隨義傍翻，乃有眾多。言「祇夜」者，此翻名為重頌之偈，故《仁王》中就此說空，名重頌偈，如以偈重頌修多羅中所說法義，名曰祇夜。言「授記」者，外國名為和伽羅那，行因得果名之為記，聖說示人，目之為授。言「伽陀」者，此翻名為不重頌偈，故《仁王》中就此說空，名不重頌。如直以偈辭辯宣諸法，名曰伽陀。「優陀那」者，此翻名為無問自說，不因諮啟而自宣唱，名無問自說。「尼陀那」者，此翻名為因緣經也，藉現事緣而有宣唱，名因緣經。「阿波陀那」，此名譬喻，立喻顯法，名譬喻經。「伊帝曰多伽」者，此云本事，宣說他人往古之事名本事經。「闍陀伽」者，此名本生，自說己身往昔之事名本生經。「毘佛略」者，此名方廣，理正曰方，包富曰廣，教從理目名方廣經。「阿浮陀達磨」者，此翻名為未曾有經，青牛行鉢、白狗聽法、諸天身量、大地動等曠古希奇，名未曾有，辯說斯事名未曾有經。「優波提舍」者，此名論義，問答辯法名論義經。",
+       "hits": 3
+      }
+     ],
+     "panshi_text": "三廣辯釋，解知法中，先問起發，次解，後結。解中，「菩薩知十二部經」總以標舉，次列其名，是中應先廣解其義，義如別章。文中初言「修多羅」者，此翻名綖，聖人言說能貫諸法，如綖貫華，故名為綖。隨義傍翻，乃有眾多。言「祇夜」者，此翻名為重頌之偈，故《仁王》中就此說空，名重頌偈，如以偈重頌修多羅中所說法義，名曰祇夜。言「授記」者，外國名為和伽羅那，行因得果名之為記，聖說示人，目之為授。言「伽陀」者，此翻名為不重頌偈，故《仁王》中就此說空，名不重頌。如直以偈辭辯宣諸法，名曰伽陀。「優陀那」者，此翻名為無問自說，不因諮啟而自宣唱，名無問自說。「尼陀那」者，此翻名為因緣經也，藉現事緣而有宣唱，名因緣經。「阿波陀那」，此名譬喻，立喻顯法，名譬喻經。「伊帝曰多伽」者，此云本事，宣說他人往古之事名本事經。「闍陀伽」者，此名本生，自說己身往昔之事名本生經。「毘佛略」者，此名方廣，理正曰方，包富曰廣，教從理目名方廣經。「阿浮陀達磨」者，此翻名為未曾有經，青牛行鉢、白狗聽法、諸天身量、大地動等曠古希奇，名未曾有，辯說斯事名未曾有經。「優波提舍」者，此名論義，問答辯法名論義經。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s044",
+    "south_fascicle": 14,
+    "south_text": "「何等名為未曾有經？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0838_s002",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如彼菩薩，初出生時，無人扶持，即行七步，放大光明，遍觀十方。",
+   "prev_source": "「何等名為未曾有經？",
+   "next_source": "亦如獼猴手捧蜜器，以獻如來。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s045",
+    "south_fascicle": 14,
+    "south_text": "如彼菩薩初出生時，無人扶持即行七步，放大光明遍觀十方。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0838_s003",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "亦如獼猴手捧蜜器，以獻如來。",
+   "prev_source": "如彼菩薩，初出生時，無人扶持，即行七步，放大光明，遍觀十方。",
+   "next_source": "如白項狗，佛邊聽法。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s046",
+    "south_fascicle": 14,
+    "south_text": "亦如獼猴手捧蜜器以獻如來。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0838_s004",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如白項狗，佛邊聽法。",
+   "prev_source": "亦如獼猴手捧蜜器，以獻如來。",
+   "next_source": "如魔波旬變為青牛，行瓦鉢間，令諸瓦鉢互相橖觸，無所傷損。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s047",
+    "south_fascicle": 14,
+    "south_text": "如白項狗佛邊聽法。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0838_s005",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "如魔波旬變為青牛，行瓦鉢間，令諸瓦鉢互相橖觸，無所傷損。",
+   "prev_source": "如白項狗，佛邊聽法。",
+   "next_source": "如佛初生，入天廟時，令彼天像，起下禮敬。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s048",
+    "south_fascicle": 14,
+    "south_text": "如魔波旬變為青牛行瓦鉢間，令諸瓦鉢互相掁觸，無所傷損。",
+    "anchor_distance_chars": 6,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_015_p0838_s006",
+   "fascicle": 15,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如佛初生，入天廟時，令彼天像，起下禮敬。",
+   "prev_source": "如魔波旬變為青牛，行瓦鉢間，令諸瓦鉢互相橖觸，無所傷損。",
+   "next_source": "如是等經，名未曾有經。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_003_p0664",
+     "paragraph_ref_range": [
+      "T37n1764_003_p0664",
+      "T37n1764_003_p0664"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_003_p0664",
+       "text": "第三對中說佛初生入天祠中，天神不敬以之為邪，敬事為正。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "第三對中說佛初生入天祠中，天神不敬以之為邪，敬事為正。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_014_p0014_s049",
+    "south_fascicle": 14,
+    "south_text": "如佛初生入天廟時，令彼天像起下禮敬。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  }
+ ],
+ "pack_note": "底本大般涅槃經北本 T12n0374（北涼曇無讖譯）；主註隋・灌頂《大般涅槃經疏》管判釋權威，輔註隋・慧遠《大般涅槃經義記》權威核對（二註原依南本，文字大同；歸屬須逐條回對本句摘錄原文，點名寫書名全稱，兩家引文不得互換歸屬）。南本 T12n0375 對位句僅供異文、譯語、品目分合參照判讀：不作譯文底本、不作歸屬引據來源；法義引用南本處須明示「南本作…」屬版本考，不得掛古大德歸屬；南本無對位（south_alignment 為 null）不得硬配、不得臆測南本文字。無引據不得掛歸屬（含「依疏／疏謂／疏分／依鈔」類語），摘錄無判釋句標 insufficient_excerpt、法義只作承前定位。列舉第一次窮舉：法數總名本經第一次出現逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯；列舉自檢逐項列明、不得模板填空。不給舊譯文。"
+}
