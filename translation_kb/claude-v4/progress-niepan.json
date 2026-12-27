@@ -2,7 +2,7 @@
  "sutra_id": "T12n0374",
  "sutra_name": "大般涅槃經",
  "version_id": "v4_claude_1",
- "state": "working",
+ "state": "waiting_verdict",
  "current_segment": "11-20",
  "queue_note": "Claude 佇列：大方廣佛華嚴經全經完成後接大般涅槃經北本（使用者 2026-12-27 05:50 定案：北本切 Claude 譯、參考南本）；10 段一輪（3,000 句）驗收裁決組裝；開工由第112號開工訊息觸發，未收到前不得處理本經任何批次；主註灌頂疏、輔註慧遠義記，南本僅參照不作底本與歸屬引據",
  "last_msg_read": 115,
@@ -28,17 +28,18 @@
     "actual_model": "Sonnet 5.6",
     "actual_effort": "High",
     "reported_at_verdict": "2026-12-27T10:38:00+08:00 接 msg-115 查得模型 claude-sonnet-5-6、推理強度 high（環境變數 CLAUDE_EFFORT=high），與指定相符",
-    "reported_at_segment_start": "2026-12-27T10:55:43+08:00 第11段開工前查得 claude-sonnet-5-6 / high，落筆前回報"
+    "reported_at_segment_start": "2026-12-27T10:55:43+08:00 第11段開工前查得 claude-sonnet-5-6 / high，落筆前回報",
+    "reported_at_upload": "2026-12-27T13:49:50+08:00 整輪上傳前查得 claude-sonnet-5-6 / high，相符"
    }
   ]
  },
  "status": {
-  "state": "working",
+  "state": "waiting_verdict",
   "segment": "第11–20段（第201–400批）",
-  "batches_done": "1-380（本機已譯，整輪完成後一次上傳）",
-  "waiting_for": "",
-  "question": "",
-  "updated_at": "2026-12-27T12:59:15+08:00",
+  "batches_done": "1-400",
+  "waiting_for": "msg-116 起的裁決訊息（第11–20段驗收）",
+  "question": "第1–10段仍有 272 條引據不在本句摘錄，是否返修",
+  "updated_at": "2026-12-27T13:49:50+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
@@ -196,7 +197,24 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 84 條；有引據句 63；insufficient_excerpt 237 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）",
+    "round_report": {
+     "round": "第11–20段（第201–400批，3,000 句）一次上傳",
+     "attribution_gate": [
+      "掃描 6000 句",
+      "C 無內容歸屬尾巴：0 句 → []",
+      "A 無引據卻有歸屬：0 句 → []",
+      "R 重複歸屬尾巴（>=3 句）：0 種",
+      "閘門通過：無引據歸屬 0 句。",
+      "歸屬語閘門（gate2，第201–400批）：歸屬語閘門：掃描 3000 句，無引據而有歸屬語 0 句 → []"
+     ],
+     "self_check": "3000 句 sentence_id 不重複且與輸入逐句一致；引據 954 條全部取自本句輸入摘錄（取鄰句 0），支持主張與引句比對不符 0；引句字面詞與本句未直接對上者 32 條，已逐條看過保留；譯文三欄與法義無空值；重複法義分句 0",
+     "rework_before_upload": "上傳前自查發現初稿第11–20段引據 2088 條中有 1124 條借自鄰句摘錄池，違反 msg-113／115；已全部移除，受影響約 1,050 句法義重寫後才上傳。三道閘門查不出借用，須另以本句摘錄比對。已通過的第1–10段依同一比對仍有 272 條不在本句摘錄（共 2499 條），未改動，請裁示是否返修",
+     "limits": "(1) insufficient_excerpt 2227/3000（74.2%），遠高於第1–10段；其中 1354 句輸入本身無判釋摘錄，其餘為摘錄不判本句。(2) 無引據句的法義是譯者就經文所作解讀。(3) 為達字數帶下限，多句法義末尾加了短句，不少是泛語；呼告句多用「呼舉某字」套式，句式重複度高。(4) 部分引文為科判式分段語；部分 supports 欄是對引文的轉述。(5) 兩條短引句警告（y1182.10、g678.8）。(6) retries 欄未逐批記錄"
+    }
+   }
   },
   {
    "segment": 12,
@@ -206,7 +224,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 125 條；有引據句 104；insufficient_excerpt 196 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 13,
@@ -216,7 +237,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 107 條；有引據句 87；insufficient_excerpt 213 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 14,
@@ -226,7 +250,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 82 條；有引據句 73；insufficient_excerpt 227 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 15,
@@ -236,7 +263,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 92 條；有引據句 78；insufficient_excerpt 222 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 16,
@@ -246,7 +276,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 58 條；有引據句 46；insufficient_excerpt 254 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 17,
@@ -256,7 +289,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 128 條；有引據句 92；insufficient_excerpt 208 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 18,
@@ -266,7 +302,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 102 條；有引據句 82；insufficient_excerpt 218 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 19,
@@ -276,7 +315,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 100 條；有引據句 89；insufficient_excerpt 211 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 20,
@@ -286,7 +328,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 76 條；有引據句 59；insufficient_excerpt 241 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 21,
@@ -2423,1802 +2468,1802 @@
   "0201": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0201.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0202": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0202.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0203": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0203.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0204": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0204.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0205": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0205.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0206": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0206.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0207": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0207.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0208": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0208.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0209": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0209.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0210": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0210.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0211": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0211.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0212": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0212.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0213": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0213.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0214": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0214.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0215": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0215.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0216": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0216.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0217": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0217.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0218": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0218.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0219": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0219.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0220": {
    "segment": 11,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0220.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0221": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0221.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0222": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0222.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0223": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0223.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0224": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0224.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0225": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0225.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0226": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0226.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0227": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0227.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0228": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0228.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0229": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0229.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0230": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0230.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0231": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0231.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0232": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0232.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0233": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0233.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0234": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0234.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0235": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0235.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0236": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0236.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0237": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0237.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0238": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0238.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0239": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0239.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0240": {
    "segment": 12,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0240.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0241": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0241.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0242": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0242.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0243": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0243.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0244": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0244.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0245": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0245.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0246": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0246.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0247": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0247.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0248": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0248.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0249": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0249.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0250": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0250.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0251": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0251.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0252": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0252.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0253": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0253.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0254": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0254.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0255": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0255.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0256": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0256.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0257": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0257.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0258": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0258.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0259": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0259.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0260": {
    "segment": 13,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0260.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0261": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0261.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0262": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0262.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0263": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0263.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0264": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0264.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0265": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0265.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0266": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0266.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0267": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0267.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0268": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0268.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0269": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0269.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0270": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0270.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0271": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0271.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0272": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0272.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0273": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0273.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0274": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0274.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0275": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0275.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0276": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0276.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0277": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0277.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0278": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0278.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0279": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0279.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0280": {
    "segment": 14,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0280.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0281": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0281.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0282": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0282.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0283": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0283.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0284": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0284.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0285": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0285.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0286": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0286.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0287": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0287.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0288": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0288.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0289": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0289.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0290": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0290.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0291": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0291.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0292": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0292.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0293": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0293.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0294": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0294.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0295": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0295.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0296": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0296.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0297": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0297.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0298": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0298.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0299": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0299.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0300": {
    "segment": 15,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0300.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0301": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0301.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0302": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0302.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0303": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0303.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0304": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0304.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0305": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0305.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0306": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0306.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0307": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0307.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0308": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0308.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0309": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0309.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0310": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0310.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0311": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0311.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0312": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0312.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0313": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0313.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0314": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0314.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0315": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0315.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0316": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0316.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0317": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0317.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0318": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0318.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0319": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0319.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0320": {
    "segment": 16,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0320.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0321": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0321.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0322": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0322.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0323": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0323.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0324": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0324.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0325": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0325.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0326": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0326.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0327": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0327.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0328": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0328.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0329": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0329.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0330": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0330.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0331": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0331.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0332": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0332.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0333": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0333.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0334": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0334.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0335": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0335.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0336": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0336.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0337": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0337.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0338": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0338.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0339": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0339.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0340": {
    "segment": 17,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0340.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0341": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0341.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0342": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0342.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0343": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0343.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0344": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0344.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0345": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0345.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0346": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0346.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0347": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0347.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0348": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0348.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0349": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0349.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0350": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0350.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0351": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0351.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0352": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0352.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0353": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0353.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0354": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0354.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0355": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0355.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0356": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0356.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0357": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0357.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0358": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0358.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0359": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0359.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0360": {
    "segment": 18,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0360.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0361": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0361.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0362": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0362.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0363": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0363.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0364": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0364.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0365": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0365.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0366": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0366.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0367": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0367.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0368": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0368.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0369": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0369.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0370": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0370.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0371": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0371.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0372": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0372.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0373": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0373.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0374": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0374.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0375": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0375.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0376": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0376.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0377": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0377.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0378": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0378.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0379": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0379.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0380": {
    "segment": 19,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0380.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0381": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0381.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0382": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0382.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0383": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0383.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0384": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0384.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0385": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0385.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0386": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0386.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0387": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0387.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0388": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0388.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0389": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0389.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0390": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0390.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0391": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0391.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0392": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0392.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0393": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0393.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0394": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0394.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0395": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0395.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0396": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0396.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0397": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0397.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0398": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0398.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0399": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0399.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0400": {
    "segment": 20,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
+   "status": "submitted",
+   "output_file": "output/niepan/out-batch-0400.json",
+   "self_check": "pass",
    "retries": 0,
-   "note": ""
+   "note": "retries 未逐批記錄；上傳前整批重查引文出處"
   },
   "0401": {
    "segment": 21,
