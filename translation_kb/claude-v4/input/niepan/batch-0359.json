@@ -1,0 +1,496 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T12n0374",
+ "sutra_name": "大般涅槃經",
+ "batch_no": 359,
+ "segment": 18,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T12n0374_014_p0809_s024",
+  "T12n0374_014_p0812_s011"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "niepan-20261227",
+ "sentences": [
+  {
+   "sentence_id": "T12n0374_014_p0809_s024",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "試彼苦行者，亦當如是。』",
+   "prev_source": "大仙！譬如真金三種試已，乃知其真，謂燒、打、磨。",
+   "next_source": "「爾時釋提桓因，自變其身作羅剎像，形甚可畏，下至雪山，去其不遠而便立住。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s320",
+    "south_fascicle": 13,
+    "south_text": "試彼苦行者亦當如是。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0810_s001",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "「爾時釋提桓因，自變其身作羅剎像，形甚可畏，下至雪山，去其不遠而便立住。",
+   "prev_source": "試彼苦行者，亦當如是。』",
+   "next_source": "是時羅剎，心無所畏，勇健難當，辯才次第，其聲清雅，宣過去佛所說半偈：",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s321",
+    "south_fascicle": 13,
+    "south_text": "』「爾時，釋提桓因自變其身作羅剎[＊]像，形甚可畏。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0810_s002",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "是時羅剎，心無所畏，勇健難當，辯才次第，其聲清雅，宣過去佛所說半偈：",
+   "prev_source": "「爾時釋提桓因，自變其身作羅剎像，形甚可畏，下至雪山，去其不遠而便立住。",
+   "next_source": "「『諸行無常，是生滅法。』",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_006_p1754",
+     "paragraph_ref_range": [
+      "T37n1764_006_p1754",
+      "T37n1764_006_p1754"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_006_p1754",
+       "text": "自下第三依名辨德，解如來中，先問、後釋。釋中三番：一約教辯釋，「如過去佛所說不變」略以標舉，「云何」下釋；二約證辯釋，「六波羅蜜」是能證行，「十一空」者是所證理；三約權實二德辯釋，「隨宜開三」是佛權德，「壽命無量」是佛實德。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "自下第三依名辨德，解如來中，先問、後釋。釋中三番：一約教辯釋，「如過去佛所說不變」略以標舉，「云何」下釋；二約證辯釋，「六波羅蜜」是能證行，「十一空」者是所證理；三約權實二德辯釋，「隨宜開三」是佛權德，「壽命無量」是佛實德。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s323",
+    "south_fascicle": 13,
+    "south_text": "是時羅剎心無所畏，勇健難當，辯才次第，其聲清雅，宣過去佛所說半偈：「『諸行無常，是生滅法。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0811_s001",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "偈頌",
+   "has_variant": true,
+   "is_verse": true,
+   "source_text": "「『諸行無常，是生滅法。』",
+   "prev_source": "是時羅剎，心無所畏，勇健難當，辯才次第，其聲清雅，宣過去佛所說半偈：",
+   "next_source": "「說是半偈已，便住其前，所現形貌甚可怖畏。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "guanding_niepan_shu",
+     "master_name": "隋・灌頂《大般涅槃經疏》",
+     "commentary_id": "T38n1767",
+     "role": "主註（判釋權威；原依南本，文字大同，歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T38n1767_021_p0467",
+     "paragraph_ref_range": [
+      "T38n1767_021_p0467",
+      "T38n1767_020_p0455"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T38n1767_021_p0467",
+       "text": "煩惱，豈非今無？下之兩句不可分張。只此三世是無有是處，故直合是三世有法無有是處。何者是三世法耶？只證此法涅槃常果，即是三世無有是處。雪山偈者，文小交加，須善分別。上半不應此中文義，但取下半，而復不全應今四句，但應今兩句。生滅滅已，即是永斷於生死。寂滅為樂，即是常得無量樂。此兩偈相望，互有所無。此偈望彼，即無諸行無常是生滅法；彼偈望此，即無如來證涅槃。若能至心聽，亦應四悉。如來證涅槃，即第一義，有時說涅槃為第一義。永斷於生死，即對治。論中云「以三觀治三漏」，今正斷生死，豈非對治？若能至心聽，即是世界。世界之中，或言有我、或言無我，皆當至心領受。此我無我常得無量樂，即各各為人，論中云「一法分為兩種說之。為計我者即說無我，計無我者即說有我。著苦說樂，執樂說苦。」今此為除計無常苦者，故明常樂等法。《中論》偈者，因緣所生法，即如來證涅槃，涅槃只是因緣之法，若非因緣即成性義。我說即是空，是永斷生死，既斷生死故得是空。亦名為假名者，即是至心聽，若有假我方能聽受。亦是中道義，即是常得無量樂，中道即是非有非無，亦是非常非無常，結之為常。無苦無樂，結為大樂。今此常樂，即是中道之常樂也。四種佛性者，除正因性，但取果果因因四緣佛性。如來證涅槃，即是果果性，故下文云「果果者謂大涅槃」。永斷生死，即因因性，下文云「因因者，十二因緣所生之法。」亦斷十二因緣煩惱盡者生觀智解，豈非因因？至心聽者，即了因性。三十七品、六度、四等並是了因。常得無量樂是菩提果，以常樂故，豈非果性？觀師云：聊爾思惟即便得此十科大義，是故當知其理無量非可述盡。前〈梵行〉中言痛，此中云不痛，舊解云：只是淺深。次明所離之惡。謂惡象惡馬諸惡獸等能害人者，能生惡念動身口惡；惡城惡舍無情之物，何能為惡？如在邊城持弓執箭警柝遏道，豈不生人殺害心耶？惡舍亦爾。此是惡緣。惡知識者，甘談詐媚巧言令色，牽人作惡，是故須離。",
+       "hits": 5
+      },
+      {
+       "paragraph_ref": "T38n1767_020_p0455",
+       "text": "第二廣明四句。從「如不生生」去，明兩種四句。云何名如，是不異義，彼此四句不可異故。於彼四句更立名義互相顯釋，類例可通。略舉兩種，顯廣義端遍冠一切內外諸法，那言此四是譬說耶？興皇例以此四句通於本有今無、雪山割肉等偈，不生生是本無今有、生不生是本有今無、生生即是三世有法、不生不生即是無有是處、生不生是諸行無常、不生生是是生滅法、生生即是生滅滅已、不生不生是寂滅為樂、不生生是如來證涅槃、生不生是永斷於生死、生死即是生生、若能志心聽常得無量樂即是不生不生。今明初約圓證根本，其義既立，遍通一切內外之法，何但通諸大經，亦通小律。生生是諸惡、生不生即是莫作、不生生是諸善奉行、不生不生是自淨其意。非但通於大小經律，亦得通於菩薩之論，生生是因緣所生法、生不生是我說即是空、不生生是亦名為假名、不生不生是亦名中道義。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "煩惱，豈非今無？下之兩句不可分張。只此三世是無有是處，故直合是三世有法無有是處。何者是三世法耶？只證此法涅槃常果，即是三世無有是處。雪山偈者，文小交加，須善分別。上半不應此中文義，但取下半，而復不全應今四句，但應今兩句。生滅滅已，即是永斷於生死。寂滅為樂，即是常得無量樂。此兩偈相望，互有所無。此偈望彼，即無諸行無常是生滅法；彼偈望此，即無如來證涅槃。若能至心聽，亦應四悉。如來證涅槃，即第一義，有時說涅槃為第一義。永斷於生死，即對治。論中云「以三觀治三漏」，今正斷生死，豈非對治？若能至心聽，即是世界。世界之中，或言有我、或言無我，皆當至心領受。此我無我常得無量樂，即各各為人，論中云「一法分為兩種說之。為計我者即說無我，計無我者即說有我。著苦說樂，執樂說苦。」今此為除計無常苦者，故明常樂等法。《中論》偈者，因緣所生法，即如來證涅槃，涅槃只是因緣之法，若非因緣即成性義。我說即是空，是永斷生死，既斷生死故得是空。亦名為假名者，即是至心聽，若有假我方能聽受。亦是中道義，即是常得無量樂，中道即是非有非無，亦是非常非無常，結之為常。無苦無樂，結為大樂。今此常樂，即是中道之常樂也。四種佛性者，除正因性，但取果果因因四緣佛性。如來證涅槃，即是果果性，故下文云「果果者謂大涅槃」。永斷生死，即因因性，下文云「因因者，十二因緣所生之法。」亦斷十二因緣煩惱盡者生觀智解，豈非因因？至心聽者，即了因性。三十七品、六度、四等並是了因。常得無量樂是菩提果，以常樂故，豈非果性？觀師云：聊爾思惟即便得此十科大義，是故當知其理無量非可述盡。前〈梵行〉中言痛，此中云不痛，舊解云：只是淺深。次明所離之惡。謂惡象惡馬諸惡獸等能害人者，能生惡念動身口惡；惡城惡舍無情之物，何能為惡？如在邊城持弓執箭警柝遏道，豈不生人殺害心耶？惡舍亦爾。此是惡緣。惡知識者，甘談詐媚巧言令色，牽人作惡，是故須離。\n第二廣明四句。從「如不生生」去，明兩種四句。云何名如，是不異義，彼此四句不可異故。於彼四句更立名義互相顯釋，類例可通。略舉兩種，顯廣義端遍冠一切內外諸法，那言此四是譬說耶？興皇例以此四句通於本有今無、雪山割肉等偈，不生生是本無今有、生不生是本有今無、生生即是三世有法、不生不生即是無有是處、生不生是諸行無常、不生生是是生滅法、生生即是生滅滅已、不生不生是寂滅為樂、不生生是如來證涅槃、生不生是永斷於生死、生死即是生生、若能志心聽常得無量樂即是不生不生。今明初約圓證根本，其義既立，遍通一切內外之法，何但通諸大經，亦通小律。生生是諸惡、生不生即是莫作、不生生是諸善奉行、不生不生是自淨其意。非但通於大小經律，亦得通於菩薩之論，生生是因緣所生法、生不生是我說即是空、不生生是亦名為假名、不生不生是亦名中道義。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s323",
+    "south_fascicle": 13,
+    "south_text": "是時羅剎心無所畏，勇健難當，辯才次第，其聲清雅，宣過去佛所說半偈：「『諸行無常，是生滅法。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0812_s001",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "「說是半偈已，便住其前，所現形貌甚可怖畏。",
+   "prev_source": "「『諸行無常，是生滅法。』",
+   "next_source": "顧眄遍視，觀於四方。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s324",
+    "south_fascicle": 13,
+    "south_text": "』「說是半偈已便住其前，所現形貌甚可怖畏，顧眄遍視觀於四方。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0812_s002",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "顧眄遍視，觀於四方。",
+   "prev_source": "「說是半偈已，便住其前，所現形貌甚可怖畏。",
+   "next_source": "是苦行者，聞是半偈，心生歡喜。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s324",
+    "south_fascicle": 13,
+    "south_text": "』「說是半偈已便住其前，所現形貌甚可怖畏，顧眄遍視觀於四方。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0812_s003",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "是苦行者，聞是半偈，心生歡喜。",
+   "prev_source": "顧眄遍視，觀於四方。",
+   "next_source": "譬如估客，於險難處夜行失伴，恐怖推求，還遇同侶，心生歡喜，踊躍無量。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_005_p1438",
+     "paragraph_ref_range": [
+      "T37n1764_005_p1438",
+      "T37n1764_005_p1438"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_005_p1438",
+       "text": "第二就其所試科文分之為四：一聞前半偈心生歡喜；二「即從坐起，以手舉」下訪求說人；三「我時即復語羅剎言：若說偈竟，我當終身為弟子」下求後半偈；四「我於爾時深思」已下為偈捨身。前中初明帝釋說偈，後明菩薩聞偈心喜。帝釋說中，初明帝釋化作羅剎，往至雪山，起說方便，「辯才」已下正明說偈，「說是半」下佇立令見。聞偈喜中，初先法說，次舉八喻，後合可知。",
+       "hits": 3
+      }
+     ],
+     "panshi_text": "第二就其所試科文分之為四：一聞前半偈心生歡喜；二「即從坐起，以手舉」下訪求說人；三「我時即復語羅剎言：若說偈竟，我當終身為弟子」下求後半偈；四「我於爾時深思」已下為偈捨身。前中初明帝釋說偈，後明菩薩聞偈心喜。帝釋說中，初明帝釋化作羅剎，往至雪山，起說方便，「辯才」已下正明說偈，「說是半」下佇立令見。聞偈喜中，初先法說，次舉八喻，後合可知。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s325",
+    "south_fascicle": 13,
+    "south_text": "「是苦行者聞是半偈心生歡喜。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0812_s004",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "譬如估客，於險難處夜行失伴，恐怖推求，還遇同侶，心生歡喜，踊躍無量。",
+   "prev_source": "是苦行者，聞是半偈，心生歡喜。",
+   "next_source": "亦如久病，未遇良醫，瞻病好藥後卒得之。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s326",
+    "south_fascicle": 13,
+    "south_text": "譬如估客於險難處夜行失伴，恐怖推索，還遇同侶心生歡喜，踊躍無量。",
+    "anchor_distance_chars": 2,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0812_s005",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "亦如久病，未遇良醫，瞻病好藥後卒得之。",
+   "prev_source": "譬如估客，於險難處夜行失伴，恐怖推求，還遇同侶，心生歡喜，踊躍無量。",
+   "next_source": "如人沒海，卒遇船舫。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s327",
+    "south_fascicle": 13,
+    "south_text": "亦如久病未遇良醫瞻病好藥，後卒得之；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0812_s006",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如人沒海，卒遇船舫。",
+   "prev_source": "亦如久病，未遇良醫，瞻病好藥後卒得之。",
+   "next_source": "如渴乏人，遇清冷水。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s328",
+    "south_fascicle": 13,
+    "south_text": "如人沒海，卒遇船舫；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0812_s007",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如渴乏人，遇清冷水。",
+   "prev_source": "如人沒海，卒遇船舫。",
+   "next_source": "如為怨逐，忽然得脫。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s329",
+    "south_fascicle": 13,
+    "south_text": "如渴乏人遇清冷水；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0812_s008",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如為怨逐，忽然得脫。",
+   "prev_source": "如渴乏人，遇清冷水。",
+   "next_source": "如久繫人卒聞得出。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s330",
+    "south_fascicle": 13,
+    "south_text": "如為怨逐，忽然得脫；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0812_s009",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如久繫人卒聞得出。",
+   "prev_source": "如為怨逐，忽然得脫。",
+   "next_source": "亦如農夫炎旱值雨。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s331",
+    "south_fascicle": 13,
+    "south_text": "如久繫人卒聞得出；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0812_s010",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "亦如農夫炎旱值雨。",
+   "prev_source": "如久繫人卒聞得出。",
+   "next_source": "亦如行人還得歸家，家人見已，生大歡喜。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s332",
+    "south_fascicle": 13,
+    "south_text": "亦如農夫炎旱值雨；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0812_s011",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "亦如行人還得歸家，家人見已，生大歡喜。",
+   "prev_source": "亦如農夫炎旱值雨。",
+   "next_source": "善男子！我於爾時聞是半偈，心中歡喜亦復如是，即從座起，以手舉髮，四向顧視而說是言：『向所聞偈，誰之所說？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s333",
+    "south_fascicle": 13,
+    "south_text": "亦如行人還得歸家，家人見已生大歡喜。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  }
+ ],
+ "pack_note": "底本大般涅槃經北本 T12n0374（北涼曇無讖譯）；主註隋・灌頂《大般涅槃經疏》管判釋權威，輔註隋・慧遠《大般涅槃經義記》權威核對（二註原依南本，文字大同；歸屬須逐條回對本句摘錄原文，點名寫書名全稱，兩家引文不得互換歸屬）。南本 T12n0375 對位句僅供異文、譯語、品目分合參照判讀：不作譯文底本、不作歸屬引據來源；法義引用南本處須明示「南本作…」屬版本考，不得掛古大德歸屬；南本無對位（south_alignment 為 null）不得硬配、不得臆測南本文字。無引據不得掛歸屬（含「依疏／疏謂／疏分／依鈔」類語），摘錄無判釋句標 insufficient_excerpt、法義只作承前定位。列舉第一次窮舉：法數總名本經第一次出現逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯；列舉自檢逐項列明、不得模板填空。不給舊譯文。"
+}

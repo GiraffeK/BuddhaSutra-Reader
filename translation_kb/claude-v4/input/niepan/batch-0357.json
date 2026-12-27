@@ -1,0 +1,559 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T12n0374",
+ "sutra_name": "大般涅槃經",
+ "batch_no": 357,
+ "segment": 18,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T12n0374_014_p0806_s001",
+  "T12n0374_014_p0809_s008"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "niepan-20261227",
+ "sentences": [
+  {
+   "sentence_id": "T12n0374_014_p0806_s001",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "「爾時復有一仙天子，即為帝釋而說偈言：",
+   "prev_source": "若是外道者，修行諸苦行，是人多欲求，帝釋所坐處。』",
+   "next_source": "「『天主憍尸迦！不應生此慮，外道修苦行，何必求帝處？』",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s292",
+    "south_fascicle": 13,
+    "south_text": "』「爾時，復有一仙天子即為帝釋而說偈言：「『天主憍尸迦！",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0807_s001",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "偈頌",
+   "has_variant": true,
+   "is_verse": true,
+   "source_text": "「『天主憍尸迦！不應生此慮，外道修苦行，何必求帝處？』",
+   "prev_source": "「爾時復有一仙天子，即為帝釋而說偈言：",
+   "next_source": "「說是偈已復作是言：『憍尸迦！",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_009_p2960",
+     "paragraph_ref_range": [
+      "T37n1764_009_p2960",
+      "T37n1764_009_p2960"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_009_p2960",
+       "text": "下廣辨之。「云何一名說無量名」牒問初門。於中具就涅槃辨之，餘法類爾。「云何一義說無量名」牒問第二。於中具就帝釋辨之。「帝釋」胡語，此翻名為能作天主。「憍尸迦」者是其本姓。過去世時波羅㮈國有婆羅門，姓憍尸迦，好修福業，與其同友三十二人共為邑義。憍尸命終為忉利王，餘為輔臣，佛依本姓呼為憍尸。於中或有從寶、從幢，種種名之。「云何無量義說無量名」牒問第三具就佛論。具八智者，佛知生死無常與苦無我不淨，知涅槃法常樂我淨，名為八智。亦可更有，文中不列。義不盡者下重論之。「復有一義說無量名」重牒前門。「如陰」一義。「亦名陰」者，當義施名，餘皆傍立。「亦名倒」者，能生倒心故名為倒，如五塵境生欲。「亦名諦」者，有漏五陰是苦集諦，無漏五陰是其道諦。「名四念」者，色陰身念，受陰受念，識陰心念，想行法念。「名四食」者，段食是色，故色陰中有其段食；識陰識食；行中具有思食、觸食。受想不論。「四識住」者，有漏陰中除識一種，自餘四陰為識所依，名四識住。「亦名有」者，所謂三有、二十五有。「亦名道」者，所謂六道。「亦名時」者，現生後時，亦可是其生住滅時。「名眾生」者，因中說果亦名為世。「第一義」者，相名世諦，體名第一。「名三修」者，色名身戒，餘四名心。「名因果」者，善惡五陰說為集因，報陰名果。「名煩惱」者，有漏五陰從煩惱生，能生煩惱故名煩惱。「名解脫」者，無漏五陰。三世轉輪，名「十二因緣」。集成假人，名「聲聞」等。三世分異，名「過去」等。「是名」結之。此初類竟。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "下廣辨之。「云何一名說無量名」牒問初門。於中具就涅槃辨之，餘法類爾。「云何一義說無量名」牒問第二。於中具就帝釋辨之。「帝釋」胡語，此翻名為能作天主。「憍尸迦」者是其本姓。過去世時波羅㮈國有婆羅門，姓憍尸迦，好修福業，與其同友三十二人共為邑義。憍尸命終為忉利王，餘為輔臣，佛依本姓呼為憍尸。於中或有從寶、從幢，種種名之。「云何無量義說無量名」牒問第三具就佛論。具八智者，佛知生死無常與苦無我不淨，知涅槃法常樂我淨，名為八智。亦可更有，文中不列。義不盡者下重論之。「復有一義說無量名」重牒前門。「如陰」一義。「亦名陰」者，當義施名，餘皆傍立。「亦名倒」者，能生倒心故名為倒，如五塵境生欲。「亦名諦」者，有漏五陰是苦集諦，無漏五陰是其道諦。「名四念」者，色陰身念，受陰受念，識陰心念，想行法念。「名四食」者，段食是色，故色陰中有其段食；識陰識食；行中具有思食、觸食。受想不論。「四識住」者，有漏陰中除識一種，自餘四陰為識所依，名四識住。「亦名有」者，所謂三有、二十五有。「亦名道」者，所謂六道。「亦名時」者，現生後時，亦可是其生住滅時。「名眾生」者，因中說果亦名為世。「第一義」者，相名世諦，體名第一。「名三修」者，色名身戒，餘四名心。「名因果」者，善惡五陰說為集因，報陰名果。「名煩惱」者，有漏五陰從煩惱生，能生煩惱故名煩惱。「名解脫」者，無漏五陰。三世轉輪，名「十二因緣」。集成假人，名「聲聞」等。三世分異，名「過去」等。「是名」結之。此初類竟。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s293",
+    "south_fascicle": 13,
+    "south_text": "不應生此慮，外道修苦行，何必求帝處？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0808_s001",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "「說是偈已復作是言：『憍尸迦！",
+   "prev_source": "「『天主憍尸迦！不應生此慮，外道修苦行，何必求帝處？』",
+   "next_source": "世有大士，為眾生故不貪己身，為欲利益諸眾生故，而修種種無量苦行。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s294",
+    "south_fascicle": 13,
+    "south_text": "』「說是偈已，復作是言：『憍尸迦！",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0808_s002",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "世有大士，為眾生故不貪己身，為欲利益諸眾生故，而修種種無量苦行。",
+   "prev_source": "「說是偈已復作是言：『憍尸迦！",
+   "next_source": "如是之人，見生死中諸過咎故，設見珍寶滿此大地、諸山、大海，不生貪著，如視涕唾。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_005_p1432",
+     "paragraph_ref_range": [
+      "T37n1764_005_p1432",
+      "T37n1764_005_p1432"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_005_p1432",
+       "text": "前中有四：一始見驚怪、二「即共」下讚其所為、三「爾時眾中有一天」下量其所作、四「如是之事實難信」下明須驗試。初二可知。第三段中，三人量之：初一天子言求帝處、第二仙天道其不求、第三帝釋乘言述讚。第二人中，先標其人，下明所說，先勸莫慮，次舉外道苦行類之，後明菩薩苦行所為。「世有大士為眾生」等汎舉一切菩薩所作，「如我解」下將此類彼。帝釋嘆中，「如汝言者」牒前所說，「是人」已下三句述可：一明其人能以善法攝取眾生、二「有佛樹」下明能滅除眾生煩惱、三「是人未來作善逝」下明能益己。",
+       "hits": 4
+      }
+     ],
+     "panshi_text": "前中有四：一始見驚怪、二「即共」下讚其所為、三「爾時眾中有一天」下量其所作、四「如是之事實難信」下明須驗試。初二可知。第三段中，三人量之：初一天子言求帝處、第二仙天道其不求、第三帝釋乘言述讚。第二人中，先標其人，下明所說，先勸莫慮，次舉外道苦行類之，後明菩薩苦行所為。「世有大士為眾生」等汎舉一切菩薩所作，「如我解」下將此類彼。帝釋嘆中，「如汝言者」牒前所說，「是人」已下三句述可：一明其人能以善法攝取眾生、二「有佛樹」下明能滅除眾生煩惱、三「是人未來作善逝」下明能益己。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s296",
+    "south_fascicle": 13,
+    "south_text": "為欲利益諸眾生故，而修種種無量苦行。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0808_s003",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如是之人，見生死中諸過咎故，設見珍寶滿此大地、諸山、大海，不生貪著，如視涕唾。",
+   "prev_source": "世有大士，為眾生故不貪己身，為欲利益諸眾生故，而修種種無量苦行。",
+   "next_source": "如是大士，棄捨財寶、所愛妻子、頭目髓腦、手足支節、所居舍宅、象馬車乘、奴婢僮僕，亦不願求生於天上，唯求欲令一切眾生得受快樂。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s297",
+    "south_fascicle": 13,
+    "south_text": "如是之人見生死中諸過咎故，設見珍寶滿此大地諸山、大海，不生貪著，如視涕唾。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0808_s004",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如是大士，棄捨財寶、所愛妻子、頭目髓腦、手足支節、所居舍宅、象馬車乘、奴婢僮僕，亦不願求生於天上，唯求欲令一切眾生得受快樂。",
+   "prev_source": "如是之人，見生死中諸過咎故，設見珍寶滿此大地、諸山、大海，不生貪著，如視涕唾。",
+   "next_source": "如我所解，如是大士清淨無染，眾結永盡，唯欲求於阿耨多羅三藐三菩提。』",
+   "sentence_type": "列舉句",
+   "type_reason": "列舉訊號密集，逐項交代",
+   "char_band": [
+    120,
+    260
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "guanding_niepan_shu",
+     "master_name": "隋・灌頂《大般涅槃經疏》",
+     "commentary_id": "T38n1767",
+     "role": "主註（判釋權威；原依南本，文字大同，歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T38n1767_005_p0107",
+     "paragraph_ref_range": [
+      "T38n1767_005_p0107",
+      "T38n1767_005_p0107"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T38n1767_005_p0107",
+       "text": "，可以譬密；具一切物，可以譬藏。故舉此譬祕密之藏。次從「我法亦爾」下，即以法合譬，以明祕藏。於中有順合、超合，欲表祕藏自在不定不可思議。初我法亦爾者，此順合。法身如大地，大地如法身，故言亦爾。舉三法身，合大地三義。出生妙善甘露法味，此舉三般若，合諸山藥草三義。為眾生用，舉三解脫，合用中三義。我今當令一切眾生入祕密藏，即超合用。諸子四部入祕密藏，即超合藥草。我亦自入，超合大地。病苦愈者，藥地之功息矣，安住湛然，眾生得益；般若功亡，法身之用息矣，同歸至寂祕密藏中。一切眾生是初發心，擬初住位；四眾是中心，擬四十位；佛是後心，擬妙覺位。同入祕藏，咸見佛性。問：眾生入者與佛同耶？答：六位分別。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "，可以譬密；具一切物，可以譬藏。故舉此譬祕密之藏。次從「我法亦爾」下，即以法合譬，以明祕藏。於中有順合、超合，欲表祕藏自在不定不可思議。初我法亦爾者，此順合。法身如大地，大地如法身，故言亦爾。舉三法身，合大地三義。出生妙善甘露法味，此舉三般若，合諸山藥草三義。為眾生用，舉三解脫，合用中三義。我今當令一切眾生入祕密藏，即超合用。諸子四部入祕密藏，即超合藥草。我亦自入，超合大地。病苦愈者，藥地之功息矣，安住湛然，眾生得益；般若功亡，法身之用息矣，同歸至寂祕密藏中。一切眾生是初發心，擬初住位；四眾是中心，擬四十位；佛是後心，擬妙覺位。同入祕藏，咸見佛性。問：眾生入者與佛同耶？答：六位分別。",
+     "has_panshi": true
+    },
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p1081",
+     "paragraph_ref_range": [
+      "T37n1764_004_p1081",
+      "T37n1764_004_p1081"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p1081",
+       "text": "初中復三：第一如來催供起發、二「爾時世尊欲令一切眾生滿」下受供起發、三「爾時樹林其地狹」下食供起發。就催供中，文復有三：一放光直催、二因眾遮抑放光重催、三因純陀請住口言更催。初中三句：一光照純陀；二純陀遇光，持供奉佛；三天人遮抑，初先身遮，後便口抑。第二催中，句別有六：一光照大眾；二大眾遇光，尋聽純陀；三大眾時供進詣佛所，求請如來聽比丘受；四比丘知時，執持衣鉢，欲受其供；五純陀為佛莊嚴處所，令三千界如安樂國；六純陀重復啟請佛住，文皆可知。第三催中，句別有二：一佛口催供；二大眾聞已，仰慶純陀，傷己不果。",
+       "hits": 3
+      }
+     ],
+     "panshi_text": "初中復三：第一如來催供起發、二「爾時世尊欲令一切眾生滿」下受供起發、三「爾時樹林其地狹」下食供起發。就催供中，文復有三：一放光直催、二因眾遮抑放光重催、三因純陀請住口言更催。初中三句：一光照純陀；二純陀遇光，持供奉佛；三天人遮抑，初先身遮，後便口抑。第二催中，句別有六：一光照大眾；二大眾遇光，尋聽純陀；三大眾時供進詣佛所，求請如來聽比丘受；四比丘知時，執持衣鉢，欲受其供；五純陀為佛莊嚴處所，令三千界如安樂國；六純陀重復啟請佛住，文皆可知。第三催中，句別有二：一佛口催供；二大眾聞已，仰慶純陀，傷己不果。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s298",
+    "south_fascicle": 13,
+    "south_text": "如是大士棄捨財寶、所愛妻子、頭、目、髓、腦、手、足、支節、所居舍宅、象馬車乘、奴婢、僮僕，亦不願求生於天上，唯求欲令一切眾生得受快樂。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0808_s005",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如我所解，如是大士清淨無染，眾結永盡，唯欲求於阿耨多羅三藐三菩提。』",
+   "prev_source": "如是大士，棄捨財寶、所愛妻子、頭目髓腦、手足支節、所居舍宅、象馬車乘、奴婢僮僕，亦不願求生於天上，唯求欲令一切眾生得受快樂。",
+   "next_source": "「釋提桓因復作是言：『如汝言者，是人則為攝取一切世間所有眾生。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s299",
+    "south_fascicle": 13,
+    "south_text": "如我所解，如是大士清淨無染，眾結永盡，唯欲求於阿耨多羅三藐三菩提。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0809_s001",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "「釋提桓因復作是言：『如汝言者，是人則為攝取一切世間所有眾生。",
+   "prev_source": "如我所解，如是大士清淨無染，眾結永盡，唯欲求於阿耨多羅三藐三菩提。』",
+   "next_source": "大仙！若此世間有佛樹者，能除一切諸天世人及阿修羅煩惱毒蛇。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s300",
+    "south_fascicle": 13,
+    "south_text": "』「釋提桓因復作是言：『如汝言者，是人則為攝取一切世間眾生。",
+    "anchor_distance_chars": 3,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0809_s002",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "大仙！若此世間有佛樹者，能除一切諸天世人及阿修羅煩惱毒蛇。",
+   "prev_source": "「釋提桓因復作是言：『如汝言者，是人則為攝取一切世間所有眾生。",
+   "next_source": "若諸眾生住是佛樹陰涼中者，煩惱諸毒悉得消滅。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s301",
+    "south_fascicle": 13,
+    "south_text": "大仙！若此世間有佛樹者，能除一切諸天、世人及阿修羅煩惱毒蛇，是諸眾生住是佛樹陰涼中者，煩惱諸毒悉得消滅。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0809_s003",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "若諸眾生住是佛樹陰涼中者，煩惱諸毒悉得消滅。",
+   "prev_source": "大仙！若此世間有佛樹者，能除一切諸天世人及阿修羅煩惱毒蛇。",
+   "next_source": "大仙！是人若當未來世中作善逝者，我等悉當得滅無量熾然煩惱。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s301",
+    "south_fascicle": 13,
+    "south_text": "大仙！若此世間有佛樹者，能除一切諸天、世人及阿修羅煩惱毒蛇，是諸眾生住是佛樹陰涼中者，煩惱諸毒悉得消滅。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0809_s004",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "大仙！是人若當未來世中作善逝者，我等悉當得滅無量熾然煩惱。",
+   "prev_source": "若諸眾生住是佛樹陰涼中者，煩惱諸毒悉得消滅。",
+   "next_source": "如是之事實為難信。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s302",
+    "south_fascicle": 13,
+    "south_text": "大仙！是人若當未來世中作善逝者，我等悉當得滅無量熾然煩惱。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0809_s005",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如是之事實為難信。",
+   "prev_source": "大仙！是人若當未來世中作善逝者，我等悉當得滅無量熾然煩惱。",
+   "next_source": "何以故？無量百千諸眾生等發於阿耨多羅三藐三菩提心，見少微緣於阿耨多羅三藐三菩提，即便動轉。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_005_p1432",
+     "paragraph_ref_range": [
+      "T37n1764_005_p1432",
+      "T37n1764_005_p1432"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_005_p1432",
+       "text": "前中有四：一始見驚怪、二「即共」下讚其所為、三「爾時眾中有一天」下量其所作、四「如是之事實難信」下明須驗試。初二可知。第三段中，三人量之：初一天子言求帝處、第二仙天道其不求、第三帝釋乘言述讚。第二人中，先標其人，下明所說，先勸莫慮，次舉外道苦行類之，後明菩薩苦行所為。「世有大士為眾生」等汎舉一切菩薩所作，「如我解」下將此類彼。帝釋嘆中，「如汝言者」牒前所說，「是人」已下三句述可：一明其人能以善法攝取眾生、二「有佛樹」下明能滅除眾生煩惱、三「是人未來作善逝」下明能益己。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "前中有四：一始見驚怪、二「即共」下讚其所為、三「爾時眾中有一天」下量其所作、四「如是之事實難信」下明須驗試。初二可知。第三段中，三人量之：初一天子言求帝處、第二仙天道其不求、第三帝釋乘言述讚。第二人中，先標其人，下明所說，先勸莫慮，次舉外道苦行類之，後明菩薩苦行所為。「世有大士為眾生」等汎舉一切菩薩所作，「如我解」下將此類彼。帝釋嘆中，「如汝言者」牒前所說，「是人」已下三句述可：一明其人能以善法攝取眾生、二「有佛樹」下明能滅除眾生煩惱、三「是人未來作善逝」下明能益己。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s303",
+    "south_fascicle": 13,
+    "south_text": "如是之事實為難信。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0809_s006",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "何以故？無量百千諸眾生等發於阿耨多羅三藐三菩提心，見少微緣於阿耨多羅三藐三菩提，即便動轉。",
+   "prev_source": "如是之事實為難信。",
+   "next_source": "如水中月，水動則動。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_005_p1433",
+     "paragraph_ref_range": [
+      "T37n1764_005_p1433",
+      "T37n1764_005_p1433"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_005_p1433",
+       "text": "自下第四明須驗試，文別有四：一明其難信、二許往驗試、三重明難信、四重驗試。前中初先總明難信，「何以」下釋，「大仙！我見如是」下結。釋中，無量百千眾生發菩提心，見少因緣於菩提動，法說難信。下喻顯之，二喻，二合。",
+       "hits": 3
+      }
+     ],
+     "panshi_text": "自下第四明須驗試，文別有四：一明其難信、二許往驗試、三重明難信、四重驗試。前中初先總明難信，「何以」下釋，「大仙！我見如是」下結。釋中，無量百千眾生發菩提心，見少因緣於菩提動，法說難信。下喻顯之，二喻，二合。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s304",
+    "south_fascicle": 13,
+    "south_text": "何以故？無量百千諸眾生等發於阿耨多羅三藐三菩提心，見少微緣，於阿耨多羅三藐三菩提即便動轉，如水中月，水動則動。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0809_s007",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "如水中月，水動則動。",
+   "prev_source": "何以故？無量百千諸眾生等發於阿耨多羅三藐三菩提心，見少微緣於阿耨多羅三藐三菩提，即便動轉。",
+   "next_source": "猶如畫像，難成易壞。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s304",
+    "south_fascicle": 13,
+    "south_text": "何以故？無量百千諸眾生等發於阿耨多羅三藐三菩提心，見少微緣，於阿耨多羅三藐三菩提即便動轉，如水中月，水動則動。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_014_p0809_s008",
+   "fascicle": 14,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "猶如畫像，難成易壞。",
+   "prev_source": "如水中月，水動則動。",
+   "next_source": "菩提之心亦復如是，難發易壞。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_013_p0013_s305",
+    "south_fascicle": 13,
+    "south_text": "猶如畫像，難成易壞；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  }
+ ],
+ "pack_note": "底本大般涅槃經北本 T12n0374（北涼曇無讖譯）；主註隋・灌頂《大般涅槃經疏》管判釋權威，輔註隋・慧遠《大般涅槃經義記》權威核對（二註原依南本，文字大同；歸屬須逐條回對本句摘錄原文，點名寫書名全稱，兩家引文不得互換歸屬）。南本 T12n0375 對位句僅供異文、譯語、品目分合參照判讀：不作譯文底本、不作歸屬引據來源；法義引用南本處須明示「南本作…」屬版本考，不得掛古大德歸屬；南本無對位（south_alignment 為 null）不得硬配、不得臆測南本文字。無引據不得掛歸屬（含「依疏／疏謂／疏分／依鈔」類語），摘錄無判釋句標 insufficient_excerpt、法義只作承前定位。列舉第一次窮舉：法數總名本經第一次出現逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯；列舉自檢逐項列明、不得模板填空。不給舊譯文。"
+}
