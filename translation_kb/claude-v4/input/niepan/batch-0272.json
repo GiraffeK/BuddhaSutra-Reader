@@ -1,0 +1,615 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T12n0374",
+ "sutra_name": "大般涅槃經",
+ "batch_no": 272,
+ "segment": 14,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T12n0374_011_p0673_s006",
+  "T12n0374_011_p0674_s014"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "niepan-20261227",
+ "sentences": [
+  {
+   "sentence_id": "T12n0374_011_p0673_s006",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "今日不應默然，右脇而臥。",
+   "prev_source": "』以是義故，世尊！",
+   "next_source": "「復次世尊！世有病者，四大增損，互不調適，羸瘦乏極，是故不能隨意坐起，臥著床褥。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s371",
+    "south_fascicle": 10,
+    "south_text": "今日不應默然右脇而臥。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s001",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "「復次世尊！世有病者，四大增損，互不調適，羸瘦乏極，是故不能隨意坐起，臥著床褥。",
+   "prev_source": "今日不應默然，右脇而臥。",
+   "next_source": "如來四大無不和適，身力具足亦無羸損。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s372",
+    "south_fascicle": 10,
+    "south_text": "「復次，世尊！世有病者，四大增損，互不調適，羸瘦乏極。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s002",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如來四大無不和適，身力具足亦無羸損。",
+   "prev_source": "「復次世尊！世有病者，四大增損，互不調適，羸瘦乏極，是故不能隨意坐起，臥著床褥。",
+   "next_source": "世尊！如十小牛力不如一大牛力，十大牛力不如一青牛力，十青牛力不如一凡象力，十凡象力不如一野象力，十野象力不如一二牙象力，十二牙象力不如一四牙象力，十四牙象力不如雪山一白象力，十雪山白象力不如一香象力，十香象力不如一青象力，十青象力不如一黃象力，十黃象力不如一赤象力，十赤象力不如一白象力，十白象力不如一山象力，十山象力不如一優鉢羅象力，十優鉢羅象力不如一拘物頭象力，十拘物頭象力不如一分陀利象力，十分陀利象力不如人中一力士力，十人中力士力不如一鉢健提力，十鉢健提力不如一八臂那羅延力，十那羅延力不如一十住菩薩一節之力。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p1159",
+     "paragraph_ref_range": [
+      "T37n1764_004_p1159",
+      "T37n1764_004_p1159"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p1159",
+       "text": "就初段中，先明世人病患無力，「如來四大無不和」下彰佛不同，於中有三：一明如來無不和適，身力具足；二「如十小牛」下挍量顯勝，明佛力具；三「一切凡夫身中節」下辯其身相成力不等。",
+       "hits": 9
+      }
+     ],
+     "panshi_text": "就初段中，先明世人病患無力，「如來四大無不和」下彰佛不同，於中有三：一明如來無不和適，身力具足；二「如十小牛」下挍量顯勝，明佛力具；三「一切凡夫身中節」下辯其身相成力不等。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s374",
+    "south_fascicle": 10,
+    "south_text": "如來四大無不和適，身力具足，亦無羸損。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s003",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "世尊！如十小牛力不如一大牛力，十大牛力不如一青牛力，十青牛力不如一凡象力，十凡象力不如一野象力，十野象力不如一二牙象力，十二牙象力不如一四牙象力，十四牙象力不如雪山一白象力，十雪山白象力不如一香象力，十香象力不如一青象力，十青象力不如一黃象力，十黃象力不如一赤象力，十赤象力不如一白象力，十白象力不如一山象力，十山象力不如一優鉢羅象力，十優鉢羅象力不如一拘物頭象力，十拘物頭象力不如一分陀利象力，十分陀利象力不如人中一力士力，十人中力士力不如一鉢健提力，十鉢健提力不如一八臂那羅延力，十那羅延力不如一十住菩薩一節之力。",
+   "prev_source": "如來四大無不和適，身力具足亦無羸損。",
+   "next_source": "一切凡夫，身中諸節，節不相到。",
+   "sentence_type": "列舉句",
+   "type_reason": "列舉訊號密集，逐項交代",
+   "char_band": [
+    120,
+    260
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "guanding_niepan_shu",
+     "master_name": "隋・灌頂《大般涅槃經疏》",
+     "commentary_id": "T38n1767",
+     "role": "主註（判釋權威；原依南本，文字大同，歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T38n1767_001_p0026",
+     "paragraph_ref_range": [
+      "T38n1767_001_p0026",
+      "T38n1767_001_p0026"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T38n1767_001_p0026",
+       "text": "力士生地者，人中力士力敵千人，凡三十萬，共為群黨無所臣屬，以法自持亦不暴亂，即士人也，故言生地。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "力士生地者，人中力士力敵千人，凡三十萬，共為群黨無所臣屬，以法自持亦不暴亂，即士人也，故言生地。",
+     "has_panshi": true
+    },
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p0893",
+     "paragraph_ref_range": [
+      "T37n1764_004_p0893",
+      "T37n1764_004_p0893"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p0893",
+       "text": "「譬如」已下明諸菩薩依經解見，先喻，次合，後嘆勸學。喻中先順，「若無」下反就順喻中法身如空，「震雷」喻於《大涅槃經》，從真現應普覆世間名為「起雲」，「一切象牙」喻眾生心。人傳外國上象有三：一優鉢羅象、二拘物頭象、三分陀利象。此等皆悉從牙以別，於天雷時牙上有其優鉢羅華文像生者，說之以為優鉢羅象，餘二亦爾。以此等一切象牙喻眾生心，眾生心中佛性顯了故言「生華」。下反喻中，佛未宣說《涅槃經》時名「無雷震」，眾生心中性不顯了名「華不生」，性不顯故，唯得宣說眾生無我，不得言我故「無名字」。",
+       "hits": 4
+      }
+     ],
+     "panshi_text": "「譬如」已下明諸菩薩依經解見，先喻，次合，後嘆勸學。喻中先順，「若無」下反就順喻中法身如空，「震雷」喻於《大涅槃經》，從真現應普覆世間名為「起雲」，「一切象牙」喻眾生心。人傳外國上象有三：一優鉢羅象、二拘物頭象、三分陀利象。此等皆悉從牙以別，於天雷時牙上有其優鉢羅華文像生者，說之以為優鉢羅象，餘二亦爾。以此等一切象牙喻眾生心，眾生心中佛性顯了故言「生華」。下反喻中，佛未宣說《涅槃經》時名「無雷震」，眾生心中性不顯了名「華不生」，性不顯故，唯得宣說眾生無我，不得言我故「無名字」。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s375",
+    "south_fascicle": 10,
+    "south_text": "世尊！如十小牛力不如一大牛力、十大牛力不如一青牛力、十青牛力不如一凡象力、十凡象力不如一野象力、十野象力不如一二牙象力、十二牙象力不如一四牙象力、十四牙象力不如雪山一白象力、十雪山白象力不如一香象力、十香象力不如一青象力、十青象力不如一黃象力、十黃象力不如一赤象力、十赤象力不如一白象力、十白象力不如一山象力、十山象力不如一優鉢羅象力、十優鉢羅象力不如一波頭摩象力、十波頭摩象力不如一拘物頭象力、十拘物頭象力不如一分陀利象力、十分陀利象力不如人中一力士力、十人中力士力不如一鉢健提力、十鉢健提力不如一八臂那羅延力、十那羅延力不如一十住菩薩一節之力。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s004",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "一切凡夫，身中諸節，節不相到。",
+   "prev_source": "世尊！如十小牛力不如一大牛力，十大牛力不如一青牛力，十青牛力不如一凡象力，十凡象力不如一野象力，十野象力不如一二牙象力，十二牙象力不如一四牙象力，十四牙象力不如雪山一白象力，十雪山白象力不如一香象力，十香象力不如一青象力，十青象力不如一黃象力，十黃象力不如一赤象力，十赤象力不如一白象力，十白象力不如一山象力，十山象力不如一優鉢羅象力，十優鉢羅象力不如一拘物頭象力，十拘物頭象力不如一分陀利象力，十分陀利象力不如人中一力士力，十人中力士力不如一鉢健提力，十鉢健提力不如一八臂那羅延力，十那羅延力不如一十住菩薩一節之力。",
+   "next_source": "人中力士，節頭相到。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p1159",
+     "paragraph_ref_range": [
+      "T37n1764_004_p1159",
+      "T37n1764_007_p2254"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p1159",
+       "text": "就初段中，先明世人病患無力，「如來四大無不和」下彰佛不同，於中有三：一明如來無不和適，身力具足；二「如十小牛」下挍量顯勝，明佛力具；三「一切凡夫身中節」下辯其身相成力不等。",
+       "hits": 3
+      },
+      {
+       "paragraph_ref": "T37n1764_007_p2254",
+       "text": "第五段中，明能身心大小自在不相隨逐，「一切凡夫身心相隨」舉凡顯聖，「菩薩不」下彰聖異凡，先辯，次釋，「以是」下結。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "就初段中，先明世人病患無力，「如來四大無不和」下彰佛不同，於中有三：一明如來無不和適，身力具足；二「如十小牛」下挍量顯勝，明佛力具；三「一切凡夫身中節」下辯其身相成力不等。\n第五段中，明能身心大小自在不相隨逐，「一切凡夫身心相隨」舉凡顯聖，「菩薩不」下彰聖異凡，先辯，次釋，「以是」下結。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s376",
+    "south_fascicle": 10,
+    "south_text": "一切凡夫身中諸節節不相到、人中力士節頭相到、鉢健提身諸節相接、那羅延身節頭相拘、十住菩薩諸節骨解蟠龍相結。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s005",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "人中力士，節頭相到。",
+   "prev_source": "一切凡夫，身中諸節，節不相到。",
+   "next_source": "鉢健提身，諸節相接。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s376",
+    "south_fascicle": 10,
+    "south_text": "一切凡夫身中諸節節不相到、人中力士節頭相到、鉢健提身諸節相接、那羅延身節頭相拘、十住菩薩諸節骨解蟠龍相結。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s006",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "鉢健提身，諸節相接。",
+   "prev_source": "人中力士，節頭相到。",
+   "next_source": "那羅延身，節頭相拘。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s376",
+    "south_fascicle": 10,
+    "south_text": "一切凡夫身中諸節節不相到、人中力士節頭相到、鉢健提身諸節相接、那羅延身節頭相拘、十住菩薩諸節骨解蟠龍相結。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s007",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "那羅延身，節頭相拘。",
+   "prev_source": "鉢健提身，諸節相接。",
+   "next_source": "十住菩薩諸節骨解，盤龍相結，是故菩薩其力最大。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s376",
+    "south_fascicle": 10,
+    "south_text": "一切凡夫身中諸節節不相到、人中力士節頭相到、鉢健提身諸節相接、那羅延身節頭相拘、十住菩薩諸節骨解蟠龍相結。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s008",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "十住菩薩諸節骨解，盤龍相結，是故菩薩其力最大。",
+   "prev_source": "那羅延身，節頭相拘。",
+   "next_source": "世界成時，從金剛際起金剛座，上至道場菩提樹下，菩薩坐已，其心即時逮得十力。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s376",
+    "south_fascicle": 10,
+    "south_text": "一切凡夫身中諸節節不相到、人中力士節頭相到、鉢健提身諸節相接、那羅延身節頭相拘、十住菩薩諸節骨解蟠龍相結。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s009",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "世界成時，從金剛際起金剛座，上至道場菩提樹下，菩薩坐已，其心即時逮得十力。",
+   "prev_source": "十住菩薩諸節骨解，盤龍相結，是故菩薩其力最大。",
+   "next_source": "如來今者不應如彼嬰孩小兒，嬰孩小兒愚癡無智，無所能說，以是義故，隨意偃側，無人譏訶。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s378",
+    "south_fascicle": 10,
+    "south_text": "世界成時，從金剛際起金剛座，上至道場菩提樹下。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s010",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "如來今者不應如彼嬰孩小兒，嬰孩小兒愚癡無智，無所能說，以是義故，隨意偃側，無人譏訶。",
+   "prev_source": "世界成時，從金剛際起金剛座，上至道場菩提樹下，菩薩坐已，其心即時逮得十力。",
+   "next_source": "如來世尊有大智慧，照明一切；",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p1160",
+     "paragraph_ref_range": [
+      "T37n1764_004_p1160",
+      "T37n1764_005_p1409"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p1160",
+       "text": "就明如來德力具中，文別有二：一略明如來坐金剛座逮得十力，「不應如彼嬰孩小兒愚無智」下廣顯不應。於中，先明小兒愚癡，無智無能，隨意偃側，無人譏呵；下明如來智德殊勝，不應同之。句別有五：一明如來有智異凡；二「人中龍」下有通異凡；三「無上仙」下明無惑異凡，永斷疑網，無見諦惑，已拔毒箭，除修道惑；四「進止」下威儀異凡；五「具足」下明無畏異凡。",
+       "hits": 14
+      },
+      {
+       "paragraph_ref": "T37n1764_005_p1409",
+       "text": "第三明轉虛假之中，初五復次明轉虛假，非佛獨轉；後總結嘆，轉唯佛境，二乘不知。前五何別？若欲別分：初一明轉非有為法、第二非生、第三非出、第四非作、第五非造，通則此五共顯一義。初中先喻，喻有三句：一舉喻事、二「眼不念」下明其實無、三「如是等」下明見假有。次合顯法，先合初句，「如來亦爾」舉能說人，「因六波羅蜜三十七品」舉所說法，「覺了諸法」舉能說智，「因咽喉」等起說所依，「言語音聲」能說之辭，「為憍陳如」舉所為人；「初說名轉」正明所說，「以是義故不名輪法」合前第二；第三一句略而不合。下結其相，不轉即法，法即如來，無轉即是法之實性，法性即是如來體也。餘四番中文相例同，結嘆可知。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "就明如來德力具中，文別有二：一略明如來坐金剛座逮得十力，「不應如彼嬰孩小兒愚無智」下廣顯不應。於中，先明小兒愚癡，無智無能，隨意偃側，無人譏呵；下明如來智德殊勝，不應同之。句別有五：一明如來有智異凡；二「人中龍」下有通異凡；三「無上仙」下明無惑異凡，永斷疑網，無見諦惑，已拔毒箭，除修道惑；四「進止」下威儀異凡；五「具足」下明無畏異凡。\n第三明轉虛假之中，初五復次明轉虛假，非佛獨轉；後總結嘆，轉唯佛境，二乘不知。前五何別？若欲別分：初一明轉非有為法、第二非生、第三非出、第四非作、第五非造，通則此五共顯一義。初中先喻，喻有三句：一舉喻事、二「眼不念」下明其實無、三「如是等」下明見假有。次合顯法，先合初句，「如來亦爾」舉能說人，「因六波羅蜜三十七品」舉所說法，「覺了諸法」舉能說智，「因咽喉」等起說所依，「言語音聲」能說之辭，「為憍陳如」舉所為人；「初說名轉」正明所說，「以是義故不名輪法」合前第二；第三一句略而不合。下結其相，不轉即法，法即如來，無轉即是法之實性，法性即是如來體也。餘四番中文相例同，結嘆可知。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s381",
+    "south_fascicle": 10,
+    "south_text": "嬰孩小兒愚癡無智，無所能說。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s011",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "如來世尊有大智慧，照明一切；",
+   "prev_source": "如來今者不應如彼嬰孩小兒，嬰孩小兒愚癡無智，無所能說，以是義故，隨意偃側，無人譏訶。",
+   "next_source": "人中之龍，具大威德；",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_005_p1476",
+     "paragraph_ref_range": [
+      "T37n1764_005_p1476",
+      "T37n1764_005_p1476"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_005_p1476",
+       "text": "就下法相不定之中，初總，次別，後結非虛。「如來世尊有大方便」是初總也。「無常」下別，別中細分有十二對：初之四對約就生死涅槃分別。生死之法實無常、苦、無我、不淨，如來隨化，為眾生說三十三天常、樂、我、淨，如來實是常、樂、我、淨，隨化宣說無常、苦等。",
+       "hits": 3
+      }
+     ],
+     "panshi_text": "就下法相不定之中，初總，次別，後結非虛。「如來世尊有大方便」是初總也。「無常」下別，別中細分有十二對：初之四對約就生死涅槃分別。生死之法實無常、苦、無我、不淨，如來隨化，為眾生說三十三天常、樂、我、淨，如來實是常、樂、我、淨，隨化宣說無常、苦等。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s383",
+    "south_fascicle": 10,
+    "south_text": "如來世尊有大智慧照明一切，人之大龍，具大威德，成就神通，無上仙人，永斷疑網，已拔毒箭，進止安詳，威儀具足，得無所畏。",
+    "anchor_distance_chars": 5,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s012",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "人中之龍，具大威德；",
+   "prev_source": "如來世尊有大智慧，照明一切；",
+   "next_source": "成就神通無上仙人，永斷疑網，已拔毒箭，進止安詳，威儀具足，得無所畏。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s383",
+    "south_fascicle": 10,
+    "south_text": "如來世尊有大智慧照明一切，人之大龍，具大威德，成就神通，無上仙人，永斷疑網，已拔毒箭，進止安詳，威儀具足，得無所畏。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s013",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "成就神通無上仙人，永斷疑網，已拔毒箭，進止安詳，威儀具足，得無所畏。",
+   "prev_source": "人中之龍，具大威德；",
+   "next_source": "今者何故右脇而臥，令諸人天悲愁苦惱？」",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p1160",
+     "paragraph_ref_range": [
+      "T37n1764_004_p1160",
+      "T37n1764_004_p1160"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p1160",
+       "text": "就明如來德力具中，文別有二：一略明如來坐金剛座逮得十力，「不應如彼嬰孩小兒愚無智」下廣顯不應。於中，先明小兒愚癡，無智無能，隨意偃側，無人譏呵；下明如來智德殊勝，不應同之。句別有五：一明如來有智異凡；二「人中龍」下有通異凡；三「無上仙」下明無惑異凡，永斷疑網，無見諦惑，已拔毒箭，除修道惑；四「進止」下威儀異凡；五「具足」下明無畏異凡。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "就明如來德力具中，文別有二：一略明如來坐金剛座逮得十力，「不應如彼嬰孩小兒愚無智」下廣顯不應。於中，先明小兒愚癡，無智無能，隨意偃側，無人譏呵；下明如來智德殊勝，不應同之。句別有五：一明如來有智異凡；二「人中龍」下有通異凡；三「無上仙」下明無惑異凡，永斷疑網，無見諦惑，已拔毒箭，除修道惑；四「進止」下威儀異凡；五「具足」下明無畏異凡。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s383",
+    "south_fascicle": 10,
+    "south_text": "如來世尊有大智慧照明一切，人之大龍，具大威德，成就神通，無上仙人，永斷疑網，已拔毒箭，進止安詳，威儀具足，得無所畏。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_011_p0674_s014",
+   "fascicle": 11,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "今者何故右脇而臥，令諸人天悲愁苦惱？」",
+   "prev_source": "成就神通無上仙人，永斷疑網，已拔毒箭，進止安詳，威儀具足，得無所畏。",
+   "next_source": "爾時迦葉菩薩即於佛前而說偈言：",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p1158",
+     "paragraph_ref_range": [
+      "T37n1764_004_p1158",
+      "T37n1764_004_p1158"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p1158",
+       "text": "第七明佛諸力具中，初明如來身力具足，「世界成」下德力具足，「今者何故右脇臥」下總以結呵。",
+       "hits": 3
+      }
+     ],
+     "panshi_text": "第七明佛諸力具中，初明如來身力具足，「世界成」下德力具足，「今者何故右脇臥」下總以結呵。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s384",
+    "south_fascicle": 10,
+    "south_text": "今者何故右脇而臥，令諸人天悲愁苦惱？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  }
+ ],
+ "pack_note": "底本大般涅槃經北本 T12n0374（北涼曇無讖譯）；主註隋・灌頂《大般涅槃經疏》管判釋權威，輔註隋・慧遠《大般涅槃經義記》權威核對（二註原依南本，文字大同；歸屬須逐條回對本句摘錄原文，點名寫書名全稱，兩家引文不得互換歸屬）。南本 T12n0375 對位句僅供異文、譯語、品目分合參照判讀：不作譯文底本、不作歸屬引據來源；法義引用南本處須明示「南本作…」屬版本考，不得掛古大德歸屬；南本無對位（south_alignment 為 null）不得硬配、不得臆測南本文字。無引據不得掛歸屬（含「依疏／疏謂／疏分／依鈔」類語），摘錄無判釋句標 insufficient_excerpt、法義只作承前定位。列舉第一次窮舉：法數總名本經第一次出現逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯；列舉自檢逐項列明、不得模板填空。不給舊譯文。"
+}

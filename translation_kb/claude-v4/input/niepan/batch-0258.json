@@ -1,0 +1,524 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T12n0374",
+ "sutra_name": "大般涅槃經",
+ "batch_no": 258,
+ "segment": 13,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T12n0374_010_p0621_s003",
+  "T12n0374_010_p0622_s013"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "niepan-20261227",
+ "sentences": [
+  {
+   "sentence_id": "T12n0374_010_p0621_s003",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "偈頌",
+   "has_variant": false,
+   "is_verse": true,
+   "source_text": "非一切女，必懷諂曲。",
+   "prev_source": "非一切林，悉名樹木。",
+   "next_source": "一切自在，不必受樂。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s160",
+    "south_fascicle": 10,
+    "south_text": "非一切女，必懷諂曲；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0621_s004",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "偈頌",
+   "has_variant": false,
+   "is_verse": true,
+   "source_text": "一切自在，不必受樂。",
+   "prev_source": "非一切女，必懷諂曲。",
+   "next_source": "「佛所說偈，其義有餘，唯垂哀愍，說其因緣。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s161",
+    "south_fascicle": 10,
+    "south_text": "一切自在，不必受樂。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0622_s001",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "「佛所說偈，其義有餘，唯垂哀愍，說其因緣。",
+   "prev_source": "一切自在，不必受樂。",
+   "next_source": "何以故？世尊！於此三千大千世界，有渚名拘耶尼，其渚有河，端直不曲名娑婆耶，喻如繩墨，直入西海。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s163",
+    "south_fascicle": 10,
+    "south_text": "唯垂哀愍，說其因緣。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0622_s002",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "何以故？世尊！於此三千大千世界，有渚名拘耶尼，其渚有河，端直不曲名娑婆耶，喻如繩墨，直入西海。",
+   "prev_source": "「佛所說偈，其義有餘，唯垂哀愍，說其因緣。",
+   "next_source": "如是河相，於餘經中佛未曾說，唯願如來，因此方等阿含經中，說有餘義，令諸菩薩深解是義。",
+   "sentence_type": "判釋句",
+   "type_reason": "義理密集長句",
+   "char_band": [
+    100,
+    240
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p1122",
+     "paragraph_ref_range": [
+      "T37n1764_004_p1122",
+      "T37n1764_002_p0448"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p1122",
+       "text": "文殊難中，「從座起」等啟諸方便，下出難辭。於中有三：一直非前偈、二「佛所說」下總諸佛解、三「何以」下別難前偈。言「何以故」徵前起後，「於此」已下顯有餘相。先明前偈上半有餘，文別有二：一舉事正徵，「於此有河，端直不曲」舉事徵言，「如是河」下明佛未說，「唯願」已下請佛解釋，「令諸」已下明說有益；二「譬如」下責說不盡，先喻，次合，「雖作」已下請佛會通。「一切叢」下明其前偈下半有餘，先辯、後釋；「一切女」下明其後偈上半有餘，先辯、後釋；「一切自」下明其後偈下半有餘，先辯、後釋。「有自在者，轉輪聖帝，如來法王，不屬死王」簡去樂者，十地所作轉輪聖帝同法王，不屬死魔，可使安樂。「釋梵」已下明餘無常，不得言樂。「若得常」下舉常顯之。",
+       "hits": 3
+      },
+      {
+       "paragraph_ref": "T37n1764_002_p0448",
+       "text": "第二明佛能建義中，初明如來住大涅槃種種現化，「於此三千大千界」下廣顯化相，「以是故」下結用歸體。廣顯化中，初明如來閻浮現化，次類餘方及三千界。下舉二十五有之義，指《首楞嚴》。何者是其二十五有？如下文說：欲界十四，謂四惡趣、四天下人及六欲天；色界有七，謂四禪處中間、梵王、無想、淨居；無色有四，謂四空處，通前合為二十五有。何因舉此指《首楞嚴》？明佛二十五有之中斯皆現化，不能具列，故指彼經。",
+       "hits": 3
+      }
+     ],
+     "panshi_text": "文殊難中，「從座起」等啟諸方便，下出難辭。於中有三：一直非前偈、二「佛所說」下總諸佛解、三「何以」下別難前偈。言「何以故」徵前起後，「於此」已下顯有餘相。先明前偈上半有餘，文別有二：一舉事正徵，「於此有河，端直不曲」舉事徵言，「如是河」下明佛未說，「唯願」已下請佛解釋，「令諸」已下明說有益；二「譬如」下責說不盡，先喻，次合，「雖作」已下請佛會通。「一切叢」下明其前偈下半有餘，先辯、後釋；「一切女」下明其後偈上半有餘，先辯、後釋；「一切自」下明其後偈下半有餘，先辯、後釋。「有自在者，轉輪聖帝，如來法王，不屬死王」簡去樂者，十地所作轉輪聖帝同法王，不屬死魔，可使安樂。「釋梵」已下明餘無常，不得言樂。「若得常」下舉常顯之。\n第二明佛能建義中，初明如來住大涅槃種種現化，「於此三千大千界」下廣顯化相，「以是故」下結用歸體。廣顯化中，初明如來閻浮現化，次類餘方及三千界。下舉二十五有之義，指《首楞嚴》。何者是其二十五有？如下文說：欲界十四，謂四惡趣、四天下人及六欲天；色界有七，謂四禪處中間、梵王、無想、淨居；無色有四，謂四空處，通前合為二十五有。何因舉此指《首楞嚴》？明佛二十五有之中斯皆現化，不能具列，故指彼經。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s165",
+    "south_fascicle": 10,
+    "south_text": "其洲有河，端直不曲，名娑婆耶，猶如直繩入於西海。",
+    "anchor_distance_chars": 17,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0622_s003",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "如是河相，於餘經中佛未曾說，唯願如來，因此方等阿含經中，說有餘義，令諸菩薩深解是義。",
+   "prev_source": "何以故？世尊！於此三千大千世界，有渚名拘耶尼，其渚有河，端直不曲名娑婆耶，喻如繩墨，直入西海。",
+   "next_source": "世尊！譬如有人先識金鑛，後不識金。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_002_p0466",
+     "paragraph_ref_range": [
+      "T37n1764_002_p0466",
+      "T37n1764_007_p2393"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_002_p0466",
+       "text": "第二迦葉就小徵問「二乘解脫若非是色，云何得住？」下佛答之。答意如何？彰彼二乘所得解脫亦色非色，以是色故二乘得住。於中先喻，中有二：一明非想亦色非色，佛說非色。四空有色，諸經大同，《華嚴》宣說菩薩鼻根聞無色界宮殿之香；《阿含經》中說舍利弗般涅槃時，色、無色天空中淚下如春細雨；波闍波提般涅槃時，色、無色天佛前側立，此云亦色與彼相似。二「如是」下就人正辯，是佛境界，非二乘知。下合顯法，「解脫亦爾，亦色非色，說為非色；亦想非想，說為非想」，合上初句。",
+       "hits": 2
+      },
+      {
+       "paragraph_ref": "T37n1764_007_p2393",
+       "text": "上來明為惡人唱滅，自下明為善人唱滅。於中明為七種善人故唱當滅，始從「迦葉乃至須那順跋陀羅，竟安居已至我所」者，過夏安居，案此如來秋中涅槃。《阿含經》中說佛八月八日涅槃與此相應，而此經中上下多說二月涅槃，當是見聞不同故爾。此釋德王第四難竟。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "第二迦葉就小徵問「二乘解脫若非是色，云何得住？」下佛答之。答意如何？彰彼二乘所得解脫亦色非色，以是色故二乘得住。於中先喻，中有二：一明非想亦色非色，佛說非色。四空有色，諸經大同，《華嚴》宣說菩薩鼻根聞無色界宮殿之香；《阿含經》中說舍利弗般涅槃時，色、無色天空中淚下如春細雨；波闍波提般涅槃時，色、無色天佛前側立，此云亦色與彼相似。二「如是」下就人正辯，是佛境界，非二乘知。下合顯法，「解脫亦爾，亦色非色，說為非色；亦想非想，說為非想」，合上初句。\n上來明為惡人唱滅，自下明為善人唱滅。於中明為七種善人故唱當滅，始從「迦葉乃至須那順跋陀羅，竟安居已至我所」者，過夏安居，案此如來秋中涅槃。《阿含經》中說佛八月八日涅槃與此相應，而此經中上下多說二月涅槃，當是見聞不同故爾。此釋德王第四難竟。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s166",
+    "south_fascicle": 10,
+    "south_text": "如是河相於餘經中佛未曾說，唯願如來因此方等《阿含經》中說有餘義，令諸菩薩深信解之。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0622_s004",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "世尊！譬如有人先識金鑛，後不識金。",
+   "prev_source": "如是河相，於餘經中佛未曾說，唯願如來，因此方等阿含經中，說有餘義，令諸菩薩深解是義。",
+   "next_source": "如來亦爾，盡知法已，而所演說有餘不盡。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s167",
+    "south_fascicle": 10,
+    "south_text": "世尊！譬如有人先識金鑛，後不識金。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0622_s005",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如來亦爾，盡知法已，而所演說有餘不盡。",
+   "prev_source": "世尊！譬如有人先識金鑛，後不識金。",
+   "next_source": "如來雖作如是餘說，應當方便解其意趣。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s168",
+    "south_fascicle": 10,
+    "south_text": "如來亦爾，盡知法已，而所演說有餘不盡。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0622_s006",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "如來雖作如是餘說，應當方便解其意趣。",
+   "prev_source": "如來亦爾，盡知法已，而所演說有餘不盡。",
+   "next_source": "一切叢林必是樹木，是亦有餘。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s169",
+    "south_fascicle": 10,
+    "south_text": "如來雖作如是餘說，應當方便解其意趣。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0622_s007",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "一切叢林必是樹木，是亦有餘。",
+   "prev_source": "如來雖作如是餘說，應當方便解其意趣。",
+   "next_source": "何以故？種種金銀琉璃寶樹，是亦名林。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p1121",
+     "paragraph_ref_range": [
+      "T37n1764_004_p1121",
+      "T37n1764_004_p1121"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p1121",
+       "text": "第二偈中，佛先舉偈，文殊次難，後佛釋通。初中，如來昔為誡約波斯匿王、妃后、太子，故說此偈。兩偈上半誡約妃后，兩偈下半誡諸王子，以其慢高故須誡之。「一切江河必有曲」者，喻諸妃后諂曲向王，為王寵愛，不應慢高；「一切叢林必名木」者，喻王自在，必受安樂；王子未同，不應生慢，「女人必諂」合前上半，「自在必樂」合前後半。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "第二偈中，佛先舉偈，文殊次難，後佛釋通。初中，如來昔為誡約波斯匿王、妃后、太子，故說此偈。兩偈上半誡約妃后，兩偈下半誡諸王子，以其慢高故須誡之。「一切江河必有曲」者，喻諸妃后諂曲向王，為王寵愛，不應慢高；「一切叢林必名木」者，喻王自在，必受安樂；王子未同，不應生慢，「女人必諂」合前上半，「自在必樂」合前後半。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s170",
+    "south_fascicle": 10,
+    "south_text": "一切叢林必是樹木，是亦有餘。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0622_s008",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "何以故？種種金銀琉璃寶樹，是亦名林。",
+   "prev_source": "一切叢林必是樹木，是亦有餘。",
+   "next_source": "一切女人必懷諂曲，是亦有餘。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s171",
+    "south_fascicle": 10,
+    "south_text": "何以故？種種金、銀、琉璃寶樹，是亦名林。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0622_s009",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "一切女人必懷諂曲，是亦有餘。",
+   "prev_source": "何以故？種種金銀琉璃寶樹，是亦名林。",
+   "next_source": "何以故？亦有女人善持禁戒，功德成就有大慈悲。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s172",
+    "south_fascicle": 10,
+    "south_text": "一切女人必懷諂曲，是亦有餘。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0622_s010",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "何以故？亦有女人善持禁戒，功德成就有大慈悲。",
+   "prev_source": "一切女人必懷諂曲，是亦有餘。",
+   "next_source": "一切自在必受樂者，是亦有餘。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s173",
+    "south_fascicle": 10,
+    "south_text": "何以故？亦有女人善持禁戒，功德成就，有大慈悲。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0622_s011",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "一切自在必受樂者，是亦有餘。",
+   "prev_source": "何以故？亦有女人善持禁戒，功德成就有大慈悲。",
+   "next_source": "何以故？有自在者，轉輪聖帝、如來法王，不屬死魔、不可滅盡；",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s174",
+    "south_fascicle": 10,
+    "south_text": "一切自在必受安樂，是亦有餘。",
+    "anchor_distance_chars": 2,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0622_s012",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "何以故？有自在者，轉輪聖帝、如來法王，不屬死魔、不可滅盡；",
+   "prev_source": "一切自在必受樂者，是亦有餘。",
+   "next_source": "梵釋諸天，雖得自在，悉是無常。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_004_p1122",
+     "paragraph_ref_range": [
+      "T37n1764_004_p1122",
+      "T37n1764_004_p1122"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_004_p1122",
+       "text": "文殊難中，「從座起」等啟諸方便，下出難辭。於中有三：一直非前偈、二「佛所說」下總諸佛解、三「何以」下別難前偈。言「何以故」徵前起後，「於此」已下顯有餘相。先明前偈上半有餘，文別有二：一舉事正徵，「於此有河，端直不曲」舉事徵言，「如是河」下明佛未說，「唯願」已下請佛解釋，「令諸」已下明說有益；二「譬如」下責說不盡，先喻，次合，「雖作」已下請佛會通。「一切叢」下明其前偈下半有餘，先辯、後釋；「一切女」下明其後偈上半有餘，先辯、後釋；「一切自」下明其後偈下半有餘，先辯、後釋。「有自在者，轉輪聖帝，如來法王，不屬死王」簡去樂者，十地所作轉輪聖帝同法王，不屬死魔，可使安樂。「釋梵」已下明餘無常，不得言樂。「若得常」下舉常顯之。",
+       "hits": 13
+      }
+     ],
+     "panshi_text": "文殊難中，「從座起」等啟諸方便，下出難辭。於中有三：一直非前偈、二「佛所說」下總諸佛解、三「何以」下別難前偈。言「何以故」徵前起後，「於此」已下顯有餘相。先明前偈上半有餘，文別有二：一舉事正徵，「於此有河，端直不曲」舉事徵言，「如是河」下明佛未說，「唯願」已下請佛解釋，「令諸」已下明說有益；二「譬如」下責說不盡，先喻，次合，「雖作」已下請佛會通。「一切叢」下明其前偈下半有餘，先辯、後釋；「一切女」下明其後偈上半有餘，先辯、後釋；「一切自」下明其後偈下半有餘，先辯、後釋。「有自在者，轉輪聖帝，如來法王，不屬死王」簡去樂者，十地所作轉輪聖帝同法王，不屬死魔，可使安樂。「釋梵」已下明餘無常，不得言樂。「若得常」下舉常顯之。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s176",
+    "south_fascicle": 10,
+    "south_text": "如來法王不屬死魔，不可滅盡；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_010_p0622_s013",
+   "fascicle": 10,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "梵釋諸天，雖得自在，悉是無常。",
+   "prev_source": "何以故？有自在者，轉輪聖帝、如來法王，不屬死魔、不可滅盡；",
+   "next_source": "若得常住無變易者，乃名自在，所謂大乘大般涅槃。」",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_010_p0010_s177",
+    "south_fascicle": 10,
+    "south_text": "梵、釋諸天雖得自在，悉是無常。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  }
+ ],
+ "pack_note": "底本大般涅槃經北本 T12n0374（北涼曇無讖譯）；主註隋・灌頂《大般涅槃經疏》管判釋權威，輔註隋・慧遠《大般涅槃經義記》權威核對（二註原依南本，文字大同；歸屬須逐條回對本句摘錄原文，點名寫書名全稱，兩家引文不得互換歸屬）。南本 T12n0375 對位句僅供異文、譯語、品目分合參照判讀：不作譯文底本、不作歸屬引據來源；法義引用南本處須明示「南本作…」屬版本考，不得掛古大德歸屬；南本無對位（south_alignment 為 null）不得硬配、不得臆測南本文字。無引據不得掛歸屬（含「依疏／疏謂／疏分／依鈔」類語），摘錄無判釋句標 insufficient_excerpt、法義只作承前定位。列舉第一次窮舉：法數總名本經第一次出現逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯；列舉自檢逐項列明、不得模板填空。不給舊譯文。"
+}
