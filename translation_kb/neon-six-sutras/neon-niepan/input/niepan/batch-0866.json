@@ -1,0 +1,496 @@
+{
+ "pack": "gemini-retranslation-v4",
+ "sutra_id": "T12n0374",
+ "sutra_name": "大般涅槃經",
+ "batch_no": 866,
+ "segment": 44,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T12n0374_034_p1747_s014",
+  "T12n0374_034_p1747_s028"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "niepan-20261227",
+ "sentences": [
+  {
+   "sentence_id": "T12n0374_034_p1747_s014",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "』我言童子：『何因緣故，嚴治此道？",
+   "prev_source": "汝今復能移徙此石，令出道不？",
+   "next_source": "』諸力士言：『沙門！",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s320",
+    "south_fascicle": 31,
+    "south_text": "』我言：『童子！何因緣故嚴治此道？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s015",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "』諸力士言：『沙門！",
+   "prev_source": "』我言童子：『何因緣故，嚴治此道？",
+   "next_source": "汝不知耶？釋迦如來當由此路至娑羅林，入於涅槃。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s321",
+    "south_fascicle": 31,
+    "south_text": "』諸力士言：『沙門！",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s016",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "汝不知耶？釋迦如來當由此路至娑羅林，入於涅槃。",
+   "prev_source": "』諸力士言：『沙門！",
+   "next_source": "以是因緣，我等平治。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s322",
+    "south_fascicle": 31,
+    "south_text": "汝不知耶？釋迦如來當由此路至娑羅林入於涅槃，以是因緣，我等平治。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s017",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "以是因緣，我等平治。",
+   "prev_source": "汝不知耶？釋迦如來當由此路至娑羅林，入於涅槃。",
+   "next_source": "』我時讚言：『善哉，善哉！",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_002_p0279",
+     "paragraph_ref_range": [
+      "T37n1764_002_p0279",
+      "T37n1764_009_p2813"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_002_p0279",
+       "text": "就下自是非他之中，初先非他，後便自是。前中，初先立喻非他，「人」喻凡夫及諸菩薩，癡惑亂心說之為「醉」，心志濁悶名為「瞑眩」，「山、河、石」等喻凡五陰，「日、月、星辰」喻佛五陰，妄見稱視，取為常樂我淨之法，翻違前境名「悉迴轉」。視山河等皆悉迴轉，喻凡妄計下地五陰為常樂等，視日月等皆悉迴轉，喻諸菩薩計佛五陰為常樂等。聲聞之人悉用為倒，故名迴轉。「若不修」下，法說非他。先舉凡夫及諸菩薩為不修人。下就顯非，「如是之人不名為聖」，明無正解。「多放逸」等，明有邪過。放逸是因，生死是果，道不修者是其放逸。顯己修故，不名放逸，不放逸故，佛上不應言我放逸。上來非他。「以是因緣我等善修」，自是言也。以不修習無常等想不名為聖，多諸放逸流轉因緣，故我所修得名為善。",
+       "hits": 3
+      },
+      {
+       "paragraph_ref": "T37n1764_009_p2813",
+       "text": "上來廣明佛到拘尸破邪顯正。「以是因緣，我於」已下，總以結之。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "就下自是非他之中，初先非他，後便自是。前中，初先立喻非他，「人」喻凡夫及諸菩薩，癡惑亂心說之為「醉」，心志濁悶名為「瞑眩」，「山、河、石」等喻凡五陰，「日、月、星辰」喻佛五陰，妄見稱視，取為常樂我淨之法，翻違前境名「悉迴轉」。視山河等皆悉迴轉，喻凡妄計下地五陰為常樂等，視日月等皆悉迴轉，喻諸菩薩計佛五陰為常樂等。聲聞之人悉用為倒，故名迴轉。「若不修」下，法說非他。先舉凡夫及諸菩薩為不修人。下就顯非，「如是之人不名為聖」，明無正解。「多放逸」等，明有邪過。放逸是因，生死是果，道不修者是其放逸。顯己修故，不名放逸，不放逸故，佛上不應言我放逸。上來非他。「以是因緣我等善修」，自是言也。以不修習無常等想不名為聖，多諸放逸流轉因緣，故我所修得名為善。\n上來廣明佛到拘尸破邪顯正。「以是因緣，我於」已下，總以結之。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s322",
+    "south_fascicle": 31,
+    "south_text": "汝不知耶？釋迦如來當由此路至娑羅林入於涅槃，以是因緣，我等平治。",
+    "anchor_distance_chars": 2,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s018",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "』我時讚言：『善哉，善哉！",
+   "prev_source": "以是因緣，我等平治。",
+   "next_source": "童子！汝等已發如是善心，吾當為汝除去此石。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_001_p0208",
+     "paragraph_ref_range": [
+      "T37n1764_001_p0208",
+      "T37n1764_001_p0208"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_001_p0208",
+       "text": "上來第三純陀因試自顯己解，自下第四文殊述歎堅其常解。文殊歎言「善哉善哉」是總歎也。下別歎之。別中，初先約貧女喻反歎純陀，「汝今已作長壽因緣」，歎其所成，「能知如來是常法」等，歎其所解是常，總也。「不變無為」，是其別也。離細生滅名不變易，離麁分段名曰無為。亦可如來真身無生名曰無為，以無終滅說為不變。下復約前火人之喻反歎純陀，「汝今如是善覆如來有為相」等，歎其所說。於中先法、後以喻帖。「以是善心生忉利」下，歎其所得。於中先喻，「汝亦」下合，「汝亦如是善覆有為」，合前以是善心言也。「必定當得三十二相」，合生忉利。「八十種好」，合為梵王。「十八不共無量壽命」，合為輪王。「不在生死」，合不生惡。「常受安樂」，合常受樂。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "上來第三純陀因試自顯己解，自下第四文殊述歎堅其常解。文殊歎言「善哉善哉」是總歎也。下別歎之。別中，初先約貧女喻反歎純陀，「汝今已作長壽因緣」，歎其所成，「能知如來是常法」等，歎其所解是常，總也。「不變無為」，是其別也。離細生滅名不變易，離麁分段名曰無為。亦可如來真身無生名曰無為，以無終滅說為不變。下復約前火人之喻反歎純陀，「汝今如是善覆如來有為相」等，歎其所說。於中先法、後以喻帖。「以是善心生忉利」下，歎其所得。於中先喻，「汝亦」下合，「汝亦如是善覆有為」，合前以是善心言也。「必定當得三十二相」，合生忉利。「八十種好」，合為梵王。「十八不共無量壽命」，合為輪王。「不在生死」，合不生惡。「常受安樂」，合常受樂。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s323",
+    "south_fascicle": 31,
+    "south_text": "』我時讚言：『善哉。",
+    "anchor_distance_chars": 2,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s019",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "童子！汝等已發如是善心，吾當為汝除去此石。",
+   "prev_source": "』我時讚言：『善哉，善哉！",
+   "next_source": "』我時以手舉擲大石，高至阿迦尼吒。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s324",
+    "south_fascicle": 31,
+    "south_text": "童子！汝等已發如是善心，吾當為汝除去此石。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s020",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "』我時以手舉擲大石，高至阿迦尼吒。",
+   "prev_source": "童子！汝等已發如是善心，吾當為汝除去此石。",
+   "next_source": "時諸力士見石在空，皆生驚怖，尋欲四散。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "guanding_niepan_shu",
+     "master_name": "隋・灌頂《大般涅槃經疏》",
+     "commentary_id": "T38n1767",
+     "role": "主註（判釋權威；原依南本，文字大同，歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T38n1767_022_p0490",
+     "paragraph_ref_range": [
+      "T38n1767_022_p0490",
+      "T38n1767_022_p0490"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T38n1767_022_p0490",
+       "text": "斷見盡，猶有思惟潤生人天，七人七天，往還合數只是七有，往還離數即十四有。斯陀含人受二有業者，斯陀含人但人天中各有一生。此則兩生離數，若合數者只是一有。問：何故初果合數、二果離耶？解云：只是互現。阿那含人受色有業者，阿那含人斷欲思盡，餘色惑在，故云受色有業。然那含有五種，但出一上流者，上流有二：一者至阿迦尼吒、二至無色。所以經云「樂論義者生五淨居，樂禪定者生無色界。」然生尼吒即遍歷四禪，若於初禪不得滅者復生二禪，二禪不滅生第三禪，三禪不滅復生第四禪方滅。於中復三：超、半超、遍沒。若生無色名無色般。若生無色即不更生，亦生即滅，不同色界四禪受生，故略不云受無色業，只云受色業，中不生故。亦云有行無行，生同於色，故亦不云。「云何餘有」下，第三釋上除餘有。無業無結而轉二果者，莊嚴云：羅漢轉為六地菩薩，支佛轉為七地菩薩，故言而轉二果。今明此乃通教之義，非釋今經。開善云：無此事轉者，本是鈍根羅漢，轉為利根；支佛亦爾，數習故轉為二果。今明還是二乘，全非今經。河西云：上句二果得道得向，轉羅漢向得羅漢果，支佛亦然。文中自云得及果者，豈可不作此釋？今明還是二乘之義，非今經意。又一解云：煩惱因盡、果報亦亡，而今不滅者，只是輪轉餘勢。然業既除，唯此二果於菩薩為累，是故言轉。轉即是捨，還是他義，不關今經。興皇云：轉二果者，二乘果身有寒熱饑渴，此果得除，故言轉二果。亦小乘義。今明此果不生，任盡則止。何用因經轉之？答：三界果雖盡，界外果方生。言轉果者，轉界外果。今明此是別教義，亦非圓意。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "斷見盡，猶有思惟潤生人天，七人七天，往還合數只是七有，往還離數即十四有。斯陀含人受二有業者，斯陀含人但人天中各有一生。此則兩生離數，若合數者只是一有。問：何故初果合數、二果離耶？解云：只是互現。阿那含人受色有業者，阿那含人斷欲思盡，餘色惑在，故云受色有業。然那含有五種，但出一上流者，上流有二：一者至阿迦尼吒、二至無色。所以經云「樂論義者生五淨居，樂禪定者生無色界。」然生尼吒即遍歷四禪，若於初禪不得滅者復生二禪，二禪不滅生第三禪，三禪不滅復生第四禪方滅。於中復三：超、半超、遍沒。若生無色名無色般。若生無色即不更生，亦生即滅，不同色界四禪受生，故略不云受無色業，只云受色業，中不生故。亦云有行無行，生同於色，故亦不云。「云何餘有」下，第三釋上除餘有。無業無結而轉二果者，莊嚴云：羅漢轉為六地菩薩，支佛轉為七地菩薩，故言而轉二果。今明此乃通教之義，非釋今經。開善云：無此事轉者，本是鈍根羅漢，轉為利根；支佛亦爾，數習故轉為二果。今明還是二乘，全非今經。河西云：上句二果得道得向，轉羅漢向得羅漢果，支佛亦然。文中自云得及果者，豈可不作此釋？今明還是二乘之義，非今經意。又一解云：煩惱因盡、果報亦亡，而今不滅者，只是輪轉餘勢。然業既除，唯此二果於菩薩為累，是故言轉。轉即是捨，還是他義，不關今經。興皇云：轉二果者，二乘果身有寒熱饑渴，此果得除，故言轉二果。亦小乘義。今明此果不生，任盡則止。何用因經轉之？答：三界果雖盡，界外果方生。言轉果者，轉界外果。今明此是別教義，亦非圓意。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s325",
+    "south_fascicle": 31,
+    "south_text": "』我時以手舉擲高至阿迦尼吒。",
+    "anchor_distance_chars": 1,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s021",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "時諸力士見石在空，皆生驚怖，尋欲四散。",
+   "prev_source": "』我時以手舉擲大石，高至阿迦尼吒。",
+   "next_source": "我復告言：『諸力士等，汝今不應生恐怖心，各欲散去。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s326",
+    "south_fascicle": 31,
+    "south_text": "時諸力士見石在空皆生驚怖，尋欲四散。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s022",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "我復告言：『諸力士等，汝今不應生恐怖心，各欲散去。",
+   "prev_source": "時諸力士見石在空，皆生驚怖，尋欲四散。",
+   "next_source": "』諸力士言：『沙門！",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s328",
+    "south_fascicle": 31,
+    "south_text": "汝今不應生恐怖心，各欲散去。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s023",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "』諸力士言：『沙門！",
+   "prev_source": "我復告言：『諸力士等，汝今不應生恐怖心，各欲散去。",
+   "next_source": "若能救護我者，我當安住。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s329",
+    "south_fascicle": 31,
+    "south_text": "』諸力士言：『沙門！",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s024",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "若能救護我者，我當安住。",
+   "prev_source": "』諸力士言：『沙門！",
+   "next_source": "』爾時我復以手接石，置之右掌。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s330",
+    "south_fascicle": 31,
+    "south_text": "若能救護我者，我當安住。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s025",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "』爾時我復以手接石，置之右掌。",
+   "prev_source": "若能救護我者，我當安住。",
+   "next_source": "力士見已，心生歡喜，復作是言：『沙門！",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s331",
+    "south_fascicle": 31,
+    "south_text": "』爾時，我復以手接石，置之右掌。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s026",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "力士見已，心生歡喜，復作是言：『沙門！",
+   "prev_source": "』爾時我復以手接石，置之右掌。",
+   "next_source": "是石常耶？是無常乎？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s332",
+    "south_fascicle": 31,
+    "south_text": "力士見已，心生歡喜，復作是言：『沙門！",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s027",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "是石常耶？是無常乎？",
+   "prev_source": "力士見已，心生歡喜，復作是言：『沙門！",
+   "next_source": "』我於爾時，以口吹之，石即散壞，猶如微塵。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s333",
+    "south_fascicle": 31,
+    "south_text": "是石常耶？是無常乎？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_034_p1747_s028",
+   "fascicle": 34,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "』我於爾時，以口吹之，石即散壞，猶如微塵。",
+   "prev_source": "是石常耶？是無常乎？",
+   "next_source": "力士見已唱言：『沙門！",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_031_p0031_s334",
+    "south_fascicle": 31,
+    "south_text": "』我於爾時以口吹之，石即散壞，猶如微塵。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  }
+ ],
+ "pack_note": "底本大般涅槃經北本 T12n0374（北涼曇無讖譯）；主註隋・灌頂《大般涅槃經疏》管判釋權威，輔註隋・慧遠《大般涅槃經義記》權威核對（二註原依南本，文字大同；歸屬須逐條回對本句摘錄原文，點名寫書名全稱，兩家引文不得互換歸屬）。南本 T12n0375 對位句僅供異文、譯語、品目分合參照判讀：不作譯文底本、不作歸屬引據來源；法義引用南本處須明示「南本作…」屬版本考，不得掛古大德歸屬；南本無對位（south_alignment 為 null）不得硬配、不得臆測南本文字。無引據不得掛歸屬（含「依疏／疏謂／疏分／依鈔」類語），摘錄無判釋句標 insufficient_excerpt、法義只作承前定位。列舉第一次窮舉：法數總名本經第一次出現逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯；列舉自檢逐項列明、不得模板填空。不給舊譯文。 本批屬大般涅槃經北本最後兩輪（第41–53段），由 Gemini 線接譯（使用者2026-12-27定案）；前40段已由 Claude 線譯畢，列舉第一次窮舉口徑注意前40段已窮舉者，不確定是否已窮舉時寧可窮舉。輸出版本 v4_gemini_1，模型 Gemini Medium。"
+}
