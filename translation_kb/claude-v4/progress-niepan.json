@@ -2,10 +2,10 @@
  "sutra_id": "T12n0374",
  "sutra_name": "大般涅槃經",
  "version_id": "v4_claude_1",
- "state": "waiting_verdict",
+ "state": "working",
  "current_segment": "1-10",
  "queue_note": "Claude 佇列：大方廣佛華嚴經全經完成後接大般涅槃經北本（使用者 2026-12-27 05:50 定案：北本切 Claude 譯、參考南本）；10 段一輪（3,000 句）驗收裁決組裝；開工由第112號開工訊息觸發，未收到前不得處理本經任何批次；主註灌頂疏、輔註慧遠義記，南本僅參照不作底本與歸屬引據",
- "last_msg_read": 113,
+ "last_msg_read": 114,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -19,17 +19,18 @@
     "reported_at_segment_start": "2026-12-27T05:59:36+08:00 第1段開工前查得 claude-sonnet-5-6 / high，落筆前回報",
     "reported_at_upload": "2026-12-27T08:22:43+08:00 整輪上傳前查得 claude-sonnet-5-6 / high，相符",
     "reported_at_rework_start": "2026-12-27T09:12:21+08:00 接 msg-113 查得 claude-sonnet-5-6 / high，相符",
-    "reported_at_rework_upload": "2026-12-27T09:50:52+08:00 返工上傳前查得 claude-sonnet-5-6 / high，相符"
+    "reported_at_rework_upload": "2026-12-27T09:50:52+08:00 返工上傳前查得 claude-sonnet-5-6 / high，相符",
+    "reported_at_msg114": "2026-12-27T10:26:49+08:00 接 msg-114 與返工開工查得 claude-sonnet-5-6 / high，相符"
    }
   ]
  },
  "status": {
-  "state": "waiting_verdict",
-  "segment": "第1–10段返工77批已上傳",
-  "batches_done": "1-200（其中77批返工重交）",
-  "waiting_for": "第113號裁決返工之複驗裁決",
-  "question": "135.13（T12n0374_006_p0295_s003）：裁決指示保留慧遠「說著世法翻受外典」，但該摘錄不在本句輸入摘錄（只見於135.15），與返工通則相抵，本次依通則刪去歸屬；如應保留請指示。",
-  "updated_at": "2026-12-27T09:50:52+08:00",
+  "state": "working",
+  "segment": "第1–10段返工第55批",
+  "batches_done": "1-200（第55批返工中）",
+  "waiting_for": "",
+  "question": "",
+  "updated_at": "2026-12-27T10:26:49+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
