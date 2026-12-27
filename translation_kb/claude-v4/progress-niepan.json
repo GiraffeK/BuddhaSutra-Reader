@@ -16,17 +16,18 @@
     "actual_model": "Sonnet 5.6",
     "actual_effort": "High",
     "reported_at_verdict": "2026-12-27T05:59:36+08:00 接 msg-112 查得模型 claude-sonnet-5-6、推理強度 high（環境變數 CLAUDE_EFFORT=high），與指定相符",
-    "reported_at_segment_start": "2026-12-27T05:59:36+08:00 第1段開工前查得 claude-sonnet-5-6 / high，落筆前回報"
+    "reported_at_segment_start": "2026-12-27T05:59:36+08:00 第1段開工前查得 claude-sonnet-5-6 / high，落筆前回報",
+    "reported_at_upload": "2026-12-27T08:22:43+08:00 整輪上傳前查得 claude-sonnet-5-6 / high，相符"
    }
   ]
  },
  "status": {
-  "state": "working",
+  "state": "waiting_verdict",
   "segment": "第1–10段",
-  "batches_done": "1-180（本機已譯，整輪完成後一次上傳）",
-  "waiting_for": "",
+  "batches_done": "1-200（整輪已上傳）",
+  "waiting_for": "第一輪（第1–10段）裁決訊息",
   "question": "",
-  "updated_at": "2026-12-27T08:10:11+08:00",
+  "updated_at": "2026-12-27T08:22:43+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
@@ -41,7 +42,23 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 217 條；有引據句 97；insufficient_excerpt 203 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）",
+    "round_report": {
+     "round": "第一輪第1–10段（第1–200批，3,000 句）一次上傳",
+     "attribution_gate": [
+      "掃描 3000 句",
+      "C 無內容歸屬尾巴：0 句 → []",
+      "A 無引據卻有歸屬：0 句 → []",
+      "R 重複歸屬尾巴（>=3 句）：0 種",
+      "閘門通過：無引據歸屬 0 句。",
+      "歸屬語閘門（gate2）：掃描 3000 句，無引據而有歸屬語 0 句 → []"
+     ],
+     "self_check": "3000 句 sentence_id 不重複且與輸入逐句一致；引文 3011 條逐字回對本註疏摘錄 0 不符；U+FFFD 0；私用區字元出現於 4 句（第2批、第52批、第188批、第189批），來自 CBETA 原文或註疏引句的逐字引用，直譯與口語欄未含",
+     "limits": "(1) insufficient_excerpt 1155/3000（38.5%），第1、9段尤高；百句解脫段（約第115–127批）與第199批多數未掛引。(2) 為達字數帶下限，多句法義末尾加了短句，其中不少是泛語；3000 句中 1012 句法義以 15 字以內短句收尾（代表值），驗收可能判為填充。(3) 百句解脫與喻文段法義句式重複度高。(4) 部分引據取鄰句摘錄池；部分引文為科判式分段語；部分 supports 欄是對引文的寬鬆轉述。(5) 多批有短引句警告。(6) 第184批第6、7句之間語意不接（第7句以「『起首而不見引語開端），輸入可能缺句，請覆核底本；該處南本對位亦明顯錯位，未引用。(7) 第158批第12句等無註疏處的說話者判定屬譯者解讀。(8) retries 欄未逐批記錄"
+    }
+   }
   },
   {
    "segment": 2,
@@ -51,7 +68,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 478 條；有引據句 218；insufficient_excerpt 82 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 3,
@@ -61,7 +81,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 473 條；有引據句 221；insufficient_excerpt 79 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 4,
@@ -71,7 +94,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 363 條；有引據句 224；insufficient_excerpt 76 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 5,
@@ -81,7 +107,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 331 條；有引據句 191；insufficient_excerpt 109 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 6,
@@ -91,7 +120,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 221 條；有引據句 150；insufficient_excerpt 150 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 7,
@@ -101,7 +133,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 229 條；有引據句 173；insufficient_excerpt 127 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 8,
@@ -111,7 +146,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 247 條；有引據句 192；insufficient_excerpt 108 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 9,
@@ -121,7 +159,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 160 條；有引據句 149；insufficient_excerpt 151 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 10,
@@ -131,7 +172,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 292 條；有引據句 230；insufficient_excerpt 70 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 11,
