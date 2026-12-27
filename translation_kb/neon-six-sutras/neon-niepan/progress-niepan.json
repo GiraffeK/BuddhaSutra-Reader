@@ -9,9 +9,9 @@
  "start_batch": 801,
  "total_batches": 259,
  "total_sentences_to_translate": 3877,
- "state": "waiting_input",
- "current_segment": 50,
- "last_msg_read": 26,
+ "state": "running",
+ "current_segment": 51,
+ "last_msg_read": 27,
  "read_msgs": [
   1,
   2,
@@ -38,7 +38,8 @@
   23,
   24,
   25,
-  26
+  26,
+  27
  ],
  "rounds": [
   {
@@ -65,7 +66,7 @@
     1059
    ],
    "sentences": 877,
-   "status": "pending"
+   "status": "in_progress"
   }
  ],
  "segments": [
@@ -166,7 +167,7 @@
     1001,
     1020
    ],
-   "status": "pending"
+   "status": "in_progress"
   },
   {
    "segment": 52,
@@ -1485,15 +1486,15 @@
   }
  },
  "status": {
-  "state": "waiting_input",
+  "state": "working",
   "sutra": "大般涅槃經北本",
-  "round": 1,
-  "segment": 50,
-  "translated_batches": "0801-1000 (verdict-026 PASSED)",
-  "waiting_for": "大般涅槃經北本第一輪（第41-50段，3,000句）已通過第26號裁決；最後一輪（第51-53段，1001-1059批，877句）停下待命，等待使用者指示或下一號訊息（序號 > 26）",
+  "round": 2,
+  "segment": 51,
+  "translated_batches": "0801-1000 (R1 done); R2 starting 1001-1059",
+  "waiting_for": "",
   "model_report": "Gemini Medium",
-  "quota_status": "normal",
+  "quota_status": "low (~7% weekly remaining; will upload completed batches immediately if quota runs low)",
   "question": "",
-  "updated_at": "2026-12-28T07:04:17+08:00"
+  "updated_at": "2026-12-28T07:58:21+08:00"
  }
 }
