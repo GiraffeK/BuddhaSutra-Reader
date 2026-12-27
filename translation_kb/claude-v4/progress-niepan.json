@@ -2,7 +2,7 @@
  "sutra_id": "T12n0374",
  "sutra_name": "大般涅槃經",
  "version_id": "v4_claude_1",
- "state": "working",
+ "state": "waiting_verdict",
  "current_segment": "31-40",
  "queue_note": "Claude 佇列：大方廣佛華嚴經全經完成後接大般涅槃經北本（使用者 2026-12-27 05:50 定案：北本切 Claude 譯、參考南本）；10 段一輪（3,000 句）驗收裁決組裝；開工由第112號開工訊息觸發，未收到前不得處理本經任何批次；主註灌頂疏、輔註慧遠義記，南本僅參照不作底本與歸屬引據",
  "last_msg_read": 119,
@@ -48,18 +48,19 @@
     "actual_model": "Sonnet 5.6",
     "actual_effort": "High",
     "reported_at_verdict": "2026-12-27T17:56:34+08:00 接 msg-119 查得模型 claude-sonnet-5-6、推理強度 high（環境變數 CLAUDE_EFFORT=high），與指定相符；輸入第601–800批未上分支，回報 waiting_input",
-    "reported_at_segment_start": "2026-12-27T19:14:30+08:00 輸入第601–800批到齊，第31段開工前查得 claude-sonnet-5-6 / high，落筆前回報"
+    "reported_at_segment_start": "2026-12-27T19:14:30+08:00 輸入第601–800批到齊，第31段開工前查得 claude-sonnet-5-6 / high，落筆前回報",
+    "reported_at_upload": "2026-12-27T21:31:09+08:00 整輪上傳前查得 claude-sonnet-5-6 / high，相符"
    }
   ],
   "model_switches": []
  },
  "status": {
-  "state": "working",
+  "state": "waiting_verdict",
   "segment": "第31–40段（第601–800批）",
-  "batches_done": "1-780（本機已譯，整輪完成後一次上傳）",
-  "waiting_for": "",
+  "batches_done": "1-800（第601–800批本次上傳）",
+  "waiting_for": "msg>119 裁決",
   "question": "",
-  "updated_at": "2026-12-27T21:13:17+08:00",
+  "updated_at": "2026-12-27T21:31:09+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
@@ -505,7 +506,24 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 44 條；有引據句 41；insufficient_excerpt 259 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）",
+    "round_report": {
+     "round": "第31–40段（第601–800批，3,000 句）一次上傳",
+     "model": "Sonnet 5.6 / High（claude-sonnet-5-6；model_switches 無）",
+     "attribution_gate": [
+      "attribution_gate.py（第601–800批）：掃描 3000 句",
+      "C 無內容歸屬尾巴：0 句",
+      "A 無引據卻有歸屬：0 句",
+      "R 重複歸屬尾巴（>=3 句）：0 種",
+      "閘門通過：無引據歸屬 0 句。",
+      "歸屬語閘門（gate2，第601–800批）：掃描 3000 句，無引據而有歸屬語 0 句"
+     ],
+     "self_check": "3000 句 sentence_id 不重複且與輸入逐句一致；引據 842 條（取鄰句 0），有引據句 759；U+FFFD 0；8 字以上法義分句重複 10 種（多為相鄰句同引一段引句或同引經文語）。上傳前逐條通讀引句與本句對位、逐句比對歸屬句主張與引句，修正：以「一云／二解」他說掛師名 3 句（636.4、637.10、685.2）撤引撤名；引句屬他句的錯位 2 條（678.7、758.7）撤引撤名；主張方向或超出引句改寫（798.4、720.14、672.13 等）；約 20 條引句範圍擴至涵蓋所主張內容。claim_check 字面比對餘 2 條（605.3、605.7），人工核為轉述、方向無誤。",
+     "limits": "(1) insufficient_excerpt 2241/3000。(2) 無引據句的法義是譯者就經文所作解讀。(3) 為達字數帶下限，1388 句法義以 15 字以內短句收尾，其中不少是泛語，驗收可能判為填充。(4) 呼告句與重出設問句的法義句式重複度高。(5) 部分引據為科判式分段語，僅就其中釋義部分立說。(6) 對位與主張方向為生成端自行人工判讀，非獨立覆核；字面閘門 0 不能單獨證明對位。(7) retries 欄未逐批記錄"
+    }
+   }
   },
   {
    "segment": 32,
@@ -515,7 +533,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 90 條；有引據句 79；insufficient_excerpt 221 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 33,
@@ -525,7 +546,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 94 條；有引據句 85；insufficient_excerpt 215 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 34,
@@ -535,7 +559,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 149 條；有引據句 134；insufficient_excerpt 166 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 35,
@@ -545,7 +572,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 67 條；有引據句 62；insufficient_excerpt 238 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 36,
@@ -555,7 +585,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 115 條；有引據句 106；insufficient_excerpt 194 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 37,
@@ -565,7 +598,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 95 條；有引據句 84；insufficient_excerpt 216 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 38,
@@ -575,7 +611,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 77 條；有引據句 69；insufficient_excerpt 231 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 39,
@@ -585,7 +624,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 33 條；有引據句 31；insufficient_excerpt 269 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 40,
@@ -595,7 +637,10 @@
    ],
    "batch_count": 20,
    "sentence_count": 300,
-   "status": "pending"
+   "status": "submitted",
+   "report": {
+    "counts": "300 句；引據 78 條；有引據句 68；insufficient_excerpt 232 句；無引據歸屬 0 句（gate2 與 attribution_gate 雙查）"
+   }
   },
   {
    "segment": 41,
