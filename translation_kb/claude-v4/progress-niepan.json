@@ -2,7 +2,7 @@
  "sutra_id": "T12n0374",
  "sutra_name": "大般涅槃經",
  "version_id": "v4_claude_1",
- "state": "working",
+ "state": "waiting_verdict",
  "current_segment": "1-10",
  "queue_note": "Claude 佇列：大方廣佛華嚴經全經完成後接大般涅槃經北本（使用者 2026-12-27 05:50 定案：北本切 Claude 譯、參考南本）；10 段一輪（3,000 句）驗收裁決組裝；開工由第112號開工訊息觸發，未收到前不得處理本經任何批次；主註灌頂疏、輔註慧遠義記，南本僅參照不作底本與歸屬引據",
  "last_msg_read": 114,
@@ -20,17 +20,18 @@
     "reported_at_upload": "2026-12-27T08:22:43+08:00 整輪上傳前查得 claude-sonnet-5-6 / high，相符",
     "reported_at_rework_start": "2026-12-27T09:12:21+08:00 接 msg-113 查得 claude-sonnet-5-6 / high，相符",
     "reported_at_rework_upload": "2026-12-27T09:50:52+08:00 返工上傳前查得 claude-sonnet-5-6 / high，相符",
-    "reported_at_msg114": "2026-12-27T10:26:49+08:00 接 msg-114 與返工開工查得 claude-sonnet-5-6 / high，相符"
+    "reported_at_msg114": "2026-12-27T10:26:49+08:00 接 msg-114 與返工開工查得 claude-sonnet-5-6 / high，相符",
+    "reported_at_msg114_upload": "2026-12-27T10:27:53+08:00 第55批上傳前查得 claude-sonnet-5-6 / high，相符"
    }
   ]
  },
  "status": {
-  "state": "working",
-  "segment": "第1–10段返工第55批",
-  "batches_done": "1-200（第55批返工中）",
-  "waiting_for": "",
+  "state": "waiting_verdict",
+  "segment": "第1–10段返工第55批已上傳",
+  "batches_done": "1-200（第55批返工重交）",
+  "waiting_for": "第114號裁決返工之複驗裁決",
   "question": "",
-  "updated_at": "2026-12-27T10:26:49+08:00",
+  "updated_at": "2026-12-27T10:27:53+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
@@ -1104,7 +1105,7 @@
    "status": "rework_submitted",
    "output_file": "output/niepan/out-batch-0055.json",
    "self_check": "pass",
-   "retries": 1,
+   "retries": 2,
    "note": ""
   },
   "0056": {
@@ -10816,6 +10817,33 @@
     7,
     8
    ]
+  }
+ },
+ "rework_114": {
+  "scope": "只返工第55批，其餘199批未動",
+  "changed_sentences": {
+   "55": [
+    5,
+    10,
+    12
+   ]
+  },
+  "self_check": [
+   "第5句（p0134_s002）：刪法義末分句與『第三段中』引據，保留四條引據；未改掛 s003",
+   "同批逐條核對引據分段對位：第1、5、7、11、12、15句之引據各對本句",
+   "第10句（p0134_s007）同型另撤：y281 問答以『下說』引本句、實掛於更早之付法句，非判本句，撤引改為無歸屬闡述",
+   "第12句補引『以是義故菩薩能問，結推菩薩』一段，使法義所述在引句內"
+  ],
+  "attribution_gate": [
+   "掃描 3000 句",
+   "A 無引據卻有歸屬：0 句",
+   "C 無內容歸屬尾巴：0 句",
+   "歸屬語閘門（gate2）0 句"
+  ],
+  "counts_55": {
+   "句數": 15,
+   "insufficient_excerpt": 9,
+   "引據": 15
   }
  }
 }
