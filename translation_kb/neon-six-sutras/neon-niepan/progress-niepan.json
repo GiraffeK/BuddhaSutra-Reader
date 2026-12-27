@@ -9,9 +9,9 @@
  "start_batch": 801,
  "total_batches": 259,
  "total_sentences_to_translate": 3877,
- "state": "awaiting_checkpoint",
+ "state": "waiting_input",
  "current_segment": 50,
- "last_msg_read": 25,
+ "last_msg_read": 26,
  "read_msgs": [
   1,
   2,
@@ -37,7 +37,8 @@
   22,
   23,
   24,
-  25
+  25,
+  26
  ],
  "rounds": [
   {
@@ -51,7 +52,7 @@
     1000
    ],
    "sentences": 3000,
-   "status": "checkpoint"
+   "status": "done"
   },
   {
    "round": 2,
@@ -75,7 +76,7 @@
     801,
     820
    ],
-   "status": "checkpoint"
+   "status": "done"
   },
   {
    "segment": 42,
@@ -84,7 +85,7 @@
     821,
     840
    ],
-   "status": "checkpoint"
+   "status": "done"
   },
   {
    "segment": 43,
@@ -93,7 +94,7 @@
     841,
     860
    ],
-   "status": "checkpoint"
+   "status": "done"
   },
   {
    "segment": 44,
@@ -102,7 +103,7 @@
     861,
     880
    ],
-   "status": "checkpoint"
+   "status": "done"
   },
   {
    "segment": 45,
@@ -111,7 +112,7 @@
     881,
     900
    ],
-   "status": "checkpoint"
+   "status": "done"
   },
   {
    "segment": 46,
@@ -120,7 +121,7 @@
     901,
     920
    ],
-   "status": "checkpoint"
+   "status": "done"
   },
   {
    "segment": 47,
@@ -129,7 +130,7 @@
     921,
     940
    ],
-   "status": "checkpoint"
+   "status": "done"
   },
   {
    "segment": 48,
@@ -138,7 +139,7 @@
     941,
     960
    ],
-   "status": "checkpoint"
+   "status": "done"
   },
   {
    "segment": 49,
@@ -147,7 +148,7 @@
     961,
     980
    ],
-   "status": "checkpoint"
+   "status": "done"
   },
   {
    "segment": 50,
@@ -156,7 +157,7 @@
     981,
     1000
    ],
-   "status": "checkpoint"
+   "status": "done"
   },
   {
    "segment": 51,
@@ -1484,16 +1485,15 @@
   }
  },
  "status": {
-  "state": "waiting_verdict",
+  "state": "waiting_input",
   "sutra": "大般涅槃經北本",
   "round": 1,
   "segment": 50,
-  "translated_batches": "0801-1000 (verdict-025 rework: 22 batches, 32 sentences)",
-  "waiting_for": "大般涅槃經北本第一輪第25號返工（22批32句）複驗裁決（序號 > 25）；最後一輪第51-53段暫不開工，待使用者指示",
+  "translated_batches": "0801-1000 (verdict-026 PASSED)",
+  "waiting_for": "大般涅槃經北本第一輪（第41-50段，3,000句）已通過第26號裁決；最後一輪（第51-53段，1001-1059批，877句）停下待命，等待使用者指示或下一號訊息（序號 > 26）",
   "model_report": "Gemini Medium",
   "quota_status": "normal",
-  "self_audit": "22返工批32句全修畢；同批其餘298句（含103具引文句）同型自查0異常；全輪200批3,000句驗證0錯；attribution_gate.py掃描3,000句 A=0/C=0/R=0",
   "question": "",
-  "updated_at": "2026-12-28T06:54:48+08:00"
+  "updated_at": "2026-12-28T07:04:17+08:00"
  }
 }
