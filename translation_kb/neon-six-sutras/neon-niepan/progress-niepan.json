@@ -9,9 +9,9 @@
  "start_batch": 801,
  "total_batches": 259,
  "total_sentences_to_translate": 3877,
- "state": "waiting_input",
+ "state": "running",
  "current_segment": 41,
- "last_msg_read": 23,
+ "last_msg_read": 24,
  "read_msgs": [
   1,
   2,
@@ -35,7 +35,8 @@
   20,
   21,
   22,
-  23
+  23,
+  24
  ],
  "rounds": [
   {
@@ -49,7 +50,7 @@
     1000
    ],
    "sentences": 3000,
-   "status": "pending"
+   "status": "in_progress"
   },
   {
    "round": 2,
@@ -73,7 +74,7 @@
     801,
     820
    ],
-   "status": "pending"
+   "status": "in_progress"
   },
   {
    "segment": 42,
@@ -1482,12 +1483,15 @@
   }
  },
  "status": {
-  "state": "waiting_input",
+  "state": "working",
   "sutra": "大般涅槃經北本",
+  "round": 1,
   "segment": 41,
-  "waiting_for": "第24號開工裁決（任務包推送後開工，先回報模型與額度）",
-  "model_report": "",
+  "translated_batches": "",
+  "waiting_for": "",
+  "model_report": "Gemini Medium",
+  "quota_status": "normal",
   "question": "",
-  "updated_at": "2026-12-27T20:34:00+08:00"
+  "updated_at": "2026-12-27T21:50:00+08:00"
  }
 }
