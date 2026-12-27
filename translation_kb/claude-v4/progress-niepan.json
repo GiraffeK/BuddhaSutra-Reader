@@ -2,10 +2,10 @@
  "sutra_id": "T12n0374",
  "sutra_name": "大般涅槃經",
  "version_id": "v4_claude_1",
- "state": "waiting_verdict",
- "current_segment": "21-30",
+ "state": "waiting_input",
+ "current_segment": "31-40",
  "queue_note": "Claude 佇列：大方廣佛華嚴經全經完成後接大般涅槃經北本（使用者 2026-12-27 05:50 定案：北本切 Claude 譯、參考南本）；10 段一輪（3,000 句）驗收裁決組裝；開工由第112號開工訊息觸發，未收到前不得處理本經任何批次；主註灌頂疏、輔註慧遠義記，南本僅參照不作底本與歸屬引據",
- "last_msg_read": 118,
+ "last_msg_read": 119,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -42,17 +42,23 @@
     "reported_at_upload": "2026-12-27T17:08:36+08:00 整輪上傳前查得 claude-sonnet-5-6 / high，相符",
     "reported_at_msg118": "2026-12-27T17:48:15+08:00 接 msg-118 與返工開工查得 claude-sonnet-5-6 / high，相符",
     "reported_at_msg118_upload": "2026-12-27T17:51:17+08:00 返工上傳前查得 claude-sonnet-5-6 / high，相符"
+   },
+   {
+    "segment": "31-40",
+    "actual_model": "Sonnet 5.6",
+    "actual_effort": "High",
+    "reported_at_verdict": "2026-12-27T17:56:34+08:00 接 msg-119 查得模型 claude-sonnet-5-6、推理強度 high（環境變數 CLAUDE_EFFORT=high），與指定相符；輸入第601–800批未上分支，回報 waiting_input"
    }
   ],
   "model_switches": []
  },
  "status": {
-  "state": "waiting_verdict",
-  "segment": "第21–30段（第401–600批）返工（第118號裁決）",
+  "state": "waiting_input",
+  "segment": "第31–40段（第601–800批）",
   "batches_done": "1-600",
-  "waiting_for": "msg-119 起的裁決訊息（第21–30段返工複驗）",
+  "waiting_for": "input/niepan 第601–800批由 Muse 補推至分支（目前只到第600批）",
   "question": "",
-  "updated_at": "2026-12-27T17:51:17+08:00",
+  "updated_at": "2026-12-27T17:56:46+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
