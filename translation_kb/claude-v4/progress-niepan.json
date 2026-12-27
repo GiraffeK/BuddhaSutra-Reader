@@ -5,7 +5,7 @@
  "state": "waiting_verdict",
  "current_segment": "11-20",
  "queue_note": "Claude 佇列：大方廣佛華嚴經全經完成後接大般涅槃經北本（使用者 2026-12-27 05:50 定案：北本切 Claude 譯、參考南本）；10 段一輪（3,000 句）驗收裁決組裝；開工由第112號開工訊息觸發，未收到前不得處理本經任何批次；主註灌頂疏、輔註慧遠義記，南本僅參照不作底本與歸屬引據",
- "last_msg_read": 115,
+ "last_msg_read": 116,
  "model_report": {
   "specified_model": "Sonnet 5.6",
   "specified_effort": "High",
@@ -29,17 +29,17 @@
     "actual_effort": "High",
     "reported_at_verdict": "2026-12-27T10:38:00+08:00 接 msg-115 查得模型 claude-sonnet-5-6、推理強度 high（環境變數 CLAUDE_EFFORT=high），與指定相符",
     "reported_at_segment_start": "2026-12-27T10:55:43+08:00 第11段開工前查得 claude-sonnet-5-6 / high，落筆前回報",
-    "reported_at_upload": "2026-12-27T13:49:50+08:00 整輪上傳前查得 claude-sonnet-5-6 / high，相符"
+    "reported_at_upload": "2026-12-27T13:49:50+08:00 整輪上傳前查得 claude-sonnet-5-6 / high，相符",
+    "reported_at_msg116": "2026-12-27T14:12:39+08:00 接 msg-116 與返工開工查得 claude-sonnet-5-6 / high，相符"
    }
   ]
  },
  "status": {
-  "state": "waiting_verdict",
-  "segment": "第11–20段（第201–400批）",
+  "state": "working",
+  "segment": "第11–20段返工（msg-116，51批）",
   "batches_done": "1-400",
-  "waiting_for": "msg-116 起的裁決訊息（第11–20段驗收）",
-  "question": "第1–10段仍有 272 條引據不在本句摘錄，是否返修",
-  "updated_at": "2026-12-27T13:49:50+08:00",
+  "waiting_for": "",
+  "updated_at": "2026-12-27T14:12:39+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
