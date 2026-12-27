@@ -1,6 +1,7 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.168";
+const APP_VERSION = "Ver2.169";
+// Ver2.169：新增 Groq 免費引擎（gsk_ 金鑰、qwen/qwen3.8-27b 預設，瀏覽器直連免代理；使用者 2026-12-27 定案先放 Groq 測試）。
 // Ver2.168：金鑰導引 Gemini/NVIDIA 狀態各自獨立，切換頁籤不帶另一家金鑰與驗證訊息；儲存前驗前綴防誤存（使用者 2026-12-27 截圖回報）。
 // Ver2.166：大般涅槃經北本第1–10段組裝新建登錄（Claude v4 3,000句十段一輪第一輪，卷1–8：初驗過2,075／輕微769／不過156，虛構歸屬112判返工77批，返工改動495句複驗過452／輕微38／不過5，虛構歸屬1在第55批再返工複驗通過，組裝端修復稿套用初驗未返工批499句與返工42句，引據2499條，累計大般涅槃經北本 V4 3,000句，站上第26部；只寫V4槽，無V3槽；主註灌頂《大般涅槃經疏》、輔註慧遠《大般涅槃經義記》新登記；統計26部54,793句）；// Ver2.165：無量壽經優婆提舍願生偈整部組裝新建登錄（Gemini v4 171句整部一輪：初驗過140／輕微29／不過2，虛構歸屬2判返工第3批，返工2句複驗全修正、虛構歸屬0、列舉漏釋0、定性倒置0，引據209條逐字回對全過，組裝端輕微29句修正，累計無量壽經優婆提舍願生偈 V4 171句全論完成，站上第25部；只寫V4槽，無V3槽；統計25部51,793句）；// Ver2.164：大方廣佛華嚴經第82–92段組裝資料補齊落地（Claude v4 3,195句最後一輪全經完成：卷074–078資料批補推，累計華嚴 V4 27,495句全經完成；只寫V4槽，V3槽不動；統計24部51,622句）；// Ver2.163：佛說觀無量壽佛經整部組裝新建登錄（Gemini v4 449句整部一輪：驗收過410／輕微39／不過0，虛構歸屬0、列舉漏釋計門檻2、定性倒置0，引據198條逐字回對全過，組裝端輕微39句修正，累計佛說觀無量壽佛經 V4 449句全經完成，站上第24部；只寫V4槽，無V3槽；大方廣佛華嚴經 Ver2.162 第82–92段累計27,495句全經完成同步在先，本版接續同步，統計24部51,622句）；// Ver2.161：大方廣佛華嚴經第72–81段組裝（Claude v4 3,000句十段一輪第八輪：驗收過1,959／輕微1,009／不過32，虛構歸屬0、列舉漏釋不過0、定性倒置11，修復1,041句套用，累計華嚴 V4 24,300句；只寫V4槽，V3槽不動）；// Ver2.160：佛說彌勒下生成佛經整部組裝新建登錄（Gemini v4 128句整部一輪：驗收過106／輕微22／不過0，虛構歸屬0、列舉漏釋輕微級分散組裝端補齊、定性倒置0，引據21條逐字回對全過，組裝端輕微22句修正，累計佛說彌勒下生成佛經 V4 128句全經完成，站上第23部；只寫V4槽，無V3槽）；// Ver2.159：佛說觀彌勒菩薩上生兜率天經整部組裝新建登錄（Gemini v4 108句整部一輪：驗收過86／輕微20／不過2，虛構歸屬0、列舉漏釋輕微級分散、定性倒置0，引據167條逐字回對全過，組裝端不過2句與輕微修正、窺基與憬興登記編號對應，累計佛說觀彌勒菩薩上生兜率天經 V4 108句全經完成，站上第22部；只寫V4槽，無V3槽）；// Ver2.158：地藏菩薩本願經整部組裝新建登錄（Gemini v4 781句整部一輪：初驗過684／輕微87／不過10，虛構歸屬1判返工第5、6、10、11批，返工10句複驗全修正、虛構歸屬0、列舉漏釋0、定性倒置0，引據983條，累計地藏菩薩本願經 V4 781句全經完成，站上第21部；只寫V4槽，無V3槽）；// Ver2.157：大方廣佛華嚴經第62–71段組裝（Claude v4 3,000句十段一輪第七輪：驗收過2,474／輕微504／不過22，虛構歸屬1返工第1310批複驗通過＋144核實虛構1返工第1261批複驗通過，修復525句＋補引據138＋刪歸屬4，組裝端名相循環335條就本句法義擴寫、直譯白話近抄6句改寫，累計華嚴 V4 21,300句；只寫V4槽，V3槽不動）；Ver2.156：永嘉證道歌整部組裝新建登錄（Gemini v4 68句整部一輪：驗收過61／輕微7／不過0，虛構歸屬0、列舉漏釋4、定性倒置0，引據123條逐字回對全過，組裝端修正列舉窮舉等5處，累計永嘉證道歌 V4 68句全篇完成，站上第20部；只寫V4槽，無V3槽）；Ver2.155：信心銘整部組裝新建登錄（Gemini v4 37句整部一輪：驗收過22／輕微15／不過0，虛構歸屬0、列舉漏釋0、定性倒置0，引據55條逐字回對全過，組裝端修正3處，累計信心銘 V4 37句全篇完成，站上第19部；只寫V4槽，無V3槽）；Ver2.154：勝鬘師子吼一乘大方便方廣經整部組裝（Gemini v4 587句整部一輪：驗收過334／輕微249／不過4，虛構歸屬0、列舉漏釋1、定性倒置1、誤譯2未達返工門檻，引據237條逐字回對全過，組裝端不過4句依吉藏判釋方向改寫、法義不足60字119句補足，累計勝鬘 V4 587句全經完成，六部小經全數完成；只寫V4槽，V3槽不動）；Ver2.153：大乘起信論整部組裝（Gemini v4 591句整部一輪：初驗過345／輕微232／不過14，虛構歸屬11、列舉漏釋1、誤譯2判返工第11、12、13、15、16、17、18、19批，返工14句複驗全修正、虛構歸屬0、列舉漏釋0、定性倒置0，引據968條逐字回對全過，組裝端法義流程詞「本句」改述、「判釋」改釋之，累計大乘起信論 V4 591句全經完成；只寫V4槽，V3槽不動）；Ver2.152：大方廣佛華嚴經第52–61段組裝（Claude v4 3,000句十段一輪第六輪：驗收過2,791／輕微206／不過3，虛構歸屬0、列舉漏釋不過0、定性倒置0，輕微與不過209句Muse端修；併補正第42–51段157句修復稿未套入content之缺陷，150句修復正確套入並補足24句法義字數帶，累計華嚴 V4 18,300句；只寫V4槽，V3槽不動）；Ver2.151：鎖屏朗讀靜態封面蓮花換水彩粉紅蓮花圖（圓形金邊徽章、256x256 JPEG內嵌、圖未載入前蓮花emoji後備；使用者2026-12-26指定）；Ver2.150：佛說無量壽經整部組裝（Gemini v4 726句整部一輪：初驗過648／輕微71／不過7，虛構歸屬3、列舉漏釋5判返工第1、5、7、10、12、21、22批，返工9句複驗全修正、虛構歸屬0、列舉漏釋0、定性倒置0，引據613條逐字回對全過，組裝端「憬興」統一登記名「璟興」82處、法義流程詞379句刪尾修（判釋250／論證方向一致129，刪尾後不足60字32句補結語）、第十八願等樞紐句4句補璟興引據（引文逐字回對）與義理補述、十二光號直譯框架轉換，累計佛說無量壽經 V4 726句全經完成；只寫V4槽，V3槽不動）；Ver2.149：祈請籤池擴充573句全數入池（18部已譯經挖掘內觀句、拼接節錄12句接受，總籤數380→953；使用者2026-12-26裁示）；Ver2.148：祈請籤池新增四部短經內觀句34支（佛遺教經8、四十二章經8、八大人覺經6、法句經12，總籤數346→380；原文不上架首頁目錄、不翻譯，讀者點經句由既有 CBETA 下載機制載入原文定位；使用者2026-12-26裁示）；Ver2.147：祈請句換句14支（候選照單換、第128籤保留通行節錄；分號/引號例外名單隨換句更新）；Ver2.146：祈請句通行節錄顯示（乙案：19籤籤池加 display_text 通行節錄、祈請頁與首頁祈請卡顯示節錄、受持段保持原文、點句進該經閱讀改點經句進該經閱讀；提示不貼切10籤換報告新提示；籤等降級10籤（第13籤問句待裁示未降）；使用者2026-12-26裁示）；Ver2.145：祈請句不成對引號顯示修飾（法義完整37籤拿掉不成對引號不補、獨立不完整7籤保留原貌；與分號修飾疊加，籤池與原文不動；使用者2026-12-26裁示）；Ver2.144：祈請句結尾分號顯示修飾（法義完整65籤結尾分號直接拿掉不補標點、獨立不完整9籤保留原貌等逐項裁示；籤池與原文不動，僅顯示層；使用者2026-12-26裁示；跨來源遮蔽型 Script error 只記錄不跳紅框、站內真錯誤照常顯示）；Ver2.143：經末附文標示與朗讀完畢提示（佛說阿彌陀經附文自 p0024 起標示「經末附文・往生咒」，朗讀完畢提示帶經名全稱；網站桌面圖示換光頭小和尚抱經卷圖（manifest 與 apple-touch-icon）；使用者 2026-12-26 核准，讀者回報經末附文誤認跳經）；Ver2.142：大方廣佛華嚴經第42–51段組裝（Claude v4 3,000句十段一輪第五輪：驗收過2,843／輕微154／不過3，虛構歸屬0、列舉漏釋不過0、定性倒置0，輕微與不過Muse端修，累計華嚴 V4 15,300句；只寫V4槽，V3槽不動）；Ver2.141：大方廣佛華嚴經第32–41段組裝（Claude v4 3,000句十段一輪第四輪：驗收過2,625／輕微358／不過17，虛構歸屬1返工第754批複驗通過、列舉漏釋不過10、定性倒置3，輕微與非虛構不過Muse端修，累計華嚴 V4 12,300句；只寫V4槽，V3槽不動）；Ver2.140：梵網經菩薩戒本整部組裝（Gemini v4 428句整部一輪：初驗過272／輕微152／不過4，虛構歸屬1、列舉漏釋12判返工第1、2、3、5、6批，返工複驗13項全修正、虛構歸屬0、列舉漏釋0、定性倒置0，引據434條逐字回對全過，輕微與保留批版本考流程語147句Muse端修，累計梵網 V4 428句全經完成；只寫V4槽，V3槽不動）；Ver2.139：藥師琉璃光如來本願功德經整部組裝（Gemini v4 227句整部一輪：驗收過167／輕微58／不過2，虛構歸屬0、列舉漏釋1、定性倒置1未達返工門檻，輕微58句與不過2句Muse端修，累計藥師 V4 227句全經完成；只寫V4槽，V3槽不動）；Ver2.138：大方廣佛華嚴經第22–31段組裝（Claude v4 3,000句十段一輪第三輪：驗收過2,912／輕微88／不過0，虛構歸屬0、列舉漏釋不過0、定性倒置0，輕微88句Muse端修，累計華嚴 V4 9,300句；只寫V4槽，V3槽不動）；Ver2.134：大方廣佛華嚴經第12–21段組裝（Claude v4 3,000句十段一輪第二輪：驗收過2,926／輕微73／不過1虛構1返工第243批複驗通過，輕微73句Muse端修，累計華嚴 V4 6,300句；只寫V4槽，V3槽不動）；Ver2.133：大方廣佛華嚴經第1–11段組裝（Claude v4 3,300句十段一輪首輪：第1段初驗過236／輕微62／不過2虛構2返工第003、009批複驗通過；第2–11段初驗過2,677／輕微315／不過8虛構1返工第89批複驗過14／輕微1／不過0虛構0，輕微與非虛構不過7句Muse端修，名相循環擴寫、套式句首5句改寫、p0010_s006依報補釋、p0027_s001王是超勝光慧即幢體判釋核補，累計華嚴 V4 3,300句；只寫V4槽，V3槽不動）；Ver2.131：妙法蓮華經第12段組裝（Claude v4 99句，段末驗收過58／輕微41／不過0，虛構歸屬0、列舉漏釋0、定性倒置0，輕微41句Muse端修，累計法華 V4 3,399句全經完成；只寫V4槽，V3槽不動）；Ver2.130：妙法蓮華經第11段組裝（Claude v4 300句，初驗過212／輕微79／不過9，虛構歸屬1、定性倒置1判返工六批，返工複驗90句過71／輕微19／不過0，虛構歸屬0，未退批抽查210句不過14句無據補句與輕微85句Muse端刪改，名相循環94條改寫，舊批修復12處一併上線，累計法華 V4 3,300句；只寫V4槽，V3槽不動）；Ver2.129：妙法蓮華經第10段組裝（Claude v4 300句，初驗過229／輕微66／不過5，虛構歸屬2、列舉漏釋1、定性倒置1判返工五批，返工複驗75句過52／輕微23／不過0，虛構歸屬0，有效輕微71句Muse端修，累計法華 V4 3,000句；只寫V4槽，V3槽不動）；Ver2.128：妙法蓮華經第9段組裝（Claude v4 300句，初驗過242／輕微50／不過8，虛構歸屬2、列舉漏釋2、其他4判返工四批，返工複驗60句過51／輕微9／不過0，虛構歸屬0，有效輕微56句與名相循環133條Muse端修，累計法華 V4 2,700句；只寫V4槽，V3槽不動）；Ver2.127：妙法蓮華經第8段組裝（Claude v4 300句，初驗聯集不過6，虛構歸屬1、列舉漏釋1、定性倒置3判返工五批，返工複驗75句過60／輕微14／不過1列舉，虛構歸屬0，有效輕微35句與不過1句、名相循環123條Muse端修，累計法華 V4 2,400句；只寫V4槽，V3槽不動）；Ver2.126：妙法蓮華經第7段組裝（Claude v4 300句，初驗過231／輕微63／不過6，虛構歸屬3、誤譯3判返工五批，返工複驗75句過67／輕微8／不過0，虛構歸屬0，有效輕微55句Muse端修，累計法華 V4 2,100句；只寫V4槽，V3槽不動）；Ver2.125：妙法蓮華經第6段組裝（Claude v4 300句，初驗過220／輕微79／不過1，虛構歸屬1判返工第113批，返工複驗15句過12／輕微3／不過0，虛構歸屬0，輕微79句Muse端修，累計法華 V4 1,800句；只寫V4槽，V3槽不動）；Ver2.124：妙法蓮華經第5段組裝（Claude v4 300句，初驗過243／輕微47／不過10，虛構歸屬5、列舉漏釋1判返工九批，返工複驗135句過118／輕微17／不過0，虛構歸屬0，有效輕微39句Muse端修，累計法華 V4 1,500句；只寫V4槽，V3槽不動）；Ver2.123：妙法蓮華經第4段組裝（Claude v4 300句，初驗過189／輕微108／不過3，虛構歸屬2、列舉漏釋1判返工三批，返工複驗45句過44／輕微1／不過0，虛構歸屬0，有效輕微109句Muse端修，累計法華 V4 1,200句；只寫V4槽，V3槽不動）；Ver2.122：妙法蓮華經第3段組裝（Claude v4 300句，初驗過178／輕微116／不過6，虛構歸屬5、列舉漏釋1判返工四批，返工複驗60句過28／輕微31／不過1，虛構歸屬0、列舉1句組裝端補十二入十八界逐項釋義，有效輕微121句與名相循環41條Muse端修，累計法華 V4 900句；只寫V4槽，V3槽不動）；Ver2.121：妙法蓮華經第2段組裝（Claude v4 300句，初驗過165／輕微128／不過7，虛構歸屬4、列舉漏釋3判返工五批，返工複驗75句過51／輕微24／不過0，虛構歸屬0、列舉漏釋0、定性倒置0，有效輕微107句與名相循環116條、白話相似24句Muse端修，累計法華 V4 600句；只寫V4槽，V3槽不動）；Ver2.120：妙法蓮華經第1段組裝（Claude v4 300句，初驗過133／輕微148／不過19判返工七批，返工複驗不過2再返工第013、018批，第二次複驗過26／輕微4／不過0，虛構歸屬0、列舉漏釋0、定性倒置0，有效輕微132句Muse端修，累計法華 V4 300句；只寫V4槽，V3槽不動）；Ver2.119：解深密經第4段組裝（Claude v4 224句，段末驗收 過151／輕微72／不過1，虛構歸屬0、列舉漏釋0、定性倒置1未達返工門檻，輕微72句與不過1句Muse端修，累計解深密 V4 1,984句全經完成；只寫V4槽，V3槽不動）；Ver2.118：解深密經第3段組裝（Claude v4 577句，初驗過301／輕微272／不過4判返工第053批，返工複驗過21／輕微9／不過0虛構歸屬0，其餘不過3句與「惰」字形2句Muse端修，累計解深密 V4 1,760句；只寫V4槽，V3槽不動）；Ver2.117：解深密經第2段組裝（Claude v4 588句，初驗過309／輕微278／不過1判返工第036批，返工複驗通過虛構歸屬0，卷題2句Muse端修，累計解深密 V4 1,183句；只寫V4槽，V3槽不動）；Ver2.116：大乘大集地藏十輪經第二次抽查修復（列舉口徑依使用者2026-12-23裁決改為本經第一次出現窮舉即可：41句不過重裁降級22、維持19，全經87總名首次未窮舉21個，V4槽修復46句含定性2、其他1、輕微25，待核2句不臆造未改；SQA T98守衛改第一次出現窮舉口徑；V3槽不動）；Ver2.115：解深密經第1段組裝（Claude v4 595句，初驗過300／輕微273／不過22判返工九批，返工複驗270句過127／輕微143／不過0，虛構歸屬0、列舉漏釋0、定性倒置0，卷題4句與SQA T13/T14處置Muse端修，累計解深密 V4 595句；列舉新口徑：法數總名本經第一次出現窮舉，後續只用總名）；Ver2.113：大乘大集地藏十輪經擴大全查修復組裝（抽查240句不過15句觸發第1、3、4段擴大全查：缺陷55句＋輕微70項、第2段不過1句＋輕微13句、十三垢同型4句、列舉守衛全掃補齊30句，V4槽共修復166句，虛構歸屬0；新增SQA T98列舉守衛，法數總名逐項展開全掃2,143句；V3槽不動）；Ver2.112：大乘大集地藏十輪經第4段組裝（Claude v4 343句，段末驗收 過207/輕微121/不過15，虛構歸屬0、列舉漏釋12、定性倒置3判返工六批、返工複驗改動16句 過11/輕微3/不過2再返工第065批、再複驗改動2句 過2/輕微0/不過0，Muse修復組裝，累計十輪 V4 2,143句全經完成）；Ver2.111：大乘大集地藏十輪經第3段組裝（Claude v4 600句，段末驗收 過294/輕微295/不過11，虛構歸屬2、定性倒置5判返工七批、返工複驗改動16句 過6/輕微10/不過0，Muse修復組裝，累計十輪 V4 1,800句）；Ver2.110：大乘大集地藏十輪經第2段組裝（Claude v4 600句，段末驗收 過456/輕微142/不過2，虛構歸屬0、列舉漏釋2、定性倒置0，Muse修復組裝，累計十輪 V4 1,200句）；Ver2.109：大乘大集地藏十輪經第1段組裝（Claude v4 600句，段末驗收 過370/輕微218/不過12，虛構歸屬4、列舉漏釋6、定性倒置2判返工六批、返工複驗改動89句 過36/輕微53/不過0，Muse修復組裝，累計十輪 V4 600句）；Ver2.108：楞伽阿跋多羅寶經第12段組裝（Claude v4 54句，段末驗收 過23/輕微31/不過0，虛構歸屬0，Muse修復組裝，累計楞伽 V4 3,354句全經完成）；Ver2.107：楞伽阿跋多羅寶經第11段組裝（Claude v4 300句，段末驗收 過103/輕微196/不過1，虛構歸屬0，Muse修復組裝，累計楞伽 V4 3,300句）；Ver2.106：楞伽阿跋多羅寶經第10段組裝（Claude v4 300句，段末驗收 過100/輕微194/不過6，虛構歸屬0、定性倒置6判返工四批、返工複驗 過5/輕微13/不過0，Muse修復組裝，累計楞伽 V4 3,000句）；Ver2.105：楞伽阿跋多羅寶經第9段組裝（Claude v4 300句，段末驗收 過163/輕微137/不過0，虛構歸屬0，Muse修復組裝，累計楞伽 V4 2,700句）；Ver2.104：楞伽阿跋多羅寶經第8段組裝（Claude v4 300句，段末驗收 過81/輕微216/不過3，虛構歸屬3判返工三批、返工複驗 過4/輕微11/不過0，Muse修復組裝，累計楞伽 V4 2,400句）；Ver2.103：楞伽阿跋多羅寶經第7段組裝（Claude v4 300句，段末驗收 過93/輕微205/不過2，虛構歸屬2判返工二批、返工複驗 過11/輕微16/不過0，Muse修復組裝，累計楞伽 V4 2,100句）；Ver2.102：解深密經 V3 修訂全經完成合併推送（1,984 句全數修訂；T16n0676 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.101：金剛般若波羅蜜經 V3 修訂完成合併推送（459/460 句修訂、1 句判過未改；T08n0235 移出 SUTRA_REVISION_ACTIVE、加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」，ACTIVE 集合為空）；Ver2.100：大佛頂首楞嚴經 V3 修訂完成合併推送（序文 54＋輕微 1,301 句修訂，過 535 句判過未改；T19n0945 移出 SUTRA_REVISION_ACTIVE、加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.99：大乘大集地藏十輪經 V3 修訂全經完成合併推送（2,139 句修訂、4 句判過未改；T13n0411 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.98：楞伽阿跋多羅寶經第6段組裝（Claude v4 300句，段末驗收 過45/輕微251/不過4，虛構歸屬4判返工四批、返工複驗 過5/輕微33/不過0，Muse修復組裝）；Ver2.97：楞伽阿跋多羅寶經第5段組裝（Claude v4 300句，段末驗收 過32/輕微259/不過9，虛構歸屬2判返工二批、返工複驗通過，Muse修復組裝）；Ver2.96：楞伽阿跋多羅寶經第4段組裝（Claude v4 300句，段末驗收 過88/輕微211/不過1，虛構歸屬0，Muse修復組裝）；Ver2.95：楞伽阿跋多羅寶經第3段組裝（Claude v4 300句，段末驗收 過78/輕微219/不過3，虛構歸屬2判返工一批、返工複驗通過，Muse修復組裝）；Ver2.94：楞伽阿跋多羅寶經第2段組裝（Claude v4 300句，段末驗收 過185/輕微107/不過8，虛構歸屬1＋定性倒置2判返工三批、返工複驗通過，Muse修復組裝）；Ver2.93：楞伽阿跋多羅寶經第1段組裝（Claude v4 300句，段末驗收 過185/輕微111/不過4，虛構歸屬0，Muse修復組裝）；Ver2.92：楞伽阿跋多羅寶經 V3 修訂全經完成合併推送（第 1–12 批 hold 累積 3,321 句修訂、33 句判過未改；T16n0670 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.91：梵網經菩薩戒本 V3 修訂全經完成合併推送（第 1–2 批 hold 累積 411 句修訂、17 句判過未改；T24n1484 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.90：大乘起信論 V3 修訂全經完成合併推送（第 1–2 批 hold 累積 591 句全數修訂；T32n1666 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.89：勝鬘師子吼一乘大方便方廣經 V3 修訂全經完成合併推送（第 1–2 批 hold 累積 587 句全數修訂；T12n0353 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.88：藥師琉璃光如來本願功德經 V3 修訂全經完成合併推送（220 句修訂、7 句判過未改；T14n0450 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.87：佛說阿彌陀經 V3 修訂全經完成合併推送（116 句全數修訂；T12n0366 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.86：佛說無量壽經 V3 修訂全經完成合併推送（第 1–3 批 hold 累積 717 句修訂、9 句判過未改；T12n0360 加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.85：AI 翻譯標頭列新增「‹ 上一句」（下一句左邊，不跨卷、卷首停用，朗讀接續對稱下一句；手機標題短稱改「譯文」＋按鈕內距收緊維持單列；使用者 2026-12-22 11:40 截圖交代）；Ver2.84：法華經 V3 修訂全經完成合併推送（第 1–12 批 hold 累積 3,399 句全數修訂；T09n0262 移出 SUTRA_REVISION_ACTIVE、加入 SUTRA_REVISION_DONE 與 SUTRA_V3_REVISION_DONE，V3 標籤顯示「V3」）；Ver2.83：版本標籤依各經修訂狀態（使用者 2026-12-21 15:35 回報華嚴經誤標「V3 舊版・修訂中」；15:39–15:40 裁示：V3 已用新品質譯好覆蓋舊版者直接標「V3」、V4 直接標「V4」）；新增 SUTRA_V3_REVISION_DONE 名單（初值華嚴經 T10n0279，與含心經的 SUTRA_REVISION_DONE 語意不同）；Ver2.82：法華經 V3 修訂開始（SUTRA_REVISION_ACTIVE 加入 T09n0262）；譯文提示行改全經顯示同一原句「譯文依古註譯出，修訂中，僅供參考，請以原文為準」（使用者 2026-12-21 15:09＋15:16：提醒讀者 AI 譯文未經大和尚驗證、難以保證 100% 正確、讀者須小心謹慎；不分狀態）；Ver2.81：華嚴經 V3 修訂全經完成合併推送（第 9–92 批 hold 累積 25,081 句；全經 27,495 句位中 27,482 句修訂、13 句判過未改；SUTRA_REVISION T10n0279 翻 DONE，修訂中提示撤下）；Ver2.80：舊版 Safari 相容修復（splitTextForTts 移除 lookbehind、隨讀勾選高亮改 class 切換；阿護 2026-12-21 巡檢發現）；Ver2.79：譯文提示文案改版（使用者 2026-12-21 核准：依古大德註疏譯出、持續修訂中、僅供參考、義理以經文與註疏原文為準）；Ver2.78：占察善惡業報經第2段組裝（Neon Gemini v4 291句，全經741句完成，段末驗收 過162/輕微128/不過1）；Ver2.77：占察善惡業報經第1段組裝（Neon Gemini v4 450句，段末驗收 過272/輕微177/不過1）；Ver2.76：六祖大師法寶壇經第4段組裝（Neon Gemini v4 152句，全經1,502句完成，段末驗收 過28/輕微124/不過0）；Ver2.75：維摩詰所說經第7段對帳修正（第27號補充對帳取嚴 3 句重寫：p0093_s007 三毒實相定性＋能入其中立條、p0096_s003 如斯之惡四項涵蓋、p0100_s001 迹本兩層；計數定案 過13/輕微42/不過7）；Ver2.74：維摩詰所說經第7段組裝（Claude v4 62句，全經1,862句完成，段末驗收 過19/輕微39/不過4，Muse修復組裝）；Ver2.73：維摩詰所說經第6段組裝（Claude v4 300句，返工複驗 過4/輕微12/不過0，Muse修復組裝）；Ver2.72：維摩詰所說經 S5 組裝（Claude v4 300 句，返工複驗 過3/輕微287/不過10，Muse 修復組裝）；Ver2.71：六祖壇經第3段組裝（Neon Gemini v4 450 句，段末驗收 過218/輕微232/不過0）；Ver2.69：六祖壇經 T2 組裝（Neon Gemini v4 450 句，段末驗收 過217/輕微233/不過0）；Ver2.68：受持經句效果改版（撤三重光暈，改金字流光掃過出處行文字；使用者 2026-12-20 18:43 定案）；Ver2.67：維摩詰所說經 S4 組裝（Claude v4 300 句，段末驗收 過0/輕微280/不過20）；Ver2.66：受持經句呼吸光暈第二次加強（背光暈＋字光三層 28px＋字色呼吸，opacity 0.85↔1；使用者 2026-12-20 18:04 回報 Ver2.65「還是不明顯」）；Ver2.65：受持經句呼吸光暈加強（峰值雙層 20px、低點微光、opacity 0.88↔1）；Ver2.64：維摩詰所說經 S3 組裝（Claude v4 300 句，段末驗收 過1/輕微295/不過4）；Ver2.64：祈請受持經句呼吸光暈（prayerBreathe 3 秒明暗往返，祈請頁＋首頁祈請卡共用，reduced-motion 停用；使用者 2026-12-20 截圖要求）
 // Ver2.62：維摩詰所說經 S2 組裝（Claude v4 300 句：p0040_s003–p0058_s035；段末驗收 過0/輕微290/不過10 修訂套用；維摩 v4 累計 600 句，S3 維持 v2 待續譯；組裝只寫 V4 槽，V3 槽不動；自動化模式 2026-12-20）
@@ -139,6 +140,9 @@ const state = {
   nvidiaProbeResults: {},
   nvidiaProbeRunning: false,
   nvidiaProbeRunId: 0,
+  groqApiKey: safeLocalGet("buddhasutra_groq_api_key"),
+  groqModel: safeLocalGet("buddhasutra_groq_model") || "qwen/qwen3.8-27b",
+  lastUsedGroqModel: "",
   activeApiTab: "gemini",
   catalog: null,
   currentSutraId: "T10n0279",
@@ -222,8 +226,10 @@ const els = {
   appModeLabel: document.getElementById("appModeLabel"),
   tabGeminiBtn: document.getElementById("tabGeminiBtn"),
   tabNvidiaBtn: document.getElementById("tabNvidiaBtn"),
+  tabGroqBtn: document.getElementById("tabGroqBtn"),
   geminiSettingsPane: document.getElementById("geminiSettingsPane"),
   nvidiaSettingsPane: document.getElementById("nvidiaSettingsPane"),
+  groqSettingsPane: document.getElementById("groqSettingsPane"),
   byokApiKeyInput: document.getElementById("byokApiKeyInput"),
   toggleKeyVisibilityBtn: document.getElementById("toggleKeyVisibilityBtn"),
   byokModelSelect: document.getElementById("byokModelSelect"),
@@ -246,6 +252,15 @@ const els = {
   testNvidiaKeyBtn: document.getElementById("testNvidiaKeyBtn"),
   clearNvidiaKeyBtn: document.getElementById("clearNvidiaKeyBtn"),
   nvidiaStatusMsg: document.getElementById("nvidiaStatusMsg"),
+  // Groq（Ver2.169）
+  groqApiKeyInput: document.getElementById("groqApiKeyInput"),
+  toggleGroqKeyVisibilityBtn: document.getElementById("toggleGroqKeyVisibilityBtn"),
+  groqModelSelect: document.getElementById("groqModelSelect"),
+  groqCustomModelInput: document.getElementById("groqCustomModelInput"),
+  saveGroqKeyBtn: document.getElementById("saveGroqKeyBtn"),
+  testGroqKeyBtn: document.getElementById("testGroqKeyBtn"),
+  clearGroqKeyBtn: document.getElementById("clearGroqKeyBtn"),
+  groqStatusMsg: document.getElementById("groqStatusMsg"),
   exportKbBtn: document.getElementById("exportKbBtn"),
   importKbInput: document.getElementById("importKbInput"),
   kbStorageStats: document.getElementById("kbStorageStats"),
@@ -2424,6 +2439,161 @@ async function callDirectNvidiaApi(prompt, isJson = true, allowFallback = true, 
     }
   }
   throw lastErr || new Error("NVIDIA NIM API 呼叫失敗");
+}
+
+// ==================== 純前端 Groq 呼叫器（Ver2.169） ====================
+// Groq 免費方案免信用卡；端點 OpenAI 相容且開放瀏覽器直連（CORS 實測通過），免代理。
+const GROQ_CHAT_URL = "https://api.groq.com/openai/v1/chat/completions";
+const GROQ_FALLBACK_MODELS = ["qwen/qwen3.8-27b", "openai/gpt-oss-120b", "openai/gpt-oss-20b"];
+let lastGroqReasoning = "";
+
+async function _callSingleGroqModel(apiKey, model, prompt, isJson, signal = null, maxTokens = 4096) {
+  let requestPrompt = prompt;
+  for (let attempt = 0; attempt < (isJson ? 2 : 1); attempt++) {
+    let res;
+    try {
+      res = await fetch(GROQ_CHAT_URL, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${apiKey}`,
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          model,
+          messages: [{ role: "user", content: requestPrompt }],
+          temperature: 0.2,
+          top_p: 0.9,
+          max_tokens: maxTokens,
+          stream: false,
+        }),
+        ...(signal ? { signal } : {}),
+      });
+    } catch (netErr) {
+      if (netErr?.name === "AbortError" || signal?.aborted) throw netErr;
+      const err = new Error("無法連線至 Groq API，請檢查網路後重試。");
+      err.status = 0;
+      err.model = model;
+      throw err;
+    }
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) {
+      const rawMsg = data.error?.message || data.detail || `HTTP ${res.status}`;
+      const err = new Error(res.status === 429 ? `Groq 免費配額已達上限（429）：${rawMsg}` : rawMsg);
+      err.status = res.status;
+      err.model = model;
+      throw err;
+    }
+    const choice = data.choices?.[0] || {};
+    const rawContent = choice.message?.content || "";
+    lastGroqReasoning =
+      extractThinkText(rawContent) ||
+      String(choice.message?.reasoning_content || choice.message?.reasoning || "").trim();
+    const rawText = stripThinkTags(rawContent);
+    if (!isJson) {
+      if (!rawText) throw new Error("Groq 未回傳有效內容");
+      return rawText;
+    }
+    try {
+      if (choice.finish_reason === "length" || choice.finish_reason === "max_tokens") {
+        throw new Error("輸出達 token 上限，JSON 可能遭截斷");
+      }
+      if (!rawText) throw new Error("Groq 未回傳有效內容");
+      return parseNvidiaJson(rawText);
+    } catch (formatErr) {
+      if (attempt === 0) {
+        requestPrompt = buildNvidiaJsonRepairPrompt(prompt);
+        continue;
+      }
+      throw new Error(`Groq 回應格式無效；已自動重試一次仍失敗：${formatErr?.message || formatErr}`);
+    }
+  }
+  throw new Error("Groq 回應格式無效；已自動重試一次仍失敗。");
+}
+
+async function callDirectGroqApi(prompt, isJson = true, allowFallback = true, signal = null, maxTokens = 4096) {
+  const apiKey = state.groqApiKey.trim();
+  if (!apiKey) {
+    throw new Error("尚未設定 Groq API Key，請點擊頂部「設定」→「Groq」填入個人金鑰。");
+  }
+  lastGroqReasoning = "";
+  const primaryModel = state.groqModel || "qwen/qwen3.8-27b";
+  const candidates = allowFallback
+    ? [primaryModel, ...GROQ_FALLBACK_MODELS.filter((m) => m !== primaryModel)]
+    : [primaryModel];
+  let lastErr = null;
+  for (const model of candidates) {
+    if (signal?.aborted) {
+      const abortErr = new Error("Aborted");
+      abortErr.name = "AbortError";
+      throw abortErr;
+    }
+    try {
+      const result = await _callSingleGroqModel(apiKey, model, prompt, isJson, signal, maxTokens);
+      state.lastUsedGroqModel = model;
+      return result;
+    } catch (err) {
+      if (err?.name === "AbortError" || signal?.aborted) throw err;
+      lastErr = err;
+      if (allowFallback && (err.status === 429 || err.status === 404)) continue;
+      throw err;
+    }
+  }
+  throw lastErr || new Error("Groq API 呼叫失敗");
+}
+
+async function probeSingleGroqModel(model, apiKeyOverride = "") {
+  const key = (apiKeyOverride || state.groqApiKey || "").trim();
+  if (!key) {
+    return { model, ok: false, status: "no_key", http_status: null, latency_ms: 0, message: "尚未設定金鑰" };
+  }
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 10000);
+  const t0 = performance.now();
+  try {
+    const res = await fetch(GROQ_CHAT_URL, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${key}`,
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify({
+        model,
+        messages: [{ role: "user", content: "ok" }],
+        max_tokens: 1,
+        temperature: 0,
+        stream: false,
+      }),
+      signal: controller.signal,
+    });
+    const latency_ms = Math.round(performance.now() - t0);
+    if (res.ok) {
+      return { model, ok: true, status: "ok", http_status: 200, latency_ms, message: "可連線" };
+    }
+    const data = await res.json().catch(() => ({}));
+    const rawMsg = data.error?.message || data.detail || `HTTP ${res.status}`;
+    const low = rawMsg.toLowerCase();
+    let status = "error";
+    if (res.status === 429 || /rate.?limit|quota/.test(low)) status = "quota";
+    else if (res.status === 404 || low.includes("not found")) status = "not_found";
+    else if (res.status === 401 || (res.status === 400 && (low.includes("api key") || low.includes("invalid api key") || low.includes("unauthorized"))) || low.includes("unauthorized") || low.includes("invalid api key")) status = "auth_error";
+    else if (res.status === 403) status = "forbidden";
+    return { model, ok: false, status, http_status: res.status, latency_ms, message: rawMsg };
+  } catch (err) {
+    const latency_ms = Math.round(performance.now() - t0);
+    const isAbort = err?.name === "AbortError";
+    return {
+      model,
+      ok: false,
+      status: isAbort ? "timeout" : "error",
+      http_status: null,
+      latency_ms,
+      message: isAbort ? "連線逾時" : "無法連線至 Groq API，請檢查網路",
+    };
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 // ==================== 背景逐一檢測 Gemini 模型連線狀態 ====================
@@ -5930,14 +6100,14 @@ function initMobileUi() {
   const modalProviderSelect = document.getElementById("modalProviderSelect");
   mobileSettingsBtn?.addEventListener("click", () => {
     const p = els.providerSelect?.value;
-    openByokModal(p === "nvidia" ? "nvidia" : "gemini");
+    openByokModal(p === "nvidia" || p === "groq" ? p : "gemini");
   });
   modalProviderSelect?.addEventListener("change", () => {
     if (els.providerSelect) {
       els.providerSelect.value = modalProviderSelect.value;
       els.providerSelect.dispatchEvent(new Event("change"));
     }
-    if (modalProviderSelect.value === "nvidia" || modalProviderSelect.value === "gemini") {
+    if (["nvidia", "gemini", "groq"].includes(modalProviderSelect.value)) {
       switchApiModalTab(modalProviderSelect.value);
     }
   });
@@ -6704,7 +6874,7 @@ function bindEvents() {
 
   els.llmStatusBadge?.addEventListener("click", () => {
     const p = els.providerSelect?.value;
-    openByokModal(p === "nvidia" ? "nvidia" : "gemini");
+    openByokModal(p === "nvidia" || p === "groq" ? p : "gemini");
   });
 
   els.toggleAiCollapseBtn.addEventListener("click", () => {
@@ -6887,12 +7057,21 @@ function bindEvents() {
 }
 
 function switchApiModalTab(tab) {
-  const target = tab === "nvidia" ? "nvidia" : "gemini";
+  const target = tab === "nvidia" || tab === "groq" ? tab : "gemini";
   state.activeApiTab = target;
   if (els.tabGeminiBtn) els.tabGeminiBtn.classList.toggle("active", target === "gemini");
   if (els.tabNvidiaBtn) els.tabNvidiaBtn.classList.toggle("active", target === "nvidia");
+  if (els.tabGroqBtn) els.tabGroqBtn.classList.toggle("active", target === "groq");
   if (els.geminiSettingsPane) els.geminiSettingsPane.style.display = target === "gemini" ? "block" : "none";
   if (els.nvidiaSettingsPane) els.nvidiaSettingsPane.style.display = target === "nvidia" ? "block" : "none";
+  if (els.groqSettingsPane) els.groqSettingsPane.style.display = target === "groq" ? "block" : "none";
+}
+
+function showGroqStatus(msg, type = "ok") {
+  if (!els.groqStatusMsg) return;
+  els.groqStatusMsg.textContent = msg;
+  els.groqStatusMsg.className = `byok-status-msg ${type}`;
+  els.groqStatusMsg.style.display = "block";
 }
 
 function showNvidiaStatus(msg, type = "ok") {
@@ -6966,6 +7145,7 @@ function initByokModal() {
   if (els.byokApiKeyInput) els.byokApiKeyInput.value = state.userApiKey;
   if (els.nvidiaApiKeyInput) els.nvidiaApiKeyInput.value = state.nvidiaApiKey;
   if (els.nvidiaProxyUrlInput) els.nvidiaProxyUrlInput.value = state.nvidiaProxyUrl;
+  if (els.groqApiKeyInput) els.groqApiKeyInput.value = state.groqApiKey;
   if (els.byokModelSelect) {
     for (const opt of els.byokModelSelect.options) {
       if (opt.value && opt.value !== "custom" && !opt.dataset.baseLabel) {
@@ -6989,10 +7169,11 @@ function initByokModal() {
 
   els.tabGeminiBtn?.addEventListener("click", () => switchApiModalTab("gemini"));
   els.tabNvidiaBtn?.addEventListener("click", () => switchApiModalTab("nvidia"));
+  els.tabGroqBtn?.addEventListener("click", () => switchApiModalTab("groq"));
 
   els.byokBtn?.addEventListener("click", () => {
     const p = els.providerSelect?.value;
-    openByokModal(p === "nvidia" ? "nvidia" : "gemini");
+    openByokModal(p === "nvidia" || p === "groq" ? p : "gemini");
   });
   els.closeByokModalBtn?.addEventListener("click", closeByokModal);
   els.byokModal?.addEventListener("click", (e) => {
@@ -7089,6 +7270,81 @@ function initByokModal() {
       updateLlmBadge();
     } else {
       showNvidiaStatus(`❌ 測試失敗：${res.message || res.status}`, "err");
+    }
+  });
+
+  els.groqModelSelect?.addEventListener("change", () => {
+    const isCustom = els.groqModelSelect.value === "custom";
+    if (els.groqCustomModelInput) {
+      els.groqCustomModelInput.style.display = isCustom ? "block" : "none";
+      if (isCustom) els.groqCustomModelInput.focus();
+    }
+  });
+
+  els.toggleGroqKeyVisibilityBtn?.addEventListener("click", () => {
+    const isPw = els.groqApiKeyInput.type === "password";
+    els.groqApiKeyInput.type = isPw ? "text" : "password";
+    els.toggleGroqKeyVisibilityBtn.textContent = isPw ? "隱藏" : "顯示";
+  });
+
+  function resolveSelectedGroqModel() {
+    if (els.groqModelSelect?.value === "custom") {
+      return els.groqCustomModelInput?.value.trim() || "qwen/qwen3.8-27b";
+    }
+    return els.groqModelSelect?.value || "qwen/qwen3.8-27b";
+  }
+
+  els.saveGroqKeyBtn?.addEventListener("click", () => {
+    const key = els.groqApiKeyInput.value.trim();
+    if (key && !key.startsWith("gsk_")) {
+      showGroqStatus("❌ 這不是 Groq 金鑰（應以 gsk_ 開頭），未儲存。Gemini／NVIDIA 金鑰請填在各自欄位。", "err");
+      return;
+    }
+    const model = resolveSelectedGroqModel();
+    state.groqApiKey = key;
+    state.groqModel = model;
+    localStorage.setItem("buddhasutra_groq_api_key", key);
+    localStorage.setItem("buddhasutra_groq_model", model);
+    showGroqStatus(`✓ Groq 金鑰與設定 (${model}) 已獨立儲存至本機瀏覽器！`, "ok");
+    updateLlmBadge();
+  });
+
+  els.clearGroqKeyBtn?.addEventListener("click", () => {
+    if (!confirm("確定要清除本機儲存的 Groq API Key 嗎？（不影響 Gemini／NVIDIA 金鑰）")) return;
+    state.groqApiKey = "";
+    localStorage.removeItem("buddhasutra_groq_api_key");
+    els.groqApiKeyInput.value = "";
+    showGroqStatus("已清除本機 Groq 金鑰。", "err");
+    updateLlmBadge();
+  });
+
+  els.testGroqKeyBtn?.addEventListener("click", async () => {
+    const key = els.groqApiKeyInput.value.trim();
+    if (key && !key.startsWith("gsk_")) {
+      showGroqStatus("❌ 這不是 Groq 金鑰（應以 gsk_ 開頭），未測試、未儲存。", "err");
+      return;
+    }
+    if (!key) {
+      showGroqStatus("請先輸入 gsk_ 開頭的 Groq API Key 再進行測試。", "err");
+      return;
+    }
+    const testModel = resolveSelectedGroqModel();
+    showGroqStatus(`正在連線 Groq API 測試中 (${testModel})...`, "ok");
+    const res = await probeSingleGroqModel(testModel, key);
+    if (res.ok || res.status === "quota") {
+      state.groqApiKey = key;
+      state.groqModel = testModel;
+      localStorage.setItem("buddhasutra_groq_api_key", key);
+      localStorage.setItem("buddhasutra_groq_model", testModel);
+      showGroqStatus(
+        res.status === "quota"
+          ? `✓ 金鑰有效！Groq (${testModel}) 目前免費配額已滿（429），配額重置後即可譯經。`
+          : `✓ 連線成功！Groq (${testModel}) 正常運作（${res.latency_ms}ms）。`,
+        "ok"
+      );
+      updateLlmBadge();
+    } else {
+      showGroqStatus(`❌ 測試失敗：${res.message || res.status}`, "err");
     }
   });
 
@@ -7242,8 +7498,18 @@ async function openByokModal(initialTab = null) {
   if (els.byokApiKeyInput) els.byokApiKeyInput.value = state.userApiKey;
   if (els.nvidiaApiKeyInput) els.nvidiaApiKeyInput.value = state.nvidiaApiKey;
   if (els.nvidiaProxyUrlInput) els.nvidiaProxyUrlInput.value = state.nvidiaProxyUrl;
+  if (els.groqApiKeyInput) els.groqApiKeyInput.value = state.groqApiKey;
+  if (els.groqModelSelect) {
+    const gm = state.groqModel || "qwen/qwen3.8-27b";
+    const hasGroqOpt = Array.from(els.groqModelSelect.options).some((o) => o.value === gm);
+    els.groqModelSelect.value = hasGroqOpt ? gm : "custom";
+    if (els.groqCustomModelInput) {
+      els.groqCustomModelInput.style.display = hasGroqOpt ? "none" : "block";
+      if (!hasGroqOpt) els.groqCustomModelInput.value = gm;
+    }
+  }
 
-  switchApiModalTab(initialTab || (els.providerSelect?.value === "nvidia" ? "nvidia" : "gemini"));
+  switchApiModalTab(initialTab || (["nvidia", "groq"].includes(els.providerSelect?.value) ? els.providerSelect.value : "gemini"));
 
   const currentM = state.userModel || "gemini-3.5-flash-lite";
   let hasOption = false;
@@ -7671,7 +7937,7 @@ async function loadLlmStatus() {
   if (state.isBackendAvailable) {
     try {
       state.llmStatus = await apiJson("/api/llm/status");
-      if (savedProvider && ["gemini", "nvidia", "ollama"].includes(savedProvider)) {
+      if (savedProvider && ["gemini", "nvidia", "groq", "ollama"].includes(savedProvider)) {
         els.providerSelect.value = savedProvider;
       } else if (state.llmStatus.default_provider) {
         els.providerSelect.value = state.llmStatus.default_provider;
@@ -7684,7 +7950,7 @@ async function loadLlmStatus() {
   }
 
   // 純前端 BYOK 模式
-  if (savedProvider && ["gemini", "nvidia"].includes(savedProvider)) {
+  if (savedProvider && ["gemini", "nvidia", "groq"].includes(savedProvider)) {
     els.providerSelect.value = savedProvider;
   }
   state.llmStatus = {
@@ -7697,6 +7963,10 @@ async function loadLlmStatus() {
       configured: Boolean(state.nvidiaApiKey),
       model: state.nvidiaModel,
     },
+    groq: {
+      configured: Boolean(state.groqApiKey),
+      model: state.groqModel,
+    },
     ollama: { reachable: false },
   };
   updateLlmBadge();
@@ -7706,6 +7976,9 @@ function getConfiguredAiModelLabel() {
   const p = els.providerSelect?.value || "gemini";
   if (p === "nvidia") {
     return state.nvidiaModel || state.llmStatus?.nvidia?.model || "nvidia/nemotron-3-ultra-550b-a55b";
+  }
+  if (p === "groq") {
+    return state.groqModel || state.llmStatus?.groq?.model || "qwen/qwen3.8-27b";
   }
   if (p === "ollama") {
     const m = state.llmStatus?.ollama?.available_models?.[0] || state.llmStatus?.ollama?.default_model || "Ollama";
@@ -7725,6 +7998,10 @@ function getRetranslateEngineLabel() {
   if (p === "nvidia") {
     const m = state.nvidiaModel || state.llmStatus?.nvidia?.model || "nvidia/nemotron-3-ultra-550b-a55b";
     return `NVIDIA（${shortenModelForBtn(m)}）`;
+  }
+  if (p === "groq") {
+    const m = state.groqModel || state.llmStatus?.groq?.model || "qwen/qwen3.8-27b";
+    return `Groq（${shortenModelForBtn(m)}）`;
   }
   if (p === "ollama") {
     const m = state.llmStatus?.ollama?.available_models?.[0] || state.llmStatus?.ollama?.default_model || "本機模型";
@@ -7754,6 +8031,22 @@ function updateLlmBadge() {
     mobileSettingsBtn.className = `mobile-only-btn mobile-settings-btn ${isOk ? "status-ok" : "status-warn"}`;
     mobileSettingsBtn.title = tip;
   };
+
+  if (p === "groq") {
+    const shortGroqModel = (state.groqModel || state.llmStatus?.groq?.model || "qwen/qwen3.8-27b").split("/").pop();
+    if (state.groqApiKey) {
+      els.llmStatusBadge.innerHTML = UICO.wheel + "設定";
+      els.llmStatusBadge.className = "status-pill status-ok status-btn";
+      els.llmStatusBadge.title = `Groq 就緒（${shortGroqModel}），點擊管理 API 金鑰、切換模型與知識庫`;
+      syncMobileSettings(true, els.llmStatusBadge.title);
+    } else {
+      els.llmStatusBadge.innerHTML = UICO.wheel + "設定";
+      els.llmStatusBadge.className = "status-pill status-warn status-btn";
+      els.llmStatusBadge.title = "尚未設定 Groq API Key，點擊開啟設定";
+      syncMobileSettings(false, els.llmStatusBadge.title);
+    }
+    return;
+  }
 
   if (p === "nvidia") {
     const shortNvModel = (state.nvidiaModel || state.llmStatus?.nvidia?.model || "nemotron-3-ultra-550b-a55b")
@@ -11585,7 +11878,11 @@ function openBatchTranslateModal() {
       openApiKeyGuide("nvidia");
       return;
     }
-    if (chosenProvider !== "nvidia" && !state.userApiKey) {
+    if (chosenProvider === "groq" && !state.groqApiKey) {
+      openApiKeyGuide("groq");
+      return;
+    }
+    if (chosenProvider !== "nvidia" && chosenProvider !== "groq" && !state.userApiKey) {
       openApiKeyGuide("gemini");
       return;
     }
@@ -12016,13 +12313,18 @@ async function _translateSingleByokCore(sentenceId, reqSutraId, reqFascicle, cho
   );
 
   const isNv = chosenProvider === "nvidia";
+  const isGroq = chosenProvider === "groq";
   const parsed = isNv
     ? await callDirectNvidiaApi(prompt, true, true, signal, 4096)
-    : await callDirectGeminiApi(prompt, true, true, signal);
-  const reasoning = isNv ? lastNvidiaReasoning : "";
+    : isGroq
+      ? await callDirectGroqApi(prompt, true, true, signal, 4096)
+      : await callDirectGeminiApi(prompt, true, true, signal);
+  const reasoning = isNv ? lastNvidiaReasoning : isGroq ? lastGroqReasoning : "";
   const actualModel = isNv
     ? state.lastUsedNvidiaModel || state.nvidiaModel
-    : state.lastUsedModel || state.userModel;
+    : isGroq
+      ? state.lastUsedGroqModel || state.groqModel
+      : state.lastUsedModel || state.userModel;
   const prevEntry =
     state.currentSutraId === reqSutraId && state.currentFascicle === reqFascicle
       ? state.bundle?.translations?.[sentenceId]
@@ -12033,7 +12335,7 @@ async function _translateSingleByokCore(sentenceId, reqSutraId, reqFascicle, cho
   const newVerId = `v_byok_${Date.now()}`;
   const newVer = {
     version_id: newVerId,
-    provider: isNv ? "nvidia-byok" : "gemini-byok",
+    provider: isNv ? "nvidia-byok" : isGroq ? "groq-byok" : "gemini-byok",
     model: actualModel,
     referenced_masters: refMasters,
     created_at: new Date().toISOString(),
@@ -12138,19 +12440,23 @@ async function triggerTranslateSentenceGroup(sentenceIds, forceRefresh = false, 
       }
     }
 
-    if (state.isBackendAvailable) {
+    if (state.isBackendAvailable && chosenProvider !== "groq") {
       const chosenModel =
         chosenProvider === "nvidia"
           ? state.nvidiaModel
-          : chosenProvider === "gemini"
-            ? state.userModel
-            : undefined;
+          : chosenProvider === "groq"
+            ? state.groqModel
+            : chosenProvider === "gemini"
+              ? state.userModel
+              : undefined;
       const chosenKey =
         chosenProvider === "nvidia"
           ? state.nvidiaApiKey.trim() || undefined
-          : chosenProvider === "gemini"
-            ? state.userApiKey.trim() || undefined
-            : undefined;
+          : chosenProvider === "groq"
+            ? state.groqApiKey.trim() || undefined
+            : chosenProvider === "gemini"
+              ? state.userApiKey.trim() || undefined
+              : undefined;
 
       const translateSingleViaBackend = async (sid) => {
         armOwnTimeout();
@@ -12251,7 +12557,15 @@ async function triggerTranslateSentenceGroup(sentenceIds, forceRefresh = false, 
           renderAnalysisPanel();
           return { ok: false, authMissing: true, readOnlyChosen, translatedCount: 0, failedIds: uniqueIds };
         }
-      } else if (!state.userApiKey) {
+      } else if (chosenProvider === "groq" && !state.groqApiKey) {
+        for (const sid of uniqueIds) state.translatingSet.delete(sid);
+        const readOnlyChosen = hasChosenReadOnlyForSutra(reqSutraId);
+        if (shouldAutoOpenApiKeyGuideForTranslation(reqSutraId, { fromBatch: Boolean(externalSignal || deferMissing) })) {
+          openApiKeyGuide("groq", state.activeSentenceId);
+        }
+        renderAnalysisPanel();
+        return { ok: false, authMissing: true, readOnlyChosen, translatedCount: 0, failedIds: uniqueIds };
+      } else if (chosenProvider !== "groq" && !state.userApiKey) {
         for (const sid of uniqueIds) state.translatingSet.delete(sid);
         const readOnlyChosen = hasChosenReadOnlyForSutra(reqSutraId);
         if (shouldAutoOpenApiKeyGuideForTranslation(reqSutraId, { fromBatch: Boolean(externalSignal || deferMissing) })) {
@@ -12293,13 +12607,18 @@ async function triggerTranslateSentenceGroup(sentenceIds, forceRefresh = false, 
         );
 
         const isNv = chosenProvider === "nvidia";
+        const isGroq = chosenProvider === "groq";
         const parsed = isNv
           ? await callDirectNvidiaApi(prompt, true, true, signal, 6144)
-          : await callDirectGeminiApi(prompt, true, true, signal);
-        const batchReasoning = isNv ? lastNvidiaReasoning : "";
+          : isGroq
+            ? await callDirectGroqApi(prompt, true, true, signal, 6144)
+            : await callDirectGeminiApi(prompt, true, true, signal);
+        const batchReasoning = isNv ? lastNvidiaReasoning : isGroq ? lastGroqReasoning : "";
         const actualModel = isNv
           ? state.lastUsedNvidiaModel || state.nvidiaModel
-          : state.lastUsedModel || state.userModel;
+          : isGroq
+            ? state.lastUsedGroqModel || state.groqModel
+            : state.lastUsedModel || state.userModel;
 
         const byId = parseBatchTranslationResponse(parsed, targetItems);
 
@@ -12320,7 +12639,7 @@ async function triggerTranslateSentenceGroup(sentenceIds, forceRefresh = false, 
           const newVerId = `v_byok_${Date.now()}_${translatedCount}`;
           const newVer = {
             version_id: newVerId,
-            provider: isNv ? "nvidia-byok" : "gemini-byok",
+            provider: isNv ? "nvidia-byok" : isGroq ? "groq-byok" : "gemini-byok",
             model: actualModel,
             referenced_masters: refMasters,
             created_at: new Date().toISOString(),
@@ -12451,19 +12770,23 @@ async function triggerTranslateCommentaryPara(para, btnEl, forceRefresh = false)
 
   const chosenProvider = els.providerSelect.value;
   try {
-    if (state.isBackendAvailable) {
+    if (state.isBackendAvailable && chosenProvider !== "groq") {
       const chosenModel =
         chosenProvider === "nvidia"
           ? state.nvidiaModel
-          : chosenProvider === "gemini"
-            ? state.userModel
-            : undefined;
+          : chosenProvider === "groq"
+            ? state.groqModel
+            : chosenProvider === "gemini"
+              ? state.userModel
+              : undefined;
       const chosenKey =
         chosenProvider === "nvidia"
           ? state.nvidiaApiKey.trim() || undefined
-          : chosenProvider === "gemini"
-            ? state.userApiKey.trim() || undefined
-            : undefined;
+          : chosenProvider === "groq"
+            ? state.groqApiKey.trim() || undefined
+            : chosenProvider === "gemini"
+              ? state.userApiKey.trim() || undefined
+              : undefined;
       const res = await apiJson("/api/translate/commentary", {
         method: "POST",
         signal,
@@ -12483,12 +12806,18 @@ async function triggerTranslateCommentaryPara(para, btnEl, forceRefresh = false)
     } else {
       // 純前端 BYOK 模式（支援 Gemini 與 NVIDIA NIM 獨立金鑰）
       const isNv = chosenProvider === "nvidia";
+      const isGroq = chosenProvider === "groq";
       if (isNv && !state.nvidiaApiKey) {
         btnEl.innerHTML = UICO.sparkle + "AI 白話導讀";
         openApiKeyGuide("nvidia");
         return;
       }
-      if (!isNv && !state.userApiKey) {
+      if (isGroq && !state.groqApiKey) {
+        btnEl.innerHTML = UICO.sparkle + "AI 白話導讀";
+        openApiKeyGuide("groq");
+        return;
+      }
+      if (!isNv && !isGroq && !state.userApiKey) {
         btnEl.innerHTML = UICO.sparkle + "AI 白話導讀";
         openApiKeyGuide("gemini");
         return;
@@ -12501,14 +12830,18 @@ async function triggerTranslateCommentaryPara(para, btnEl, forceRefresh = false)
       );
       const guideText = isNv
         ? await callDirectNvidiaApi(prompt, false, true, signal)
-        : await callDirectGeminiApi(prompt, false, true, signal);
+        : isGroq
+          ? await callDirectGroqApi(prompt, false, true, signal)
+          : await callDirectGeminiApi(prompt, false, true, signal);
 
       const record = {
         plain_guide: guideText,
-        provider: isNv ? "nvidia-byok" : "gemini-byok",
+        provider: isNv ? "nvidia-byok" : isGroq ? "groq-byok" : "gemini-byok",
         model: isNv
           ? state.lastUsedNvidiaModel || state.nvidiaModel
-          : state.lastUsedModel || state.userModel,
+          : isGroq
+            ? state.lastUsedGroqModel || state.groqModel
+            : state.lastUsedModel || state.userModel,
         from_kb: false,
       };
 
@@ -12891,7 +13224,9 @@ function renderAnalysisPanel(errorMsg = null) {
     const chosenProvider = els.providerSelect?.value || "gemini";
     const chosenProviderMissingKey =
       !state.isBackendAvailable &&
-      ((chosenProvider === "nvidia" && !state.nvidiaApiKey) || (chosenProvider !== "nvidia" && !state.userApiKey));
+      ((chosenProvider === "nvidia" && !state.nvidiaApiKey) ||
+        (chosenProvider === "groq" && !state.groqApiKey) ||
+        (chosenProvider !== "nvidia" && chosenProvider !== "groq" && !state.userApiKey));
     const noUsableKey = !hasUsableApiKey() || chosenProviderMissingKey;
     let actionHint;
     if (noUsableKey) {
@@ -14281,14 +14616,14 @@ const APIKEY_GUIDE_DONE_KEY = "buddhasutra_apikey_guide_done";
 const apiKeyGuideState = {
   step: 1,
   provider: "gemini",
-  validating: { gemini: false, nvidia: false },
+  validating: { gemini: false, nvidia: false, groq: false },
   validateTimer: null,
   pendingSentenceId: null,
   keyProblem: "", // "" | "auth" | "quota"（譯經錯誤分類，供譯文區重新設定入口）
   statusMsg: "",
   statusTone: "",
   // Ver2.168：Gemini/NVIDIA 導引狀態各自獨立（欄位值/驗證訊息/步驟），切換頁籤不帶值
-  providerDrafts: { gemini: null, nvidia: null },
+  providerDrafts: { gemini: null, nvidia: null, groq: null },
   dismissedSutras: new Set(), // 本次開啟期間選「只讀原文」的經（換經再提示）
 };
 
@@ -14313,6 +14648,17 @@ const APIKEY_GUIDE_PROVIDERS = {
     placeholder: "貼上 nvapi- 開頭的金鑰…",
     keyPrefixes: ["nvapi-"],
     keyPrefixLabel: "nvapi-",
+    minKeyLength: 30,
+  },
+  groq: {
+    providerName: "Groq",
+    applyUrl: "https://console.groq.com/keys",
+    applyLabel: "開啟 Groq Console ↗",
+    step1Text: "點下方按鈕開啟 Groq Console，用 Google／GitHub 帳號或電子郵件登入（免費、不用信用卡）。",
+    step2Text: "在 API Keys 頁點「Create API Key」，複製 gsk_ 開頭的那串金鑰（只顯示一次，請立即複製）。",
+    placeholder: "貼上 gsk_ 開頭的金鑰…",
+    keyPrefixes: ["gsk_"],
+    keyPrefixLabel: "gsk_",
     minKeyLength: 30,
   },
 };
@@ -14427,6 +14773,7 @@ function hasUsableApiKey() {
   }
   if (state.userApiKey && !probeResultsAllAuthError(state.modelProbeResults)) return true;
   if (state.nvidiaApiKey && !probeResultsAllAuthError(state.nvidiaProbeResults)) return true;
+  if (state.groqApiKey) return true;
   return false;
 }
 
@@ -14467,13 +14814,19 @@ function maybeShowApiKeyNotice() {
 // Ver2.168：已儲存金鑰只顯示在自己 provider 的欄位；前綴不符（誤存的另一家金鑰）視為未設定並清除
 function savedGuideApiKey(provider) {
   const cfg = APIKEY_GUIDE_PROVIDERS[provider];
-  const key = String((provider === "nvidia" ? state.nvidiaApiKey : state.userApiKey) || "").trim();
+  const key = String(
+    (provider === "nvidia" ? state.nvidiaApiKey : provider === "groq" ? state.groqApiKey : state.userApiKey) || ""
+  ).trim();
   if (!key) return "";
   if (!cfg.keyPrefixes.some((prefix) => key.startsWith(prefix))) {
     if (provider === "nvidia") {
       state.nvidiaApiKey = "";
       safeLocalRemove("buddhasutra_nvidia_api_key");
       if (els.nvidiaApiKeyInput) els.nvidiaApiKeyInput.value = "";
+    } else if (provider === "groq") {
+      state.groqApiKey = "";
+      safeLocalRemove("buddhasutra_groq_api_key");
+      if (els.groqApiKeyInput) els.groqApiKeyInput.value = "";
     } else {
       state.userApiKey = "";
       safeLocalRemove("buddhasutra_gemini_api_key");
@@ -14526,7 +14879,7 @@ function restoreGuideDraft(provider) {
 }
 
 function setApiKeyGuideProvider(provider, options = {}) {
-  const next = provider === "nvidia" ? "nvidia" : "gemini";
+  const next = provider === "nvidia" || provider === "groq" ? provider : "gemini";
   if (options.snapshot !== false && next !== apiKeyGuideState.provider) snapshotGuideDraft();
   if (apiKeyGuideState.validateTimer) {
     clearTimeout(apiKeyGuideState.validateTimer);
@@ -14536,6 +14889,7 @@ function setApiKeyGuideProvider(provider, options = {}) {
   const cfg = APIKEY_GUIDE_PROVIDERS[next];
   homeEl("apiKeyGuideTabGemini")?.classList.toggle("active", next === "gemini");
   homeEl("apiKeyGuideTabNvidia")?.classList.toggle("active", next === "nvidia");
+  homeEl("apiKeyGuideTabGroq")?.classList.toggle("active", next === "groq");
   const link = homeEl("apiKeyGuideApplyLink");
   if (link) {
     link.href = cfg.applyUrl;
@@ -14576,14 +14930,17 @@ function setApiKeyGuideStatus(msg, tone = "") {
 function openApiKeyGuide(provider = null, pendingSentenceId = null) {
   const modal = homeEl("apiKeyGuideModal");
   if (!modal) {
-    openByokModal(provider === "nvidia" ? "nvidia" : "gemini");
+    openByokModal(provider === "nvidia" || provider === "groq" ? provider : "gemini");
     return;
   }
   hideApiKeyNotice();
   apiKeyGuideState.pendingSentenceId = pendingSentenceId || state.activeSentenceId || null;
-  apiKeyGuideState.validating = { gemini: false, nvidia: false };
-  apiKeyGuideState.providerDrafts = { gemini: null, nvidia: null };
-  setApiKeyGuideProvider(provider || (els.providerSelect?.value === "nvidia" ? "nvidia" : "gemini"), { snapshot: false });
+  apiKeyGuideState.validating = { gemini: false, nvidia: false, groq: false };
+  apiKeyGuideState.providerDrafts = { gemini: null, nvidia: null, groq: null };
+  setApiKeyGuideProvider(
+    provider || (["nvidia", "groq"].includes(els.providerSelect?.value) ? els.providerSelect.value : "gemini"),
+    { snapshot: false }
+  );
   modal.style.display = "flex";
 }
 
@@ -14597,6 +14954,10 @@ function persistGuideApiKey(provider, key) {
     safeLocalSet("buddhasutra_nvidia_api_key", key);
     if (els.nvidiaApiKeyInput) els.nvidiaApiKeyInput.value = key;
     probeAllNvidiaModelsInBackground({ force: true }).catch(() => {});
+  } else if (provider === "groq") {
+    state.groqApiKey = key;
+    safeLocalSet("buddhasutra_groq_api_key", key);
+    if (els.groqApiKeyInput) els.groqApiKeyInput.value = key;
   } else {
     state.userApiKey = key;
     safeLocalSet("buddhasutra_gemini_api_key", key);
@@ -14641,7 +15002,9 @@ async function validateGuideApiKey() {
     res =
       provider === "nvidia"
         ? await probeSingleNvidiaModel(state.nvidiaModel, key)
-        : await probeSingleGeminiModel(state.userModel, key);
+        : provider === "groq"
+          ? await probeSingleGroqModel(state.groqModel, key)
+          : await probeSingleGeminiModel(state.userModel, key);
   } catch (err) {
     res = { ok: false, status: "error", message: err?.message || String(err) };
   }
@@ -14723,6 +15086,7 @@ function initApiKeyGuide() {
   });
   homeEl("apiKeyGuideTabGemini")?.addEventListener("click", () => setApiKeyGuideProvider("gemini"));
   homeEl("apiKeyGuideTabNvidia")?.addEventListener("click", () => setApiKeyGuideProvider("nvidia"));
+  homeEl("apiKeyGuideTabGroq")?.addEventListener("click", () => setApiKeyGuideProvider("groq"));
   homeEl("apiKeyGuideApplyLink")?.addEventListener("click", () => {
     apiKeyGuideState.step = 2;
     renderApiKeyGuideStep();
