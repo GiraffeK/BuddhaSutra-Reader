@@ -1,0 +1,468 @@
+{
+ "pack": "claude-retranslation-v4",
+ "sutra_id": "T12n0374",
+ "sutra_name": "大般涅槃經",
+ "batch_no": 772,
+ "segment": 39,
+ "sentence_count": 15,
+ "sentence_id_range": [
+  "T12n0374_030_p1543_s002",
+  "T12n0374_030_p1543_s016"
+ ],
+ "prompt_version": "v4.2",
+ "excerpt_version": "niepan-20261227",
+ "sentences": [
+  {
+   "sentence_id": "T12n0374_030_p1543_s002",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "我於爾時為眾生故，往瞻婆城。",
+   "prev_source": "「時瞻婆大國一切人民悉共奉事六師之徒，初未曾聞佛、法、僧名，多有諸人作極惡業。",
+   "next_source": "時彼城中有大長者，無有繼嗣，供事六師，以求子息，其後不久，婦則懷妊。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s114",
+    "south_fascicle": 28,
+    "south_text": "我於爾時為眾生故往瞻婆城。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s003",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "時彼城中有大長者，無有繼嗣，供事六師，以求子息，其後不久，婦則懷妊。",
+   "prev_source": "我於爾時為眾生故，往瞻婆城。",
+   "next_source": "長者知已，往六師所，歡喜而言：『我婦懷妊，男耶？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "guanding_niepan_shu",
+     "master_name": "隋・灌頂《大般涅槃經疏》",
+     "commentary_id": "T38n1767",
+     "role": "主註（判釋權威；原依南本，文字大同，歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T38n1767_026_p0569",
+     "paragraph_ref_range": [
+      "T38n1767_026_p0569",
+      "T38n1767_026_p0569"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T38n1767_026_p0569",
+       "text": "「十六大國」下，第二明修道因緣，又二：初明道緣、二明道因。初道緣又三：一處緣、二時緣、三人緣。非處、非時、非善知識，皆不能得，故云待處、待時、待伴。就處又二：先城處、二樹處。城處又二：先問、次答。問意：言十六大國，有六大城，如來何故在此小城？答為二：先訶、次正釋。初訶問者，佛所居處不應言小，舉三譬況，如來世尊是人中之尊，居止之處其處則尊，君子居之何陋之有。「我念往昔」下，第二正釋，又二：一報地恩、二驅邪黨。初報恩又三：一報發心、二報四無量、三報弘誓，如文。次驅邪黨又二：初遍六大城、後明至此降伏。既了邪窮正盡，即寂滅涅槃。六城為六，初即至王城，然外道潰亂誘引眾生令墮三惡，故須來此而驅遣之。又國主有請，佛不違言，故往王城。外道自知其術淺薄，仍奔舍衛，佛因化三迦葉及通慧二人。「時彼城中有一長者」下，是第二往舍衛逐外道。就文為三：一明往之緣起、二共試神力正論往彼。然諸外道在王舍城不敢拒抗，行至舍衛仍求面論。珊檀那者，是王舍城人，此翻護彌。祇陀，此翻勝氏。須達多者，是舍衛人，此翻善溫。問：佛名聞十方，須達亦是六大居士，何以聘婚夜宿始聞佛名？答：初非不聞孟浪飄瞥，今道機時熟，聞則毛衣遍竪。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "「十六大國」下，第二明修道因緣，又二：初明道緣、二明道因。初道緣又三：一處緣、二時緣、三人緣。非處、非時、非善知識，皆不能得，故云待處、待時、待伴。就處又二：先城處、二樹處。城處又二：先問、次答。問意：言十六大國，有六大城，如來何故在此小城？答為二：先訶、次正釋。初訶問者，佛所居處不應言小，舉三譬況，如來世尊是人中之尊，居止之處其處則尊，君子居之何陋之有。「我念往昔」下，第二正釋，又二：一報地恩、二驅邪黨。初報恩又三：一報發心、二報四無量、三報弘誓，如文。次驅邪黨又二：初遍六大城、後明至此降伏。既了邪窮正盡，即寂滅涅槃。六城為六，初即至王城，然外道潰亂誘引眾生令墮三惡，故須來此而驅遣之。又國主有請，佛不違言，故往王城。外道自知其術淺薄，仍奔舍衛，佛因化三迦葉及通慧二人。「時彼城中有一長者」下，是第二往舍衛逐外道。就文為三：一明往之緣起、二共試神力正論往彼。然諸外道在王舍城不敢拒抗，行至舍衛仍求面論。珊檀那者，是王舍城人，此翻護彌。祇陀，此翻勝氏。須達多者，是舍衛人，此翻善溫。問：佛名聞十方，須達亦是六大居士，何以聘婚夜宿始聞佛名？答：初非不聞孟浪飄瞥，今道機時熟，聞則毛衣遍竪。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s115",
+    "south_fascicle": 28,
+    "south_text": "時彼城中有大長者無有繼嗣，供事六師以求子息。",
+    "anchor_distance_chars": 6,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s004",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "長者知已，往六師所，歡喜而言：『我婦懷妊，男耶？",
+   "prev_source": "時彼城中有大長者，無有繼嗣，供事六師，以求子息，其後不久，婦則懷妊。",
+   "next_source": "女耶？』六師答言：『生必是女。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s117",
+    "south_fascicle": 28,
+    "south_text": "長者知已，往六師所歡喜而言：『我婦懷妊，男耶？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s005",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "女耶？』六師答言：『生必是女。",
+   "prev_source": "長者知已，往六師所，歡喜而言：『我婦懷妊，男耶？",
+   "next_source": "』長者聞已，心生愁惱。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s118",
+    "south_fascicle": 28,
+    "south_text": "女耶？』六師答言：『生必是女。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s006",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "』長者聞已，心生愁惱。",
+   "prev_source": "女耶？』六師答言：『生必是女。",
+   "next_source": "復有知識來謂長者：『何故愁惱乃如是耶？",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s119",
+    "south_fascicle": 28,
+    "south_text": "』長者聞已，心生愁惱。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s007",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "復有知識來謂長者：『何故愁惱乃如是耶？",
+   "prev_source": "』長者聞已，心生愁惱。",
+   "next_source": "』長者答言：『我婦懷妊未知男女，故問六師，六師見語，如我相法，生必是女。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s120",
+    "south_fascicle": 28,
+    "south_text": "復有知識來謂長者：『何故愁惱乃如是耶？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s008",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "』長者答言：『我婦懷妊未知男女，故問六師，六師見語，如我相法，生必是女。",
+   "prev_source": "復有知識來謂長者：『何故愁惱乃如是耶？",
+   "next_source": "我聞是語，自惟年老，財富無量，如其非男，無所付囑，是故我愁。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s121",
+    "south_fascicle": 28,
+    "south_text": "』長者答言：『我婦懷妊，未知男女，故問六師。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s009",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "我聞是語，自惟年老，財富無量，如其非男，無所付囑，是故我愁。",
+   "prev_source": "』長者答言：『我婦懷妊未知男女，故問六師，六師見語，如我相法，生必是女。",
+   "next_source": "』知識復言：『汝無智慧，先不聞耶，優樓頻螺迦葉兄弟為誰弟子？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s123",
+    "south_fascicle": 28,
+    "south_text": "」我聞是語，自惟年老、財富無量，如其非男，無所付囑，是故我愁。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s010",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "』知識復言：『汝無智慧，先不聞耶，優樓頻螺迦葉兄弟為誰弟子？",
+   "prev_source": "我聞是語，自惟年老，財富無量，如其非男，無所付囑，是故我愁。",
+   "next_source": "佛耶？六師耶？六師若是一切智者，迦葉何故捨之不事，為佛弟子？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s125",
+    "south_fascicle": 28,
+    "south_text": "先不聞耶？優樓頻螺迦葉兄弟為誰弟子？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s011",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "佛耶？六師耶？六師若是一切智者，迦葉何故捨之不事，為佛弟子？",
+   "prev_source": "』知識復言：『汝無智慧，先不聞耶，優樓頻螺迦葉兄弟為誰弟子？",
+   "next_source": "又舍利弗、目犍連等及諸國王頻婆娑羅等，諸王夫人、末利夫人等，諸國長者須達多等，如是諸人非佛弟子耶？",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s126",
+    "south_fascicle": 28,
+    "south_text": "佛耶？六師耶？六師若是一切智者，迦葉何故捨之，為佛弟子。",
+    "anchor_distance_chars": 5,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s012",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "又舍利弗、目犍連等及諸國王頻婆娑羅等，諸王夫人、末利夫人等，諸國長者須達多等，如是諸人非佛弟子耶？",
+   "prev_source": "佛耶？六師耶？六師若是一切智者，迦葉何故捨之不事，為佛弟子？",
+   "next_source": "曠野鬼神、阿闍世王、護財醉象，鴦掘魔羅惡心熾盛欲害其母，如是等輩，斯非如來所調伏耶？",
+   "sentence_type": "判釋句",
+   "type_reason": "義理密集長句",
+   "char_band": [
+    100,
+    240
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s127",
+    "south_fascicle": 28,
+    "south_text": "又，舍利弗、目犍連等及諸國王頻婆娑羅等、諸王夫人、末利夫人等、諸國長者須達多等，如是諸人非佛弟子耶？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s013",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": true,
+   "is_verse": false,
+   "source_text": "曠野鬼神、阿闍世王、護財醉象，鴦掘魔羅惡心熾盛欲害其母，如是等輩，斯非如來所調伏耶？",
+   "prev_source": "又舍利弗、目犍連等及諸國王頻婆娑羅等，諸王夫人、末利夫人等，諸國長者須達多等，如是諸人非佛弟子耶？",
+   "next_source": "長者！如來世尊於一切法知見無礙，故名為佛。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s128",
+    "south_fascicle": 28,
+    "south_text": "曠野鬼神、阿闍世王、護財醉象、鴦掘摩羅，惡心熾盛，欲害其母，如是等輩斯非如來所調伏耶？",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s014",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "長者！如來世尊於一切法知見無礙，故名為佛。",
+   "prev_source": "曠野鬼神、阿闍世王、護財醉象，鴦掘魔羅惡心熾盛欲害其母，如是等輩，斯非如來所調伏耶？",
+   "next_source": "發言無二，故名如來。",
+   "sentence_type": "敘事句",
+   "type_reason": "敘事/長行推進句",
+   "char_band": [
+    80,
+    160
+   ],
+   "commentary_excerpts": [
+    {
+     "master_id": "huiyuan_niepan_yiji",
+     "master_name": "隋・慧遠《大般涅槃經義記》",
+     "commentary_id": "T37n1764",
+     "role": "輔註（權威核對；歸屬須逐條回對摘錄）",
+     "paragraph_ref": "T37n1764_007_p2416",
+     "paragraph_ref_range": [
+      "T37n1764_007_p2416",
+      "T37n1764_007_p2416"
+     ],
+     "anchor": "sequence",
+     "anchor_kind": "判釋",
+     "panshi": [
+      {
+       "paragraph_ref": "T37n1764_007_p2416",
+       "text": "下明二脫，初先正辯，「德王言」下問答重顯。前中，初言「云何心脫」問以起發。「貪等永滅是名心脫」對問辯釋。貪、恚、癡等是其五住性結煩惱，斷絕此故，真心得脫。「云何慧脫」問以起發，「於一切法知無障礙名慧解脫」對問辯釋。事中，無知能障世智，以斷彼故，能於一切世諦法中知無障礙。下就其中開出五通，顯於一切無障礙義，「因慧解脫不聞而聞」是天耳通、「不見而見」是天眼通、「不到而到」是其身通，他心、宿命略而不辯。",
+       "hits": 2
+      }
+     ],
+     "panshi_text": "下明二脫，初先正辯，「德王言」下問答重顯。前中，初言「云何心脫」問以起發。「貪等永滅是名心脫」對問辯釋。貪、恚、癡等是其五住性結煩惱，斷絕此故，真心得脫。「云何慧脫」問以起發，「於一切法知無障礙名慧解脫」對問辯釋。事中，無知能障世智，以斷彼故，能於一切世諦法中知無障礙。下就其中開出五通，顯於一切無障礙義，「因慧解脫不聞而聞」是天耳通、「不見而見」是天眼通、「不到而到」是其身通，他心、宿命略而不辯。",
+     "has_panshi": true
+    }
+   ],
+   "insufficient_excerpt": false,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s129",
+    "south_fascicle": 28,
+    "south_text": "長者！如來世尊於一切法知見無礙，故名為佛；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s015",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "發言無二，故名如來。",
+   "prev_source": "長者！如來世尊於一切法知見無礙，故名為佛。",
+   "next_source": "斷煩惱故，名阿羅訶。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s130",
+    "south_fascicle": 28,
+    "south_text": "發言無二，故名如來；",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  },
+  {
+   "sentence_id": "T12n0374_030_p1543_s016",
+   "fascicle": 30,
+   "chapter": "大般涅槃經",
+   "category": "經文",
+   "has_variant": false,
+   "is_verse": false,
+   "source_text": "斷煩惱故，名阿羅訶。",
+   "prev_source": "發言無二，故名如來。",
+   "next_source": "世尊所說終無有二。",
+   "sentence_type": "呼告/承接句",
+   "type_reason": "呼告、承接或短句",
+   "char_band": [
+    60,
+    120
+   ],
+   "commentary_excerpts": [],
+   "insufficient_excerpt": true,
+   "south_alignment": {
+    "south_sentence_id": "T12n0375_028_p0028_s131",
+    "south_fascicle": 28,
+    "south_text": "斷煩惱故，名阿羅訶。",
+    "anchor_distance_chars": 0,
+    "confidence": "high",
+    "note": "南本參照：僅供異文/譯語/品目分合參照判讀，不作譯文底本、不作歸屬引據；引用須明示「南本作…」屬版本考，不得掛古大德歸屬。"
+   }
+  }
+ ],
+ "pack_note": "底本大般涅槃經北本 T12n0374（北涼曇無讖譯）；主註隋・灌頂《大般涅槃經疏》管判釋權威，輔註隋・慧遠《大般涅槃經義記》權威核對（二註原依南本，文字大同；歸屬須逐條回對本句摘錄原文，點名寫書名全稱，兩家引文不得互換歸屬）。南本 T12n0375 對位句僅供異文、譯語、品目分合參照判讀：不作譯文底本、不作歸屬引據來源；法義引用南本處須明示「南本作…」屬版本考，不得掛古大德歸屬；南本無對位（south_alignment 為 null）不得硬配、不得臆測南本文字。無引據不得掛歸屬（含「依疏／疏謂／疏分／依鈔」類語），摘錄無判釋句標 insufficient_excerpt、法義只作承前定位。列舉第一次窮舉：法數總名本經第一次出現逐項窮舉，之後可用總名；經文自身逐項列舉處仍逐項譯；列舉自檢逐項列明、不得模板填空。不給舊譯文。"
+}
