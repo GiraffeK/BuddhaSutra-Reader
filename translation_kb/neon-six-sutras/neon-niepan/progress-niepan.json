@@ -9,8 +9,8 @@
  "start_batch": 801,
  "total_batches": 259,
  "total_sentences_to_translate": 3877,
- "state": "running",
- "current_segment": 41,
+ "state": "awaiting_checkpoint",
+ "current_segment": 50,
  "last_msg_read": 24,
  "read_msgs": [
   1,
@@ -50,7 +50,7 @@
     1000
    ],
    "sentences": 3000,
-   "status": "in_progress"
+   "status": "checkpoint"
   },
   {
    "round": 2,
@@ -74,7 +74,7 @@
     801,
     820
    ],
-   "status": "in_progress"
+   "status": "checkpoint"
   },
   {
    "segment": 42,
@@ -83,7 +83,7 @@
     821,
     840
    ],
-   "status": "pending"
+   "status": "checkpoint"
   },
   {
    "segment": 43,
@@ -92,7 +92,7 @@
     841,
     860
    ],
-   "status": "pending"
+   "status": "checkpoint"
   },
   {
    "segment": 44,
@@ -101,7 +101,7 @@
     861,
     880
    ],
-   "status": "pending"
+   "status": "checkpoint"
   },
   {
    "segment": 45,
@@ -110,7 +110,7 @@
     881,
     900
    ],
-   "status": "pending"
+   "status": "checkpoint"
   },
   {
    "segment": 46,
@@ -119,7 +119,7 @@
     901,
     920
    ],
-   "status": "pending"
+   "status": "checkpoint"
   },
   {
    "segment": 47,
@@ -128,7 +128,7 @@
     921,
     940
    ],
-   "status": "pending"
+   "status": "checkpoint"
   },
   {
    "segment": 48,
@@ -137,7 +137,7 @@
     941,
     960
    ],
-   "status": "pending"
+   "status": "checkpoint"
   },
   {
    "segment": 49,
@@ -146,7 +146,7 @@
     961,
     980
    ],
-   "status": "pending"
+   "status": "checkpoint"
   },
   {
    "segment": 50,
@@ -155,7 +155,7 @@
     981,
     1000
    ],
-   "status": "pending"
+   "status": "checkpoint"
   },
   {
    "segment": 51,
@@ -188,1002 +188,1002 @@
  "batches": {
   "0801": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0801.json"
   },
   "0802": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0802.json"
   },
   "0803": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0803.json"
   },
   "0804": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0804.json"
   },
   "0805": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0805.json"
   },
   "0806": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0806.json"
   },
   "0807": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0807.json"
   },
   "0808": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0808.json"
   },
   "0809": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0809.json"
   },
   "0810": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0810.json"
   },
   "0811": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0811.json"
   },
   "0812": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0812.json"
   },
   "0813": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0813.json"
   },
   "0814": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0814.json"
   },
   "0815": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0815.json"
   },
   "0816": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0816.json"
   },
   "0817": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0817.json"
   },
   "0818": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0818.json"
   },
   "0819": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0819.json"
   },
   "0820": {
    "segment": 41,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0820.json"
   },
   "0821": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0821.json"
   },
   "0822": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0822.json"
   },
   "0823": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0823.json"
   },
   "0824": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0824.json"
   },
   "0825": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0825.json"
   },
   "0826": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0826.json"
   },
   "0827": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0827.json"
   },
   "0828": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0828.json"
   },
   "0829": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0829.json"
   },
   "0830": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0830.json"
   },
   "0831": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0831.json"
   },
   "0832": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0832.json"
   },
   "0833": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0833.json"
   },
   "0834": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0834.json"
   },
   "0835": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0835.json"
   },
   "0836": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0836.json"
   },
   "0837": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0837.json"
   },
   "0838": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0838.json"
   },
   "0839": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0839.json"
   },
   "0840": {
    "segment": 42,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0840.json"
   },
   "0841": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0841.json"
   },
   "0842": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0842.json"
   },
   "0843": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0843.json"
   },
   "0844": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0844.json"
   },
   "0845": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0845.json"
   },
   "0846": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0846.json"
   },
   "0847": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0847.json"
   },
   "0848": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0848.json"
   },
   "0849": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0849.json"
   },
   "0850": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0850.json"
   },
   "0851": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0851.json"
   },
   "0852": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0852.json"
   },
   "0853": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0853.json"
   },
   "0854": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0854.json"
   },
   "0855": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0855.json"
   },
   "0856": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0856.json"
   },
   "0857": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0857.json"
   },
   "0858": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0858.json"
   },
   "0859": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0859.json"
   },
   "0860": {
    "segment": 43,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0860.json"
   },
   "0861": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0861.json"
   },
   "0862": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0862.json"
   },
   "0863": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0863.json"
   },
   "0864": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0864.json"
   },
   "0865": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0865.json"
   },
   "0866": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0866.json"
   },
   "0867": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0867.json"
   },
   "0868": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0868.json"
   },
   "0869": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0869.json"
   },
   "0870": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0870.json"
   },
   "0871": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0871.json"
   },
   "0872": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0872.json"
   },
   "0873": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0873.json"
   },
   "0874": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0874.json"
   },
   "0875": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0875.json"
   },
   "0876": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0876.json"
   },
   "0877": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0877.json"
   },
   "0878": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0878.json"
   },
   "0879": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0879.json"
   },
   "0880": {
    "segment": 44,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0880.json"
   },
   "0881": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0881.json"
   },
   "0882": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0882.json"
   },
   "0883": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0883.json"
   },
   "0884": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0884.json"
   },
   "0885": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0885.json"
   },
   "0886": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0886.json"
   },
   "0887": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0887.json"
   },
   "0888": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0888.json"
   },
   "0889": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0889.json"
   },
   "0890": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0890.json"
   },
   "0891": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0891.json"
   },
   "0892": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0892.json"
   },
   "0893": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0893.json"
   },
   "0894": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0894.json"
   },
   "0895": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0895.json"
   },
   "0896": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0896.json"
   },
   "0897": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0897.json"
   },
   "0898": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0898.json"
   },
   "0899": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0899.json"
   },
   "0900": {
    "segment": 45,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0900.json"
   },
   "0901": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0901.json"
   },
   "0902": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0902.json"
   },
   "0903": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0903.json"
   },
   "0904": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0904.json"
   },
   "0905": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0905.json"
   },
   "0906": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0906.json"
   },
   "0907": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0907.json"
   },
   "0908": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0908.json"
   },
   "0909": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0909.json"
   },
   "0910": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0910.json"
   },
   "0911": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0911.json"
   },
   "0912": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0912.json"
   },
   "0913": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0913.json"
   },
   "0914": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0914.json"
   },
   "0915": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0915.json"
   },
   "0916": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0916.json"
   },
   "0917": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0917.json"
   },
   "0918": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0918.json"
   },
   "0919": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0919.json"
   },
   "0920": {
    "segment": 46,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0920.json"
   },
   "0921": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0921.json"
   },
   "0922": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0922.json"
   },
   "0923": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0923.json"
   },
   "0924": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0924.json"
   },
   "0925": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0925.json"
   },
   "0926": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0926.json"
   },
   "0927": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0927.json"
   },
   "0928": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0928.json"
   },
   "0929": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0929.json"
   },
   "0930": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0930.json"
   },
   "0931": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0931.json"
   },
   "0932": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0932.json"
   },
   "0933": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0933.json"
   },
   "0934": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0934.json"
   },
   "0935": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0935.json"
   },
   "0936": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0936.json"
   },
   "0937": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0937.json"
   },
   "0938": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0938.json"
   },
   "0939": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0939.json"
   },
   "0940": {
    "segment": 47,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0940.json"
   },
   "0941": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0941.json"
   },
   "0942": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0942.json"
   },
   "0943": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0943.json"
   },
   "0944": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0944.json"
   },
   "0945": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0945.json"
   },
   "0946": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0946.json"
   },
   "0947": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0947.json"
   },
   "0948": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0948.json"
   },
   "0949": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0949.json"
   },
   "0950": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0950.json"
   },
   "0951": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0951.json"
   },
   "0952": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0952.json"
   },
   "0953": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0953.json"
   },
   "0954": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0954.json"
   },
   "0955": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0955.json"
   },
   "0956": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0956.json"
   },
   "0957": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0957.json"
   },
   "0958": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0958.json"
   },
   "0959": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0959.json"
   },
   "0960": {
    "segment": 48,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0960.json"
   },
   "0961": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0961.json"
   },
   "0962": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0962.json"
   },
   "0963": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0963.json"
   },
   "0964": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0964.json"
   },
   "0965": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0965.json"
   },
   "0966": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0966.json"
   },
   "0967": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0967.json"
   },
   "0968": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0968.json"
   },
   "0969": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0969.json"
   },
   "0970": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0970.json"
   },
   "0971": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0971.json"
   },
   "0972": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0972.json"
   },
   "0973": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0973.json"
   },
   "0974": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0974.json"
   },
   "0975": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0975.json"
   },
   "0976": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0976.json"
   },
   "0977": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0977.json"
   },
   "0978": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0978.json"
   },
   "0979": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0979.json"
   },
   "0980": {
    "segment": 49,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0980.json"
   },
   "0981": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0981.json"
   },
   "0982": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0982.json"
   },
   "0983": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0983.json"
   },
   "0984": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0984.json"
   },
   "0985": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0985.json"
   },
   "0986": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0986.json"
   },
   "0987": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0987.json"
   },
   "0988": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0988.json"
   },
   "0989": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0989.json"
   },
   "0990": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0990.json"
   },
   "0991": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0991.json"
   },
   "0992": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0992.json"
   },
   "0993": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0993.json"
   },
   "0994": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0994.json"
   },
   "0995": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0995.json"
   },
   "0996": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0996.json"
   },
   "0997": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0997.json"
   },
   "0998": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0998.json"
   },
   "0999": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-0999.json"
   },
   "1000": {
    "segment": 50,
-   "status": "pending",
+   "status": "done",
    "output_file": "output/out-batch-1000.json"
   },
   "1001": {
@@ -1483,15 +1483,15 @@
   }
  },
  "status": {
-  "state": "working",
+  "state": "waiting_verdict",
   "sutra": "大般涅槃經北本",
   "round": 1,
-  "segment": 41,
-  "translated_batches": "",
-  "waiting_for": "",
+  "segment": 50,
+  "translated_batches": "0801-1000",
+  "waiting_for": "大般涅槃經北本第一輪（第41-50段，0801-1000批，3,000句）裁決（序號 > 24）",
   "model_report": "Gemini Medium",
   "quota_status": "normal",
   "question": "",
-  "updated_at": "2026-12-27T21:50:00+08:00"
+  "updated_at": "2026-12-28T06:34:42+08:00"
  }
 }
