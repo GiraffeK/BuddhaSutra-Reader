@@ -2,7 +2,7 @@
  "sutra_id": "T12n0374",
  "sutra_name": "大般涅槃經",
  "version_id": "v4_claude_1",
- "state": "working",
+ "state": "waiting_verdict",
  "current_segment": "1-10",
  "queue_note": "Claude 佇列：大方廣佛華嚴經全經完成後接大般涅槃經北本（使用者 2026-12-27 05:50 定案：北本切 Claude 譯、參考南本）；10 段一輪（3,000 句）驗收裁決組裝；開工由第112號開工訊息觸發，未收到前不得處理本經任何批次；主註灌頂疏、輔註慧遠義記，南本僅參照不作底本與歸屬引據",
  "last_msg_read": 113,
@@ -18,17 +18,18 @@
     "reported_at_verdict": "2026-12-27T05:59:36+08:00 接 msg-112 查得模型 claude-sonnet-5-6、推理強度 high（環境變數 CLAUDE_EFFORT=high），與指定相符",
     "reported_at_segment_start": "2026-12-27T05:59:36+08:00 第1段開工前查得 claude-sonnet-5-6 / high，落筆前回報",
     "reported_at_upload": "2026-12-27T08:22:43+08:00 整輪上傳前查得 claude-sonnet-5-6 / high，相符",
-    "reported_at_rework_start": "2026-12-27T09:12:21+08:00 接 msg-113 查得 claude-sonnet-5-6 / high，相符"
+    "reported_at_rework_start": "2026-12-27T09:12:21+08:00 接 msg-113 查得 claude-sonnet-5-6 / high，相符",
+    "reported_at_rework_upload": "2026-12-27T09:50:52+08:00 返工上傳前查得 claude-sonnet-5-6 / high，相符"
    }
   ]
  },
  "status": {
-  "state": "working",
-  "segment": "第1–10段返工77批",
-  "batches_done": "1-200（77批返工中）",
-  "waiting_for": "",
-  "question": "",
-  "updated_at": "2026-12-27T09:12:21+08:00",
+  "state": "waiting_verdict",
+  "segment": "第1–10段返工77批已上傳",
+  "batches_done": "1-200（其中77批返工重交）",
+  "waiting_for": "第113號裁決返工之複驗裁決",
+  "question": "135.13（T12n0374_006_p0295_s003）：裁決指示保留慧遠「說著世法翻受外典」，但該摘錄不在本句輸入摘錄（只見於135.15），與返工通則相抵，本次依通則刪去歸屬；如應保留請指示。",
+  "updated_at": "2026-12-27T09:50:52+08:00",
   "model_report": {
    "actual_model": "Sonnet 5.6",
    "actual_effort": "High"
@@ -649,19 +650,19 @@
   "0005": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0005.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0006": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0006.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0007": {
@@ -676,10 +677,10 @@
   "0008": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0008.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0009": {
@@ -775,10 +776,10 @@
   "0019": {
    "segment": 1,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0019.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0020": {
@@ -793,10 +794,10 @@
   "0021": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0021.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0022": {
@@ -820,10 +821,10 @@
   "0024": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0024.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0025": {
@@ -856,19 +857,19 @@
   "0028": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0028.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0029": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0029.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0030": {
@@ -928,28 +929,28 @@
   "0036": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0036.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0037": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0037.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0038": {
    "segment": 2,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0038.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0039": {
@@ -973,10 +974,10 @@
   "0041": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0041.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0042": {
@@ -991,19 +992,19 @@
   "0043": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0043.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0044": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0044.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0045": {
@@ -1027,19 +1028,19 @@
   "0047": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0047.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0048": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0048.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0049": {
@@ -1072,55 +1073,55 @@
   "0052": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0052.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0053": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0053.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0054": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0054.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0055": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0055.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0056": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0056.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0057": {
    "segment": 3,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0057.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0058": {
@@ -1153,19 +1154,19 @@
   "0061": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0061.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0062": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0062.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0063": {
@@ -1207,10 +1208,10 @@
   "0067": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0067.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0068": {
@@ -1234,19 +1235,19 @@
   "0070": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0070.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0071": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0071.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0072": {
@@ -1270,10 +1271,10 @@
   "0074": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0074.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0075": {
@@ -1288,46 +1289,46 @@
   "0076": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0076.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0077": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0077.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0078": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0078.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0079": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0079.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0080": {
    "segment": 4,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0080.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0081": {
@@ -1387,37 +1388,37 @@
   "0087": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0087.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0088": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0088.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0089": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0089.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0090": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0090.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0091": {
@@ -1468,19 +1469,19 @@
   "0096": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0096.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0097": {
    "segment": 5,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0097.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0098": {
@@ -1522,28 +1523,28 @@
   "0102": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0102.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0103": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0103.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0104": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0104.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0105": {
@@ -1585,19 +1586,19 @@
   "0109": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0109.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0110": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0110.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0111": {
@@ -1612,19 +1613,19 @@
   "0112": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0112.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0113": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0113.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0114": {
@@ -1657,28 +1658,28 @@
   "0117": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0117.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0118": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0118.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0119": {
    "segment": 6,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0119.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0120": {
@@ -1693,10 +1694,10 @@
   "0121": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0121.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0122": {
@@ -1792,19 +1793,19 @@
   "0132": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0132.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0133": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0133.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0134": {
@@ -1819,19 +1820,19 @@
   "0135": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0135.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0136": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0136.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0137": {
@@ -1846,10 +1847,10 @@
   "0138": {
    "segment": 7,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0138.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0139": {
@@ -1873,28 +1874,28 @@
   "0141": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0141.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0142": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0142.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0143": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0143.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0144": {
@@ -1909,10 +1910,10 @@
   "0145": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0145.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0146": {
@@ -1936,19 +1937,19 @@
   "0148": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0148.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0149": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0149.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0150": {
@@ -1963,10 +1964,10 @@
   "0151": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0151.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0152": {
@@ -1981,10 +1982,10 @@
   "0153": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0153.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0154": {
@@ -1999,10 +2000,10 @@
   "0155": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0155.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0156": {
@@ -2017,10 +2018,10 @@
   "0157": {
    "segment": 8,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0157.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0158": {
@@ -2188,10 +2189,10 @@
   "0176": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0176.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0177": {
@@ -2206,19 +2207,19 @@
   "0178": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0178.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0179": {
    "segment": 9,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0179.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0180": {
@@ -2287,10 +2288,10 @@
   "0187": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0187.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0188": {
@@ -2323,10 +2324,10 @@
   "0191": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0191.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0192": {
@@ -2341,46 +2342,46 @@
   "0193": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0193.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0194": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0194.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0195": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0195.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0196": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0196.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0197": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0197.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0198": {
@@ -2395,19 +2396,19 @@
   "0199": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0199.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0200": {
    "segment": 10,
    "sentences": 15,
-   "status": "pending",
-   "output_file": null,
-   "self_check": "pending",
-   "retries": 0,
+   "status": "rework_submitted",
+   "output_file": "output/niepan/out-batch-0200.json",
+   "self_check": "pass",
+   "retries": 1,
    "note": ""
   },
   "0201": {
@@ -10140,6 +10141,680 @@
    "self_check": "pending",
    "retries": 0,
    "note": ""
+  }
+ },
+ "rework_113": {
+  "scope": "第113號裁決退回77批（1,155句），未動其餘123批",
+  "attribution_gate": [
+   "掃描 3000 句",
+   "C 無內容歸屬尾巴：0 句",
+   "A 無引據卻有歸屬：0 句",
+   "R 重複歸屬尾巴（>=3 句）：0 種",
+   "歸屬語閘門（gate2）：無引據而有歸屬語 0 句"
+  ],
+  "mechanical": "全 3000 句 sentence_id 與輸入一致；引文 2502 條逐字回對本註疏摘錄 0 不符；77批引據無鄰句摘錄",
+  "counts_77": {
+   "句數": 1155,
+   "insufficient_excerpt": 669,
+   "引據": 821
+  },
+  "self_check": [
+   "逐句清單112句均已依指示改寫（135.13 見 status.question）",
+   "同批自查：逐批人工核對有引據句之對位；對位存疑者、純科判分段語、他處同名文字之判語一律撤引，法義改為無歸屬闡述",
+   "另以用字比對篩出法義說得多於引句者89句逐一複核：摘錄內確有且判本句者補足引句，否則刪去該說法（含29.7、148.10、151.1、176.14）",
+   "原以同批句號語法書寫之8條引據（出處本在本句摘錄）改為本句直引"
+  ],
+  "limits": "(1) 77批中 insufficient_excerpt 669/1155（58%），因撤引從嚴，其中或有原本對位者一併撤去。(2) 對位判斷為生成端自行人工判讀，字面閘門0不能單獨證明對位。(3) 用字比對只篩掛名句及其承接句，未涵蓋一切轉述。(4) 部分法義為達字數帶下限加有泛語短句。",
+  "changed_sentences": {
+   "5": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    15
+   ],
+   "6": [
+    4,
+    7,
+    10,
+    12
+   ],
+   "8": [
+    5,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "19": [
+    1,
+    3,
+    5,
+    8,
+    14
+   ],
+   "21": [
+    3,
+    8,
+    9,
+    10,
+    11
+   ],
+   "24": [
+    3,
+    4,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "28": [
+    5,
+    7,
+    10,
+    12
+   ],
+   "29": [
+    3,
+    7,
+    10,
+    12,
+    14,
+    15
+   ],
+   "36": [
+    9,
+    13
+   ],
+   "37": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12
+   ],
+   "38": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    10,
+    12,
+    14
+   ],
+   "41": [
+    1,
+    2,
+    3,
+    8,
+    9,
+    14,
+    15
+   ],
+   "43": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    13,
+    14
+   ],
+   "44": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    13,
+    14,
+    15
+   ],
+   "47": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    15
+   ],
+   "48": [
+    6,
+    7,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "52": [
+    4,
+    7,
+    8,
+    9,
+    10,
+    13
+   ],
+   "53": [
+    5,
+    6,
+    7,
+    9,
+    14
+   ],
+   "54": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10,
+    15
+   ],
+   "55": [
+    2,
+    4,
+    5,
+    10,
+    14
+   ],
+   "56": [
+    2,
+    4,
+    7,
+    8,
+    14
+   ],
+   "57": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "61": [
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "62": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ],
+   "67": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12,
+    13,
+    15
+   ],
+   "70": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    12,
+    13,
+    15
+   ],
+   "71": [
+    3,
+    5,
+    6,
+    7,
+    9,
+    14,
+    15
+   ],
+   "74": [
+    1,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    14,
+    15
+   ],
+   "76": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "77": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10,
+    11,
+    15
+   ],
+   "78": [
+    1,
+    2,
+    5,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14
+   ],
+   "79": [
+    11,
+    14,
+    15
+   ],
+   "80": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    10,
+    12,
+    14
+   ],
+   "87": [
+    5,
+    7,
+    15
+   ],
+   "88": [
+    1,
+    2,
+    8,
+    11
+   ],
+   "89": [
+    6,
+    14
+   ],
+   "90": [
+    2,
+    3,
+    6,
+    7,
+    13,
+    14,
+    15
+   ],
+   "96": [
+    2,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15
+   ],
+   "97": [
+    1,
+    2,
+    3
+   ],
+   "102": [
+    6,
+    7,
+    15
+   ],
+   "103": [
+    2,
+    3,
+    4,
+    6,
+    9,
+    10,
+    11,
+    12,
+    15
+   ],
+   "104": [
+    1,
+    12,
+    15
+   ],
+   "109": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "110": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    12,
+    13,
+    14,
+    15
+   ],
+   "112": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "113": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14
+   ],
+   "117": [
+    1
+   ],
+   "118": [
+    2,
+    6,
+    8
+   ],
+   "119": [
+    12,
+    14,
+    15
+   ],
+   "121": [
+    1,
+    7,
+    10
+   ],
+   "132": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    11,
+    15
+   ],
+   "133": [
+    1,
+    4,
+    6,
+    10,
+    14,
+    15
+   ],
+   "135": [
+    1,
+    2,
+    5,
+    6,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "136": [
+    2,
+    3,
+    5,
+    9,
+    10,
+    14,
+    15
+   ],
+   "138": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    15
+   ],
+   "141": [
+    3,
+    6,
+    9,
+    11,
+    13,
+    14,
+    15
+   ],
+   "142": [
+    1,
+    2,
+    8,
+    10
+   ],
+   "143": [
+    1,
+    2,
+    6,
+    7,
+    10,
+    11,
+    13
+   ],
+   "145": [
+    2,
+    4,
+    9,
+    10,
+    11,
+    14,
+    15
+   ],
+   "148": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10,
+    12,
+    13,
+    14,
+    15
+   ],
+   "149": [
+    1,
+    3,
+    4,
+    6,
+    9,
+    14
+   ],
+   "151": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    12
+   ],
+   "153": [
+    6,
+    7,
+    13
+   ],
+   "155": [
+    1
+   ],
+   "157": [
+    7,
+    8,
+    11,
+    13
+   ],
+   "176": [
+    11,
+    13,
+    14,
+    15
+   ],
+   "178": [
+    1,
+    6,
+    10,
+    12
+   ],
+   "179": [
+    7,
+    13
+   ],
+   "187": [
+    5,
+    10
+   ],
+   "191": [
+    1,
+    6,
+    7,
+    10
+   ],
+   "193": [
+    2,
+    3,
+    10,
+    11,
+    13
+   ],
+   "194": [
+    6,
+    9,
+    13,
+    14
+   ],
+   "195": [
+    1,
+    5,
+    8,
+    10,
+    11,
+    15
+   ],
+   "196": [
+    1,
+    2,
+    4,
+    11,
+    13,
+    15
+   ],
+   "197": [
+    1,
+    4,
+    5,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "199": [
+    15
+   ],
+   "200": [
+    3,
+    6,
+    7,
+    8
+   ]
   }
  }
 }
