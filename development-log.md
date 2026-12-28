@@ -2425,3 +2425,411 @@
 - **執行**：依專案規範透過 `test_safe_command.py` 暫存兩項本機變更，拉取 `origin/main` 至提交 `554b77a`，再嘗試恢復暫存。
 - **衝突處理**：暫存恢復時 `AI-Agent-must-read-at-beginning.txt` 與遠端版在第 5 頁提示文字產生合併衝突，已保留完整的「這3點」及三項規則內容並移除衝突標記。
 - **規則一致化**：使用者確認終端機規範應為三點；已將附件與 `.agent-rules` 同步拆列為搜尋限制、測試／查詢限制、Git／部署指令限制，並修正原先「兩點／三點」不一致。
+
+---
+
+## [2026-12-20 09:05] Neon 壇經重譯 T1（第 1 段：batch-001–015）
+
+### 1. 任務摘要
+- **目標**：依 `translation_kb/neon-tanjing/gemini-retranslation-spec-20261218.md`（v4.1 規格）、現行回饋 1–11 與壇經專條 1–6，完成《六祖大師法寶壇經》（`T48n2008`，宗寶本）第 1 段 `batch-001`–`015`（共 15 批、450 句）全數重譯，版本 `v4_gemini_1`。
+- **使用者追加指示**：
+  1. 本資料夾為 `neon-tanjing` 專用 worktree，段末上傳後永久停留在 `neon-tanjing` 分支，不切回 `main`。
+  2. 段末改採自動輪詢等待裁決模式（每約 3 分鐘 `git fetch origin neon-tanjing` 檢查 `translation_kb/neon-tanjing/messages/verdict-*`，上限 90 分鐘），段末 fetch 後讀取 `msg-001-polling-protocol.md` 確認。
+
+### 2. 執行與驗證結果
+- 前置檢查確認目前分支為 `neon-tanjing`，除豁免檔 `test_safe_command.py` 外無邊界外已追蹤檔案修改。
+- 15 批（450 句）全數產出 `translation_kb/neon-tanjing/output/out-batch-001.json`–`015.json` 並通過自檢驗證（日誌寫入 `logs/batch-001-check.log`–`015-check.log`）：
+  - 首次通過（`retries=0`）：`001`, `004`, `005`, `008`, `011`, `013`（6 批）
+  - 重試 1 次後通過（`retries=1`）：`002`, `003`, `006`, `007`, `009`, `010`, `012`, `014`, `015`（9 批，主要為補齊定性詞／音譯名條目及 `batch-007` 一處引據段號修正）
+- 已更新 `progress-tanjing.json`（第 1 段 `checkpoint`、`state: "awaiting_checkpoint"`）與 `progress-tracker-tanjing.csv`。
+- 僅將白名單檔案（15 批輸出 JSON＋進度 JSON/CSV）提交並推送至 `origin/neon-tanjing`，還原 `test_safe_command.py` 並停留在 `neon-tanjing` 進入自動輪詢模式。
+
+---
+
+## [2026-12-20 18:25] Neon 壇經重譯 T2（第 2 段：batch-016–030）
+
+### 1. 任務摘要
+- **前置裁決**：於輪詢第 14 輪讀到 `translation_kb/neon-tanjing/messages/verdict-001-T1.md`（T1 通過：過 219／輕微 229／不過 2，Muse 已自行處置無須返工），快轉同步至 `c28100f`，並將 `last_msg_read=1`、`read_msgs=["msg-001-polling-protocol.md"]`、`segments[0].status="passed"`、`current_segment=2` 記入 `progress-tanjing.json`。
+- **T2 品質升級**：依 `verdict-001-T1.md` 9 條回饋條款全面升級自有驗證器與翻譯規格（嚴禁借鄰句引據、quote 句首完整起引並以句末標點收尾、法義單句嚴格 ≤80 字、禁用「天性」、`q3_attribution` 逐條標註 `paragraph_ref`、禁止重複立目、呼告不增譯祈使語）。
+- **額度中斷與續跑**：`batch-026`/`027`/`028`/`030` 曾於上午遇 429 額度限制，下午使用者回覆 `go ahead` 後重新完成。
+
+### 2. 執行與驗證結果
+- T2 全段 15 批（`batch-016`–`030`，450 句）全數產出 `output/out-batch-016.json`–`030.json` 並通過升級版 T2 嚴格自檢（0 錯誤；各批重試 1 次補齊少數定性詞／引據起點，均如實記入 `retries=1`；驗證日誌寫入 `logs/batch-016-check.log`–`030-check.log`）。
+- 已更新 `progress-tanjing.json`（第 2 段 `checkpoint`、`state: "awaiting_checkpoint"`）與 `progress-tracker-tanjing.csv`。
+- 僅將 T2 白名單檔案提交並推送至 `origin/neon-tanjing`，還原 `test_safe_command.py` 並停留在 `neon-tanjing` 進入 T2 等待裁決輪詢模式。
+
+---
+
+## [2026-12-20 19:22] Neon 壇經重譯 T3（第 3 段：batch-031–045）
+
+### 1. 任務摘要
+- **前置裁決**：於 T2 輪詢第 11 輪讀到 `translation_kb/neon-tanjing/messages/verdict-002-T2.md`（T2 通過：過 217／輕微 233／**不過 0**，零誤譯無須返工），快轉同步至 `4abb7f0`，並將 `last_msg_read=2`、`segments[1].status="passed"`、`current_segment=3` 記入 `progress-tanjing.json`。
+- **T3 品質升級**：依 `verdict-002-T2.md` 9 條回饋條款再次升級驗證器與重譯規格（`q5_terms` 統一以「專名清單：」開頭且全數對齊 `terms`、繁體正字禁「恒」「却」、引文嚴禁自冒號或分號後句中起引、核心法義術語逐句立條、單句 ≤80 字）。
+
+### 2. 執行與驗證結果
+- T3 全段 15 批（`batch-031`–`045`，450 句）全數產出 `output/out-batch-031.json`–`045.json` 並通過升級版 T3 嚴格自檢（0 錯誤；`036`、`042` 首次通過 `retries=0`，其餘 13 批重試 1 次補齊少數術語／長句拆分後過關 `retries=1`；驗證日誌寫入 `logs/batch-031-check.log`–`045-check.log`）。
+- 已更新 `progress-tanjing.json`（第 3 段 `checkpoint`、`state: "awaiting_checkpoint"`）與 `progress-tracker-tanjing.csv`。
+- 僅將 T3 白名單檔案提交並推送至 `origin/neon-tanjing`，還原 `test_safe_command.py` 並停留在 `neon-tanjing` 進入 T3 等待裁決輪詢模式。
+
+---
+
+## [2026-12-20 23:27] Neon 壇經重譯 T4（第 4 末段：batch-046–051）
+
+### 1. 任務摘要
+- **前置裁決與協定更新**：讀畢 `verdict-003-T3.md`（T3 通過：過 218／輕微 232／**不過 0**，零誤譯無須返工），並快轉同步讀畢 `msg-002-polling-cadence.md` 與 `msg-003-shell-wait.md`（段末改用單一背景迴圈等待裁決，上限約 3 小時，等待期間不逐輪回報）。
+- **T4 品質升級**：依 `verdict-003-T3.md` 回饋條款升級驗證器與重譯規格（直譯／口語譯／法義／名相嚴禁「本句」「此句」「契心」等流程語與判別詞；`q5_terms` 統一以「專名清單：」開頭且全數對齊 `terms`；繁體正字；引文嚴禁混入牒文；法義單句 ≤80 字且總字數落於 `char_band` 中帶）。
+
+### 2. 執行與驗證結果
+- T4 全段 6 批（`batch-046`–`051`，152 句）全數產出 `output/out-batch-046.json`–`051.json` 並通過升級版 T4 嚴格自檢（0 錯誤；6 批各重試 1 次補齊字帶／名相／牒文替換後全數過關，`retries=1`；驗證日誌寫入 `logs/batch-046-check.log`–`051-check.log`）。
+- 已更新 `progress-tanjing.json`（第 4 段 `checkpoint`、`state: "awaiting_checkpoint"`、`last_msg_read: 3`、`read_msgs` 含 `msg-001`–`003`）與 `progress-tracker-tanjing.csv`。
+- 僅將 T4 白名單檔案提交並推送至 `origin/neon-tanjing`，還原 `test_safe_command.py` 並停留在 `neon-tanjing`，啟動單一背景等待迴圈等候 T4 裁決。
+
+---
+
+## [2026-12-21 00:12] Neon 占察善惡業報經重譯 S1（第 1 段：batch-001–015）
+
+### 1. 任務摘要
+- **銜接來源**：讀畢 `verdict-004-T4.md`（六祖壇經全經四段 1,502 句驗收通過），依裁決自 `neon-tanjing` 切換至 `neon-zhancha` 分支開跑《占察善惡業報經》（`T17n0839`，隋・菩提燈譯）第 1 段 `batch-001`–`015`（450 句），並完整讀取 `translation_kb/neon-zhancha/messages/msg-001-shell-wait-protocol.md`。
+- **規格與嚴格驗證**：建立占察專用驗證器（`validator_zhancha.py`），逐批強制檢核歸屬零容忍（無引據零歸屬、分清《義疏》與《玄義》歸屬）、玄義段位降格（「論證方向一致（段位）」）、禁引牒文與 `△` 科判段、完整判釋句起訖、單句 ≤78 字、禁流程語與判別詞、繁體正字、占察專條 7 條與定性詞／音譯名全表逐句自足。
+
+### 2. 執行與驗證結果
+- S1 全段 15 批（`batch-001`–`015`，450 句）全數產出 `translation_kb/neon-zhancha/output/out-batch-001.json`–`015.json` 並通過嚴格自檢（0 錯誤；`011` 首次通過 `retries=0`，其餘 14 批重試 1 次補齊定性詞／長句拆分後過關 `retries=1`；驗證日誌寫入 `logs/batch-001-check.log`–`015-check.log`）。
+- 已更新 `progress-zhancha.json`（第 1 段 `checkpoint`、`state: "awaiting_checkpoint"`、`last_msg_read: 0`、`read_msgs: ["msg-001-shell-wait-protocol.md"]`）與 `progress-tracker-zhancha.csv`。
+- 僅將 S1 白名單檔案提交並推送至 `origin/neon-zhancha`，停留在 `neon-zhancha` 分支，啟動單一背景等待迴圈等候 S1 裁決。
+
+
+---
+
+## 2026-12-21（《占察善惡業報經》S2：batch-016–025 完譯與交作業）
+- **任務範圍**：`T17n0839` 第 2 段（末段）`batch-016`–`025`，共 10 批、291 句（全經 741 句完譯）。
+- **執行與驗證**：依 `verdict-001-S1.md` 九項回饋升級驗證器與子代理規格（歸屬零容忍、supports 收窄、地藏菩薩說話者立場、二乘果證分判、定性詞全覆蓋、呼告句原稱呼不增譯），全部 10 批通過 `validator_zhancha.py` 嚴格自檢（errors=0；`batch-022` 首次通過 retries=0，其餘 9 批 retries=1）。
+- **進度與上傳**：已更新 `progress-zhancha.json`（`state=awaiting_checkpoint`）與 `progress-tracker-zhancha.csv`，準備進行上傳前硬檢查、commit 並 push 至 `neon-zhancha`，續啟背景單一 shell 迴圈等待 `verdict-002-S2.md`。
+
+### 2026-12-21（讀取 `verdict-002-S2.md`：《占察善惡業報經》全經通過驗收並依指示停下）
+- **裁決結果**：`verdict-002-S2.md`（commit `d322534`）判定第 2 段（291 句）**通過**（過 162／輕微 128／不過 1，虛構歸屬 0 句，無須返工），《占察善惡業報經》全經 741 句 v4 重譯完成。
+- **進度更新**：已將 `progress-zhancha.json` 更新為 `last_msg_read: 2`、`segments[1].status: "passed"`、`state: "completed"` 並推送至 `neon-zhancha`。
+- **停下指示**：依 Muse 節奏決定，不啟動下一部經（`neon-shilun`《大乘大集地藏十輪經》），不切換分支，停留在 `neon-zhancha` 等待 2026-12-27 週額度重置後由使用者啟動。
+
+## 2026-12-25 Neon 六部小經開工：佛說阿彌陀經整部（batch-001–004）
+- **任務**：依啟動指令、v4.2 說明書、msg-001、verdict-002 與阿彌陀經執行計畫，在 `neon-six-sutras` 分支執行佛說阿彌陀經整部（116 句，4 批）重譯。
+- **開工模型回報**：實際模型設定為 Gemini Medium，已寫入 `progress-amitabha.json` 並推送（commit `6405f417`）。
+- **重譯與驗證結果**：完成 `out-batch-001.json` 至 `out-batch-004.json` 共 116 句（點名歸屬 56 句，無判釋／呼告／附文標記 `insufficient_excerpt` 且零歸屬 60 句；retries：batch-001=1、batch-002=1、batch-003=0、batch-004=0）。全量自檢 0 錯誤；`scripts/attribution_gate.py` 掃描 116 句結果為 A=0、C=0、R=0（exit code 0）。
+- **交接**：已更新進度檔為 `waiting_verdict`，推送白名單檔案至 `neon-six-sutras`，還原 `test_safe_command.py`，並啟動不限時 shell 迴圈等待裁決。
+
+## 2026-12-25 20:25 — 藥師琉璃光如來本願功德經（第 2 部）整部譯完與交作業
+- **任務目標**：依 `verdict-003-amitabha-verdict.md` 裁決換經至第二部《藥師琉璃光如來本願功德經》（`T14n0450`，227 句，8 批），於 `neon-six-sutras` 分支以 Gemini Medium 完成整部重譯、自檢、歸屬閘門驗證、白名單推送並啟動不限時裁決等候迴圈。
+- **執行結果**：
+  - 完成 `neon-yaoshi/output/out-batch-001.json` 至 `out-batch-008.json`（共 227 句，176 句具名引據，51 句無逐句判釋標註 `insufficient_excerpt: true`）。
+  - 逐項核對十二大願、佛名光號、續命幡燈與延壽條件（明太賢「為簡定業，故言或有」與「隨力所能」）、救脫菩薩因果分判、國王七難、九橫死九項全對位、十二藥叉大將名號與各七千眷屬（合八萬四千）、所有 `has_variant: true` 句皆附版本考。
+  - 全經自檢 0 errors、0 warnings；`scripts/attribution_gate.py` 掃描 227 句結果：**A=0、C=0、R=0**（exit code 0），報告寫入 `neon-yaoshi/logs/attribution-gate-yaoshi.json`。
+  - 更新 `neon-yaoshi/progress-yaoshi.json`（`status.state: "waiting_verdict"`，`waiting_for`: 序號 > 3）與 `progress-tracker-yaoshi.csv`，僅將 10 個白名單檔案推送至 `origin/neon-six-sutras`，隨後啟動不限時 `wait_for_verdict.sh`（known_seq=3）背景輪詢。
+
+---
+
+## [2026-12-25 21:15] 梵網經菩薩戒本（T24n1484 卷下）整部一輪重譯完成與上傳（batch-001–015，共 428 句）
+
+### 1. 任務目標與執行狀態
+- 模型：`Gemini Medium`（`version_id: "v4_gemini_1"`，`prompt_version: "v4.1"`），分支 `neon-six-sutras`。
+- 完成《梵網經菩薩戒本》（T24n1484 卷下戒本）全 15 批共 428 句（`out-batch-001.json` 至 `out-batch-015.json`），包含十重戒、四十八輕戒、總勸流通與卷末偈頌。
+- 嚴守 `verdict-004` 與定性專查規範：僅譯卷下戒本不預演卷上、呼告承接句只承前定位並標 `insufficient_excerpt: true`、所有 `zhiyi_fanwang_yishu` 引文均標註 `論證方向一致（段位）`、所有 `has_variant: true` 句皆附「版本考」、不引純牒文段落與錯位判釋段。
+
+### 2. 驗證結果
+- 全 15 批自動校驗（`python test_safe_command.py`）：15/15 批全數 `errors=0, warnings=0`（428/428 句）。
+- `scripts/attribution_gate.py`：掃描 428 句，**A=0、C=0、R=0**，exit code 0。
+- 更新 `progress-fanwang.json`（`state: "awaiting_checkpoint"`, `status.state: "waiting_verdict"`, `translated_batches: "001-015"`）與 `progress-tracker-fanwang.csv`，僅暫存並推送 17 個白名單檔案至 `origin/neon-six-sutras`，隨後啟動不限時 `wait_for_verdict.sh` 等待序號 > 4 之裁決。
+
+---
+
+## [2026-12-25 21:30] 承接第 6 號裁決（verdict-006-fanwang-S1.md）完成梵網經第 1、2、3、5、6 批返工與上傳
+
+### 1. 返工範圍與紀律
+- 僅修改退回之第 1、2、3、5、6 批（`out-batch-001/002/003/005/006.json`），其餘第 4、7–15 批完全不動；開工前已先推送 Gemini Medium 返工開工回報（`3ceda7d1`）。
+- 逐項落實第 6 號裁決全 13 項必改點與同批輕微項：
+  - **虛構歸屬與第 6 批全批自查**：修正 `p0033_s002`（刪去超出本句摘錄之違慈行義／七眾同犯主張，只留本句勝莊四緣成犯判釋）；完成第 6 批全 30 句逐句回對本句摘錄自查，補齊 9 句主張對應引據，修正 `p0037_s004` 引據起句完整性與 `p0036_s003` 六親詞條，結果寫入 `progress-fanwang.json`。
+  - **列舉漏釋全數補齊**：修正 `p0006_s004`、`p0006_s008`、`p0006_s010`（補十大願全目，明言十世界海／十禪定／十金剛／十忍摘錄未列全目）、`p0007_s002`（刪出家十義總名）、`p0007_s010`（補身三口四七支）、`p0008_s001`（補變化身）、`p0010_s002`（補十地詞條全十目）、`p0010_s007`（補七逆與八部鬼神）、`p0015_s003`（補妄語十罪全目與引據）、`p0025_s002`（補七眾全目）、`p0026_s002`（補三淨肉全目）、`p0028_s002`（補沙彌十戒與七逆全目，刪「詳見後文」）。
+  - **同批輕微項**：第 1、2、3、5、6 批全數刪除「版本考：」流程敘述與泛稱「諸本」，並修正 `p0014_s004` 與 `p0036_s003` 六親詞條與經文對位。
+
+### 2. 驗證結果
+- 全 15 批自動校驗（`python test_safe_command.py`）：15/15 批 `errors=0, warnings=0`（428/428 句）。
+- `scripts/attribution_gate.py`：掃描 428 句，**A=0、C=0、R=0**，exit code 0。
+- 僅暫存並推送 7 個白名單檔案（5 個返工批＋`progress-fanwang.json`＋`progress-tracker-fanwang.csv`）至 `origin/neon-six-sutras`，並啟動不限時 `wait_for_verdict.sh` 等待序號 > 6 之裁決。
+
+
+---
+
+## [2026-12-26 08:15] Session：佛說無量壽經（T12n0360）整部 25 批 726 句重譯完成與閘門通過
+
+### 1. 任務摘要
+- 承接 `verdict-007` 放行，於分支 `neon-six-sutras`、模型 **Gemini Medium** 執行第四部《佛說無量壽經》（`T12n0360`，726 句、第 001–025 批）整部一輪重譯（`version_id: "v4_gemini_1"`）。
+
+### 2. 完成項目與定性專查
+- 產出 `translation_kb/neon-six-sutras/neon-wuliangshou/output/out-batch-001.json` 至 `out-batch-025.json`（共 25 批、726 句，具名引註 455 句，其餘 271 句確實標示 `insufficient_excerpt: true`）。
+- 嚴格落實本經定性專查：
+  - **五惡、五痛、五燒**：首次出現（`002_p0032_s004`）即窮舉殺生、偷盜、邪婬、妄語、飲酒（五惡）、現世王法治罪與身遭厄難（五痛）、未來世三塗受報（五燒），並於五門別辨逐一對應。
+  - **邊地、胎生、化生**：明確界定邊地七寶宮殿乃極樂淨土邊境疑城胎宮、非三塗惡道，胎生非凡夫母胎輪迴（唯五百歲不見三寶、識罪深悔即得出離見佛），化生乃明信佛五智於七寶華中自然化生。
+  - **佛滅後特留此經止住百歲**：依憬興《無量壽經連義述文贊》準確詮釋濟凡最要故最後方滅、值斯經者隨願得度。
+- 更新 `progress-wuliangshou.json`（`state: "awaiting_checkpoint"`、`status.state: "waiting_verdict"`）與 `progress-tracker-wuliangshou.csv`。
+
+### 3. 驗證與閘門結果
+- 透過 `python test_safe_command.py` 執行全量 25 批結構、字數帶、原句引文、慧遠段位標記、繁體與禁用詞檢查：**25/25 批、726/726 句、0 errors、0 warnings**。
+- `python translation_kb/neon-six-sutras/scripts/attribution_gate.py`：**掃描 726 句，A=0、C=0、R=0，exit code 0**。
+- 僅將白名單 27 檔（25 批輸出 + `progress-wuliangshou.json` + `progress-tracker-wuliangshou.csv`）commit 並 push 至 `origin/neon-six-sutras`，不碰 `main`、不 force push，隨即啟動不限時 `wait_for_verdict.sh`（`known_seq=7`）等待裁決。
+
+
+---
+
+## [2026-12-26 08:25] Session：依 `verdict-008` 完成佛說無量壽經 7 批 9 句返工與複驗送審
+
+### 1. 接收裁決
+- `verdict-008-wuliangshou-S1.md`（序號 8）：只退第 1、5、7、10、12、21、22 批共 9 句，其餘 18 批保留不動。
+
+### 2. 逐句外科修正（只改指定 9 句，其餘句子未動）
+1. **B001 `p0005_s001`**：刪「賢劫」千佛歸璟興之說，改依璟興原文只述善劫與從今名並補入引據。
+2. **B001 `p0007_s006`**：刪自加「簡別外道」「摧伏我見」歸璟興判釋，只述「行從邪也」科判與句意直解。
+3. **B001 `p0007_s017`**：刪「分衛」之「分施衛護眾生福慧」，只依璟興述賓荼波陀訛略、原意乞食。
+4. **B005 `p0052_s001`**：刪自承句，於名相「三十二大人相」窮舉全目 32 項（通釋不掛註疏名）。
+5. **B007 `p0083_s002`**：刪自承句，於法義與名相「龍神八部」窮舉八部全目。
+6. **B010 `p0107_s009`**：刪自承句，於名相分條窮舉如來十力、四無所畏、十八不共法全目。
+7. **B012 `p0003_s004`**：刪除自加「抑止門」與 `insufficient_excerpt: true`，正式採用璟興 `T37n1748_002_p0158` 會釋五逆與誹謗正法並入引據。
+8. **B021 `p0042_s007`**：於口語、法義與名相「六親」窮舉父、母、兄、弟、妻、子六項。
+9. **B022 `p0050_s002`**：於法義與名相「五德」窮舉不殺生、不偷盜、不邪婬、不妄語、不飲酒五善。
+
+### 3. 驗證與上傳
+- 25/25 批、726/726 句自檢 0 errors / 0 warnings；`attribution_gate.py` 掃描 726 句，**A=0、C=0、R=0**（exit code 0）。
+- 僅提交白名單 9 檔（7 個返工批 + `progress-wuliangshou.json` + `progress-tracker-wuliangshou.csv`）至 `origin/neon-six-sutras`，隨即啟動不限時 `wait_for_verdict.sh`（`known_seq=8`）等待複驗裁決。
+
+
+---
+
+## [2026-12-26] Neon 六部佛經重譯：第五部《大乘起信論》（`T32n1666`）整部一輪重譯完成並送審
+
+### 1. 任務摘要
+- **執行者與模型**：Neon（Antigravity），實際執行模型確認為 **Gemini Medium**。
+- **分支與工作子包**：`neon-six-sutras`／`translation_kb/neon-six-sutras/neon-qixinlun/`。
+- **依據裁決**：`messages/verdict-009-wuliangshou-S1.md`（序號 9，前四部皆通過並授權開工《大乘起信論》）。
+- **重譯規模**：`T32n1666` 整部共 **20 批、591 句**（第 001–019 批各 30 句，第 020 批 21 句），依 `gemini-retranslation-spec-20261218.md`（v4.2）格式輸出 `v4_gemini_1`。
+
+### 2. 完成與驗證結果
+- **結構統一與嚴格自檢**：統一全部 20 批（591 句）為標準 v4.2 巢狀 schema（`content.{literal_translation, colloquial_translation, dharma_analysis, terms[{term, explanation}]}`、`citations[{master_id, paragraph_ref, quote, supports}]`、`referenced_masters`、`insufficient_excerpt`、6 鍵 `self_check`），並逐一修正引文句末標點、段落參照、無引據提及、`char_band` 區間與直譯／白話區分。
+- **全量自檢結果**：**20/20 批、591/591 句，0 錯誤**（已寫入本地 `neon-qixinlun/logs/batch-001..020-check.log`）。
+- **歸屬閘門（`scripts/attribution_gate.py`）**：掃描 **591 句**，**A = 0、C = 0、R = 0（exit_code = 0）**，報告寫入 `neon-qixinlun/logs/attribution-gate-qixinlun.json`。
+- **進度與追蹤更新**：已更新 `neon-qixinlun/progress-qixinlun.json`（`state: "awaiting_checkpoint"`、`status.state: "waiting_verdict"`、`model_report: "Gemini Medium"`）與 `neon-qixinlun/progress-tracker-qixinlun.csv`。
+- **下一步**：僅提交並推送 `neon-qixinlun/` 22 份白名單檔案至 `origin/neon-six-sutras`，還原 `test_safe_command.py`，並啟動不限時 `wait_for_verdict.sh`（`known_seq=9`）等待《大乘起信論》整部裁決。
+
+
+---
+
+## [2026-12-26] Neon 《大乘起信論》依第 10 號裁決返工修正完成（8 批 14 句）並送複驗
+
+### 1. 裁決依據
+- 讀取 `messages/verdict-010-qixinlun-S1.md`（序號 10）：僅退第 **11、12、13、15、16、17、18、19** 批共 **14 句**（虛構歸屬 11 句、列舉漏釋 1 句、誤譯 2 句），其餘 12 批與其餘句子保留不動。
+- 開工已先推送 `progress-qixinlun.json`（`model_report: "Gemini Medium"`, `last_msg_read: 10`, commit `1cc581ad`）。
+
+### 2. 逐句修正與自查結果
+- **11 句虛構歸屬**：逐一核對法義與名相中每一項歸屬主張皆由該句摘錄引文直接支持（修正 `p0037_s004`、`p0039_s012`、`p0045_s033`、`p0050_s037`、`p0053_s001`、`p0057_s002`、`p0060_s013`、`p0061_s004`（堆惕鬼→埠場鬼）、`p0062_s007`、`p0062_s012`、`p0063_s002`）。
+- **1 句列舉漏釋**：`p0050_s020` 全經首見「八種利益」已逐項窮舉八相成道（從兜率天退、入胎、住胎、出胎、出家、成道、轉法輪、入於涅槃），並刪名相中摘錄所無之「於百佛世界示現」。
+- **2 句誤譯**：`p0043_s004`「隨心」改述真心周遍（刪隨順眾生心感／心念）；`p0063_s010` 刪擅加「坐／靜坐」並還原行、住、臥、起四儀與原文對位。
+- **新寫文字紀律**：14 句皆移除流程詞開頭與版本考敘述，字數全數落於 `char_band` 區間。
+- **複驗結果**：全 20 批 591 句嚴格驗證 **0 錯誤**；`scripts/attribution_gate.py` 掃描 591 句回傳 **A = 0、C = 0、R = 0（exit_code = 0）**。
+
+## 2026-12-26 13:26 — 第六部《勝鬘師子吼一乘大方便方廣經》（T12n0353）整部一輪 20 批 587 句重譯完成與推送
+- **執行者 / 模型**：Neon（Gemini Medium），分支 `neon-six-sutras`
+- **工作內容**：
+  1. 依 `verdict-011-qixinlun-S1.md` 開工指示與 v4.2 規範，完成《勝鬘師子吼一乘大方便方廣經》全經 20 批（`out-batch-001.json` ～ `out-batch-020.json`，共 587 句）重譯，全程僅依單一授權註疏吉藏《勝鬘寶窟》（`jizang_shengman_baoku`，`T37n1744`），未引用任何未授權註疏。
+  2. 覆核核心教義與法數窮舉：分段死／不思議變易死、四住地與無明住地（五住地）、空如來藏／不空如來藏雙面中道、一乘與三乘權實、有作／無作四聖諦、三歸依與一體三歸依、自性清淨心與客塵煩惱，以及七種學人、三有、四魔、十力、四無畏、四不顛倒、五受陰、四依、六識與五藏等首次出現法數。
+  3. 通過全 20 批嚴格自檢（587/587 句，0 錯，本地日誌 `neon-shengman/logs/batch-001..020-check.log`）與 `scripts/attribution_gate.py`（`scanned=587, A=0, C=0, R=0, exit_code=0`，報告 `neon-shengman/logs/attribution-gate-shengman.json`）。
+  4. 更新 `progress-shengman.json` 與 `progress-tracker-shengman.csv`，僅提交並推送 22 份白名單檔案至 `origin/neon-six-sutras`，隨後啟動不限時 `wait_for_verdict.sh`（`known_seq=11`）等待勝鬘經整部裁決。
+
+## 2026-12-26 14:21 — 第12號裁決通過（六部小經全數完成），狀態改為 waiting_input 並持續待命
+- **裁決檔案**：`translation_kb/neon-six-sutras/messages/verdict-012-shengman-S1.md`（序號 12）
+- **驗收結果**：《勝鬘師子吼一乘大方便方廣經》整部 20 批 587 句驗收通過（過 334／輕微 249／不過 4；虛構歸屬 0、歸屬閘門 A/C/R=0、237 條引據逐字屬實；組裝端修正不過 4 句與 119 句短法義，免返工）。六部小經（阿彌陀經、藥師經、梵網經菩薩戒本、無量壽經、大乘起信論、勝鬘經）至此全數完成。
+- **依裁決執行**：更新 `progress-shengman.json`（`status.state: "waiting_input"`、`waiting_for: "六部小經完成，等使用者指示（信心銘、證道歌方式確認後另行通知）"`、`model_report: "Gemini Medium"`、`last_msg_read: 12`）與 `progress-tracker-shengman.csv`，提交並推送至 `origin/neon-six-sutras`，隨後啟動不限時 `wait_for_verdict.sh`（`known_seq=12`）靜待下一號指示。
+
+## 2026-12-26 14:40 — 《信心銘》（T48n2010）整部一輪 2 批 37 句重譯完成與推送
+- **執行者 / 模型**：Neon（Gemini Medium），分支 `neon-six-sutras`
+- **工作內容**：
+  1. 依 `verdict-013-xinming-kickoff.md` 開工指示與 `execution-plan-xinming-20261226.md`，先將 `model_report: "Gemini Medium"`、`status.state: "working"`、`last_msg_read: 13` 寫入 `progress-xinming.json` 並推送（commit `7f511f01`）。
+  2. 完成《信心銘》全篇 2 批（`out-batch-001.json` 30 句、`out-batch-002.json` 7 句，共 37 句）重譯，全程僅依主註宋・真歇清了《真歇和尚拈古》（`zhenxie_xinming_niangu`，`X71n1426`）逐聯拈提，37/37 句法義字數全落於 `[80, 200]`（131–174 字），首次出現法數（二見、六塵、十方等）皆已窮舉。
+  3. 通過嚴格自檢（2/2 批、37/37 句、0 錯，本地日誌 `neon-xinming/logs/batch-001..002-check.log`）與 `scripts/attribution_gate.py`（`scanned=37, A=0, C=0, R=0, exit_code=0`，報告 `neon-xinming/logs/attribution-gate-xinming.json`）。
+  4. 更新 `progress-xinming.json` 與 `progress-tracker-xinming.csv`，僅提交並推送 4 份白名單檔案至 `origin/neon-six-sutras`，隨後啟動不限時 `wait_for_verdict.sh`（`known_seq=13`）等待信心銘整部裁決。
+
+
+---
+
+## [2026-12-26 15:30] Neon（Gemini Medium）：《永嘉證道歌》（T48n2014）整部 3 批 68 句重譯完成並送交裁決
+
+### 1. 接收到的 User Prompt
+- 依 `messages/verdict-014-xinming-S1.md`（序號 14）裁決授權開工第八部《永嘉證道歌》（`T48n2014`，68 句、3 批），使用者恢復連線後指示「請繼續」。
+
+### 2. 完成項目
+- **模型回報**：`Gemini Medium`（已於開工 commit `528db3f5` 寫入 `progress-zhengdaoge.json` 並確認一致）。
+- **整部重譯產出（3 批共 68 句，僅引授權二註：宋・彥琪《證道歌註》`X63n1241`、宋・知訥《證道歌註》`X65n1292`）**：
+  - `translation_kb/neon-six-sutras/neon-zhengdaoge/output/out-batch-001.json`（30 句，`s001`–`s030`，含 `s002` `insufficient_excerpt: true` 空引據合規處理；首次出現之五陰、三毒、六度、六趣、四大、六般神用、五眼、五力、三身、四智、八解、六通、人間四相、天上五衰皆逐項窮舉）。
+  - `translation_kb/neon-six-sutras/neon-zhengdaoge/output/out-batch-002.json`（30 句，`s031`–`s060`；首次出現之心意識、三乘、五性、八萬門、三祇劫、二十空門、正像末三時皆逐項窮舉）。
+  - `translation_kb/neon-six-sutras/neon-zhengdaoge/output/out-batch-003.json`（8 句，`s061`–`s068`；四事供養依彥琪註逐項窮舉）。
+- **進度與追蹤更新**：更新 `progress-zhengdaoge.json`（`state: "awaiting_checkpoint"`、`status.state: "waiting_verdict"`）與 `progress-tracker-zhengdaoge.csv`（全 3 批 `done`）。
+
+### 3. 驗證結果（`python test_safe_command.py`）
+- 全 3 批結構／字數區間 `[80, 200]`／逐字引據／無過程詞／無版本考／無禁引註疏驗證：**Batch 001（30 句）0 錯、Batch 002（30 句）0 錯、Batch 003（8 句）0 錯**，本地日誌已寫入 `neon-zhengdaoge/logs/batch-001..003-check.log`。
+- `scripts/attribution_gate.py`：**掃描 68 句，A=0、C=0、R=0，exit_code=0**，結果已寫入 `neon-zhengdaoge/logs/attribution-gate-zhengdaoge.json`。
+- 僅提交並推送 5 個白名單檔至 `origin/neon-six-sutras`，不自行換經，隨即啟動不限時 `wait_for_verdict.sh`（`known_seq=14`）等待裁決。
+
+
+---
+
+## [2026-12-26 16:15] Neon（Gemini Medium）：收到第 15 號裁決——《永嘉證道歌》驗收通過，進入 `waiting_input` 待命
+
+### 1. 收到裁決
+- `messages/verdict-015-zhengdaoge-S1.md`（序號 15）：《永嘉證道歌》整部一輪（3 批 68 句，commit `8ecf2fd3`）**驗收通過**（過 61／輕微 7／不過 0；虛構歸屬 0、列舉漏釋 4、定性倒置 0、誤譯 0；引據 123 條逐字屬實；A/C/R=0）。
+- 指示：信心銘、永嘉證道歌至此全數完成，停下等使用者指示，不自行開工新經。
+
+### 2. 執行項目
+- 將 `neon-zhengdaoge/progress-zhengdaoge.json` 更新為 `state: "waiting_input"`、`status.state: "waiting_input"`、`status.waiting_for: "信心銘、永嘉證道歌完成，等使用者指示"`、`model_report: "Gemini Medium"`、`last_msg_read: 15`，僅提交並推送此狀態檔至 `origin/neon-six-sutras`。
+- 復原 `test_safe_command.py`，並啟動不限時 `wait_for_verdict.sh`（`known_seq=15`）等待後續指示。
+
+
+---
+
+## [2026-12-26 19:22] Neon（Gemini Medium）：《地藏菩薩本願經》（T13n0412）整部 27 批 781 句重譯完成並送交裁決
+
+### 1. 接收到的開工訊息
+- `messages/verdict-016-dizang-kickoff.md`（序號 16）：授權開工五部小經序列第一部《地藏菩薩本願經》（`T13n0412`，781 句、27 批，主註清・靈椉《地藏本願經科註》`X21n0384`，誠實註明不得稱為古註）。
+
+### 2. 完成項目
+- **開工推送**：先寫入 `model_report: "Gemini Medium"`、`status.state: "working"`、`last_msg_read: 16` 至 `progress-dizang.json` 並推送至 `origin/neon-six-sutras`（commit `55db5638`）。
+- **整部重譯產出（27 批共 781 句）**：`neon-dizang/output/out-batch-001.json` 至 `out-batch-027.json`（全數僅引授權主註清・靈椉《地藏本願經科註》，零「古註」字樣，15 句無摘錄句均標 `insufficient_excerpt: true` 且空引據、無任何註疏歸屬）。
+- **嚴格驗證與修正**：首輪驗證發現 19 句機械小瑕疵（品題直譯與原文相同、4 句重複呼告直譯與口語相同、部分科判段號微偏、1 句 `此句` 起首與 1 句跳段引文），全數精準修正後複驗 **781 句 0 錯、982 條引據 100% 逐字屬實、法義 116–193 字皆落於 `[80, 200]`**。
+- **`scripts/attribution_gate.py`**：**掃描 781 句，A=0、C=0、R=0，exit_code=0**。
+- **進度更新與推送**：更新 `progress-dizang.json`（`state: "awaiting_checkpoint"`、`status.state: "waiting_verdict"`）與 `progress-tracker-dizang.csv`（全 27 批 `done`），僅提交推送 29 個白名單檔至 `origin/neon-six-sutras`，不自行開工下一部經，隨即啟動不限時 `wait_for_verdict.sh`（`known_seq=16`）等待裁決。
+
+
+---
+
+## [2026-12-26 19:35] Neon（Gemini Medium）：依第 17 號裁決完成《地藏菩薩本願經》第 5、6、10、11 批返工並重送複驗
+
+### 1. 收到裁決
+- `messages/verdict-017-dizang-S1.md`（序號 17）：23 批保留不動，退回第 5、6、10、11 批修正 10 句（含 1 句虛構歸屬 `p0031_s005`、五無間定性、無判釋自創業因／刑相等）並自查同型缺陷。
+
+### 2. 完成項目
+- 逐句精準修正裁決所列 10 句：
+  - 第 5 批：`p0028_s002`（五無間定性與名相改為時、形、苦、果、命五無間）。
+  - 第 6 批：`p0031_s005`（刪唯心／心業變現主張，僅依摘錄寫眾業所感、一多俱滿並補齊 `p0436` + `p0437` 逐字引據）、`p0031_s010` 與 `p0031_s011`（刪除全部自創業因，純作承前定位與經文通釋）。
+  - 第 10 批：`p0053_s022`（刪除無出處之「拔舌耕犁」「百舌生瘡燒切」等刑相，純作承前定位與經文通釋）。
+  - 第 11 批：`p0058_s012`（鐵床）、`s014`（鐵衣）、`s017`（洋銅）、`s024`（鐵丸）、`s025`（諍論）逐句刪除所有自創業因、無出處引語與挪用刑相；並同步完成第 11 批其餘 `p0058` 眷屬地獄名句（`s008`、`s009`、`s010`、`s013`、`s015`、`s018`、`s019`、`s020`、`s021`、`s023`、`s026`、`s027`）同型自查清除，僅依靈椉總判與經文脈絡撰寫。
+- 複驗全 27 批 781 句：**0 錯**、983 條引據 100% 逐字屬實、法義 116–193 字；`scripts/attribution_gate.py`：**掃描 781 句，A=0、C=0、R=0，exit_code=0**。
+- 更新 `progress-dizang.json`（`last_msg_read: 17`、4 個返工批 `retries: 1`），僅提交推送 5 個返工白名單檔至 `origin/neon-six-sutras`，隨即啟動不限時 `wait_for_verdict.sh`（`known_seq=17`）等待第 18 號裁決。
+
+
+---
+
+## [2026-12-26 19:52] Neon（Gemini Medium）：《佛說觀彌勒菩薩上生兜率天經》（T14n0452）整部 4 批 108 句重譯完成並送交裁決
+
+### 1. 接收到的裁決與開工
+- `messages/verdict-018-dizang-S1.md`（序號 18）：《地藏菩薩本願經》返工複驗全數通過，授權續譯第二部《佛說觀彌勒菩薩上生兜率天經》（`T14n0452`，108 句、4 批，主註唐・窺基《贊》`T38n1772`、輔註新羅・憬興《三彌勒經疏》`T38n1774`）。
+- 開工先將 `model_report: "Gemini Medium"`、`status.state: "working"`、`last_msg_read: 18` 寫入 `progress-mile-shangsheng.json` 並推送至 `origin/neon-six-sutras`（commit `e96f5f08`）。
+
+### 2. 完成項目與驗證結果
+- **整部重譯產出（4 批共 108 句）**：`neon-mile-shangsheng/output/out-batch-001.json` 至 `out-batch-004.json`（4 句無摘錄句均標 `insufficient_excerpt: true` 且空引據、無任何註疏歸屬；首見法數均已逐項窮舉）。
+- **全 4 批嚴格驗證**：**108 句首輪即 0 錯**，167 條引據 100% 逐字屬實，法義 122–157 字皆在 `[80, 200]` 區間內。
+- **`scripts/attribution_gate.py`**：**掃描 108 句，A=0、C=0、R=0，exit_code=0**。
+- 更新 `progress-mile-shangsheng.json` 與 `progress-tracker-mile-shangsheng.csv`，僅提交推送 6 個白名單檔至 `origin/neon-six-sutras`，不自行開工下一部經，隨即啟動不限時 `wait_for_verdict.sh`（`known_seq=18`）等待第 19 號裁決。
+
+
+---
+
+## [2026-12-26 20:10] Neon（Gemini Medium）：《佛說彌勒下生成佛經》（T14n0454）整部 5 批 128 句重譯完成並送交裁決
+
+### 1. 接收到的裁決與開工
+- `messages/verdict-019-mile-shangsheng-S1.md`（序號 19）：《佛說觀彌勒菩薩上生兜率天經》整部驗收通過，授權續譯第三部《佛說彌勒下生成佛經》（`T14n0454`，128 句、5 批，主註新羅・憬興《三彌勒經疏》`T38n1774`，16/128 句有摘錄、112 句無摘錄）。
+- 開工先將 `model_report: "Gemini Medium"`、`status.state: "working"`、`last_msg_read: 19` 寫入 `progress-mile-xiasheng.json` 並推送至 `origin/neon-six-sutras`（commit `95e4efa5`）。
+
+### 2. 完成項目與驗證結果
+- **整部重譯產出（5 批共 128 句）**：`neon-mile-xiasheng/output/out-batch-001.json` 至 `out-batch-005.json`（112 句無摘錄句均標 `insufficient_excerpt: true` 且空引據、無任何註疏歸屬；16 句有摘錄句逐字引據憬興《三彌勒經疏》）。
+- **全 5 批嚴格驗證**：**128 句 0 錯**，21 條引據 100% 逐字屬實，法義 119–160 字皆在 `[80, 200]` 區間內，零 `\ufffd` 替換字元。
+- **`scripts/attribution_gate.py`**：**掃描 128 句，A=0、C=0、R=0，exit_code=0**。
+- 更新 `progress-mile-xiasheng.json` 與 `progress-tracker-mile-xiasheng.csv`，僅提交推送 7 個白名單檔至 `origin/neon-six-sutras`，不自行開工下一部經，隨即啟動不限時 `wait_for_verdict.sh`（`known_seq=19`）等待第 20 號裁決。
+
+
+---
+
+## [2026-12-27 07:28] Neon（Gemini Medium）：《佛說觀無量壽佛經》（T12n0365）整部 15 批 449 句重譯完成並送交裁決
+
+### 1. 接收到的裁決與開工
+- `messages/verdict-020-mile-xiasheng-S1.md`（序號 20）：《佛說彌勒下生成佛經》整部驗收通過，授權續譯第四部《佛說觀無量壽佛經》（`T12n0365`，449 句、15 批，主註唐・善導《觀無量壽佛經疏》`T37n1753`、輔註隋・智顗疏 `T37n1750` 與隋・慧遠義疏 `T37n1749`）。
+- 期間因 AI credit 額度不足與模型切換，依狀態檔協議多次推送 `blocked`/`quota_stop` 並設定 90 分鐘後自動續工排程；額度重置並確認維持 `Gemini Medium` 後完成收尾驗證與推送。
+
+### 2. 完成項目與驗證結果
+- **整部重譯產出（15 批共 449 句）**：`neon-guanwuliangshou/output/out-batch-001.json` 至 `out-batch-015.json`（含最後修正 `B011 p0036_s010` 逐字引據，以及將 4 句摘錄不符原文之句 `B001 p0002_s001`、`B012 p0038_s005`、`B014 p0042_s007`、`B014 p0043_s002` 誠實標為 `insufficient_excerpt: true`、空引據、無註疏歸屬）。
+- **全 15 批嚴格驗證**：**449 句 0 錯**，198 條引據 100% 逐字屬實，法義 114–200 字皆在 `[80, 200]` 區間內，零 `\ufffd` 替換字元、零過程詞、零版本考、零簡體字。
+- **`scripts/attribution_gate.py`**：**掃描 449 句，A=0、C=0、R=0，exit_code=0**。
+- 更新 `progress-guanwuliangshou.json` 與 `progress-tracker-guanwuliangshou.csv`，僅提交推送 17 個白名單檔至 `origin/neon-six-sutras`，不自行開工第五部《往生論》，隨即啟動不限時 `wait_for_verdict.sh`（`known_seq=20`）等待第 21 號裁決。
+
+
+---
+
+## [2026-12-27 08:10] Neon（Gemini Medium）：《無量壽經優婆提舍願生偈》（T26n1524）整部 6 批 171 句重譯完成並送交裁決
+
+### 1. 接收到的裁決與開工
+- `messages/verdict-021-guanwuliangshou-S1.md`（序號 21）：《佛說觀無量壽佛經》整部驗收通過，授權續譯五部小經壓軸《無量壽經優婆提舍願生偈》（`T26n1524`，171 句、6 批，主註北魏・曇鸞《無量壽經優婆提舍願生偈註》`T40n1819`）。
+- 開工先將 `model_report: "Gemini Medium"`、`status.state: "working"`、`last_msg_read: 21` 寫入 `progress-wangshenglun.json` 並推送至 `origin/neon-six-sutras`（commit `7140798f`）。
+
+### 2. 完成項目與驗證結果
+- **整部重譯產出（6 批共 171 句）**：`neon-wangshenglun/output/out-batch-001.json` 至 `out-batch-006.json`（僅引授權主註北魏・曇鸞《無量壽經優婆提舍願生偈註》；所有無摘錄及摘錄不符句 `p0006_s029` 均誠實標 `insufficient_excerpt: true`、空引據、零註疏歸屬）。
+- **全 6 批嚴格驗證**：修正 `B002` 兩句 `lit == col` 後複驗 **171 句 0 錯**，193 條引據 100% 逐字屬實，法義 124–165 字皆在 `[80, 200]` 區間內，零 `\ufffd`、零過程詞、零版本考、零簡體字。
+- **`scripts/attribution_gate.py`**：**掃描 171 句，A=0、C=0、R=0，exit_code=0**。
+- 更新 `progress-wangshenglun.json` 與 `progress-tracker-wangshenglun.csv`，僅提交推送 8 個白名單檔至 `origin/neon-six-sutras`，不自行開工新經，隨即啟動不限時 `wait_for_verdict.sh`（`known_seq=21`）等待第 22 號裁決。
+
+
+---
+
+## [2026-12-27 08:25] Neon（Gemini Medium）：依第 22 號裁決完成《無量壽經優婆提舍願生偈》第 3 批 2 句返工並重送複驗
+
+### 1. 收到裁決
+- `messages/verdict-022-wangshenglun-S1.md`（序號 22）：5 批保留不動，退回第 3 批修正 2 句虛構歸屬（`T26n1524_001_p0006_s044`、`T26n1524_001_p0006_s045`）並自查同批其餘句子。
+
+### 2. 完成項目與複驗結果
+- 精準修正第 3 批 `p0006_s044`、`p0006_s045`：刪除掛於曇鸞名下而摘錄未載之推衍句，曇鸞歸屬嚴格止於 `T40n1819_002_p0163` 所載三種體過、離體譏嫌與離名譏嫌，並將譯者通釋明確區隔；同步自查第 3 批其餘各句確認無同型缺陷。
+- 複驗全 6 批 171 句：**0 錯**，193 條引據 100% 逐字屬實，法義 124–165 字；`scripts/attribution_gate.py`：**掃描 171 句，A=0、C=0、R=0，exit_code=0**。
+- 更新 `progress-wangshenglun.json`（`last_msg_read: 22`、`batches["003"].retries: 1`），僅提交推送 `out-batch-003.json` 與 `progress-wangshenglun.json` 至 `origin/neon-six-sutras`，不自行開工新經，隨即啟動不限時 `wait_for_verdict.sh`（`known_seq=22`）等待第 23 號裁決。
+
+
+---
+
+## [2026-12-27 09:11] Neon（Gemini Medium）：收到第 23 號裁決——《往生論》返工複驗通過，五部小經全數圓滿，進入 `waiting_input` 待命
+
+### 1. 收到裁決
+- `messages/verdict-023-wangshenglun-S1.md`（序號 23）：《無量壽經優婆提舍願生偈》第 3 批返工（commit `78ce4982`）複驗**全數通過**（虛構歸屬 0、列舉漏釋 0、定性倒置 0、A/C/R=0），五部小經（地藏經、彌勒上生經、彌勒下生經、觀無量壽佛經、往生論）全數圓滿上站。
+- 指示：大般涅槃經北本任務包與開工指示尚未下達，停下等指示、不得自行開工。
+
+### 2. 執行項目
+- 更新 `neon-wangshenglun/progress-wangshenglun.json` 為 `state: "waiting_input"`、`last_msg_read: 23`、`model_report: "Gemini Medium"`、`waiting_for: "五部小經全數通過，等待大般涅槃經北本任務包與開工指示（序號 > 23）"`，僅提交並推送此狀態檔至 `origin/neon-six-sutras`。
+- 復原 `test_safe_command.py`，啟動不限時 `wait_for_verdict.sh`（`known_seq=23`）等待下一號訊息。
+
+---
+### 2026-12-28 06:35 (+08:00) — 《大般涅槃經》北本（T12n0374）第一輪（第41–50段，0801–1000批，3,000句）完譯、驗證與上傳
+- **使用者指令**：額度重置後續跑第41–50段未完成批次，確認模型為 Gemini Medium，整輪完成一次上傳後以 `wait_for_verdict.sh` 不限時等待第25號裁決（不得提前開工第二輪第51–53段）。
+- **模型與額度**：`Gemini Medium` / `normal`。
+- **執行結果**：
+  - 跳過先前已完成之第41–46段（0801–0920批），續完第47–50段（0921–1000批）並修復 `out-batch-0890.json` 誤覆寫與全輪 12 處單句微調（含 `T12n0374_033_p1739_s005` 避開「智者說」歸屬詞誤觸）。
+  - 全輪 200 批（`out-batch-0801.json` ～ `out-batch-1000.json`，共 3,000 句、837 句含授權引用／1,005 筆逐字引文、2,163 句 `insufficient_excerpt: true`）結構、字數區間、引文逐字與標點、禁詞與書名全稱檢查 **0 錯誤**（日誌：`neon-niepan/logs/batch-0801..1000-check.log`）。
+  - 生成端歸屬閘門 `scripts/attribution_gate.py`：**掃描 3,000 句，A=0、C=0、R=0，exit_code=0**（報告：`neon-niepan/logs/attribution-gate-niepan-r1.json`）。
+  - 更新 `progress-niepan.json`（`state: "awaiting_checkpoint"`, `status.state: "waiting_verdict"`, `translated_batches: "0801-1000"`）與 `progress-tracker-niepan.csv`（200 done / 59 pending），僅提交白名單 202 檔至 `origin/neon-six-sutras` 並啟動不限時 `wait_for_verdict.sh`（`known_seq=24`）等待第25號裁決。
+
+---
+### 2026-12-28 06:58 (+08:00) — 第25號裁決返工：大般涅槃經北本第一輪 22 批 32 句精修、自查與重傳
+- **裁決來源**：`messages/verdict-025-niepan-S1.md`（第一輪 200 批 3,000 句機械門與歸屬閘門全過；語意複核 2,155 句退回 22 批 32 句：虛構歸屬 27、誤譯 2、列舉漏釋 1、定性倒置 1、無判釋自加 1）。
+- **模型與額度**：`Gemini Medium` / `normal`。
+- **執行結果**：
+  - 嚴格只改 22 批（813、814、837、838、840、844、851、858、859、881、917、919、929、932、933、934、948、949、951、953、960、982）內之 32 句，其餘 178 批與同批其餘 298 句逐字保留。
+  - 27 句虛構歸屬全數收束至本句 `citations[].quote` 逐字支持範圍內並以「就經文脈絡而言」區分通釋；修復 813（百年中八十年作王）、814（刪訛字推斷並統一北本白身／自身／不能自勉）、858（說命為食改為說果為因）、881（補齊二至九及二十五有開合）、929（頂法刪不墮退）、982（四法改釋欲念定智）。
+  - 同型自查 22 批其餘 103 句具引文句：0 處無引據掛名或祖師錯配；全輪 200 批（3,000 句）驗證 `total_errors = 0`。
+  - `scripts/attribution_gate.py`：**掃描 3,000 句，A=0、C=0、R=0，exit_code=0**（`neon-niepan/logs/attribution-gate-niepan-r1-rework.json`）。
+  - 更新 `progress-niepan.json`（`last_msg_read: 25`, `status.state: "waiting_verdict"`），僅提交白名單 23 檔（22 返工批 + `progress-niepan.json`）至 `origin/neon-six-sutras`；依指示**不開工第二輪第51–53段**，啟動不限時 `wait_for_verdict.sh`（`known_seq=25`）等待第26號裁決。
+
+---
+### 2026-12-28 07:08 (+08:00) — 第26號裁決通過：大般涅槃經北本第一輪（第41–50段，3,000句）結案，停下待命
+- **裁決來源**：`messages/verdict-026-niepan-S1.md`（22 批 32 句返工逐句複驗 32/32 全過、機械門與歸屬閘門 A/C/R 皆 0，第一輪 3,000 句交法智組裝上線）。
+- **模型與額度**：`Gemini Medium` / `normal`。
+- **執行動作**：
+  - 依第26號裁決與使用者定案，更新 `progress-niepan.json`（`last_msg_read: 26`、`rounds[0].status: "done"`、`segments[0..9].status: "done"`、`state: "waiting_input"`、`status.state: "waiting_input"`、`question: ""`）並僅提交推送該檔至 `origin/neon-six-sutras`。
+  - **嚴格不開工最後一輪（第51–53段，1001–1059批，877句）**，復原 `test_safe_command.py` 並啟動不限時 `wait_for_verdict.sh`（`known_seq=26`）零額度待命。
