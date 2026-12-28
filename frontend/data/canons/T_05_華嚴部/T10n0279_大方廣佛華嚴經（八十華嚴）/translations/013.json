@@ -33316,16 +33316,19 @@
           "provider": "anthropic",
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
-          "referenced_masters": [],
+          "referenced_masters": [
+            "chengguan_shuchao",
+            "hanshan_gangyao"
+          ],
           "created_at": "2026-12-25T15:49:14+08:00",
           "content": {
-            "literal_translation": "《大方廣佛華嚴經》的卷次第十三。",
-            "colloquial_translation": "《大方廣佛華嚴經》第十三卷。",
-            "dharma_analysis": "此為卷首題名。全經八十卷，分卷以便讀誦流通，卷次之分與品之起訖不必相齊。「大方廣」為所證之法，「佛華嚴」為能證之人與其因行；每卷首標總題，使隨手展卷者知所屬。",
+            "literal_translation": "《大方廣佛華嚴經》第十三卷到此結束。",
+            "colloquial_translation": "這是《大方廣佛華嚴經》第十三卷的卷尾題名。",
+            "dharma_analysis": "此是卷末題名，標示第十三卷結束，不是卷首標題。本卷由光明覺品佛光遍照，入菩薩問明品十問十答，信與解在此圓滿；澄觀判問明品辨信中解竟，憨山判此品明正解理觀。卷尾題名使讀者知本卷文義至此收束，次卷續說淨行願行。",
             "terms": [
               {
                 "term": "卷",
-                "explanation": "經典分帙之單位。"
+                "explanation": "經典分帙單位；本句為卷末題名，標示本卷結束。"
               }
             ]
           }
