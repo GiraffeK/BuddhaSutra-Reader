@@ -4452,7 +4452,8 @@ mark.comm-hit {
   align-items: center;
   gap: 10px;
 }
-.home-resume-where { font-size: 13px; line-height: 1.6; flex: 1; min-width: 0; }
+.home-resume-strip { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; width: 100%; }
+.home-resume-where { font-size: 13px; line-height: 1.45; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .home-resume-where b { font-size: 15px; }
 .home-resume-bar {
   height: 6px;
@@ -5142,6 +5143,7 @@ html.home-style-canon .home-sutra-card {
   border: 1px solid rgba(190,155,95,.55);
   border-radius: 18px;
   box-shadow: 0 6px 18px rgba(122,84,40,.12);
+  -webkit-backdrop-filter: blur(2px);
   backdrop-filter: blur(2px);
 }
 html.home-style-canon .home-sec-lg { letter-spacing: .08em; color: #6e4a22; }
@@ -5167,11 +5169,8 @@ html.home-style-canon .canon-shelf-head {
   display: flex; grid-column: 1 / -1; justify-content: space-between; align-items: center;
   text-shadow: 0 1px 6px rgba(255,250,235,.85);
 }
-html.home-style-canon .canon-shelf-title { font-weight: 800; letter-spacing: .45em; font-size: 19px; }
-html.home-style-canon .canon-catalog-btn {
-  background: rgba(255,250,238,.72); border: 1px solid rgba(160,120,70,.55); color: #6e4a22;
-  font-size: 13px; cursor: pointer; padding: 5px 12px; border-radius: 999px;
-}
+html.home-style-canon .canon-shelf-title { font-weight: 800; letter-spacing: .45em; font-size: 26px; line-height: 1.15; }
+html.home-style-canon .canon-shelf-sub { font-size: 12px; font-weight: 600; letter-spacing: .08em; color: #8a5a2b; margin-left: .35em; vertical-align: middle; }
 html.home-style-canon .canon-spines {
   display: flex; gap: 5px; align-items: flex-end; grid-column: 1 / -1;
   overflow-x: auto; overflow-y: hidden; padding: 4px 2px 8px;
@@ -5191,7 +5190,7 @@ html.home-style-canon .canon-spine {
 html.home-style-canon .canon-spine:nth-child(4n+2) { min-height: 142px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #7d9070, #5f7355); }
 html.home-style-canon .canon-spine:nth-child(4n+3) { min-height: 136px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #6d84a3, #526a88); }
 html.home-style-canon .canon-spine:nth-child(4n) { min-height: 126px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #b39455, #93763c); }
-html.home-style-canon .home-resume-where {
+html.home-style-canon .home-resume-strip { grid-column: 1 / -1; width: 100%; box-sizing: border-box;
   /* Ver2.190 宣紙半透明：暖米赭石暈染、柔邊融入書架底圖，不用硬白卡 */
   background:
     radial-gradient(ellipse 90% 70% at 18% 0%, rgba(214,182,124,.34), rgba(214,182,124,0) 62%),
@@ -5200,15 +5199,15 @@ html.home-style-canon .home-resume-where {
     linear-gradient(165deg, rgba(250,241,220,.88), rgba(241,226,194,.78) 58%, rgba(232,211,172,.82));
   color: #43301d;
   border: 1px solid rgba(214,182,124,.38);
-  border-radius: 22px 16px 24px 15px / 16px 24px 15px 22px;
-  padding: 14px 16px; transform: translateY(6px);
+  border-radius: 14px 11px 15px 10px;
+  padding: 7px 10px 7px 14px;
   box-shadow: 0 10px 26px rgba(48,30,12,.34), inset 0 0 28px rgba(190,150,90,.28), inset 0 1px 0 rgba(255,250,235,.65);
-  backdrop-filter: blur(3px) saturate(1.05);
   -webkit-backdrop-filter: blur(3px) saturate(1.05);
+  backdrop-filter: blur(3px) saturate(1.05);
 }
-html.home-style-canon .home-resume-where .home-resume-bar { background: rgba(154,106,58,.24); box-shadow: inset 0 1px 3px rgba(84,56,31,.28); }
-html.home-style-canon .home-resume-where .home-resume-bar i { background: linear-gradient(90deg, #b98a4e, #8a5a2b); }
-html.home-style-canon .home-go-btn {
+html.home-style-canon .home-resume-strip .home-resume-bar { background: rgba(154,106,58,.24); box-shadow: inset 0 1px 3px rgba(84,56,31,.28); }
+html.home-style-canon .home-resume-strip .home-resume-bar i { background: linear-gradient(90deg, #b98a4e, #8a5a2b); }
+html.home-style-canon .home-go-btn { padding: 6px 14px; flex: 0 0 auto;
   background: linear-gradient(165deg, rgba(168,116,62,.94), rgba(122,78,36,.96));
   border: 1px solid rgba(232,207,165,.55); color: #fff6e3;
   border-radius: 14px 11px 15px 10px;
