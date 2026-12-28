@@ -5147,7 +5147,7 @@ html.home-style-canon .home-sutra-card {
 html.home-style-canon .home-sec-lg { letter-spacing: .08em; color: #6e4a22; }
 html.home-style-canon .home-resume {
   display: grid !important;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: 1fr auto;
   align-items: end;
   gap: 8px 12px;
   padding: 16px 14px 12px;
@@ -5172,18 +5172,25 @@ html.home-style-canon .canon-catalog-btn {
   background: rgba(255,250,238,.72); border: 1px solid rgba(160,120,70,.55); color: #6e4a22;
   font-size: 13px; cursor: pointer; padding: 5px 12px; border-radius: 999px;
 }
-html.home-style-canon .canon-spines { display: flex; gap: 5px; align-items: flex-end; }
+html.home-style-canon .canon-spines {
+  display: flex; gap: 5px; align-items: flex-end; grid-column: 1 / -1;
+  overflow-x: auto; overflow-y: hidden; padding: 4px 2px 8px;
+  scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; cursor: grab; touch-action: pan-x pan-y;
+}
+html.home-style-canon .canon-spines::-webkit-scrollbar { display: none; }
+html.home-style-canon .canon-spines:active { cursor: grabbing; }
 html.home-style-canon .canon-spine {
   writing-mode: vertical-rl; letter-spacing: .22em; font-size: 12px;
-  width: 27px; min-height: 118px; padding: 10px 0; border: 1px solid rgba(232,207,165,.5); cursor: pointer;
+  flex: 0 0 auto; scroll-snap-align: center; width: 27px; min-height: 132px; max-height: 148px; overflow: hidden; padding: 10px 0; border: 1px solid rgba(232,207,165,.5); cursor: pointer;
   border-radius: 5px 5px 2px 2px; color: #f3e6c8;
   background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #a8665a, #8a4f42);
   box-shadow: inset 0 0 0 3px rgba(232,207,165,.18), 0 6px 14px rgba(40,24,8,.4);
   text-shadow: 0 1px 3px rgba(0,0,0,.6);
 }
-html.home-style-canon .canon-spine:nth-child(2) { min-height: 128px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #7d9070, #5f7355); }
-html.home-style-canon .canon-spine:nth-child(3) { min-height: 122px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #6d84a3, #526a88); }
-html.home-style-canon .canon-spine:nth-child(4) { min-height: 114px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #b39455, #93763c); }
+html.home-style-canon .canon-spine:nth-child(4n+2) { min-height: 142px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #7d9070, #5f7355); }
+html.home-style-canon .canon-spine:nth-child(4n+3) { min-height: 136px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #6d84a3, #526a88); }
+html.home-style-canon .canon-spine:nth-child(4n) { min-height: 126px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #b39455, #93763c); }
 html.home-style-canon .home-resume-where {
   /* Ver2.190 宣紙半透明：暖米赭石暈染、柔邊融入書架底圖，不用硬白卡 */
   background:
@@ -5212,7 +5219,10 @@ html.home-style-canon .canon-shelf-foot {
   text-shadow: 0 1px 5px rgba(255,250,235,.9);
   padding-top: 6px; margin-top: 6px;
 }
-@media (max-width: 560px) {
-  html.home-style-canon .canon-spine:nth-child(3),
-  html.home-style-canon .canon-spine:nth-child(4) { display: none; }
+
+
+html.home-style-canon .canon-spine-current {
+  outline: 2px solid rgba(255,226,160,.95); outline-offset: -2px;
+  box-shadow: inset 0 0 0 3px rgba(255,226,160,.35), 0 8px 18px rgba(40,24,8,.5);
+  transform: translateY(-4px);
 }
