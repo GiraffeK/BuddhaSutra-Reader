@@ -20606,7 +20606,7 @@
           "content": {
             "literal_translation": "那時，世尊想重新宣說這個道理而說偈言：",
             "colloquial_translation": "這時世尊想把這個道理再說一遍，用偈頌來說：",
-            "dharma_analysis": "世尊在長行說完之後，欲重宣此義而說偈言，是從長行轉入偈頌。宗密略疏說，偈有伽陀與祇夜兩種，祇夜此云應頌，是頌長行；今此經偈皆祇夜。又說，此段中五偈但重諷長行，更無別義，故如次依前四段科之。",
+            "dharma_analysis": "長行說畢，佛轉入偈頌重宣此義。此章偈頌並非把長行原樣壓縮複述：宗密《圓覺經略疏》分判偈中前三段與長行相同，末二句卻別開一路——長行以責問作結，偈尾轉說「若能了此心，然後求圓覺」，由辨析落到依解起行。故讀此偈不可只當重諷，末二句正是全章收束與修行下手處。",
             "terms": [
               {
                 "term": "偈",
@@ -20626,7 +20626,7 @@
               },
               {
                 "term": "重宣此義",
-                "explanation": "再把前面的道理說一遍。與另說新義不同，宗密略疏說但重諷長行，更無別義。"
+                "explanation": "以偈頌重述長行義理；本章偈末二句別開依解起行，與長行互有互無，非全同複述。"
               }
             ]
           }
@@ -42841,13 +42841,15 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [
-            "tongrun_yuanjue_jinshi"
+            "tongrun_yuanjue_jinshi",
+            "zongmi_yuanjue_lueshu",
+            "hanshan_yuanjue_zhijie"
           ],
           "created_at": "2026-12-20T10:23:42+08:00",
           "content": {
-            "literal_translation": "請痛快地說禪病！",
-            "colloquial_translation": "請痛快說禪病！",
-            "dharma_analysis": "快說禪病是普覺章請法的第一請：請佛痛快說出禪病：快是痛快，意指把禪病說盡。近釋說禪本無病，由習禪者以病為法，不得其門，不能得入，所以說為病。",
+            "literal_translation": "快說禪病！（讚歎之辭）",
+            "colloquial_translation": "禪病說得真痛快、真好！",
+            "dharma_analysis": "此句是普覺聽完前章後的讚歎，不是開口請佛再說。宗密《圓覺經略疏》科判此處為慶前：佛已把四相之病說破，普覺慶幸讚歎「快說禪病」，病相既明，行人才知所治。憨山《圓覺經直解》亦以讚謝之辭解之。聞病不諱、聞過知喜，正是此句給修行人的落點。",
             "terms": [
               {
                 "term": "禪病",
@@ -42855,7 +42857,7 @@
               },
               {
                 "term": "快說",
-                "explanation": "痛快地說。與含糊說不同，是把禪病說盡的請求。"
+                "explanation": "讚歎前說痛快淋漓之辭，屬慶前，非祈請之語。"
               }
             ]
           }
@@ -46114,13 +46116,15 @@
           "model": "claude-sonnet-5.5",
           "prompt_version": "v4.1",
           "referenced_masters": [
-            "tongrun_yuanjue_jinshi"
+            "tongrun_yuanjue_jinshi",
+            "zongmi_yuanjue_lueshu",
+            "hanshan_yuanjue_zhijie"
           ],
           "created_at": "2026-12-20T10:23:42+08:00",
           "content": {
             "literal_translation": "為我們這些人廣泛宣說清淨覺悟的種種方便，使末世的眾生得到很大的增益。",
-            "colloquial_translation": "請您替我們詳細說明淨覺的各種方便，讓末世眾生得到很大的益處。",
-            "dharma_analysis": "請法的緣由：祈請為我們廣說淨覺的種種方便，使末世眾生有大增益。近釋說這一問是問道場儀式與加行，由此一問，下根的人也能進修方便而得悟入，覺體才算圓滿，所以圓覺乘機發問；並說三觀以何為首，是問加行。",
+            "colloquial_translation": "您已為我們廣說淨覺種種方便，令末世眾生大得增益。（慶謝之辭）",
+            "dharma_analysis": "此句仍在慶謝前文，並非啟請的緣由。宗密《圓覺經略疏》判正陳先慶前：佛前文已廣說淨覺種種方便、令末世眾生得大增益，菩薩先稱揚法益，然後才轉入請後。憨山《圓覺經直解》同以慶前所聞解之。先感法益及於末世，再啟請後文，次序不可倒置。",
             "terms": [
               {
                 "term": "淨覺",
@@ -46132,11 +46136,11 @@
               },
               {
                 "term": "加行",
-                "explanation": "正修前的準備功夫。與正行不同，近釋說三觀以何為首是問加行。"
+                "explanation": "正修前的準備功夫，是下文啟請所問之事，非本句慶前之辭。"
               },
               {
                 "term": "三觀",
-                "explanation": "奢摩他、三摩缽提、禪那三種淨觀。與單一觀門不同，近釋說三觀以何為首是問加行，此章問三觀修證的方便。"
+                "explanation": "奢摩他、三摩缽提、禪那三種淨觀，是下文啟請所問的修證方便。"
               }
             ]
           }
