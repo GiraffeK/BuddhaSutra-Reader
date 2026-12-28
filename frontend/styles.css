@@ -5185,10 +5185,27 @@ html.home-style-canon .canon-spine:nth-child(2) { min-height: 128px; background:
 html.home-style-canon .canon-spine:nth-child(3) { min-height: 122px; background: linear-gradient(90deg, rgba(0,0,0,.28), rgba(255,255,255,.10) 45%, rgba(0,0,0,.30)), linear-gradient(180deg, #3d5170, #2a3a52); }
 html.home-style-canon .canon-spine:nth-child(4) { min-height: 114px; background: linear-gradient(90deg, rgba(0,0,0,.28), rgba(255,255,255,.10) 45%, rgba(0,0,0,.30)), linear-gradient(180deg, #8a6d34, #66501f); }
 html.home-style-canon .home-resume-where {
-  background: linear-gradient(180deg, rgba(255,253,248,.96), rgba(248,240,222,.94)); color: #3a2e22;
-  border: 1px solid rgba(190,155,95,.6);
-  border-radius: 14px; padding: 13px 14px; transform: translateY(6px);
-  box-shadow: 0 14px 28px rgba(40,24,8,.42);
+  /* Ver2.190 宣紙半透明：暖米赭石暈染、柔邊融入書架底圖，不用硬白卡 */
+  background:
+    radial-gradient(ellipse 90% 70% at 18% 0%, rgba(214,182,124,.34), rgba(214,182,124,0) 62%),
+    radial-gradient(ellipse 80% 90% at 96% 110%, rgba(154,106,58,.26), rgba(154,106,58,0) 64%),
+    radial-gradient(ellipse 60% 50% at 70% 18%, rgba(150,160,128,.16), rgba(150,160,128,0) 70%),
+    linear-gradient(165deg, rgba(250,241,220,.88), rgba(241,226,194,.78) 58%, rgba(232,211,172,.82));
+  color: #43301d;
+  border: 1px solid rgba(214,182,124,.38);
+  border-radius: 22px 16px 24px 15px / 16px 24px 15px 22px;
+  padding: 14px 16px; transform: translateY(6px);
+  box-shadow: 0 10px 26px rgba(48,30,12,.34), inset 0 0 28px rgba(190,150,90,.28), inset 0 1px 0 rgba(255,250,235,.65);
+  backdrop-filter: blur(3px) saturate(1.05);
+  -webkit-backdrop-filter: blur(3px) saturate(1.05);
+}
+html.home-style-canon .home-resume-where .home-resume-bar { background: rgba(154,106,58,.24); box-shadow: inset 0 1px 3px rgba(84,56,31,.28); }
+html.home-style-canon .home-resume-where .home-resume-bar i { background: linear-gradient(90deg, #b98a4e, #8a5a2b); }
+html.home-style-canon .home-go-btn {
+  background: linear-gradient(165deg, rgba(168,116,62,.94), rgba(122,78,36,.96));
+  border: 1px solid rgba(232,207,165,.55); color: #fff6e3;
+  border-radius: 14px 11px 15px 10px;
+  box-shadow: 0 8px 18px rgba(48,30,12,.38), inset 0 1px 0 rgba(255,240,210,.45);
 }
 html.home-style-canon .canon-shelf-foot {
   display: block; grid-column: 1 / -1; text-align: center; font-size: 12px; color: #f0dcb2;
