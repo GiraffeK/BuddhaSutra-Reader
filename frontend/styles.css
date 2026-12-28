@@ -5130,8 +5130,8 @@ border-bottom: 1px dotted rgba(154, 106, 47, 0.8);
    由 app.js 於選用此風格時載入並寫入 CSS 變數；未載入前以同色系底色墊底。 */
 .canon-shelf-head, .canon-spines, .canon-shelf-foot { display: none; }
 html.home-style-canon .home-view {
-  background-color: #f4ead6;
-  background-image: var(--canon-page-bg, none);
+  background-color: #f8f1e2;
+  background-image: linear-gradient(rgba(248,241,226,.42), rgba(248,241,226,.42)), var(--canon-page-bg, none);
   background-size: cover;
   background-position: center top;
   background-attachment: fixed;
@@ -5151,25 +5151,25 @@ html.home-style-canon .home-resume {
   align-items: end;
   gap: 8px 12px;
   padding: 16px 14px 12px;
-  color: #fff6e3;
-  background-color: #54381f;
+  color: #5a3d1e;
+  background-color: #d9c29a;
   background-image:
-    linear-gradient(180deg, rgba(62,40,18,.42), rgba(62,40,18,0) 34%, rgba(62,40,18,0) 62%, rgba(48,30,12,.55)),
+    linear-gradient(180deg, rgba(248,238,218,.58), rgba(248,238,218,.34) 34%, rgba(248,238,218,.34) 62%, rgba(240,226,196,.62)),
     var(--canon-shelf-bg, none);
   background-size: cover;
   background-position: center 38%;
-  border: 1px solid rgba(120,86,45,.85);
+  border: 1px solid rgba(190,155,95,.65);
   border-radius: 18px;
-  box-shadow: inset 0 0 42px rgba(40,24,8,.35), 0 12px 26px rgba(84,56,31,.30);
+  box-shadow: inset 0 0 42px rgba(190,150,90,.22), 0 10px 22px rgba(122,84,40,.18);
   overflow: hidden;
 }
 html.home-style-canon .canon-shelf-head {
   display: flex; grid-column: 1 / -1; justify-content: space-between; align-items: center;
-  text-shadow: 0 1px 6px rgba(40,24,8,.75);
+  text-shadow: 0 1px 6px rgba(255,250,235,.85);
 }
 html.home-style-canon .canon-shelf-title { font-weight: 800; letter-spacing: .45em; font-size: 19px; }
 html.home-style-canon .canon-catalog-btn {
-  background: rgba(62,40,18,.45); border: 1px solid rgba(232,207,165,.65); color: #f3e3bd;
+  background: rgba(255,250,238,.72); border: 1px solid rgba(160,120,70,.55); color: #6e4a22;
   font-size: 13px; cursor: pointer; padding: 5px 12px; border-radius: 999px;
 }
 html.home-style-canon .canon-spines { display: flex; gap: 5px; align-items: flex-end; }
@@ -5177,13 +5177,13 @@ html.home-style-canon .canon-spine {
   writing-mode: vertical-rl; letter-spacing: .22em; font-size: 12px;
   width: 27px; min-height: 118px; padding: 10px 0; border: 1px solid rgba(232,207,165,.5); cursor: pointer;
   border-radius: 5px 5px 2px 2px; color: #f3e6c8;
-  background: linear-gradient(90deg, rgba(0,0,0,.28), rgba(255,255,255,.10) 45%, rgba(0,0,0,.30)), linear-gradient(180deg, #7d4034, #5f2f26);
+  background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #a8665a, #8a4f42);
   box-shadow: inset 0 0 0 3px rgba(232,207,165,.18), 0 6px 14px rgba(40,24,8,.4);
   text-shadow: 0 1px 3px rgba(0,0,0,.6);
 }
-html.home-style-canon .canon-spine:nth-child(2) { min-height: 128px; background: linear-gradient(90deg, rgba(0,0,0,.28), rgba(255,255,255,.10) 45%, rgba(0,0,0,.30)), linear-gradient(180deg, #4c5f43, #37452f); }
-html.home-style-canon .canon-spine:nth-child(3) { min-height: 122px; background: linear-gradient(90deg, rgba(0,0,0,.28), rgba(255,255,255,.10) 45%, rgba(0,0,0,.30)), linear-gradient(180deg, #3d5170, #2a3a52); }
-html.home-style-canon .canon-spine:nth-child(4) { min-height: 114px; background: linear-gradient(90deg, rgba(0,0,0,.28), rgba(255,255,255,.10) 45%, rgba(0,0,0,.30)), linear-gradient(180deg, #8a6d34, #66501f); }
+html.home-style-canon .canon-spine:nth-child(2) { min-height: 128px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #7d9070, #5f7355); }
+html.home-style-canon .canon-spine:nth-child(3) { min-height: 122px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #6d84a3, #526a88); }
+html.home-style-canon .canon-spine:nth-child(4) { min-height: 114px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #b39455, #93763c); }
 html.home-style-canon .home-resume-where {
   /* Ver2.190 宣紙半透明：暖米赭石暈染、柔邊融入書架底圖，不用硬白卡 */
   background:
@@ -5208,8 +5208,8 @@ html.home-style-canon .home-go-btn {
   box-shadow: 0 8px 18px rgba(48,30,12,.38), inset 0 1px 0 rgba(255,240,210,.45);
 }
 html.home-style-canon .canon-shelf-foot {
-  display: block; grid-column: 1 / -1; text-align: center; font-size: 12px; color: #f0dcb2;
-  text-shadow: 0 1px 5px rgba(40,24,8,.85);
+  display: block; grid-column: 1 / -1; text-align: center; font-size: 12px; color: #6e4a22; font-weight: 600;
+  text-shadow: 0 1px 5px rgba(255,250,235,.9);
   padding-top: 6px; margin-top: 6px;
 }
 @media (max-width: 560px) {
