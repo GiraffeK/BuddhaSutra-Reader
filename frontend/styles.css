@@ -5578,3 +5578,6 @@ html.home-style-canon .home-view .home-card.home-prayer-card,
 html.home-style-case .home-view .home-card.home-prayer-card{background-color:#faf3e2;background-image:var(--home-prayer-bg,none);background-size:100% 100%;background-position:center;background-repeat:no-repeat}
 html.home-style-canon .home-view .home-card.home-prayer-card::before,
 html.home-style-case .home-view .home-card.home-prayer-card::before{display:none;content:none}
+
+/* Ver2.219 祈請圖紙蓮花往右壓瘦往上提高：整卡一張底圖，文字不蓋花（使用者 2026-12-29） */
+html.home-style-canon .home-view .home-card.home-prayer-card,html.home-style-case .home-view .home-card.home-prayer-card{background-image:var(--home-prayer-bg,none);background-size:100% 100%;background-position:center;background-repeat:no-repeat}
