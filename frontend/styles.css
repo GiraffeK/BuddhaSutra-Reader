@@ -5252,10 +5252,22 @@ html.home-style-canon .canon-spine-current {
 .canon-spine:nth-child(4n+3) { min-height: 136px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.14) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #4f5a66, #3d464f); }
 .canon-spine:nth-child(4n) { min-height: 126px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.14) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #7a6238, #5f4c2c); }
 .canon-spine-untranslated { background: linear-gradient(180deg, #e6dcc4, #d8cdb4) !important; color: #6f6152; border: 1px dashed #7a5a34; text-shadow: none; }
-.canon-spine-tag { display: block; margin-top: 8px; font-size: 9px; letter-spacing: .12em; color: #7a5a34; }
+/* Ver2.195 書脊一排經名置中；未譯淡色＋頂端小圓點標記 */
+.canon-spine { position: relative; text-align: center; }
+.canon-spine-untranslated::after { content: ""; position: absolute; top: 5px; left: 50%; transform: translateX(-50%); width: 5px; height: 5px; border-radius: 50%; background: #7a5a34; }
 .canon-spine-current { outline: 2px solid rgba(255,226,160,.95); outline-offset: -2px; transform: translateY(-4px); }
 .canon-shelf-foot { display: block; grid-column: 1 / -1; text-align: center; font-size: 12px; color: #6e4a22; font-weight: 600; padding-top: 6px; margin-top: 6px; }
 .home-resume-strip { grid-column: 1 / -1; width: 100%; box-sizing: border-box; }
 .home-resume-marquee { display: inline-block; white-space: nowrap; }
 .home-resume-marquee.is-overflow { animation: homeResumeMarqueeOnce 6s ease-in-out 1 forwards; }
 @keyframes homeResumeMarqueeOnce { 0% { transform: translateX(0); } 70% { transform: translateX(-38%); } 100% { transform: translateX(0); } }
+
+/* Ver2.195 提示字塞進書架與繼續閱讀之間空隙；書架左右箭頭點按滑轉 */
+.canon-shelf-wrap { position: relative; grid-column: 1 / -1; }
+.canon-shelf-wrap .canon-spines { padding-left: 26px; padding-right: 26px; }
+.canon-shelf-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 24px; height: 44px;
+  border: 1px solid rgba(185,155,107,.8); border-radius: 999px; background: rgba(255,253,248,.88); color: #6e4a22;
+  font-size: 20px; line-height: 1; cursor: pointer; box-shadow: 0 3px 8px rgba(122,90,52,.25); }
+.canon-shelf-arrow-left { left: 0; }
+.canon-shelf-arrow-right { right: 0; }
+.canon-shelf-foot, html.home-style-canon .canon-shelf-foot { padding-top: 0; margin-top: -4px; margin-bottom: -2px; font-size: 11px; }
