@@ -5432,3 +5432,8 @@ html.home-style-case .home-view .home-resume { border: 1px solid var(--home-fram
 .home-resume-quote{font-size:13px;color:#5A4632;background:rgba(255,251,242,.72);border-radius:9px;padding:7px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .home-resume-quote:empty{display:none}
 @media(max-width:430px){.home-resume-cover{flex-basis:76px}.home-resume-book{width:76px;height:112px;font-size:13px}.home-resume-name{font-size:18px}}
+/* Ver2.205 祈請卡水彩渲染：右側蓮花填空白、整卡暈染、經句不截 */
+.home-prayer-card{background-image:linear-gradient(90deg,rgba(250,243,226,.94) 30%,rgba(250,243,226,.55) 52%,rgba(250,243,226,.05) 78%),radial-gradient(120% 90% at 88% 20%,rgba(232,207,165,.35),transparent 60%),var(--home-lotus,none);background-size:cover,cover,auto 118%;background-position:center,center,right -18px center;background-repeat:no-repeat}
+.home-prayer-card .home-daily-quote{max-width:66%;font-size:26px;overflow-wrap:anywhere}
+.home-prayer-card .home-daily-plain,.home-prayer-card .home-daily-src{max-width:64%}
+@media(max-width:430px){.home-prayer-card{background-size:cover,cover,auto 108%;background-position:center,center,right -42px center}.home-prayer-card .home-daily-quote{max-width:68%;font-size:24px}}
