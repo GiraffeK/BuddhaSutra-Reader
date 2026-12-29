@@ -5572,3 +5572,9 @@ html.home-style-case .home-view .home-card.home-prayer-card{background-image:lin
 html.home-style-canon .home-view .home-card.home-prayer-card::before,
 html.home-style-case .home-view .home-card.home-prayer-card::before{content:"";position:absolute;right:-4%;bottom:34px;width:52%;height:64%;background-image:var(--home-lotus,none);background-size:cover;background-position:center;background-repeat:no-repeat;pointer-events:none;z-index:0;-webkit-mask-image:radial-gradient(ellipse 92% 92% at 68% 58%,#000 52%,transparent 97%);mask-image:radial-gradient(ellipse 92% 92% at 68% 58%,#000 52%,transparent 97%)}
 @media(max-width:430px){html.home-style-canon .home-view .home-card.home-prayer-card::before,html.home-style-case .home-view .home-card.home-prayer-card::before{width:56%;height:60%;right:-8%;bottom:36px}}
+
+/* Ver2.218 祈請卡整卡一張底圖：左米底右蓮花水彩，無邊界無截斷（使用者 2026-12-29） */
+html.home-style-canon .home-view .home-card.home-prayer-card,
+html.home-style-case .home-view .home-card.home-prayer-card{background-color:#faf3e2;background-image:var(--home-prayer-bg,none);background-size:100% 100%;background-position:center;background-repeat:no-repeat}
+html.home-style-canon .home-view .home-card.home-prayer-card::before,
+html.home-style-case .home-view .home-card.home-prayer-card::before{display:none;content:none}
