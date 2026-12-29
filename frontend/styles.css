@@ -5129,7 +5129,7 @@ border-bottom: 1px dotted rgba(154, 106, 47, 0.8);
 /* 首頁風格偏好：藏經閣水彩風格（Ver2.189 真水彩底圖資產；原始風格不加 class、維持現況）
    底圖：assets/canon-page-bg.b64.txt（整頁暈染）、assets/canon-shelf-bg.b64.txt（藏經閣書架），
    由 app.js 於選用此風格時載入並寫入 CSS 變數；未載入前以同色系底色墊底。 */
-.canon-shelf-head, .canon-spines, .canon-shelf-foot { display: none; }
+/* 藏經閣常駐顯示（原始／水彩兩風格皆然） */
 html.home-style-canon .home-view {
   background-color: #f8f1e2;
   background-image: linear-gradient(rgba(248,241,226,.42), rgba(248,241,226,.42)), var(--canon-page-bg, none);
@@ -5183,13 +5183,13 @@ html.home-style-canon .canon-spine {
   writing-mode: vertical-rl; letter-spacing: .22em; font-size: 12px;
   flex: 0 0 auto; scroll-snap-align: center; width: 27px; min-height: 132px; max-height: 148px; overflow: hidden; padding: 10px 0; border: 1px solid rgba(232,207,165,.5); cursor: pointer;
   border-radius: 5px 5px 2px 2px; color: #f3e6c8;
-  background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #a8665a, #8a4f42);
+  background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #6e4a3a, #54382c);
   box-shadow: inset 0 0 0 3px rgba(232,207,165,.18), 0 6px 14px rgba(40,24,8,.4);
   text-shadow: 0 1px 3px rgba(0,0,0,.6);
 }
-html.home-style-canon .canon-spine:nth-child(4n+2) { min-height: 142px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #7d9070, #5f7355); }
-html.home-style-canon .canon-spine:nth-child(4n+3) { min-height: 136px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #6d84a3, #526a88); }
-html.home-style-canon .canon-spine:nth-child(4n) { min-height: 126px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #b39455, #93763c); }
+html.home-style-canon .canon-spine:nth-child(4n+2) { min-height: 142px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #5c6650, #46503e); }
+html.home-style-canon .canon-spine:nth-child(4n+3) { min-height: 136px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #4f5a66, #3d464f); }
+html.home-style-canon .canon-spine:nth-child(4n) { min-height: 126px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.18) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #7a6238, #5f4c2c); }
 html.home-style-canon .home-resume-strip { grid-column: 1 / -1; width: 100%; box-sizing: border-box;
   /* Ver2.190 宣紙半透明：暖米赭石暈染、柔邊融入書架底圖，不用硬白卡 */
   background:
@@ -5225,3 +5225,37 @@ html.home-style-canon .canon-spine-current {
   box-shadow: inset 0 0 0 3px rgba(255,226,160,.35), 0 8px 18px rgba(40,24,8,.5);
   transform: translateY(-4px);
 }
+
+/* Ver2.194 藏經閣大改：預備經典常駐、雲朵承載雲端經典、未譯淡色書脊、繼續閱讀跑馬燈一次 */
+.home-resume { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 8px 12px; padding: 16px 14px 12px; color: #43301d;
+  background: linear-gradient(180deg, #ece0c8, #e2d2b2); border: 1px solid rgba(185,155,107,.7); border-radius: 18px; overflow: hidden; }
+.canon-shelf-head { display: flex; grid-column: 1 / -1; justify-content: space-between; align-items: center; gap: 10px; }
+.canon-shelf-title { font-weight: 800; letter-spacing: .45em; font-size: 26px; line-height: 1.15; }
+.canon-shelf-sub { font-size: 12px; font-weight: 600; letter-spacing: .08em; color: #7a5a34; margin-left: .35em; vertical-align: middle; }
+.canon-cloud-btn { position: relative; flex: 0 0 auto; border: 0; background: transparent; cursor: pointer; padding: 10px 16px; animation: canonCloudDrift 5s ease-in-out infinite; }
+.canon-cloud-shape { position: absolute; inset: 2px 0; background: #fffdf8; border: 1px solid rgba(185,155,107,.75);
+  border-radius: 999px 999px 999px 22px; box-shadow: 0 5px 12px rgba(122,90,52,.18); }
+.canon-cloud-shape::before, .canon-cloud-shape::after { content: ""; position: absolute; background: #fffdf8; border: 1px solid rgba(185,155,107,.75); border-bottom: 0; border-radius: 999px 999px 0 0; }
+.canon-cloud-shape::before { width: 34px; height: 20px; left: 14px; top: -11px; }
+.canon-cloud-shape::after { width: 24px; height: 15px; right: 16px; top: -8px; }
+.canon-cloud-text { position: relative; font-size: 13px; font-weight: 700; letter-spacing: .18em; color: #6e4a22; }
+@keyframes canonCloudDrift { 0%,100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
+.canon-spines { display: flex; gap: 5px; align-items: flex-end; grid-column: 1 / -1; overflow-x: auto; overflow-y: hidden;
+  padding: 4px 2px 8px; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; scrollbar-width: none; cursor: grab; touch-action: pan-x pan-y; }
+.canon-spines::-webkit-scrollbar { display: none; }
+.canon-spine { writing-mode: vertical-rl; letter-spacing: .22em; font-size: 12px; flex: 0 0 auto; scroll-snap-align: center;
+  width: 27px; min-height: 132px; max-height: 148px; overflow: hidden; padding: 10px 0; cursor: pointer;
+  border: 1px solid rgba(232,207,165,.5); border-radius: 5px 5px 2px 2px; color: #f3e6c8;
+  background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.14) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #6e4a3a, #54382c);
+  box-shadow: inset 0 0 0 3px rgba(232,207,165,.14), 0 6px 14px rgba(40,24,8,.32); text-shadow: 0 1px 3px rgba(0,0,0,.55); }
+.canon-spine:nth-child(4n+2) { min-height: 142px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.14) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #5c6650, #46503e); }
+.canon-spine:nth-child(4n+3) { min-height: 136px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.14) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #4f5a66, #3d464f); }
+.canon-spine:nth-child(4n) { min-height: 126px; background: linear-gradient(90deg, rgba(0,0,0,.14), rgba(255,255,255,.14) 45%, rgba(0,0,0,.16)), linear-gradient(180deg, #7a6238, #5f4c2c); }
+.canon-spine-untranslated { background: linear-gradient(180deg, #e6dcc4, #d8cdb4) !important; color: #6f6152; border: 1px dashed #7a5a34; text-shadow: none; }
+.canon-spine-tag { display: block; margin-top: 8px; font-size: 9px; letter-spacing: .12em; color: #7a5a34; }
+.canon-spine-current { outline: 2px solid rgba(255,226,160,.95); outline-offset: -2px; transform: translateY(-4px); }
+.canon-shelf-foot { display: block; grid-column: 1 / -1; text-align: center; font-size: 12px; color: #6e4a22; font-weight: 600; padding-top: 6px; margin-top: 6px; }
+.home-resume-strip { grid-column: 1 / -1; width: 100%; box-sizing: border-box; }
+.home-resume-marquee { display: inline-block; white-space: nowrap; }
+.home-resume-marquee.is-overflow { animation: homeResumeMarqueeOnce 6s ease-in-out 1 forwards; }
+@keyframes homeResumeMarqueeOnce { 0% { transform: translateX(0); } 70% { transform: translateX(-38%); } 100% { transform: translateX(0); } }
