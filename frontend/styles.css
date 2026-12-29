@@ -5565,3 +5565,10 @@ html.home-style-case .home-prayer-card .home-daily-plain,html.home-style-case .h
 /* Ver2.216 合掌祈請赭棕實色不透明細金邊（使用者 2026-12-29） */
 .home-prayer-btn,.prayer-go{background:#7A4A22!important;background-image:none!important;opacity:1;color:#FFF6E3!important;border:1px solid #C9A24B!important;box-shadow:0 6px 14px rgba(110,69,32,.28)}
 .prayer-go:disabled{opacity:.55}
+
+/* Ver2.217 蓮花四邊漸層柔化融入底色，無硬邊（使用者 2026-12-29） */
+html.home-style-canon .home-view .home-card.home-prayer-card,
+html.home-style-case .home-view .home-card.home-prayer-card{background-image:linear-gradient(180deg,rgba(250,243,226,.96) 0%,rgba(250,243,226,0) 44%),linear-gradient(90deg,rgba(250,243,226,.97) 0%,rgba(250,243,226,.90) 44%,rgba(250,243,226,.38) 66%,rgba(250,243,226,0) 84%);background-size:cover,cover;background-position:center,center;background-repeat:no-repeat}
+html.home-style-canon .home-view .home-card.home-prayer-card::before,
+html.home-style-case .home-view .home-card.home-prayer-card::before{content:"";position:absolute;right:-4%;bottom:34px;width:52%;height:64%;background-image:var(--home-lotus,none);background-size:cover;background-position:center;background-repeat:no-repeat;pointer-events:none;z-index:0;-webkit-mask-image:radial-gradient(ellipse 92% 92% at 68% 58%,#000 52%,transparent 97%);mask-image:radial-gradient(ellipse 92% 92% at 68% 58%,#000 52%,transparent 97%)}
+@media(max-width:430px){html.home-style-canon .home-view .home-card.home-prayer-card::before,html.home-style-case .home-view .home-card.home-prayer-card::before{width:56%;height:60%;right:-8%;bottom:36px}}
