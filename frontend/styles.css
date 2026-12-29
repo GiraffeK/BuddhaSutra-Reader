@@ -5552,3 +5552,12 @@ html:not(.home-style-canon):not(.home-style-case) .home-resume-name{grid-column:
 html:not(.home-style-canon):not(.home-style-case) .home-resume-where{grid-column:2!important;grid-row:2!important;white-space:nowrap;font-size:13.5px;line-height:1.3}
 html:not(.home-style-canon):not(.home-style-case) .home-resume-main .home-resume-bar{grid-column:3!important;grid-row:2!important;width:100%;align-self:center}
 html:not(.home-style-canon):not(.home-style-case) .home-resume-meta{grid-column:4!important;grid-row:2!important;white-space:nowrap;font-size:12.5px;justify-content:flex-end}
+
+/* Ver2.215 祈請卡蓮花往右下角縮小，文字不蓋圖（使用者 2026-12-29） */
+html.home-style-canon .home-view .home-card.home-prayer-card,
+html.home-style-case .home-view .home-card.home-prayer-card{background-image:linear-gradient(180deg,rgba(250,243,226,.96) 0%,rgba(250,243,226,0) 44%),linear-gradient(90deg,rgba(250,243,226,.97) 0%,rgba(250,243,226,.90) 44%,rgba(250,243,226,.38) 66%,rgba(250,243,226,0) 84%),var(--home-lotus,none);background-size:cover,cover,auto 68%;background-position:center,center,right -10px bottom 40px;background-repeat:no-repeat}
+html.home-style-canon .home-prayer-card .home-daily-quote,
+html.home-style-case .home-prayer-card .home-daily-quote{max-width:60%}
+html.home-style-canon .home-prayer-card .home-daily-plain,html.home-style-canon .home-prayer-card .home-daily-src,
+html.home-style-case .home-prayer-card .home-daily-plain,html.home-style-case .home-prayer-card .home-daily-src{max-width:56%}
+@media(max-width:430px){html.home-style-canon .home-view .home-card.home-prayer-card,html.home-style-case .home-view .home-card.home-prayer-card{background-size:cover,cover,auto 62%;background-position:center,center,right -16px bottom 42px}html.home-style-canon .home-prayer-card .home-daily-quote,html.home-style-case .home-prayer-card .home-daily-quote{max-width:62%}html.home-style-canon .home-prayer-card .home-daily-plain,html.home-style-canon .home-prayer-card .home-daily-src,html.home-style-case .home-prayer-card .home-daily-plain,html.home-style-case .home-prayer-card .home-daily-src{max-width:58%}}
