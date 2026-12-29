@@ -5333,3 +5333,12 @@ html.home-style-case .canon-shelf-title { letter-spacing:.5em; }
 /* Ver2.198 三風格隔離：原始風格藏經閣格線排版明確宣告，不受水彩／經函樣式影響 */
 html:not(.home-style-canon):not(.home-style-case) .home-resume { display:grid; grid-template-columns:1fr auto; align-items:end; }
 html:not(.home-style-canon):not(.home-style-case) .canon-shelf-head { display:flex; grid-column:1 / -1; }
+
+/* Ver2.199 首頁各框色系統一：祈請框、藏經閣框、雲端大藏經目錄框同暖米赭石底色邊框，三風格皆然 */
+:root { --home-frame-bg: linear-gradient(180deg, #f7efdc, #efe2c8); --home-frame-border: rgba(185,155,107,.65); --home-frame-shadow: 0 6px 18px rgba(122,84,40,.12); }
+.home-view .home-card { background: var(--home-frame-bg); border: 1px solid var(--home-frame-border); border-radius: 18px; box-shadow: var(--home-frame-shadow); }
+html.home-style-canon .home-view .home-card { background: var(--home-frame-bg); border: 1px solid var(--home-frame-border); border-radius: 18px; box-shadow: var(--home-frame-shadow); }
+html.home-style-case .home-view .home-card { background: var(--home-frame-bg); border: 1px solid var(--home-frame-border); border-radius: 18px; box-shadow: var(--home-frame-shadow); }
+.home-view .home-resume { background-color: #efe2c8; border: 1px solid var(--home-frame-border); border-radius: 18px; box-shadow: var(--home-frame-shadow); }
+html.home-style-canon .home-view .home-resume { border: 1px solid var(--home-frame-border); border-radius: 18px; }
+html.home-style-case .home-view .home-resume { border: 1px solid var(--home-frame-border); border-radius: 18px; }
