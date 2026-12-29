@@ -5483,3 +5483,18 @@ html:not(.home-style-canon):not(.home-style-case) .home-resume-meta{font-size:12
 html.home-style-canon .home-view .home-card.home-prayer-card,
 html.home-style-case .home-view .home-card.home-prayer-card{background-color:#f7efdc;background-image:linear-gradient(90deg,rgba(250,243,226,.93) 0%,rgba(250,243,226,.78) 38%,rgba(250,243,226,.28) 62%,rgba(250,243,226,0) 82%),var(--home-lotus,none);background-size:cover,auto 100%;background-position:center,right center;background-repeat:no-repeat}
 @media(max-width:430px){html.home-style-canon .home-view .home-card.home-prayer-card,html.home-style-case .home-view .home-card.home-prayer-card{background-size:cover,auto 96%;background-position:center,right -18px center}}
+
+/* Ver2.209 原始繼續閱讀同列：左繼續閱讀＋經名，右卷句／進度條／已讀同一高度，省空間 */
+html:not(.home-style-canon):not(.home-style-case) .home-resume-panel{display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:auto auto auto;column-gap:16px;row-gap:3px;align-items:center;margin-top:0}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-head{display:contents}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-title{grid-column:1;grid-row:1;white-space:nowrap}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-head .home-go-btn{grid-column:3;grid-row:1/4;align-self:center;white-space:nowrap}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-strip{display:contents!important}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-main{display:contents}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-name{grid-column:1;grid-row:2/4;align-self:center;white-space:nowrap;font-size:17px;font-weight:700}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-where{grid-column:2;grid-row:1;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-main .home-resume-bar{grid-column:2;grid-row:2;width:100%}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-meta{grid-column:2;grid-row:3;font-size:12px}
+/* Ver2.209 藏經閣框內：書架後木櫃窗光油燈水彩（經函圖），書脊在前 */
+html.home-style-canon .canon-shelf-wrap,html.home-style-case .canon-shelf-wrap{background-image:linear-gradient(180deg,rgba(59,37,23,.42),rgba(59,37,23,.18) 45%,rgba(43,26,15,.55)),var(--canon-case-hero,none);background-size:cover,cover;background-position:center,center 30%;background-repeat:no-repeat}
+html.home-style-canon .canon-spines,html.home-style-case .canon-spines{position:relative;z-index:1}
