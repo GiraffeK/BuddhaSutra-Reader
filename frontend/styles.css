@@ -5329,3 +5329,7 @@ html.home-style-case .canon-spine::before { content:"✿"; position:absolute; bo
 html.home-style-case .canon-spine-untranslated { color:#6f6152; }
 html.home-style-case .canon-spine-untranslated::before { color:rgba(122,90,52,.6); }
 html.home-style-case .canon-shelf-title { letter-spacing:.5em; }
+
+/* Ver2.198 三風格隔離：原始風格藏經閣格線排版明確宣告，不受水彩／經函樣式影響 */
+html:not(.home-style-canon):not(.home-style-case) .home-resume { display:grid; grid-template-columns:1fr auto; align-items:end; }
+html:not(.home-style-canon):not(.home-style-case) .canon-shelf-head { display:flex; grid-column:1 / -1; }
