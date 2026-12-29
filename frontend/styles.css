@@ -5344,7 +5344,7 @@ html.home-style-canon .home-view .home-resume { border: 1px solid var(--home-fra
 html.home-style-case .home-view .home-resume { border: 1px solid var(--home-frame-border); border-radius: 18px; }
 
 /* Ver2.200 首頁整套重做：頂欄蓮花、問候農曆、今日祈請蓮花水彩、木櫃書脊、抽出書進度、已譯卡片、底欄 */
-.home-redesign { padding-bottom: 92px; }
+.home-redesign { padding-bottom: 28px; }
 .home-brand { display:flex; align-items:center; gap:12px; padding:6px 2px 2px; }
 .home-brand-lotus { width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:30px;color:#7a8b6f;background:radial-gradient(circle at 35% 30%,#fffdf8,#e7dfc4);border:1px solid var(--home-frame-border); }
 .home-brand-text { display:flex;flex-direction:column; }
@@ -5372,10 +5372,6 @@ html.home-style-case .home-view .home-resume { border: 1px solid var(--home-fram
 .home-translated-name { font-family:var(--font-serif);font-size:21px;font-weight:800;color:#4a351d;padding:2px 12px 0; }
 .home-translated-intro { font-size:12.5px;color:#6f6152;padding:0 12px; }
 .home-translated-meta { font-size:12px;color:#4f6650;padding:0 12px; }
-.home-bottom-nav { position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;background:rgba(250,243,226,.96);border-top:1px solid var(--home-frame-border);padding:8px 10px calc(8px + env(safe-area-inset-bottom)); }
-.home-bottom-nav button { flex:1;background:none;border:0;font-size:21px;color:#6e4a22;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer; }
-.home-bottom-nav button span { font-size:12px; }
-.home-bottom-nav button.on { color:#4f6650;font-weight:800; }
 
 /* Ver2.201 藏經閣新中式禪風（依使用者原型）：宣紙、深木櫃、金線書脊、擺飾、重疊毛玻璃繼續閱讀 */
 .home-resume{font-family:var(--font-serif);color:#3A2E25;background:linear-gradient(180deg,#F8F1E1,#EFE3C8);border:1px solid rgba(198,156,109,.35);box-shadow:0 10px 30px -10px rgba(74,56,38,.14)}
