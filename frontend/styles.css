@@ -5498,3 +5498,22 @@ html:not(.home-style-canon):not(.home-style-case) .home-resume-meta{grid-column:
 /* Ver2.209 藏經閣框內：書架後木櫃窗光油燈水彩（經函圖），書脊在前 */
 html.home-style-canon .canon-shelf-wrap,html.home-style-case .canon-shelf-wrap{background-image:linear-gradient(180deg,rgba(59,37,23,.42),rgba(59,37,23,.18) 45%,rgba(43,26,15,.55)),var(--canon-case-hero,none);background-size:cover,cover;background-position:center,center 30%;background-repeat:no-repeat}
 html.home-style-canon .canon-spines,html.home-style-case .canon-spines{position:relative;z-index:1}
+
+/* Ver2.210 接著讀放最右邊、長經名不壓：原始風格按鈕固定右欄靠右，經名整列換行不截斷不縮字 */
+html:not(.home-style-canon):not(.home-style-case) .home-resume-panel{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto auto auto auto;width:100%;box-sizing:border-box}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-title{grid-column:1;grid-row:1}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-head .home-go-btn{grid-column:2;grid-row:1;justify-self:end;align-self:center;margin-left:auto}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-name{grid-column:1/-1;grid-row:2;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;line-height:1.4}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-where{grid-column:1/-1;grid-row:3;white-space:normal;overflow:visible;text-overflow:clip}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-main .home-resume-bar{grid-column:1/-1;grid-row:4}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-meta{grid-column:1/-1;grid-row:5}
+/* 水彩／經函：接著讀同樣靠最右 */
+.home-resume-head{width:100%;box-sizing:border-box}
+.home-resume-head .home-go-btn{margin-left:auto;flex:0 0 auto}
+html.home-style-canon .home-resume-name,html.home-style-case .home-resume-name{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
+
+/* Ver2.210 藏經閣精緻化：木櫃窗光油燈微光、書脊金線陰影 */
+html.home-style-canon .canon-shelf-wrap,html.home-style-case .canon-shelf-wrap{position:relative;overflow:hidden;background-image:radial-gradient(120px 90px at 88% 78%,rgba(255,196,110,.38),rgba(255,196,110,0) 70%),linear-gradient(105deg,rgba(255,244,214,.20) 0%,rgba(255,244,214,.05) 34%,rgba(0,0,0,0) 55%),linear-gradient(180deg,rgba(59,37,23,.38),rgba(59,37,23,.14) 45%,rgba(43,26,15,.52)),var(--canon-case-hero,none);background-size:cover,cover,cover,cover;background-position:center,center,center,center 30%;box-shadow:inset 0 16px 28px rgba(15,8,3,.6),inset 0 -10px 20px rgba(15,8,3,.5),inset 18px 0 28px rgba(255,238,200,.10),0 16px 30px rgba(58,46,37,.3)}
+html.home-style-canon .canon-spine,html.home-style-case .canon-spine{position:relative;border:1px solid rgba(229,207,168,.45);box-shadow:inset 3px 0 7px rgba(255,255,255,.22),inset -5px 0 9px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,240,200,.35),3px 2px 8px rgba(0,0,0,.42);text-shadow:0 1px 2px rgba(0,0,0,.45)}
+html.home-style-canon .canon-spine::before,html.home-style-case .canon-spine::before,html.home-style-canon .canon-spine::after,html.home-style-case .canon-spine::after{background:linear-gradient(90deg,transparent,rgba(240,214,150,.95),transparent);height:1.5px;box-shadow:0 1px 2px rgba(0,0,0,.4)}
+html.home-style-canon .canon-spine-current,html.home-style-case .canon-spine-current{outline:1.5px solid #EFD9A8;box-shadow:inset 3px 0 8px rgba(255,255,255,.3),inset -5px 0 9px rgba(0,0,0,.35),0 12px 22px rgba(0,0,0,.5),0 0 18px rgba(240,214,150,.35)}
