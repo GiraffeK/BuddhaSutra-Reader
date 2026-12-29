@@ -5620,3 +5620,10 @@ html:not(.home-style-canon):not(.home-style-case) .home-resume-name{grid-column:
 html:not(.home-style-canon):not(.home-style-case) .home-resume-where{grid-column:1!important;grid-row:3!important;white-space:nowrap}
 html:not(.home-style-canon):not(.home-style-case) .home-resume-main .home-resume-bar{grid-column:2!important;grid-row:3!important;width:100%;min-width:120px;align-self:center}
 html:not(.home-style-canon):not(.home-style-case) .home-resume-meta{grid-column:3!important;grid-row:3!important;white-space:nowrap;justify-content:flex-end}
+
+/* Ver2.225 水彩繼續閱讀已讀緊跟卷句後同列，不另列（使用者 2026-12-29） */
+html.home-style-canon .home-resume-main,html.home-style-case .home-resume-main{grid-template-columns:minmax(0,auto) auto 92px;column-gap:6px}
+html.home-style-canon .home-resume-where,html.home-style-case .home-resume-where{grid-column:1;grid-row:1;max-width:none;min-width:0;overflow-wrap:anywhere}
+html.home-style-canon .home-resume-meta,html.home-style-case .home-resume-meta{display:contents}
+html.home-style-canon .home-resume-meta .home-resume-translator,html.home-style-case .home-resume-meta .home-resume-translator{grid-column:1;grid-row:2;justify-self:start}
+html.home-style-canon .home-resume-meta #homeResumePct,html.home-style-case .home-resume-meta #homeResumePct{grid-column:2;grid-row:1;justify-self:start;white-space:nowrap;font-size:12px;color:#7A5A34}
