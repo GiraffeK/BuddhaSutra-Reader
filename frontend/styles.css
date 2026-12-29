@@ -5412,3 +5412,23 @@ html.home-style-case .home-view .home-resume { border: 1px solid var(--home-fram
 .canon-cloud-btn{padding:9px 15px;filter:drop-shadow(0 3px 6px rgba(122,90,52,.18))}
 .canon-cloud-shape{background:linear-gradient(180deg,#fffefb,#f7ecd4);border-color:rgba(198,156,109,.55)}
 .canon-cloud-shape::before,.canon-cloud-shape::after{background:linear-gradient(180deg,#fffefb,#fbf3df);border-color:rgba(198,156,109,.55)}
+
+/* Ver2.204 色系：宣紙米、佛金、赭棕、深木、硃砂小點綴；綠不作按鈕 */
+.home-prayer-btn,.home-go-btn{background:linear-gradient(90deg,#8A5A2B,#6E4520)!important;color:#FFF6E3!important;border-color:rgba(198,156,109,.7)!important;box-shadow:0 6px 14px rgba(110,69,32,.28)}
+.home-resume-panel{grid-column:1/-1;margin-top:10px}
+.home-resume-head{display:flex;justify-content:space-between;align-items:center;margin:2px 2px 8px}
+.home-resume-title{font-size:20px;font-weight:800;letter-spacing:.14em;color:#5A3A1E}
+.home-resume-head .home-go-btn{background:transparent!important;color:#7A4A22!important;border:1px solid #C69C6D!important;box-shadow:none;padding:7px 16px}
+.home-resume-strip{display:flex!important;gap:14px;align-items:stretch;background:linear-gradient(100deg,rgba(255,251,242,.96) 55%,rgba(246,231,205,.88)),var(--home-lotus,none);background-size:cover;background-position:right center;border:1px solid rgba(198,156,109,.45);border-radius:18px;padding:14px;box-shadow:0 10px 24px -12px rgba(74,56,38,.25)}
+.home-resume-cover{flex:0 0 92px;text-align:center}
+.home-resume-book{writing-mode:vertical-rl;transform:none;width:92px;height:128px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;background-image:linear-gradient(rgba(250,243,226,.18),rgba(250,243,226,.18)),var(--home-card-a,none);background-size:cover;background-position:center;background-color:#EFE3C8;color:#5A3A1E;border:1px solid rgba(198,156,109,.65);border-radius:8px;padding:10px 6px;font-size:15px;font-weight:800;letter-spacing:.22em;box-shadow:0 8px 16px rgba(74,56,38,.22);max-height:none}
+.home-resume-translator{font-size:11.5px;color:#7A5A34;margin-top:6px;letter-spacing:.08em}
+.home-resume-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:7px;justify-content:center}
+.home-resume-name{font-size:21px;font-weight:800;color:#4A351D;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.home-resume-where{font-size:13.5px;color:#7A5A34;white-space:normal}
+.home-resume-main .home-resume-bar{height:7px;border-radius:99px;background:rgba(154,106,58,.22);overflow:hidden;display:block}
+.home-resume-main .home-resume-bar i{display:block;height:100%;background:linear-gradient(90deg,#B98A4E,#C69C6D)}
+.home-resume-meta{display:flex;justify-content:space-between;font-size:12.5px;color:#7A5A34}
+.home-resume-quote{font-size:13px;color:#5A4632;background:rgba(255,251,242,.72);border-radius:9px;padding:7px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.home-resume-quote:empty{display:none}
+@media(max-width:430px){.home-resume-cover{flex-basis:76px}.home-resume-book{width:76px;height:112px;font-size:13px}.home-resume-name{font-size:18px}}
