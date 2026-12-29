@@ -5600,15 +5600,5 @@ html.home-style-canon .home-resume-meta,html.home-style-case .home-resume-meta{g
 html.home-style-canon .home-resume-main .home-resume-bar,html.home-style-case .home-resume-main .home-resume-bar{grid-column:1/-1;grid-row:2;width:100%}
 html.home-style-canon .home-resume-quote,html.home-style-case .home-resume-quote{grid-column:1/-1;grid-row:3}
 
-/* Ver2.221 接著讀往下移進繼續閱讀卡內右側（使用者 2026-12-29：接著讀與繼續閱讀是一起的） */
-html.home-style-canon .home-resume-strip .home-go-btn,html.home-style-case .home-resume-strip .home-go-btn{flex:0 0 auto;align-self:center;margin-left:auto;background:transparent!important;color:#7A4A22!important;border:1px solid #C69C6D!important;box-shadow:none;padding:7px 14px;white-space:nowrap}
-html.home-style-canon .home-resume-main,html.home-style-case .home-resume-main{flex:1 1 auto;min-width:0}
-html:not(.home-style-canon):not(.home-style-case) .home-resume-strip .home-go-btn{grid-column:4!important;grid-row:1!important;justify-self:end!important;align-self:center;margin-left:auto;background:transparent!important;color:#7A4A22!important;border:1px solid #C69C6D!important;box-shadow:none;padding:5px 14px;font-size:14px;white-space:nowrap;flex:0 0 auto}
-@media(max-width:430px){html.home-style-canon .home-resume-strip .home-go-btn,html.home-style-case .home-resume-strip .home-go-btn{padding:6px 10px;font-size:13.5px}}
 
-/* Ver2.222 譯者已讀回原本左側同列，接著讀卡內右側保留（使用者 2026-12-29） */
-html.home-style-canon .home-resume-main,html.home-style-case .home-resume-main{display:grid;grid-template-columns:1fr;row-gap:5px;align-items:center}
-html.home-style-canon .home-resume-where,html.home-style-case .home-resume-where{grid-column:1;grid-row:1;width:auto;justify-content:flex-start}
-html.home-style-canon .home-resume-main .home-resume-bar,html.home-style-case .home-resume-main .home-resume-bar{grid-column:1;grid-row:2;width:100%}
-html.home-style-canon .home-resume-meta,html.home-style-case .home-resume-meta{grid-column:1;grid-row:3;justify-content:flex-start;gap:12px;width:auto}
-html.home-style-canon .home-resume-quote,html.home-style-case .home-resume-quote{grid-column:1;grid-row:4}
+/* Ver2.223 回到 Ver2.220 繼續閱讀排版：接著讀回標題列右側、譯者已讀右側填滿（使用者 2026-12-29 回到前2版） */
