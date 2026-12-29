@@ -5561,3 +5561,7 @@ html.home-style-case .home-prayer-card .home-daily-quote{max-width:60%}
 html.home-style-canon .home-prayer-card .home-daily-plain,html.home-style-canon .home-prayer-card .home-daily-src,
 html.home-style-case .home-prayer-card .home-daily-plain,html.home-style-case .home-prayer-card .home-daily-src{max-width:56%}
 @media(max-width:430px){html.home-style-canon .home-view .home-card.home-prayer-card,html.home-style-case .home-view .home-card.home-prayer-card{background-size:cover,cover,auto 62%;background-position:center,center,right -16px bottom 42px}html.home-style-canon .home-prayer-card .home-daily-quote,html.home-style-case .home-prayer-card .home-daily-quote{max-width:62%}html.home-style-canon .home-prayer-card .home-daily-plain,html.home-style-canon .home-prayer-card .home-daily-src,html.home-style-case .home-prayer-card .home-daily-plain,html.home-style-case .home-prayer-card .home-daily-src{max-width:58%}}
+
+/* Ver2.216 合掌祈請赭棕實色不透明細金邊（使用者 2026-12-29） */
+.home-prayer-btn,.prayer-go{background:#7A4A22!important;background-image:none!important;opacity:1;color:#FFF6E3!important;border:1px solid #C9A24B!important;box-shadow:0 6px 14px rgba(110,69,32,.28)}
+.prayer-go:disabled{opacity:.55}
