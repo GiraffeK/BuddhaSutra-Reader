@@ -5342,3 +5342,37 @@ html.home-style-case .home-view .home-card { background: var(--home-frame-bg); b
 .home-view .home-resume { background-color: #efe2c8; border: 1px solid var(--home-frame-border); border-radius: 18px; box-shadow: var(--home-frame-shadow); }
 html.home-style-canon .home-view .home-resume { border: 1px solid var(--home-frame-border); border-radius: 18px; }
 html.home-style-case .home-view .home-resume { border: 1px solid var(--home-frame-border); border-radius: 18px; }
+
+/* Ver2.200 首頁整套重做：頂欄蓮花、問候農曆、今日祈請蓮花水彩、木櫃書脊、抽出書進度、已譯卡片、底欄 */
+.home-redesign { padding-bottom: 92px; }
+.home-brand { display:flex; align-items:center; gap:12px; padding:6px 2px 2px; }
+.home-brand-lotus { width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:30px;color:#7a8b6f;background:radial-gradient(circle at 35% 30%,#fffdf8,#e7dfc4);border:1px solid var(--home-frame-border); }
+.home-brand-text { display:flex;flex-direction:column; }
+.home-brand-name { font-family:var(--font-serif);font-size:30px;font-weight:800;letter-spacing:.18em;color:#4a351d; }
+.home-brand-sub { font-size:10px;letter-spacing:.28em;color:#8a6a42; }
+.home-greet { display:flex;justify-content:space-between;gap:10px;padding:10px 4px;font-size:14px;color:#6e4a22; }
+.home-prayer-card { position:relative;overflow:hidden;background-image:linear-gradient(90deg,rgba(250,243,226,.96) 42%,rgba(250,243,226,.25)),var(--home-lotus,none);background-size:cover;background-position:right center;min-height:210px; }
+.home-prayer-card .home-daily-quote { font-family:var(--font-serif);font-size:27px;line-height:1.55;font-weight:800;color:#4a351d;max-width:72%; }
+.home-prayer-card .home-daily-plain,.home-prayer-card .home-daily-src { max-width:68%; }
+.home-prayer-btn { border-radius:999px;background:#4f6650;color:#fff6e3;padding:10px 26px;font-weight:700;border:1px solid rgba(232,207,165,.6); }
+.home-resume .canon-spines { background:linear-gradient(180deg,rgba(84,56,31,.14),rgba(84,56,31,.28));border-top:5px solid #6e4a2a;border-bottom:9px solid #54381e;border-radius:4px;padding-top:12px; }
+.home-resume-strip { display:flex;align-items:center;gap:12px;background:linear-gradient(180deg,rgba(255,253,248,.94),rgba(246,236,214,.9));border:1px solid var(--home-frame-border);border-radius:14px;padding:10px 12px; }
+.home-resume-book { writing-mode:vertical-rl;flex:0 0 auto;transform:rotate(-7deg);background:linear-gradient(180deg,#4f6650,#3d5240);color:#e9cf96;border:1px solid rgba(216,183,120,.8);border-radius:4px;padding:12px 7px;font-weight:700;letter-spacing:.2em;box-shadow:0 8px 16px rgba(40,24,8,.35);max-height:120px;overflow:hidden; }
+.home-resume-prog { display:flex;flex-direction:column;gap:4px;min-width:86px;color:#6e4a22;font-weight:700;font-size:13px; }
+.home-resume-bar { height:6px;border-radius:99px;background:rgba(154,106,58,.25);overflow:hidden;display:block; }
+.home-resume-bar i { display:block;height:100%;background:linear-gradient(90deg,#b98a4e,#8a5a2b); }
+.home-go-btn { background:#4f6650;color:#fff6e3;border-radius:999px;padding:10px 20px;font-weight:700;border:1px solid rgba(232,207,165,.6); }
+.home-translated-head { display:flex;justify-content:space-between;align-items:center; }
+.home-all-btn { background:none;border:0;color:#6e4a22;font-size:13px;cursor:pointer; }
+.home-translated-grid { display:grid;grid-template-columns:1fr 1fr;gap:12px; }
+.home-translated-card { text-align:left;background:var(--home-frame-bg);border:1px solid var(--home-frame-border);border-radius:16px;overflow:hidden;padding:0 0 12px;cursor:pointer;box-shadow:var(--home-frame-shadow);display:flex;flex-direction:column;gap:5px; }
+.home-translated-art { height:96px;background-size:cover;background-position:center;display:block; }
+.home-translated-card.art-a .home-translated-art { background-image:var(--home-card-a,none); }
+.home-translated-card.art-b .home-translated-art { background-image:var(--home-card-b,none); }
+.home-translated-name { font-family:var(--font-serif);font-size:21px;font-weight:800;color:#4a351d;padding:2px 12px 0; }
+.home-translated-intro { font-size:12.5px;color:#6f6152;padding:0 12px; }
+.home-translated-meta { font-size:12px;color:#4f6650;padding:0 12px; }
+.home-bottom-nav { position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;background:rgba(250,243,226,.96);border-top:1px solid var(--home-frame-border);padding:8px 10px calc(8px + env(safe-area-inset-bottom)); }
+.home-bottom-nav button { flex:1;background:none;border:0;font-size:21px;color:#6e4a22;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer; }
+.home-bottom-nav button span { font-size:12px; }
+.home-bottom-nav button.on { color:#4f6650;font-weight:800; }
