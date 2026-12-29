@@ -5637,3 +5637,7 @@ html.home-style-canon .home-resume-meta #homeResumePct,html.home-style-case .hom
 html.home-style-canon .home-resume-main .home-resume-bar,html.home-style-case .home-resume-main .home-resume-bar{grid-column:1/-1;grid-row:3;width:100%;box-sizing:border-box}
 html.home-style-canon .home-resume-quote,html.home-style-case .home-resume-quote{grid-column:1/-1;grid-row:4;width:100%;box-sizing:border-box;justify-self:stretch}
 html.home-style-canon .home-resume-head .home-go-btn,html.home-style-case .home-resume-head .home-go-btn{right:12px}
+
+/* Ver2.227 淡色書脊字加深明顯：未譯淡底保留，字改深棕粗體（使用者 2026-12-29 字不明顯） */
+html.home-style-canon .canon-spine.canon-spine-untranslated,html.home-style-case .canon-spine.canon-spine-untranslated,.canon-spine.canon-spine-untranslated{color:#4A3220!important;font-weight:700;text-shadow:0 1px 0 rgba(255,248,230,.65)}
+html.home-style-canon .canon-spine-untranslated .canon-spine-name,html.home-style-case .canon-spine-untranslated .canon-spine-name{color:#4A3220}
