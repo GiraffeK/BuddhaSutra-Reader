@@ -5401,3 +5401,18 @@ html.home-style-case .home-view .home-resume { border: 1px solid var(--home-fram
 .home-go-btn{background:linear-gradient(90deg,#556B4E,#3F5239);color:#FBF5E8;border-radius:999px;letter-spacing:.18em;box-shadow:0 6px 14px rgba(63,82,57,.35)}
 .home-resume-bar i{background:linear-gradient(90deg,#9C7245,#C69C6D 65%,#E7C891)}
 .canon-cloud-text{color:#6E5D4F;letter-spacing:.14em}
+
+/* Ver2.202 三框修正：標題列不擠、提示字不被繼續閱讀卡遮、已譯經典卡片區拿掉 */
+.canon-shelf-head{flex-wrap:nowrap;gap:6px}
+.canon-shelf-title{white-space:nowrap;flex:0 1 auto;min-width:0}
+.canon-shelf-sub{white-space:nowrap}
+.canon-cloud-btn{flex:0 0 auto;padding:8px 12px}
+.canon-cloud-text{white-space:nowrap;letter-spacing:.1em}
+.canon-shelf-foot{margin-top:8px;margin-bottom:0;padding-bottom:2px;position:relative;z-index:1}
+.home-resume-strip{margin-top:8px}
+@media (max-width:430px){.canon-shelf-title{font-size:20px;letter-spacing:.18em}.canon-shelf-sub{font-size:11px;margin-left:.2em}.canon-cloud-text{font-size:12px}}
+/* Ver2.202 雲朵美感：柔影漸層、與標題列基線協調 */
+.canon-shelf-head{align-items:center;padding-top:4px}
+.canon-cloud-btn{padding:9px 15px;filter:drop-shadow(0 3px 6px rgba(122,90,52,.18))}
+.canon-cloud-shape{background:linear-gradient(180deg,#fffefb,#f7ecd4);border-color:rgba(198,156,109,.55)}
+.canon-cloud-shape::before,.canon-cloud-shape::after{background:linear-gradient(180deg,#fffefb,#fbf3df);border-color:rgba(198,156,109,.55)}
