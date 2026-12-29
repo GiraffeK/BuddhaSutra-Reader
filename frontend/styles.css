@@ -5627,3 +5627,13 @@ html.home-style-canon .home-resume-where,html.home-style-case .home-resume-where
 html.home-style-canon .home-resume-meta,html.home-style-case .home-resume-meta{display:contents}
 html.home-style-canon .home-resume-meta .home-resume-translator,html.home-style-case .home-resume-meta .home-resume-translator{grid-column:1;grid-row:2;justify-self:start}
 html.home-style-canon .home-resume-meta #homeResumePct,html.home-style-case .home-resume-meta #homeResumePct{grid-column:2;grid-row:1;justify-self:start;white-space:nowrap;font-size:12px;color:#7A5A34}
+
+/* Ver2.226 水彩繼續閱讀：譯者上排、卷句已讀下移；經句框右緣與接著讀框對齊（使用者 2026-12-29） */
+html.home-style-canon .home-resume-strip,html.home-style-case .home-resume-strip{box-sizing:border-box;width:100%}
+html.home-style-canon .home-resume-main,html.home-style-case .home-resume-main{grid-template-columns:minmax(0,auto) auto 92px;grid-template-rows:auto auto auto auto;row-gap:4px;min-width:0}
+html.home-style-canon .home-resume-meta .home-resume-translator,html.home-style-case .home-resume-meta .home-resume-translator{grid-column:1/3;grid-row:1;justify-self:start;min-height:1.3em}
+html.home-style-canon .home-resume-where,html.home-style-case .home-resume-where{grid-column:1;grid-row:2}
+html.home-style-canon .home-resume-meta #homeResumePct,html.home-style-case .home-resume-meta #homeResumePct{grid-column:2;grid-row:2;align-self:center}
+html.home-style-canon .home-resume-main .home-resume-bar,html.home-style-case .home-resume-main .home-resume-bar{grid-column:1/-1;grid-row:3;width:100%;box-sizing:border-box}
+html.home-style-canon .home-resume-quote,html.home-style-case .home-resume-quote{grid-column:1/-1;grid-row:4;width:100%;box-sizing:border-box;justify-self:stretch}
+html.home-style-canon .home-resume-head .home-go-btn,html.home-style-case .home-resume-head .home-go-btn{right:12px}
