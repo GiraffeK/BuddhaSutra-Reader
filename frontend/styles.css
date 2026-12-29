@@ -5376,3 +5376,28 @@ html.home-style-case .home-view .home-resume { border: 1px solid var(--home-fram
 .home-bottom-nav button { flex:1;background:none;border:0;font-size:21px;color:#6e4a22;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer; }
 .home-bottom-nav button span { font-size:12px; }
 .home-bottom-nav button.on { color:#4f6650;font-weight:800; }
+
+/* Ver2.201 藏經閣新中式禪風（依使用者原型）：宣紙、深木櫃、金線書脊、擺飾、重疊毛玻璃繼續閱讀 */
+.home-resume{font-family:var(--font-serif);color:#3A2E25;background:linear-gradient(180deg,#F8F1E1,#EFE3C8);border:1px solid rgba(198,156,109,.35);box-shadow:0 10px 30px -10px rgba(74,56,38,.14)}
+.canon-shelf-title{font-size:21px;font-weight:600;letter-spacing:.12em;color:#3A2E25}
+.canon-shelf-title::before{content:"🛕 ";font-size:17px;color:#B66A43}
+.canon-shelf-sub{font-size:11.5px;color:#6E5D4F;letter-spacing:.08em}
+.canon-decor{display:flex;justify-content:space-between;align-items:flex-end;padding:0 14px;margin-bottom:-2px;grid-column:1/-1;pointer-events:none;font-size:20px;line-height:1}
+.canon-shelf-wrap{background:linear-gradient(180deg,#5C3D28,#4A301F 8%,#3B2517);border:4px solid #6E4B32;border-top-width:10px;border-bottom-width:12px;border-radius:10px;box-shadow:inset 0 14px 24px rgba(15,8,3,.65),inset 0 -8px 18px rgba(15,8,3,.5),0 14px 28px rgba(58,46,37,.28);padding:14px 4px 22px}
+.canon-spines{background:transparent!important;border:0!important;gap:6px;padding:4px 20px 2px;align-items:flex-end}
+.canon-spine{width:36px;min-height:146px;border-radius:4px 4px 2px 2px;font-size:11.5px;letter-spacing:.18em;color:#F3E7CB;padding:16px 0;box-shadow:inset 3px 0 6px rgba(255,255,255,.16),inset -4px 0 8px rgba(0,0,0,.32),2px 0 6px rgba(0,0,0,.35);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.canon-spine:nth-child(4n+1){background:linear-gradient(180deg,#556B4E,#3F5239)}
+.canon-spine:nth-child(4n+2){background:linear-gradient(180deg,#B66A43,#864125);min-height:152px}
+.canon-spine:nth-child(4n+3){background:linear-gradient(180deg,#C69C6D,#9C7245);min-height:140px}
+.canon-spine:nth-child(4n){background:linear-gradient(180deg,#6E5636,#4B3D30);min-height:148px}
+.canon-spine::before,.canon-spine::after{content:"";position:absolute;left:5px;right:5px;height:1px;background:rgba(235,205,148,.55)}
+.canon-spine::before{top:10px}.canon-spine::after{bottom:10px}
+.canon-spine:hover{transform:translateY(-8px)}
+.canon-spine-current{transform:translateY(-12px);outline:1.5px solid #E5CFA8;box-shadow:inset 3px 0 6px rgba(255,255,255,.25),0 10px 18px rgba(0,0,0,.45)}
+.canon-spine-untranslated{background:linear-gradient(180deg,#EFE3C8,#DFD2B8)!important;color:#6E5D4F;border:1px dashed #B66A43}
+.canon-shelf-arrow{color:rgba(229,207,168,.85);background:transparent;font-size:22px}
+.canon-shelf-foot{color:#6E5D4F;font-size:11px;letter-spacing:.06em}
+.home-resume-strip{margin-top:-18px;position:relative;z-index:2;background:linear-gradient(145deg,rgba(255,251,242,.92),rgba(246,237,217,.86));border:1px solid rgba(198,156,109,.35);border-radius:22px;box-shadow:0 10px 30px -10px rgba(74,56,38,.18);padding:14px}
+.home-go-btn{background:linear-gradient(90deg,#556B4E,#3F5239);color:#FBF5E8;border-radius:999px;letter-spacing:.18em;box-shadow:0 6px 14px rgba(63,82,57,.35)}
+.home-resume-bar i{background:linear-gradient(90deg,#9C7245,#C69C6D 65%,#E7C891)}
+.canon-cloud-text{color:#6E5D4F;letter-spacing:.14em}
