@@ -5602,3 +5602,12 @@ html.home-style-canon .home-resume-quote,html.home-style-case .home-resume-quote
 
 
 /* Ver2.223 回到 Ver2.220 繼續閱讀排版：接著讀回標題列右側、譯者已讀右側填滿（使用者 2026-12-29 回到前2版） */
+
+/* Ver2.224 譯者已讀移左下、接著讀移入右上空白（使用者 2026-12-29 紅圈箭頭） */
+html.home-style-canon .home-resume-panel,html.home-style-case .home-resume-panel{position:relative}
+html.home-style-canon .home-resume-head .home-go-btn,html.home-style-case .home-resume-head .home-go-btn{position:absolute;right:11px;top:44px;z-index:3;margin-left:0}
+html.home-style-canon .home-resume-main,html.home-style-case .home-resume-main{grid-template-columns:minmax(0,1fr) auto}
+html.home-style-canon .home-resume-where,html.home-style-case .home-resume-where{grid-column:1;grid-row:1;max-width:calc(100% - 108px)}
+html.home-style-canon .home-resume-meta,html.home-style-case .home-resume-meta{grid-column:1;grid-row:2;justify-content:flex-start;gap:12px;width:auto;max-width:calc(100% - 108px)}
+html.home-style-canon .home-resume-main .home-resume-bar,html.home-style-case .home-resume-main .home-resume-bar{grid-column:1/-1;grid-row:3;width:100%}
+html.home-style-canon .home-resume-quote,html.home-style-case .home-resume-quote{grid-column:1/-1;grid-row:4}
