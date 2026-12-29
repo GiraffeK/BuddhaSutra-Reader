@@ -5517,3 +5517,19 @@ html.home-style-canon .canon-shelf-wrap,html.home-style-case .canon-shelf-wrap{p
 html.home-style-canon .canon-spine,html.home-style-case .canon-spine{position:relative;border:1px solid rgba(229,207,168,.45);box-shadow:inset 3px 0 7px rgba(255,255,255,.22),inset -5px 0 9px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,240,200,.35),3px 2px 8px rgba(0,0,0,.42);text-shadow:0 1px 2px rgba(0,0,0,.45)}
 html.home-style-canon .canon-spine::before,html.home-style-case .canon-spine::before,html.home-style-canon .canon-spine::after,html.home-style-case .canon-spine::after{background:linear-gradient(90deg,transparent,rgba(240,214,150,.95),transparent);height:1.5px;box-shadow:0 1px 2px rgba(0,0,0,.4)}
 html.home-style-canon .canon-spine-current,html.home-style-case .canon-spine-current{outline:1.5px solid #EFD9A8;box-shadow:inset 3px 0 8px rgba(255,255,255,.3),inset -5px 0 9px rgba(0,0,0,.35),0 12px 22px rgba(0,0,0,.5),0 0 18px rgba(240,214,150,.35)}
+
+/* Ver2.211 繼續閱讀壓扁：保留封面底圖經名，右側重複經名拿掉，卷句進度已讀剩餘當前句緊湊列，譯者同列 */
+html.home-style-canon .home-resume-name,html.home-style-case .home-resume-name{display:none!important}
+html.home-style-canon .home-resume-panel,html.home-style-case .home-resume-panel{margin-top:6px}
+html.home-style-canon .home-resume-head,html.home-style-case .home-resume-head{margin:0 2px 5px}
+html.home-style-canon .home-resume-title,html.home-style-case .home-resume-title{font-size:18px}
+html.home-style-canon .home-resume-strip,html.home-style-case .home-resume-strip{gap:10px;padding:9px 11px;border-radius:14px;align-items:center}
+html.home-style-canon .home-resume-cover,html.home-style-case .home-resume-cover{flex:0 0 62px}
+html.home-style-canon .home-resume-book,html.home-style-case .home-resume-book{width:62px;height:86px;padding:6px 4px;font-size:12.5px;letter-spacing:.14em;border-radius:6px}
+html.home-style-canon .home-resume-main,html.home-style-case .home-resume-main{gap:4px}
+html.home-style-canon .home-resume-where,html.home-style-case .home-resume-where{font-size:13px;line-height:1.3}
+html.home-style-canon .home-resume-meta,html.home-style-case .home-resume-meta{justify-content:flex-start;gap:12px;font-size:12px;line-height:1.3;flex-wrap:wrap}
+html.home-style-canon .home-resume-meta .home-resume-translator,html.home-style-case .home-resume-meta .home-resume-translator{margin:0;font-size:12px}
+html.home-style-canon .home-resume-meta #homeResumeEta,html.home-style-case .home-resume-meta #homeResumeEta{margin-left:auto}
+html.home-style-canon .home-resume-quote,html.home-style-case .home-resume-quote{font-size:12.5px;padding:4px 8px;border-radius:7px;line-height:1.35}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-meta .home-resume-translator{display:none}
