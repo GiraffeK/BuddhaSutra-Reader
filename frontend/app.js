@@ -1,6 +1,6 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.193";
+const APP_VERSION = "Ver2.194";
 // Ver2.191：首頁風格偏好（原始風格／藏經閣水彩風格），設定偏好可選、本機儲存、切換即時生效（使用者2026-12-28指定）。
 // Ver2.187：首頁已譯經典卡片移除新手／進階／深入標籤，不分新手進階（使用者2026-12-28指定）。// Ver2.186：說明文字拿掉固定部數，改站上已譯好的經典直接讀、不需金鑰，自譯尚未翻譯的佛經需用自己的 API 金鑰（使用者2026-12-28指定）。// Ver2.185：說明欄用詞區分站上26部已有譯文與讀者自譯（進階功能說明、使用說明書、目錄與未譯經提示；已譯好的9部更正為26部；使用者2026-12-28指定避免誤會）。// Ver2.184：大乘大集地藏十輪經補譯開頭5句（卷1序品香雲花雨段 p0005_s001–s005 入V3／V4槽，依夢參講述；全經2,143→2,148句，統計26部67,675句；使用者2026-12-28指定只補譯開頭5句）。// Ver2.183：目錄頁說明文字改為使用者2026-12-28指定文（雲端點入下載原文、已入庫未譯用自己API金鑰逐句譯經）。// Ver2.183：目錄頁說明文字改為標「雲端」佛經點入可下載原文、「已入庫」未譯經能用自己API金鑰逐句譯經（使用者2026-12-28指定）。
 // Ver2.182：方向相反33句錯版法義修正（地藏十輪經11句V3錯7/V4錯4、華嚴經22句V4錯16/V3錯6；HyTang666比對、使用者2026-12-28核對同意無誤判）。// Ver2.181：方向相反13句V4法義修正（圓覺3、維摩詰所說經3、楞嚴1、楞伽1、解深密經1、妙法蓮華經4；HyTang666比對、使用者2026-12-28核對同意）＋僧叡序2句V3補強不著功用與果位。// Ver2.180：佛說無量壽經V3五惡五痛五燒句歸屬修正（璟興正以五惡造因、五痛現世花報、五燒來世果報判釋，刪「所破之說，不作正解」誤表述；使用者2026-12-28判定）。// Ver2.179：SQA 已知失敗11項排修（頂欄簡稱觀無量壽經、慧遠觀無量壽經義疏總卷數正為1卷、缺字對照補8字、大般涅槃經北本第四版直譯近抄4句改寫）；// Ver2.178：大般涅槃經北本第53段組裝上線，全經完成（法智自譯第四版277句破例入第四版槽，version_id v4_fazhi_1、provider fazhi 如實標示；HyTang666審核過188／輕微82／不過7，不過7句逐句核對原文與註疏摘錄後修正、流程詞清理16句，引據100條逐字回查全過、歸屬閘門命中0；累計大般涅槃經北本第四版15,877句全經完成（前40段Claude、第41至52段Gemini、第53段法智）；只寫第四版槽；主註灌頂《大般涅槃經疏》、輔註慧遠《大般涅槃經義記》；統計26部67,670句）；// Ver2.177：大般涅槃經北本第51、52段組裝上線（Gemini Medium 第四版600句，卷39後段至卷40前段：驗收複核428句過404／輕微23／不過1，虛構歸屬0、列舉漏釋0、定性倒置1，未達返工門檻，輕微與不過句組裝端修正、流程詞清理0句，引據284條，累計大般涅槃經北本第四版15,600句；只寫第四版槽；主註灌頂《大般涅槃經疏》、輔註慧遠《大般涅槃經義記》；第53段277句停下等派工指示（第28號裁決）；統計26部67,393句）；// Ver2.176：大般涅槃經北本第一輪第41–50段組裝上線（Gemini Medium 第四版3,000句，卷31–39：驗收過1,975／輕微149／不過32，虛構歸屬27句返工複驗32句全過（第26號裁決），輕微有清單84句組裝端修復、刪歸屬同步移除引據0處、流程詞清理6句，引據1005條，累計大般涅槃經北本第四版15,000句；只寫第四版槽，無第三版槽；主註灌頂《大般涅槃經疏》、輔註慧遠《大般涅槃經義記》；第51–53段停下等使用者指示；統計26部66,793句）；// Ver2.175：拿掉八十華嚴目錄「善財見普賢菩薩」章節捷徑（使用者2026-12-27定案），保留卷第81（普賢行願品）虛擬卷入口。// Ver2.174：大方廣佛華嚴經（八十華嚴）目錄卷80後加「卷第 81（普賢行願品）」虛擬卷入口，點入跨經讀四十華嚴卷40普賢行願品全文（十大願王，使用者2026-12-27定案）；卷80章節捷徑更名「善財見普賢菩薩」避與卷81混淆。// Ver2.173：大方廣佛華嚴經（八十華嚴）已入庫目錄加「普賢菩薩行願品」章節捷徑（比照法華經普門品，卷80善財見普賢段，錨點「觀察普賢解脫境界」）；// Ver2.172：大般涅槃經北本第31–40段組裝上線（Claude 第四版3,000句十段一輪第四輪，卷24–31：驗收過1,652／輕微1,345／不過3，虛構歸屬0、列舉漏釋1、定性倒置2，組裝端修復稿套用1,348句、刪歸屬同步移除引據372處、句首改寫53句，引據467條，累計大般涅槃經北本第四版12,000句；只寫第四版槽，無第三版槽；主註灌頂《大般涅槃經疏》、輔註慧遠《大般涅槃經義記》；統計26部63,793句）；// Ver2.171：大般涅槃經北本第21–30段組裝上線（Claude 第四版3,000句十段一輪第三輪，卷16–24：初驗過2,045／輕微937／不過18，虛構歸屬6判返工6批，返工改動10句複驗過8／輕微2／不過0，虛構歸屬0、列舉漏釋0、定性倒置0，組裝端修復稿套用946句，引據640條，累計大般涅槃經北本第四版9,000句；只寫第四版槽，無第三版槽；主註灌頂《大般涅槃經疏》、輔註慧遠《大般涅槃經義記》；統計26部60,793句）；// Ver2.170：大般涅槃經北本第11–20段組裝上線（Claude 第四版3,000句十段一輪第二輪，卷8–16：初驗過2,067／輕微837／不過96，虛構歸屬67判返工51批，返工改動151句複驗過132／輕微19／不過0，虛構歸屬0、列舉漏釋0、定性倒置0，組裝端修復稿套用未返工批句子與兩句列舉例外，引據812條，累計大般涅槃經北本第四版6,000句；只寫第四版槽，無第三版槽；主註灌頂《大般涅槃經疏》、輔註慧遠《大般涅槃經義記》；統計26部57,793句）；// Ver2.169：新增 Groq 免費引擎（gsk_ 金鑰、qwen/qwen3.8-27b 預設，瀏覽器直連免代理；使用者 2026-12-27 定案先放 Groq 測試）。
@@ -8461,6 +8461,7 @@ async function deleteLocalSutra(sutra) {
     renderAnalysisPanel();
   }
 
+  removeCanonSelected(sutra.sutra_id);
   renderCatalogTree(els.searchInput.value.trim());
   showCbetaToast(`✓ 已將《${sutra.title}》退回雲端並清除本機快取與 AI 翻譯。`, 4);
 }
@@ -14328,6 +14329,22 @@ function homeSutraDisplayName(sutraId) {
   return meta?.title || sutraId;
 }
 
+// Ver2.194：雲端選讀入閣記錄（點選雲端經典即加入藏經閣；未譯書脊與已譯預備經典區分）
+const CANON_SELECTED_KEY = "buddhasutra_canon_selected";
+function readCanonSelected() {
+  try { const v = JSON.parse(localStorage.getItem(CANON_SELECTED_KEY) || "[]"); return Array.isArray(v) ? v.filter((x) => x && x.sutra_id) : []; } catch { return []; }
+}
+function addCanonSelected(sutraId, title) {
+  try {
+    const list = readCanonSelected().filter((x) => x.sutra_id !== sutraId);
+    list.push({ sutra_id: sutraId, title: title || sutraId });
+    localStorage.setItem(CANON_SELECTED_KEY, JSON.stringify(list));
+  } catch {}
+}
+function removeCanonSelected(sutraId) {
+  try { localStorage.setItem(CANON_SELECTED_KEY, JSON.stringify(readCanonSelected().filter((x) => x.sutra_id !== sutraId))); } catch {}
+}
+
 function renderHome() {
   const data = homeState.homeData;
   const stats = homeState.builtinStats;
@@ -14354,78 +14371,77 @@ function renderHome() {
   const resumeCard = homeEl("homeResumeCard");
   if (guideCard) guideCard.style.display = rec ? "none" : "block";
   if (resumeCard) {
-    resumeCard.style.display = rec ? "flex" : "none";
+    // 藏經閣常駐：已譯佛經為預備經典，人人一開就有；繼續閱讀條僅有進度時顯示
+    resumeCard.style.display = "flex";
+    const shelfSub = homeEl("canonShelfSub");
+    if (shelfSub) shelfSub.textContent = `（${stats?.sutra_count || (data?.sutras || []).length || 0}部已譯）`;
+    const cloudBtn = homeEl("canonCloudBtn");
+    if (cloudBtn && !cloudBtn.dataset.bound) {
+      cloudBtn.dataset.bound = "1";
+      cloudBtn.addEventListener("click", () => homeEl("homeCatalogTitle")?.scrollIntoView({ behavior: "smooth", block: "start" }));
+    }
+    const strip = resumeCard.querySelector(".home-resume-strip");
+    if (strip) strip.style.display = rec ? "flex" : "none";
     if (rec) {
       const pct =
         rec.sentence_total > 0 ? Math.round(((rec.sentence_index || 0) / rec.sentence_total) * 100) : 0;
-      homeEl("homeResumeWhere").innerHTML =
-        `<b>繼續閱讀</b>《${buildDisplayGlyphHtml(homeSutraDisplayName(rec.sutra_id))}》卷${rec.fascicle}` +
+      const where = homeEl("homeResumeWhere");
+      where.innerHTML =
+        `<span class="home-resume-marquee"><b>繼續閱讀</b>《${buildDisplayGlyphHtml(homeSutraDisplayName(rec.sutra_id))}》卷${rec.fascicle}` +
         (rec.sentence_index ? `・第 ${rec.sentence_index} 句` : "") +
-        (rec.sentence_total ? `・本卷已讀 ${pct}%` : "");
-      // 藏經閣（已入庫佛經）書脊：已入庫已譯經典全部上架，橫向滑動如轉經輪左右滑轉，點書脊進該經（原始風格由 CSS 隱藏）
-      const spines = homeEl("canonSpines");
-      if (spines) {
-        spines.innerHTML = "";
-        for (const card of data?.sutras || []) {
-          const spine = document.createElement("button");
-          spine.type = "button";
-          spine.className = "canon-spine" + (card.sutra_id === rec.sutra_id ? " canon-spine-current" : "");
-          spine.textContent = card.name;
-          spine.title = `翻開《${card.name}》`;
-          spine.addEventListener("click", () => {
-            if (spines.dataset.dragged === "1") return;
-            openSutraFromHome(card.sutra_id, card.default_fascicle || 1);
-          });
-          spines.appendChild(spine);
-        }
-        // 滑轉：觸控原生橫滑；滑鼠拖曳同效，拖曳後不誤觸點選
-        if (!spines.dataset.dragBound) {
-          spines.dataset.dragBound = "1";
-          let downX = 0, startLeft = 0, dragging = false;
-          spines.addEventListener("pointerdown", (e) => {
-            if (e.pointerType !== "mouse") return;
-            dragging = true; downX = e.clientX; startLeft = spines.scrollLeft; spines.dataset.dragged = "";
-          });
-          spines.addEventListener("pointermove", (e) => {
-            if (!dragging) return;
-            const dx = e.clientX - downX;
-            if (Math.abs(dx) > 6) spines.dataset.dragged = "1";
-            spines.scrollLeft = startLeft - dx;
-          });
-          const endDrag = () => { dragging = false; setTimeout(() => { spines.dataset.dragged = ""; }, 80); };
-          spines.addEventListener("pointerup", endDrag);
-          spines.addEventListener("pointercancel", endDrag);
-          spines.addEventListener("pointerleave", endDrag);
-        }
-        const current = spines.querySelector(".canon-spine-current");
-        if (current) current.scrollIntoView({ block: "nearest", inline: "center" });
+        (rec.sentence_total ? `・本卷已讀 ${pct}%` : "") + `</span>`;
+      // 太長才跑馬燈，只跑一次停回最前頭
+      requestAnimationFrame(() => {
+        const m = where.querySelector(".home-resume-marquee");
+        if (m && m.scrollWidth > where.clientWidth + 2) m.classList.add("is-overflow");
+      });
+    }
+    const spines = homeEl("canonSpines");
+    if (spines) {
+      spines.innerHTML = "";
+      const translatedIds = new Set((data?.sutras || []).map((c) => c.sutra_id));
+      const makeSpine = (sutraId, name, fascicle, untranslated) => {
+        const spine = document.createElement("button");
+        spine.type = "button";
+        spine.className = "canon-spine" + (untranslated ? " canon-spine-untranslated" : "") + (rec && sutraId === rec.sutra_id ? " canon-spine-current" : "");
+        spine.innerHTML = untranslated
+          ? `${buildDisplayGlyphHtml(name)}<span class="canon-spine-tag">雲端選讀已入庫未譯</span>`
+          : buildDisplayGlyphHtml(name);
+        spine.title = untranslated ? `《${name}》雲端選讀已入庫未譯，點入可自譯` : `翻開《${name}》`;
+        spine.addEventListener("click", () => {
+          if (spines.dataset.dragged === "1") return;
+          openSutraFromHome(sutraId, fascicle || 1);
+        });
+        spines.appendChild(spine);
+      };
+      for (const card of data?.sutras || []) makeSpine(card.sutra_id, card.name, card.default_fascicle || 1, false);
+      // 雲端選讀已入庫未譯：本機選讀記錄＋目錄已入庫未譯，合併去重
+      const extra = new Map();
+      for (const x of readCanonSelected()) if (!translatedIds.has(x.sutra_id)) extra.set(x.sutra_id, x.title);
+      for (const div of state.catalog?.divisions || []) for (const s of div.sutras || []) {
+        if (!translatedIds.has(s.sutra_id) && isSutraInStock(s)) extra.set(s.sutra_id, s.title);
       }
-    }
-  }
-  // 已譯經典卡片
-  const title = homeEl("homeSutrasTitle");
-  if (title && stats) {
-    title.textContent = `已譯經典（${stats.sutra_count || 0} 部・${Number(stats.translation_count || 0).toLocaleString("zh-Hant")} 句）`;
-  }
-  const grid = homeEl("homeSutraGrid");
-  if (grid) {
-    grid.innerHTML = "";
-    for (const card of data?.sutras || []) {
-      const meta = findCatalogSutraMeta(card.sutra_id);
-      const fascCount = meta?.fascicle_count || 1;
-      const sentCount = stats?.by_sutra?.[card.sutra_id]?.translations || 0;
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "home-sutra-card";
-      btn.innerHTML =
-         `<div class="home-sutra-name">${buildDisplayGlyphHtml(card.name)}</div>` +
- `<div class="home-sutra-meta">${buildDisplayGlyphHtml(card.translator)}・${fascCount} 卷・${Number(sentCount).toLocaleString("zh-Hant")} 句</div>` +
- `<div class="home-sutra-intro">${buildDisplayGlyphHtml(card.intro)}</div>`;
-      btn.addEventListener("click", () => openSutraFromHome(card.sutra_id, card.default_fascicle || 1));
-      grid.appendChild(btn);
-    }
-    if (!(data?.sutras || []).length) {
-      grid.innerHTML = `<div class="home-hint">經典清單載入失敗，請重新整理頁面。</div>`;
+      for (const [sid, name] of extra) makeSpine(sid, normalizeDisplayGlyphs(name), 1, true);
+      if (!spines.dataset.dragBound) {
+        spines.dataset.dragBound = "1";
+        let downX = 0, startLeft = 0, dragging = false;
+        spines.addEventListener("pointerdown", (e) => {
+          if (e.pointerType !== "mouse") return;
+          dragging = true; downX = e.clientX; startLeft = spines.scrollLeft; spines.dataset.dragged = "";
+        });
+        spines.addEventListener("pointermove", (e) => {
+          if (!dragging) return;
+          const dx = e.clientX - downX;
+          if (Math.abs(dx) > 6) spines.dataset.dragged = "1";
+          spines.scrollLeft = startLeft - dx;
+        });
+        const endDrag = () => { dragging = false; setTimeout(() => { spines.dataset.dragged = ""; }, 80); };
+        spines.addEventListener("pointerup", endDrag);
+        spines.addEventListener("pointercancel", endDrag);
+        spines.addEventListener("pointerleave", endDrag);
+      }
+      const current = spines.querySelector(".canon-spine-current");
+      if (current) current.scrollIntoView({ block: "nearest", inline: "center" });
     }
   }
   renderHomeCatalog();
@@ -14438,7 +14454,7 @@ function renderHomeCatalog() {
   if (!chipsWrap || !rowsWrap) return;
   const divisions = state.catalog?.divisions || [];
   const total = divisions.reduce((n, d) => n + (d.sutras?.length || 0), 0);
-  if (catTitle) catTitle.textContent = `大藏經目錄（${divisions.length} 部・${total.toLocaleString("zh-Hant")} 部經）`;
+  if (catTitle) catTitle.textContent = `雲端大藏經目錄（${divisions.length} 部・${total.toLocaleString("zh-Hant")} 部經）`;
   // 部別 chips
   chipsWrap.innerHTML = "";
   const chipNames = ["全部", ...divisions.map((d) => d.name)];
@@ -14477,6 +14493,7 @@ function renderHomeCatalog() {
  `<div class="home-catalog-meta">${escapeHtml(s.sutra_id)}・${buildDisplayGlyphHtml(s.translator || "")}・${s.fascicle_count || 1} 卷</div></span>` +
       `<span class="home-tag ${statusInfo.tagClass}">${statusInfo.text}</span>`;
     row.addEventListener("click", () => {
+      if (!isTranslated) addCanonSelected(s.sutra_id, normalizeDisplayGlyphs(s.title));
       openSutraFromHome(s.sutra_id, 1);
       if (!isTranslated) {
         showCbetaToast(`《${normalizeDisplayGlyphs(s.title)}》尚未翻譯，正在載入 CBETA 雲端原文；可用自己的 API 金鑰逐句譯經（見進階功能說明）。`, 6);
