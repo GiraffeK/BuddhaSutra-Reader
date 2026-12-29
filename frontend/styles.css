@@ -5441,3 +5441,32 @@ html.home-style-case .home-view .home-resume { border: 1px solid var(--home-fram
 .home-view .home-card.home-prayer-card{background-color:#f7efdc;background-image:linear-gradient(90deg,rgba(250,243,226,.96) 34%,rgba(250,243,226,.62) 54%,rgba(250,243,226,.06) 76%),var(--home-lotus,none);background-size:cover,auto 112%;background-position:center,right -6px center;background-repeat:no-repeat}
 .home-view .home-card.home-prayer-card>*{position:relative;z-index:1}
 @media(max-width:430px){.home-view .home-card.home-prayer-card{background-size:cover,auto 104%;background-position:center,right -34px center}}
+
+/* Ver2.207 三風格圖層全面修正：原始風格停昨天傍晚全文字編排（無蓮花水彩無書架）；
+   水彩／經函才有蓮花與書架；祈請卡單層邊框（蓮花圖放大推出自帶框線、經句按鈕無框無底） */
+html:not(.home-style-canon):not(.home-style-case) .home-brand,
+html:not(.home-style-canon):not(.home-style-case) .home-greet,
+html:not(.home-style-canon):not(.home-style-case) .canon-shelf-head,
+html:not(.home-style-canon):not(.home-style-case) .canon-shelf-wrap,
+html:not(.home-style-canon):not(.home-style-case) .canon-shelf-foot,
+html:not(.home-style-canon):not(.home-style-case) .home-resume-cover,
+html:not(.home-style-canon):not(.home-style-case) .home-resume-quote,
+html:not(.home-style-canon):not(.home-style-case) #homeResumeEta { display:none !important; }
+html:not(.home-style-canon):not(.home-style-case) .home-view .home-card.home-prayer-card { background-image:none; background-color:rgba(255,253,248,var(--card-alpha,.9)); min-height:0; }
+html:not(.home-style-canon):not(.home-style-case) .home-prayer-card .home-daily-quote { max-width:100%; font-size:19px; font-weight:400; }
+html:not(.home-style-canon):not(.home-style-case) .home-prayer-card .home-daily-plain,
+html:not(.home-style-canon):not(.home-style-case) .home-prayer-card .home-daily-src { max-width:100%; }
+html:not(.home-style-canon):not(.home-style-case) .home-resume-strip { background-image:none; background-color:transparent; border:0; box-shadow:none; padding:4px 2px; }
+html:not(.home-style-canon):not(.home-style-case) .home-resume-name { display:inline; font-size:16px; }
+html:not(.home-style-canon):not(.home-style-case) .home-resume-where { display:inline; font-size:15px; color:#43301d; }
+.home-original-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.home-original-card { text-align:left; background:rgba(255,253,248,var(--card-alpha,.9)); border:1px solid var(--home-frame-border); border-radius:16px; padding:14px; cursor:pointer; display:flex; flex-direction:column; gap:5px; box-shadow:var(--home-frame-shadow); }
+.home-original-name { font-family:var(--font-serif); font-size:20px; font-weight:800; color:#4a351d; }
+.home-original-meta { font-size:12.5px; color:#8a6a42; }
+.home-original-intro { font-size:13.5px; color:#5a4632; line-height:1.55; }
+html.home-style-canon .home-original-only, html.home-style-case .home-original-only { display:none !important; }
+/* 水彩／經函祈請卡：單層——蓮花放大裁切推出圖內自帶框線，經句按鈕無邊框無底色無陰影 */
+html.home-style-canon .home-view .home-card.home-prayer-card,
+html.home-style-case .home-view .home-card.home-prayer-card { background-size:cover,auto 168%; background-position:center,right -86px center; }
+.home-view .home-card.home-prayer-card .home-daily-btn { background:none; border:0; box-shadow:none; outline:none; }
+@media(max-width:430px){ html.home-style-canon .home-view .home-card.home-prayer-card, html.home-style-case .home-view .home-card.home-prayer-card { background-size:cover,auto 158%; background-position:center,right -72px center; } }
