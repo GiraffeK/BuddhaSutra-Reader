@@ -5961,3 +5961,29 @@ html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+1),html.home-s
 html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+2),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+2){height:100%}
 html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+3),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+3){height:96%}
 html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n){height:99%}
+
+/* Ver2.244 SQA 盡責修正（使用者 2026-12-30 13:55 Ver2.243 截圖：經書拉長後法輪經名消失）：
+   根因：Ver2.243 書脊以 height:96-100% 定高。書脊是 <button>＋writing-mode:vertical-rl，
+   百分比高度在直書按鈕上換算失準，書脊盒實際高於書列容器，align-items:flex-end
+   使書脊頂部被推出容器上緣，再被 overflow-y:hidden／書櫃 overflow:hidden 裁切——
+   法輪（top:8）、上金線（top:33）、經名都在被裁掉的上段，只剩底部金線（bottom:12）可見。
+   修正：書脊改 align-self:stretch 填滿書列（不用百分比高度），高低差以 margin-top 表現、
+   書底仍坐層板；法輪/雙金線/經名全部絕對定位於書脊內並提高圖層，經名限高不溢出。
+   只作用雲包版；底圖、標題、雲朵、香爐法輪、書架框、書脊寬度顏色、其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .canon-spines,html.home-style-case.canon-frame-cloud .canon-spines{
+ align-items:stretch}
+html.home-style-canon.canon-frame-cloud .canon-spine,html.home-style-case.canon-frame-cloud .canon-spine{
+ height:auto;align-self:stretch;margin-top:1.5%;padding:0;position:relative;overflow:hidden}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+1),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+1){height:auto;margin-top:3%}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+2),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+2){height:auto;margin-top:0}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+3),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+3){height:auto;margin-top:4%}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n){height:auto;margin-top:1.5%}
+html.home-style-canon.canon-frame-cloud .canon-spine-wheel,html.home-style-case.canon-frame-cloud .canon-spine-wheel{
+ position:absolute;top:9px;left:50%;transform:translateX(-50%);width:20px;height:20px;z-index:2}
+html.home-style-canon.canon-frame-cloud .canon-spine-rule-top,html.home-style-case.canon-frame-cloud .canon-spine-rule-top{
+ position:absolute;top:34px;z-index:2}
+html.home-style-canon.canon-frame-cloud .canon-spine-rule-bottom,html.home-style-case.canon-frame-cloud .canon-spine-rule-bottom{
+ position:absolute;bottom:11px;z-index:2}
+html.home-style-canon.canon-frame-cloud .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-name{
+ position:absolute;top:42px;left:50%;transform:translateX(-50%);z-index:2;
+ max-height:calc(100% - 62px);overflow:hidden}
