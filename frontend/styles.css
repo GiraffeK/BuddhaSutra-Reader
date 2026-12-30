@@ -5389,7 +5389,7 @@ html.home-style-case .canon-spine:nth-child(4n+1) { min-height:188px; }
 html.home-style-case .canon-spine:nth-child(4n+2) { min-height:196px; }
 html.home-style-case .canon-spine:nth-child(4n+3) { min-height:182px; }
 html.home-style-case .canon-spine:nth-child(4n) { min-height:192px; }
-html.home-style-case .canon-spine::before { content:"✿"; position:absolute; bottom:6px; left:50%; transform:translateX(-50%);
+html.home-style-case .canon-spine::before { content:none; position:absolute; bottom:6px; left:50%; transform:translateX(-50%);
   font-size:13px; color:rgba(233,207,150,.75); text-shadow:none; }
 html.home-style-case .canon-spine-untranslated { color:#6f6152; }
 html.home-style-case .canon-spine-untranslated::before { color:rgba(122,90,52,.6); }
@@ -5728,9 +5728,73 @@ html.home-style-canon .canon-spine:nth-child(4n+1),html.home-style-case .canon-s
 html.home-style-canon .canon-spine:nth-child(4n+2),html.home-style-case .canon-spine:nth-child(4n+2){min-height:232px;background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(0,0,0,.06) 0 1px,transparent 1px 3px),linear-gradient(90deg,rgba(0,0,0,.34),rgba(255,255,255,.17) 36%,rgba(0,0,0,.05) 60%,rgba(0,0,0,.42)),linear-gradient(180deg,#bc7350,#6e3319)}
 html.home-style-canon .canon-spine:nth-child(4n+3),html.home-style-case .canon-spine:nth-child(4n+3){min-height:216px;background:repeating-linear-gradient(0deg,rgba(255,255,255,.055) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(0,0,0,.055) 0 1px,transparent 1px 3px),linear-gradient(90deg,rgba(0,0,0,.3),rgba(255,255,255,.2) 36%,rgba(0,0,0,.05) 60%,rgba(0,0,0,.4)),linear-gradient(180deg,#d3ad76,#8a6535)}
 html.home-style-canon .canon-spine:nth-child(4n),html.home-style-case .canon-spine:nth-child(4n){min-height:228px;background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(0,0,0,.06) 0 1px,transparent 1px 3px),linear-gradient(90deg,rgba(0,0,0,.36),rgba(255,255,255,.16) 36%,rgba(0,0,0,.05) 60%,rgba(0,0,0,.44)),linear-gradient(180deg,#77593a,#3a2a1a)}
-html.home-style-canon .canon-spine::before,html.home-style-case .canon-spine::before{content:"☸";position:absolute;top:12px;left:50%;transform:translateX(-50%);font-size:19px;line-height:1;color:#f0d48e;text-shadow:0 1px 2px rgba(0,0,0,.7),0 -1px 0 rgba(255,244,200,.35);background:none;width:auto;height:auto}
+html.home-style-canon .canon-spine::before,html.home-style-case .canon-spine::before{content:none;position:absolute;top:12px;left:50%;transform:translateX(-50%);font-size:19px;line-height:1;color:#f0d48e;text-shadow:0 1px 2px rgba(0,0,0,.7),0 -1px 0 rgba(255,244,200,.35);background:none;width:auto;height:auto}
 html.home-style-canon .canon-spine::after,html.home-style-case .canon-spine::after{content:"";position:absolute;bottom:12px;top:auto;left:6px;right:6px;width:auto;height:2px;transform:none;border-radius:0;background:linear-gradient(90deg,transparent,rgba(245,220,160,.95),transparent);box-shadow:0 -5px 0 -1px rgba(245,220,160,.7),0 -10px 0 -1px rgba(245,220,160,.45),0 1px 2px rgba(0,0,0,.5)}
 html.home-style-canon .canon-spine-name,html.home-style-case .canon-spine-name{color:#f4dfa4;font-weight:700;letter-spacing:.26em;text-shadow:0 1px 2px rgba(0,0,0,.75),0 -1px 0 rgba(255,244,200,.3)}
 html.home-style-canon .canon-spine.canon-spine-untranslated,html.home-style-case .canon-spine.canon-spine-untranslated{background:repeating-linear-gradient(0deg,rgba(122,90,52,.05) 0 1px,transparent 1px 3px),linear-gradient(90deg,rgba(122,90,52,.2),rgba(255,255,255,.4) 38%,rgba(122,90,52,.24)),linear-gradient(180deg,#f2e7cd,#dbc79f)!important;color:#4A3220!important}
 html.home-style-canon .canon-spine-untranslated .canon-spine-name,html.home-style-case .canon-spine-untranslated .canon-spine-name{color:#4A3220;text-shadow:0 1px 0 rgba(255,250,235,.6)}
 html.home-style-canon .canon-spine-untranslated::before,html.home-style-case .canon-spine-untranslated::before{color:#8a6535}
+
+/* Ver2.233 藏經閣精緻化五層施工（使用者 2026-12-30 認可模擬圖精緻度）：
+   1 場景底圖層：深木櫃真實底圖（厚櫃頂樑/花窗/拋光層板）＋櫃頂油燈資產
+   2 書脊層：布紋噪點紋理＋書背弧度光影＋書間陰影，單層左右滑
+   3 燙金線條層：法輪 SVG 向量勾線（金色漸層描邊）＋雙道燙金線＋花窗菱格 SVG
+   4 文字層：金字經名凹印陰影、一行直書
+   5 光影前景層：櫃頂暖光漸層＋邊緣暗角。只作用水彩/經函兩風格。 */
+html.home-style-canon .canon-shelf-wrap,html.home-style-case .canon-shelf-wrap{
+ position:relative;margin-top:34px;
+ background-image:var(--canon-cabinet-bg,none);
+ background-size:100% 100%;background-position:center;background-repeat:no-repeat;
+ border:0;border-radius:14px;
+ box-shadow:0 18px 34px rgba(58,46,37,.35),inset 0 0 0 1px rgba(245,220,160,.18);
+ padding:52px 4px 30px}
+/* 櫃頂油燈（場景層資產，置於櫃頂中央） */
+html.home-style-canon .canon-shelf-wrap::before,html.home-style-case .canon-shelf-wrap::before{
+ content:"";position:absolute;left:50%;top:-46px;transform:translateX(-50%);
+ width:118px;height:78px;background-image:var(--canon-lamp,none);
+ background-size:contain;background-position:center bottom;background-repeat:no-repeat;
+ filter:drop-shadow(0 6px 10px rgba(58,36,10,.45));pointer-events:none;z-index:3}
+/* 光影前景層＋花窗菱格 SVG 線條（左右內側） */
+html.home-style-canon .canon-shelf-wrap::after,html.home-style-case .canon-shelf-wrap::after{
+ content:"";position:absolute;inset:0;border-radius:14px;pointer-events:none;z-index:2;
+ background:
+  radial-gradient(ellipse 72% 46% at 50% 0%,rgba(255,196,96,.34),rgba(255,196,96,0) 62%),
+  linear-gradient(180deg,rgba(20,10,3,.16),rgba(20,10,3,0) 26%,rgba(20,10,3,0) 74%,rgba(20,10,3,.30)),
+  radial-gradient(ellipse 118% 104% at 50% 46%,rgba(0,0,0,0) 62%,rgba(16,8,2,.42) 100%)}
+html.home-style-canon .canon-spines,html.home-style-case .canon-spines{
+ position:relative;z-index:1;display:flex;flex-direction:row;gap:5px;align-items:flex-end;
+ overflow-x:auto;overflow-y:hidden;padding:8px 26px 2px;scrollbar-width:none;background:transparent}
+/* 書脊層：布紋（SVG 噪點紋理）＋弧度光影＋書間陰影 */
+html.home-style-canon .canon-spine,html.home-style-case .canon-spine{
+ position:relative;width:48px;min-height:238px;max-height:252px;padding:52px 0 40px;
+ border-radius:7px 7px 3px 3px;border:1px solid rgba(245,220,160,.4);
+ box-shadow:inset 6px 0 9px rgba(255,244,210,.20),inset -8px 0 12px rgba(0,0,0,.48),
+  inset 0 3px 0 rgba(255,240,200,.42),inset 0 -12px 14px rgba(0,0,0,.40),
+  5px 5px 10px rgba(0,0,0,.55),0 16px 12px -9px rgba(0,0,0,.65)}
+html.home-style-canon .canon-spine:nth-child(4n+1),html.home-style-case .canon-spine:nth-child(4n+1){min-height:244px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='90' height='90' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(90deg,rgba(0,0,0,.36),rgba(255,255,255,.16) 34%,rgba(0,0,0,.04) 58%,rgba(0,0,0,.44)),linear-gradient(180deg,#3f6b4a,#22402c)}
+html.home-style-canon .canon-spine:nth-child(4n+2),html.home-style-case .canon-spine:nth-child(4n+2){min-height:252px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='90' height='90' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(90deg,rgba(0,0,0,.36),rgba(255,255,255,.16) 34%,rgba(0,0,0,.04) 58%,rgba(0,0,0,.44)),linear-gradient(180deg,#c2542f,#7a2c14)}
+html.home-style-canon .canon-spine:nth-child(4n+3),html.home-style-case .canon-spine:nth-child(4n+3){min-height:238px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .10 0'/%3E%3C/filter%3E%3Crect width='90' height='90' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(90deg,rgba(0,0,0,.30),rgba(255,255,255,.22) 34%,rgba(0,0,0,.03) 58%,rgba(0,0,0,.40)),linear-gradient(180deg,#e3c491,#b08a52)}
+html.home-style-canon .canon-spine:nth-child(4n),html.home-style-case .canon-spine:nth-child(4n){min-height:248px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='90' height='90' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(90deg,rgba(0,0,0,.38),rgba(255,255,255,.15) 34%,rgba(0,0,0,.04) 58%,rgba(0,0,0,.46)),linear-gradient(180deg,#6b4a30,#38251a)}
+/* 燙金線條層：SVG 法輪（取代字體符號）＋雙道燙金線 */
+html.home-style-canon .canon-spine::before,html.home-style-case .canon-spine::before{content:none}
+html.home-style-canon .canon-spine::after,html.home-style-case .canon-spine::after{content:none}
+.canon-spine-wheel{display:none}
+html.home-style-canon .canon-spine-wheel,html.home-style-case .canon-spine-wheel{
+ display:block;position:absolute;top:13px;left:50%;transform:translateX(-50%);
+ width:27px;height:27px;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.65))}
+.canon-spine-rule{display:none}
+html.home-style-canon .canon-spine-rule,html.home-style-case .canon-spine-rule{
+ display:block;position:absolute;left:7px;right:7px;height:5px;
+ border-top:1.6px solid rgba(240,212,142,.95);border-bottom:1px solid rgba(240,212,142,.75);
+ box-shadow:0 1px 2px rgba(0,0,0,.45)}
+html.home-style-canon .canon-spine-rule-top,html.home-style-case .canon-spine-rule-top{top:47px}
+html.home-style-canon .canon-spine-rule-bottom,html.home-style-case .canon-spine-rule-bottom{bottom:16px}
+/* 文字層：金字凹印 */
+html.home-style-canon .canon-spine-name,html.home-style-case .canon-spine-name{
+ color:#f2d98f;font-weight:700;letter-spacing:.3em;
+ text-shadow:0 1px 2px rgba(0,0,0,.8),0 -1px 0 rgba(255,244,200,.32),1px 0 1px rgba(0,0,0,.35)}
+html.home-style-canon .canon-spine.canon-spine-untranslated,html.home-style-case .canon-spine.canon-spine-untranslated{
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='90' height='90' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(90deg,rgba(122,90,52,.22),rgba(255,255,255,.42) 36%,rgba(122,90,52,.26)),linear-gradient(180deg,#f4e9cf,#dcc69c)!important;color:#4A3220!important}
+html.home-style-canon .canon-spine-untranslated .canon-spine-name,html.home-style-case .canon-spine-untranslated .canon-spine-name{color:#4A3220;text-shadow:0 1px 0 rgba(255,250,235,.65)}
+html.home-style-canon .canon-spine-untranslated .canon-spine-rule,html.home-style-case .canon-spine-untranslated .canon-spine-rule{border-color:rgba(138,101,53,.8)}
+html.home-style-canon .canon-shelf-arrow,html.home-style-case .canon-shelf-arrow{z-index:4;color:rgba(245,220,160,.9);text-shadow:0 1px 4px rgba(0,0,0,.8)}
