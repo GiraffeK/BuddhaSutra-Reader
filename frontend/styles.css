@@ -6063,3 +6063,15 @@ html.home-style-canon.canon-frame-cloud .canon-spine-rule,html.home-style-case.c
 html.home-style-canon.canon-frame-cloud .canon-spine:not(.canon-spine-untranslated)::after,html.home-style-case.canon-frame-cloud .canon-spine:not(.canon-spine-untranslated)::after{display:none}
 html.home-style-canon.canon-frame-cloud .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-name{z-index:2}
 html.home-style-canon.canon-frame-cloud .canon-spine-wheel,html.home-style-case.canon-frame-cloud .canon-spine-wheel{z-index:2}
+
+/* Ver2.249 雲包版書頁厚度修正（使用者 2026-12-30 14:59 認可模擬圖）：
+   Ver2.246 ::before 書頁橫紋邊 top:3px 內縮，被 SVG 裝飾層蓋住右段，
+   只剩左上角錯位小白塊。改書脊頂端全寬米白書頁側面：left/right 歸零
+   與書脊同寬、對齊鑲金邊、細密頁紋、圖層高於 SVG 金框；下緣金線收邊。
+   只作用雲包版；SVG金框雲紋、書名、法輪下段、立體感、坐層板、
+   左右填滿、書頂間距、雲霧、其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .canon-spine::before,html.home-style-case.canon-frame-cloud .canon-spine::before{
+ top:0;left:0;right:0;height:7px;z-index:3;border-radius:2px 3px 0 0;
+ background:repeating-linear-gradient(0deg,#f8efdb 0 1px,#e7d6ae 1px 2px,#f3e6c8 2px 3px);
+ border-bottom:1.5px solid rgba(201,162,75,.95);
+ box-shadow:inset 0 1px 0 rgba(255,252,240,.9),inset -6px 0 7px rgba(90,58,30,.28),0 2px 3px rgba(90,58,30,.30)}
