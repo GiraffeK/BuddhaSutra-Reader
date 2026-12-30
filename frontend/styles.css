@@ -6304,3 +6304,13 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-name{
    書頂頁紋貼布層（.canon-spine::before）整層移除；
    小法輪置書脊最上面、書名下移保留。只作用水彩/經函+雲包。 */
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine::before{content:none!important;display:none!important}
+
+/* Ver2.266 雲朵真正到繼續閱讀＋底色底圖對齊（使用者 2026-12-30 17:35）：
+   1 雲朵可見連貫涵蓋繼續閱讀：雲團加暖灰雲影提高對比、繼續閱讀面板
+     更透明透雲、雲團壓面板邊緣連貫。
+   2 底色與底圖對齊：整卡底色改與大圖邊緣同色、background-clip/origin
+     border-box 貼滿框邊，邊界一致無錯位無色差帶。
+   只作用水彩/經函+雲包，原始不外溢。 */
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-view #homeResumeCard{background-color:#f4e7cb!important;background-clip:border-box!important;background-origin:border-box!important;border-color:rgba(201,162,75,.35)!important}
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-view #homeResumeCard::after{top:70%;background:radial-gradient(ellipse 58% 17% at 4% 10%,rgba(255,254,250,.99),rgba(255,254,250,0) 70%),radial-gradient(ellipse 54% 16% at 96% 18%,rgba(255,252,242,.98),rgba(255,252,242,0) 72%),radial-gradient(ellipse 62% 19% at 18% 38%,rgba(255,254,250,.97),rgba(255,254,250,0) 72%),radial-gradient(ellipse 58% 18% at 86% 52%,rgba(255,250,238,.96),rgba(255,250,238,0) 74%),radial-gradient(ellipse 72% 21% at 36% 76%,rgba(255,254,250,.98),rgba(255,254,250,0) 74%),radial-gradient(ellipse 66% 19% at 78% 92%,rgba(255,252,242,.97),rgba(255,252,242,0) 74%),radial-gradient(ellipse 52% 15% at 62% 30%,rgba(176,138,88,.72),rgba(198,160,105,0) 70%),radial-gradient(ellipse 48% 14% at 10% 60%,rgba(176,138,88,.66),rgba(198,160,105,0) 70%),radial-gradient(ellipse 50% 15% at 92% 78%,rgba(176,138,88,.62),rgba(198,160,105,0) 72%),radial-gradient(ellipse 46% 13% at 44% 56%,rgba(190,152,100,.58),rgba(205,170,115,0) 70%)}
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-resume-panel{background:radial-gradient(ellipse 72% 92% at 6% 0%,rgba(255,254,250,.88),rgba(255,254,250,0) 70%),radial-gradient(ellipse 68% 88% at 94% 100%,rgba(255,250,238,.86),rgba(255,250,238,0) 72%),radial-gradient(ellipse 58% 72% at 68% 8%,rgba(190,152,100,.55),rgba(205,170,115,0) 72%),linear-gradient(180deg,rgba(255,252,244,.58),rgba(250,240,220,.48))!important}
