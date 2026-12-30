@@ -5929,3 +5929,26 @@ html.home-style-canon.canon-frame-cloud .canon-spine-wheel,html.home-style-case.
 html.home-style-canon.canon-frame-cloud .canon-spine-rule-top,html.home-style-case.canon-frame-cloud .canon-spine-rule-top{top:33px}
 html.home-style-canon.canon-frame-cloud .canon-spine-rule-bottom,html.home-style-case.canon-frame-cloud .canon-spine-rule-bottom{bottom:12px}
 html.home-style-canon.canon-frame-cloud .canon-shelf-arrow,html.home-style-case.canon-frame-cloud .canon-shelf-arrow{top:58%}
+
+/* Ver2.240 雲包版「一道牆擋住經書」修正（使用者 2026-12-30 12:53-12:54）：
+   根因：書脊高度（約39.5cqw）小於書架開口全高，開口下半部露出底圖背牆，
+   書脊底邊齊切、經名下半像被牆遮住；前景光影層 ::after z-index:2 又在書脊（z:1）前面。
+   修正：書架區 padding 依底圖開口幾何（上緣285/900=31.7%、層板下88/900=9.8%），
+   書脊 height:100% 填滿開口全高、底部坐層板面；前景層降到書後（z:0）、書脊升前景（z:3），
+   牆/層板只在書後書下、不蓋書身。底圖等比、雲霧包覆、法輪正圓不變；其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .canon-shelf-wrap,html.home-style-case.canon-frame-cloud .canon-shelf-wrap{
+ padding:31.7% 16.5% 9.8%}
+html.home-style-canon.canon-frame-cloud .canon-shelf-wrap::after,html.home-style-case.canon-frame-cloud .canon-shelf-wrap::after{
+ z-index:0}
+html.home-style-canon.canon-frame-cloud .canon-spines,html.home-style-case.canon-frame-cloud .canon-spines{
+ position:relative;z-index:3;height:100%;align-items:stretch;padding:0}
+html.home-style-canon.canon-frame-cloud .canon-spine,html.home-style-case.canon-frame-cloud .canon-spine,
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+1),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+1),
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+2),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+2),
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+3),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+3),
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n){
+ height:100%;min-height:0;max-height:none;padding:36px 0 20px;font-size:11px;line-height:1.15}
+html.home-style-canon.canon-frame-cloud .canon-spine-wheel,html.home-style-case.canon-frame-cloud .canon-spine-wheel{
+ top:6px;width:18px;height:18px}
+html.home-style-canon.canon-frame-cloud .canon-spine-rule-top,html.home-style-case.canon-frame-cloud .canon-spine-rule-top{top:29px}
+html.home-style-canon.canon-frame-cloud .canon-spine-rule-bottom,html.home-style-case.canon-frame-cloud .canon-spine-rule-bottom{bottom:10px}
