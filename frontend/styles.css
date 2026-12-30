@@ -6340,3 +6340,13 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-resume-panel
  border-color:rgba(201,162,75,.35)!important;box-shadow:none!important}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine::before{content:none!important;display:none!important}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-head{margin:12px 14px -34px}
+
+/* Ver2.268 附圖為準（使用者 2026-12-30 17:50 附圖 Ver2.260）：
+   經書下木板不要忘——書底一條淺木底板承載經書（圖紙上疊木板，
+   非拼湊割線）；經書加高、上緣離書架頂板距離依附圖比例。 */
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spines{top:32%}
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-wrap::before{
+ content:""!important;display:block!important;position:absolute;left:8%;right:8%;
+ bottom:calc(9.9% - 13px);height:15px;z-index:3;pointer-events:none;
+ background:linear-gradient(180deg,#f0d2a0 0,#dfb87e 30%,#c99a5e 68%,#a87a44 100%)!important;
+ border-radius:3px;box-shadow:0 5px 9px rgba(90,58,30,.30),inset 0 1px 0 rgba(255,248,228,.95),inset 0 -2px 3px rgba(90,58,30,.30)}
