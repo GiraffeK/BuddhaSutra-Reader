@@ -6119,7 +6119,7 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-name,
  top:19px;letter-spacing:.01em;line-height:1.0;max-height:calc(100% - 64px)}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-s .canon-spine-name,html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-s .canon-spine-name{font-size:6.1cqw!important}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-m .canon-spine-name,html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-m .canon-spine-name{font-size:5.0cqw!important}
-html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-l .canon-spine-name,html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-l .canon-spine-name{font-size:4.0cqw!important}
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-l .canon-spine-name,html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-l .canon-spine-name{font-size:4.4cqw!important}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-xl .canon-spine-name,html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-xl .canon-spine-name{font-size:3.3cqw!important}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-xxl .canon-spine-name,html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-xxl .canon-spine-name{font-size:2.7cqw!important}
 
@@ -6350,3 +6350,14 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-wrap:
  bottom:calc(9.9% - 13px);height:15px;z-index:3;pointer-events:none;
  background:linear-gradient(180deg,#f0d2a0 0,#dfb87e 30%,#c99a5e 68%,#a87a44 100%)!important;
  border-radius:3px;box-shadow:0 5px 9px rgba(90,58,30,.30),inset 0 1px 0 rgba(255,248,228,.95),inset 0 -2px 3px rgba(90,58,30,.30)}
+
+/* Ver2.269 書名字再大＋書脊下方 SVG 只留一個（使用者 2026-12-30 19:12）：
+   書名五級再放大（長經名加最多，清楚可讀不溢出）；書脊下方裝飾
+   去掉上兩排雲紋，只留最下菱紋一排（app.js ornament 已移除）；
+   小法輪書脊最上面保留。只作用水彩/經函+雲包，原始不外溢。 */
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-name{top:32px;max-height:calc(100% - 42px)}
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-s .canon-spine-name{font-size:8.4cqw!important}
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-m .canon-spine-name{font-size:7.0cqw!important}
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-l .canon-spine-name{font-size:5.6cqw!important}
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-xl .canon-spine-name{font-size:4.4cqw!important}
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-xxl .canon-spine-name{font-size:3.4cqw!important}
