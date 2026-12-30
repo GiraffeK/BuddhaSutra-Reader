@@ -6095,3 +6095,18 @@ html.home-style-canon.canon-frame-cloud .canon-spine::before,html.home-style-cas
    坐層板左右填滿、書頂間距、其他三案不動。 */
 html.home-style-canon.canon-frame-cloud .canon-spine::before,html.home-style-case.canon-frame-cloud .canon-spine::before{
  transform:none;width:100%;left:0;right:0;writing-mode:horizontal-tb}
+
+/* Ver2.253 雲包版書頂兩問題修正（使用者 2026-12-30 16:11 確認）：
+   1 黑點：淡色未譯小圓點（.canon-spine-untranslated::after）落在書頁層上像釘子，
+     雲包版拿掉（淡色書脊本身已表未譯）；其他三案小圓點保留原樣。
+   2 白帽子：書頁原為全寬橫紋＋外投影，像帽子蓋書脊。改真書頁側面：
+     頁塊內縮於鑲金邊內（左右各留封面厚度）、直向細密頁紋（頁與頁並排）、
+     無帽檐外凸、無外投影，下緣金線與書脊自然銜接。只作用雲包版。 */
+html.home-style-canon.canon-frame-cloud .canon-spine-untranslated::after,html.home-style-case.canon-frame-cloud .canon-spine-untranslated::after{
+ content:none;display:none}
+html.home-style-canon.canon-frame-cloud .canon-spine::before,html.home-style-case.canon-frame-cloud .canon-spine::before{
+ top:3px;left:3px;right:3px;width:auto;height:10px;border-radius:1px 1px 0 0;
+ background:linear-gradient(90deg,rgba(90,58,30,.16),rgba(255,252,240,0) 30%,rgba(90,58,30,.20) 96%),repeating-linear-gradient(90deg,#f7edd3 0 1px,#e0cb9e 1px 2px,#f2e4c4 2px 3px);
+ border-left:1px solid rgba(201,162,75,.75);border-right:1px solid rgba(201,162,75,.75);
+ border-bottom:1px solid rgba(201,162,75,.9);
+ box-shadow:inset 0 1px 0 rgba(255,252,240,.85),inset 0 -2px 3px rgba(90,58,30,.18)}
