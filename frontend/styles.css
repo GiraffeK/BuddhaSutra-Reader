@@ -6361,16 +6361,3 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-m
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-l .canon-spine-name{font-size:5.6cqw!important}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-xl .canon-spine-name{font-size:4.4cqw!important}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-xxl .canon-spine-name{font-size:3.4cqw!important}
-
-/* Ver2.270 經書上緣離書架頂距離拉近（使用者 2026-12-30 19:18 紅箭頭）：
-   書列 top 32%->22%，書上移拉長、書底坐木板不變，紅箭頭空白縮小。
-   只作用水彩/經函+雲包，原始不外溢。 */
-html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spines{top:22%}
-
-/* Ver2.271 書底木板跟著上移（使用者 2026-12-30 21:38）：
-   Ver2.270 書列 top 32%->22%（上移 10 個百分點）但書底木板沒跟上。
-   整排書加木板一起再上移同樣距離：書列 top 22%->12%、bottom 9.9%->19.9%，
-   木板 bottom calc(9.9% - 13px)->calc(19.9% - 13px)。
-   書高不變、書坐木板關係不變。只作用水彩/經函+雲包，原始不外溢。 */
-html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spines{top:12%;bottom:19.9%}
-html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-wrap::before{bottom:calc(19.9% - 13px)}
