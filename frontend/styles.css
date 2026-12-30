@@ -5706,3 +5706,6 @@ html.home-style-canon .home-resume-head .home-go-btn,html.home-style-case .home-
 /* Ver2.227 淡色書脊字加深明顯：未譯淡底保留，字改深棕粗體（使用者 2026-12-29 字不明顯） */
 html.home-style-canon .canon-spine.canon-spine-untranslated,html.home-style-case .canon-spine.canon-spine-untranslated,.canon-spine.canon-spine-untranslated{color:#4A3220!important;font-weight:700;text-shadow:0 1px 0 rgba(255,248,230,.65)}
 html.home-style-canon .canon-spine-untranslated .canon-spine-name,html.home-style-case .canon-spine-untranslated .canon-spine-name{color:#4A3220}
+
+/* Ver2.230 經函風格祈請卡換小和尚側面合掌整卡底圖：只經函，水彩/原始不動（使用者 2026-12-30） */
+html.home-style-case .home-view .home-card.home-prayer-card{background-image:var(--home-prayer-case-bg,none);background-size:100% 100%;background-position:center;background-repeat:no-repeat}
