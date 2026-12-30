@@ -5860,3 +5860,22 @@ html.home-style-canon[class*="canon-frame-"] .canon-shelf-wrap::after,html.home-
 html.home-style-canon[class*="canon-frame-"] .canon-spines,html.home-style-case[class*="canon-frame-"] .canon-spines{padding-bottom:0}
 html.home-style-canon[class*="canon-frame-"] .canon-spine,html.home-style-case[class*="canon-frame-"] .canon-spine{
  box-shadow:inset 6px 0 9px rgba(255,244,210,.20),inset -8px 0 12px rgba(0,0,0,.48),inset 0 3px 0 rgba(255,240,200,.42),inset 0 -12px 14px rgba(0,0,0,.40),5px 5px 10px rgba(0,0,0,.45),0 10px 8px -4px rgba(30,17,8,.75)}
+
+/* Ver2.237 雲包版升級（使用者參考圖目標）：整卡雲氣山水底圖（淺木書架嵌雲中、架頂完整香爐裊煙＋法輪擺件、無文字無書脊），
+   書脊疊加對齊書架開口層板；無切線、香爐完整、書架感明確。其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .home-view #homeResumeCard,html.home-style-case.canon-frame-cloud .home-view #homeResumeCard{
+ background-image:var(--canon-frame-cloud-bg,linear-gradient(180deg,#fdf8ea,#efe0c2));
+ background-size:100% 100%;background-position:center;border-radius:26px}
+html.home-style-canon.canon-frame-cloud .canon-shelf-wrap,html.home-style-case.canon-frame-cloud .canon-shelf-wrap{
+ margin-top:0;padding:215px 26px 30px;background:none;-webkit-mask-image:none;mask-image:none;box-shadow:none!important}
+html.home-style-canon.canon-frame-cloud .canon-shelf-wrap::after,html.home-style-case.canon-frame-cloud .canon-shelf-wrap::after{
+ background:radial-gradient(ellipse 72% 40% at 50% 0%,rgba(255,240,210,.22),rgba(255,240,210,0) 62%);-webkit-mask-image:none;mask-image:none}
+html.home-style-canon.canon-frame-cloud .canon-spines,html.home-style-case.canon-frame-cloud .canon-spines{padding:0 6px}
+html.home-style-canon.canon-frame-cloud .canon-spine,html.home-style-case.canon-frame-cloud .canon-spine{
+ box-shadow:inset 6px 0 9px rgba(255,250,235,.35),inset -8px 0 12px rgba(90,58,30,.28),inset 0 3px 0 rgba(255,252,240,.5),3px 4px 8px rgba(90,58,30,.30),0 8px 7px -4px rgba(90,58,30,.45)}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+1),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+1){background:linear-gradient(90deg,rgba(90,58,30,.18),rgba(255,255,255,.28) 34%,rgba(90,58,30,.22)),linear-gradient(180deg,#a8bfa5,#7d9a7c)}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+2),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+2){background:linear-gradient(90deg,rgba(90,58,30,.18),rgba(255,255,255,.28) 34%,rgba(90,58,30,.22)),linear-gradient(180deg,#d98a68,#b85c3a)}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+3),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+3){background:linear-gradient(90deg,rgba(90,58,30,.15),rgba(255,255,255,.32) 34%,rgba(90,58,30,.18)),linear-gradient(180deg,#ecd9ae,#d3b57e)}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n){background:linear-gradient(90deg,rgba(90,58,30,.18),rgba(255,255,255,.26) 34%,rgba(90,58,30,.22)),linear-gradient(180deg,#c9a877,#a37f4e)}
+html.home-style-canon.canon-frame-cloud .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-name{color:#5a3a1e;text-shadow:0 1px 0 rgba(255,250,235,.7)}
+html.home-style-canon.canon-frame-cloud .canon-spine,html.home-style-case.canon-frame-cloud .canon-spine{width:54px;min-height:208px;max-height:220px}
