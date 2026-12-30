@@ -6226,3 +6226,16 @@ html.canon-frame-cloud .canon-shelf-foot{display:block!important;position:relati
 html.canon-frame-cloud .canon-spines{background:transparent!important;border:0!important;box-shadow:none!important}
 html.canon-frame-cloud .canon-shelf-title{color:#5a3a1e!important}
 html[class*="canon-frame-"] .canon-shelf-wrap{background-color:#f7ecd2}
+
+/* Ver2.259 黑底根治（最簡單方法）：整卡一層大圖（Ver2.256 內嵌 data URI 已驗
+   900x1750 完整無截斷），拿掉所有前景深色層——書架區 ::after 前景層
+   （櫃框柱/層板深色漸層＋羽化遮罩，弧形切線遮藏字來源）整層移除；
+   書架區透明無遮罩無內陰影；木層板 ::before 以 !important 強制顯示
+   （舊規則 html.home-style-canon/case .canon-shelf-wrap::before
+   content:none!important 把 Ver2.257 木層板殺掉，故 QA 無木層板）；
+   標題圖層最高。只作用雲包版，其他三案不動。 */
+html.canon-frame-cloud .canon-shelf-wrap::after{content:none!important;display:none!important}
+html.canon-frame-cloud .canon-shelf-wrap{background:transparent!important;background-image:none!important;box-shadow:none!important;border:0!important;-webkit-mask-image:none!important;mask-image:none!important}
+html.canon-frame-cloud .canon-shelf-wrap::before{content:""!important;display:block!important;position:absolute;left:10.5%;right:10.5%;bottom:calc(9.9% - 11px);height:11px;z-index:0;pointer-events:none;background:linear-gradient(180deg,#e8c491 0,#d9ae74 38%,#c1915a 72%,#a97a45 100%);border-radius:2px;box-shadow:0 3px 6px rgba(90,58,30,.35),inset 0 1px 0 rgba(255,246,224,.85)}
+html.canon-frame-cloud .canon-shelf-head{position:relative;z-index:6!important}
+html.canon-frame-cloud #homeResumeCard{background-color:#f6ead0!important}
