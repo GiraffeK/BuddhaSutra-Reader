@@ -5879,3 +5879,18 @@ html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+3),html.home-s
 html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n){background:linear-gradient(90deg,rgba(90,58,30,.18),rgba(255,255,255,.26) 34%,rgba(90,58,30,.22)),linear-gradient(180deg,#c9a877,#a37f4e)}
 html.home-style-canon.canon-frame-cloud .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-name{color:#5a3a1e;text-shadow:0 1px 0 rgba(255,250,235,.7)}
 html.home-style-canon.canon-frame-cloud .canon-spine,html.home-style-case.canon-frame-cloud .canon-spine{width:54px;min-height:208px;max-height:220px}
+
+/* Ver2.238 雲包版修正（使用者 2026-12-30 截圖）：書架上空白太多、書下無層架。
+   根因：底圖整卡 100% 拉長（含提示與繼續閱讀），層板被推到卡片底部、櫃柱貫穿。
+   修正：底圖只鋪書架區（canon-shelf-wrap），上方雲氣區已在資產內壓縮；
+   書脊頂對齊櫃口、底坐在底圖淺木層板上（層板前緣＋板身＋接觸陰影），
+   提示與繼續閱讀回到正常位置、不被櫃柱貫穿。其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .home-view #homeResumeCard,html.home-style-case.canon-frame-cloud .home-view #homeResumeCard{
+ background-image:linear-gradient(180deg,#fdf8ea,#f7ecd2);background-size:auto;border-radius:26px}
+html.home-style-canon.canon-frame-cloud .canon-shelf-wrap,html.home-style-case.canon-frame-cloud .canon-shelf-wrap{
+ margin-top:2px;padding:92px 26px 33px;border-radius:20px;
+ background-image:var(--canon-frame-cloud-bg,linear-gradient(180deg,#fdf8ea,#efe0c2));
+ background-size:100% 100%;background-position:center;
+ -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+ mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+ box-shadow:none!important}
