@@ -6025,3 +6025,18 @@ html.home-style-canon.canon-frame-cloud .canon-spine-len-m .canon-spine-name,htm
 html.home-style-canon.canon-frame-cloud .canon-spine-len-l .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-l .canon-spine-name{font-size:3.4cqw!important}
 html.home-style-canon.canon-frame-cloud .canon-spine-len-xl .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-xl .canon-spine-name{font-size:2.9cqw!important}
 html.home-style-canon.canon-frame-cloud .canon-spine-len-xxl .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-xxl .canon-spine-name{font-size:2.5cqw!important}
+
+/* Ver2.246 雲包版經書立體感修正（使用者 2026-12-30 14:19：像一片薄板在書架背板上，沒有放書本的感覺）：
+   1 書底坐實層板：書列下距 11.8%->9.9%、書列底部內距歸零，消除書底與層板間距。
+   2 立體感：書脊右側厚度邊（實色偏移陰影）＋背板投影（右下大範圍柔影，書與背板拉開距離）＋
+     書背弧度光影加強（左亮右暗）＋書底接觸陰影（底部深影貼層板）＋書頂書頁厚度（::before 書頁橫紋）。
+   只作用雲包版；雲霧、飾板、鑲金邊、書頂間距、書名可讀、法輪下段、其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .canon-spines,html.home-style-case.canon-frame-cloud .canon-spines{
+ bottom:9.9%;padding-bottom:0;gap:3px}
+html.home-style-canon.canon-frame-cloud .canon-spine,html.home-style-case.canon-frame-cloud .canon-spine{
+ border-radius:2px 3px 2px 2px;
+ box-shadow:inset 0 0 0 1px rgba(240,214,150,.45),inset 7px 0 9px rgba(255,250,235,.30),inset -8px 0 11px rgba(90,58,30,.42),inset 0 -12px 12px rgba(90,58,30,.30),3px 0 0 rgba(122,90,52,.55),5px 3px 7px rgba(90,58,30,.38),9px 10px 16px rgba(90,58,30,.34),0 7px 6px -3px rgba(60,38,18,.62)}
+html.home-style-canon.canon-frame-cloud .canon-spine::before,html.home-style-case.canon-frame-cloud .canon-spine::before{
+ content:"";position:absolute;top:3px;left:2px;right:2px;height:5px;pointer-events:none;z-index:1;
+ background:repeating-linear-gradient(0deg,#f6ead0 0 1px,#e2cfa4 1px 2px);
+ border-bottom:1px solid rgba(201,162,75,.85);box-shadow:0 2px 3px rgba(90,58,30,.35)}
