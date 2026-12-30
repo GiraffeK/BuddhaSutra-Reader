@@ -5833,3 +5833,30 @@ html.home-style-canon.canon-frame-cloud .home-view #homeResumeCard,html.home-sty
 html.canon-frame-cloud .canon-shelf-wrap{border-radius:24px;
  box-shadow:inset 0 0 34px 10px rgba(255,253,248,.55)!important}
 html.canon-frame-cloud .canon-shelf-title{color:#5a3a1e;text-shadow:0 1px 8px rgba(255,255,255,.95)}
+
+/* Ver2.236 藏經閣切線/書架感/香爐修正（使用者 2026-12-30 紅箭頭）：
+   1 消除切線：書櫃區不另貼底圖、不留內陰影矩形邊界，櫃內景深以羽化遮罩漸入整卡底圖
+   2 恢復書架感：左右櫃框柱、上下層板、櫃內側壁陰影、書脊站層板接觸陰影
+   3 香爐拿掉（資產截半，不完整呈現不如不放）。四案共同，雲包為主。 */
+html.home-style-canon .canon-shelf-wrap::before,html.home-style-case .canon-shelf-wrap::before{content:none!important;display:none!important}
+html.home-style-canon[class*="canon-frame-"] .canon-shelf-wrap,html.home-style-case[class*="canon-frame-"] .canon-shelf-wrap{
+ margin-top:10px;padding:26px 14px 34px;border:0!important;border-radius:18px;
+ background:
+  linear-gradient(180deg,rgba(255,251,240,0) 0,rgba(74,44,23,.14) 54px,rgba(74,44,23,.20) 70%,rgba(58,36,18,.30) 100%),
+  linear-gradient(90deg,rgba(58,36,18,.34) 0,rgba(58,36,18,0) 34px,rgba(58,36,18,0) calc(100% - 34px),rgba(58,36,18,.34) 100%);
+ -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 44px,#000 calc(100% - 10px),transparent 100%);
+ mask-image:linear-gradient(180deg,transparent 0,#000 44px,#000 calc(100% - 10px),transparent 100%);
+ box-shadow:none!important}
+/* 櫃框柱＋上下層板（前景層，羽化頂緣無切線） */
+html.home-style-canon[class*="canon-frame-"] .canon-shelf-wrap::after,html.home-style-case[class*="canon-frame-"] .canon-shelf-wrap::after{
+ content:"";position:absolute;inset:0;border-radius:18px;pointer-events:none;z-index:2;
+ background:
+  linear-gradient(180deg,rgba(255,214,140,.26),rgba(255,214,140,0) 34%),
+  linear-gradient(90deg,rgba(90,58,30,.85) 0 9px,rgba(160,116,66,.55) 9px 11px,rgba(90,58,30,0) 26px,rgba(90,58,30,0) calc(100% - 26px),rgba(160,116,66,.55) calc(100% - 11px) calc(100% - 9px),rgba(90,58,30,.85) calc(100% - 9px) 100%),
+  linear-gradient(180deg,rgba(90,58,30,0) calc(100% - 34px),rgba(196,152,96,.9) calc(100% - 33px),rgba(122,84,44,.95) calc(100% - 30px),rgba(74,44,23,.98) calc(100% - 12px),rgba(46,28,14,.98) 100%);
+ -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 40px);
+ mask-image:linear-gradient(180deg,transparent 0,#000 40px)}
+/* 書脊站上層板：接觸陰影＋底部對齊層板面 */
+html.home-style-canon[class*="canon-frame-"] .canon-spines,html.home-style-case[class*="canon-frame-"] .canon-spines{padding-bottom:0}
+html.home-style-canon[class*="canon-frame-"] .canon-spine,html.home-style-case[class*="canon-frame-"] .canon-spine{
+ box-shadow:inset 6px 0 9px rgba(255,244,210,.20),inset -8px 0 12px rgba(0,0,0,.48),inset 0 3px 0 rgba(255,240,200,.42),inset 0 -12px 14px rgba(0,0,0,.40),5px 5px 10px rgba(0,0,0,.45),0 10px 8px -4px rgba(30,17,8,.75)}
