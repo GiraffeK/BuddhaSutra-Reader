@@ -5894,3 +5894,38 @@ html.home-style-canon.canon-frame-cloud .canon-shelf-wrap,html.home-style-case.c
  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
  mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
  box-shadow:none!important}
+
+/* Ver2.239 雲包版回 Ver2.237 雲霧包覆＋三修正（使用者 2026-12-30 12:45-12:48）：
+   根因確認：Ver2.237 底圖 900x808 被 background-size:100% 100% 鋪滿整卡（卡高約兩倍圖高），
+   垂直拉長約兩倍——法輪變橢圓、藏經閣字樣與香爐之間空白過大。
+   修正：底圖不換、只裁掉上方空白天空（900x748），書架區以 aspect-ratio:900/748 等比呈現
+   （100% 100% 但容器與圖同比例，無拉伸，法輪正圓）；標題疊在雲氣上、香爐緊貼標題下；
+   書脊縮小塞入書架開口（開口 x 15.6%-84.4%、y 29.6%-86.6%），底部坐在底圖層板上。
+   其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .home-view #homeResumeCard,html.home-style-case.canon-frame-cloud .home-view #homeResumeCard{
+ background-image:linear-gradient(180deg,#fdf8ea,#f6ead0);background-size:auto;border-radius:26px}
+html.home-style-canon.canon-frame-cloud .canon-shelf-head,html.home-style-case.canon-frame-cloud .canon-shelf-head{
+ position:relative;z-index:3;margin-bottom:-50px;padding:2px 6px 0}
+html.home-style-canon.canon-frame-cloud .canon-shelf-wrap,html.home-style-case.canon-frame-cloud .canon-shelf-wrap{
+ container-type:inline-size;aspect-ratio:900/748;margin-top:0;
+ padding:32.8% 16.5% 0;border-radius:20px;
+ background-image:var(--canon-frame-cloud-bg,linear-gradient(180deg,#fdf8ea,#efe0c2));
+ background-size:100% 100%;background-position:center;background-repeat:no-repeat;
+ -webkit-mask-image:none;mask-image:none;box-shadow:none!important;overflow:hidden}
+html.home-style-canon.canon-frame-cloud .canon-shelf-wrap::after,html.home-style-case.canon-frame-cloud .canon-shelf-wrap::after{
+ background:radial-gradient(ellipse 72% 36% at 50% 0%,rgba(255,240,210,.18),rgba(255,240,210,0) 62%);
+ -webkit-mask-image:none;mask-image:none}
+html.home-style-canon.canon-frame-cloud .canon-spines,html.home-style-case.canon-frame-cloud .canon-spines{
+ padding:0;gap:5px;align-items:flex-end}
+html.home-style-canon.canon-frame-cloud .canon-spine,html.home-style-case.canon-frame-cloud .canon-spine{
+ width:40px;width:11.5cqw;height:132px;height:39.5cqw;min-height:0;max-height:none;
+ padding:40px 0 24px;font-size:11.5px}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+1),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+1){height:128px;height:38.2cqw;min-height:0}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+2),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+2){height:134px;height:40cqw;min-height:0}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+3),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+3){height:126px;height:37.6cqw;min-height:0}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n){height:131px;height:39cqw;min-height:0}
+html.home-style-canon.canon-frame-cloud .canon-spine-wheel,html.home-style-case.canon-frame-cloud .canon-spine-wheel{
+ top:8px;width:20px;height:20px}
+html.home-style-canon.canon-frame-cloud .canon-spine-rule-top,html.home-style-case.canon-frame-cloud .canon-spine-rule-top{top:33px}
+html.home-style-canon.canon-frame-cloud .canon-spine-rule-bottom,html.home-style-case.canon-frame-cloud .canon-spine-rule-bottom{bottom:12px}
+html.home-style-canon.canon-frame-cloud .canon-shelf-arrow,html.home-style-case.canon-frame-cloud .canon-shelf-arrow{top:58%}
