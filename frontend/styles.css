@@ -6145,3 +6145,41 @@ html.home-style-canon.canon-frame-cloud .home-resume-panel,html.home-style-case.
 html.home-style-canon.canon-frame-cloud .home-resume-strip,html.home-style-case.canon-frame-cloud .home-resume-strip{
  background:linear-gradient(100deg,rgba(255,251,242,.78) 55%,rgba(246,231,205,.62));
  -webkit-backdrop-filter:blur(3px) saturate(1.05);backdrop-filter:blur(3px) saturate(1.05)}
+
+/* Ver2.255 雲包版三修正（使用者 2026-12-30 16:23「26部已譯不用掛號，底圖亂七八糟」）：
+   1 標題括號拿掉（app.js/index.html），小字「26部已譯」。
+   2 底圖整理：整卡不再鋪含書架的雲圖（繼續閱讀區透出書架殘影）；
+     改乾淨雲霧漸層（宣紙＋柔和雲團）涵蓋繼續閱讀，書架區底圖不動、
+     底緣羽化銜接，雲霧連貫無殘影無切線。
+   3 資產備援不黑底：書架區與整卡明定淺色 background-color，
+     資產未到/解碼失敗時是宣紙淺色，永不露出舊深色櫃體底。
+   只作用雲包版；黑點消失、書頁真側面、書名放大、坐層板左右填滿、
+   書頂間距、經書可滑可點、原始風格、其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .home-view #homeResumeCard,html.home-style-case.canon-frame-cloud .home-view #homeResumeCard{
+ background-color:#fdf8ea;
+ background-image:
+  radial-gradient(ellipse 62% 26% at 18% 88%,rgba(255,253,248,.95),rgba(255,253,248,0) 70%),
+  radial-gradient(ellipse 58% 24% at 84% 94%,rgba(255,246,230,.92),rgba(255,246,230,0) 72%),
+  radial-gradient(ellipse 46% 18% at 55% 76%,rgba(255,250,238,.75),rgba(255,250,238,0) 70%),
+  linear-gradient(180deg,#fdf8ea 0,#fdf6e4 58%,#f8ecd2 100%);
+ background-size:100% 100%;background-position:center;background-repeat:no-repeat}
+html.home-style-canon.canon-frame-cloud .canon-shelf-wrap,html.home-style-case.canon-frame-cloud .canon-shelf-wrap{
+ background-color:#f7ecd2}
+html.home-style-canon.canon-frame-cloud .canon-shelf-sub,html.home-style-case.canon-frame-cloud .canon-shelf-sub{
+ background:none;border:0;padding:0}
+
+/* Ver2.255 一層大圖覆蓋（使用者 2026-12-30 16:24「一層大圖覆蓋藏經閣和繼續閱讀」）：
+   整卡只鋪一張大圖（900x1320：雲霧書架香爐法輪＋下延雲霧涵蓋繼續閱讀，
+   無書架殘影、無切線），書架區透明不再另貼底圖；大圖寬對齊書架區
+   （卡內距12px），書脊幾何不動、坐層板左右填滿書頂間距保留。
+   標題去括號去藥丸框；資產未到時宣紙淺色備援不黑底。
+   只作用雲包版；原始風格、其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .home-view #homeResumeCard,html.home-style-case.canon-frame-cloud .home-view #homeResumeCard{
+ background-color:#f6ead0;
+ background-image:var(--canon-cloud-big-bg,linear-gradient(180deg,#fdf8ea,#f6ead0));
+ background-size:calc(100% - 24px) auto;background-position:12px 4px;background-repeat:no-repeat}
+html.home-style-canon.canon-frame-cloud .canon-shelf-head,html.home-style-case.canon-frame-cloud .canon-shelf-head{
+ height:42px}
+html.home-style-canon.canon-frame-cloud .canon-shelf-wrap,html.home-style-case.canon-frame-cloud .canon-shelf-wrap{
+ background-image:none;background-color:transparent;
+ -webkit-mask-image:none;mask-image:none}
