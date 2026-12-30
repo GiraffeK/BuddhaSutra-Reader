@@ -5929,3 +5929,21 @@ html.home-style-canon.canon-frame-cloud .canon-spine-wheel,html.home-style-case.
 html.home-style-canon.canon-frame-cloud .canon-spine-rule-top,html.home-style-case.canon-frame-cloud .canon-spine-rule-top{top:33px}
 html.home-style-canon.canon-frame-cloud .canon-spine-rule-bottom,html.home-style-case.canon-frame-cloud .canon-spine-rule-bottom{bottom:12px}
 html.home-style-canon.canon-frame-cloud .canon-shelf-arrow,html.home-style-case.canon-frame-cloud .canon-shelf-arrow{top:58%}
+
+/* Ver2.242 雲包版只移走擋經書的那道牆（使用者 2026-12-30 13:38 認可模擬圖，其餘不變）：
+   牆的成因：底圖書架開口上緣在圖高 285/748、層板面在 660/748，開口高 41.6%（以寬計）；
+   Ver2.239 書脊高僅 37.6-40cqw 且上距 32.8%，書底停在層板面上方，
+   開口下半露出底圖背牆（即那道牆），經名又因字距大被書脊下緣切掉。
+   只改雲包版三處：上距對齊開口上緣 31.7%、書脊高填滿開口至層板面 73.3%、
+   經名字級/字距收至全字可見。底圖、標題、雲朵、香爐法輪、書架框、書脊寬度顏色、
+   其他三案、原始風格、祈請卡、繼續閱讀、雲端目錄全部不動。 */
+html.home-style-canon.canon-frame-cloud .canon-shelf-wrap,html.home-style-case.canon-frame-cloud .canon-shelf-wrap{
+ padding-top:31.7%}
+html.home-style-canon.canon-frame-cloud .canon-spine,html.home-style-case.canon-frame-cloud .canon-spine{
+ height:41.3cqw;padding:34px 0 16px}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+1),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+1){height:40.9cqw}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+2),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+2){height:41.6cqw}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+3),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+3){height:40.6cqw}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n){height:41.3cqw}
+html.home-style-canon.canon-frame-cloud .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-name{
+ font-size:2.8cqw!important;letter-spacing:.02em}
