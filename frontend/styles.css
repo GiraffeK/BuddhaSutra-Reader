@@ -6361,3 +6361,11 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-m
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-l .canon-spine-name{font-size:5.6cqw!important}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-xl .canon-spine-name{font-size:4.4cqw!important}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-xxl .canon-spine-name{font-size:3.4cqw!important}
+
+/* Ver2.273 書本與書架距離移近、含底層木板一起移（使用者 2026-12-30 21:51）：
+   從 Ver2.272（=Ver2.269 位置）整排書加木板同距離上移 10 個百分點：
+   書列 top 32%->22%、bottom 9.9%->19.9%，木板 bottom
+   calc(9.9% - 13px)->calc(19.9% - 13px)。書高不變（書列高同為 58.1%）、
+   書坐木板關係不變。只作用水彩/經函+雲包，原始不外溢。 */
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spines{top:22%;bottom:19.9%}
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-wrap::before{bottom:calc(19.9% - 13px)}
