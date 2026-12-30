@@ -6049,3 +6049,17 @@ html.home-style-canon.canon-frame-cloud .canon-spine::before,html.home-style-cas
    飾板不被蓋、其他三案不動。 */
 html.home-style-canon.canon-frame-cloud .canon-spines,html.home-style-case.canon-frame-cloud .canon-spines{
  top:39.8%;left:14.5%;right:14.5%}
+
+/* Ver2.248 雲包版經書畫法優雅化（使用者 2026-12-30 14:40：發揮 SVG 的實力）：
+   書脊裝飾改 SVG 細線勾繪：雙線內框、四角雲紋卷草、上下燙金紋線＋菱紋、
+   法輪下段雲紋襯托；舊 CSS 金線與雲紋漸層在雲包版隱藏，由 SVG 取代。
+   書名大字、鑲金邊、立體感、坐層板、左右填滿、書頂間距保持不變。
+   只作用雲包版；其他三案 ornament 不顯示、原畫法不動。 */
+.canon-spine-ornament{display:none}
+html.home-style-canon.canon-frame-cloud .canon-spine-ornament,html.home-style-case.canon-frame-cloud .canon-spine-ornament{
+ display:block;position:absolute;inset:2px;width:calc(100% - 4px);height:calc(100% - 4px);
+ pointer-events:none;z-index:1;opacity:.92}
+html.home-style-canon.canon-frame-cloud .canon-spine-rule,html.home-style-case.canon-frame-cloud .canon-spine-rule{display:none}
+html.home-style-canon.canon-frame-cloud .canon-spine:not(.canon-spine-untranslated)::after,html.home-style-case.canon-frame-cloud .canon-spine:not(.canon-spine-untranslated)::after{display:none}
+html.home-style-canon.canon-frame-cloud .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-name{z-index:2}
+html.home-style-canon.canon-frame-cloud .canon-spine-wheel,html.home-style-case.canon-frame-cloud .canon-spine-wheel{z-index:2}
