@@ -5952,3 +5952,51 @@ html.home-style-canon.canon-frame-cloud .canon-spine-wheel,html.home-style-case.
  top:6px;width:18px;height:18px}
 html.home-style-canon.canon-frame-cloud .canon-spine-rule-top,html.home-style-case.canon-frame-cloud .canon-spine-rule-top{top:29px}
 html.home-style-canon.canon-frame-cloud .canon-spine-rule-bottom,html.home-style-case.canon-frame-cloud .canon-spine-rule-bottom{bottom:10px}
+
+/* Ver2.241 雲包版兩項修正（使用者 2026-12-30 12:59「1，2先處理」）：
+   1 經名排版：根因是書脊 text-align:center 在直書模式把經名垂直置中，
+     加上 letter-spacing:.3em 使經名擠到下半部並被切。改靠上排（法輪金線下方起）、
+     字距收至 .05em、字級依經名字數以 cqw 縮放，最長經名（13字）全字可見。
+   2 層板承載：底圖層板與雲氣同色看不出來，書下加一條可見淺木層板
+     （板面＋前緣＋陰影），書脊底部坐在板面上、不衝出書架底部。
+   其他不動：底圖等比雲霧包覆、法輪正圓、書脊塞入開口、其他三案。 */
+html.home-style-canon.canon-frame-cloud .canon-spine,html.home-style-case.canon-frame-cloud .canon-spine{
+ text-align:start;padding:32px 0 14px}
+html.home-style-canon.canon-frame-cloud .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-name{
+ letter-spacing:.05em;line-height:1}
+html.home-style-canon.canon-frame-cloud .canon-spine[data-name-len="1"] .canon-spine-name,
+html.home-style-canon.canon-frame-cloud .canon-spine[data-name-len="2"] .canon-spine-name,
+html.home-style-canon.canon-frame-cloud .canon-spine[data-name-len="3"] .canon-spine-name,
+html.home-style-canon.canon-frame-cloud .canon-spine[data-name-len="4"] .canon-spine-name,
+html.home-style-canon.canon-frame-cloud .canon-spine[data-name-len="5"] .canon-spine-name,
+html.home-style-case.canon-frame-cloud .canon-spine[data-name-len="1"] .canon-spine-name,
+html.home-style-case.canon-frame-cloud .canon-spine[data-name-len="2"] .canon-spine-name,
+html.home-style-case.canon-frame-cloud .canon-spine[data-name-len="3"] .canon-spine-name,
+html.home-style-case.canon-frame-cloud .canon-spine[data-name-len="4"] .canon-spine-name,
+html.home-style-case.canon-frame-cloud .canon-spine[data-name-len="5"] .canon-spine-name{font-size:3.9cqw!important}
+html.home-style-canon.canon-frame-cloud .canon-spine[data-name-len="6"] .canon-spine-name,
+html.home-style-canon.canon-frame-cloud .canon-spine[data-name-len="7"] .canon-spine-name,
+html.home-style-canon.canon-frame-cloud .canon-spine[data-name-len="8"] .canon-spine-name,
+html.home-style-case.canon-frame-cloud .canon-spine[data-name-len="6"] .canon-spine-name,
+html.home-style-case.canon-frame-cloud .canon-spine[data-name-len="7"] .canon-spine-name,
+html.home-style-case.canon-frame-cloud .canon-spine[data-name-len="8"] .canon-spine-name{font-size:3.05cqw!important}
+html.home-style-canon.canon-frame-cloud .canon-spine[data-name-len="9"] .canon-spine-name,
+html.home-style-canon.canon-frame-cloud .canon-spine[data-name-len="10"] .canon-spine-name,
+html.home-style-canon.canon-frame-cloud .canon-spine[data-name-len="11"] .canon-spine-name,
+html.home-style-case.canon-frame-cloud .canon-spine[data-name-len="9"] .canon-spine-name,
+html.home-style-case.canon-frame-cloud .canon-spine[data-name-len="10"] .canon-spine-name,
+html.home-style-case.canon-frame-cloud .canon-spine[data-name-len="11"] .canon-spine-name{font-size:2.35cqw!important}
+html.home-style-canon.canon-frame-cloud .canon-spine .canon-spine-name,
+html.home-style-case.canon-frame-cloud .canon-spine .canon-spine-name{font-size:1.95cqw!important}
+html.home-style-canon.canon-frame-cloud .canon-spine-wheel,html.home-style-case.canon-frame-cloud .canon-spine-wheel{
+ top:5px;width:16px;height:16px}
+html.home-style-canon.canon-frame-cloud .canon-spine-rule-top,html.home-style-case.canon-frame-cloud .canon-spine-rule-top{top:25px}
+html.home-style-canon.canon-frame-cloud .canon-spine-rule-bottom,html.home-style-case.canon-frame-cloud .canon-spine-rule-bottom{bottom:8px}
+html.home-style-canon.canon-frame-cloud .canon-spine-current,html.home-style-case.canon-frame-cloud .canon-spine-current{transform:none}
+/* 層板：書底在 wrap 高 88.2% 處（padding-bottom 9.8%W=11.8%H），板面貼書底 */
+html.home-style-canon.canon-frame-cloud .canon-shelf-wrap::before,html.home-style-case.canon-frame-cloud .canon-shelf-wrap::before{
+ content:""!important;display:block!important;position:absolute;left:12%;right:12%;
+ bottom:calc(11.8% - 15px);height:16px;z-index:4;pointer-events:none;border-radius:2px;
+ background:linear-gradient(180deg,#e8c491 0,#d9ae72 30%,#b98a52 78%,#9a6f3e 100%);
+ border-top:1px solid rgba(255,244,214,.9);
+ box-shadow:0 -2px 3px rgba(90,58,30,.28),0 5px 8px rgba(90,58,30,.35),inset 0 -3px 4px rgba(90,58,30,.35)}
