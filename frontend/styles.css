@@ -6122,3 +6122,26 @@ html.home-style-canon.canon-frame-cloud .canon-spine-len-m .canon-spine-name,htm
 html.home-style-canon.canon-frame-cloud .canon-spine-len-l .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-l .canon-spine-name{font-size:4.0cqw!important}
 html.home-style-canon.canon-frame-cloud .canon-spine-len-xl .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-xl .canon-spine-name{font-size:3.3cqw!important}
 html.home-style-canon.canon-frame-cloud .canon-spine-len-xxl .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-xxl .canon-spine-name{font-size:2.7cqw!important}
+
+/* Ver2.254 雲霧底圖涵蓋繼續閱讀（使用者 2026-12-30 16:18 認可模擬圖）：
+   祈請框整張圖紙方法：藏經閣到繼續閱讀同一卡一張雲圖紙連貫包覆——
+   整卡底層鋪同一雲圖資產（等比 100% auto、靠下，雲霧下延至繼續閱讀），
+   上半以宣紙漸層罩住不干擾書架幾何；書架區底圖不動（等比、坐層板），
+   只底緣 26px 羽化與整卡雲霧銜接、無邊界切線；提示與繼續閱讀疊在雲上，
+   繼續閱讀條半透明透雲、內容與接著讀可點保留。只作用雲包版
+   （水彩/經函）；原始風格、其他三案不動。黑點消失、書頁真側面、
+   書名放大、坐層板左右填滿、書頂間距、底圖資產載入修正全部保留。 */
+html.home-style-canon.canon-frame-cloud .home-view #homeResumeCard,html.home-style-case.canon-frame-cloud .home-view #homeResumeCard{
+ position:relative;isolation:isolate;overflow:hidden;
+ background-image:linear-gradient(180deg,#fdf8ea 0,#fdf8ea 50%,rgba(253,248,234,.62) 66%,rgba(253,248,234,.22) 82%,rgba(253,248,234,.10) 100%),var(--canon-frame-cloud-bg,linear-gradient(180deg,#fdf8ea,#efe0c2));
+ background-size:100% 100%,100% auto;background-position:center,center bottom;background-repeat:no-repeat}
+html.home-style-canon.canon-frame-cloud .canon-shelf-wrap,html.home-style-case.canon-frame-cloud .canon-shelf-wrap{
+ -webkit-mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - 26px),transparent 100%);
+ mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - 26px),transparent 100%)}
+html.home-style-canon.canon-frame-cloud .canon-shelf-foot,html.home-style-case.canon-frame-cloud .canon-shelf-foot{
+ position:relative;z-index:2;margin-top:-8px;text-shadow:0 1px 8px rgba(255,253,248,.95)}
+html.home-style-canon.canon-frame-cloud .home-resume-panel,html.home-style-case.canon-frame-cloud .home-resume-panel{
+ position:relative;z-index:2}
+html.home-style-canon.canon-frame-cloud .home-resume-strip,html.home-style-case.canon-frame-cloud .home-resume-strip{
+ background:linear-gradient(100deg,rgba(255,251,242,.78) 55%,rgba(246,231,205,.62));
+ -webkit-backdrop-filter:blur(3px) saturate(1.05);backdrop-filter:blur(3px) saturate(1.05)}
