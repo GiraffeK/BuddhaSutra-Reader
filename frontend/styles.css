@@ -6369,3 +6369,14 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-len-x
    書坐木板關係不變。只作用水彩/經函+雲包，原始不外溢。 */
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spines{top:22%;bottom:19.9%}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-wrap::before{bottom:calc(19.9% - 13px)}
+
+/* Ver2.274 有無第一次讀經提示經書高度一致（使用者 2026-12-30 22:10）：
+   根因：整卡大圖 background-size:100% 100% 隨卡高拉伸——有繼續閱讀
+   卡高 510、無繼續閱讀（第一次讀經提示）卡高 337，畫中書架被壓扁，
+   經書相對書架高度不一樣。修正：大圖高度改以卡寬比例固定
+   （140.9cqw＝510/362，有繼續閱讀時的原比例），靠上對齊；
+   書列與木板位置高度本就固定，兩情境畫面完全一致。
+   只作用水彩/經函+雲包，原始不外溢。 */
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-view .home-inner{container-type:inline-size}
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-view #homeResumeCard{
+ background-size:100% 140.9cqw!important;background-position:center top!important}
