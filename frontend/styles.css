@@ -5947,3 +5947,17 @@ html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+3),html.home-s
 html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n){height:41.3cqw}
 html.home-style-canon.canon-frame-cloud .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-name{
  font-size:2.8cqw!important;letter-spacing:.02em}
+
+/* Ver2.243 雲包版經書拉長坐層板（使用者 2026-12-30 13:45 截圖紅箭頭，其餘不變）：
+   Ver2.242 書脊以 cqw 定高，實機書底仍離層板一大段空白牆。
+   改以書架開口百分比定位：書列絕對定位於開口（上緣 285/748=38.1%、層板面 660/748，
+   下距 11.8%），書脊高 96-100% 填滿開口、書底坐層板面，不受 cqw 換算影響。
+   只作用雲包版；底圖、標題、雲朵、香爐法輪、書架框、書脊寬度顏色、其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .canon-spines,html.home-style-case.canon-frame-cloud .canon-spines{
+ position:absolute;top:38.1%;bottom:11.8%;left:16.5%;right:16.5%;align-items:flex-end}
+html.home-style-canon.canon-frame-cloud .canon-spine,html.home-style-case.canon-frame-cloud .canon-spine{
+ height:99%}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+1),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+1){height:97%}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+2),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+2){height:100%}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+3),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+3){height:96%}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n){height:99%}
