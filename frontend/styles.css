@@ -6075,3 +6075,14 @@ html.home-style-canon.canon-frame-cloud .canon-spine::before,html.home-style-cas
  background:repeating-linear-gradient(0deg,#f8efdb 0 1px,#e7d6ae 1px 2px,#f3e6c8 2px 3px);
  border-bottom:1.5px solid rgba(201,162,75,.95);
  box-shadow:inset 0 1px 0 rgba(255,252,240,.9),inset -6px 0 7px rgba(90,58,30,.28),0 2px 3px rgba(90,58,30,.30)}
+
+/* Ver2.251 雲包版書頁側面加厚（使用者 2026-12-30 15:34「加」）：
+   Ver2.249 書頂米白書頁側面 7px 太薄不明顯——加厚至 14px 明顯可見，
+   細密頁紋加深、金線收邊、同寬對齊鑲金邊。只作用雲包版；底圖資產
+   載入修正、雲霧書架香爐法輪、SVG金框、書名法輪、坐層板左右填滿、
+   書頂間距、其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .canon-spine::before,html.home-style-case.canon-frame-cloud .canon-spine::before{
+ height:14px;
+ background:repeating-linear-gradient(0deg,#faf2de 0 1.5px,#dcc493 1.5px 2.5px,#f3e6c8 2.5px 4px);
+ border-bottom:2px solid rgba(201,162,75,.95);
+ box-shadow:inset 0 1px 0 rgba(255,252,240,.95),inset -6px 0 7px rgba(90,58,30,.32),inset 0 -3px 4px rgba(90,58,30,.22),0 3px 4px rgba(90,58,30,.32)}
