@@ -6299,3 +6299,8 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-view #homeRe
    書名 top:17px->34px 下移讓位，佔比協調不擠。只作用水彩/經函+雲包。 */
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-wheel{top:13px!important;bottom:auto!important;left:50%;transform:translateX(-50%);width:13px!important;height:13px!important;opacity:.85}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine-name{top:34px;max-height:calc(100% - 48px)}
+
+/* Ver2.265 書脊最上面的貼布拿掉（使用者 2026-12-30 17:33）：
+   書頂頁紋貼布層（.canon-spine::before）整層移除；
+   小法輪置書脊最上面、書名下移保留。只作用水彩/經函+雲包。 */
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spine::before{content:none!important;display:none!important}
