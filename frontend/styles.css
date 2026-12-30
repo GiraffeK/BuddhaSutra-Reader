@@ -5799,58 +5799,37 @@ html.home-style-canon .canon-spine-untranslated .canon-spine-name,html.home-styl
 html.home-style-canon .canon-spine-untranslated .canon-spine-rule,html.home-style-case .canon-spine-untranslated .canon-spine-rule{border-color:rgba(138,101,53,.8)}
 html.home-style-canon .canon-shelf-arrow,html.home-style-case .canon-shelf-arrow{z-index:4;color:rgba(245,220,160,.9);text-shadow:0 1px 4px rgba(0,0,0,.8)}
 
-/* Ver2.234 藏經閣四種淺色外框（使用者 2026-12-30：顏色淺一點、ABC 都試、偏好設置切換＋雲包版）：
-   A 淺木一體 B 宣紙米漸層羽化 C 淺木匾額 D 雲包藏經閣（預設）。
-   只作用水彩/經函兩風格；書脊/SVG法輪/經序/滑動不變；油燈白邊以羽化遮罩＋multiply 去除。 */
+/* Ver2.235 藏經閣四種淺色外框 QA 修正：四案改真實質感底圖資產（雲氣/淺木/宣紙漸層/匾額），
+   不再純 CSS 漸層；移除 58% 淺化罩（洗掉布紋木紋的根因）；書櫃區透明讓整卡底圖一體貫穿。 */
 html.home-style-canon .canon-shelf-wrap::before,html.home-style-case .canon-shelf-wrap::before{
  mix-blend-mode:multiply;
  -webkit-mask-image:radial-gradient(ellipse 62% 72% at 50% 58%,#000 52%,transparent 78%);
  mask-image:radial-gradient(ellipse 62% 72% at 50% 58%,#000 52%,transparent 78%)}
-/* 四案共同淺化：櫃體底圖罩淺色暖光、陰影放輕、箭頭改棕金 */
+html.home-style-canon[class*="canon-frame-"] .home-view #homeResumeCard,html.home-style-case[class*="canon-frame-"] .home-view #homeResumeCard{
+ background-size:cover;background-position:center top;border:1px solid rgba(185,155,107,.45)}
 html.home-style-canon[class*="canon-frame-"] .canon-shelf-wrap,html.home-style-case[class*="canon-frame-"] .canon-shelf-wrap{
- background-image:linear-gradient(180deg,rgba(252,243,224,.58),rgba(252,243,224,.34) 42%,rgba(246,230,200,.42)),var(--canon-cabinet-bg,none);
- box-shadow:0 12px 26px rgba(122,90,52,.22),inset 0 0 0 1px rgba(201,162,75,.35)}
+ background-image:none;background-color:transparent;border:0!important;
+ box-shadow:inset 0 0 26px rgba(122,90,52,.18)}
 html.home-style-canon[class*="canon-frame-"] .canon-shelf-wrap::after,html.home-style-case[class*="canon-frame-"] .canon-shelf-wrap::after{
- background:radial-gradient(ellipse 72% 46% at 50% 0%,rgba(255,214,140,.42),rgba(255,214,140,0) 62%),
-  linear-gradient(180deg,rgba(255,250,238,.20),rgba(255,250,238,0) 30%,rgba(255,250,238,0) 78%,rgba(122,90,52,.16))}
-html.home-style-canon[class*="canon-frame-"] .canon-shelf-arrow,html.home-style-case[class*="canon-frame-"] .canon-shelf-arrow{color:rgba(122,74,34,.85);text-shadow:0 1px 3px rgba(255,250,238,.9)}
-/* A 淺木一體：整卡淺木漸層，標題與書櫃同色融合無邊界 */
+ background:radial-gradient(ellipse 72% 46% at 50% 0%,rgba(255,214,140,.30),rgba(255,214,140,0) 62%)}
+html.home-style-canon[class*="canon-frame-"] .canon-shelf-arrow,html.home-style-case[class*="canon-frame-"] .canon-shelf-arrow{color:rgba(122,74,34,.9);text-shadow:0 1px 3px rgba(255,250,238,.95)}
+/* A 淺木一體：真實淺木書櫃底圖 */
 html.home-style-canon.canon-frame-wood .home-view #homeResumeCard,html.home-style-case.canon-frame-wood .home-view #homeResumeCard{
- background:linear-gradient(180deg,#f3e2c2,#ecd7ae 46%,#e6cb9c);border:1px solid rgba(185,155,107,.55)}
-html.canon-frame-wood .canon-shelf-wrap{border:0!important;border-radius:16px}
+ background-image:var(--canon-frame-wood-bg,linear-gradient(180deg,#f3e2c2,#e6cb9c))}
+html.canon-frame-wood .canon-shelf-wrap{border-radius:16px}
 html.canon-frame-wood .canon-shelf-title{color:#5a3a1e}
-/* B 漸層羽化：宣紙米由上漸層羽化到淺木書櫃 */
+/* B 漸層羽化：真實宣紙漸層淺木底圖 */
 html.home-style-canon.canon-frame-fade .home-view #homeResumeCard,html.home-style-case.canon-frame-fade .home-view #homeResumeCard{
- background:linear-gradient(180deg,#fdf6e3 0%,#f7ead0 34%,#eed9b4 62%,#e6cb9c 100%);border:1px solid rgba(185,155,107,.45)}
-html.canon-frame-fade .canon-shelf-wrap{border:0!important;border-radius:18px;
- -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 34px,#000 calc(100% - 18px),transparent 100%);
- mask-image:linear-gradient(180deg,transparent 0,#000 34px,#000 calc(100% - 18px),transparent 100%)}
-/* C 木匾額：淺木匾額標題與書櫃一體 */
+ background-image:var(--canon-frame-fade-bg,linear-gradient(180deg,#fdf6e3,#e6cb9c))}
+html.canon-frame-fade .canon-shelf-wrap{border-radius:18px}
+/* C 木匾額：真實匾額書櫃底圖 */
 html.home-style-canon.canon-frame-plaque .home-view #homeResumeCard,html.home-style-case.canon-frame-plaque .home-view #homeResumeCard{
- background:linear-gradient(180deg,#f6e8cb,#ecd7ae);border:1px solid rgba(185,155,107,.55)}
-html.canon-frame-plaque .canon-shelf-head{
- background:linear-gradient(180deg,#e9d3a8,#dec08e);border:1.5px solid rgba(160,118,58,.65);
- border-radius:12px 12px 4px 4px;padding:10px 14px;box-shadow:inset 0 1px 0 rgba(255,250,238,.8),inset 0 -2px 5px rgba(122,90,52,.25)}
+ background-image:var(--canon-frame-plaque-bg,linear-gradient(180deg,#f6e8cb,#ecd7ae))}
 html.canon-frame-plaque .canon-shelf-title{color:#4a2f16;text-shadow:0 1px 0 rgba(255,250,238,.7)}
-html.canon-frame-plaque .canon-shelf-wrap{margin-top:14px!important;border:1.5px solid rgba(160,118,58,.5)!important;border-radius:4px 4px 14px 14px}
-/* D 雲包藏經閣：外層雲氣包住、雲紋漸層向內收進經書冊子 */
+html.canon-frame-plaque .canon-shelf-wrap{border-radius:4px 4px 14px 14px}
+/* D 雲包藏經閣：真實雲氣底圖，外層雲包住、漸層收進經書冊子 */
 html.home-style-canon.canon-frame-cloud .home-view #homeResumeCard,html.home-style-case.canon-frame-cloud .home-view #homeResumeCard{
- background:
-  radial-gradient(ellipse 46% 20% at 12% 4%,rgba(255,255,255,.98),rgba(255,255,255,0) 70%),
-  radial-gradient(ellipse 52% 22% at 88% 6%,rgba(255,255,255,.96),rgba(255,255,255,0) 72%),
-  radial-gradient(ellipse 40% 26% at 2% 52%,rgba(255,253,248,.94),rgba(255,253,248,0) 72%),
-  radial-gradient(ellipse 40% 26% at 98% 54%,rgba(255,253,248,.94),rgba(255,253,248,0) 72%),
-  radial-gradient(ellipse 58% 20% at 50% 100%,rgba(255,255,255,.97),rgba(255,255,255,0) 72%),
-  linear-gradient(180deg,#fdf8ea,#f6ead2 55%,#efe0c2);
- border:1px solid rgba(213,190,146,.5);border-radius:26px}
-html.canon-frame-cloud .canon-shelf-wrap{border:0!important;border-radius:24px;
- box-shadow:0 10px 24px rgba(122,90,52,.18),inset 0 0 34px 14px rgba(255,253,248,.75),inset 0 0 0 1px rgba(201,162,75,.3)!important}
-html.canon-frame-cloud .canon-shelf-wrap::after{
- background:
-  radial-gradient(ellipse 34% 30% at 0% 8%,rgba(255,255,255,.92),rgba(255,255,255,0) 70%),
-  radial-gradient(ellipse 34% 30% at 100% 10%,rgba(255,255,255,.9),rgba(255,255,255,0) 70%),
-  radial-gradient(ellipse 30% 44% at 0% 62%,rgba(255,253,248,.82),rgba(255,253,248,0) 72%),
-  radial-gradient(ellipse 30% 44% at 100% 64%,rgba(255,253,248,.82),rgba(255,253,248,0) 72%),
-  radial-gradient(ellipse 66% 26% at 50% 104%,rgba(255,255,255,.94),rgba(255,255,255,0) 72%),
-  radial-gradient(ellipse 72% 46% at 50% 0%,rgba(255,214,140,.36),rgba(255,214,140,0) 62%)}
+ background-image:var(--canon-frame-cloud-bg,linear-gradient(180deg,#fdf8ea,#efe0c2));border-radius:26px}
+html.canon-frame-cloud .canon-shelf-wrap{border-radius:24px;
+ box-shadow:inset 0 0 34px 10px rgba(255,253,248,.55)!important}
 html.canon-frame-cloud .canon-shelf-title{color:#5a3a1e;text-shadow:0 1px 8px rgba(255,255,255,.95)}
