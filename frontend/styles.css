@@ -6265,3 +6265,12 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-wrap:
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-view #homeResumeCard::before{background:radial-gradient(ellipse 68% 15% at 8% 62%,rgba(255,254,250,.98),rgba(255,254,250,0) 72%),radial-gradient(ellipse 64% 14% at 92% 68%,rgba(255,252,242,.97),rgba(255,252,242,0) 74%),radial-gradient(ellipse 76% 16% at 22% 78%,rgba(255,254,250,.98),rgba(255,254,250,0) 74%),radial-gradient(ellipse 70% 15% at 88% 86%,rgba(255,250,238,.97),rgba(255,250,238,0) 74%),radial-gradient(ellipse 82% 17% at 36% 97%,rgba(255,254,250,.99),rgba(255,254,250,0) 76%),radial-gradient(ellipse 76% 14% at 64% 73%,rgba(214,186,146,.55),rgba(214,186,146,0) 74%),radial-gradient(ellipse 60% 12% at 16% 90%,rgba(214,186,146,.50),rgba(214,186,146,0) 72%),radial-gradient(ellipse 64% 13% at 92% 96%,rgba(214,186,146,.48),rgba(214,186,146,0) 74%)}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-foot{margin:-22px 14px 0}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-resume-panel{margin:6px 14px 14px}
+
+/* Ver2.262 原始風格繼續閱讀右側裁切修正（使用者紅圈：接著讀/已讀%被切）：
+   根因進度條 min-width:120px＋卷句＋已讀三欄總寬超過卡內寬，右欄被擠出。
+   修正：中欄改 minmax(0,1fr)、進度條 min-width:0 可縮、右欄完整保留。 */
+html:not(.home-style-canon):not(.home-style-case) #homeResumeCard{max-width:100%;box-sizing:border-box;overflow:hidden}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-panel{grid-template-columns:minmax(0,auto) minmax(0,1fr) auto!important;max-width:100%;box-sizing:border-box}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-main .home-resume-bar{min-width:0!important;width:100%}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-where,html:not(.home-style-canon):not(.home-style-case) .home-resume-meta{min-width:0}
+html:not(.home-style-canon):not(.home-style-case) .home-resume-head .home-go-btn{max-width:100%;box-sizing:border-box}
