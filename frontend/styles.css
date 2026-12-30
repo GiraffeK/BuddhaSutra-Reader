@@ -6040,3 +6040,12 @@ html.home-style-canon.canon-frame-cloud .canon-spine::before,html.home-style-cas
  content:"";position:absolute;top:3px;left:2px;right:2px;height:5px;pointer-events:none;z-index:1;
  background:repeating-linear-gradient(0deg,#f6ead0 0 1px,#e2cfa4 1px 2px);
  border-bottom:1px solid rgba(201,162,75,.85);box-shadow:0 2px 3px rgba(90,58,30,.35)}
+
+/* Ver2.247 雲包版書列左右填滿（使用者 2026-12-30 14:39 紅箭頭確認）：
+   書列左右內縮 19% 使書與櫃柱間大片空白、書像縮在中間——左右拉開至 14.5%
+   填滿書架開口、貼近櫃柱。書頂間距保持：top 維持 39.8%（使用者已把經書
+   頂部高度往下拉、書頂與櫃頂留間距），不推回櫃頂；各書 margin-top 高低差不變。
+   只作用雲包版；立體感、坐層板、鑲金邊、書名可讀、法輪下段、雲霧、
+   飾板不被蓋、其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .canon-spines,html.home-style-case.canon-frame-cloud .canon-spines{
+ top:39.8%;left:14.5%;right:14.5%}
