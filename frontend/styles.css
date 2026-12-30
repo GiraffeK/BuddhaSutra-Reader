@@ -6086,3 +6086,12 @@ html.home-style-canon.canon-frame-cloud .canon-spine::before,html.home-style-cas
  background:repeating-linear-gradient(0deg,#faf2de 0 1.5px,#dcc493 1.5px 2.5px,#f3e6c8 2.5px 4px);
  border-bottom:2px solid rgba(201,162,75,.95);
  box-shadow:inset 0 1px 0 rgba(255,252,240,.95),inset -6px 0 7px rgba(90,58,30,.32),inset 0 -3px 4px rgba(90,58,30,.22),0 3px 4px rgba(90,58,30,.32)}
+
+/* Ver2.252 雲包版書頁全寬修正（使用者手機截圖：書頁只有左側小白塊）：
+   根因：舊 ::before 規則留 transform:translateX(-50%)，Ver2.246-251
+   改 left/right 全寬時未清除，書頁層被往左推半個書寬，只露左段。
+   修正：清除 transform、寬度明定 100%、直書改橫書，全寬對齊鑲金邊。
+   只作用雲包版；底圖、雲霧書架香爐法輪、SVG金框、書名法輪、
+   坐層板左右填滿、書頂間距、其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .canon-spine::before,html.home-style-case.canon-frame-cloud .canon-spine::before{
+ transform:none;width:100%;left:0;right:0;writing-mode:horizontal-tb}
