@@ -5987,3 +5987,41 @@ html.home-style-canon.canon-frame-cloud .canon-spine-rule-bottom,html.home-style
 html.home-style-canon.canon-frame-cloud .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-name{
  position:absolute;top:42px;left:50%;transform:translateX(-50%);z-index:2;
  max-height:calc(100% - 62px);overflow:hidden}
+
+/* Ver2.245 雲包版經書畫法修正（使用者 2026-12-30 14:09 附經書參考圖＋三紅框）：
+   1 最左框：光影前景層（::after z-index:2）蓋到書架飾板——降到書後 z-index:0，
+     書列左右內縮 16.5%->19% 避開櫃框飾板，飾板完整露出。
+   2 框2：經書上面一段白白——書脊頂部白高光改鑲金邊（金色頂邊＋金色內框線），
+     書頂留書頁厚度感的金邊，不再白段。
+   3 最右框：經書頂到天花板截頂——書列上緣 38.1%->39.8%、各書 margin-top 最小 5px，
+     書頂與櫃頂橫樑留間距；當前經取消上浮。
+   4 經書畫法如附圖：上下燙金紋線、書名大字居上段、法輪移下段、底部雲紋燙金。
+   5 書名太小：依經名字數分級放大（JS 加 canon-spine-len-* 類，只雲包版 CSS 使用）。
+   只作用雲包版；底圖雲霧、標題雲朵、香爐法輪、其他三案不動。 */
+html.home-style-canon.canon-frame-cloud .canon-shelf-wrap::after,html.home-style-case.canon-frame-cloud .canon-shelf-wrap::after{z-index:0}
+html.home-style-canon.canon-frame-cloud .canon-spines,html.home-style-case.canon-frame-cloud .canon-spines{
+ top:39.8%;left:19%;right:19%;z-index:1}
+html.home-style-canon.canon-frame-cloud .canon-spine,html.home-style-case.canon-frame-cloud .canon-spine{
+ margin-top:8px;border:1px solid rgba(201,162,75,.85);border-top:3px solid #c9a24b;border-radius:3px 3px 2px 2px;
+ box-shadow:inset 0 0 0 1px rgba(240,214,150,.45),inset 5px 0 8px rgba(255,250,235,.22),inset -6px 0 10px rgba(90,58,30,.30),inset 0 -10px 12px rgba(90,58,30,.22),3px 4px 8px rgba(90,58,30,.30),0 8px 7px -4px rgba(90,58,30,.45)}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+1),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+1){margin-top:11px}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+2),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+2){margin-top:5px}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n+3),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n+3){margin-top:13px}
+html.home-style-canon.canon-frame-cloud .canon-spine:nth-child(4n),html.home-style-case.canon-frame-cloud .canon-spine:nth-child(4n){margin-top:8px}
+html.home-style-canon.canon-frame-cloud .canon-spine-current,html.home-style-case.canon-frame-cloud .canon-spine-current{transform:none}
+html.home-style-canon.canon-frame-cloud .canon-spine::after,html.home-style-case.canon-frame-cloud .canon-spine::after{
+ content:"";position:absolute;left:3px;right:3px;bottom:16px;height:30px;pointer-events:none;z-index:1;
+ background:radial-gradient(ellipse 70% 42% at 30% 70%,rgba(240,214,150,.38),rgba(240,214,150,0) 70%),radial-gradient(ellipse 62% 38% at 72% 42%,rgba(240,214,150,.30),rgba(240,214,150,0) 70%)}
+html.home-style-canon.canon-frame-cloud .canon-spine-untranslated::after,html.home-style-case.canon-frame-cloud .canon-spine-untranslated::after{
+ content:"";position:absolute;top:5px;left:50%;transform:translateX(-50%);width:5px;height:5px;border-radius:50%;background:#7a5a34;z-index:3}
+html.home-style-canon.canon-frame-cloud .canon-spine-rule-top,html.home-style-case.canon-frame-cloud .canon-spine-rule-top{top:11px;left:5px;right:5px}
+html.home-style-canon.canon-frame-cloud .canon-spine-rule-bottom,html.home-style-case.canon-frame-cloud .canon-spine-rule-bottom{bottom:9px;left:5px;right:5px}
+html.home-style-canon.canon-frame-cloud .canon-spine-wheel,html.home-style-case.canon-frame-cloud .canon-spine-wheel{
+ top:auto;bottom:24px;width:22px;height:22px}
+html.home-style-canon.canon-frame-cloud .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-name{
+ top:22px;letter-spacing:.04em;line-height:1.08;max-height:calc(100% - 74px)}
+html.home-style-canon.canon-frame-cloud .canon-spine-len-s .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-s .canon-spine-name{font-size:5.1cqw!important}
+html.home-style-canon.canon-frame-cloud .canon-spine-len-m .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-m .canon-spine-name{font-size:4.2cqw!important}
+html.home-style-canon.canon-frame-cloud .canon-spine-len-l .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-l .canon-spine-name{font-size:3.4cqw!important}
+html.home-style-canon.canon-frame-cloud .canon-spine-len-xl .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-xl .canon-spine-name{font-size:2.9cqw!important}
+html.home-style-canon.canon-frame-cloud .canon-spine-len-xxl .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-xxl .canon-spine-name{font-size:2.5cqw!important}
