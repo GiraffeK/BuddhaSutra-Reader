@@ -6239,3 +6239,19 @@ html.canon-frame-cloud .canon-shelf-wrap{background:transparent!important;backgr
 html.canon-frame-cloud .canon-shelf-wrap::before{content:""!important;display:block!important;position:absolute;left:10.5%;right:10.5%;bottom:calc(9.9% - 11px);height:11px;z-index:0;pointer-events:none;background:linear-gradient(180deg,#e8c491 0,#d9ae74 38%,#c1915a 72%,#a97a45 100%);border-radius:2px;box-shadow:0 3px 6px rgba(90,58,30,.35),inset 0 1px 0 rgba(255,246,224,.85)}
 html.canon-frame-cloud .canon-shelf-head{position:relative;z-index:6!important}
 html.canon-frame-cloud #homeResumeCard{background-color:#f6ead0!important}
+
+/* Ver2.260 底圖加框對齊＋書架底板＋雲霧到繼續閱讀（使用者 2026-12-30 16:55-16:57）：
+   1 框與圖對齊：就用底圖加框——卡片內距歸零、大圖貼滿框邊
+     （background-origin:border-box、100% auto、0 0），圖邊＝框邊不錯位；
+     內容（標題/提示/繼續閱讀）改以 margin 內縮。
+   2 書架底板：::before 前緣木板強制顯示（解除舊 mask/mix-blend 淡化、
+     圖層在書前、加厚加深），經書坐底板不再浮雲霧。
+   3 雲霧到繼續閱讀：整卡下段雲團層（::before）涵蓋提示與繼續閱讀全段。
+   只作用雲包版；其他三案、原始風格其他外框不動。 */
+html.canon-frame-cloud .home-view #homeResumeCard{padding:0!important;overflow:hidden;background-origin:border-box!important;background-size:100% auto,100% 100%!important;background-position:0 0,center!important}
+html.canon-frame-cloud .home-view #homeResumeCard::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 62% 13% at 10% 70%,rgba(255,254,250,.98),rgba(255,254,250,0) 70%),radial-gradient(ellipse 58% 12% at 90% 76%,rgba(255,252,242,.96),rgba(255,252,242,0) 72%),radial-gradient(ellipse 70% 14% at 26% 86%,rgba(255,254,250,.97),rgba(255,254,250,0) 72%),radial-gradient(ellipse 64% 13% at 84% 92%,rgba(255,250,238,.95),rgba(255,250,238,0) 72%),radial-gradient(ellipse 76% 15% at 38% 101%,rgba(255,254,250,.98),rgba(255,254,250,0) 74%),radial-gradient(ellipse 70% 12% at 60% 79%,rgba(226,204,172,.34),rgba(226,204,172,0) 72%)}
+html.canon-frame-cloud .canon-shelf-head{margin:14px 14px -50px}
+html.canon-frame-cloud .canon-shelf-wrap{width:100%;margin:0}
+html.canon-frame-cloud .canon-shelf-foot{margin:-8px 14px 0}
+html.canon-frame-cloud .home-resume-panel{margin:12px 14px 14px}
+html.canon-frame-cloud .canon-shelf-wrap::before{content:""!important;display:block!important;position:absolute;left:9.8%;right:9.8%;top:auto!important;width:auto!important;transform:none!important;filter:none!important;background-image:linear-gradient(180deg,#f0d2a0 0,#dfb87e 30%,#c99a5e 68%,#a87a44 100%)!important;bottom:calc(9.9% - 14px);height:16px;z-index:3;pointer-events:none;mix-blend-mode:normal!important;-webkit-mask-image:none!important;mask-image:none!important;background:linear-gradient(180deg,#f0d2a0 0,#dfb87e 30%,#c99a5e 68%,#a87a44 100%)!important;border-radius:2px;box-shadow:0 4px 7px rgba(90,58,30,.38),inset 0 1px 0 rgba(255,248,228,.95),inset 0 -2px 3px rgba(90,58,30,.35)}
