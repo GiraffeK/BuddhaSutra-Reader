@@ -6396,3 +6396,10 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-wrap:
 .home-prayer-btn::before,.home-prayer-btn::after,.prayer-go::before,.prayer-go::after{content:"";position:absolute;top:50%;width:56px;height:36px;transform:translateY(-50%);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 58 38'%3E%3Cg fill='none' stroke='%23E8CF9A' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3h17v8H11v5'/%3E%3Cpath d='M3 35h17v-8H11v-5'/%3E%3Cpath d='M14 19h9a6 6 0 1 1 6-6 3.8 3.8 0 1 0-3.8 3.8'/%3E%3Cpath d='M35 19h7'/%3E%3Cpath d='M48 13.5 53.5 19 48 24.5 42.5 19Z'/%3E%3C/g%3E%3Ccircle cx='48' cy='19' r='1.6' fill='%23E8CF9A'/%3E%3C/svg%3E");background-size:contain;background-position:center;background-repeat:no-repeat;pointer-events:none;opacity:.95}
 .home-prayer-btn::before,.prayer-go::before{left:16px}
 .home-prayer-btn::after,.prayer-go::after{right:16px;transform:translateY(-50%) scaleX(-1)}
+
+/* Ver2.277 合掌祈請兩邊紋路改佛教萬字（使用者 2026-12-30 22:34）：
+   兩層金色框保留（Ver2.276 box-shadow 不動），左右雲紋回紋換成
+   卍 SVG 金線；右側不鏡像，兩邊萬字同方向。 */
+.home-prayer-btn::before,.home-prayer-btn::after,.prayer-go::before,.prayer-go::after{width:34px;height:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23E8CF9A' stroke-width='2.2' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cpath d='M11 7h9v26h9'/%3E%3Cpath d='M33 11v9H7v9'/%3E%3C/g%3E%3C/svg%3E");transform:translateY(-50%)}
+.home-prayer-btn::before,.prayer-go::before{left:26px}
+.home-prayer-btn::after,.prayer-go::after{right:26px}
