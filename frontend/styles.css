@@ -6110,3 +6110,15 @@ html.home-style-canon.canon-frame-cloud .canon-spine::before,html.home-style-cas
  border-left:1px solid rgba(201,162,75,.75);border-right:1px solid rgba(201,162,75,.75);
  border-bottom:1px solid rgba(201,162,75,.9);
  box-shadow:inset 0 1px 0 rgba(255,252,240,.85),inset 0 -2px 3px rgba(90,58,30,.18)}
+
+/* Ver2.253 補：書名還是太小（使用者 2026-12-30 16:12）——雲包版書名再放大約兩成：
+   短名 5.1->6.1cqw、中名 4.2->5.0、長名 3.4->4.0、特長 2.9->3.3、最長 2.5->2.7；
+   字距收至 .01em、行高 1.0、書名上移至 top:19px 並放寬限高，
+   長經名全字可見不溢出、不壓法輪。只作用雲包版。 */
+html.home-style-canon.canon-frame-cloud .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-name{
+ top:19px;letter-spacing:.01em;line-height:1.0;max-height:calc(100% - 64px)}
+html.home-style-canon.canon-frame-cloud .canon-spine-len-s .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-s .canon-spine-name{font-size:6.1cqw!important}
+html.home-style-canon.canon-frame-cloud .canon-spine-len-m .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-m .canon-spine-name{font-size:5.0cqw!important}
+html.home-style-canon.canon-frame-cloud .canon-spine-len-l .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-l .canon-spine-name{font-size:4.0cqw!important}
+html.home-style-canon.canon-frame-cloud .canon-spine-len-xl .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-xl .canon-spine-name{font-size:3.3cqw!important}
+html.home-style-canon.canon-frame-cloud .canon-spine-len-xxl .canon-spine-name,html.home-style-case.canon-frame-cloud .canon-spine-len-xxl .canon-spine-name{font-size:2.7cqw!important}
