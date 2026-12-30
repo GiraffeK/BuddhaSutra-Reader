@@ -6380,3 +6380,10 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-wrap:
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-view .home-inner{container-type:inline-size}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-view #homeResumeCard{
  background-size:100% 140.9cqw!important;background-position:center top!important}
+
+/* Ver2.275 木底板和經書都往下 30px（使用者 2026-12-30 22:22）：
+   整排書加木板同距離下移 30px，書高不變、書坐木板關係不變，
+   兩情境（有無第一次讀經提示）高度仍一致。
+   只作用水彩/經函+雲包，原始不外溢。 */
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spines{top:calc(22% + 30px);bottom:calc(19.9% - 30px)}
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-wrap::before{bottom:calc(19.9% - 43px)}
