@@ -6671,3 +6671,23 @@ html.home-style-original-text .home-resume-name{display:block!important;grid-col
 html.home-style-original-text .home-resume-where{grid-column:1!important;grid-row:3!important;white-space:nowrap;font-size:13.5px;line-height:1.3;color:#43301d;min-width:0}
 html.home-style-original-text .home-resume-main .home-resume-bar{grid-column:2!important;grid-row:3!important;width:100%;min-width:0!important;align-self:center}
 html.home-style-original-text .home-resume-meta{display:block!important;grid-column:3!important;grid-row:3!important;white-space:nowrap;font-size:12.5px;justify-self:end;min-width:0;width:auto;max-width:none}
+
+/* Ver2.304 經函部別直書入白籤＋文字框透明度修有效（使用者 2026-12-31）：
+   經函每函右側白色小籤（::after）直書該經部別小字，櫃上方部別牌在經函版隱藏；
+   透明度：底圖卡（祈請/藏經閣）原為整張圖、滑桿看不出變化，改以 inset 內陰影
+   宣紙色罩層隨 --card-alpha 增減（預設10%罩層0、70%罩層約.51），文字不淡；
+   繼續閱讀面板與目錄/設定卡底色改吃 --card-alpha 並加 !important 防舊規則蓋掉。 */
+html:is(.home-style-canon,.home-style-case).canon-frame-casebox .canon-division-label{display:none!important}
+html:is(.home-style-canon,.home-style-case).canon-frame-casebox .canon-spine::after,
+html:is(.home-style-canon,.home-style-case).canon-frame-casebox .canon-spine-untranslated::after{
+ content:attr(data-division);display:flex!important;align-items:center;justify-content:center;
+ right:58px;top:0;width:18px;height:46px;box-sizing:border-box;padding:3px 0;
+ writing-mode:vertical-rl;text-orientation:upright;white-space:nowrap;overflow:hidden;
+ font-size:9px;font-weight:700;letter-spacing:.06em;line-height:1;color:#6b4423;
+ background:linear-gradient(180deg,#f7ecc9,#e6d2a2);border:1px solid rgba(176,138,82,.85);border-top:0;
+ box-shadow:0 3px 5px rgba(0,0,0,.35);z-index:3}
+.home-view .home-card.home-prayer-card,.home-view #homeResumeCard{
+ box-shadow:inset 0 0 0 999px rgba(250,243,226,max(0,calc((0.9 - var(--card-alpha,.9))*.85))),0 6px 18px rgba(122,84,40,.12)!important}
+.home-resume-panel{background:rgba(255,252,244,var(--card-alpha,.9))!important}
+.modal-card,.set-card,.help-acc,.home-catalog-row,.home-original-card,.home-translated-card{
+ background-color:rgba(255,253,248,var(--card-alpha,.9))!important}
