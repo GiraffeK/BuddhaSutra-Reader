@@ -1,6 +1,6 @@
 // 大正新脩大藏經｜AI 翻譯與古大德註疏全文同步對齊 前端主邏輯
 // 支援雙模運作：本機後端模式 (FastAPI) 與 雲端純前端模式 (Firebase Hosting + BYOK Gemini + IndexedDB)
-const APP_VERSION = "Ver2.295";
+const APP_VERSION = "Ver2.296";
 // Ver2.191：首頁風格偏好（原始風格／藏經閣水彩風格），設定偏好可選、本機儲存、切換即時生效（使用者2026-12-28指定）。
 // Ver2.187：首頁已譯經典卡片移除新手／進階／深入標籤，不分新手進階（使用者2026-12-28指定）。// Ver2.186：說明文字拿掉固定部數，改站上已譯好的經典直接讀、不需金鑰，自譯尚未翻譯的佛經需用自己的 API 金鑰（使用者2026-12-28指定）。// Ver2.185：說明欄用詞區分站上26部已有譯文與讀者自譯（進階功能說明、使用說明書、目錄與未譯經提示；已譯好的9部更正為26部；使用者2026-12-28指定避免誤會）。// Ver2.184：大乘大集地藏十輪經補譯開頭5句（卷1序品香雲花雨段 p0005_s001–s005 入V3／V4槽，依夢參講述；全經2,143→2,148句，統計26部67,675句；使用者2026-12-28指定只補譯開頭5句）。// Ver2.183：目錄頁說明文字改為使用者2026-12-28指定文（雲端點入下載原文、已入庫未譯用自己API金鑰逐句譯經）。// Ver2.183：目錄頁說明文字改為標「雲端」佛經點入可下載原文、「已入庫」未譯經能用自己API金鑰逐句譯經（使用者2026-12-28指定）。
 // Ver2.182：方向相反33句錯版法義修正（地藏十輪經11句V3錯7/V4錯4、華嚴經22句V4錯16/V3錯6；HyTang666比對、使用者2026-12-28核對同意無誤判）。// Ver2.181：方向相反13句V4法義修正（圓覺3、維摩詰所說經3、楞嚴1、楞伽1、解深密經1、妙法蓮華經4；HyTang666比對、使用者2026-12-28核對同意）＋僧叡序2句V3補強不著功用與果位。// Ver2.180：佛說無量壽經V3五惡五痛五燒句歸屬修正（璟興正以五惡造因、五痛現世花報、五燒來世果報判釋，刪「所破之說，不作正解」誤表述；使用者2026-12-28判定）。// Ver2.179：SQA 已知失敗11項排修（頂欄簡稱觀無量壽經、慧遠觀無量壽經義疏總卷數正為1卷、缺字對照補8字、大般涅槃經北本第四版直譯近抄4句改寫）；// Ver2.178：大般涅槃經北本第53段組裝上線，全經完成（法智自譯第四版277句破例入第四版槽，version_id v4_fazhi_1、provider fazhi 如實標示；HyTang666審核過188／輕微82／不過7，不過7句逐句核對原文與註疏摘錄後修正、流程詞清理16句，引據100條逐字回查全過、歸屬閘門命中0；累計大般涅槃經北本第四版15,877句全經完成（前40段Claude、第41至52段Gemini、第53段法智）；只寫第四版槽；主註灌頂《大般涅槃經疏》、輔註慧遠《大般涅槃經義記》；統計26部67,670句）；// Ver2.177：大般涅槃經北本第51、52段組裝上線（Gemini Medium 第四版600句，卷39後段至卷40前段：驗收複核428句過404／輕微23／不過1，虛構歸屬0、列舉漏釋0、定性倒置1，未達返工門檻，輕微與不過句組裝端修正、流程詞清理0句，引據284條，累計大般涅槃經北本第四版15,600句；只寫第四版槽；主註灌頂《大般涅槃經疏》、輔註慧遠《大般涅槃經義記》；第53段277句停下等派工指示（第28號裁決）；統計26部67,393句）；// Ver2.176：大般涅槃經北本第一輪第41–50段組裝上線（Gemini Medium 第四版3,000句，卷31–39：驗收過1,975／輕微149／不過32，虛構歸屬27句返工複驗32句全過（第26號裁決），輕微有清單84句組裝端修復、刪歸屬同步移除引據0處、流程詞清理6句，引據1005條，累計大般涅槃經北本第四版15,000句；只寫第四版槽，無第三版槽；主註灌頂《大般涅槃經疏》、輔註慧遠《大般涅槃經義記》；第51–53段停下等使用者指示；統計26部66,793句）；// Ver2.175：拿掉八十華嚴目錄「善財見普賢菩薩」章節捷徑（使用者2026-12-27定案），保留卷第81（普賢行願品）虛擬卷入口。// Ver2.174：大方廣佛華嚴經（八十華嚴）目錄卷80後加「卷第 81（普賢行願品）」虛擬卷入口，點入跨經讀四十華嚴卷40普賢行願品全文（十大願王，使用者2026-12-27定案）；卷80章節捷徑更名「善財見普賢菩薩」避與卷81混淆。// Ver2.173：大方廣佛華嚴經（八十華嚴）已入庫目錄加「普賢菩薩行願品」章節捷徑（比照法華經普門品，卷80善財見普賢段，錨點「觀察普賢解脫境界」）；// Ver2.172：大般涅槃經北本第31–40段組裝上線（Claude 第四版3,000句十段一輪第四輪，卷24–31：驗收過1,652／輕微1,345／不過3，虛構歸屬0、列舉漏釋1、定性倒置2，組裝端修復稿套用1,348句、刪歸屬同步移除引據372處、句首改寫53句，引據467條，累計大般涅槃經北本第四版12,000句；只寫第四版槽，無第三版槽；主註灌頂《大般涅槃經疏》、輔註慧遠《大般涅槃經義記》；統計26部63,793句）；// Ver2.171：大般涅槃經北本第21–30段組裝上線（Claude 第四版3,000句十段一輪第三輪，卷16–24：初驗過2,045／輕微937／不過18，虛構歸屬6判返工6批，返工改動10句複驗過8／輕微2／不過0，虛構歸屬0、列舉漏釋0、定性倒置0，組裝端修復稿套用946句，引據640條，累計大般涅槃經北本第四版9,000句；只寫第四版槽，無第三版槽；主註灌頂《大般涅槃經疏》、輔註慧遠《大般涅槃經義記》；統計26部60,793句）；// Ver2.170：大般涅槃經北本第11–20段組裝上線（Claude 第四版3,000句十段一輪第二輪，卷8–16：初驗過2,067／輕微837／不過96，虛構歸屬67判返工51批，返工改動151句複驗過132／輕微19／不過0，虛構歸屬0、列舉漏釋0、定性倒置0，組裝端修復稿套用未返工批句子與兩句列舉例外，引據812條，累計大般涅槃經北本第四版6,000句；只寫第四版槽，無第三版槽；主註灌頂《大般涅槃經疏》、輔註慧遠《大般涅槃經義記》；統計26部57,793句）；// Ver2.169：新增 Groq 免費引擎（gsk_ 金鑰、qwen/qwen3.8-27b 預設，瀏覽器直連免代理；使用者 2026-12-27 定案先放 Groq 測試）。
@@ -14463,7 +14463,7 @@ function renderHome() {
     if (spines) {
       spines.innerHTML = "";
       const translatedIds = new Set((data?.sutras || []).map((c) => c.sutra_id));
-      const makeSpine = (sutraId, name, fascicle, untranslated) => {
+      const makeSpine = (sutraId, name, fascicle, untranslated, divisionName) => {
         const spine = document.createElement("button");
         spine.type = "button";
         spine.className = "canon-spine" + (untranslated ? " canon-spine-untranslated" : "") + (rec && sutraId === rec.sutra_id ? " canon-spine-current" : "");
@@ -14476,6 +14476,7 @@ function renderHome() {
         // Ver2.269 書脊下方 SVG 去掉上兩排只留最下菱紋一排；Ver2.248 雲包版經書 SVG 勾線優雅化：雙線內框＋四角雲紋卷草＋上下燙金紋線菱紋＋法輪雲紋襯托（只雲包版 CSS 顯示）
         const ornament = `<svg class="canon-spine-ornament" viewBox="0 0 40 160" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#e9c877" stroke-width=".7"><rect x="2.2" y="2.2" width="35.6" height="155.6" rx="1.6" opacity=".85"/><rect x="4" y="4" width="32" height="152" rx="1.2" stroke-width=".4" opacity=".55"/><path d="M6 12h28M6 15h28M6 145h28M6 148h28" stroke-width=".8"/><path d="M20 9.2l2.6 2.6L20 14.4l-2.6-2.6zM20 145.6l2.6 2.6L20 150.8l-2.6-2.6z" fill="#e9c877" stroke="none" opacity=".9"/><path d="M6 20c3-3 7-3 8 0-3 1-5 0-5-2M34 20c-3-3-7-3-8 0 3 1 5 0 5-2" stroke-width=".6" opacity=".8"/></g></svg>`;
         spine.innerHTML = `${ornament}${wheel}<span class="canon-spine-rule canon-spine-rule-top"></span><span class="canon-spine-name" style="font-size:${spineFs}px">${buildDisplayGlyphHtml(name)}</span><span class="canon-spine-rule canon-spine-rule-bottom"></span>`;
+        spine.dataset.division = divisionName || "";
         spine.title = untranslated ? `《${name}》雲端選讀已入庫未譯，點入可自譯` : `翻開《${name}》`;
         spine.addEventListener("click", () => {
           if (spines.dataset.dragged === "1") return;
@@ -14487,7 +14488,7 @@ function renderHome() {
       // 與雲端大藏經目錄同一套分類；雲端選讀已入庫未譯（含四十華嚴）也依部別歸位，不另排最後
       const divRank = new Map();
       (state.catalog?.divisions || []).forEach((div, di) => {
-        (div.sutras || []).forEach((s, si) => divRank.set(s.sutra_id, [di, si]));
+        (div.sutras || []).forEach((s, si) => divRank.set(s.sutra_id, [di, si, div.name]));
       });
       const items = new Map();
       for (const card of data?.sutras || []) items.set(card.sutra_id, { name: card.name, fascicle: card.default_fascicle || 1, untranslated: false });
@@ -14499,7 +14500,7 @@ function renderHome() {
       const rank = (sid) => divRank.get(sid) || [Number.MAX_SAFE_INTEGER, 0];
       // Ver2.232 退回單層藏經閣（使用者 2026-12-30：要的是精緻、不是雙層），固定經序不變
       for (const [sid, it] of [...items.entries()].sort((a, b) => rank(a[0])[0] - rank(b[0])[0] || rank(a[0])[1] - rank(b[0])[1])) {
-        makeSpine(sid, it.name, it.fascicle, it.untranslated);
+        makeSpine(sid, it.name, it.fascicle, it.untranslated, rank(sid)[2] || "");
       }
       if (!spines.dataset.arrowBound) {
         spines.dataset.arrowBound = "1";
@@ -14525,8 +14526,41 @@ function renderHome() {
         spines.addEventListener("pointercancel", endDrag);
         spines.addEventListener("pointerleave", endDrag);
       }
+      // Ver2.296 中間那部經上方標示部別（使用者 2026-12-31「先只對中間那一部經標示」，
+      // 如金剛經上方標「般若部」）：取書架可視區中心最近的書脊，標籤跟著滑動更新
+      const divLabel = homeEl("canonDivisionLabel");
+      const updateDivisionLabel = () => {
+        if (!divLabel) return;
+        const wrap = spines.parentElement;
+        const sr = spines.getBoundingClientRect();
+        const cx = sr.left + sr.width / 2;
+        let best = null, bestScore = Infinity;
+        for (const el of spines.children) {
+          const r = el.getBoundingClientRect();
+          if (r.right < sr.left || r.left > sr.right) continue;
+          const score = Math.abs(r.left + r.width / 2 - cx) + Math.max(0, r.top - sr.top) * 0.01;
+          if (score < bestScore) { bestScore = score; best = { el, r }; }
+        }
+        if (!best || !best.el.dataset.division) { divLabel.style.opacity = "0"; return; }
+        const wr = wrap.getBoundingClientRect();
+        divLabel.textContent = best.el.dataset.division;
+        divLabel.style.opacity = "1";
+        const lw = divLabel.offsetWidth || 56;
+        const x = Math.min(Math.max(best.r.left + best.r.width / 2 - wr.left, lw / 2 + 4), wr.width - lw / 2 - 4);
+        divLabel.style.left = x + "px";
+        divLabel.style.top = Math.max(2, best.r.top - wr.top - (divLabel.offsetHeight || 24) - 7) + "px";
+      };
+      if (!spines.dataset.divLabelBound) {
+        spines.dataset.divLabelBound = "1";
+        let ticking = false;
+        const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; updateDivisionLabel(); }); } };
+        spines.addEventListener("scroll", onScroll, { passive: true });
+        window.addEventListener("resize", onScroll);
+      }
       const current = spines.querySelector(".canon-spine-current");
       if (current) current.scrollIntoView({ block: "nearest", inline: "center" });
+      requestAnimationFrame(updateDivisionLabel);
+      setTimeout(updateDivisionLabel, 350);
     }
   }
   const greet = homeEl("homeGreeting");
