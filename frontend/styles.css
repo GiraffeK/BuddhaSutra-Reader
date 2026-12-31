@@ -6632,3 +6632,11 @@ html:is(.home-style-canon,.home-style-case):is(.canon-frame-cloud,.canon-frame-c
 .canon-division-label::after{content:"";position:absolute;left:50%;bottom:-5px;transform:translateX(-50%);
  border:5px solid transparent;border-top-color:rgba(184,134,47,.85);border-bottom:0}
 html.canon-original .canon-division-label{display:none!important}
+
+/* Ver2.298 原始純文字祈請（使用者 2026-12-31「把原始純文字模式加回來，並讓default在包雲模式」）：
+   祈請第三種，無底圖純文字；藏經閣預設包雲淡雅不變、書架照常顯示，只覆蓋祈請卡。 */
+html.home-style-original-text .home-view .home-card.home-prayer-card{
+ background-image:none!important;background-color:rgba(255,253,248,var(--card-alpha,.9))!important;min-height:0}
+html.home-style-original-text .home-prayer-card .home-daily-quote{max-width:100%;font-size:19px;font-weight:400}
+html.home-style-original-text .home-prayer-card .home-daily-plain,
+html.home-style-original-text .home-prayer-card .home-daily-src{max-width:100%}
