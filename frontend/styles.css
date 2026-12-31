@@ -5523,11 +5523,13 @@ html:not(.home-style-canon):not(.home-style-case) .home-prayer-card .home-daily-
 html:not(.home-style-canon):not(.home-style-case) .home-resume-strip { background-image:none; background-color:transparent; border:0; box-shadow:none; padding:4px 2px; }
 html:not(.home-style-canon):not(.home-style-case) .home-resume-name { display:inline; font-size:16px; }
 html:not(.home-style-canon):not(.home-style-case) .home-resume-where { display:inline; font-size:15px; color:#43301d; }
-.home-original-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-.home-original-card { text-align:left; background:rgba(255,253,248,var(--card-alpha,.9)); border:1px solid var(--home-frame-border); border-radius:16px; padding:14px; cursor:pointer; display:flex; flex-direction:column; gap:5px; box-shadow:var(--home-frame-shadow); }
-.home-original-name { font-family:var(--font-serif); font-size:20px; font-weight:800; color:#4a351d; }
-.home-original-meta { font-size:12.5px; color:#8a6a42; }
-.home-original-intro { font-size:13.5px; color:#5a4632; line-height:1.55; }
+/* Ver2.300 文字卡大小間隔如附圖 Ver2.81（使用者 2026-12-31）：兩欄、欄距窄、列距寬，字級放大 */
+.home-original-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px 8px; }
+.home-original-card { text-align:left; background:rgba(255,253,248,var(--card-alpha,.9)); border:1px solid var(--home-frame-border); border-radius:16px; padding:16px 14px 14px; cursor:pointer; display:flex; flex-direction:column; gap:6px; box-shadow:var(--home-frame-shadow); min-width:0; }
+.home-original-name { font-family:var(--font-serif); font-size:21px; font-weight:800; color:#4a351d; line-height:1.3; }
+.home-original-meta { font-size:12.5px; color:#8a6a42; line-height:1.45; }
+.home-original-intro { font-size:15px; color:#5a4632; line-height:1.55; }
+.home-original-tag { align-self:flex-start; margin-top:auto; padding:2px 10px; border-radius:999px; background:rgba(184,134,47,.14); color:#8a5a12; font-size:12.5px; font-weight:600; line-height:1.5; white-space:nowrap; }
 html.home-style-canon .home-original-only, html.home-style-case .home-original-only { display:none !important; }
 /* 水彩／經函祈請卡：單層——蓮花放大裁切推出圖內自帶框線，經句按鈕無邊框無底色無陰影 */
 html.home-style-canon .home-view .home-card.home-prayer-card,
