@@ -6501,3 +6501,11 @@ html:is(.home-style-canon,.home-style-case).canon-frame-casebox .canon-spine-len
 html:is(.home-style-canon,.home-style-case).canon-frame-casebox .canon-spine-len-l .canon-spine-name{font-size:8.5px!important;letter-spacing:0}
 html:is(.home-style-canon,.home-style-case).canon-frame-casebox .canon-spine-len-xl .canon-spine-name{font-size:7.5px!important;letter-spacing:0}
 html:is(.home-style-canon,.home-style-case).canon-frame-casebox .canon-spine-len-xxl .canon-spine-name{font-size:7px!important;letter-spacing:0}
+
+/* Ver2.283 祈請/藏經閣風格分開：祈請原始還原全文字祈請框（不影響藏經閣），藏經閣原始還原文字列表（不影響祈請） */
+html.prayer-original .home-view .home-card.home-prayer-card{background-image:none!important;background-color:rgba(255,253,248,var(--card-alpha,.9))!important;min-height:0!important}
+html.prayer-original .home-prayer-card .home-daily-quote{max-width:100%!important;font-size:19px;font-weight:400}
+html.prayer-original .home-prayer-card .home-daily-plain,html.prayer-original .home-prayer-card .home-daily-src{max-width:100%!important}
+html.prayer-original .home-brand,html.prayer-original .home-greet{display:none!important}
+html.canon-original .canon-shelf-head,html.canon-original .canon-shelf-wrap,html.canon-original .canon-shelf-foot{display:none!important}
+html.canon-original .home-original-only{display:block!important}
