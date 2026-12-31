@@ -6640,3 +6640,17 @@ html.home-style-original-text .home-view .home-card.home-prayer-card{
 html.home-style-original-text .home-prayer-card .home-daily-quote{max-width:100%;font-size:19px;font-weight:400}
 html.home-style-original-text .home-prayer-card .home-daily-plain,
 html.home-style-original-text .home-prayer-card .home-daily-src{max-width:100%}
+
+/* Ver2.299 原始純文字模式如Ver2.260（使用者 2026-12-31「純文字模式是長成類似這樣的」）：
+   祈請純文字＋繼續閱讀＋已譯經典文字卡片列表，不顯示藏經閣書架。
+   修 Ver2.298 缺陷：original 同時帶 home-style-canon，舊規則把文字卡片藏掉。 */
+html.home-style-original-text .home-original-only{display:block!important}
+html.home-style-original-text .home-view #homeResumeCard .canon-shelf-head,
+html.home-style-original-text .home-view #homeResumeCard .canon-shelf-wrap,
+html.home-style-original-text .home-view #homeResumeCard .canon-shelf-foot{display:none!important}
+html.home-style-original-text .home-view #homeResumeCard.home-card.home-resume{
+ background-image:none!important;background-color:rgba(255,253,248,var(--card-alpha,.9))!important;
+ padding:14px!important;min-height:0!important}
+html.home-style-original-text .home-resume-panel{margin-top:0!important;background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important}
+html.home-style-original-text .home-view #homeResumeCard:has(> .home-resume-panel[style*="display: none"]),
+html.home-style-original-text .home-view #homeResumeCard:has(> .home-resume-panel[style*="display:none"]){display:none!important}
