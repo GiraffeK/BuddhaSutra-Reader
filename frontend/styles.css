@@ -6554,3 +6554,21 @@ html:is(.home-style-canon,.home-style-case).canon-frame-casebox .canon-spine-nam
 html:is(.home-style-canon,.home-style-case).canon-frame-casebox .canon-spine-untranslated .canon-spine-name{
  color:#8a5a12!important;border-color:rgba(138,90,18,.5);
  text-shadow:0 1px 0 rgba(255,250,238,.65)}
+
+/* Ver2.287 文字框透明度修有效（使用者 2026-12-31「透明度調整無用」）：
+   根因：滑桿只改 --card-alpha，經文卡/譯文/註疏外框有吃，但設定彈窗、首頁卡
+   （--home-frame-bg 實底漸層蓋掉）、目錄卡、繼續閱讀、註疏/譯文內框皆實底，
+   在設定頁拖滑桿與回首頁都看不到變化。以下全部改吃 --card-alpha（70% 時 alpha=0.3），
+   文字/邊框/高亮不動；祈請與藏經閣底圖卡為整張圖，不在此列。 */
+:root{--home-frame-bg:linear-gradient(180deg,rgba(247,239,220,var(--card-alpha,.9)),rgba(239,226,200,var(--card-alpha,.9)))}
+.modal-card,.help-acc,.set-card{background:rgba(255,253,248,var(--card-alpha,.9))}
+.modal-header,.settings-main-tabs,.help-acc summary,.set-card-head{background:rgba(246,239,224,var(--card-alpha,.9))}
+.settings-main-tab.active{background:rgba(255,253,248,var(--card-alpha,.9))}
+.comm-para,.commentary-card{background:rgba(255,253,248,var(--card-alpha,.9))}
+.comm-para.comm-heading,.ai-reasoning{background:rgba(251,247,238,var(--card-alpha,.9))}
+.translate-mode-box{background:rgba(250,244,230,var(--card-alpha,.9))}
+.ai-panel-header,.comm-full-header{background:rgba(230,213,179,var(--card-alpha,.9))}
+.home-search,.home-chip,.home-more-btn,.home-back-btn{background:rgba(255,253,248,var(--card-alpha,.9))}
+.home-resume-quote{background:rgba(255,251,242,var(--card-alpha,.9))}
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-resume-strip{background:rgba(255,252,244,var(--card-alpha,.9))!important}
+html:is(.home-style-canon,.home-style-case).canon-frame-casebox .home-resume-panel{background:rgba(255,252,244,var(--card-alpha,.9))}
