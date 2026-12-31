@@ -2,7 +2,7 @@
   --bg-page: #f6f3eb;
   --bg-surface: #fffdf8;
   --bg-card: #faf5e8;
-  /* Ver2.18 文字框透明度：--card-alpha 為卡面不透明度（預設 0.9＝透明度 10%，偏好滑桿 0–30%） */
+  /* Ver2.18 文字框透明度：--card-alpha 為卡面不透明度（預設 0.9＝透明度 10%，偏好滑桿 0–70%） */
   --card-alpha: 0.9;
   --bg-card-border: #e5dcc5;
   --bg-hover-sent: #f9ebc2;
@@ -6509,3 +6509,10 @@ html.prayer-original .home-prayer-card .home-daily-plain,html.prayer-original .h
 html.prayer-original .home-brand,html.prayer-original .home-greet{display:none!important}
 html.canon-original .canon-shelf-head,html.canon-original .canon-shelf-wrap,html.canon-original .canon-shelf-foot{display:none!important}
 html.canon-original .home-original-only{display:block!important}
+
+/* Ver2.284 繼續閱讀底框拿掉（使用者 2026-12-31 紅圈）：包雲淡雅繼續閱讀外層面板
+   背景/邊框/陰影全拿掉，標題直接落在雲霧底圖上；內層經書卡保留。
+   只作用包雲淡雅，經函/原始不動。 */
+html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-resume-panel{
+ background:transparent!important;background-image:none!important;
+ border:0!important;box-shadow:none!important;backdrop-filter:none!important}
