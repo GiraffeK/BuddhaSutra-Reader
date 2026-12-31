@@ -5805,14 +5805,14 @@ html.home-style-canon .canon-shelf-wrap::before,html.home-style-case .canon-shel
  mix-blend-mode:multiply;
  -webkit-mask-image:radial-gradient(ellipse 62% 72% at 50% 58%,#000 52%,transparent 78%);
  mask-image:radial-gradient(ellipse 62% 72% at 50% 58%,#000 52%,transparent 78%)}
-html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .home-view #homeResumeCard,html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .home-view #homeResumeCard{
+html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .home-view #homeResumeCard,html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .home-view #homeResumeCard{
  background-size:cover;background-position:center top;border:1px solid rgba(185,155,107,.45)}
-html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-shelf-wrap,html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-shelf-wrap{
+html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-shelf-wrap,html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-shelf-wrap{
  background-image:none;background-color:transparent;border:0!important;
  box-shadow:inset 0 0 26px rgba(122,90,52,.18)}
-html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-shelf-wrap::after,html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-shelf-wrap::after{
+html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-shelf-wrap::after,html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-shelf-wrap::after{
  background:radial-gradient(ellipse 72% 46% at 50% 0%,rgba(255,214,140,.30),rgba(255,214,140,0) 62%)}
-html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-shelf-arrow,html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-shelf-arrow{color:rgba(122,74,34,.9);text-shadow:0 1px 3px rgba(255,250,238,.95)}
+html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-shelf-arrow,html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-shelf-arrow{color:rgba(122,74,34,.9);text-shadow:0 1px 3px rgba(255,250,238,.95)}
 /* A 淺木一體：真實淺木書櫃底圖 */
 html:is(.home-style-canon,.home-style-case).canon-frame-wood .home-view #homeResumeCard,html:is(.home-style-canon,.home-style-case).canon-frame-wood .home-view #homeResumeCard{
  background-image:var(--canon-frame-wood-bg,linear-gradient(180deg,#f3e2c2,#e6cb9c))}
@@ -5839,7 +5839,7 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-title
    2 恢復書架感：左右櫃框柱、上下層板、櫃內側壁陰影、書脊站層板接觸陰影
    3 香爐拿掉（資產截半，不完整呈現不如不放）。四案共同，雲包為主。 */
 html.home-style-canon .canon-shelf-wrap::before,html.home-style-case .canon-shelf-wrap::before{content:none!important;display:none!important}
-html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-shelf-wrap,html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-shelf-wrap{
+html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-shelf-wrap,html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-shelf-wrap{
  margin-top:10px;padding:26px 14px 34px;border:0!important;border-radius:18px;
  background:
   linear-gradient(180deg,rgba(255,251,240,0) 0,rgba(74,44,23,.14) 54px,rgba(74,44,23,.20) 70%,rgba(58,36,18,.30) 100%),
@@ -5848,7 +5848,7 @@ html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-shelf-
  mask-image:linear-gradient(180deg,transparent 0,#000 44px,#000 calc(100% - 10px),transparent 100%);
  box-shadow:none!important}
 /* 櫃框柱＋上下層板（前景層，羽化頂緣無切線） */
-html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-shelf-wrap::after,html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-shelf-wrap::after{
+html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-shelf-wrap::after,html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-shelf-wrap::after{
  content:"";position:absolute;inset:0;border-radius:18px;pointer-events:none;z-index:2;
  background:
   linear-gradient(180deg,rgba(255,214,140,.26),rgba(255,214,140,0) 34%),
@@ -5857,8 +5857,8 @@ html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-shelf-
  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 40px);
  mask-image:linear-gradient(180deg,transparent 0,#000 40px)}
 /* 書脊站上層板：接觸陰影＋底部對齊層板面 */
-html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-spines,html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-spines{padding-bottom:0}
-html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-spine,html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-spine{
+html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-spines,html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-spines{padding-bottom:0}
+html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-spine,html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-spine{
  box-shadow:inset 6px 0 9px rgba(255,244,210,.20),inset -8px 0 12px rgba(0,0,0,.48),inset 0 3px 0 rgba(255,240,200,.42),inset 0 -12px 14px rgba(0,0,0,.40),5px 5px 10px rgba(0,0,0,.45),0 10px 8px -4px rgba(30,17,8,.75)}
 
 /* Ver2.237 雲包版升級（使用者參考圖目標）：整卡雲氣山水底圖（淺木書架嵌雲中、架頂完整香爐裊煙＋法輪擺件、無文字無書脊），
@@ -6225,7 +6225,7 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-wrap{
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-foot{display:block!important;position:relative;z-index:2}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-spines{background:transparent!important;border:0!important;box-shadow:none!important}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-title{color:#5a3a1e!important}
-html:is(.home-style-canon,.home-style-case)[class*="canon-frame-"] .canon-shelf-wrap{background-color:#f7ecd2}
+html:is(.home-style-canon,.home-style-case):is(.canon-frame-plaque,.canon-frame-cloud) .canon-shelf-wrap{background-color:#f7ecd2}
 
 /* Ver2.259 黑底根治（最簡單方法）：整卡一層大圖（Ver2.256 內嵌 data URI 已驗
    900x1750 完整無截斷），拿掉所有前景深色層——書架區 ::after 前景層
@@ -6414,6 +6414,12 @@ html:is(.home-style-canon,.home-style-case).canon-frame-cloud .canon-shelf-wrap:
 .home-prayer-btn::before,.prayer-go::before{left:16px}
 .home-prayer-btn::after,.prayer-go::after{right:16px;transform:translateY(-50%) scaleX(-1)}
 
+/* Ver2.281 風格隔離修正（使用者 2026-12-31：不要影響別的風格）：
+   舊四案共同規則原用 [class*="canon-frame-"] 萬用選擇器，新外框會被自動套入
+   （經函櫃深木櫃框 border 被舊規則 border:0!important 吃掉即證據）。
+   改列舉木匾額/雲包兩案；經函櫃只吃下方自己的規則，
+   雲包/原始維持 Ver2.279 原樣（localhost 量測書脊尺寸背景與 Ver2.279 相同）。
+   同版依使用者更正移除淺木一體/漸層羽化兩選項，只留木匾額/雲包藏經閣/經函櫃，舊設定自動回雲包。 */
 /* Ver2.280 藏經閣第二種經函櫃版（使用者 2026-12-31 認可模擬圖）：
    深木經櫃、經函橫放疊放（四函一欄、左右滑下一欄）、函面左側
    題籤直書經名、右側小法輪。雲包版保留，藏經閣外框可切換。
