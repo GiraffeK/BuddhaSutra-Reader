@@ -6555,7 +6555,7 @@ html:is(.home-style-canon,.home-style-case).canon-frame-casebox .canon-spine-unt
  color:#8a5a12!important;border-color:rgba(138,90,18,.5);
  text-shadow:0 1px 0 rgba(255,250,238,.65)}
 
-/* Ver2.288 文字框透明度修有效（使用者 2026-12-31「透明度調整無用」）：
+/* Ver2.289 文字框透明度修有效（使用者 2026-12-31「透明度調整無用」）：
    根因：滑桿只改 --card-alpha，經文卡/譯文/註疏外框有吃，但設定彈窗、首頁卡
    （--home-frame-bg 實底漸層蓋掉）、目錄卡、繼續閱讀、註疏/譯文內框皆實底，
    在設定頁拖滑桿與回首頁都看不到變化。以下全部改吃 --card-alpha（70% 時 alpha=0.3），
@@ -6572,3 +6572,10 @@ html:is(.home-style-canon,.home-style-case).canon-frame-casebox .canon-spine-unt
 .home-resume-quote{background:rgba(255,251,242,var(--card-alpha,.9))}
 html:is(.home-style-canon,.home-style-case).canon-frame-cloud .home-resume-strip{background:rgba(255,252,244,var(--card-alpha,.9))!important}
 html:is(.home-style-canon,.home-style-case).canon-frame-casebox .home-resume-panel{background:rgba(255,252,244,var(--card-alpha,.9))}
+
+/* Ver2.289 雲端找經典：移下左靠不擋法輪，雲朵精緻化 */
+.canon-cloud-btn{position:relative;top:-18px;left:12px;padding:8px 14px;filter:drop-shadow(0 4px 7px rgba(122,90,52,.22))}
+.canon-cloud-shape{background:radial-gradient(ellipse 46% 90% at 30% 8%,#ffffff 0 55%,rgba(255,255,255,0) 72%),radial-gradient(ellipse 38% 80% at 68% 12%,#fffef9 0 52%,rgba(255,255,255,0) 70%),linear-gradient(180deg,#fffefb 0%,#fdf6e3 58%,#f3e3c2 100%);border:1px solid rgba(190,150,95,.65);border-radius:999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -7px 12px rgba(205,170,110,.28)}
+.canon-cloud-shape::before{width:38px;height:22px;left:16px;top:-12px;background:radial-gradient(ellipse at 50% 18%,#ffffff,#fdf6e3 78%);border-color:rgba(190,150,95,.6)}
+.canon-cloud-shape::after{width:27px;height:17px;right:18px;top:-9px;background:radial-gradient(ellipse at 50% 18%,#ffffff,#fbf1da 78%);border-color:rgba(190,150,95,.6)}
+.canon-cloud-text{font-size:12.5px;letter-spacing:.12em;color:#6e4a22;text-shadow:0 1px 0 rgba(255,255,255,.9)}
