@@ -6555,7 +6555,7 @@ html:is(.home-style-canon,.home-style-case).canon-frame-casebox .canon-spine-unt
  color:#8a5a12!important;border-color:rgba(138,90,18,.5);
  text-shadow:0 1px 0 rgba(255,250,238,.65)}
 
-/* Ver2.287 文字框透明度修有效（使用者 2026-12-31「透明度調整無用」）：
+/* Ver2.288 文字框透明度修有效（使用者 2026-12-31「透明度調整無用」）：
    根因：滑桿只改 --card-alpha，經文卡/譯文/註疏外框有吃，但設定彈窗、首頁卡
    （--home-frame-bg 實底漸層蓋掉）、目錄卡、繼續閱讀、註疏/譯文內框皆實底，
    在設定頁拖滑桿與回首頁都看不到變化。以下全部改吃 --card-alpha（70% 時 alpha=0.3），
